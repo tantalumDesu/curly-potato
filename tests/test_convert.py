@@ -697,3 +697,54 @@ def test_dead_worker_reports_stall_instead_of_hanging(fixture_pdf, monkeypatch):
     monkeypatch.setattr(convert_mod, "_STALL_SECONDS", 2)
     with pytest.raises(ValueError, match="stalled"):
         convert_pdf(fixture_pdf, Options(workers=2))
+
+
+def test_snaking_strip_tables_are_reassembled(tmp_path):
+    from make_fixture import build_strip_table_fixture
+
+    path = tmp_path / "strips.pdf"
+    build_strip_table_fixture(path)
+    md = convert_pdf(path)
+    lines = md.splitlines()
+    # Entries are reassembled in roll order across the snake.
+    assert "| d% | Feature/Furnishing |" in lines
+    assert lines.index("| 01 | Alcove |") < lines.index("| 09 | Bookcase |")
+    assert lines.index("| 09 | Bookcase |") < lines.index("| 17 | Chair |")
+    assert lines.index("| 17 | Chair |") < lines.index("| 24 | Workbench |")
+    # A wrapped entry name joins its continuation line.
+    assert "| 04 | Arrow slit hole (ceiling) |" in lines
+    # A priced strip table keeps its right-aligned value column.
+    assert "| d% | Item | Market Price |" in lines
+    assert "| 01 | Quaal's feather token, anchor | 50 gp |" in lines
+    assert "| 08 | Bracers of armor +1 | 1,000 gp |" in lines
+    assert "| 16 | Vestment, druid's | 3,750 gp |" in lines
+    # No entry is mistaken for a footnote; the prose around survives.
+    assert "[^" not in md
+    assert "Random furnishings for the dungeon are listed" in md
+    assert "After the table, the text continues with" in md
+
+
+def test_strip_tables_can_be_disabled(tmp_path):
+    from make_fixture import build_strip_table_fixture
+
+    path = tmp_path / "strips.pdf"
+    build_strip_table_fixture(path)
+    md = convert_pdf(path, Options(strip_tables=False))
+    assert "| 01 | Alcove |" not in md
+    assert "Alcove" in md  # the text still flows, just not as a table
+
+
+def test_cli_no_strip_tables_flag(tmp_path):
+    from make_fixture import build_strip_table_fixture
+
+    src = tmp_path / "strips.pdf"
+    build_strip_table_fixture(src)
+    out = tmp_path / "out.md"
+    result = subprocess.run(
+        [sys.executable, "-m", "pdf2md", str(src), "-o", str(out), "--no-strip-tables"],
+        capture_output=True,
+        text=True,
+        env=_cli_env(),
+    )
+    assert result.returncode == 0, result.stderr
+    assert "| 01 | Alcove |" not in out.read_text(encoding="utf-8")

@@ -780,3 +780,86 @@ def build_bottom_table_footnote_fixture(path):
     text(72, 700, "1 Genuine note for the table above.", size=7)
     c.showPage()
     c.save()
+
+
+def build_strip_table_fixture(path):
+    """Roll tables whose entries snake down narrow strips across the page.
+
+    Page 1: "Table 9-9" — 24 entries in three strips of eight, one entry
+    name wrapped onto the next line. Page 2: "Table 9-10" — 16 priced
+    entries in two strips, each with a right-aligned market price. Read as
+    flowing text the strips interleave; a normal table reader finds no
+    shared alignment in them.
+    """
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    def rtext(x, top, s, size=8.3):
+        c.setFont("Helvetica", size)
+        c.drawRightString(x, H - top, s)
+
+    # ---- Page 1 ---------------------------------------------------------
+    text(72, 80, "Random furnishings for the dungeon are listed")
+    text(72, 94, "in the table below, ready for the game master.")
+    text(72, 140, "Table 9\u20139: Minor Features and Furnishings", 10.4, "Helvetica-Bold")
+    strips1 = [
+        ["Alcove", "Altar", "Arch", "Arrow slit", "Balcony", "Barrel", "Bed", "Bench"],
+        ["Bookcase", "Brazier", "Cage", "Caldron", "Carpet", "Carving", "Casket", "Catwalk"],
+        ["Chair", "Chandelier", "Charcoal bin", "Chasm", "Chest", "Chest of drawers", "Chute", "Workbench"],
+    ]
+    for x in (72, 250, 428):
+        text(x, 168, "d%", 8.3, "Helvetica-Bold")
+        text(x + 21, 168, "Feature/Furnishing", 8.3, "Helvetica-Bold")
+    for j, names in enumerate(strips1):
+        x = (72, 250, 428)[j]
+        for i, name in enumerate(names):
+            top = 186 + i * 11 + (11 if (j == 0 and i >= 4) else 0)
+            text(x, top, f"{j * 8 + i + 1:02d}", 8.3)
+            text(x + 21, top, name, 8.3)
+            if j == 0 and i == 3:
+                text(x + 21, top + 11, "hole (ceiling)", 8.3)
+    text(72, 310, "After the table, the text continues with")
+    text(72, 324, "notes on how to use the furnishings.")
+    c.showPage()
+
+    # ---- Page 2 ---------------------------------------------------------
+    text(72, 80, "Random minor wondrous items are priced")
+    text(72, 94, "in the table below for the game master.")
+    text(72, 140, "Table 9\u201310: Minor Wondrous Items", 10.4, "Helvetica-Bold")
+    items = [
+        ("Quaal's feather token, anchor", "50 gp"),
+        ("Universal solvent", "50 gp"),
+        ("Elixir of love", "150 gp"),
+        ("Unguent of timelessness", "150 gp"),
+        ("Dust of tracelessness", "250 gp"),
+        ("Elixir of hiding", "250 gp"),
+        ("Bag of tricks, gray", "900 gp"),
+        ("Bracers of armor +1", "1,000 gp"),
+        ("Bag of tricks, rust", "3,000 gp"),
+        ("Bead of force", "3,000 gp"),
+        ("Chime of opening", "3,000 gp"),
+        ("Horseshoes of speed", "3,000 gp"),
+        ("Rope of climbing", "3,000 gp"),
+        ("Dust of disappearance", "3,500 gp"),
+        ("Lens of detection", "3,500 gp"),
+        ("Vestment, druid's", "3,750 gp"),
+    ]
+    for x, pright, mkt in ((72, 270, 215), (330, 560, 473)):
+        text(x, 168, "d%", 8.3, "Helvetica-Bold")
+        text(x + 21, 168, "Item", 8.3, "Helvetica-Bold")
+        text(mkt, 168, "Market Price", 8.3, "Helvetica-Bold")
+    for k, (name, price) in enumerate(items):
+        x, pright = (72, 270) if k < 8 else (330, 560)
+        top = 186 + (k % 8) * 11
+        text(x, top, f"{k + 1:02d}", 8.3)
+        text(x + 21, top, name, 8.3)
+        rtext(pright, top, price, 8.3)
+    text(72, 310, "After the table, the text continues with")
+    text(72, 324, "notes on how to use the items.")
+    c.showPage()
+    c.save()

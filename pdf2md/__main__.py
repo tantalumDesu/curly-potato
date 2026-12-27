@@ -86,6 +86,11 @@ def main(argv=None) -> int:
         help="do not read stat-style matrix tables (section-headed tables are unaffected)",
     )
     parser.add_argument(
+        "--no-strip-tables",
+        action="store_true",
+        help="do not read roll tables whose entries snake across page strips",
+    )
+    parser.add_argument(
         "--workers",
         type=int,
         default=None,
@@ -104,6 +109,7 @@ def main(argv=None) -> int:
             strip_contents=not args.keep_contents,
             sectioned_tables=not args.no_sectioned_tables,
             matrix_tables=not args.no_matrix_tables,
+            strip_tables=not args.no_strip_tables,
             workers=args.workers,
         )
         if args.output and _same_path(args.input, args.output):
