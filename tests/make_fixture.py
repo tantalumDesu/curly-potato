@@ -1,0 +1,130 @@
+"""Builds a small PDF that exercises the converter's hard cases.
+
+Used by the test suite (run with reportlab installed). Coordinates are given as
+distances from the top of the page, which is easier to reason about here.
+"""
+
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
+from reportlab.pdfbase.pdfmetrics import stringWidth
+
+
+def build_fixture(path):
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+
+    def y(top):
+        return height - top
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, y(top), s)
+
+    def marker(x, top, s):
+        # Superscript footnote marker: small and raised, attached to the word before it.
+        c.setFont("Helvetica", 6)
+        c.drawString(x, y(top) + 4, s)
+
+    # ---- Page 1 --------------------------------------------------------
+    text(72, 40, "ACME Annual Report 2025", 8)  # running header, repeated on both pages
+    text(72, 90, "Financial Summary", 20, "Helvetica-Bold")
+    s1 = "Revenue grew strongly"
+    text(72, 130, s1, 10)
+    marker(72 + stringWidth(s1, "Helvetica", 10), 130, "1")
+    text(72 + stringWidth(s1 + "1", "Helvetica", 10) + 1, 130, " across all regions, while costs", 10)
+    s2 = "remained broadly flat year on year."
+    text(72, 144, s2, 10)
+    marker(72 + stringWidth(s2, "Helvetica", 10), 144, "2")
+
+    # Ruled table: "Region" spans rows 0-1, "Revenue ($m)" spans columns 1-2.
+    x = [72, 200, 300, 400]
+    t = [180, 200, 220, 240, 260]
+    c.setLineWidth(0.8)
+    for top in t:
+        if top == 200:  # no rule under the rowspan "Region" cell
+            c.line(x[1], y(top), x[3], y(top))
+        else:
+            c.line(x[0], y(top), x[3], y(top))
+    for xv in (x[0], x[1], x[3]):
+        c.line(xv, y(t[0]), xv, y(t[-1]))
+    c.line(x[2], y(t[1]), x[2], y(t[-1]))  # no vertical split under the colspan "Revenue"
+    text(78, 204, "Region", 10, "Helvetica-Bold")
+    text(230, 194, "Revenue ($m)", 10, "Helvetica-Bold")
+    text(215, 216, "2024", 10)
+    text(315, 216, "2025", 10)
+    text(78, 236, "EMEA", 10)
+    text(215, 236, "120", 10)
+    text(315, 236, "130", 10)
+    text(78, 256, "APAC", 10)
+    text(215, 256, "88", 10)
+    text(315, 256, "95", 10)
+
+    # Borderless table with a two-line label and an empty cell.
+    text(72, 330, "Segment", 10, "Helvetica-Bold")
+    text(230, 330, "Q1", 10, "Helvetica-Bold")
+    text(330, 330, "Q2", 10, "Helvetica-Bold")
+    text(72, 350, "Online and", 10)
+    text(72, 362, "stores", 10)
+    text(230, 350, "42", 10)
+    text(330, 350, "47", 10)
+    text(72, 380, "Wholesale", 10)
+    text(330, 380, "19", 10)
+
+    # Footnotes block below a separator rule.
+    c.setLineWidth(0.5)
+    c.line(72, y(640), 200, y(640))
+    text(72, 652, "1 Adjusted for currency effects.", 7)
+    text(72, 662, "2 Excludes one-off restructuring", 7)
+    text(72, 671, "costs of $4m.", 7)
+    text(72, 800, "Page 1 of 2", 7)
+    c.showPage()
+
+    # ---- Page 2 --------------------------------------------------------
+    text(72, 40, "ACME Annual Report 2025", 8)
+    text(72, 90, "Outlook", 16, "Helvetica-Bold")
+    text(72, 120, "Management expects growth to continue into the next", 10)
+    text(72, 134, "financial year, subject to market conditions.", 10)
+    s3 = "Guidance remains unchanged at 4.2%"
+    text(72, 160, s3, 10)
+    marker(72 + stringWidth(s3, "Helvetica", 10), 160, "1")
+    text(72 + stringWidth(s3 + "1", "Helvetica", 10) + 1, 160, " for the period.", 10)
+    text(72, 800, "Page 2 of 2", 7)
+    c.setLineWidth(0.5)
+    c.line(72, y(700), 200, y(700))
+    text(72, 712, "1 Preliminary, unaudited.", 7)
+    c.showPage()
+    c.save()
+
+
+def build_offset_header_fixture(path):
+    """Borderless table whose headers are offset from their numbers, a footnote
+    marker inside a table cell, and a bulleted list that must not become a table."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "Segment results by half-year", 12, "Helvetica-Bold")
+    text(72, 100, "The table below summarises results for each segment in the period.", 9.5)
+    cols = [72, 250, 330, 420]
+    text(cols[1] + 10, 150, "H1 2025", 9.5, "Helvetica-Bold")
+    text(cols[2] + 10, 150, "H1 2026", 9.5, "Helvetica-Bold")
+    text(cols[3] + 10, 150, "Change", 9.5, "Helvetica-Bold")
+    rows = [("Retail", "1,204", "1,311", "+8.9%"), ("Online", "96", "140", "+45.8%")]
+    top = 170
+    for label, a, b, ch in rows:
+        text(cols[0], top, label)
+        text(cols[1] + 70 - stringWidth(a, "Helvetica", 9.5), top, a)
+        text(cols[2] + 70 - stringWidth(b, "Helvetica", 9.5), top, b)
+        text(cols[3] + 10, top, ch)
+        top += 16
+    text(72, 230, "Bullet list", 9.5, "Helvetica-Bold")
+    text(72, 246, "\u2022", 9.5)
+    text(90, 246, "Satisfaction rose by four points overall.", 9.5)
+    text(72, 262, "\u2022", 9.5)
+    text(90, 262, "Response rates were higher in every office.", 9.5)
+    c.showPage()
+    c.save()

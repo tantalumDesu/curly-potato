@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2md"
+version = "0.1.0"
+description = "Convert PDFs to Markdown, with irregular table and footnote handling"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pdfplumber>=0.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4"]
+
+[project.scripts]
+pdf2md = "pdf2md.__main__:main"
+
+[tool.setuptools]
+packages = ["pdf2md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
