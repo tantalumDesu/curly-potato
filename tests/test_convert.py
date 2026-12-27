@@ -153,3 +153,31 @@ def test_two_column_page_reads_column_by_column(tmp_path):
     assert md.rindex("LEFT") < md.index("RIGHT")
     assert "Results in brief" in md
     assert md.index("Results in brief") < md.index("RIGHT")
+
+
+def test_contents_block_and_running_headers_removed(tmp_path):
+    from make_fixture import build_toc_and_headers_fixture
+
+    path = tmp_path / "toc.pdf"
+    build_toc_and_headers_fixture(path)
+    md = convert_pdf(path)
+    # Table of contents: heading and dot-leader entries gone, real prose kept.
+    assert "Contents" not in md
+    assert "Introduction" not in md and "Spells" not in md
+    assert "Methodology notes" in md
+    # Alternating running headers and bare page numbers are gone.
+    assert "Epic Level" not in md and "Handbook" not in md
+    assert "\n\n7\n\n" not in md and "\n\n4\n\n" not in md
+    # Body content on each page survives.
+    for n in range(2, 6):
+        assert f"Section {n}" in md
+    assert md.count("ordinary running text") == 4
+
+
+def test_keep_contents_option(tmp_path):
+    from make_fixture import build_toc_and_headers_fixture
+
+    path = tmp_path / "toc.pdf"
+    build_toc_and_headers_fixture(path)
+    md = convert_pdf(path, Options(strip_contents=False))
+    assert "Introduction" in md

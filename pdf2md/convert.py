@@ -23,6 +23,7 @@ from typing import Callable, Optional, Union
 import pdfplumber
 
 from .footnotes import DEF_RE, normalize_label
+from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
 from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
@@ -35,6 +36,7 @@ class Options:
     strip_margins: bool = True  # drop running headers/footers repeated across pages
     margin: float = 0.07  # top/bottom band (fraction of page height) checked for headers/footers
     page_markers: bool = False  # emit <!-- page N --> comments between pages
+    strip_contents: bool = True  # drop table-of-contents and index blocks
 
 
 @dataclass
@@ -95,8 +97,8 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
             pages.append(_Page(number=i, height=float(page.height), words=words, obj=page))
 
         body = _body_size(pages)
-        if opts.strip_margins and len(pages) >= 2:
-            _strip_running_text(pages, opts)
+        if opts.strip_margins:
+            strip_running_text(pages, opts.margin)
 
         layouts = [_layout_page(p, body, opts) for p in pages]
 
@@ -138,35 +140,6 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _norm_key(text: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"\d+", "#", text.lower())).strip()
-
-
-def _strip_running_text(pages: list[_Page], opts: Options) -> None:
-    """Remove lines near the page top/bottom that repeat on at least half the pages."""
-    per_page: list[list[tuple[Line, str]]] = []
-    counts: Counter = Counter()
-    for p in pages:
-        margin_lines = []
-        for ln in group_lines(p.words):
-            near_edge = ln.top < opts.margin * p.height or ln.bottom > (1 - opts.margin) * p.height
-            if near_edge:
-                key = _norm_key(render_line(ln))
-                margin_lines.append((ln, key))
-                counts[key] += 1
-        per_page.append(margin_lines)
-
-    threshold = max(2, math.ceil(len(pages) / 2))
-    for p, margin_lines in zip(pages, per_page):
-        drop = set()
-        for ln, key in margin_lines:
-            is_page_number = bool(re.fullmatch(r"(page )?#( of #)?", key))
-            if counts[key] >= threshold or is_page_number:
-                drop.update(id(w) for w in ln.words)
-        if drop:
-            p.words = [w for w in p.words if id(w) not in drop]
-
-
 def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     use_lines = opts.table_strategy in ("auto", "lines")
     use_text = opts.table_strategy in ("auto", "text")
@@ -182,6 +155,8 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     body = _local_body(lines, body)
     order = ReadingOrder(lines, gutter)
     lines.sort(key=lambda ln: order.key(ln.x0, ln.x1, ln.top))
+    if opts.strip_contents:
+        lines = strip_contents(lines, lambda ln: order.column(ln.x0, ln.x1), body)
 
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone

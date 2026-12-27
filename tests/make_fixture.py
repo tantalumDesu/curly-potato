@@ -158,3 +158,37 @@ def build_two_column_fixture(path):
     para(right_x, 350, ("RIGHT " + " ".join(lorem)).split())
     c.showPage()
     c.save()
+
+
+def build_toc_and_headers_fixture(path):
+    """Contents page, then body pages whose running header alternates by page side."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    # Page 1: contents with dot leaders, then a body paragraph that must survive.
+    text(72, 90, "Contents", 18, "Helvetica-Bold")
+    entries = ["Introduction", "Classes", "Skills", "Feats", "Spells"]
+    for i, e in enumerate(entries):
+        top = 120 + i * 18
+        text(72, top, e)
+        text(72 + stringWidth(e, "Helvetica", 10) + 8, top, "." * 60)
+        text(480, top, str(i * 7 + 3))
+    text(72, 300, "Methodology notes that are real content and must stay in the output.")
+    text(72, 800, "7", 8)
+    c.showPage()
+
+    # Pages 2-5: running header alternates between two strings by page side,
+    # and page numbers sit in the footer.
+    for n in range(2, 6):
+        header = "Epic Level" if n % 2 == 0 else "Handbook"
+        text(72 if n % 2 == 0 else 300, 40, header, 8)
+        text(72, 90, f"Section {n}", 14, "Helvetica-Bold")
+        text(72, 120, "This paragraph is ordinary running text in the body of the document.")
+        text(300, 800, str(n), 8)
+        c.showPage()
+    c.save()

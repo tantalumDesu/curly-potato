@@ -30,6 +30,9 @@ def main(argv=None) -> int:
         "--keep-margins", action="store_true", help="keep running headers and footers"
     )
     parser.add_argument(
+        "--keep-contents", action="store_true", help="keep table-of-contents and index blocks"
+    )
+    parser.add_argument(
         "--page-markers", action="store_true", help="insert <!-- page N --> comments"
     )
     args = parser.parse_args(argv)
@@ -39,6 +42,7 @@ def main(argv=None) -> int:
         footnote_zone=args.footnote_zone,
         strip_margins=not args.keep_margins,
         page_markers=args.page_markers,
+        strip_contents=not args.keep_contents,
     )
     try:
         markdown = convert_pdf(args.input, opts)

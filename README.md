@@ -16,8 +16,11 @@ bulletins and academic papers.
   wrapped continuation lines are joined back on. Superscript markers in the
   body and in table cells become `[^label]` references, so they link properly
   in GitHub and most Markdown renderers.
-- Headings (by font size), bullet lists, hyphenated line breaks, and running
-  headers and footers (removed when they repeat across pages).
+- Headings (by font size and weight), bullet lists, hyphenated line breaks.
+- **Clean-up for digital output:** running headers and footers are removed,
+  including alternating left/right page headers. Bare page numbers are removed.
+  Table-of-contents and index blocks are removed, since their page references
+  mean nothing in a digital document.
 
 ## Install
 
@@ -42,7 +45,8 @@ Options:
 | --- | --- | --- |
 | `--tables {auto,lines,text,none}` | `auto` | `lines`: ruled tables only. `text`: borderless tables only. `none`: keep tables as text. |
 | `--footnote-zone F` | `0.5` | Small text below this fraction of page height can be read as footnotes. |
-| `--keep-margins` | off | Keep running headers and footers. |
+| `--keep-margins` | off | Keep running headers, footers and page numbers. |
+| `--keep-contents` | off | Keep table-of-contents and index blocks. |
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
 
 From Python:
@@ -73,6 +77,8 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.
+- **Contents and index blocks** are found from their heading ("Contents",
+  "Index"). A contents page with no heading is not removed.
 - A footnote marker with no matching definition on its page is kept as plain
   text, and a definition with no marker in the text is still listed.
 - Images, charts and equations are not extracted.
