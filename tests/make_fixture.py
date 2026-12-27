@@ -607,3 +607,53 @@ def build_stat_block_fixture(path):
     text(300, 780, "14", "Helvetica", 9)
     c.showPage()
     c.save()
+
+
+def build_three_column_contents_fixture(path):
+    """A contents page in three tight columns (no detectable gutter), so the
+    heading shares a line with the neighbouring columns' first entries."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    cols = [40, 222, 404]
+    names = ["Alpha", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta", "Theta", "Iota"]
+    text(cols[0], 60, "Contents", 16, "Helvetica-Bold")
+    for r in range(9):
+        for k, x in enumerate(cols):
+            name = f"{names[(r * 3 + k) % len(names)]} Entry"
+            text(x, 60 + r * 14, f"{name} . . . . . {10 + r * 3 + k}")
+    c.showPage()
+    text(72, 90, "Real Opening Chapter", 18, "Helvetica-Bold")
+    text(72, 120, "This opening chapter is genuine content that follows")
+    text(72, 132, "the contents page and must survive conversion intact.")
+    c.showPage()
+    c.save()
+
+
+def build_index_continuation_fixture(path):
+    """An index whose entries run off page 1 and finish at the top of page 2,
+    followed by real content. The second page carries no heading."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 60, "Index", 16, "Helvetica-Bold")
+    for r in range(45):
+        text(72, 84 + r * 14, f"Topic number {r} . . . . . {30 + r}")
+    c.showPage()
+    for r in range(4):
+        text(72, 60 + r * 14, f"Zebra topic {r} . . . . . {90 + r}")
+    text(72, 140, "Afterword Heading", 18, "Helvetica-Bold")
+    text(72, 170, "This afterword is genuine content that follows the")
+    text(72, 182, "index and must survive conversion fully intact here.")
+    c.showPage()
+    c.save()

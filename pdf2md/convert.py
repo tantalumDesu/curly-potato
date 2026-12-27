@@ -267,11 +267,14 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
 
         # Stat-style matrix tables are read from raw words, before the column layout.
         mres = _matrix(pages, body, opts)
-        preps = [
-            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
-                     ruled_by_page.get(p.number))
-            for p in pages
-        ]
+        preps: list[_Prep] = []
+        contents_open = False
+        for p in pages:
+            prep, contents_open = _prepare(
+                p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
+                ruled_by_page.get(p.number), contents_open,
+            )
+            preps.append(prep)
         extra = _sectioned(preps, opts)
         layouts = [
             _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
@@ -316,7 +319,9 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None) -> _Prep:
+def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None, contents_open: bool = False):
+    """Prepare one page. Returns ``(_Prep, contents_still_open)`` — the second
+    value tells the next page that a contents/index block runs onto it."""
     use_lines = opts.table_strategy in ("auto", "lines")
 
     if ruled is None:  # serial extraction left detection to this stage
@@ -335,9 +340,10 @@ def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None) -> _Pre
     local = _local_body(lines, body)
     order = ReadingOrder(lines, gutter, boxes)
     lines.sort(key=lambda ln: order.key_line(ln))
+    still_open = False
     if opts.strip_contents:
-        lines = strip_contents(lines, order.line_col, local)
-    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local)
+        lines, still_open = strip_contents(lines, order.line_col, local, continuing=contents_open)
+    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local), still_open
 
 
 def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:

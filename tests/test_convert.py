@@ -533,7 +533,8 @@ def test_contents_entries_sharing_a_line_are_removed():
         90,
     )
     lines = [heading, *entries, fragment, prose]
-    kept = strip_contents(lines, lambda ln: (0, ln.side or 0), 9.0)
+    kept, still_open = strip_contents(lines, lambda ln: (0, ln.side or 0), 9.0)
+    assert not still_open
     texts = [" ".join(w.text for w in ln.words) for ln in kept]
     assert texts == [" ".join(w.text for w in prose.words)]
 
@@ -586,3 +587,25 @@ def test_stat_block_label_lines_stay_separate(tmp_path):
     assert "Speed: 30 ft. (6 squares), burrow 20 ft." in md
     # The bare page number in the margin is not content.
     assert "14" not in lines and "# 14" not in md
+
+
+def test_three_column_contents_is_removed(tmp_path):
+    from make_fixture import build_three_column_contents_fixture
+
+    path = tmp_path / "contents3.pdf"
+    build_three_column_contents_fixture(path)
+    md = convert_pdf(path)
+    assert "Alpha Entry" not in md and "Theta Entry" not in md
+    assert "Real Opening Chapter" in md
+    assert "genuine content that follows" in md
+
+
+def test_index_continuing_onto_next_page_is_removed(tmp_path):
+    from make_fixture import build_index_continuation_fixture
+
+    path = tmp_path / "index2.pdf"
+    build_index_continuation_fixture(path)
+    md = convert_pdf(path)
+    assert "Topic number" not in md and "Zebra topic" not in md
+    assert "Afterword Heading" in md
+    assert "genuine content that follows the" in md
