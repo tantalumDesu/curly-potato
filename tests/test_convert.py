@@ -645,3 +645,55 @@ def test_wrapped_bold_labels_join_but_titles_stay_separate(tmp_path):
     assert "Turn or Rebuke Undead: Use the class level for the check" in lines
     assert "Large Magical Beast" in lines
     assert "Hit Dice: 3d10+12 (28 hp)" in lines
+
+
+def test_small_table_at_page_bottom_is_not_harvested_as_footnotes(tmp_path):
+    from make_fixture import build_bottom_table_footnote_fixture
+
+    path = tmp_path / "bottom_table.pdf"
+    build_bottom_table_footnote_fixture(path)
+    md = convert_pdf(path)
+    defs = [l for l in md.splitlines() if l.startswith("[^")]
+    # The numeric rows stay a table on the page...
+    assert "| 0 | — | — | — | Inspire competence |" in md
+    assert "| 2 | 1 | 0 | — | Suggestion |" in md
+    assert "1 Feat, improved grab" in md
+    # ...and only the genuine note becomes a footnote definition.
+    assert defs == ["[^1]: Genuine note for the table above."]
+
+
+def test_serial_pages_do_not_retain_pdf_objects(fixture_pdf):
+    import pdf2md.convert as convert_mod
+
+    pages, ruled = convert_mod._extract_serial(str(fixture_pdf), 2, Options())
+    assert [p.number for p in pages] == [1, 2]
+    assert all(not hasattr(p, "obj") for p in pages)
+    assert sorted(ruled) == [1, 2]
+    assert all(p.words for p in pages)
+
+
+def test_serial_extraction_recycles_the_pdf(fixture_pdf, monkeypatch):
+    import pdf2md.convert as convert_mod
+
+    # Reopening the document for every page must not change the output.
+    expected = convert_pdf(fixture_pdf, Options(workers=1))
+    monkeypatch.setattr(convert_mod, "_EXTRACT_BATCH", 1)
+    assert convert_pdf(fixture_pdf, Options(workers=1)) == expected
+
+
+def _die_worker_task(number):
+    """Stand-in extraction task that dies hard, as an OOM-killed worker does."""
+    os._exit(1)
+
+
+@pytest.mark.skipif(
+    __import__("multiprocessing").get_start_method() != "fork",
+    reason="simulating a dead worker needs fork",
+)
+def test_dead_worker_reports_stall_instead_of_hanging(fixture_pdf, monkeypatch):
+    import pdf2md.convert as convert_mod
+
+    monkeypatch.setattr(convert_mod, "_extract_page_task", _die_worker_task)
+    monkeypatch.setattr(convert_mod, "_STALL_SECONDS", 2)
+    with pytest.raises(ValueError, match="stalled"):
+        convert_pdf(fixture_pdf, Options(workers=2))
