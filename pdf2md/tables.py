@@ -106,6 +106,35 @@ def find_ruled_tables(page, words: list[Word], body: float) -> list[TableBlock]:
 
 # ------------------------------------------------------------ borderless tables
 
+def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
+    """Cut a block where a row's segments line up with none of the table above.
+
+    A new table can start right under the last one, after a single-segment title
+    line. Its header segments would otherwise widen a column of the table above.
+    A title followed by a row with two or more segments starts a new table when one
+    of its segments overlaps no segment of the rows above (within 4 pt).
+    """
+    out: list[list[int]] = []
+    for block in blocks:
+        cur: list[int] = []
+        spans: list[tuple[float, float]] = []
+        for i in block:
+            sg = segs[i]
+            title_before = bool(cur) and len(segs[cur[-1]]) == 1
+            if len(sg) >= 2 and spans and title_before and any(
+                not any(x0 <= b1 + 4.0 and x1 >= b0 - 4.0 for b0, b1 in spans) for x0, x1 in sg
+            ):
+                if cur:
+                    out.append(cur)
+                cur, spans = [], []
+            cur.append(i)
+            if len(sg) >= 2:
+                spans = list(sg) if not spans else spans + list(sg)
+        if cur:
+            out.append(cur)
+    return out
+
+
 def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
     """Borderless tables: blocks of lines whose segments line up in columns.
 
@@ -116,7 +145,7 @@ def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
     results: list[AlignedResult] = []
     claimed: set[int] = set()
     segs = [_segments(ln, GUTTER_FACTOR * body) for ln in lines]
-    for block in _blocks(lines, segs):
+    for block in _split_at_new_tables(_blocks(lines, segs), segs):
         res = _aligned_table(lines, segs, block, body)
         if res is not None:
             results.append(res)
@@ -128,7 +157,7 @@ def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
         _segments(ln, TIGHT_GUTTER_FACTOR * ln.size) if small[i] else segs[i]
         for i, ln in enumerate(lines)
     ]
-    for block in _blocks(lines, segs2):
+    for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
         if any(i in claimed or not small[i] for i in block):
             continue
         res = _aligned_table(lines, segs2, block, body)
