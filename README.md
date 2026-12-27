@@ -21,6 +21,11 @@ bulletins and academic papers.
   holding most of its text, so a column intro is not read after the other
   column. Wrapped labels (a continuation line starting lowercase, or indented
   under an open bracket) join the row above them.
+- **Stat-style matrices** (a bold `Label:` at the start of each row, with one
+  value column per header such as `Tiny | Small | Medium`) are read as one
+  table with one value column per header. Columns are found from the header
+  cells, and each value is assigned by its position. Stat blocks that continue
+  onto the next page with the same columns are merged into the same table.
 - **Rotated text** (such as vertical sidebars) is dropped before word
   extraction, so it does not mix into tables or prose.
 - **Section-headed reference tables** (a bold heading that repeats the value
@@ -96,6 +101,8 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 - **Section-headed tables** need bold section headings and value cells that
   are `Yes`/`No`/`Maybe` or a page number at the end of the row. A table with
   other value types is read by the general table detectors instead.
+- **Stat-style matrices** need a bold label on each row. A matrix whose labels
+  are not bold is read by the general table detectors.
 - **Group membership** for sub-items is inferred from indentation, within each
   column. A sub-item indented by a different amount than its parent may be
   grouped differently.
