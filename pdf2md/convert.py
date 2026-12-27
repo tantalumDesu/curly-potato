@@ -90,6 +90,20 @@ class _Layout:
     footnotes: list[_Footnote]
 
 
+def _is_white(color) -> bool:
+    """True for white fill in gray, RGB or CMYK colour spaces."""
+    if not color:
+        return False
+    vals = [float(v) for v in (color if isinstance(color, (list, tuple)) else [color])]
+    if len(vals) == 1:
+        return vals[0] >= 0.95
+    if len(vals) == 3:
+        return all(v >= 0.95 for v in vals)
+    if len(vals) == 4:
+        return all(v <= 0.05 for v in vals)
+    return False
+
+
 def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> str:
     """Convert a PDF file to a Markdown string."""
     opts = options or Options()
@@ -98,7 +112,16 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         for i, page in enumerate(pdf.pages, start=1):
             # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
             page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
-            raw = page.extract_words(extra_attrs=["size", "fontname"], x_tolerance=1.5)
+            raw = page.extract_words(extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5)
+            if opts.strip_margins:
+                # White text in the page margin is knocked out of a dark header band.
+                # It is not readable on paper, so it is running-header decoration.
+                edge = opts.margin * float(page.height)
+                raw = [
+                    w for w in raw
+                    if not (_is_white(w.get("non_stroking_color"))
+                            and (w["top"] < edge or w["bottom"] > page.height - edge))
+                ]
             words = [
                 Word(
                     text=w["text"].replace("(cid:127)", "•"),  # bullet glyph missing from some fonts
@@ -376,9 +399,16 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
     blocks: list[_Block] = []
     cur: Optional[_Block] = None
     cur_group: Optional[tuple] = None
+    # Left margin of each column (group): a first-line indent starts a paragraph.
+    margin: dict = {}
+    for ln in lines:
+        if ln.words:
+            g = order.group_line(ln)
+            margin[g] = min(margin.get(g, math.inf), ln.words[0].x0)
     for ln in lines:
         text = render_line(ln)
         group = order.group_line(ln)
+        indented = bool(ln.words) and ln.words[0].x0 - margin.get(group, 0.0) > 0.6 * ln.size
         ratio = ln.size / body if body else 1.0
         level = _heading_level(ratio)
         # Headings are short, and either clearly larger than the text or bold.
@@ -402,6 +432,7 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
             cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size
             # Stat-block rows (``Hit Dice: ...``) follow one another on their own lines.
             and not (_is_label_line(ln) and _starts_bold(cur.lines[0]))
+            and not indented
         ):
             cur.lines.append(ln)
             cur.bottom = ln.bottom
