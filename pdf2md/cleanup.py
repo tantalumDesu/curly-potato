@@ -31,16 +31,17 @@ def _tokens(text: str) -> set[str]:
     return set(ALPHA_RE.findall(text.lower()))
 
 
-def strip_running_text(pages, margin: float) -> None:
+def strip_running_text(pages, margin: float, full_lines=None) -> None:
     """Remove running headers, footers and page numbers from ``pages`` in place.
 
     ``pages`` items need ``words``, ``height`` attributes, and ``words`` is
-    replaced with the filtered list.
+    replaced with the filtered list. ``full_lines`` may supply each page's
+    lines pre-grouped (one list per page), sparing a second grouping pass.
     """
     page_margins: list[list[Line]] = []
-    for p in pages:
+    for i, p in enumerate(pages):
         edge = []
-        for ln in group_lines(p.words):
+        for ln in full_lines[i] if full_lines is not None else group_lines(p.words):
             if ln.top < margin * p.height or ln.bottom > (1 - margin) * p.height:
                 edge.append(ln)
         page_margins.append(edge)

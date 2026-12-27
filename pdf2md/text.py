@@ -90,17 +90,45 @@ class Line:
 def group_lines(words: list[Word]) -> list[Line]:
     """Cluster words into visual lines by vertical midpoint, in top-to-bottom order."""
     lines: list[Line] = []
+    # Line mid/size are recomputed from the words on every access, which made
+    # this search cubic in the number of words. Cache them per line and
+    # refresh only the line that just gained a word; the values (and so the
+    # clustering decisions) are exactly the ones the properties would give.
+    stats: list[list] = []  # [mid, size] per line, parallel to ``lines``
+    # Bucket lines by midpoint so a word only tests lines that could be
+    # within tolerance of it (at most ``radius`` away). Eligibility and the
+    # earliest-line tie-break are unchanged; buckets only skip lines whose
+    # distance already exceeds every possible tolerance.
+    radius = 0.5 * max((w.size for w in words), default=0.0) + 0.05
+    width = radius if radius > 0 else 1.0
+    buckets: dict[int, list[int]] = {}
+    line_bucket: list[int] = []
+
+    def _bucket(mid: float) -> int:
+        return int(mid // width)
+
     for w in sorted(words, key=lambda w: (w.top, w.x0)):
-        best, best_d = None, None
-        for ln in lines:
-            d = abs(w.mid - ln.mid)
-            tol = 0.5 * max(w.size, ln.size)
-            if d <= tol and (best_d is None or d < best_d):
-                best, best_d = ln, d
-        if best is None:
+        w_mid, w_size = w.mid, w.size
+        best, best_d = -1, None
+        for b in range(_bucket(w_mid - radius), _bucket(w_mid + radius) + 1):
+            for i in buckets.get(b, ()):
+                d = abs(w_mid - stats[i][0])
+                tol = 0.5 * max(w_size, stats[i][1])
+                if d <= tol and (best_d is None or d < best_d or (d == best_d and i < best)):
+                    best, best_d = i, d
+        if best < 0:
             lines.append(Line([w]))
+            stats.append([w_mid, lines[-1].size])
+            line_bucket.append(_bucket(w_mid))
+            buckets.setdefault(line_bucket[-1], []).append(len(lines) - 1)
         else:
-            best.words.append(w)
+            lines[best].words.append(w)
+            stats[best] = [lines[best].mid, lines[best].size]
+            new_bucket = _bucket(stats[best][0])
+            if new_bucket != line_bucket[best]:
+                buckets[line_bucket[best]].remove(best)
+                buckets.setdefault(new_bucket, []).append(best)
+                line_bucket[best] = new_bucket
     lines.sort(key=lambda ln: ln.top)
     for ln in lines:
         ln.words.sort(key=lambda w: w.x0)
