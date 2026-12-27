@@ -23,6 +23,7 @@ that sits on the same line is not pulled into the cell.
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 from typing import Optional
 
@@ -134,17 +135,17 @@ def _find_chunks(p: MPage) -> list[_Chunk]:
         run: list[_Anchor] = []
         for a in g:
             if run and a.top - run[-1].top > LABEL_GAP:
-                _try(p, run, out, label_ids)
+                _try(p, run, out, label_ids, labels)
                 run = []
             run.append(a)
-        _try(p, run, out, label_ids)
+        _try(p, run, out, label_ids, labels)
     return out
 
 
-def _try(p: MPage, labels: list[_Anchor], out: list[_Chunk], label_ids: set) -> None:
+def _try(p: MPage, labels: list[_Anchor], out: list[_Chunk], label_ids: set, all_labels: list[_Anchor]) -> None:
     if len(labels) < 3:
         return
-    chunk = _chunk(p, labels, label_ids)
+    chunk = _chunk(p, labels, label_ids, all_labels)
     if chunk is not None:
         out.append(chunk)
 
@@ -161,18 +162,27 @@ def _line_groups(words: list[Word], tol: float = 2.5) -> list[list[Word]]:
     return lines
 
 
-def _chunk(p: MPage, labels: list[_Anchor], label_ids: set) -> Optional[_Chunk]:
+def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_Anchor]) -> Optional[_Chunk]:
     body = p.body
     lx = min(w.x0 for w in labels)
     first_top = labels[0].top
     last_top = labels[-1].top
+    # A table's columns end at the next row-label column to its right on the same rows:
+    # that column belongs to another table (for example a stat block beside it).
+    own = {id(w) for a in labels for w in a.words}
+    stops = [
+        a.x0 for a in all_labels
+        if id(a.words[0]) not in own and a.x0 > lx + 10
+        and first_top - HEADER_WINDOW <= a.top <= last_top + LAST_ROW_HEIGHT
+    ]
+    limit = min(stops) - 3.0 if stops else math.inf
 
     # Header: bold words in a window above the first label, right of the label column.
     header = [
         w for w in p.words
         if w.bold and not w.sup and abs(w.size - body) <= 1.0 and not w.text.endswith(":")
         and id(w) not in label_ids
-        and first_top - HEADER_WINDOW <= w.top <= first_top - 2 and w.x0 > lx + 10
+        and first_top - HEADER_WINDOW <= w.top <= first_top - 2 and lx + 10 < w.x0 < limit
     ]
     if not header:
         return None
@@ -217,7 +227,7 @@ def _chunk(p: MPage, labels: list[_Anchor], label_ids: set) -> Optional[_Chunk]:
     consumed: list[Word] = []
     value_start = starts[0]
     for w in p.words:
-        if w.sup or w.top < first_top - 3 or w.top >= end or w.x0 < lx - 2:
+        if w.sup or w.top < first_top - 3 or w.top >= end or w.x0 < lx - 2 or w.x0 >= limit:
             continue
         own = id(w) in own_ids
         if id(w) in label_ids and not own and w.x0 >= value_start - 3:

@@ -26,9 +26,21 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
     each x-position we count the distinct text rows that cross it. Full-width
     headings cross the gutter in only a row or two, so the gutter is the
     widest run in the middle of the page that few rows cross.
+
+    A strict search (no row may cross) is tried first. The lenient search,
+    which tolerates a few crossing rows, can widen a gutter into a neighbouring
+    line that is only just short of the gutter, so it is the fallback.
     """
     if len(words) < 2 * MIN_COLUMN_WORDS:
         return None
+    for strict in (True, False):
+        found = _find_gutter(words, min_gap, strict)
+        if found is not None:
+            return found
+    return None
+
+
+def _find_gutter(words: list[Word], min_gap: float, strict: bool) -> Optional[tuple[float, float]]:
     x0 = min(w.x0 for w in words)
     x1 = max(w.x1 for w in words)
     width = x1 - x0
@@ -37,7 +49,7 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
 
     row_of = {id(w): round(w.top / 2.0) for w in words}  # 2pt row buckets
     all_rows = len(set(row_of.values()))
-    tolerance = max(1, int(0.10 * all_rows))
+    tolerance = 0 if strict else max(1, int(0.10 * all_rows))
 
     base = int(x0)
     nbins = int(x1) - base + 2
@@ -82,7 +94,10 @@ def _word_side(w: Word, lo: float, hi: float) -> int:
         return LEFT  # overhangs into the gutter from the left
     if w.x1 > hi and w.x0 >= lo - 1:
         return RIGHT  # overhangs into the gutter from the right
-    return FULL
+    if w.x0 >= lo - 1 and w.x1 <= hi + 1:
+        # Wholly inside the gutter band: it belongs to the side its centre is on.
+        return LEFT if (w.x0 + w.x1) / 2 < (lo + hi) / 2 else RIGHT
+    return FULL  # spans both columns
 
 
 def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> list[Line]:
@@ -110,9 +125,14 @@ def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> l
 class ReadingOrder:
     """Classifies lines and boxes into bands and columns for one page."""
 
-    def __init__(self, lines: list[Line], gutter: Optional[tuple[float, float]]):
+    def __init__(self, lines: list[Line], gutter: Optional[tuple[float, float]], boxes=()):
+        """``boxes`` are (x0, x1, top) of tables read outside the line model; a box that
+        spans the gutter breaks the bands just as a full-width line does."""
         self.gutter = gutter
-        self._full_tops = sorted(ln.top for ln in lines if self.line_col(ln) == FULL)
+        self._full_tops = sorted(
+            [ln.top for ln in lines if self.line_col(ln) == FULL]
+            + [top for x0, x1, top in boxes if self.box_col(x0, x1) == FULL]
+        )
 
     def line_col(self, ln: Line) -> int:
         """Column of a line: the side it was grouped into, else from its extent."""

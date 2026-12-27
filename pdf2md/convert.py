@@ -119,7 +119,10 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
 
         # Stat-style matrix tables are read from raw words, before the column layout.
         mres = _matrix(pages, body, opts)
-        preps = [_prepare(p, body, opts) for p in pages]
+        preps = [
+            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])])
+            for p in pages
+        ]
         extra = _sectioned(preps, opts)
         layouts = [
             _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
@@ -164,19 +167,23 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _prepare(p: _Page, body: float, opts: Options) -> _Prep:
+def _prepare(p: _Page, body: float, opts: Options, boxes=()) -> _Prep:
     use_lines = opts.table_strategy in ("auto", "lines")
 
     ruled = find_ruled_tables(p.obj, p.words, body) if use_lines else []
     ruled_boxes = [t.bbox for t in ruled]
-    body_words = [w for w in p.words if not any(_in_box(w, b) for b in ruled_boxes)]
+    numbers = _margin_numbers(p.words, p.height)
+    body_words = [
+        w for w in p.words
+        if not any(_in_box(w, b) for b in ruled_boxes) and id(w) not in numbers
+    ]
     gutter = detect_gutter(body_words)
     lines = group_columns(body_words, gutter)
     flag_superscripts(lines)
 
     # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
     local = _local_body(lines, body)
-    order = ReadingOrder(lines, gutter)
+    order = ReadingOrder(lines, gutter, boxes)
     lines.sort(key=lambda ln: order.key_line(ln))
     if opts.strip_contents:
         lines = strip_contents(lines, order.line_col, local)
@@ -302,6 +309,37 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
+def _margin_numbers(words: list, height: float) -> set:
+    """ids of bare page numbers in the top or bottom margin. A number that shares
+    its line with other text is a footnote number, not a page number."""
+    if not height:
+        return set()
+    out = set()
+    for w in words:
+        if not re.fullmatch(r"\d{1,4}", w.text.strip()):
+            continue
+        if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
+            continue
+        if any(o is not w and abs(o.top - w.top) <= 2.0 for o in words):
+            continue
+        out.add(id(w))
+    return out
+
+
+def _starts_bold(ln: Line) -> bool:
+    return bool(ln.words) and ln.words[0].bold
+
+
+def _is_label_line(ln: Line) -> bool:
+    """A line that opens with a bold run ending in a colon, such as ``Hit Dice:``."""
+    run = []
+    for w in ln.words:
+        if not w.bold:
+            break
+        run.append(w.text)
+    return bool(run) and run[-1].endswith(":")
+
+
 def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Block]:
     blocks: list[_Block] = []
     cur: Optional[_Block] = None
@@ -328,7 +366,11 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
             cur = _Block(kind="item", top=ln.top, bottom=ln.bottom, lines=[ln],
                          order=order.key_line(ln))
             blocks.append(cur)
-        elif cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size:
+        elif (
+            cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size
+            # Stat-block rows (``Hit Dice: ...``) follow one another on their own lines.
+            and not (_is_label_line(ln) and _starts_bold(cur.lines[0]))
+        ):
             cur.lines.append(ln)
             cur.bottom = ln.bottom
         else:

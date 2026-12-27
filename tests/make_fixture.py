@@ -351,3 +351,27 @@ def build_stat_matrix_fixture(path):
         top += 12
     c.showPage()
     c.save()
+
+
+def build_stat_block_fixture(path):
+    """A label:value stat block in one column: a bold title line, then bold
+    'Label:' lines whose values follow on the same line, with a bare page number."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def text(x, top, s, font="Helvetica", size=9):
+        c.setFont(font, size)
+        c.drawString(x, height - top, s)
+
+    text(72, 110, "Large Magical Beast", "Helvetica-Bold")
+    text(72, 122, "Hit Dice:", "Helvetica-Bold")
+    text(118, 122, "3d10+12 (28 hp)")
+    text(72, 134, "Initiative:", "Helvetica-Bold")
+    text(141, 134, "+0")
+    text(72, 146, "Speed:", "Helvetica-Bold")
+    text(112, 146, "30 ft. (6 squares), burrow 20 ft.")
+    text(300, 780, "14", "Helvetica", 9)
+    c.showPage()
+    c.save()

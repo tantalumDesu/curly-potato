@@ -235,3 +235,17 @@ def test_stat_matrix_table_one_table_with_value_columns(tmp_path):
     assert "| Base Attack/Grapple: | +0/–9 | +0/–4 | +1/+2 |" in md
     assert "| Hit Dice: | 1/2 d10 (2 hp) | 1d10+10 (15 hp) | 2d10+20 (31 hp) |" in md
     assert "| Challenge Rating: | 1/2 | 1 | 2 |" in md
+
+
+def test_stat_block_label_lines_stay_separate(tmp_path):
+    from make_fixture import build_stat_block_fixture
+
+    path = tmp_path / "block.pdf"
+    build_stat_block_fixture(path)
+    md = convert_pdf(path)
+    lines = md.splitlines()
+    assert "Hit Dice: 3d10+12 (28 hp)" in lines
+    assert "Initiative: +0" in lines
+    assert "Speed: 30 ft. (6 squares), burrow 20 ft." in md
+    # The bare page number in the margin is not content.
+    assert "14" not in lines and "# 14" not in md
