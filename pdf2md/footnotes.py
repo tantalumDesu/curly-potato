@@ -1,0 +1,25 @@
+"""Footnote marker and definition parsing."""
+
+from __future__ import annotations
+
+import re
+
+from .text import SUPERSCRIPT_DIGITS
+
+_SUP_TO_ASCII = str.maketrans(SUPERSCRIPT_DIGITS, "0123456789")
+_SYMBOL_NAMES = {"*": "star", "†": "dagger", "‡": "ddagger", "§": "sect", "¶": "para"}
+
+# A footnote definition starts with a marker followed by whitespace, e.g.
+# "1 Adjusted for FX.", "2. Excludes one-offs", "(3) Estimate", "* Preliminary".
+# "1.5 million" does not match because the marker must be followed by whitespace.
+DEF_RE = re.compile(
+    r"^\s*(\(\d{1,3}\)|\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})(?:[.)]\s+|\s+)(\S.*)$"
+)
+
+
+def normalize_label(raw: str) -> str:
+    """Turn a marker as printed ("¹", "(2)", "*") into a markdown-safe label."""
+    text = raw.translate(_SUP_TO_ASCII).strip().strip("().").strip()
+    if text.isdigit():
+        return text.lstrip("0") or "0"
+    return "".join(_SYMBOL_NAMES.get(ch, "x") for ch in text) or "note"
