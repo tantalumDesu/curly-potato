@@ -24,7 +24,7 @@ from typing import Callable, Optional
 from .text import Line, Word, layout_words, render_line
 
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
-GUTTER_FACTOR = 1.5  # horizontal gap, in body font sizes, that separates two cells
+GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two cells
 MAX_COLUMNS = 12
 MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
 # A first column made only of bullets or list numbers means a list, not a table.
@@ -154,15 +154,31 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
     return blocks
 
 
+def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
+    """A line that continues the label above it: a wrapped phrase, not a new row."""
+    if not text:
+        return False
+    if text[0].islower() or text[0] in ")(":
+        return True
+    unbalanced = prev_text.count("(") > prev_text.count(")")
+    return indented and unbalanced
+
+
 def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
-    # Group lines into rows: a row starts at each multi-segment line; a
-    # single-segment line joins the row above it.
+    # Group lines into rows. A row starts at a new label; continuation lines
+    # (wrapped labels) join the row above them.
     rows: list[list[int]] = []
-    for i in block:
-        if len(segs[i]) >= 2 or not rows:
-            rows.append([i])
-        else:
-            rows[-1].append(i)
+    base = min(segs[i][0][0] for i in block if segs[i]) if block else 0.0
+    texts = {i: render_line(lines[i]) for i in block}
+    for k, i in enumerate(block):
+        text = texts[i]
+        if rows:
+            prev_text = texts[rows[-1][-1]]
+            indented = bool(segs[i]) and segs[i][0][0] > base + 4
+            if _is_continuation(text, prev_text, indented):
+                rows[-1].append(i)
+                continue
+        rows.append([i])  # a new label starts a new row
 
     # Columns come from the data rows (those with the most segments). Headers
     # and other rows are then attached to the column they overlap, or the

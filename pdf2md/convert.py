@@ -81,6 +81,8 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     with pdfplumber.open(str(path)) as pdf:
         pages: list[_Page] = []
         for i, page in enumerate(pdf.pages, start=1):
+            # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
+            page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
             raw = page.extract_words(extra_attrs=["size", "fontname"], x_tolerance=1.5)
             words = [
                 Word(
@@ -154,9 +156,9 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
     body = _local_body(lines, body)
     order = ReadingOrder(lines, gutter)
-    lines.sort(key=lambda ln: order.key(ln.x0, ln.x1, ln.top))
+    lines.sort(key=lambda ln: order.key_line(ln))
     if opts.strip_contents:
-        lines = strip_contents(lines, lambda ln: order.column(ln.x0, ln.x1), body)
+        lines = strip_contents(lines, order.line_col, body)
 
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone
@@ -165,7 +167,7 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     current: Optional[_Footnote] = None
     current_group: Optional[tuple] = None
     for ln in lines:
-        group = order.group(ln.x0, ln.x1, ln.top)
+        group = order.group_line(ln)
         text = render_line(ln)
         small = ln.size < body * 0.92
         if small and ln.top >= zone:
@@ -194,13 +196,13 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     if use_text:
         groups: list[list[Line]] = []
         for ln in text_lines:
-            g = order.group(ln.x0, ln.x1, ln.top)
-            if groups and order.group(groups[-1][0].x0, groups[-1][0].x1, groups[-1][0].top) == g:
+            g = order.group_line(ln)
+            if groups and order.group_line(groups[-1][0]) == g:
                 groups[-1].append(ln)
             else:
                 groups.append([ln])
         for grp in groups:
-            g = order.group(grp[0].x0, grp[0].x1, grp[0].top)
+            g = order.group_line(grp[0])
             for res in find_aligned_tables(grp, body):
                 aligned.append((g, res))
     consumed: set = set()
@@ -210,11 +212,11 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
 
     blocks = _paragraphs(body_lines, body, order)
     for tb in ruled:
-        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        key = order.box_key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
     for g, a in aligned:
         tb = a.table
-        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
@@ -244,7 +246,7 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
     cur_group: Optional[tuple] = None
     for ln in lines:
         text = render_line(ln)
-        group = order.group(ln.x0, ln.x1, ln.top)
+        group = order.group_line(ln)
         ratio = ln.size / body if body else 1.0
         level = _heading_level(ratio)
         # Headings are short, and either clearly larger than the text or bold.
@@ -258,18 +260,18 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                 cur.bottom = ln.bottom
             else:
                 cur = _Block(kind="heading", level=level, top=ln.top, bottom=ln.bottom, lines=[ln],
-                             order=order.key(ln.x0, ln.x1, ln.top))
+                             order=order.key_line(ln))
                 blocks.append(cur)
         elif BULLET_RE.match(text):
             cur = _Block(kind="item", top=ln.top, bottom=ln.bottom, lines=[ln],
-                         order=order.key(ln.x0, ln.x1, ln.top))
+                         order=order.key_line(ln))
             blocks.append(cur)
         elif cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size:
             cur.lines.append(ln)
             cur.bottom = ln.bottom
         else:
             cur = _Block(kind="para", top=ln.top, bottom=ln.bottom, lines=[ln],
-                         order=order.key(ln.x0, ln.x1, ln.top))
+                         order=order.key_line(ln))
             blocks.append(cur)
         cur_group = group
     return blocks

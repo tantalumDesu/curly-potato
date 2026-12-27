@@ -192,3 +192,59 @@ def build_toc_and_headers_fixture(path):
         text(300, 800, str(n), 8)
         c.showPage()
     c.save()
+
+
+def build_split_table_fixture(path):
+    """Two columns; the left intro line overhangs into the gutter, and each column
+    holds a table with wrapped labels and shaded section rows."""
+    from reportlab.lib import colors
+
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+
+    def y(top):
+        return height - top
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, y(top), s)
+
+    # Left column is x 72-300, right column is x 330-540; the gutter is 300-330.
+    text(72, 90, "Actions in Combat", 14, "Helvetica-Bold")
+    intro = "The following table summarizes acts that can be undertaken"  # overhangs the gutter
+    text(72, 110, intro, 9)
+    text(72, 122, "during combat and whether they provoke attacks.", 9)
+    text(330, 110, "Right column text sits beside the table.", 9)
+
+    def shaded_table(x0, top, rows):
+        for i, (label, value) in enumerate(rows):
+            t = top + i * 12
+            if label.startswith("§"):
+                c.setFillColor(colors.HexColor("#DDDDDD"))
+                c.rect(x0, y(t + 9), 210, 11, stroke=0, fill=1)
+                c.setFillColor(colors.black)
+                text(x0 + 2, t, label[1:], 9, "Helvetica-Bold")
+            else:
+                text(x0 + 2, t, label, 9)
+                text(x0 + 160, t, value, 9)
+
+    left = [
+        ("§Standard Action", ""),
+        ("Command", "No 84"),
+        ("Cast touch spell (1 round", "Yes 126"),
+        ("casting time) and touch one target", ""),
+        ("Attack (melee)", "No 16"),
+        ("§Full-Round Action", ""),
+        ("Withdraw", "No 94"),
+    ]
+    right = [
+        ("§Move Action", ""),
+        ("Sheathe weapon", "Yes —"),
+        ("Make dying friend stable", "Yes 73"),
+        ("§Swift Action", ""),
+        ("Cast quickened spell", "No 125"),
+    ]
+    shaded_table(72, 150, left)
+    shaded_table(330, 150, right)
+    c.showPage()
+    c.save()

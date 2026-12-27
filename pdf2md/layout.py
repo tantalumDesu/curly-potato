@@ -71,15 +71,40 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
     return (float(best[0]), float(best[1]))
 
 
+def _word_side(w: Word, lo: float, hi: float) -> int:
+    """Column of one word. A word that only overhangs the gutter belongs to the
+    column it is mostly in; a word that spans from one column into the other is full-width."""
+    if w.x1 <= lo + 1:
+        return LEFT
+    if w.x0 >= hi - 1:
+        return RIGHT
+    if w.x0 < lo and w.x1 <= hi + 1:
+        return LEFT  # overhangs into the gutter from the left
+    if w.x1 > hi and w.x0 >= lo - 1:
+        return RIGHT  # overhangs into the gutter from the right
+    return FULL
+
+
 def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> list[Line]:
-    """Form lines column by column so that words from neighbouring columns never share a line."""
+    """Form lines column by column so that words from neighbouring columns never share a line.
+
+    Every returned line records its column in ``side``.
+    """
     if gutter is None:
-        return group_lines(words)
+        lines = group_lines(words)
+        for ln in lines:
+            ln.side = LEFT
+        return lines
     lo, hi = gutter
-    left = [w for w in words if w.x1 <= lo + 1]
-    right = [w for w in words if w.x0 >= hi - 1]
-    full = [w for w in words if not (w.x1 <= lo + 1 or w.x0 >= hi - 1)]
-    return group_lines(left) + group_lines(right) + group_lines(full)
+    buckets: dict[int, list[Word]] = {LEFT: [], RIGHT: [], FULL: []}
+    for w in words:
+        buckets[_word_side(w, lo, hi)].append(w)
+    out: list[Line] = []
+    for side, bucket in buckets.items():
+        for ln in group_lines(bucket):
+            ln.side = side
+            out.append(ln)
+    return out
 
 
 class ReadingOrder:
@@ -87,9 +112,13 @@ class ReadingOrder:
 
     def __init__(self, lines: list[Line], gutter: Optional[tuple[float, float]]):
         self.gutter = gutter
-        self._full_tops = sorted(
-            ln.top for ln in lines if self.column(ln.x0, ln.x1) == FULL
-        )
+        self._full_tops = sorted(ln.top for ln in lines if self.line_col(ln) == FULL)
+
+    def line_col(self, ln: Line) -> int:
+        """Column of a line: the side it was grouped into, else from its extent."""
+        if ln.side is not None:
+            return ln.side
+        return self.column(ln.x0, ln.x1)
 
     def column(self, x0: float, x1: float) -> int:
         if self.gutter is None:
@@ -110,3 +139,21 @@ class ReadingOrder:
 
     def group(self, x0: float, x1: float, top: float) -> tuple:
         return (self.band(top), self.column(x0, x1))
+
+    def box_col(self, x0: float, x1: float) -> int:
+        """Column of a table box: its centre decides, unless it spans the gutter."""
+        if self.gutter is None:
+            return LEFT
+        lo, hi = self.gutter
+        if x0 < lo - 1 and x1 > hi + 1:
+            return FULL
+        return LEFT if (x0 + x1) / 2 < (lo + hi) / 2 else RIGHT
+
+    def box_key(self, x0: float, x1: float, top: float) -> tuple:
+        return (self.band(top), self.box_col(x0, x1), top)
+
+    def key_line(self, ln: Line) -> tuple:
+        return (self.band(ln.top), self.line_col(ln), ln.top)
+
+    def group_line(self, ln: Line) -> tuple:
+        return (self.band(ln.top), self.line_col(ln))

@@ -181,3 +181,18 @@ def test_keep_contents_option(tmp_path):
     build_toc_and_headers_fixture(path)
     md = convert_pdf(path, Options(strip_contents=False))
     assert "Introduction" in md
+
+
+def test_intro_overhang_and_split_shaded_table(tmp_path):
+    from make_fixture import build_split_table_fixture
+
+    path = tmp_path / "split.pdf"
+    build_split_table_fixture(path)
+    md = convert_pdf(path)
+    # The left intro is read before the right column, and the right text is not
+    # pulled into the left column's prose.
+    assert md.index("whether they provoke") < md.index("Right column text")
+    # Wrapped labels join their row; section rows stay with their table.
+    assert "Cast touch spell (1 round<br>casting time) and touch one target" in md
+    assert "| Make dying friend stable | Yes 73 |" in md
+    assert "Standard Action" in md and "Move Action" in md

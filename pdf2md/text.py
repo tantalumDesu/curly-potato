@@ -31,6 +31,7 @@ class Word:
 @dataclass
 class Line:
     words: list[Word] = field(default_factory=list)
+    side: Optional[int] = None  # column assigned when the page is split into columns
 
     @property
     def top(self) -> float:

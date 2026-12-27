@@ -16,6 +16,13 @@ bulletins and academic papers.
   wrapped continuation lines are joined back on. Superscript markers in the
   body and in table cells become `[^label]` references, so they link properly
   in GitHub and most Markdown renderers.
+- **Irregular layouts:** a table split across two columns is read as two
+  tables. A line that overhangs the column gutter is assigned to the column
+  holding most of its text, so a column intro is not read after the other
+  column. Wrapped labels (a continuation line starting lowercase, or indented
+  under an open bracket) join the row above them.
+- **Rotated text** (such as vertical sidebars) is dropped before word
+  extraction, so it does not mix into tables or prose.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
   including alternating left/right page headers. Bare page numbers are removed.
@@ -74,6 +81,12 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
   full-width content. Column gutters are found from word positions, so pages
   with a table spanning the gutter, or with an unusual gutter such as a
   table of contents, may be read less accurately.
+- **Shaded-row tables** (section rows drawn as filled rectangles, not rules) are
+  read as borderless tables. Section rows such as "Standard Action" stay as
+  rows of their table only when they have a value cell; otherwise they appear
+  as a separate line before the table.
+- **Numbered notes in two columns** at body size (not small footnote type) are
+  read as plain paragraphs, not as footnote definitions.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.
