@@ -451,6 +451,107 @@ def test_stat_matrix_table_one_table_with_value_columns(tmp_path):
     assert "| Challenge Rating: | 1/2 | 1 | 2 |" in md
 
 
+def test_book_paragraphs_join_despite_flush_left_headings(tmp_path):
+    from make_fixture import build_book_paragraph_fixture
+
+    path = tmp_path / "book.pdf"
+    build_book_paragraph_fixture(path)
+    md = convert_pdf(path)
+    # Wrapped lines join into single paragraphs even though the heading starts
+    # further left than the body margin (Monster Manual-style layout).
+    assert (
+        "The elder arrowhawk circles high above the cliffs and watches for prey below "
+        "with eyes that miss very little indeed."
+    ) in md
+    assert (
+        "It dives only when the wind is right and the sun is behind its wings, so "
+        "its shadow never betrays the attack."
+    ) in md
+    # ...and they remain two paragraphs, not one merged block or six fragments.
+    assert md.count("The elder arrowhawk") == 1 and md.count("It dives only") == 1
+
+
+def test_two_column_contents_block_removed(tmp_path):
+    from make_fixture import build_two_column_contents_fixture
+
+    path = tmp_path / "toc2.pdf"
+    build_two_column_contents_fixture(path)
+    md = convert_pdf(path)
+    assert "Contents" not in md
+    assert "Introduction" not in md and "Incorporeality" not in md
+    assert "Methodology notes are real content" in md
+
+
+def test_contents_entries_sharing_a_line_are_removed():
+    # On multi-column contents pages the gutter can be misread, merging two
+    # entries (and their dot leaders) into one long line per visual row.
+    from pdf2md.cleanup import strip_contents
+    from pdf2md.text import Line, Word
+
+    def word(text, x, top, size=9.0):
+        return Word(text=text, x0=x, x1=x + 10, top=top, bottom=top + size, size=size)
+
+    def line(words, top, side=0):
+        return Line(words, side=side)
+
+    heading = line([word("Contents", 0, 0, 18.0)], 0)
+    entries = []
+    for r in range(4):
+        words = []
+        x = 0
+        # Leader dots as separate glyphs, as real books render them: ". . . ."
+        for token in ["Alpha", "entry"] + ["."] * 12 + ["5", "Beta", "entry"] + ["."] * 12 + ["62"]:
+            words.append(word(token, x, 20 + r * 12))
+            x += 15
+        entries.append(line(words, 20 + r * 12))
+    fragment = line([word("62", 300, 30)], 30, side=1)  # page number in the other column
+    prose = line(
+        [word(w, i * 15, 90) for i, w in enumerate(
+            "Real body text follows the contents block and must be kept here always.".split())],
+        90,
+    )
+    lines = [heading, *entries, fragment, prose]
+    kept = strip_contents(lines, lambda ln: (0, ln.side or 0), 9.0)
+    texts = [" ".join(w.text for w in ln.words) for ln in kept]
+    assert texts == [" ".join(w.text for w in prose.words)]
+
+
+def test_folio_sharing_a_line_is_removed(tmp_path):
+    from make_fixture import build_folio_fixture
+
+    path = tmp_path / "folio.pdf"
+    build_folio_fixture(path)
+    md = convert_pdf(path)
+    assert "single careful summary of the findings." in md
+    assert "20" not in md.split()
+    assert not md.startswith("20")
+
+
+def test_sidebar_text_does_not_interleave_with_prose(tmp_path):
+    from make_fixture import build_sidebar_fixture
+
+    path = tmp_path / "sidebar.pdf"
+    build_sidebar_fixture(path)
+    md = convert_pdf(path)
+    # The main sentences arrive whole, with no sidebar words inside them.
+    assert "Main text flows around the box and keeps its own sentences together here for the reader of this page." in md
+    assert "Side point 1 stays apart" in md
+    assert md.index("Main text flows") < md.index("Side point")
+
+
+def test_paragraph_continues_across_columns(tmp_path):
+    from make_fixture import build_cross_column_fixture
+
+    path = tmp_path / "crosscol.pdf"
+    build_cross_column_fixture(path)
+    md = convert_pdf(path)
+    # The sentence started in the left column finishes in the right one.
+    assert "each service on a five point scale with results weighted by grade and region in the final published tables." in md
+    # A capitalised, indented first line in the right column stays a new paragraph.
+    assert "Results in brief were also shared with every office." in md
+    assert "tables.\n\nResults in brief" in md
+
+
 def test_stat_block_label_lines_stay_separate(tmp_path):
     from make_fixture import build_stat_block_fixture
 

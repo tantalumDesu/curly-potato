@@ -11,7 +11,13 @@ requires-python = ">=3.9"
 dependencies = ["pdfplumber>=0.11"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "reportlab>=4"]
+# reportlab 5.x declares Python >=3.9 support but fails to import there, so
+# Python 3.9 gets the last 4.2.x release for generating test fixtures.
+dev = [
+    "pytest>=8",
+    "reportlab>=4.2,<4.3; python_version < \"3.10\"",
+    "reportlab>=4; python_version >= \"3.10\"",
+]
 
 [project.scripts]
 pdf2md = "pdf2md.__main__:main"

@@ -72,9 +72,19 @@ def strip_running_text(pages, margin: float) -> None:
             p.words = [w for w in p.words if id(w) not in drop]
 
 
+# Leader dots are often separate glyphs, rendering as ". . . ." rather than "...".
+LEADER_RE = re.compile(r"(?:\.\s*){3,}\d")
+LEADER_TAIL_RE = re.compile(r"(?:\.\s*){3,}$")
+
+
 def _is_entry(line: Line) -> bool:
     """A contents/index line: ends in a page reference, or is a short fragment that is not a sentence."""
     text = render_line(line).strip()
+    # A dot leader is unmistakable, however long the line: on multi-column
+    # contents pages two entries can share one line, and a page number can be
+    # split off into the next column, leaving the leader trailing.
+    if LEADER_RE.search(text) or LEADER_TAIL_RE.search(text):
+        return True
     if len(line.words) > 12:
         return False
     if ENTRY_TAIL_RE.search(text):
@@ -101,6 +111,14 @@ def strip_contents(lines: list[Line], group_of: Callable[[Line], Hashable], body
             if entries >= MIN_ENTRIES:
                 drop.update(members)
                 drop.add(i)
+                # Entries in other columns sort after this column's lines, so
+                # the scan may never reach them; sweep entry-like lines and
+                # short fragments across the block's whole vertical span.
+                bottom = max((lines[m].bottom for m in members), default=lines[i].bottom)
+                for k, ln in enumerate(lines):
+                    if k not in drop and lines[i].top - 2.0 <= ln.top <= bottom + 2.0:
+                        if _is_entry(ln) or len(ln.words) <= 3:
+                            drop.add(k)
                 i = end + 1
                 continue
         i += 1
@@ -116,7 +134,7 @@ def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
     for j in range(start + 1, len(lines)):
         ln = lines[j]
         words = len(ln.words)
-        if words > 12:
+        if words > 12 and not _is_entry(ln):
             break
         if ln.size >= 1.25 * body:
             if group_of(ln) == group:
@@ -135,5 +153,13 @@ def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
                     break
         elif words <= 3 or _is_entry(ln):
             members.append(j)  # page-number or wrapped fragments in another column
-    members = [m for m in members if m <= last]
+    # Lines are sorted column by column, so page-number fragments from another
+    # column sort after every entry of this one; keep the fragments that fall
+    # within the block's vertical span instead of only those before ``last``.
+    block_bottom = lines[last].bottom
+    members = [
+        m for m in members
+        if (group_of(lines[m]) == group and m <= last)
+        or (group_of(lines[m]) != group and lines[m].top <= block_bottom + 2.0)
+    ]
     return last, members, entries
