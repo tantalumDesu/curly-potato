@@ -27,6 +27,12 @@ bulletins and academic papers.
   cells, and each value is assigned by its position. Stat blocks that continue
   onto the next page with the same columns are merged into the same table.
   Disable this reader on its own with `Options(matrix_tables=False)`.
+- **Snaking strip tables** (roll tables whose entries run down one narrow
+  strip and continue at the top of the next, such as `01 Alcove · 32 Dung
+  heap · 66 Pit`) are reassembled into a single table in roll order. Wrapped
+  entry names are joined, and a right-aligned value column after the name
+  (such as a market price) becomes a third column. Disable this reader with
+  `Options(strip_tables=False)`.
 - **Rotated text** (such as vertical sidebars) is dropped before word
   extraction, so it does not mix into tables or prose.
 - **Section-headed reference tables** (a bold heading that repeats the value
@@ -81,6 +87,7 @@ Options:
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
 | `--no-sectioned-tables` | off | Do not read section-headed reference tables (stat-style matrices still run). |
 | `--no-matrix-tables` | off | Do not read stat-style matrix tables (section-headed tables still run). |
+| `--no-strip-tables` | off | Do not read roll tables whose entries snake across page strips. |
 | `--workers N` | auto | Worker processes for page extraction: CPU count for documents of 8+ pages, serial otherwise. `1` forces serial; output is identical either way. |
 
 From Python:
