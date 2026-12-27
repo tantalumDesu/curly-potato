@@ -533,7 +533,8 @@ def test_contents_entries_sharing_a_line_are_removed():
         90,
     )
     lines = [heading, *entries, fragment, prose]
-    kept = strip_contents(lines, lambda ln: (0, ln.side or 0), 9.0)
+    kept, still_open = strip_contents(lines, lambda ln: (0, ln.side or 0), 9.0)
+    assert not still_open
     texts = [" ".join(w.text for w in ln.words) for ln in kept]
     assert texts == [" ".join(w.text for w in prose.words)]
 
@@ -586,3 +587,61 @@ def test_stat_block_label_lines_stay_separate(tmp_path):
     assert "Speed: 30 ft. (6 squares), burrow 20 ft." in md
     # The bare page number in the margin is not content.
     assert "14" not in lines and "# 14" not in md
+
+
+def test_three_column_contents_is_removed(tmp_path):
+    from make_fixture import build_three_column_contents_fixture
+
+    path = tmp_path / "contents3.pdf"
+    build_three_column_contents_fixture(path)
+    md = convert_pdf(path)
+    assert "Alpha Entry" not in md and "Theta Entry" not in md
+    assert "Real Opening Chapter" in md
+    assert "genuine content that follows" in md
+
+
+def test_index_continuing_onto_next_page_is_removed(tmp_path):
+    from make_fixture import build_index_continuation_fixture
+
+    path = tmp_path / "index2.pdf"
+    build_index_continuation_fixture(path)
+    md = convert_pdf(path)
+    assert "Topic number" not in md and "Zebra topic" not in md
+    assert "Afterword Heading" in md
+    assert "genuine content that follows the" in md
+
+
+def test_stat_block_attacks_damage_not_a_table(tmp_path):
+    from make_fixture import build_justified_stat_fixture
+
+    path = tmp_path / "stat30.pdf"
+    build_justified_stat_fixture(path)
+    md = convert_pdf(path)
+    assert "Attacks:" in md and "2 touches +49 melee" in md
+    assert "Damage:" in md and "eye ray negative level" in md
+    assert "|" not in md
+
+
+def test_shaded_alternating_rows_form_one_table(tmp_path):
+    from make_fixture import build_shaded_table_fixture
+
+    path = tmp_path / "shaded.pdf"
+    build_shaded_table_fixture(path)
+    md = convert_pdf(path)
+    assert md.count("| Level | Special |") == 1
+    assert "| 21st | — |\n| 22nd | — |\n| 23rd | Bonus feat |" in md
+    assert "| 26th | Bonus feat |" in md
+    assert "Prose after the table stays prose" in md
+
+
+def test_wrapped_bold_labels_join_but_titles_stay_separate(tmp_path):
+    from make_fixture import build_wrapped_label_fixture
+
+    path = tmp_path / "wrapped.pdf"
+    build_wrapped_label_fixture(path)
+    md = convert_pdf(path)
+    lines = md.splitlines()
+    assert "Skill Points at Each Additional Level: 2 + Int modifier" in lines
+    assert "Turn or Rebuke Undead: Use the class level for the check" in lines
+    assert "Large Magical Beast" in lines
+    assert "Hit Dice: 3d10+12 (28 hp)" in lines

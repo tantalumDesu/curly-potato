@@ -15,7 +15,7 @@ import re
 from collections import Counter
 from typing import Callable, Hashable
 
-from .text import Line, group_lines, render_line
+from .text import BULLET_RE, Line, group_lines, render_line
 
 ALPHA_RE = re.compile(r"[a-z]+")
 HEADER_MAX_WORDS = 8  # longer margin lines are treated as content (e.g. footnotes)
@@ -23,7 +23,7 @@ RECURRING_MIN_SHARE = 0.1  # a header word must appear near the edge on this sha
 # (low on purpose: left and right page headers each appear on only half the pages)
 
 CONTENTS_HEADING_RE = re.compile(r"^(table of )?contents$|^index( of .*)?$", re.IGNORECASE)
-ENTRY_TAIL_RE = re.compile(r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*,\s*\d+)*$", re.IGNORECASE)
+ENTRY_TAIL_RE = re.compile(r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*[-–,]\s*(\d+|[ivxlc]+))*\s*,?$", re.IGNORECASE)
 MIN_ENTRIES = 3  # entry lines needed after a contents/index heading
 
 
@@ -93,7 +93,64 @@ def _is_entry(line: Line) -> bool:
     return len(line.words) <= 8 and not text.endswith((".", "?", "!"))
 
 
-def strip_contents(lines: list[Line], group_of: Callable[[Line], Hashable], body: float) -> list[Line]:
+def _is_contents_heading(line: Line) -> bool:
+    """A contents/index heading, possibly merged into a line with an entry.
+
+    On pages with three or more columns no single gutter is found, so the
+    heading word can end up sharing a line with the first entry beside it
+    ("Contents Intelligent Adversaries . . . 109"). The line still counts as
+    the heading when what follows the heading word is entry-like.
+    """
+    text = render_line(line).strip()
+    if CONTENTS_HEADING_RE.match(text):
+        return True
+    # Word level, because rendering can glue the heading to the next word
+    # ("ContentsAlpha") when the two share an x position.
+    words = [w.text for w in line.words]
+    lowered = [w.lower() for w in words]
+    idx = None
+    if lowered[:3] == ["table", "of", "contents"]:
+        idx = 2
+    elif lowered and lowered[0] in ("contents", "index"):
+        idx = 0
+    elif len(lowered) > 1 and lowered[1] in ("contents", "index"):
+        idx = 1
+    if idx is None:
+        return False
+    rest = words[idx + 1:]
+    if not rest:
+        return True
+    rest_text = " ".join(rest)
+    return len(rest) <= 3 or bool(
+        LEADER_RE.search(rest_text) or ENTRY_TAIL_RE.search(rest_text)
+    ) or _is_entry(line)
+
+
+def _is_continuation_entry(line: Line, body: float) -> bool:
+    """An entry line at the top of a page that continues a contents block.
+
+    Stricter than ``_is_entry``: the line must carry a dot leader or a page
+    number (or be a tiny fragment), and must not be heading-sized, so real
+    content at the top of the next page is never eaten.
+    """
+    if line.size >= 1.25 * body:
+        return False
+    text = render_line(line).strip()
+    # A merged multi-column row holds several entries, so it need not *end*
+    # with a page reference — two or more references anywhere mark it.
+    refs = len(re.findall(r"(?:[\s,a-zA-Z–—-])(\d{1,3})(?=[\s,–—-]|$)", text))
+    return bool(
+        LEADER_RE.search(text)
+        or LEADER_TAIL_RE.search(text)
+        or ENTRY_TAIL_RE.search(text)
+        or refs >= 2
+        or len(line.words) <= 3
+    )
+
+
+def strip_contents(
+    lines: list[Line], group_of: Callable[[Line], Hashable], body: float, continuing: bool = False
+) -> tuple[list[Line], bool]:
     """Drop contents and index blocks from a page's lines (given in reading order).
 
     A block starts at a contents/index heading. Its entries are short lines in
@@ -102,16 +159,49 @@ def strip_contents(lines: list[Line], group_of: Callable[[Line], Hashable], body
     The block ends at the first long line or the first heading in the
     same column. Blocks are removed only if they hold at least ``MIN_ENTRIES``
     entries.
+
+    Returns ``(kept_lines, still_continuing)``: when a block runs off the end
+    of the page, the caller passes ``continuing=True`` for the next page, whose
+    leading entry lines are then dropped too (contents and index blocks in
+    books routinely span several pages whose later pages carry no heading).
     """
     drop: set[int] = set()
+    accepted = False
     i = 0
+    if continuing:
+        # A following page of a contents/index block: drop its entry lines
+        # until real content resumes (a heading-sized line, a long prose
+        # line, or a list). Wrapped entries and other fragments in between
+        # do not end the block.
+        while i < len(lines):
+            ln = lines[i]
+            text = render_line(ln)
+            if (
+                (ln.size >= 1.25 * body and not (LEADER_RE.search(text) or LEADER_TAIL_RE.search(text)))
+                or (len(ln.words) > 12 and not _is_entry(ln))
+                or BULLET_RE.match(text)
+            ):
+                break
+            if not (_is_entry(ln) or _is_continuation_entry(ln, body)):
+                break
+            drop.add(i)
+            i += 1
+        accepted = bool(drop)
+        if i == len(lines):
+            return [], True
     while i < len(lines):
-        head = render_line(lines[i]).strip()
-        if CONTENTS_HEADING_RE.match(head):
+        if _is_contents_heading(lines[i]):
             end, members, entries = _block(lines, i, group_of, body)
             if entries >= MIN_ENTRIES:
+                accepted = True
                 drop.update(members)
                 drop.add(i)
+                # Entry rows can sort just above the heading when the
+                # columns of a multi-column contents page are staggered.
+                k = i - 1
+                while k >= 0 and _is_entry(lines[k]):
+                    drop.add(k)
+                    k -= 1
                 # Entries in other columns sort after this column's lines, so
                 # the scan may never reach them; sweep entry-like lines and
                 # short fragments across the block's whole vertical span.
@@ -123,7 +213,10 @@ def strip_contents(lines: list[Line], group_of: Callable[[Line], Hashable], body
                 i = end + 1
                 continue
         i += 1
-    return [ln for k, ln in enumerate(lines) if k not in drop]
+    kept = [ln for k, ln in enumerate(lines) if k not in drop]
+    # The block is still open when it consumed the page's last line.
+    still = accepted and bool(drop) and (len(lines) - 1) in drop
+    return kept, still
 
 
 def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
@@ -135,25 +228,28 @@ def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
     for j in range(start + 1, len(lines)):
         ln = lines[j]
         words = len(ln.words)
-        if words > 12 and not _is_entry(ln):
+        entry = _is_entry(ln)
+        if words > 12 and not entry:
             break
-        if ln.size >= 1.25 * body:
-            if group_of(ln) == group:
-                break  # a new section heading in the same column
-            continue  # headings in other columns are kept
         if group_of(ln) == group:
-            if _is_entry(ln):
+            if entry:
+                # Entry-like lines count even when set large: chapter entries
+                # in a contents block are often bold or a size up.
                 entries += 1
                 members.append(j)
                 last = j
+            elif ln.size >= 1.25 * body:
+                break  # a new section heading in the same column
             else:
                 nxt = lines[j + 1] if j + 1 < len(lines) else None
                 if nxt is not None and group_of(nxt) == group and _is_entry(nxt):
                     members.append(j)  # wrapped entry
                 else:
                     break
-        elif words <= 3 or _is_entry(ln):
+        elif words <= 3 or entry:
             members.append(j)  # page-number or wrapped fragments in another column
+        # Other lines in other columns (headings, prose) are kept and the
+        # scan continues past them.
     # Lines are sorted column by column, so page-number fragments from another
     # column sort after every entry of this one; keep the fragments that fall
     # within the block's vertical span instead of only those before ``last``.

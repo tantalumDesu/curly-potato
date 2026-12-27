@@ -267,11 +267,14 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
 
         # Stat-style matrix tables are read from raw words, before the column layout.
         mres = _matrix(pages, body, opts)
-        preps = [
-            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
-                     ruled_by_page.get(p.number))
-            for p in pages
-        ]
+        preps: list[_Prep] = []
+        contents_open = False
+        for p in pages:
+            prep, contents_open = _prepare(
+                p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
+                ruled_by_page.get(p.number), contents_open,
+            )
+            preps.append(prep)
         extra = _sectioned(preps, opts)
         layouts = [
             _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
@@ -316,7 +319,9 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None) -> _Prep:
+def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None, contents_open: bool = False):
+    """Prepare one page. Returns ``(_Prep, contents_still_open)`` — the second
+    value tells the next page that a contents/index block runs onto it."""
     use_lines = opts.table_strategy in ("auto", "lines")
 
     if ruled is None:  # serial extraction left detection to this stage
@@ -335,9 +340,10 @@ def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None) -> _Pre
     local = _local_body(lines, body)
     order = ReadingOrder(lines, gutter, boxes)
     lines.sort(key=lambda ln: order.key_line(ln))
+    still_open = False
     if opts.strip_contents:
-        lines = strip_contents(lines, order.line_col, local)
-    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local)
+        lines, still_open = strip_contents(lines, order.line_col, local, continuing=contents_open)
+    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local), still_open
 
 
 def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
@@ -465,7 +471,24 @@ def _split_sidebars(lines: list[Line], order: ReadingOrder) -> list[Line]:
     split at that gap and the right-hand stream gets its own column value, so
     its sentences read together after the main text instead of interleaving
     with it line by line. Lines without such a persistent gap are untouched.
+
+    The search runs within one column group at a time — on a two-column page
+    the neighbouring column is a stream of its own, not a sidebar. Label
+    lines take part like any other line: two stat blocks merged at shared
+    baselines (Monster Manual variant tables) must still be cut apart, and
+    the fragment-length guard below is what protects single stat blocks.
     """
+    groups: dict[tuple, list[Line]] = {}
+    for ln in lines:
+        groups.setdefault(order.group_line(ln), []).append(ln)
+    out: list[Line] = []
+    for grp in groups.values():
+        out.extend(_split_sidebar_group(grp, order))
+    out.sort(key=lambda ln: order.key_line(ln))
+    return out
+
+
+def _split_sidebar_group(lines: list[Line], order: ReadingOrder) -> list[Line]:
     # Cluster gaps by the left edge of the word after the gap: that is the
     # sidebar's fixed margin, whereas the gap centre moves with the prose.
     gaps: list[tuple[float, int]] = []  # (left edge after the gap, line index)
@@ -486,6 +509,19 @@ def _split_sidebars(lines: list[Line], order: ReadingOrder) -> list[Line]:
     if len({i for _, i in best}) < SIDEBAR_MIN_LINES:
         return lines
     split_x = sum(c for c, _ in best) / len(best)
+    # The text beyond the gap must be a real second stream, not the final
+    # word or two of justified lines: in narrow justified columns the spaces
+    # before right-aligned last words recur at similar x positions, and
+    # splitting there would chop the last word off line after line. Sidebar
+    # fragments carry several words each; justified tails average about one.
+    frag_words = []
+    for ln in lines:
+        for k, (a, b) in enumerate(zip(ln.words, ln.words[1:])):
+            if b.x0 - a.x1 >= SIDEBAR_GAP and abs(b.x0 - split_x) <= 6.0:
+                frag_words.append(len(ln.words) - k - 1)
+                break
+    if not frag_words or sum(frag_words) / len(frag_words) < 3.0:
+        return lines
 
     out: list[Line] = []
     for ln in lines:
@@ -595,6 +631,14 @@ def _is_label_line(ln: Line) -> bool:
     return bool(run) and run[-1].endswith(":")
 
 
+# Words a bold label may end on when it wraps before its colon ("Skill
+# Points at Each / Additional Level:", "Turn or Rebuke Un- / dead:").
+_LABEL_WRAP_WORDS = frozenset({
+    "at", "of", "the", "a", "an", "or", "and", "to", "with", "in", "on",
+    "for", "from", "by", "each",
+})
+
+
 def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Block]:
     blocks: list[_Block] = []
     cur: Optional[_Block] = None
@@ -629,6 +673,19 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
         # continuation signal: the text above ends mid-word or mid-list, or
         # this line starts lowercase after a line that did not end a sentence.
         prev_text = render_line(cur.lines[-1]).rstrip() if cur is not None and cur.lines else ""
+        # A bold label can wrap before its colon ("Skill Points at Each /
+        # Additional Level: ...", "Turn or Rebuke Un- / dead: ..."): a
+        # one-line all-bold block ending mid-phrase (a hyphen or a function
+        # word) is the first half of the label, not a finished paragraph.
+        # An all-bold title line ("Large Magical Beast") ends with a real
+        # word, so the next label still starts its own block there.
+        last_word = prev_text.rstrip(".,;").split(" ")[-1].lower() if prev_text.strip() else ""
+        wrapped_label = bool(
+            cur is not None and cur.kind == "para" and len(cur.lines) == 1
+            and cur.lines[0].words and all(w.bold for w in cur.lines[0].words)
+            and not prev_text.endswith(":")
+            and (prev_text.endswith("-") or last_word in _LABEL_WRAP_WORDS)
+        )
         # Text wrapping around an illustration drifts gradually right, so every
         # line can look indented; a line whose predecessor reached the column's
         # typical right edge is a continuation however it starts.
@@ -658,7 +715,8 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                          order=order.key_line(ln))
             blocks.append(cur)
         elif (
-            cur and cur.kind in ("para", "item") and not _is_label_line(ln)
+            cur and cur.kind in ("para", "item")
+            and (wrapped_label or not _is_label_line(ln))
             and (
                 cross_column
                 or (

@@ -101,7 +101,37 @@ def find_ruled_tables(page, words: list[Word], body: float) -> list[TableBlock]:
         tb = _build(cells, words, body, "lines")
         if tb is not None and tb.ncols >= 2:
             out.append(tb)
-    return out
+    # Some books shade alternate table rows with filled rectangles and draw
+    # no rules at all; the lines strategy then reports each shaded band as a
+    # separate one-row table. A stack of three or more one-row tables sharing
+    # the same horizontal extent, with unboxed text rows in the gaps between
+    # bands, is row shading, not tables: drop those and let the borderless
+    # detector read the whole grid from the text lines. (A genuine stack of
+    # ruled boxes tiles its rows with no text in between and is kept.)
+    by_extent: dict[tuple[int, int], list[TableBlock]] = {}
+    for tb in out:
+        if tb.nrows == 1:
+            key = (round(tb.bbox[0] / 4), round(tb.bbox[2] / 4))
+            by_extent.setdefault(key, []).append(tb)
+    drop: set[int] = set()
+    for group in by_extent.values():
+        if len(group) < 3:
+            continue
+        group.sort(key=lambda tb: tb.bbox[1])
+        x0 = min(tb.bbox[0] for tb in group) - 2
+        x1 = max(tb.bbox[2] for tb in group) + 2
+        shaded = False
+        for upper, lower in zip(group, group[1:]):
+            for w in words:
+                cx, cy = (w.x0 + w.x1) / 2, (w.top + w.bottom) / 2
+                if x0 <= cx <= x1 and upper.bbox[3] < cy < lower.bbox[1]:
+                    shaded = True
+                    break
+            if shaded:
+                break
+        if shaded:
+            drop.update(id(tb) for tb in group)
+    return [tb for tb in out if id(tb) not in drop]
 
 
 # ------------------------------------------------------------ borderless tables
@@ -219,6 +249,16 @@ def _continues(ln: Line) -> bool:
     return bool(text) and (text[0].islower() or text[0] in ")(")
 
 
+def _opens_with_label(ln: Line) -> bool:
+    """True when a line opens with a bold run ending in a colon ("Attacks:")."""
+    run: list[str] = []
+    for w in ln.words:
+        if not w.bold:
+            break
+        run.append(w.text)
+    return bool(run) and run[-1].endswith(":")
+
+
 def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
     """A line that continues the label above it: a wrapped phrase, not a new row."""
     if not text:
@@ -270,6 +310,24 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
             users = {r for r in data for x0, x1 in segs[rows[r][0]] if x0 <= c1 + 2 and x1 >= c0 - 2}
             if len(users) < 2:
                 return None
+
+    # A stat block is not a table: if every row opens with a bold label
+    # ("Attacks: ...", "Damage: ...") or with the lowercase continuation of
+    # a wrapped value, only two rows share the fullest segment pattern, and
+    # the block is ragged (a short value pulled in as a one-cell row) or
+    # contains a wrapped value, the extra "columns" are justified gaps
+    # inside wrapped values. Comparative stat tables fill their value
+    # columns on nearly every row, so their fullest pattern is shared by
+    # many rows; a two-row tail of such a table is full-width throughout.
+    fullest = sum(1 for n in seg_counts if n == most)
+    openers = [lines[members[0]] for members in rows]
+    ragged = any(len(segs[members[0]]) < most for members in rows)
+    if (
+        fullest <= 2
+        and all(_opens_with_label(ln) or _continues(ln) for ln in openers)
+        and (ragged or any(_continues(ln) for ln in openers))
+    ):
+        return None
 
     gutter = GUTTER_FACTOR * body
     for r, members in enumerate(rows):
