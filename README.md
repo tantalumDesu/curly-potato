@@ -16,6 +16,30 @@ bulletins and academic papers.
   wrapped continuation lines are joined back on. Superscript markers in the
   body and in table cells become `[^label]` references, so they link properly
   in GitHub and most Markdown renderers.
+- **Irregular layouts:** a table split across two columns is read as two
+  tables. A line that overhangs the column gutter is assigned to the column
+  holding most of its text, so a column intro is not read after the other
+  column. Wrapped labels (a continuation line starting lowercase, or indented
+  under an open bracket) join the row above them.
+- **Stat-style matrices** (a bold `Label:` at the start of each row, with one
+  value column per header such as `Tiny | Small | Medium`) are read as one
+  table with one value column per header. Columns are found from the header
+  cells, and each value is assigned by its position. Stat blocks that continue
+  onto the next page with the same columns are merged into the same table.
+- **Rotated text** (such as vertical sidebars) is dropped before word
+  extraction, so it does not mix into tables or prose.
+- **Section-headed reference tables** (a bold heading that repeats the value
+  columns, such as `Standard Action | AoO | Page`) are read as one Markdown table
+  across columns and pages. Each row carries its section in an *Action Type*
+  column, and its parent row (for indented sub-items) in a *Group* column. A
+  section heading repeated at the top of the next column is not duplicated.
+  Wrapped labels are joined. Superscript markers become `[^n]` references.
+  Numbered notes that follow the table (`1 …`, `2 …`) become footnote
+  definitions, with continuation lines joined. The reader is document-wide, so
+  it works on tables that run over pages. Disable it with
+  `Options(sectioned_tables=False)`.
+- **Running page numbers** (a bare number in the top or bottom margin) are not
+  content: they are skipped, so they never split a table.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
   including alternating left/right page headers. Bare page numbers are removed.
@@ -74,6 +98,14 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
   full-width content. Column gutters are found from word positions, so pages
   with a table spanning the gutter, or with an unusual gutter such as a
   table of contents, may be read less accurately.
+- **Section-headed tables** need bold section headings and value cells that
+  are `Yes`/`No`/`Maybe` or a page number at the end of the row. A table with
+  other value types is read by the general table detectors instead.
+- **Stat-style matrices** need a bold label on each row. A matrix whose labels
+  are not bold is read by the general table detectors.
+- **Group membership** for sub-items is inferred from indentation, within each
+  column. A sub-item indented by a different amount than its parent may be
+  grouped differently.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.

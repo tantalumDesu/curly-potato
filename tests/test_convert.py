@@ -181,3 +181,71 @@ def test_keep_contents_option(tmp_path):
     build_toc_and_headers_fixture(path)
     md = convert_pdf(path, Options(strip_contents=False))
     assert "Introduction" in md
+
+
+def test_intro_overhang_and_split_shaded_table(tmp_path):
+    from make_fixture import build_split_table_fixture
+
+    path = tmp_path / "split.pdf"
+    build_split_table_fixture(path)
+    md = convert_pdf(path)
+    # The left intro is read before the right column, and the right text is not
+    # pulled into the left column's prose.
+    assert md.index("whether they provoke") < md.index("Right column text")
+    # Wrapped labels join their row; section rows stay with their table.
+    assert "Cast touch spell (1 round<br>casting time) and touch one target" in md
+    assert "| Make dying friend stable | Yes 73 |" in md
+    assert "Standard Action" in md and "Move Action" in md
+
+
+def test_section_table_across_columns_and_pages(tmp_path):
+    from make_fixture import build_section_table_fixture
+
+    path = tmp_path / "sections.pdf"
+    build_section_table_fixture(path)
+    md = convert_pdf(path)
+    # One table for the whole run: both columns and both pages.
+    assert md.count("| Action Type |") == 1
+    assert "## Combat Actions" in md
+    # Section rows, groups and wrapped labels.
+    assert "| Standard Action |  | Activate magic item |  |  |" in md
+    assert "| Standard Action | Activate magic item | Command | No | 84 |" in md
+    assert "| Standard Action |  | Cast touch spell (1 round casting time) and touch one target | Yes | 126 |" in md
+    # A section that repeats at the top of the next column is not duplicated.
+    assert md.count("| Move Action |") == 3
+    assert "| Move Action |  | Sheathe weapon | Yes | — |" in md
+    # Markers become references, and the numbered notes become definitions.
+    assert "| Standard Action |  | Attack (melee)[^1] | No | 16 |" in md
+    assert "| Full-Round Action |  | Withdraw[^2] | No | 94 |" in md
+    assert "[^1]: This note explains the column and wraps onto a second line." in md
+    assert "[^2]: Second note text." in md
+    # Running page numbers are not content.
+    assert "# 1" not in md and "# 2" not in md
+
+
+def test_stat_matrix_table_one_table_with_value_columns(tmp_path):
+    from make_fixture import build_stat_matrix_fixture
+
+    path = tmp_path / "stats.pdf"
+    build_stat_matrix_fixture(path)
+    md = convert_pdf(path)
+    # One table with a column per stat block, and the two-word labels kept whole.
+    assert sum(1 for ln in md.splitlines() if ln.startswith("| --- |")) == 1
+    assert "| Animated Object, Tiny | Animated Object, Small | Animated Object, Medium |" in md
+    assert "| Base Attack/Grapple: | +0/–9 | +0/–4 | +1/+2 |" in md
+    assert "| Hit Dice: | 1/2 d10 (2 hp) | 1d10+10 (15 hp) | 2d10+20 (31 hp) |" in md
+    assert "| Challenge Rating: | 1/2 | 1 | 2 |" in md
+
+
+def test_stat_block_label_lines_stay_separate(tmp_path):
+    from make_fixture import build_stat_block_fixture
+
+    path = tmp_path / "block.pdf"
+    build_stat_block_fixture(path)
+    md = convert_pdf(path)
+    lines = md.splitlines()
+    assert "Hit Dice: 3d10+12 (28 hp)" in lines
+    assert "Initiative: +0" in lines
+    assert "Speed: 30 ft. (6 squares), burrow 20 ft." in md
+    # The bare page number in the margin is not content.
+    assert "14" not in lines and "# 14" not in md

@@ -17,6 +17,7 @@ which GitHub and most Markdown renderers display correctly.
 from __future__ import annotations
 
 import html
+import math
 import re
 from dataclasses import dataclass, field
 from typing import Callable, Optional
@@ -24,10 +25,14 @@ from typing import Callable, Optional
 from .text import Line, Word, layout_words, render_line
 
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
-GUTTER_FACTOR = 1.5  # horizontal gap, in body font sizes, that separates two cells
+GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two cells
+TIGHT_GUTTER_FACTOR = 0.45  # small-type tables: gap, in the line's own font size, between cells
 MAX_COLUMNS = 12
 MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
 # A first column made only of bullets or list numbers means a list, not a table.
+# A numbered table note ("1 If the wearer...") starts with a capital letter; a cell
+# value such as "1 minute" does not. Notes end a table rather than join it.
+NOTE_RE = re.compile(r"^\d{1,2} [A-Z]")
 LIST_MARKER_RE = re.compile(r"^(?:[•●▪◦·\-–—*]|\(?\d{1,3}[.)]|\(?[a-zA-Z][.)])$")
 
 
@@ -101,15 +106,66 @@ def find_ruled_tables(page, words: list[Word], body: float) -> list[TableBlock]:
 
 # ------------------------------------------------------------ borderless tables
 
+def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
+    """Cut a block where a row's segments line up with none of the table above.
+
+    A new table can start right under the last one, after a single-segment title
+    line. Its header segments would otherwise widen a column of the table above.
+    A title followed by a row with two or more segments starts a new table when one
+    of its segments overlaps no segment of the rows above (within 4 pt).
+    """
+    out: list[list[int]] = []
+    for block in blocks:
+        cur: list[int] = []
+        spans: list[tuple[float, float]] = []
+        for i in block:
+            sg = segs[i]
+            title_before = bool(cur) and len(segs[cur[-1]]) == 1
+            if len(sg) >= 2 and spans and title_before and any(
+                not any(x0 <= b1 + 4.0 and x1 >= b0 - 4.0 for b0, b1 in spans) for x0, x1 in sg
+            ):
+                # The title line belongs to neither table: it is left out as text.
+                cur.pop()
+                if cur:
+                    out.append(cur)
+                cur, spans = [], []
+            cur.append(i)
+            if len(sg) >= 2:
+                spans = list(sg) if not spans else spans + list(sg)
+        if cur:
+            out.append(cur)
+    return out
+
+
 def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
-    """Borderless tables: blocks of lines whose segments line up in columns."""
-    gutter = GUTTER_FACTOR * body
-    segs = [_segments(ln, gutter) for ln in lines]
+    """Borderless tables: blocks of lines whose segments line up in columns.
+
+    A second pass uses a tighter gutter on the lines the first pass did not claim.
+    Small-type tables (9pt cells with 5-6pt between a label and its value) merge
+    into one segment at the normal gutter; the first pass is unchanged.
+    """
     results: list[AlignedResult] = []
-    for block in _blocks(lines, segs):
+    claimed: set[int] = set()
+    segs = [_segments(ln, GUTTER_FACTOR * body) for ln in lines]
+    for block in _split_at_new_tables(_blocks(lines, segs), segs):
         res = _aligned_table(lines, segs, block, body)
         if res is not None:
             results.append(res)
+            claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
+
+    # Second pass: small type only, with the gutter measured in each line's own size.
+    small = [ln.size <= body - 0.5 for ln in lines]
+    segs2 = [
+        _segments(ln, TIGHT_GUTTER_FACTOR * ln.size) if small[i] else segs[i]
+        for i, ln in enumerate(lines)
+    ]
+    for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
+        if any(i in claimed or not small[i] for i in block):
+            continue
+        res = _aligned_table(lines, segs2, block, body)
+        if res is not None:
+            results.append(res)
+            claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
     return results
 
 
@@ -133,36 +189,61 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
         return len(segs[i]) >= 2
 
     def flush() -> None:
-        while cur and not is_row(cur[-1]):
+        # Trailing text ends the table, except a lowercase line: that continues a wrapped label.
+        while cur and not is_row(cur[-1]) and not _continues(lines[cur[-1]]):
             cur.pop()
         if sum(1 for i in cur if is_row(i)) >= 2:
             blocks.append(list(cur))
         cur.clear()
 
     for i, ln in enumerate(lines):
+        if NOTE_RE.match(render_line(ln)):
+            flush()
+            continue
         if cur:
             prev = lines[cur[-1]]
             if ln.top - prev.bottom > 2.2 * max(ln.size, prev.size):
                 flush()
         if is_row(i):
             cur.append(i)
-        elif cur and is_row(cur[-1]):
-            cur.append(i)  # may be a multi-line cell continuation
+        elif cur and (is_row(cur[-1]) or (_continues(ln) and any(is_row(j) for j in cur))):
+            cur.append(i)  # a cell label may wrap over several lines, each one continuing in lowercase
         else:
             flush()
     flush()
     return blocks
 
 
+def _continues(ln: Line) -> bool:
+    text = render_line(ln)
+    return bool(text) and (text[0].islower() or text[0] in ")(")
+
+
+def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
+    """A line that continues the label above it: a wrapped phrase, not a new row."""
+    if not text:
+        return False
+    if text[0].islower() or text[0] in ")(":
+        return True
+    unbalanced = prev_text.count("(") > prev_text.count(")")
+    return indented and unbalanced
+
+
 def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
-    # Group lines into rows: a row starts at each multi-segment line; a
-    # single-segment line joins the row above it.
+    # Group lines into rows. A row starts at a new label; continuation lines
+    # (wrapped labels) join the row above them.
     rows: list[list[int]] = []
-    for i in block:
-        if len(segs[i]) >= 2 or not rows:
-            rows.append([i])
-        else:
-            rows[-1].append(i)
+    base = min(segs[i][0][0] for i in block if segs[i]) if block else 0.0
+    texts = {i: render_line(lines[i]) for i in block}
+    for k, i in enumerate(block):
+        text = texts[i]
+        if rows:
+            prev_text = texts[rows[-1][-1]]
+            indented = bool(segs[i]) and segs[i][0][0] > base + 4
+            if _is_continuation(text, prev_text, indented):
+                rows[-1].append(i)
+                continue
+        rows.append([i])  # a new label starts a new row
 
     # Columns come from the data rows (those with the most segments). Headers
     # and other rows are then attached to the column they overlap, or the
@@ -207,8 +288,11 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
                 gap, k = min(gaps)
                 if gap > gutter:
                     return None  # stray segment far from any column: not a table
+            # A header segment that spans two columns must not stretch one of them
+            # over the other: the column grows right only up to its neighbour.
+            right_limit = cols[k + 1][0] - 2.0 if k + 1 < len(cols) else math.inf
             cols[k][0] = min(cols[k][0], x0)
-            cols[k][1] = max(cols[k][1], x1)
+            cols[k][1] = max(cols[k][1], min(x1, right_limit))
 
     # Row extents include their continuation lines.
     row_ext = []
@@ -231,8 +315,20 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
             x1 = x_hi if c == len(cols) - 1 else col_edges[c]
             cells_bbox.append((x0, y0, x1, y1))
 
-    words = [w for i in block for w in lines[i].words]
-    tb = _build(cells_bbox, words, body, "text")
+    # A one-segment line that starts in the label column is wrapped label text, even
+    # where a long word runs past the column edge: keep its words in that column.
+    label_end = cols[1][0] - 4.0 if len(cols) > 1 else math.inf
+    words = []
+    forced: set[int] = set()
+    seen_row = False
+    for i in block:
+        ln = lines[i]
+        words.extend(ln.words)
+        if len(segs[i]) >= 2:
+            seen_row = True
+        elif seen_row and _continues(ln) and segs[i][0][0] < label_end:
+            forced.update(id(w) for w in ln.words)  # wrapped label continuation
+    tb = _build(cells_bbox, words, body, "text", forced)
     if tb is None or tb.nrows < 2 or tb.ncols < 2 or tb.fill_ratio() < 0.5:
         return None
     # Real table cells are short. Long cells mean running text that happens to line up.
@@ -281,7 +377,7 @@ def _distance(bbox, x, y) -> float:
     return (dx * dx + dy * dy) ** 0.5
 
 
-def _build(cells_bbox, words, body, detector) -> Optional[TableBlock]:
+def _build(cells_bbox, words, body, detector, forced: frozenset | set = frozenset()) -> Optional[TableBlock]:
     """Turn cell rectangles into a grid with spans; drop spacer rows and columns."""
     xs = _cluster([c[0] for c in cells_bbox] + [c[2] for c in cells_bbox])
     ys = _cluster([c[1] for c in cells_bbox] + [c[3] for c in cells_bbox])
@@ -311,6 +407,8 @@ def _build(cells_bbox, words, body, detector) -> Optional[TableBlock]:
     buckets: dict[int, list[Word]] = {id(c): [] for c in cell_list}
     for w in words:
         cx, cy = (w.x0 + w.x1) / 2, (w.top + w.bottom) / 2
+        if id(w) in forced:
+            cx = table_bbox[0] + 1.0  # a wrapped label line: its first column, whatever its extent
         if not _contains(table_bbox, cx, cy):
             continue
         target = next((c for c in cell_list if _contains(c.bbox, cx, cy)), None)

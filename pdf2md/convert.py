@@ -25,7 +25,9 @@ import pdfplumber
 from .footnotes import DEF_RE, normalize_label
 from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
-from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
+from .matrix import MPage, read_matrix
+from .sectioned import PageInfo, read_tables
+from .tables import NOTE_RE, AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
 
 
@@ -37,6 +39,7 @@ class Options:
     margin: float = 0.07  # top/bottom band (fraction of page height) checked for headers/footers
     page_markers: bool = False  # emit <!-- page N --> comments between pages
     strip_contents: bool = True  # drop table-of-contents and index blocks
+    sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
 
 
 @dataclass
@@ -55,17 +58,29 @@ class _Footnote:
     top: float
     bottom: float
     label: str = ""
+    fixed: bool = False  # label is printed in the source and must be kept as is
 
 
 @dataclass
 class _Block:
-    kind: str  # para | item | heading | table
+    kind: str  # para | item | heading | table | markdown
     top: float
     bottom: float
     order: tuple = (0, 0, 0.0)  # (band, column, top): reading-order sort key
     lines: list[Line] = field(default_factory=list)
     level: int = 0
     table: Optional[TableBlock] = None
+    text: str = ""  # pre-rendered Markdown (kind == "markdown")
+
+
+@dataclass
+class _Prep:
+    page: _Page
+    ruled: list
+    gutter: Optional[tuple]
+    lines: list[Line]
+    order: ReadingOrder
+    body: float  # body size of this page
 
 
 @dataclass
@@ -75,13 +90,38 @@ class _Layout:
     footnotes: list[_Footnote]
 
 
+def _is_white(color) -> bool:
+    """True for white fill in gray, RGB or CMYK colour spaces."""
+    if not color:
+        return False
+    vals = [float(v) for v in (color if isinstance(color, (list, tuple)) else [color])]
+    if len(vals) == 1:
+        return vals[0] >= 0.95
+    if len(vals) == 3:
+        return all(v >= 0.95 for v in vals)
+    if len(vals) == 4:
+        return all(v <= 0.05 for v in vals)
+    return False
+
+
 def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> str:
     """Convert a PDF file to a Markdown string."""
     opts = options or Options()
     with pdfplumber.open(str(path)) as pdf:
         pages: list[_Page] = []
         for i, page in enumerate(pdf.pages, start=1):
-            raw = page.extract_words(extra_attrs=["size", "fontname"], x_tolerance=1.5)
+            # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
+            page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
+            raw = page.extract_words(extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5)
+            if opts.strip_margins:
+                # White text in the page margin is knocked out of a dark header band.
+                # It is not readable on paper, so it is running-header decoration.
+                edge = opts.margin * float(page.height)
+                raw = [
+                    w for w in raw
+                    if not (_is_white(w.get("non_stroking_color"))
+                            and (w["top"] < edge or w["bottom"] > page.height - edge))
+                ]
             words = [
                 Word(
                     text=w["text"].replace("(cid:127)", "•"),  # bullet glyph missing from some fonts
@@ -100,7 +140,17 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         if opts.strip_margins:
             strip_running_text(pages, opts.margin)
 
-        layouts = [_layout_page(p, body, opts) for p in pages]
+        # Stat-style matrix tables are read from raw words, before the column layout.
+        mres = _matrix(pages, body, opts)
+        preps = [
+            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])])
+            for p in pages
+        ]
+        extra = _sectioned(preps, opts)
+        layouts = [
+            _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
+            for pr in preps
+        ]
 
     if not any(p.words for p in pages):
         raise ValueError(
@@ -140,23 +190,58 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
+def _prepare(p: _Page, body: float, opts: Options, boxes=()) -> _Prep:
     use_lines = opts.table_strategy in ("auto", "lines")
-    use_text = opts.table_strategy in ("auto", "text")
 
     ruled = find_ruled_tables(p.obj, p.words, body) if use_lines else []
     ruled_boxes = [t.bbox for t in ruled]
-    body_words = [w for w in p.words if not any(_in_box(w, b) for b in ruled_boxes)]
+    numbers = _margin_numbers(p.words, p.height)
+    body_words = [
+        w for w in p.words
+        if not any(_in_box(w, b) for b in ruled_boxes) and id(w) not in numbers
+    ]
     gutter = detect_gutter(body_words)
     lines = group_columns(body_words, gutter)
     flag_superscripts(lines)
 
     # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
-    body = _local_body(lines, body)
-    order = ReadingOrder(lines, gutter)
-    lines.sort(key=lambda ln: order.key(ln.x0, ln.x1, ln.top))
+    local = _local_body(lines, body)
+    order = ReadingOrder(lines, gutter, boxes)
+    lines.sort(key=lambda ln: order.key_line(ln))
     if opts.strip_contents:
-        lines = strip_contents(lines, lambda ln: order.column(ln.x0, ln.x1), body)
+        lines = strip_contents(lines, order.line_col, local)
+    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local)
+
+
+def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
+    """Find stat-style matrix tables; their words are removed from the pages."""
+    if not opts.sectioned_tables or opts.table_strategy == "none":
+        return {}
+    res = read_matrix([MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages])
+    for p in pages:
+        gone = res.consumed.get(p.number)
+        if gone:
+            p.words = [w for w in p.words if id(w) not in gone]
+    return res.blocks
+
+
+def _sectioned(preps: list[_Prep], opts: Options):
+    """Read section-headed tables over the whole document, so runs can cross pages."""
+    if not opts.sectioned_tables or opts.table_strategy == "none":
+        return None
+    pages = [
+        PageInfo(number=pr.page.number, lines=pr.lines, side_of=pr.order.line_col,
+                 key_of=pr.order.key_line, body=pr.body, height=pr.page.height)
+        for pr in preps
+    ]
+    return read_tables(pages)
+
+
+def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
+    p, ruled, order, body = pr.page, pr.ruled, pr.order, pr.body
+    use_text = opts.table_strategy in ("auto", "text")
+    taken = extra.consumed.get(p.number, set()) if extra else set()
+    lines = [ln for ln in pr.lines if id(ln) not in taken]
 
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone
@@ -165,7 +250,7 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     current: Optional[_Footnote] = None
     current_group: Optional[tuple] = None
     for ln in lines:
-        group = order.group(ln.x0, ln.x1, ln.top)
+        group = order.group_line(ln)
         text = render_line(ln)
         small = ln.size < body * 0.92
         if small and ln.top >= zone:
@@ -194,30 +279,71 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     if use_text:
         groups: list[list[Line]] = []
         for ln in text_lines:
-            g = order.group(ln.x0, ln.x1, ln.top)
-            if groups and order.group(groups[-1][0].x0, groups[-1][0].x1, groups[-1][0].top) == g:
+            g = order.group_line(ln)
+            if groups and order.group_line(groups[-1][0]) == g:
                 groups[-1].append(ln)
             else:
                 groups.append([ln])
         for grp in groups:
-            g = order.group(grp[0].x0, grp[0].x1, grp[0].top)
+            g = order.group_line(grp[0])
             for res in find_aligned_tables(grp, body):
                 aligned.append((g, res))
     consumed: set = set()
     for _, a in aligned:
         consumed |= a.line_ids
+    # Numbered notes set directly below a table are its footnotes, wherever they sit on the page.
+    for g, a in aligned:
+        notes, ids = _table_notes(text_lines, consumed, a, g, body, order, p.number)
+        footnotes.extend(notes)
+        consumed |= ids
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
 
     blocks = _paragraphs(body_lines, body, order)
     for tb in ruled:
-        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        key = order.box_key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
     for g, a in aligned:
         tb = a.table
-        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+    for bbox, text in matrix_blocks:
+        key = order.box_key(bbox[0], bbox[1], bbox[2])
+        blocks.append(_Block(kind="markdown", top=bbox[2], bottom=bbox[3], order=key, text=text))
+    if extra:
+        for key, text in extra.blocks.get(p.number, []):
+            blocks.append(_Block(kind="markdown", top=key[2], bottom=key[2], order=key, text=text))
+        for note in extra.notes.get(p.number, []):
+            footnotes.append(_Footnote(raw=note.label, page=p.number, parts=[note.text],
+                                       top=0.0, bottom=0.0, fixed=True))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
+
+
+def _table_notes(text_lines, consumed, a, g, body, order, page: int):
+    """Footnotes that follow a borderless table in its column: "1 If ...", "2 The ..."."""
+    bottom = a.table.bbox[3]
+    found: list[_Footnote] = []
+    ids: set = set()
+    current: Optional[_Footnote] = None
+    for ln in text_lines:
+        if id(ln) in consumed or id(ln) in ids or order.group_line(ln) != g:
+            continue
+        if ln.top < bottom - 2 or ln.size >= body * 0.92:
+            continue
+        text = render_line(ln)
+        m = NOTE_RE.match(text)
+        if m and ln.top - bottom <= 12 * ln.size:
+            current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
+                                parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom)
+            found.append(current)
+            ids.add(id(ln))
+        elif current is not None and ln.top - current.bottom < 1.5 * ln.size:
+            current.parts.append(text)
+            current.bottom = ln.bottom
+            ids.add(id(ln))
+        else:
+            current = None
+    return found, ids
 
 
 def _in_box(w: Word, box) -> bool:
@@ -238,13 +364,51 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
+def _margin_numbers(words: list, height: float) -> set:
+    """ids of bare page numbers in the top or bottom margin. A number that shares
+    its line with other text is a footnote number, not a page number."""
+    if not height:
+        return set()
+    out = set()
+    for w in words:
+        if not re.fullmatch(r"\d{1,4}", w.text.strip()):
+            continue
+        if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
+            continue
+        if any(o is not w and abs(o.top - w.top) <= 2.0 for o in words):
+            continue
+        out.add(id(w))
+    return out
+
+
+def _starts_bold(ln: Line) -> bool:
+    return bool(ln.words) and ln.words[0].bold
+
+
+def _is_label_line(ln: Line) -> bool:
+    """A line that opens with a bold run ending in a colon, such as ``Hit Dice:``."""
+    run = []
+    for w in ln.words:
+        if not w.bold:
+            break
+        run.append(w.text)
+    return bool(run) and run[-1].endswith(":")
+
+
 def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Block]:
     blocks: list[_Block] = []
     cur: Optional[_Block] = None
     cur_group: Optional[tuple] = None
+    # Left margin of each column (group): a first-line indent starts a paragraph.
+    margin: dict = {}
+    for ln in lines:
+        if ln.words:
+            g = order.group_line(ln)
+            margin[g] = min(margin.get(g, math.inf), ln.words[0].x0)
     for ln in lines:
         text = render_line(ln)
-        group = order.group(ln.x0, ln.x1, ln.top)
+        group = order.group_line(ln)
+        indented = bool(ln.words) and ln.words[0].x0 - margin.get(group, 0.0) > 0.6 * ln.size
         ratio = ln.size / body if body else 1.0
         level = _heading_level(ratio)
         # Headings are short, and either clearly larger than the text or bold.
@@ -258,18 +422,23 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                 cur.bottom = ln.bottom
             else:
                 cur = _Block(kind="heading", level=level, top=ln.top, bottom=ln.bottom, lines=[ln],
-                             order=order.key(ln.x0, ln.x1, ln.top))
+                             order=order.key_line(ln))
                 blocks.append(cur)
         elif BULLET_RE.match(text):
             cur = _Block(kind="item", top=ln.top, bottom=ln.bottom, lines=[ln],
-                         order=order.key(ln.x0, ln.x1, ln.top))
+                         order=order.key_line(ln))
             blocks.append(cur)
-        elif cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size:
+        elif (
+            cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size
+            # Stat-block rows (``Hit Dice: ...``) follow one another on their own lines.
+            and not (_is_label_line(ln) and _starts_bold(cur.lines[0]))
+            and not indented
+        ):
             cur.lines.append(ln)
             cur.bottom = ln.bottom
         else:
             cur = _Block(kind="para", top=ln.top, bottom=ln.bottom, lines=[ln],
-                         order=order.key(ln.x0, ln.x1, ln.top))
+                         order=order.key_line(ln))
             blocks.append(cur)
         cur_group = group
     return blocks
@@ -297,12 +466,17 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
     # Footnote labels: the printed marker when unique in the document, else
     # prefixed with the page number to avoid collisions.
     counts = Counter(fn.raw for lay in layouts for fn in lay.footnotes)
+    fixed_labels = {fn.raw for lay in layouts for fn in lay.footnotes if fn.fixed}
     doc_label: dict[str, str] = {}
     for lay in layouts:
         for fn in lay.footnotes:
-            fn.label = fn.raw if counts[fn.raw] == 1 else f"p{fn.page}-{fn.raw}"
-            if counts[fn.raw] == 1:
+            if fn.fixed:
+                fn.label = fn.raw  # resolved on its own page only (see page_map)
+            elif counts[fn.raw] == 1 and fn.raw not in fixed_labels:
+                fn.label = fn.raw
                 doc_label[fn.raw] = fn.label
+            else:
+                fn.label = f"p{fn.page}-{fn.raw}"
 
     chunks: list[str] = []
     all_footnotes: list[_Footnote] = []
@@ -323,6 +497,8 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
         for b in lay.blocks:
             if b.kind == "table":
                 chunks.append(("table", render_table(b.table, resolve)))
+            elif b.kind == "markdown":
+                chunks.append(("table", b.text))
             elif b.kind == "heading":
                 chunks.append(("heading", "#" * b.level + " " + _join_lines(b.lines, resolve)))
             elif b.kind == "item":

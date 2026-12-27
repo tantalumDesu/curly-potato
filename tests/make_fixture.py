@@ -192,3 +192,186 @@ def build_toc_and_headers_fixture(path):
         text(300, 800, str(n), 8)
         c.showPage()
     c.save()
+
+
+def build_split_table_fixture(path):
+    """Two columns; the left intro line overhangs into the gutter, and each column
+    holds a table with wrapped labels and shaded section rows."""
+    from reportlab.lib import colors
+
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+
+    def y(top):
+        return height - top
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, y(top), s)
+
+    # Left column is x 72-300, right column is x 330-540; the gutter is 300-330.
+    text(72, 90, "Actions in Combat", 14, "Helvetica-Bold")
+    intro = "The following table summarizes acts that can be undertaken"  # overhangs the gutter
+    text(72, 110, intro, 9)
+    text(72, 122, "during combat and whether they provoke attacks.", 9)
+    text(330, 110, "Right column text sits beside the table.", 9)
+
+    def shaded_table(x0, top, rows):
+        for i, (label, value) in enumerate(rows):
+            t = top + i * 12
+            if label.startswith("§"):
+                c.setFillColor(colors.HexColor("#DDDDDD"))
+                c.rect(x0, y(t + 9), 210, 11, stroke=0, fill=1)
+                c.setFillColor(colors.black)
+                text(x0 + 2, t, label[1:], 9, "Helvetica-Bold")
+            else:
+                text(x0 + 2, t, label, 9)
+                text(x0 + 160, t, value, 9)
+
+    left = [
+        ("§Standard Action", ""),
+        ("Command", "No 84"),
+        ("Cast touch spell (1 round", "Yes 126"),
+        ("casting time) and touch one target", ""),
+        ("Attack (melee)", "No 16"),
+        ("§Full-Round Action", ""),
+        ("Withdraw", "No 94"),
+    ]
+    right = [
+        ("§Move Action", ""),
+        ("Sheathe weapon", "Yes —"),
+        ("Make dying friend stable", "Yes 73"),
+        ("§Swift Action", ""),
+        ("Cast quickened spell", "No 125"),
+    ]
+    shaded_table(72, 150, left)
+    shaded_table(330, 150, right)
+    c.showPage()
+    c.save()
+
+
+def build_section_table_fixture(path):
+    """A section-headed reference table split across two columns and two pages,
+    with a bare page number at the foot of each page and numbered notes at the end."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def y(top):
+        return height - top
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, y(top), s)
+
+    def marker(x, top, s, after):
+        c.setFont("Helvetica", 5.25)
+        c.drawString(x + stringWidth(after, "Helvetica", 9), y(top) + 4, s)
+
+    # ---- Page 1: left column, then right column --------------------------
+    text(72, 90, "Combat Actions", 12, "Helvetica-Bold")
+    text(72, 110, "Standard Action", 9, "Helvetica-Bold")
+    text(220, 110, "AoO", 9, "Helvetica-Bold")
+    text(250, 110, "Page", 9, "Helvetica-Bold")
+    text(72, 122, "Activate magic item")
+    text(84, 134, "Command")
+    text(220, 134, "No")
+    text(250, 134, "84")
+    text(72, 146, "Cast touch spell (1 round")
+    text(80, 158, "casting time) and touch one target")
+    text(220, 158, "Yes")
+    text(250, 158, "126")
+    text(72, 170, "Attack (melee)")
+    marker(72, 170, "1", "Attack (melee)")
+    text(220, 170, "No")
+    text(250, 170, "16")
+    text(72, 182, "Move Action", 9, "Helvetica-Bold")
+    text(220, 182, "AoO", 9, "Helvetica-Bold")
+    text(250, 182, "Page", 9, "Helvetica-Bold")
+    text(72, 194, "Light torch")
+    text(220, 194, "Yes")
+    text(250, 194, "—")
+
+    text(330, 110, "Move Action", 9, "Helvetica-Bold")
+    text(478, 110, "AoO", 9, "Helvetica-Bold")
+    text(508, 110, "Page", 9, "Helvetica-Bold")
+    text(330, 122, "Sheathe weapon")
+    text(478, 122, "Yes")
+    text(508, 122, "—")
+    text(330, 134, "Spur mount")
+    text(478, 134, "No")
+    text(508, 134, "89")
+    text(300, 800, "1", 9)  # running page number
+    c.showPage()
+
+    # ---- Page 2: left column table, numbered notes below ------------------
+    text(72, 90, "Full-Round Action", 9, "Helvetica-Bold")
+    text(220, 90, "AoO", 9, "Helvetica-Bold")
+    text(250, 90, "Page", 9, "Helvetica-Bold")
+    text(72, 102, "Withdraw")
+    marker(72, 102, "2", "Withdraw")
+    text(220, 102, "No")
+    text(250, 102, "94")
+    text(72, 600, "1 This note explains the column")
+    text(81, 612, "and wraps onto a second line.")
+    text(72, 624, "2 Second note text.")
+    text(300, 800, "2", 9)
+    c.showPage()
+    c.save()
+
+
+def build_stat_matrix_fixture(path):
+    """A stat-style table: bold column headers across one line, bold row labels
+    that end in a colon (some with two words), values in one column each."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def text(x, top, s, font="Helvetica", size=9):
+        c.setFont(font, size)
+        c.drawString(x, height - top, s)
+
+    text(72, 90, "Animated Object", "Helvetica-Bold", 12)
+    text(110, 110, "Animated Object, Tiny", "Helvetica-Bold")
+    text(230, 110, "Animated Object, Small", "Helvetica-Bold")
+    text(390, 110, "Animated Object, Medium", "Helvetica-Bold")
+    rows = [
+        ("Hit Dice:", "1/2 d10 (2 hp)", "1d10+10 (15 hp)", "2d10+20 (31 hp)"),
+        ("Base Attack/Grapple:", "+0/–9", "+0/–4", "+1/+2"),
+        ("Attack:", "Slam +1 melee", "Slam +1 melee", "Slam +2 melee"),
+        ("Challenge Rating:", "1/2", "1", "2"),
+    ]
+    top = 124
+    for label, *vals in rows:
+        text(72, top, label, "Helvetica-Bold")
+        for x, v in zip((110, 230, 390), vals):
+            text(x, top, v)
+        top += 12
+    c.showPage()
+    c.save()
+
+
+def build_stat_block_fixture(path):
+    """A label:value stat block in one column: a bold title line, then bold
+    'Label:' lines whose values follow on the same line, with a bare page number."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def text(x, top, s, font="Helvetica", size=9):
+        c.setFont(font, size)
+        c.drawString(x, height - top, s)
+
+    text(72, 110, "Large Magical Beast", "Helvetica-Bold")
+    text(72, 122, "Hit Dice:", "Helvetica-Bold")
+    text(118, 122, "3d10+12 (28 hp)")
+    text(72, 134, "Initiative:", "Helvetica-Bold")
+    text(141, 134, "+0")
+    text(72, 146, "Speed:", "Helvetica-Bold")
+    text(112, 146, "30 ft. (6 squares), burrow 20 ft.")
+    text(300, 780, "14", "Helvetica", 9)
+    c.showPage()
+    c.save()
