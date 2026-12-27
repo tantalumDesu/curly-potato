@@ -258,11 +258,10 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
                 if gap > gutter:
                     return None  # stray segment far from any column: not a table
             # A header segment that spans two columns must not stretch one of them
-            # over the other, so the column grows only up to its neighbours.
+            # over the other: the column grows right only up to its neighbour.
             right_limit = cols[k + 1][0] - 2.0 if k + 1 < len(cols) else math.inf
-            left_limit = cols[k - 1][1] + 2.0 if k > 0 else -math.inf
-            cols[k][0] = max(min(cols[k][0], x0), left_limit)
-            cols[k][1] = min(max(cols[k][1], x1), right_limit)
+            cols[k][0] = min(cols[k][0], x0)
+            cols[k][1] = max(cols[k][1], min(x1, right_limit))
 
     # Row extents include their continuation lines.
     row_ext = []
