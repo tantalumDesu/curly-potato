@@ -182,9 +182,12 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
             ]
             pages.append(_Page(number=i, height=float(page.height), words=words, obj=page))
 
-        body = _body_size(pages)
+        # One line grouping per page serves both the body-size estimate and
+        # the running-text strip (each used to group the whole document).
+        full_lines = [group_lines(p.words) for p in pages]
+        body = _body_size(pages, full_lines)
         if opts.strip_margins:
-            strip_running_text(pages, opts.margin)
+            strip_running_text(pages, opts.margin, full_lines)
 
         # Stat-style matrix tables are read from raw words, before the column layout.
         mres = _matrix(pages, body, opts)
@@ -210,15 +213,15 @@ def _is_bold(fontname: str) -> bool:
     return "bold" in name or "black" in name or "heavy" in name or "semibold" in name
 
 
-def _body_size(pages: list[_Page]) -> float:
+def _body_size(pages: list[_Page], full_lines: Optional[list] = None) -> float:
     """Most common size of running text, weighted by characters.
 
     Only lines of six or more words count, so tables, captions and footnotes
     (often set smaller) do not pull the estimate down.
     """
     counter: Counter = Counter()
-    for p in pages:
-        for ln in group_lines(p.words):
+    for i, p in enumerate(pages):
+        for ln in full_lines[i] if full_lines is not None else group_lines(p.words):
             if len(ln.words) >= 6:
                 counter[round(ln.size, 1)] += sum(len(w.text) for w in ln.words)
     if not counter:
