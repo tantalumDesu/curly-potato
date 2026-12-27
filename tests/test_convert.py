@@ -170,11 +170,33 @@ def test_atomic_write_replaces_and_preserves_on_failure(tmp_path, monkeypatch):
         {"footnote_zone": "0.5"},
         {"margin": -0.1},
         {"margin": 0.51},
+        {"workers": 0},
+        {"workers": -2},
+        {"workers": 1.5},
+        {"workers": "2"},
     ],
 )
 def test_invalid_options_are_rejected(kwargs):
     with pytest.raises(ValueError):
         Options(**kwargs)
+
+
+def test_parallel_extraction_matches_serial(fixture_pdf):
+    serial = convert_pdf(fixture_pdf, Options(workers=1))
+    parallel = convert_pdf(fixture_pdf, Options(workers=2))
+    assert parallel == serial
+
+
+def test_cli_workers_flag(fixture_pdf, tmp_path):
+    out = tmp_path / "out.md"
+    result = subprocess.run(
+        [sys.executable, "-m", "pdf2md", str(fixture_pdf), "-o", str(out), "--workers", "2"],
+        capture_output=True,
+        text=True,
+        env=_cli_env(),
+    )
+    assert result.returncode == 0, result.stderr
+    assert out.read_text(encoding="utf-8") == convert_pdf(fixture_pdf, Options(workers=1))
 
 
 def test_convert_corrupt_pdf_raises_value_error(tmp_path):

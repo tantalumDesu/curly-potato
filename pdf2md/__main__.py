@@ -85,6 +85,14 @@ def main(argv=None) -> int:
         action="store_true",
         help="do not read stat-style matrix tables (section-headed tables are unaffected)",
     )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=None,
+        metavar="N",
+        help="worker processes for page extraction (default: auto — CPU count for "
+        "documents of 8+ pages, otherwise serial; 1 forces serial)",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -96,6 +104,7 @@ def main(argv=None) -> int:
             strip_contents=not args.keep_contents,
             sectioned_tables=not args.no_sectioned_tables,
             matrix_tables=not args.no_matrix_tables,
+            workers=args.workers,
         )
         if args.output and _same_path(args.input, args.output):
             raise ValueError("output path must be different from the input PDF")
