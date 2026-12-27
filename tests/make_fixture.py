@@ -431,6 +431,149 @@ def build_two_section_tables_fixture(path):
     c.save()
 
 
+def build_book_paragraph_fixture(path):
+    """Book-style prose: subheadings sit left of the body margin, and each
+    paragraph's first line is indented (Monster Manual typography).
+
+    The wrapped lines of a paragraph must join into one paragraph even though
+    the heading starts further left than any body line.
+    """
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(61, 90, "Combat", 14, "Helvetica-Bold")
+    para1 = [
+        "The elder arrowhawk circles high above",
+        "the cliffs and watches for prey below",
+        "with eyes that miss very little indeed.",
+    ]
+    para2 = [
+        "It dives only when the wind is right",
+        "and the sun is behind its wings, so",
+        "its shadow never betrays the attack.",
+    ]
+    for para, first_top in ((para1, 114), (para2, 164)):
+        for i, line in enumerate(para):
+            # First line indented (drop-cap style); the rest flush at the margin.
+            text(81 if i == 0 else 72, first_top + i * 11, line)
+    c.showPage()
+    c.save()
+
+
+def build_two_column_contents_fixture(path):
+    """A contents page laid out in two columns, entries with dot leaders."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "Contents", 18, "Helvetica-Bold")
+    left = ["Introduction", "Classes", "Skills", "Feats", "Spells"]
+    right = ["Helpless Defenders", "Interlude", "Incorporeality", "Influence", "Initiative"]
+    for i, (a, b) in enumerate(zip(left, right)):
+        top = 120 + i * 18
+        text(72, top, a)
+        text(72 + stringWidth(a, "Helvetica", 10) + 8, top, "." * 40)
+        text(285, top, str(i * 7 + 3))
+        text(320, top, b)
+        text(320 + stringWidth(b, "Helvetica", 10) + 8, top, "." * 30)
+        text(530, top, str(i * 7 + 40))
+    text(72, 300, "Methodology notes are real content.")
+    text(72, 312, "They must stay in the output here.")
+    c.showPage()
+    c.save()
+
+
+def build_folio_fixture(path):
+    """A folio (page number) sharing its visual line with the last body line."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    lines = [
+        "The last page of the chapter gathers",
+        "every thread of the argument into a",
+        "single careful summary of the findings.",
+    ]
+    for i, line in enumerate(lines):
+        text(72, 748 + i * 11, line)
+    text(36, 770, "20", 8)  # folio in the bottom margin, on the last line's baseline
+    c.showPage()
+    c.save()
+
+
+def build_sidebar_fixture(path):
+    """Prose wrapping beside a floated sidebar whose lines share baselines."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    main = [
+        "Main text flows around the",
+        "box and keeps its own",
+        "sentences together here for",
+        "the reader of this page.",
+    ]
+    for i, line in enumerate(main):
+        text(72, 120 + i * 12, line)
+        if i == 0:
+            text(350, 120, "Designer Notes", 9.5, "Helvetica-Bold")
+        else:
+            text(350, 120 + i * 12, f"\u2022 Side point {i} stays apart")
+    # Full-width lines below the box: the page has no usable column gutter.
+    text(72, 190, "After the box the text resumes at full width and runs")
+    text(72, 202, "on to the end of the page without any interruption.")
+    c.showPage()
+    c.save()
+
+
+def build_cross_column_fixture(path):
+    """A paragraph that continues from the left column into the right one."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "Methods", 16, "Helvetica-Bold")
+    left = [
+        "The survey covered twelve regional",
+        "offices and asked staff to rate",
+        "each service on a five point scale",
+    ]
+    right = [
+        "with results weighted by grade and",
+        "region in the final published tables.",
+    ]
+    for i, line in enumerate(left):
+        text(72, 110 + i * 13, line)
+    for i, line in enumerate(right):
+        text(330, 110 + i * 13, line)
+    # A new paragraph in the right column: capitalised and indented.
+    text(340, 150, "Results in brief were also")
+    text(330, 163, "shared with every office.")
+    c.showPage()
+    c.save()
+
+
 def build_image_only_fixture(path):
     """A page with drawn shapes but no text layer, like a scanned document."""
     width, height = A4

@@ -43,9 +43,15 @@ bulletins and academic papers.
   content: they are skipped, so they never split a table.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
-  including alternating left/right page headers. Bare page numbers are removed.
-  Table-of-contents and index blocks are removed, since their page references
-  mean nothing in a digital document.
+  including alternating left/right page headers. Bare page numbers are removed,
+  even when a folio shares its line with text. Table-of-contents and index
+  blocks are removed, including multi-column contents pages whose entries
+  share lines, since their page references mean nothing in a digital document.
+- **Floated sidebars and column breaks:** prose that wraps beside a sidebar
+  box is read as its own stream after the main text, not interleaved with it
+  line by line, and a paragraph that runs from the bottom of one column to
+  the top of the next is joined when it clearly continues (mid-word, or a
+  lowercase start after an unfinished line).
 
 ## Install
 

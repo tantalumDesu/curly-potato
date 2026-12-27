@@ -344,6 +344,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
         footnotes.extend(notes)
         consumed |= ids
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
+    body_lines = _split_sidebars(body_lines, order)
 
     blocks = _paragraphs(body_lines, body, order)
     for tb in ruled:
@@ -367,6 +368,65 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
                                        scope=("sectioned", note.scope) if note.scope else None))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
+
+
+SIDEBAR_GAP = 10.0  # horizontal gap (pt) that can separate two text streams on one line
+SIDEBAR_MIN_LINES = 3  # lines sharing a split position before it counts as a stream boundary
+SIDEBAR_SIDE = 2  # column value for lines split off into a floated sidebar
+
+
+def _split_sidebars(lines: list[Line], order: ReadingOrder) -> list[Line]:
+    """Split lines that carry two text streams (a floated sidebar beside prose).
+
+    A sidebar box makes the prose wrap beside it, so the two streams share
+    baselines and no column gutter exists. Their boundary is still visible as
+    a wide horizontal gap recurring at the same x on several lines. Lines are
+    split at that gap and the right-hand stream gets its own column value, so
+    its sentences read together after the main text instead of interleaving
+    with it line by line. Lines without such a persistent gap are untouched.
+    """
+    # Cluster gaps by the left edge of the word after the gap: that is the
+    # sidebar's fixed margin, whereas the gap centre moves with the prose.
+    gaps: list[tuple[float, int]] = []  # (left edge after the gap, line index)
+    for i, ln in enumerate(lines):
+        for a, b in zip(ln.words, ln.words[1:]):
+            if b.x0 - a.x1 >= SIDEBAR_GAP:
+                gaps.append((b.x0, i))
+    if not gaps:
+        return lines
+    gaps.sort()
+    clusters: list[list[tuple[float, int]]] = [[gaps[0]]]
+    for g in gaps[1:]:
+        if g[0] - clusters[-1][-1][0] <= 6.0:
+            clusters[-1].append(g)
+        else:
+            clusters.append([g])
+    best = max(clusters, key=lambda c: len({i for _, i in c}))
+    if len({i for _, i in best}) < SIDEBAR_MIN_LINES:
+        return lines
+    split_x = sum(c for c, _ in best) / len(best)
+
+    out: list[Line] = []
+    for ln in lines:
+        if ln.words and ln.words[0].x0 >= split_x - 2.0:
+            ln.side = SIDEBAR_SIDE  # wholly inside the sidebar stream
+            out.append(ln)
+            continue
+        cut = None
+        for k, (a, b) in enumerate(zip(ln.words, ln.words[1:])):
+            if b.x0 - a.x1 >= SIDEBAR_GAP and abs(b.x0 - split_x) <= 6.0:
+                cut = k
+                break
+        if cut is None:
+            out.append(ln)
+            continue
+        left = Line(ln.words[: cut + 1])
+        left.side = ln.side
+        right = Line(ln.words[cut + 1 :])
+        right.side = SIDEBAR_SIDE
+        out.extend([left, right])
+    out.sort(key=lambda ln: order.key_line(ln))
+    return out
 
 
 def _table_notes(text_lines, consumed, a, g, body, order, page: int):
@@ -426,9 +486,17 @@ def _margin_numbers(words: list, height: float) -> set:
             continue
         if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
             continue
-        if any(o is not w and abs(o.top - w.top) <= 2.0 for o in words):
+        neighbours = [o for o in words if o is not w and abs(o.top - w.top) <= 2.0]
+        if not neighbours:
+            out.add(id(w))
             continue
-        out.add(id(w))
+        # A folio can share its visual line with text (e.g. the last line of a
+        # column): it is still a page number when it sits in the extreme margin
+        # band, far from every other word on the line.
+        if w.top > 0.90 * height or w.bottom < 0.05 * height:
+            nearest = min(max(o.x0 - w.x1, w.x0 - o.x1) for o in neighbours)
+            if nearest > 18.0:
+                out.add(id(w))
     return out
 
 
@@ -451,11 +519,19 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
     cur: Optional[_Block] = None
     cur_group: Optional[tuple] = None
     # Left margin of each column (group): a first-line indent starts a paragraph.
-    margin: dict = {}
+    # The margin is the *typical* line start (the mode, in 2pt buckets), not the
+    # minimum: headings, drop caps and side matter can sit further left than the
+    # body text, and with the minimum every body line would look indented, so
+    # paragraphs would never join (the Monster Manual's layout hits exactly this).
+    starts: dict = {}
+    ends: dict = {}
     for ln in lines:
         if ln.words:
             g = order.group_line(ln)
-            margin[g] = min(margin.get(g, math.inf), ln.words[0].x0)
+            starts.setdefault(g, Counter())[round(ln.words[0].x0 / 2.0) * 2] += 1
+            ends.setdefault(g, Counter())[round(ln.x1 / 2.0) * 2] += 1
+    margin = {g: counts.most_common(1)[0][0] for g, counts in starts.items()}
+    right_edge = {g: counts.most_common(1)[0][0] for g, counts in ends.items()}
     for ln in lines:
         text = render_line(ln)
         group = order.group_line(ln)
@@ -467,6 +543,27 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
             level = 0
         gap = ln.top - cur.bottom if cur else math.inf
         same_group = cur is not None and group == cur_group
+        # A paragraph can run from the bottom of the left column to the top of
+        # the right one (same band, next column). It joins only on a clear
+        # continuation signal: the text above ends mid-word or mid-list, or
+        # this line starts lowercase after a line that did not end a sentence.
+        prev_text = render_line(cur.lines[-1]).rstrip() if cur is not None and cur.lines else ""
+        # Text wrapping around an illustration drifts gradually right, so every
+        # line can look indented; a line whose predecessor reached the column's
+        # typical right edge is a continuation however it starts.
+        prev_full = bool(
+            cur is not None and cur.lines and cur_group is not None
+            and cur.lines[-1].x1 >= right_edge.get(cur_group, math.inf) - ln.size
+        )
+        cross_column = (
+            cur is not None and cur_group is not None and cur.kind in ("para", "item")
+            and group[0] == cur_group[0] and cur_group[1] == 0 and group[1] == 1
+            and not _is_label_line(ln) and not indented
+            and (
+                prev_text.endswith(("-", ","))
+                or (text[:1].islower() and not prev_text.endswith((".", "!", "?")))
+            )
+        )
         if level:
             if cur and cur.kind == "heading" and cur.level == level and same_group and gap <= 0.8 * ln.size:
                 cur.lines.append(ln)
@@ -480,10 +577,23 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                          order=order.key_line(ln))
             blocks.append(cur)
         elif (
-            cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size
-            # Stat-block rows (``Hit Dice: ...``) follow one another on their own lines.
-            and not (_is_label_line(ln) and _starts_bold(cur.lines[0]))
-            and not indented
+            cur and cur.kind in ("para", "item") and not _is_label_line(ln)
+            and (
+                cross_column
+                or (
+                    same_group and gap <= 0.6 * ln.size
+                    # A wrapped stat value hangs indented under its label; a continuation
+                    # (lowercase, or after a trailing comma) still belongs to the row above.
+                    and (
+                        not indented
+                        or prev_full
+                        or (
+                            _starts_bold(cur.lines[0])
+                            and (text[:1].islower() or render_line(cur.lines[-1]).rstrip().endswith(","))
+                        )
+                    )
+                )
+            )
         ):
             cur.lines.append(ln)
             cur.bottom = ln.bottom
