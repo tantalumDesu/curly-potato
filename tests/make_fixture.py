@@ -128,3 +128,33 @@ def build_offset_header_fixture(path):
     text(90, 262, "Response rates were higher in every office.", 9.5)
     c.showPage()
     c.save()
+
+
+def build_two_column_fixture(path):
+    """Two columns of prose under a full-width heading, then a single-column page."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+    left_x, right_x = 72, 320
+    lorem = (
+        "The survey covered twelve regional offices and asked staff to rate each "
+        "service on a five point scale, with results weighted by grade and region."
+    ).split()
+
+    def para(x, top, words, per_line=5):
+        for i in range(0, len(words), per_line):
+            c.setFont("Helvetica", 9.5)
+            c.drawString(x, H - (top + (i // per_line) * 13), " ".join(words[i:i + per_line]))
+        return top + ((len(words) - 1) // per_line + 1) * 13
+
+    c.setFont("Helvetica-Bold", 16)
+    c.drawString(72, H - 80, "Methodology")
+    # Left column first, then right, both under the same band.
+    para(left_x, 110, ("LEFT " + " ".join(lorem)).split() * 2)
+    para(right_x, 110, ("RIGHT " + " ".join(lorem)).split() * 2)
+    c.setFont("Helvetica-Bold", 12)
+    c.drawString(72, H - 330, "Results in brief")
+    para(left_x, 350, ("LEFT " + " ".join(lorem)).split())
+    para(right_x, 350, ("RIGHT " + " ".join(lorem)).split())
+    c.showPage()
+    c.save()

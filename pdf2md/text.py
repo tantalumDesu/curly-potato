@@ -21,6 +21,7 @@ class Word:
     bottom: float
     size: float
     sup: bool = False  # True when the word is a superscript footnote marker
+    bold: bool = False
 
     @property
     def mid(self) -> float:
@@ -50,6 +51,12 @@ class Line:
     @property
     def mid(self) -> float:
         return sum(w.mid for w in self.words) / len(self.words)
+
+    @property
+    def bold(self) -> bool:
+        """True when most of the line's characters are bold."""
+        total = sum(len(w.text) for w in self.words) or 1
+        return sum(len(w.text) for w in self.words if w.bold) * 2 > total
 
     @property
     def size(self) -> float:

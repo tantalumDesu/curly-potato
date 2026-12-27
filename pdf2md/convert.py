@@ -23,7 +23,8 @@ from typing import Callable, Optional, Union
 import pdfplumber
 
 from .footnotes import DEF_RE, normalize_label
-from .tables import TableBlock, find_aligned_tables, find_ruled_tables, render_table
+from .layout import ReadingOrder, detect_gutter, group_columns
+from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
 
 
@@ -59,6 +60,7 @@ class _Block:
     kind: str  # para | item | heading | table
     top: float
     bottom: float
+    order: tuple = (0, 0, 0.0)  # (band, column, top): reading-order sort key
     lines: list[Line] = field(default_factory=list)
     level: int = 0
     table: Optional[TableBlock] = None
@@ -77,7 +79,7 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     with pdfplumber.open(str(path)) as pdf:
         pages: list[_Page] = []
         for i, page in enumerate(pdf.pages, start=1):
-            raw = page.extract_words(extra_attrs=["size"], x_tolerance=1.5)
+            raw = page.extract_words(extra_attrs=["size", "fontname"], x_tolerance=1.5)
             words = [
                 Word(
                     text=w["text"].replace("(cid:127)", "•"),  # bullet glyph missing from some fonts
@@ -86,6 +88,7 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
                     top=float(w["top"]),
                     bottom=float(w["bottom"]),
                     size=float(w.get("size") or 0.0),
+                    bold=_is_bold(str(w.get("fontname", ""))),
                 )
                 for w in raw
             ]
@@ -104,13 +107,35 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     return _assemble(layouts, opts)
 
 
+def _is_bold(fontname: str) -> bool:
+    name = fontname.lower()
+    return "bold" in name or "black" in name or "heavy" in name or "semibold" in name
+
+
 def _body_size(pages: list[_Page]) -> float:
-    """Most common font size, weighted by character count."""
+    """Most common size of running text, weighted by characters.
+
+    Only lines of six or more words count, so tables, captions and footnotes
+    (often set smaller) do not pull the estimate down.
+    """
     counter: Counter = Counter()
     for p in pages:
-        for w in p.words:
-            counter[round(w.size, 1)] += len(w.text)
+        for ln in group_lines(p.words):
+            if len(ln.words) >= 6:
+                counter[round(ln.size, 1)] += sum(len(w.text) for w in ln.words)
+    if not counter:
+        counter = Counter({round(w.size, 1): len(w.text) for p in pages for w in p.words})
     return counter.most_common(1)[0][0] if counter else 10.0
+
+
+def _local_body(lines: list[Line], default: float) -> float:
+    counter: Counter = Counter()
+    for ln in lines:
+        if len(ln.words) >= 6:
+            counter[round(ln.size, 1)] += sum(len(w.text) for w in ln.words)
+    if sum(counter.values()) < 200:  # too little running text on this page
+        return default
+    return counter.most_common(1)[0][0]
 
 
 def _norm_key(text: str) -> str:
@@ -149,15 +174,23 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     ruled = find_ruled_tables(p.obj, p.words, body) if use_lines else []
     ruled_boxes = [t.bbox for t in ruled]
     body_words = [w for w in p.words if not any(_in_box(w, b) for b in ruled_boxes)]
-    lines = group_lines(body_words)
+    gutter = detect_gutter(body_words)
+    lines = group_columns(body_words, gutter)
     flag_superscripts(lines)
+
+    # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
+    body = _local_body(lines, body)
+    order = ReadingOrder(lines, gutter)
+    lines.sort(key=lambda ln: order.key(ln.x0, ln.x1, ln.top))
 
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone
     footnotes: list[_Footnote] = []
     text_lines: list[Line] = []
     current: Optional[_Footnote] = None
+    current_group: Optional[tuple] = None
     for ln in lines:
+        group = order.group(ln.x0, ln.x1, ln.top)
         text = render_line(ln)
         small = ln.size < body * 0.92
         if small and ln.top >= zone:
@@ -170,32 +203,54 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
                     top=ln.top,
                     bottom=ln.bottom,
                 )
+                current_group = group
                 footnotes.append(current)
                 continue
-            if current is not None and ln.top - current.bottom < 1.5 * ln.size:
+            if current is not None and group == current_group and ln.top - current.bottom < 1.5 * ln.size:
                 current.parts.append(text)
                 current.bottom = ln.bottom
                 continue
         current = None
         text_lines.append(ln)
 
-    aligned = find_aligned_tables(text_lines, body) if use_text else []
+    # Borderless tables are searched within one band and column at a time, so
+    # that text from neighbouring columns is never joined into a row.
+    aligned: list[tuple[tuple, AlignedResult]] = []
+    if use_text:
+        groups: list[list[Line]] = []
+        for ln in text_lines:
+            g = order.group(ln.x0, ln.x1, ln.top)
+            if groups and order.group(groups[-1][0].x0, groups[-1][0].x1, groups[-1][0].top) == g:
+                groups[-1].append(ln)
+            else:
+                groups.append([ln])
+        for grp in groups:
+            g = order.group(grp[0].x0, grp[0].x1, grp[0].top)
+            for res in find_aligned_tables(grp, body):
+                aligned.append((g, res))
     consumed: set = set()
-    for a in aligned:
+    for _, a in aligned:
         consumed |= a.line_ids
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
 
-    tables = ruled + [a.table for a in aligned]
-    blocks = _paragraphs(body_lines, body)
-    for tb in tables:
-        blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb))
-    blocks.sort(key=lambda b: b.top)
+    blocks = _paragraphs(body_lines, body, order)
+    for tb in ruled:
+        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+    for g, a in aligned:
+        tb = a.table
+        key = order.key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
+        blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+    blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
 
 
 def _in_box(w: Word, box) -> bool:
     cx, cy = (w.x0 + w.x1) / 2, (w.top + w.bottom) / 2
     return box[0] <= cx <= box[2] and box[1] <= cy <= box[3]
+
+
+MAX_HEADING_WORDS = 12
 
 
 def _heading_level(ratio: float) -> int:
@@ -208,29 +263,40 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
-def _paragraphs(lines: list[Line], body: float) -> list[_Block]:
+def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Block]:
     blocks: list[_Block] = []
     cur: Optional[_Block] = None
+    cur_group: Optional[tuple] = None
     for ln in lines:
         text = render_line(ln)
-        level = _heading_level(ln.size / body if body else 1.0)
+        group = order.group(ln.x0, ln.x1, ln.top)
+        ratio = ln.size / body if body else 1.0
+        level = _heading_level(ratio)
+        # Headings are short, and either clearly larger than the text or bold.
+        if level and (len(text.split()) > MAX_HEADING_WORDS or (ratio < 1.25 and not ln.bold)):
+            level = 0
         gap = ln.top - cur.bottom if cur else math.inf
+        same_group = cur is not None and group == cur_group
         if level:
-            if cur and cur.kind == "heading" and cur.level == level and gap <= 0.8 * ln.size:
+            if cur and cur.kind == "heading" and cur.level == level and same_group and gap <= 0.8 * ln.size:
                 cur.lines.append(ln)
                 cur.bottom = ln.bottom
             else:
-                cur = _Block(kind="heading", level=level, top=ln.top, bottom=ln.bottom, lines=[ln])
+                cur = _Block(kind="heading", level=level, top=ln.top, bottom=ln.bottom, lines=[ln],
+                             order=order.key(ln.x0, ln.x1, ln.top))
                 blocks.append(cur)
         elif BULLET_RE.match(text):
-            cur = _Block(kind="item", top=ln.top, bottom=ln.bottom, lines=[ln])
+            cur = _Block(kind="item", top=ln.top, bottom=ln.bottom, lines=[ln],
+                         order=order.key(ln.x0, ln.x1, ln.top))
             blocks.append(cur)
-        elif cur and cur.kind in ("para", "item") and gap <= 0.6 * ln.size:
+        elif cur and same_group and cur.kind in ("para", "item") and gap <= 0.6 * ln.size:
             cur.lines.append(ln)
             cur.bottom = ln.bottom
         else:
-            cur = _Block(kind="para", top=ln.top, bottom=ln.bottom, lines=[ln])
+            cur = _Block(kind="para", top=ln.top, bottom=ln.bottom, lines=[ln],
+                         order=order.key(ln.x0, ln.x1, ln.top))
             blocks.append(cur)
+        cur_group = group
     return blocks
 
 

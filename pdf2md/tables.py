@@ -26,6 +26,7 @@ from .text import Line, Word, layout_words, render_line
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
 GUTTER_FACTOR = 1.5  # horizontal gap, in body font sizes, that separates two cells
 MAX_COLUMNS = 12
+MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
 # A first column made only of bullets or list numbers means a list, not a table.
 LIST_MARKER_RE = re.compile(r"^(?:[•●▪◦·\-–—*]|\(?\d{1,3}[.)]|\(?[a-zA-Z][.)])$")
 
@@ -233,6 +234,10 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
     words = [w for i in block for w in lines[i].words]
     tb = _build(cells_bbox, words, body, "text")
     if tb is None or tb.nrows < 2 or tb.ncols < 2 or tb.fill_ratio() < 0.5:
+        return None
+    # Real table cells are short. Long cells mean running text that happens to line up.
+    filled = [c for c in tb.origins() if not c.empty]
+    if filled and sum(len(_plain(c).split()) for c in filled) / len(filled) > MAX_CELL_WORDS:
         return None
     first_col = [row[0] for row in tb.grid]
     if tb.ncols <= 2 and all(c is not None and LIST_MARKER_RE.match(_plain(c)) for c in first_col):

@@ -66,8 +66,10 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 
 - **Scanned PDFs** have no text layer. The converter reports an error and does
   not run OCR. Run OCR first (for example `ocrmypdf`), then convert.
-- **Multi-column layouts** are read top to bottom across the full page width,
-  so columns can interleave. Single-column documents work best.
+- **Multi-column layouts** are read column by column within each band of
+  full-width content. Column gutters are found from word positions, so pages
+  with a table spanning the gutter, or with an unusual gutter such as a
+  table of contents, may be read less accurately.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.

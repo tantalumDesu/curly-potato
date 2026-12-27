@@ -138,3 +138,18 @@ def test_offset_headers_and_bullets(tmp_path):
     assert "- Satisfaction rose by four points overall." in md
     assert "- Response rates were higher in every office." in md
     assert "| •" not in md
+
+
+def test_two_column_page_reads_column_by_column(tmp_path):
+    from make_fixture import build_two_column_fixture
+
+    path = tmp_path / "columns.pdf"
+    build_two_column_fixture(path)
+    md = convert_pdf(path)
+    # Prose from the two columns must not be joined or tabled.
+    assert "|" not in md
+    assert md.startswith("# Methodology")
+    # Column-first reading: all LEFT text (including the left-column heading) before any RIGHT text.
+    assert md.rindex("LEFT") < md.index("RIGHT")
+    assert "Results in brief" in md
+    assert md.index("Results in brief") < md.index("RIGHT")
