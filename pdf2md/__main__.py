@@ -6,6 +6,7 @@ import argparse
 import os
 import sys
 import tempfile
+from contextlib import suppress
 from pathlib import Path
 
 from . import __version__
@@ -41,11 +42,24 @@ def _write_output(path: Path, markdown: str) -> None:
         os.chmod(tmp_name, mode)
         os.replace(tmp_name, path)
     except BaseException:
-        try:
+        with suppress(OSError):
             os.unlink(tmp_name)
-        except OSError:
-            pass
         raise
+
+
+def _configure_stdout() -> None:
+    """Write UTF-8 to stdout whatever the locale says.
+
+    Book output regularly carries characters outside the Windows ANSI code
+    pages (the sample booklet prints one), and with output redirected to a
+    file, Python encodes stdout with the locale encoding — so writing would
+    raise UnicodeEncodeError midway through the document, leaving a truncated
+    file. The Markdown itself is UTF-8 text, so say so explicitly.
+    """
+    out = sys.stdout
+    encoding = (getattr(out, "encoding", "") or "").lower().replace("-", "")
+    if encoding not in ("utf8", "") and hasattr(out, "reconfigure"):
+        out.reconfigure(encoding="utf-8", errors="replace")
 
 
 def main(argv=None) -> int:
@@ -99,6 +113,7 @@ def main(argv=None) -> int:
         "documents of 8+ pages, otherwise serial; 1 forces serial)",
     )
     args = parser.parse_args(argv)
+    _configure_stdout()
 
     try:
         opts = Options(

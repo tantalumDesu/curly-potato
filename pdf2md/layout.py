@@ -69,9 +69,11 @@ def _find_gutter(words: list[Word], min_gap: float, strict: bool) -> Optional[tu
             run_start = pos
         elif crossed > tolerance and run_start is not None:
             run = (run_start, pos)
-            if run[0] >= lo_mid and run[1] <= hi_mid and run[1] - run[0] >= min_gap:
-                if best is None or run[1] - run[0] > best[1] - best[0]:
-                    best = run
+            if (
+                run[0] >= lo_mid and run[1] <= hi_mid and run[1] - run[0] >= min_gap
+                and (best is None or run[1] - run[0] > best[1] - best[0])
+            ):
+                best = run
             run_start = None
     if best is None:
         return None

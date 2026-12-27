@@ -5,12 +5,12 @@ distances from the top of the page, which is easier to reason about here.
 """
 
 from reportlab.lib.pagesizes import A4
-from reportlab.pdfgen import canvas
 from reportlab.pdfbase.pdfmetrics import stringWidth
+from reportlab.pdfgen import canvas
 
 
 def build_fixture(path):
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
 
     def y(top):
@@ -31,7 +31,8 @@ def build_fixture(path):
     s1 = "Revenue grew strongly"
     text(72, 130, s1, 10)
     marker(72 + stringWidth(s1, "Helvetica", 10), 130, "1")
-    text(72 + stringWidth(s1 + "1", "Helvetica", 10) + 1, 130, " across all regions, while costs", 10)
+    text(72 + stringWidth(s1 + "1", "Helvetica", 10) + 1, 130,
+         " across all regions, while costs", 10)
     s2 = "remained broadly flat year on year."
     text(72, 144, s2, 10)
     marker(72 + stringWidth(s2, "Helvetica", 10), 144, "2")
@@ -99,7 +100,7 @@ def build_fixture(path):
 def build_offset_header_fixture(path):
     """Borderless table whose headers are offset from their numbers, a footnote
     marker inside a table cell, and a bulleted list that must not become a table."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -132,7 +133,7 @@ def build_offset_header_fixture(path):
 
 def build_two_column_fixture(path):
     """Two columns of prose under a full-width heading, then a single-column page."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
     left_x, right_x = 72, 320
@@ -162,7 +163,7 @@ def build_two_column_fixture(path):
 
 def build_toc_and_headers_fixture(path):
     """Contents page, then body pages whose running header alternates by page side."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -199,7 +200,7 @@ def build_split_table_fixture(path):
     holds a table with wrapped labels and shaded section rows."""
     from reportlab.lib import colors
 
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
 
     def y(top):
@@ -255,7 +256,7 @@ def build_section_table_fixture(path):
     with a bare page number at the foot of each page and numbered notes at the end."""
     from reportlab.lib.pagesizes import A4 as PAGE
 
-    width, height = PAGE
+    _, height = PAGE
     c = canvas.Canvas(str(path), pagesize=PAGE)
 
     def y(top):
@@ -326,7 +327,7 @@ def build_stat_matrix_fixture(path):
     that end in a colon (some with two words), values in one column each."""
     from reportlab.lib.pagesizes import A4 as PAGE
 
-    width, height = PAGE
+    _, height = PAGE
     c = canvas.Canvas(str(path), pagesize=PAGE)
 
     def text(x, top, s, font="Helvetica", size=9):
@@ -360,7 +361,7 @@ def build_duplicate_footnote_fixture(path):
     must resolve to the footnote-block note at the foot of the page, even
     though every printed marker is identical.
     """
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -396,7 +397,7 @@ def build_duplicate_footnote_fixture(path):
 
 def build_two_section_tables_fixture(path):
     """Two independent section-headed tables whose notes both print the marker "1"."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -438,7 +439,7 @@ def build_book_paragraph_fixture(path):
     The wrapped lines of a paragraph must join into one paragraph even though
     the heading starts further left than any body line.
     """
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -467,7 +468,7 @@ def build_book_paragraph_fixture(path):
 
 def build_two_column_contents_fixture(path):
     """A contents page laid out in two columns, entries with dot leaders."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -494,7 +495,7 @@ def build_two_column_contents_fixture(path):
 
 def build_folio_fixture(path):
     """A folio (page number) sharing its visual line with the last body line."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -516,7 +517,7 @@ def build_folio_fixture(path):
 
 def build_sidebar_fixture(path):
     """Prose wrapping beside a floated sidebar whose lines share baselines."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -545,7 +546,7 @@ def build_sidebar_fixture(path):
 
 def build_cross_column_fixture(path):
     """A paragraph that continues from the left column into the right one."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -576,7 +577,7 @@ def build_cross_column_fixture(path):
 
 def build_image_only_fixture(path):
     """A page with drawn shapes but no text layer, like a scanned document."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     # Filled blocks standing in for scanned page content; no text is drawn.
     for i in range(6):
@@ -590,7 +591,7 @@ def build_stat_block_fixture(path):
     'Label:' lines whose values follow on the same line, with a bare page number."""
     from reportlab.lib.pagesizes import A4 as PAGE
 
-    width, height = PAGE
+    _, height = PAGE
     c = canvas.Canvas(str(path), pagesize=PAGE)
 
     def text(x, top, s, font="Helvetica", size=9):
@@ -612,7 +613,7 @@ def build_stat_block_fixture(path):
 def build_three_column_contents_fixture(path):
     """A contents page in three tight columns (no detectable gutter), so the
     heading shares a line with the neighbouring columns' first entries."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -638,7 +639,7 @@ def build_three_column_contents_fixture(path):
 def build_index_continuation_fixture(path):
     """An index whose entries run off page 1 and finish at the top of page 2,
     followed by real content. The second page carries no heading."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -662,7 +663,7 @@ def build_index_continuation_fixture(path):
 def build_justified_stat_fixture(path):
     """A 3.0-style stat block whose Attacks/Damage lines carry wide justified
     gaps at the same x, mimicking the two-segment rows of epic monsters."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -688,7 +689,7 @@ def build_justified_stat_fixture(path):
 def build_shaded_table_fixture(path):
     """A borderless class table whose alternate rows are shaded with filled
     rectangles (the Epic Level Handbook style), with no drawn rules."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -715,7 +716,7 @@ def build_shaded_table_fixture(path):
 def build_wrapped_label_fixture(path):
     """Stat rows whose bold labels wrap before the colon, plus an all-bold
     title line that must stay separate from the label below it."""
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -747,7 +748,7 @@ def build_bottom_table_footnote_fixture(path):
     ("1 Feat, ...") is not a footnote either: notes begin at the margin.
     The genuine note ("1 Genuine note...") must still be collected.
     """
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -782,6 +783,175 @@ def build_bottom_table_footnote_fixture(path):
     c.save()
 
 
+def _strip_page(c, H, strips, start, x_cols=(72, 250, 428), size=8.3):
+    """Draw snaking roll-table strips: ``strips[j]`` lists entry names, numbered
+    from ``start + sum(len(s) for s in strips[:j])``."""
+
+    def text(x, top, s, fsize=size, font="Helvetica"):
+        c.setFont(font, fsize)
+        c.drawString(x, H - top, s)
+
+    for j, names in enumerate(strips):
+        x = x_cols[j]
+        text(x, 168, "d%")
+        text(x + 21, 168, "Feature/Furnishing")
+        first = start + sum(len(s) for s in strips[:j])
+        for i, name in enumerate(names):
+            top = 186 + i * 11
+            text(x, top, f"{first + i:02d}")
+            text(x + 21, top, name)
+
+
+def build_strip_gate_fixture(path, strips, start=1):
+    """A roll table that fails one of the strip-reader's plausibility gates.
+
+    ``strips`` is a list of per-strip entry-name lists; the gates under test
+    are: fewer than 16 entries in total, a sequence not starting at 0 or 1,
+    and a single strip (no snake). Such a table must stay plain text.
+    """
+    _, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "Random furnishings for the dungeon are listed")
+    text(72, 94, "in the table below, ready for the game master.")
+    _strip_page(c, H, strips, start, x_cols=(72, 250, 428)[:len(strips)])
+    text(72, 310, "After the table, the text continues with")
+    text(72, 324, "notes on how to use the furnishings.")
+    c.showPage()
+    c.save()
+
+
+def build_strip_table_short_fixture(path):
+    """Two strips of 7 and 8 entries: the whole table holds 15 entries, one
+    short of the 16-entry minimum, so it must not be read as a table."""
+    names = ["Alcove", "Altar", "Arch", "Arrow slit", "Balcony", "Barrel", "Bed"]
+    names2 = ["Bench", "Bookcase", "Brazier", "Cage", "Caldron", "Carpet", "Carving", "Casket"]
+    build_strip_gate_fixture(path, [names, names2])
+
+
+def build_strip_table_start2_fixture(path):
+    """Two strips of eight entries whose sequence starts at 2, not 0 or 1:
+    the strip reader's anchor gate must leave it as plain text."""
+    names = ["Alcove", "Altar", "Arch", "Arrow slit", "Balcony", "Barrel", "Bed", "Bench"]
+    names2 = ["Bookcase", "Brazier", "Cage", "Caldron", "Carpet", "Carving", "Casket", "Catwalk"]
+    build_strip_gate_fixture(path, [names, names2], start=2)
+
+
+def build_strip_single_fixture(path):
+    """A single strip of 16 entries: with no second strip to snake into, the
+    chain gate must leave it as plain text."""
+    names = ["Alcove", "Altar", "Arch", "Arrow slit", "Balcony", "Barrel", "Bed", "Bench",
+             "Bookcase", "Brazier", "Cage", "Caldron", "Carpet", "Carving", "Casket", "Catwalk"]
+    build_strip_gate_fixture(path, [names])
+
+
+def _stat_matrix_page(c, height, headers, rows=None, top=110):
+    """One stat-matrix page: bold column headers, bold 'Label:' rows, values.
+
+    One value column is drawn per header, from the row's values in order.
+    """
+
+    def text(x, top_, s, font="Helvetica", size=9):
+        c.setFont(font, size)
+        c.drawString(x, height - top_, s)
+
+    if rows is None:
+        rows = [
+            ("Hit Dice:", "1/2 d10 (2 hp)", "1d10+10 (15 hp)", "2d10+20 (31 hp)"),
+            ("Base Attack/Grapple:", "+0/–9", "+0/–4", "+1/+2"),
+            ("Attack:", "Slam +1 melee", "Slam +1 melee", "Slam +2 melee"),
+            ("Challenge Rating:", "1/2", "1", "2"),
+        ]
+    xs = (110, 230, 390)[:len(headers)]
+    for x, h in zip(xs, headers):
+        text(x, top, h, "Helvetica-Bold")
+    row_top = top + 14
+    for label, *vals in rows:
+        text(72, row_top, label, "Helvetica-Bold")
+        for x, v in zip(xs, vals):
+            text(x, row_top, v)
+        row_top += 12
+
+
+def build_two_matrix_tables_fixture(path):
+    """Two stat-matrix tables with the same header family and the same bold
+    row labels, but on pages 1 and 3 (page 2 holds unrelated prose).
+
+    Identical label sets recur across a monster book, so the reader must not
+    merge tables that are not adjacent: each page keeps its own table.
+    """
+    _, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    _stat_matrix_page(c, height, ("Animated Object, Tiny", "Animated Object, Small"))
+    c.showPage()
+    c.setFont("Helvetica", 9.5)
+    c.drawString(72, height - 110, "An unrelated page of prose sits between the two tables, so")
+    c.drawString(72, height - 124, "the two stat tables are more than one page apart.")
+    c.showPage()
+    _stat_matrix_page(c, height, ("Animated Object, Large", "Animated Object, Huge"))
+    c.showPage()
+    c.save()
+
+
+def build_matrix_continuation_fixture(path):
+    """One stat matrix whose columns continue onto the next page: page 1 has
+    the Tiny and Small blocks, page 2 repeats the labels and adds the Medium
+    block at the same position. The two chunks are adjacent, so they merge
+    into one table with a column per header."""
+    _, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    _stat_matrix_page(c, height, ("Animated Object, Tiny", "Animated Object, Small"))
+    c.showPage()
+    medium_rows = [
+        ("Hit Dice:", "4d10+40 (62 hp)"),
+        ("Base Attack/Grapple:", "+4/+13"),
+        ("Attack:", "Slam +8 melee"),
+        ("Challenge Rating:", "4"),
+    ]
+    _stat_matrix_page(c, height, ("Animated Object, Medium",), rows=medium_rows)
+    c.showPage()
+    c.save()
+
+
+def build_unicode_superscript_fixture(path):
+    """A section-headed table whose footnote marker is printed as a superscript
+    digit glyph ("¹") at body size, plus its "¹"-prefixed note.
+
+    A full-size Unicode superscript is its own marker: it must become a [^1]
+    reference even though it was never flagged as small raised text.
+    """
+    _, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "The table below lists the combat actions a character can take,")
+    text(72, 104, "the page each rule appears on, and notes below the table.")
+    text(72, 130, "Standard Action", 9, "Helvetica-Bold")
+    text(220, 130, "AoO", 9, "Helvetica-Bold")
+    text(250, 130, "Page", 9, "Helvetica-Bold")
+    label = "Attack (melee)"
+    text(72, 142, label)
+    # The marker: a body-size superscript digit glyph, raised like the small
+    # markers are (the raise keeps it a separate extracted word) but set at
+    # full size, so only the glyph itself marks it as a footnote reference.
+    c.setFont("Helvetica", 9)
+    c.drawString(72 + stringWidth(label, "Helvetica", 9), H - 142 + 4, "\u00b9")
+    text(220, 142, "No")
+    text(250, 142, "16")
+    text(72, 700, "\u00b9 This note explains the marker.", 7)
+    c.showPage()
+    c.save()
+
+
 def build_strip_table_fixture(path):
     """Roll tables whose entries snake down narrow strips across the page.
 
@@ -791,7 +961,7 @@ def build_strip_table_fixture(path):
     flowing text the strips interleave; a normal table reader finds no
     shared alignment in them.
     """
-    width, height = A4
+    _, height = A4
     c = canvas.Canvas(str(path), pagesize=A4)
     H = height
 
@@ -810,7 +980,8 @@ def build_strip_table_fixture(path):
     strips1 = [
         ["Alcove", "Altar", "Arch", "Arrow slit", "Balcony", "Barrel", "Bed", "Bench"],
         ["Bookcase", "Brazier", "Cage", "Caldron", "Carpet", "Carving", "Casket", "Catwalk"],
-        ["Chair", "Chandelier", "Charcoal bin", "Chasm", "Chest", "Chest of drawers", "Chute", "Workbench"],
+        ["Chair", "Chandelier", "Charcoal bin", "Chasm", "Chest", "Chest of drawers",
+         "Chute", "Workbench"],
     ]
     for x in (72, 250, 428):
         text(x, 168, "d%", 8.3, "Helvetica-Bold")
@@ -849,7 +1020,7 @@ def build_strip_table_fixture(path):
         ("Lens of detection", "3,500 gp"),
         ("Vestment, druid's", "3,750 gp"),
     ]
-    for x, pright, mkt in ((72, 270, 215), (330, 560, 473)):
+    for x, _pright, mkt in ((72, 270, 215), (330, 560, 473)):
         text(x, 168, "d%", 8.3, "Helvetica-Bold")
         text(x + 21, 168, "Item", 8.3, "Helvetica-Bold")
         text(mkt, 168, "Market Price", 8.3, "Helvetica-Bold")

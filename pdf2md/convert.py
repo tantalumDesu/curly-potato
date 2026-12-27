@@ -26,8 +26,8 @@ from typing import Callable, Optional, Union
 import pdfplumber
 from pdfplumber.utils.exceptions import PdfminerException
 
-from .footnotes import DEF_RE, normalize_label
 from .cleanup import strip_contents, strip_running_text
+from .footnotes import DEF_RE, normalize_label
 from .layout import ReadingOrder, detect_gutter, group_columns
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
@@ -42,14 +42,26 @@ from .tables import (
     find_ruled_tables,
     render_table,
 )
-from .text import BULLET_RE, Line, Word, clean_extracted_text, group_lines, flag_superscripts, render_line
+from .text import (
+    BULLET_RE,
+    Line,
+    Word,
+    clean_extracted_text,
+    flag_superscripts,
+    group_lines,
+    render_line,
+)
 
 _TABLE_STRATEGIES = frozenset({"auto", "lines", "text", "none"})
 
 
 def _is_fraction(value: object, upper: float) -> bool:
+    # bool is an int subclass, so without the explicit check True/False would
+    # pass the range test and silently mean 1.0/0.0.
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return False
     try:
-        return math.isfinite(value) and 0.0 <= value <= upper  # type: ignore[arg-type]
+        return math.isfinite(value) and 0.0 <= value <= upper
     except (OverflowError, TypeError):
         return False
 
@@ -166,7 +178,9 @@ def _page_words(page, opts: Options):
     """Extract one page's words. Returns (height, words, filtered page)."""
     # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
     page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
-    raw = page.extract_words(extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5)
+    raw = page.extract_words(
+        extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5
+    )
     height = float(page.height)
     if opts.strip_margins:
         # White text in the page margin is knocked out of a dark header band.
@@ -315,6 +329,15 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     else:
         pages, ruled_by_page = _extract_serial(path, npages, opts)
 
+    # The emptiness check runs on the extracted words, before the table
+    # readers consume any: a page (or whole document) whose text is entirely
+    # inside a detected table has no words left afterwards, but it converted.
+    if not any(p.words for p in pages):
+        raise ValueError(
+            f"{path}: no extractable text found. The PDF may be scanned "
+            "images; OCR is not supported."
+        )
+
     # One line grouping per page serves both the body-size estimate and
     # the running-text strip (each used to group the whole document).
     full_lines = [group_lines(p.words) for p in pages]
@@ -340,10 +363,6 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         for pr in preps
     ]
 
-    if not any(p.words for p in pages):
-        raise ValueError(
-            f"{path}: no extractable text found. The PDF may be scanned images; OCR is not supported."
-        )
     return _assemble(layouts, opts)
 
 
@@ -364,7 +383,13 @@ def _body_size(pages: list[_Page], full_lines: Optional[list] = None) -> float:
             if len(ln.words) >= 6:
                 counter[round(ln.size, 1)] += sum(len(w.text) for w in ln.words)
     if not counter:
-        counter = Counter({round(w.size, 1): len(w.text) for p in pages for w in p.words})
+        # No line carries six words (covers, title pages): fall back to the
+        # most common size over every word. The counts must accumulate per
+        # size; building the Counter from a dict would keep one word's char
+        # count per size and let a single long word outvote the body text.
+        for p in pages:
+            for w in p.words:
+                counter[round(w.size, 1)] += len(w.text)
     return counter.most_common(1)[0][0] if counter else 10.0
 
 
@@ -378,7 +403,9 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None, contents_open: bool = False):
+def _prepare(
+    p: _Page, body: float, opts: Options, boxes=(), ruled=None, contents_open: bool = False
+):
     """Prepare one page. Returns ``(_Prep, contents_still_open)`` — the second
     value tells the next page that a contents/index block runs onto it."""
     # Ruled tables are detected during extraction (in this process or the
@@ -401,14 +428,19 @@ def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None, content
     still_open = False
     if opts.strip_contents:
         lines, still_open = strip_contents(lines, order.line_col, local, continuing=contents_open)
-    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local), still_open
+    return (
+        _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local),
+        still_open,
+    )
 
 
 def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
     """Find stat-style matrix tables; their words are removed from the pages."""
     if not opts.matrix_tables or opts.table_strategy == "none":
         return {}
-    res = read_matrix([MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages])
+    res = read_matrix(
+        [MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages]
+    )
     for p in pages:
         gone = res.consumed.get(p.number)
         if gone:
@@ -420,7 +452,9 @@ def _strips(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
     """Find snaking strip tables; their words are removed from the pages."""
     if not opts.strip_tables or opts.table_strategy == "none":
         return {}
-    res = read_strips([MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages])
+    res = read_strips(
+        [MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages]
+    )
     for p in pages:
         gone = res.consumed.get(p.number)
         if gone:
@@ -656,7 +690,12 @@ def _table_notes(text_lines, consumed, a, g, body, order, page: int):
         # Notes begin at the table's left edge; a digit-led cell midway
         # across the table ("... 1 Feat, ...") is a row, not a note.
         at_edge = bool(ln.words) and ln.words[0].x0 - a.table.bbox[0] <= ln.size
-        if m and at_edge and ln.top - bottom <= 12 * ln.size and len(_segments(ln, GUTTER_FACTOR * body)) == 1:
+        if (
+            m
+            and at_edge
+            and ln.top - bottom <= 12 * ln.size
+            and len(_segments(ln, GUTTER_FACTOR * body)) == 1
+        ):
             current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
                                 parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom,
                                 scope=("table", id(a.table)))
@@ -800,7 +839,13 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
             )
         )
         if level:
-            if cur and cur.kind == "heading" and cur.level == level and same_group and gap <= 0.8 * ln.size:
+            if (
+                cur
+                and cur.kind == "heading"
+                and cur.level == level
+                and same_group
+                and gap <= 0.8 * ln.size
+            ):
                 cur.lines.append(ln)
                 cur.bottom = ln.bottom
             else:
@@ -825,7 +870,10 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                         or prev_full
                         or (
                             _starts_bold(cur.lines[0])
-                            and (text[:1].islower() or render_line(cur.lines[-1]).rstrip().endswith(","))
+                            and (
+                                text[:1].islower()
+                                or render_line(cur.lines[-1]).rstrip().endswith(",")
+                            )
                         )
                     )
                 )
@@ -962,19 +1010,24 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
                 chunks.append((
                     "heading",
                     "#" * b.level + " " + _join_lines(
-                        b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))
+                        b.lines, lambda marker, _r=resolve, _g=group_scope: _r(marker, (_g,))
                     ),
                 ))
             elif b.kind == "item":
                 text = BULLET_RE.sub(
-                    "", _join_lines(b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))),
+                    "",
+                    _join_lines(
+                        b.lines, lambda marker, _r=resolve, _g=group_scope: _r(marker, (_g,))
+                    ),
                     count=1,
                 )
                 chunks.append(("item", "- " + text))
             else:
                 chunks.append((
                     "para",
-                    _join_lines(b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))),
+                    _join_lines(
+                        b.lines, lambda marker, _r=resolve, _g=group_scope: _r(marker, (_g,))
+                    ),
                 ))
 
     # Blocks are separated by blank lines, except consecutive list items.

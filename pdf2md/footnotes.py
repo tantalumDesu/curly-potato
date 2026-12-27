@@ -17,9 +17,14 @@ DEF_RE = re.compile(
 )
 
 
+def sup_to_ascii(text: str) -> str:
+    """Turn superscript digit glyphs ("¹²") into plain digits ("12")."""
+    return text.translate(_SUP_TO_ASCII)
+
+
 def normalize_label(raw: str) -> str:
     """Turn a marker as printed ("¹", "(2)", "*") into a markdown-safe label."""
-    text = raw.translate(_SUP_TO_ASCII).strip().strip("().").strip()
+    text = sup_to_ascii(raw).strip().strip("().").strip()
     if text.isdigit():
         return text.lstrip("0") or "0"
     return "".join(_SYMBOL_NAMES.get(ch, "x") for ch in text) or "note"

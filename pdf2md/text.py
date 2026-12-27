@@ -168,7 +168,12 @@ def render_line(line: Line, resolve: Optional[Callable[[str], Optional[str]]] = 
     out: list[str] = []
     prev: Optional[Word] = None
     for w in line.words:
-        if prev is not None and not w.sup and (w.x0 - prev.x1) >= 1.0 and not joins_fragment(prev.text, w.text):
+        if (
+            prev is not None
+            and not w.sup
+            and (w.x0 - prev.x1) >= 1.0
+            and not joins_fragment(prev.text, w.text)
+        ):
             out.append(" ")
         if w.sup:
             label = resolve(w.text) if resolve else None

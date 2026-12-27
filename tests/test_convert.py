@@ -4,9 +4,9 @@ import sys
 from pathlib import Path
 
 import pytest
+from make_fixture import build_fixture
 
 import pdf2md
-from make_fixture import build_fixture
 from pdf2md import Options, convert_pdf
 from pdf2md.footnotes import DEF_RE, normalize_label
 
@@ -35,7 +35,10 @@ def md(fixture_pdf):
 def test_heading_and_paragraph(md):
     assert md.startswith("# Financial Summary")
     assert "# Outlook" in md
-    assert "Management expects growth to continue into the next financial year, subject to market conditions." in md
+    assert (
+        "Management expects growth to continue into the next financial year, "
+        "subject to market conditions."
+    ) in md
 
 
 def test_running_header_and_page_numbers_removed(md):
@@ -85,14 +88,14 @@ def test_keep_margins_option(fixture_pdf):
 
 def test_cli_writes_file(fixture_pdf, tmp_path):
     out = tmp_path / "out.md"
-    result = subprocess.run(
+    subprocess.run(
         [sys.executable, "-m", "pdf2md", str(fixture_pdf), "-o", str(out), "--page-markers"],
         capture_output=True,
         text=True,
         cwd=str(tmp_path.parent),
         env=_cli_env(),
+        check=True,
     )
-    assert result.returncode == 0, result.stderr
     text = out.read_text(encoding="utf-8")
     assert "<!-- page 1 -->" in text and "<!-- page 2 -->" in text
 
@@ -103,6 +106,7 @@ def test_cli_missing_file_returns_error(tmp_path):
         capture_output=True,
         text=True,
         env=_cli_env(),
+        check=False,  # the missing file must exit 1, checked below
     )
     assert result.returncode == 1
     assert "error:" in result.stderr
@@ -118,6 +122,22 @@ def test_package_version_matches_installed_metadata():
     assert pdf2md.__version__ == expected
 
 
+def test_cli_stdout_is_utf8_even_when_the_locale_is_not(fixture_pdf, monkeypatch):
+    # Book output carries characters outside the Windows ANSI code pages;
+    # with output redirected, Python would encode stdout with the locale
+    # encoding and crash midway. The CLI reconfigures stdout to UTF-8.
+    import io
+
+    from pdf2md.__main__ import main
+
+    buf = io.BytesIO()
+    wrapper = io.TextIOWrapper(buf, encoding="cp1252")
+    monkeypatch.setattr(sys, "stdout", wrapper)
+    assert main([str(fixture_pdf)]) == 0
+    wrapper.flush()
+    assert "# Financial Summary" in buf.getvalue().decode("utf-8")
+
+
 def test_cli_version_flag(capsys):
     from pdf2md.__main__ import main
 
@@ -129,6 +149,7 @@ def test_cli_version_flag(capsys):
 
 def test_image_only_pdf_reports_no_extractable_text(tmp_path, capsys):
     from make_fixture import build_image_only_fixture
+
     from pdf2md.__main__ import main
 
     path = tmp_path / "scanned.pdf"
@@ -165,11 +186,15 @@ def test_atomic_write_replaces_and_preserves_on_failure(tmp_path, monkeypatch):
         {"table_strategy": None},
         {"footnote_zone": -0.1},
         {"footnote_zone": 1.1},
+        {"footnote_zone": True},
+        {"footnote_zone": False},
+        {"footnote_zone": [0.5]},
         {"footnote_zone": float("nan")},
         {"footnote_zone": float("inf")},
         {"footnote_zone": "0.5"},
         {"margin": -0.1},
         {"margin": 0.51},
+        {"margin": True},
         {"workers": 0},
         {"workers": -2},
         {"workers": 1.5},
@@ -181,6 +206,12 @@ def test_invalid_options_are_rejected(kwargs):
         Options(**kwargs)
 
 
+def test_options_accept_int_fractions():
+    # Whole numbers are fine for the fraction options; bools are not.
+    opts = Options(footnote_zone=1, margin=0)
+    assert opts.footnote_zone == 1 and opts.margin == 0
+
+
 def test_parallel_extraction_matches_serial(fixture_pdf):
     serial = convert_pdf(fixture_pdf, Options(workers=1))
     parallel = convert_pdf(fixture_pdf, Options(workers=2))
@@ -189,13 +220,13 @@ def test_parallel_extraction_matches_serial(fixture_pdf):
 
 def test_cli_workers_flag(fixture_pdf, tmp_path):
     out = tmp_path / "out.md"
-    result = subprocess.run(
+    subprocess.run(
         [sys.executable, "-m", "pdf2md", str(fixture_pdf), "-o", str(out), "--workers", "2"],
         capture_output=True,
         text=True,
         env=_cli_env(),
+        check=True,
     )
-    assert result.returncode == 0, result.stderr
     assert out.read_text(encoding="utf-8") == convert_pdf(fixture_pdf, Options(workers=1))
 
 
@@ -271,6 +302,7 @@ def test_matrix_and_sectioned_options_are_independent(tmp_path):
 
 def test_cli_matrix_flag_switches_are_independent(tmp_path, capsys):
     from make_fixture import build_stat_matrix_fixture
+
     from pdf2md.__main__ import main
 
     stats = tmp_path / "stats.pdf"
@@ -415,7 +447,10 @@ def test_section_table_across_columns_and_pages(tmp_path):
     # Section rows, groups and wrapped labels.
     assert "| Standard Action |  | Activate magic item |  |  |" in md
     assert "| Standard Action | Activate magic item | Command | No | 84 |" in md
-    assert "| Standard Action |  | Cast touch spell (1 round casting time) and touch one target | Yes | 126 |" in md
+    assert (
+        "| Standard Action |  | Cast touch spell (1 round casting time) "
+        "and touch one target | Yes | 126 |"
+    ) in md
     # A section that repeats at the top of the next column is not duplicated.
     assert md.count("| Move Action |") == 3
     assert "| Move Action |  | Sheathe weapon | Yes | — |" in md
@@ -529,7 +564,8 @@ def test_contents_entries_sharing_a_line_are_removed():
     fragment = line([word("62", 300, 30)], 30, side=1)  # page number in the other column
     prose = line(
         [word(w, i * 15, 90) for i, w in enumerate(
-            "Real body text follows the contents block and must be kept here always.".split())],
+            "Real body text follows the contents block and must be kept here always.".split()
+        )],
         90,
     )
     lines = [heading, *entries, fragment, prose]
@@ -557,7 +593,10 @@ def test_sidebar_text_does_not_interleave_with_prose(tmp_path):
     build_sidebar_fixture(path)
     md = convert_pdf(path)
     # The main sentences arrive whole, with no sidebar words inside them.
-    assert "Main text flows around the box and keeps its own sentences together here for the reader of this page." in md
+    assert (
+        "Main text flows around the box and keeps its own sentences together "
+        "here for the reader of this page."
+    ) in md
     assert "Side point 1 stays apart" in md
     assert md.index("Main text flows") < md.index("Side point")
 
@@ -569,7 +608,10 @@ def test_paragraph_continues_across_columns(tmp_path):
     build_cross_column_fixture(path)
     md = convert_pdf(path)
     # The sentence started in the left column finishes in the right one.
-    assert "each service on a five point scale with results weighted by grade and region in the final published tables." in md
+    assert (
+        "each service on a five point scale with results weighted by grade "
+        "and region in the final published tables."
+    ) in md
     # A capitalised, indented first line in the right column stays a new paragraph.
     assert "Results in brief were also shared with every office." in md
     assert "tables.\n\nResults in brief" in md
@@ -653,7 +695,7 @@ def test_small_table_at_page_bottom_is_not_harvested_as_footnotes(tmp_path):
     path = tmp_path / "bottom_table.pdf"
     build_bottom_table_footnote_fixture(path)
     md = convert_pdf(path)
-    defs = [l for l in md.splitlines() if l.startswith("[^")]
+    defs = [ln for ln in md.splitlines() if ln.startswith("[^")]
     # The numeric rows stay a table on the page...
     assert "| 0 | — | — | — | Inspire competence |" in md
     assert "| 2 | 1 | 0 | — | Suggestion |" in md
@@ -740,11 +782,91 @@ def test_cli_no_strip_tables_flag(tmp_path):
     src = tmp_path / "strips.pdf"
     build_strip_table_fixture(src)
     out = tmp_path / "out.md"
-    result = subprocess.run(
+    subprocess.run(
         [sys.executable, "-m", "pdf2md", str(src), "-o", str(out), "--no-strip-tables"],
         capture_output=True,
         text=True,
         env=_cli_env(),
+        check=True,
     )
-    assert result.returncode == 0, result.stderr
     assert "| 01 | Alcove |" not in out.read_text(encoding="utf-8")
+
+
+def test_strip_gate_boundary_cases_stay_text(tmp_path):
+    # The strip reader's plausibility gates: a table one entry short of the
+    # 16-entry minimum, a sequence starting at 2, and a single strip with no
+    # snake all stay plain text (see tests/test_strips.py for the unit pins).
+    from make_fixture import (
+        build_strip_single_fixture,
+        build_strip_table_short_fixture,
+        build_strip_table_start2_fixture,
+    )
+
+    for build in (
+        build_strip_table_short_fixture,
+        build_strip_table_start2_fixture,
+        build_strip_single_fixture,
+    ):
+        path = tmp_path / f"{build.__name__}.pdf"
+        build(path)
+        md = convert_pdf(path)
+        assert "| 01 |" not in md, build.__name__
+        assert "Alcove" in md, build.__name__
+
+
+def test_matrix_tables_with_identical_labels_on_distant_pages_stay_separate(tmp_path):
+    # The same header family and row-label set recur across a monster book;
+    # tables more than one page apart must not merge into one (the merge rule
+    # only chains adjacent chunks: beside the previous chunk on the same page,
+    # or directly below it on the next page).
+    from make_fixture import build_two_matrix_tables_fixture
+
+    path = tmp_path / "twomatrix.pdf"
+    build_two_matrix_tables_fixture(path)
+    md = convert_pdf(path, Options(page_markers=True))
+    before, rest = md.split("<!-- page 2 -->", 1)
+    assert "|  | Animated Object, Tiny | Animated Object, Small |" in before
+    assert "|  | Animated Object, Large | Animated Object, Huge |" in rest
+    def seps(text):
+        return sum(1 for ln in text.splitlines() if ln.startswith("| ---"))
+
+    assert seps(before) == 1 and seps(rest) == 1
+
+
+def test_matrix_continuation_on_the_next_page_merges(tmp_path):
+    # The positive case: a chunk repeating the labels at the same position on
+    # the next page joins the table, adding its column. Page 2's words are all
+    # consumed by the table, which must not be mistaken for a scanned PDF.
+    from make_fixture import build_matrix_continuation_fixture
+
+    path = tmp_path / "cont.pdf"
+    build_matrix_continuation_fixture(path)
+    md = convert_pdf(path, Options(page_markers=True))
+    assert sum(1 for ln in md.splitlines() if ln.startswith("| ---")) == 1
+    assert "|  | Animated Object, Tiny | Animated Object, Small | Animated Object, Medium |" in md
+    assert "| Hit Dice: | 1/2 d10 (2 hp) | 1d10+10 (15 hp) | 4d10+40 (62 hp) |" in md
+
+
+def test_unicode_superscript_marker_becomes_a_reference(tmp_path):
+    # A footnote marker printed as a superscript digit glyph ("¹") at body
+    # size announces itself by its characters, not by its size or position.
+    from make_fixture import build_unicode_superscript_fixture
+
+    path = tmp_path / "uni.pdf"
+    build_unicode_superscript_fixture(path)
+    md = convert_pdf(path)
+    assert "| Standard Action |  | Attack (melee)[^1] | No | 16 |" in md
+    assert "[^1]: This note explains the marker." in md
+
+
+def test_body_size_fallback_accumulates_every_word():
+    # Documents with no six-word line fall back to the most common word size
+    # over all words; the counts must accumulate per size, not keep one word's
+    # character count (a single long word must not outvote the body text).
+    import pdf2md.convert as convert_mod
+    from pdf2md.text import Word
+
+    words = [Word("x", 0, 5, 10.0 * i, 10.0 * i + 9, 9.0) for i in range(20)]
+    words.append(Word("a long word here", 0, 80, 500, 507, 7.0))
+    pages = [convert_mod._Page(number=1, height=800.0, words=words)]
+    assert convert_mod._body_size(pages) == 9.0

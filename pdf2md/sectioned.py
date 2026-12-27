@@ -24,12 +24,13 @@ import re
 from dataclasses import dataclass, field
 from typing import Callable, Optional
 
-from .text import Line, Word, joins_fragment
+from .footnotes import sup_to_ascii
+from .text import SUPERSCRIPT_DIGITS, Line, Word, joins_fragment
 
 HEADER_WORDS = {"AoO", "Page"}
 AOO_RE = re.compile(r"^(?:Yes|No|Maybe)\*?$")
 PAGE_RE = re.compile(r"^(?:\d{1,3}|—)$")
-SUP_RE = re.compile(r"^(\d{1,3}|[*†‡§¶]{1,3})([,.;]?)$")
+SUP_RE = re.compile(r"^(\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})([,.;]?)$")
 CONJUNCTIONS = {"or", "and", "of", "the", "a", "an", "to", "with", "in", "on", "for", "from"}
 INDENT_STEP = 6.0  # indentation (pt) at which a row counts as one level deeper
 NOTE_HANG = 4.0  # continuation lines of a note sit at least this far right of its number
@@ -81,6 +82,15 @@ def _plain(words: list[Word]) -> str:
     return " ".join(w.text for w in words)
 
 
+def _is_sup_marker(w: Word) -> bool:
+    """True when a word is a superscript marker.
+
+    Either it was flagged small and raised, or it is printed with superscript
+    digit glyphs (¹, ², …), which announce themselves whatever their size.
+    """
+    return w.sup or (bool(w.text) and all(ch in SUPERSCRIPT_DIGITS for ch in w.text))
+
+
 def _is_header_word(w: Word) -> bool:
     return re.sub(r"\d+$", "", w.text) in HEADER_WORDS and not w.sup
 
@@ -98,13 +108,15 @@ def _render(words: list[Word], body: float) -> str:
         attached = prev is not None and (w.x0 - prev.x1) < 2.0
         small = w.size < 0.85 * body
         m = SUP_RE.match(w.text)
-        if attached and (w.sup or small) and m:
+        if attached and (small or _is_sup_marker(w)) and m:
             sep = " " if prev_tail else ""
-            out.append(f"{sep}[^{m.group(1)}]{m.group(2)}")
+            out.append(f"{sep}[^{sup_to_ascii(m.group(1))}]{m.group(2)}")
             prev_tail = m.group(2)
             prev = w
             continue
-        if prev is not None and not (not w.sup and joins_fragment(prev.text, w.text) and prev_tail == ""):
+        if prev is not None and not (
+            not w.sup and joins_fragment(prev.text, w.text) and prev_tail == ""
+        ):
             out.append(" ")
         out.append(w.text)
         prev_tail = ""
@@ -114,7 +126,7 @@ def _render(words: list[Word], body: float) -> str:
 
 def _values(words: list[Word]) -> tuple[list[Word], str, str]:
     """Split a line into (label words, aoo, page). Empty aoo/page when absent."""
-    plain = [w for w in words if not w.sup]
+    plain = [w for w in words if not _is_sup_marker(w)]
     if len(plain) >= 2 and AOO_RE.match(plain[-2].text) and PAGE_RE.match(plain[-1].text):
         idx = words.index(plain[-2])
         return words[:idx], plain[-2].text, plain[-1].text
@@ -219,7 +231,7 @@ def _start_run(seq: list[_Entry], i: int) -> Optional[int]:
     return None
 
 
-def _is_page_number(e: "_Entry") -> bool:
+def _is_page_number(e: _Entry) -> bool:
     """A bare number in the top or bottom margin of a page."""
     if not re.fullmatch(r"\d{1,4}", e.text.strip()):
         return False
@@ -298,9 +310,13 @@ def _read_run(seq: list[_Entry], start: int, pages: list[PageInfo]) -> tuple[_Ru
             continue
         # valueless, not bold
         if run.in_notes:
-            if e.text.split(" ")[0] == str(run.expected):
+            if sup_to_ascii(e.text.split(" ")[0]) == str(run.expected):
                 run.expected += 1
-                note = Note(label=str(run.expected - 1), text=_render(ln.words[1:], body), page=e.page.number)
+                note = Note(
+                    label=str(run.expected - 1),
+                    text=_render(ln.words[1:], body),
+                    page=e.page.number,
+                )
                 run.notes.append((e.page, note, ln.x0))
                 run.note_x = ln.x0
                 run.take(e.page, ln)
@@ -313,9 +329,15 @@ def _read_run(seq: list[_Entry], start: int, pages: list[PageInfo]) -> tuple[_Ru
                 i += 1
                 continue
             break  # back to ordinary text
-        if e.text.split(" ")[0] == "1" and run.expected == 1 and not run.pending:
+        if sup_to_ascii(e.text.split(" ")[0]) == "1" and run.expected == 1 and not run.pending:
             run.in_notes = True
-            run.notes.append((e.page, Note(label="1", text=_render(ln.words[1:], body), page=e.page.number), ln.x0))
+            run.notes.append(
+                (
+                    e.page,
+                    Note(label="1", text=_render(ln.words[1:], body), page=e.page.number),
+                    ln.x0,
+                )
+            )
             run.note_x = ln.x0
             run.expected = 2
             run.take(e.page, ln)
@@ -382,10 +404,11 @@ def _emit(run: _Run, pages: list[PageInfo], ex: Extraction, run_number: int = 0)
         hl = run.header_line.words
         for k, w in enumerate(hl):
             if _is_header_word(w) and w.text.startswith("AoO"):
-                if k + 1 < len(hl) and hl[k + 1].sup:
-                    m = SUP_RE.match(hl[k + 1].text)
+                nxt = hl[k + 1] if k + 1 < len(hl) else None
+                if nxt is not None and _is_sup_marker(nxt):
+                    m = SUP_RE.match(nxt.text)
                     if m:
-                        header[3] = f"AoO[^{m.group(1)}]"
+                        header[3] = f"AoO[^{sup_to_ascii(m.group(1))}]"
     lines_md = [
         "| " + " | ".join(header) + " |",
         "| " + " | ".join(["---"] * len(header)) + " |",

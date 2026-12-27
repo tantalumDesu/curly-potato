@@ -13,7 +13,8 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
-from typing import Callable, Hashable
+from collections.abc import Hashable
+from typing import Callable
 
 from .text import BULLET_RE, Line, group_lines, render_line
 
@@ -23,7 +24,9 @@ RECURRING_MIN_SHARE = 0.1  # a header word must appear near the edge on this sha
 # (low on purpose: left and right page headers each appear on only half the pages)
 
 CONTENTS_HEADING_RE = re.compile(r"^(table of )?contents$|^index( of .*)?$", re.IGNORECASE)
-ENTRY_TAIL_RE = re.compile(r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*[-–,]\s*(\d+|[ivxlc]+))*\s*,?$", re.IGNORECASE)
+ENTRY_TAIL_RE = re.compile(
+    r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*[-–,]\s*(\d+|[ivxlc]+))*\s*,?$", re.IGNORECASE
+)
 MIN_ENTRIES = 3  # entry lines needed after a contents/index heading
 
 
@@ -79,7 +82,8 @@ LEADER_TAIL_RE = re.compile(r"(?:\.\s*){3,}$")
 
 
 def _is_entry(line: Line) -> bool:
-    """A contents/index line: ends in a page reference, or is a short fragment that is not a sentence."""
+    """A contents/index line: ends in a page reference, or is a short
+    fragment that is not a sentence."""
     text = render_line(line).strip()
     # A dot leader is unmistakable, however long the line: on multi-column
     # contents pages two entries can share one line, and a page number can be
@@ -177,7 +181,10 @@ def strip_contents(
             ln = lines[i]
             text = render_line(ln)
             if (
-                (ln.size >= 1.25 * body and not (LEADER_RE.search(text) or LEADER_TAIL_RE.search(text)))
+                (
+                    ln.size >= 1.25 * body
+                    and not (LEADER_RE.search(text) or LEADER_TAIL_RE.search(text))
+                )
                 or (len(ln.words) > 12 and not _is_entry(ln))
                 or BULLET_RE.match(text)
             ):
@@ -207,9 +214,12 @@ def strip_contents(
                 # short fragments across the block's whole vertical span.
                 bottom = max((lines[m].bottom for m in members), default=lines[i].bottom)
                 for k, ln in enumerate(lines):
-                    if k not in drop and lines[i].top - 2.0 <= ln.top <= bottom + 2.0:
-                        if _is_entry(ln) or len(ln.words) <= 3:
-                            drop.add(k)
+                    if (
+                        k not in drop
+                        and lines[i].top - 2.0 <= ln.top <= bottom + 2.0
+                        and (_is_entry(ln) or len(ln.words) <= 3)
+                    ):
+                        drop.add(k)
                 i = end + 1
                 continue
         i += 1
@@ -220,7 +230,10 @@ def strip_contents(
 
 
 def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
-    """Scan a contents block from its heading. Returns (last index, indices to drop, entry count)."""
+    """Scan a contents block from its heading.
+
+    Returns (last index, indices to drop, entry count).
+    """
     group = group_of(lines[start])
     members: list[int] = []
     entries = 0
