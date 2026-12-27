@@ -16,11 +16,13 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Optional, Union
 
 import pdfplumber
+from pdfplumber.utils.exceptions import PdfminerException
 
 from .footnotes import DEF_RE, normalize_label
 from .cleanup import strip_contents, strip_running_text
@@ -28,7 +30,16 @@ from .layout import ReadingOrder, detect_gutter, group_columns
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
 from .tables import NOTE_RE, AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
-from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
+from .text import BULLET_RE, Line, Word, clean_extracted_text, group_lines, flag_superscripts, render_line
+
+_TABLE_STRATEGIES = frozenset({"auto", "lines", "text", "none"})
+
+
+def _is_fraction(value: object, upper: float) -> bool:
+    try:
+        return math.isfinite(value) and 0.0 <= value <= upper  # type: ignore[arg-type]
+    except (OverflowError, TypeError):
+        return False
 
 
 @dataclass
@@ -40,6 +51,16 @@ class Options:
     page_markers: bool = False  # emit <!-- page N --> comments between pages
     strip_contents: bool = True  # drop table-of-contents and index blocks
     sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
+    matrix_tables: bool = True  # read stat-style matrix tables (independent of sectioned_tables)
+
+    def __post_init__(self) -> None:
+        if self.table_strategy not in _TABLE_STRATEGIES:
+            choices = ", ".join(sorted(_TABLE_STRATEGIES))
+            raise ValueError(f"table_strategy must be one of: {choices}")
+        if not _is_fraction(self.footnote_zone, 1.0):
+            raise ValueError("footnote_zone must be a number between 0 and 1")
+        if not _is_fraction(self.margin, 0.5):
+            raise ValueError("margin must be a number between 0 and 0.5")
 
 
 @dataclass
@@ -58,7 +79,8 @@ class _Footnote:
     top: float
     bottom: float
     label: str = ""
-    fixed: bool = False  # label is printed in the source and must be kept as is
+    fixed: bool = False  # label belongs to a scoped reader (sectioned tables), not a page note
+    scope: Optional[tuple] = None  # source this note belongs to: column group, table, or run
 
 
 @dataclass
@@ -71,6 +93,7 @@ class _Block:
     level: int = 0
     table: Optional[TableBlock] = None
     text: str = ""  # pre-rendered Markdown (kind == "markdown")
+    footnote_scope: Optional[tuple] = None  # source whose notes this block's markers cite first
 
 
 @dataclass
@@ -104,10 +127,33 @@ def _is_white(color) -> bool:
     return False
 
 
+@contextmanager
+def _open_pdf(path: Union[str, Path]):
+    """Open a PDF, presenting parser failures as ``ValueError``.
+
+    pdfplumber otherwise leaks pdfminer's exception type to callers, forcing
+    every consumer to depend on an implementation detail of the PDF parser.
+    Errors raised while lazily reading pages inside the ``with`` block are
+    normalised in the same way. File-system errors (``OSError``) pass through.
+    """
+    try:
+        with pdfplumber.open(str(path)) as pdf:
+            yield pdf
+    except PdfminerException as exc:
+        raise ValueError(f"{path}: could not read PDF ({exc})") from exc
+
+
 def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> str:
-    """Convert a PDF file to a Markdown string."""
+    """Convert a PDF file to a Markdown string.
+
+    Raises:
+        OSError: the file cannot be opened or read (missing file, permissions).
+        ValueError: the PDF cannot be parsed (corrupt or encrypted input), or
+            it contains no extractable text — for example a scanned document,
+            which needs OCR before conversion.
+    """
     opts = options or Options()
-    with pdfplumber.open(str(path)) as pdf:
+    with _open_pdf(path) as pdf:
         pages: list[_Page] = []
         for i, page in enumerate(pdf.pages, start=1):
             # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
@@ -124,7 +170,7 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
                 ]
             words = [
                 Word(
-                    text=w["text"].replace("(cid:127)", "•"),  # bullet glyph missing from some fonts
+                    text=clean_extracted_text(w["text"]),
                     x0=float(w["x0"]),
                     x1=float(w["x1"]),
                     top=float(w["top"]),
@@ -215,7 +261,7 @@ def _prepare(p: _Page, body: float, opts: Options, boxes=()) -> _Prep:
 
 def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
     """Find stat-style matrix tables; their words are removed from the pages."""
-    if not opts.sectioned_tables or opts.table_strategy == "none":
+    if not opts.matrix_tables or opts.table_strategy == "none":
         return {}
     res = read_matrix([MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages])
     for p in pages:
@@ -262,6 +308,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
                     parts=[m.group(2)],
                     top=ln.top,
                     bottom=ln.bottom,
+                    scope=("group", p.number, group[0], group[1]),
                 )
                 current_group = group
                 footnotes.append(current)
@@ -305,16 +352,19 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
     for g, a in aligned:
         tb = a.table
         key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
-        blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+        blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key,
+                             footnote_scope=("table", id(tb))))
     for bbox, text in matrix_blocks:
         key = order.box_key(bbox[0], bbox[1], bbox[2])
         blocks.append(_Block(kind="markdown", top=bbox[2], bottom=bbox[3], order=key, text=text))
     if extra:
-        for key, text in extra.blocks.get(p.number, []):
-            blocks.append(_Block(kind="markdown", top=key[2], bottom=key[2], order=key, text=text))
+        for key, text, scope in extra.blocks.get(p.number, []):
+            blocks.append(_Block(kind="markdown", top=key[2], bottom=key[2], order=key, text=text,
+                                 footnote_scope=("sectioned", scope) if scope else None))
         for note in extra.notes.get(p.number, []):
             footnotes.append(_Footnote(raw=note.label, page=p.number, parts=[note.text],
-                                       top=0.0, bottom=0.0, fixed=True))
+                                       top=0.0, bottom=0.0, fixed=True,
+                                       scope=("sectioned", note.scope) if note.scope else None))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
 
@@ -334,7 +384,8 @@ def _table_notes(text_lines, consumed, a, g, body, order, page: int):
         m = NOTE_RE.match(text)
         if m and ln.top - bottom <= 12 * ln.size:
             current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
-                                parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom)
+                                parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom,
+                                scope=("table", id(a.table)))
             found.append(current)
             ids.add(id(ln))
         elif current is not None and ln.top - current.bottom < 1.5 * ln.size:
@@ -462,50 +513,123 @@ def _join_texts(texts: list[str]) -> str:
     return re.sub(r"[ \t]{2,}", " ", out)
 
 
+_FOOTNOTE_REF_RE = re.compile(r"\[\^([^\]]+)\]")
+
+
+def _rewrite_footnote_refs(text: str, resolve: Callable[[str], Optional[str]]) -> str:
+    """Point pre-rendered ``[^n]`` references (sectioned tables) at unique labels."""
+    def repl(match: re.Match) -> str:
+        label = resolve(match.group(1))
+        return f"[^{label}]" if label else match.group(0)
+
+    return _FOOTNOTE_REF_RE.sub(repl, text)
+
+
+class _FootnoteResolver:
+    """Maps a printed marker in the body to the label of its note.
+
+    Notes from the same source as the reference (a table's own notes, a
+    column's footnote block, a sectioned run's notes) win first. Otherwise,
+    when a page carries several notes with the same printed marker, successive
+    references are matched to them in reading order; a single note referenced
+    repeatedly keeps resolving to that note. As a last resort a marker that is
+    unique in the document resolves across pages.
+    """
+
+    def __init__(self, page: int, scoped_labels: dict, page_labels: dict, doc_labels: dict):
+        self.page = page
+        self._scoped = scoped_labels
+        self._page = page_labels
+        self._doc = doc_labels
+        self._next: Counter = Counter()
+
+    def __call__(self, marker: str, scopes: tuple = ()) -> Optional[str]:
+        key = normalize_label(marker)
+        for scope in scopes:
+            notes = self._scoped.get((scope, key))
+            if notes:
+                return self._take(("scoped", scope, key), [fn.label for fn in notes])
+        notes = self._page.get((self.page, key), [])
+        general = [fn.label for fn in notes if fn.scope is None or fn.scope[:1] == ("group",)]
+        if general:
+            return self._take(("page", key), general)
+        if notes:
+            return self._take(("page-all", key), [fn.label for fn in notes])
+        return self._doc.get(key)
+
+    def _take(self, bucket: tuple, labels: list[str]) -> str:
+        index = self._next[bucket]
+        self._next[bucket] += 1
+        return labels[min(index, len(labels) - 1)]
+
+
 def _assemble(layouts: list[_Layout], opts: Options) -> str:
     # Footnote labels: the printed marker when unique in the document, else
-    # prefixed with the page number to avoid collisions.
-    counts = Counter(fn.raw for lay in layouts for fn in lay.footnotes)
-    fixed_labels = {fn.raw for lay in layouts for fn in lay.footnotes if fn.fixed}
-    doc_label: dict[str, str] = {}
-    for lay in layouts:
-        for fn in lay.footnotes:
-            if fn.fixed:
-                fn.label = fn.raw  # resolved on its own page only (see page_map)
-            elif counts[fn.raw] == 1 and fn.raw not in fixed_labels:
-                fn.label = fn.raw
-                doc_label[fn.raw] = fn.label
-            else:
-                fn.label = f"p{fn.page}-{fn.raw}"
+    # prefixed with the page number. Notes that still collide (the same marker
+    # printed by two sources on one page) get an occurrence suffix, so every
+    # definition has a unique label and no reference is left ambiguous.
+    all_notes = [fn for lay in layouts for fn in lay.footnotes]
+    counts = Counter(fn.raw for fn in all_notes)
+    used_bases: Counter = Counter()
+    for fn in all_notes:
+        if counts[fn.raw] == 1:
+            fn.label = fn.raw
+        else:
+            base = f"p{fn.page}-{fn.raw}"
+            used_bases[base] += 1
+            fn.label = base if used_bases[base] == 1 else f"{base}-{used_bases[base]}"
+
+    scoped_labels: dict[tuple, list[_Footnote]] = {}
+    page_labels: dict[tuple, list[_Footnote]] = {}
+    doc_labels: dict[str, str] = {}
+    for fn in all_notes:
+        if fn.scope is not None:
+            scoped_labels.setdefault((fn.scope, fn.raw), []).append(fn)
+        page_labels.setdefault((fn.page, fn.raw), []).append(fn)
+        if counts[fn.raw] == 1 and not fn.fixed:
+            doc_labels[fn.raw] = fn.label
 
     chunks: list[str] = []
     all_footnotes: list[_Footnote] = []
     for lay in layouts:
-        page_map: dict[str, str] = {}
-        for fn in lay.footnotes:
-            page_map.setdefault(fn.raw, fn.label)
         all_footnotes.extend(lay.footnotes)
-
-        def resolve(marker: str, _pm=page_map) -> Optional[str]:
-            key = normalize_label(marker)
-            if key in _pm:
-                return _pm[key]
-            return doc_label.get(key)
+        resolve = _FootnoteResolver(lay.number, scoped_labels, page_labels, doc_labels)
 
         if opts.page_markers:
             chunks.append(("comment", f"<!-- page {lay.number} -->"))
         for b in lay.blocks:
+            group_scope = ("group", lay.number, b.order[0], b.order[1])
             if b.kind == "table":
-                chunks.append(("table", render_table(b.table, resolve)))
+                scopes = tuple(s for s in (b.footnote_scope, group_scope) if s is not None)
+                rendered = render_table(
+                    b.table, lambda marker, _r=resolve, _s=scopes: _r(marker, _s)
+                )
+                chunks.append(("table", rendered))
             elif b.kind == "markdown":
-                chunks.append(("table", b.text))
+                text = b.text
+                if b.footnote_scope is not None:
+                    text = _rewrite_footnote_refs(
+                        text, lambda marker, _r=resolve, _s=b.footnote_scope: _r(marker, (_s,))
+                    )
+                chunks.append(("table", text))
             elif b.kind == "heading":
-                chunks.append(("heading", "#" * b.level + " " + _join_lines(b.lines, resolve)))
+                chunks.append((
+                    "heading",
+                    "#" * b.level + " " + _join_lines(
+                        b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))
+                    ),
+                ))
             elif b.kind == "item":
-                text = BULLET_RE.sub("", _join_lines(b.lines, resolve), count=1)
+                text = BULLET_RE.sub(
+                    "", _join_lines(b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))),
+                    count=1,
+                )
                 chunks.append(("item", "- " + text))
             else:
-                chunks.append(("para", _join_lines(b.lines, resolve)))
+                chunks.append((
+                    "para",
+                    _join_lines(b.lines, lambda marker, _r=resolve: _r(marker, (group_scope,))),
+                ))
 
     # Blocks are separated by blank lines, except consecutive list items.
     pieces: list[str] = []

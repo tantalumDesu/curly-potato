@@ -316,6 +316,11 @@ def _cell_text(words: list[Word]) -> str:
 
 # ---------------------------------------------------------------- output
 
+def _escape_cell(text: str) -> str:
+    """Escape a cell for a GFM pipe table (header ``<br>`` joins pass through)."""
+    return text.replace("|", "\\|")
+
+
 def _render(family: list[_Chunk]) -> str:
     columns: list[str] = []
     for c in family:
@@ -328,10 +333,10 @@ def _render(family: list[_Chunk]) -> str:
             for j, v in enumerate(values):
                 cells[i][offset + j] = v
         offset += len(c.columns)
-    head = "| " + " | ".join([""] + columns) + " |"
+    head = "| " + " | ".join([""] + [_escape_cell(c) for c in columns]) + " |"
     sep = "| " + " | ".join(["---"] * (len(columns) + 1)) + " |"
     body = [
-        "| " + " | ".join([lab] + row) + " |"
+        "| " + " | ".join([_escape_cell(lab)] + [_escape_cell(v) for v in row]) + " |"
         for lab, row in zip(labels, cells)
     ]
     return "\n".join([head, sep, *body])

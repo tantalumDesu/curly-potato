@@ -353,6 +353,95 @@ def build_stat_matrix_fixture(path):
     c.save()
 
 
+def build_duplicate_footnote_fixture(path):
+    """One page where a zone footnote and two table notes all print the marker "1".
+
+    Each table's note must stay attached to its own table, and the body claim
+    must resolve to the footnote-block note at the foot of the page, even
+    though every printed marker is identical.
+    """
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    def marker(x, top, after):
+        c.setFont("Helvetica", 6)
+        c.drawString(x + stringWidth(after, "Helvetica", 9), H - top + 4, "1")
+
+    def table(top, first_label, second_label, note):
+        text(72, top, "Item", 9, "Helvetica-Bold")
+        text(260, top, "Value", 9, "Helvetica-Bold")
+        text(72, top + 16, first_label)
+        marker(72, top + 16, first_label)
+        text(260, top + 16, "10")
+        text(72, top + 32, second_label)
+        text(260, top + 32, "12")
+        text(72, top + 46, note, 7)
+
+    table(100, "Alpha", "Gamma", "1 Alpha table note.")
+    table(190, "Beta", "Delta", "1 Beta table note.")
+
+    # A body claim citing the footnote block at the foot of the page.
+    text(72, 300, "Body claim")
+    marker(72, 300, "Body claim")
+    text(72 + stringWidth("Body claim1", "Helvetica", 9) + 1, 300, " needs a cited source here")
+    text(72, 700, "1 Zone note for the body claim.", 7)
+    c.showPage()
+    c.save()
+
+
+def build_two_section_tables_fixture(path):
+    """Two independent section-headed tables whose notes both print the marker "1"."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    def marker(x, top, after):
+        c.setFont("Helvetica", 5.25)
+        c.drawString(x + stringWidth(after, "Helvetica", 9), H - top + 4, "1")
+
+    # Left column: one sectioned table, one row, one note.
+    text(72, 110, "Standard Action", 9, "Helvetica-Bold")
+    text(220, 110, "AoO", 9, "Helvetica-Bold")
+    text(250, 110, "Page", 9, "Helvetica-Bold")
+    text(72, 122, "Attack (melee)")
+    marker(72, 122, "Attack (melee)")
+    text(220, 122, "No")
+    text(250, 122, "16")
+    text(72, 140, "1 Left table note.")
+
+    # Right column: a second, independent table that reuses the same marker.
+    text(330, 110, "Move Action", 9, "Helvetica-Bold")
+    text(478, 110, "AoO", 9, "Helvetica-Bold")
+    text(508, 110, "Page", 9, "Helvetica-Bold")
+    text(330, 122, "Withdraw")
+    marker(330, 122, "Withdraw")
+    text(478, 122, "No")
+    text(508, 122, "94")
+    text(330, 140, "1 Right table note.")
+    c.showPage()
+    c.save()
+
+
+def build_image_only_fixture(path):
+    """A page with drawn shapes but no text layer, like a scanned document."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    # Filled blocks standing in for scanned page content; no text is drawn.
+    for i in range(6):
+        c.rect(72, height - 140 - i * 40, 420, 18, stroke=0, fill=1)
+    c.showPage()
+    c.save()
+
+
 def build_stat_block_fixture(path):
     """A label:value stat block in one column: a bold title line, then bold
     'Label:' lines whose values follow on the same line, with a bare page number."""
