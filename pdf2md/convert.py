@@ -27,7 +27,7 @@ from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
-from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
+from .tables import NOTE_RE, AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
 
 
@@ -268,6 +268,11 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
     consumed: set = set()
     for _, a in aligned:
         consumed |= a.line_ids
+    # Numbered notes set directly below a table are its footnotes, wherever they sit on the page.
+    for g, a in aligned:
+        notes, ids = _table_notes(text_lines, consumed, a, g, body, order, p.number)
+        footnotes.extend(notes)
+        consumed |= ids
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
 
     blocks = _paragraphs(body_lines, body, order)
@@ -289,6 +294,33 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
                                        top=0.0, bottom=0.0, fixed=True))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
+
+
+def _table_notes(text_lines, consumed, a, g, body, order, page: int):
+    """Footnotes that follow a borderless table in its column: "1 If ...", "2 The ..."."""
+    bottom = a.table.bbox[3]
+    found: list[_Footnote] = []
+    ids: set = set()
+    current: Optional[_Footnote] = None
+    for ln in text_lines:
+        if id(ln) in consumed or id(ln) in ids or order.group_line(ln) != g:
+            continue
+        if ln.top < bottom - 2 or ln.size >= body * 0.92:
+            continue
+        text = render_line(ln)
+        m = NOTE_RE.match(text)
+        if m and ln.top - bottom <= 12 * ln.size:
+            current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
+                                parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom)
+            found.append(current)
+            ids.add(id(ln))
+        elif current is not None and ln.top - current.bottom < 1.5 * ln.size:
+            current.parts.append(text)
+            current.bottom = ln.bottom
+            ids.add(id(ln))
+        else:
+            current = None
+    return found, ids
 
 
 def _in_box(w: Word, box) -> bool:
