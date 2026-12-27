@@ -14,6 +14,8 @@ Stages (per document):
 from __future__ import annotations
 
 import math
+import multiprocessing
+import os
 import re
 from collections import Counter
 from contextlib import contextmanager
@@ -52,6 +54,7 @@ class Options:
     strip_contents: bool = True  # drop table-of-contents and index blocks
     sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
     matrix_tables: bool = True  # read stat-style matrix tables (independent of sectioned_tables)
+    workers: Optional[int] = None  # extraction processes; None = auto, 1 = serial
 
     def __post_init__(self) -> None:
         if self.table_strategy not in _TABLE_STRATEGIES:
@@ -61,6 +64,10 @@ class Options:
             raise ValueError("footnote_zone must be a number between 0 and 1")
         if not _is_fraction(self.margin, 0.5):
             raise ValueError("margin must be a number between 0 and 0.5")
+        if self.workers is not None and (
+            isinstance(self.workers, bool) or not isinstance(self.workers, int) or self.workers < 1
+        ):
+            raise ValueError("workers must be a positive integer or None")
 
 
 @dataclass
@@ -143,8 +150,89 @@ def _open_pdf(path: Union[str, Path]):
         raise ValueError(f"{path}: could not read PDF ({exc})") from exc
 
 
+def _page_words(page, opts: Options):
+    """Extract one page's words. Returns (height, words, filtered page)."""
+    # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
+    page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
+    raw = page.extract_words(extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5)
+    height = float(page.height)
+    if opts.strip_margins:
+        # White text in the page margin is knocked out of a dark header band.
+        # It is not readable on paper, so it is running-header decoration.
+        edge = opts.margin * height
+        raw = [
+            w for w in raw
+            if not (_is_white(w.get("non_stroking_color"))
+                    and (w["top"] < edge or w["bottom"] > page.height - edge))
+        ]
+    words = [
+        Word(
+            text=clean_extracted_text(w["text"]),
+            x0=float(w["x0"]),
+            x1=float(w["x1"]),
+            top=float(w["top"]),
+            bottom=float(w["bottom"]),
+            size=float(w.get("size") or 0.0),
+            bold=_is_bold(str(w.get("fontname", ""))),
+        )
+        for w in raw
+    ]
+    return height, words, page
+
+
+MIN_PARALLEL_PAGES = 8  # pool startup is only worth it for longer documents
+
+_WORKER_STATE: dict = {}
+
+
+def _init_extract_worker(path: str, strip_margins: bool, margin: float, use_lines: bool) -> None:
+    _WORKER_STATE["pdf"] = pdfplumber.open(path)
+    _WORKER_STATE["path"] = path
+    _WORKER_STATE["opts"] = Options(strip_margins=strip_margins, margin=margin)
+    _WORKER_STATE["use_lines"] = use_lines
+
+
+def _extract_page_task(number: int):
+    """Worker task: extract one page and detect its ruled tables.
+
+    Ruled-table detection is safe to do here, before the document's body
+    size is known, because the grid builder never actually uses that size.
+    Results come back in page order (``imap``), so output is deterministic.
+    """
+    pdf = _WORKER_STATE["pdf"]
+    try:
+        height, words, filtered = _page_words(pdf.pages[number - 1], _WORKER_STATE["opts"])
+        ruled = find_ruled_tables(filtered, words, 0.0) if _WORKER_STATE["use_lines"] else []
+    except PdfminerException as exc:
+        raise ValueError(f"{_WORKER_STATE['path']}: could not read PDF ({exc})") from exc
+    return number, height, words, ruled
+
+
+def _worker_count(opts: Options, npages: int) -> int:
+    """How many extraction processes to use (1 = serial, in-process)."""
+    if npages < 1 or multiprocessing.current_process().daemon:
+        return 1  # daemonic processes cannot spawn a pool; stay serial
+    if opts.workers is not None:
+        return min(opts.workers, npages)
+    if npages < MIN_PARALLEL_PAGES:
+        return 1
+    return min(os.cpu_count() or 1, npages)
+
+
+def _extract_parallel(path, npages: int, opts: Options, processes: int) -> list:
+    use_lines = opts.table_strategy in ("auto", "lines")
+    chunksize = max(1, math.ceil(npages / (processes * 8)))
+    ctx = multiprocessing.get_context()
+    initargs = (str(path), opts.strip_margins, opts.margin, use_lines)
+    with ctx.Pool(processes=processes, initializer=_init_extract_worker, initargs=initargs) as pool:
+        return list(pool.imap(_extract_page_task, range(1, npages + 1), chunksize=chunksize))
+
+
 def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> str:
     """Convert a PDF file to a Markdown string.
+
+    Page extraction may run in parallel in worker processes (see
+    ``Options.workers``); the Markdown produced is identical either way.
 
     Raises:
         OSError: the file cannot be opened or read (missing file, permissions).
@@ -154,33 +242,21 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     """
     opts = options or Options()
     with _open_pdf(path) as pdf:
+        # Page extraction (pdfminer's page interpretation) is most of the
+        # conversion cost and is independent per page, so it can run in
+        # parallel worker processes; everything after it stays in-process.
+        npages = len(pdf.pages)
+        processes = _worker_count(opts, npages)
+        ruled_by_page: dict[int, list] = {}
         pages: list[_Page] = []
-        for i, page in enumerate(pdf.pages, start=1):
-            # Rotated text is margin decoration (e.g. vertical sidebar titles), not content.
-            page = page.filter(lambda obj: obj.get("object_type") != "char" or obj.get("upright", True))
-            raw = page.extract_words(extra_attrs=["size", "fontname", "non_stroking_color"], x_tolerance=1.5)
-            if opts.strip_margins:
-                # White text in the page margin is knocked out of a dark header band.
-                # It is not readable on paper, so it is running-header decoration.
-                edge = opts.margin * float(page.height)
-                raw = [
-                    w for w in raw
-                    if not (_is_white(w.get("non_stroking_color"))
-                            and (w["top"] < edge or w["bottom"] > page.height - edge))
-                ]
-            words = [
-                Word(
-                    text=clean_extracted_text(w["text"]),
-                    x0=float(w["x0"]),
-                    x1=float(w["x1"]),
-                    top=float(w["top"]),
-                    bottom=float(w["bottom"]),
-                    size=float(w.get("size") or 0.0),
-                    bold=_is_bold(str(w.get("fontname", ""))),
-                )
-                for w in raw
-            ]
-            pages.append(_Page(number=i, height=float(page.height), words=words, obj=page))
+        if processes > 1:
+            extracted = _extract_parallel(path, npages, opts, processes)
+            pages = [_Page(number=n, height=h, words=w) for n, h, w, _r in extracted]
+            ruled_by_page = {n: r for n, _h, _w, r in extracted}
+        else:
+            for i, page in enumerate(pdf.pages, start=1):
+                height, words, filtered = _page_words(page, opts)
+                pages.append(_Page(number=i, height=height, words=words, obj=filtered))
 
         # One line grouping per page serves both the body-size estimate and
         # the running-text strip (each used to group the whole document).
@@ -192,7 +268,8 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         # Stat-style matrix tables are read from raw words, before the column layout.
         mres = _matrix(pages, body, opts)
         preps = [
-            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])])
+            _prepare(p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
+                     ruled_by_page.get(p.number))
             for p in pages
         ]
         extra = _sectioned(preps, opts)
@@ -239,10 +316,11 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _prepare(p: _Page, body: float, opts: Options, boxes=()) -> _Prep:
+def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None) -> _Prep:
     use_lines = opts.table_strategy in ("auto", "lines")
 
-    ruled = find_ruled_tables(p.obj, p.words, body) if use_lines else []
+    if ruled is None:  # serial extraction left detection to this stage
+        ruled = find_ruled_tables(p.obj, p.words, body) if use_lines and p.obj is not None else []
     ruled_boxes = [t.bbox for t in ruled]
     numbers = _margin_numbers(p.words, p.height)
     body_words = [

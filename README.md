@@ -81,6 +81,7 @@ Options:
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
 | `--no-sectioned-tables` | off | Do not read section-headed reference tables (stat-style matrices still run). |
 | `--no-matrix-tables` | off | Do not read stat-style matrix tables (section-headed tables still run). |
+| `--workers N` | auto | Worker processes for page extraction: CPU count for documents of 8+ pages, serial otherwise. `1` forces serial; output is identical either way. |
 
 From Python:
 
@@ -89,6 +90,9 @@ from pdf2md import Options, convert_pdf
 
 markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 ```
+
+The Python option matching `--workers` is `Options(workers=...)` (`None`
+for auto, a positive integer to force a process count).
 
 `convert_pdf` raises `OSError` when the file cannot be opened or read, and
 `ValueError` when the PDF cannot be parsed (corrupt or encrypted input) or
