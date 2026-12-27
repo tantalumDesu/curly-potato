@@ -10,6 +10,18 @@ from typing import Callable, Optional
 SUPERSCRIPT_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 MARKER_RE = re.compile(r"^(?:\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})$")
 BULLET_RE = re.compile(r"^[•●▪◦·\-–—*]\s+")
+_CID_RE = re.compile(r"\(cid:\d+\)")
+
+
+def clean_extracted_text(text: str) -> str:
+    """Replace glyphs that pdfminer could not map to Unicode.
+
+    Such glyphs arrive as internal ``(cid:NNN)`` strings. In the documents this
+    converter targets they are symbol or bullet glyphs whose font lacks a
+    ToUnicode map, so a bullet is a safer visible placeholder than leaking the
+    extractor's internal notation into the Markdown.
+    """
+    return _CID_RE.sub("•", text)
 
 
 @dataclass

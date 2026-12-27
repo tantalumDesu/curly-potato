@@ -64,12 +64,14 @@ class Note:
     label: str
     text: str
     page: int
+    scope: str = ""  # identifies the table run this note belongs to
 
 
 @dataclass
 class Extraction:
     consumed: dict[int, set] = field(default_factory=dict)  # page -> ids of consumed lines
-    blocks: dict[int, list[tuple[tuple, str]]] = field(default_factory=dict)  # page -> (key, markdown)
+    # page -> (sort key, markdown, run scope); the scope ties a block to its notes
+    blocks: dict[int, list[tuple[tuple, str, str]]] = field(default_factory=dict)
     notes: dict[int, list[Note]] = field(default_factory=dict)
 
 
@@ -194,13 +196,15 @@ def read_tables(pages: list[PageInfo]) -> Extraction:
 
     i = 0
     n = len(seq)
+    run_number = 0
     while i < n:
         start = _start_run(seq, i)
         if start is None:
             i += 1
             continue
         run, i = _read_run(seq, start, pages)
-        _emit(run, pages, ex)
+        run_number += 1
+        _emit(run, pages, ex, run_number)
     return ex
 
 
@@ -365,9 +369,12 @@ def _assign_groups(rows: list[Row]) -> None:
         stack.append(r)
 
 
-def _emit(run: _Run, pages: list[PageInfo], ex: Extraction) -> None:
+def _emit(run: _Run, pages: list[PageInfo], ex: Extraction, run_number: int = 0) -> None:
     if not run.rows:
         return
+    scope = f"run-{run_number}"
+    for _page, note, _x0 in run.notes:
+        note.scope = scope
     _assign_groups(run.rows)
     body = run.start_page.body
     header = HEADERS[:]
@@ -391,7 +398,7 @@ def _emit(run: _Run, pages: list[PageInfo], ex: Extraction) -> None:
         cap = _render(run.title[1].words, body)
         text = f"## {cap}\n\n{text}"
     first_page = run.start_page.number
-    ex.blocks.setdefault(first_page, []).append((run.start_key, text))
+    ex.blocks.setdefault(first_page, []).append((run.start_key, text, scope))
     for page, ln in run.consumed:
         ex.consumed.setdefault(page.number, set()).add(id(ln))
     for page, note, _x in run.notes:

@@ -1,11 +1,23 @@
+import os
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 
+import pdf2md
 from make_fixture import build_fixture
 from pdf2md import Options, convert_pdf
 from pdf2md.footnotes import DEF_RE, normalize_label
+
+
+def _cli_env():
+    """Environment for CLI subprocesses: inherit ours, with the repo importable."""
+    env = os.environ.copy()
+    root = str(Path(__file__).resolve().parent.parent)
+    existing = env.get("PYTHONPATH")
+    env["PYTHONPATH"] = root if not existing else root + os.pathsep + existing
+    return env
 
 
 @pytest.fixture(scope="module")
@@ -78,7 +90,7 @@ def test_cli_writes_file(fixture_pdf, tmp_path):
         capture_output=True,
         text=True,
         cwd=str(tmp_path.parent),
-        env={"PYTHONPATH": str(__import__("pathlib").Path(__file__).resolve().parent.parent), "PATH": "/usr/bin:/bin"},
+        env=_cli_env(),
     )
     assert result.returncode == 0, result.stderr
     text = out.read_text(encoding="utf-8")
@@ -90,10 +102,181 @@ def test_cli_missing_file_returns_error(tmp_path):
         [sys.executable, "-m", "pdf2md", str(tmp_path / "nope.pdf")],
         capture_output=True,
         text=True,
-        env={"PYTHONPATH": str(__import__("pathlib").Path(__file__).resolve().parent.parent), "PATH": "/usr/bin:/bin"},
+        env=_cli_env(),
     )
     assert result.returncode == 1
     assert "error:" in result.stderr
+
+
+def test_package_version_matches_installed_metadata():
+    from importlib.metadata import PackageNotFoundError, version
+
+    try:
+        expected = version("pdf2md")
+    except PackageNotFoundError:
+        expected = "0.1.0"  # source-tree fallback
+    assert pdf2md.__version__ == expected
+
+
+def test_cli_version_flag(capsys):
+    from pdf2md.__main__ import main
+
+    with pytest.raises(SystemExit) as excinfo:
+        main(["--version"])
+    assert excinfo.value.code == 0
+    assert capsys.readouterr().out.startswith("pdf2md ")
+
+
+def test_image_only_pdf_reports_no_extractable_text(tmp_path, capsys):
+    from make_fixture import build_image_only_fixture
+    from pdf2md.__main__ import main
+
+    path = tmp_path / "scanned.pdf"
+    build_image_only_fixture(path)
+    with pytest.raises(ValueError, match="no extractable text"):
+        convert_pdf(path)
+    assert main([str(path)]) == 1
+    assert "no extractable text" in capsys.readouterr().err
+
+
+def test_atomic_write_replaces_and_preserves_on_failure(tmp_path, monkeypatch):
+    from pdf2md.__main__ import _write_output
+
+    out = tmp_path / "out.md"
+    out.write_text("old contents\n", encoding="utf-8")
+    _write_output(out, "new contents\n")
+    assert out.read_text(encoding="utf-8") == "new contents\n"
+
+    def failing_replace(src, dst):
+        raise OSError("simulated rename failure")
+
+    monkeypatch.setattr("pdf2md.__main__.os.replace", failing_replace)
+    with pytest.raises(OSError, match="simulated rename failure"):
+        _write_output(out, "must not land\n")
+    # The previous file survives and no temporary file is left behind.
+    assert out.read_text(encoding="utf-8") == "new contents\n"
+    assert [p.name for p in tmp_path.iterdir()] == ["out.md"]
+
+
+@pytest.mark.parametrize(
+    "kwargs",
+    [
+        {"table_strategy": "bogus"},
+        {"table_strategy": None},
+        {"footnote_zone": -0.1},
+        {"footnote_zone": 1.1},
+        {"footnote_zone": float("nan")},
+        {"footnote_zone": float("inf")},
+        {"footnote_zone": "0.5"},
+        {"margin": -0.1},
+        {"margin": 0.51},
+    ],
+)
+def test_invalid_options_are_rejected(kwargs):
+    with pytest.raises(ValueError):
+        Options(**kwargs)
+
+
+def test_convert_corrupt_pdf_raises_value_error(tmp_path):
+    bad = tmp_path / "bad.pdf"
+    bad.write_bytes(b"this is not a PDF at all")
+    with pytest.raises(ValueError, match="could not read PDF"):
+        convert_pdf(bad)
+
+
+def test_cli_corrupt_pdf_returns_error(tmp_path, capsys):
+    from pdf2md.__main__ import main
+
+    bad = tmp_path / "bad.pdf"
+    bad.write_bytes(b"this is not a PDF at all")
+    assert main([str(bad)]) == 1
+    captured = capsys.readouterr()
+    assert captured.err.startswith("error:")
+    assert "Traceback" not in captured.err
+
+
+def test_cli_refuses_to_overwrite_input_pdf(fixture_pdf, tmp_path, capsys):
+    from pdf2md.__main__ import main
+
+    source = tmp_path / "input.pdf"
+    source.write_bytes(fixture_pdf.read_bytes())
+    before = source.read_bytes()
+    assert main([str(source), "-o", str(source)]) == 1
+    assert "output path must be different" in capsys.readouterr().err
+    assert source.read_bytes() == before
+
+
+def test_cli_output_write_error_returns_error(fixture_pdf, tmp_path, capsys):
+    from pdf2md.__main__ import main
+
+    # The output path is an existing directory, so writing to it must fail tidily.
+    assert main([str(fixture_pdf), "-o", str(tmp_path)]) == 1
+    captured = capsys.readouterr()
+    assert captured.err.startswith("error:")
+    assert "Traceback" not in captured.err
+
+
+def test_cli_rejects_out_of_range_footnote_zone(fixture_pdf, capsys):
+    from pdf2md.__main__ import main
+
+    assert main([str(fixture_pdf), "--footnote-zone", "2"]) == 1
+    assert "footnote_zone" in capsys.readouterr().err
+
+
+def test_unresolved_cid_glyphs_do_not_leak():
+    from pdf2md.text import clean_extracted_text
+
+    assert clean_extracted_text("(cid:127)") == "•"
+    assert clean_extracted_text("(cid:129) Sidebar point") == "• Sidebar point"
+    assert "(cid:" not in clean_extracted_text("a(cid:999)b")
+
+
+def test_matrix_and_sectioned_options_are_independent(tmp_path):
+    from make_fixture import build_section_table_fixture, build_stat_matrix_fixture
+
+    stats = tmp_path / "stats.pdf"
+    build_stat_matrix_fixture(stats)
+    # Turning section-headed tables off must not disable stat matrices.
+    assert "| Hit Dice: |" in convert_pdf(stats, Options(sectioned_tables=False))
+    assert "| Hit Dice: |" not in convert_pdf(stats, Options(matrix_tables=False))
+
+    sections = tmp_path / "sections.pdf"
+    build_section_table_fixture(sections)
+    # ...and turning stat matrices off must not disable section-headed tables.
+    assert "| Action Type |" in convert_pdf(sections, Options(matrix_tables=False))
+    assert "| Action Type |" not in convert_pdf(sections, Options(sectioned_tables=False))
+
+
+def test_cli_matrix_flag_switches_are_independent(tmp_path, capsys):
+    from make_fixture import build_stat_matrix_fixture
+    from pdf2md.__main__ import main
+
+    stats = tmp_path / "stats.pdf"
+    build_stat_matrix_fixture(stats)
+    assert main([str(stats), "--no-sectioned-tables"]) == 0
+    assert "| Hit Dice: |" in capsys.readouterr().out
+    assert main([str(stats), "--no-matrix-tables"]) == 0
+    assert "| Hit Dice: |" not in capsys.readouterr().out
+
+
+def test_matrix_render_escapes_pipes():
+    from pdf2md.matrix import _Chunk, _render
+
+    chunk = _Chunk(
+        page=1,
+        x0=0.0,
+        x1=10.0,
+        top=0.0,
+        bottom=10.0,
+        columns=[("A|B", 0.0)],
+        rows=[("Label:|", ["x|y"])],
+        consumed=[],
+        family="A",
+        labels=("Label:|",),
+    )
+    rendered = _render([chunk])
+    assert "| A\\|B |" in rendered
+    assert "| Label:\\| | x\\|y |" in rendered
 
 
 @pytest.mark.parametrize(
@@ -221,6 +404,37 @@ def test_section_table_across_columns_and_pages(tmp_path):
     assert "[^2]: Second note text." in md
     # Running page numbers are not content.
     assert "# 1" not in md and "# 2" not in md
+
+
+def test_same_marker_from_three_sources_gets_unique_labels(tmp_path):
+    from make_fixture import build_duplicate_footnote_fixture
+
+    path = tmp_path / "dups.pdf"
+    build_duplicate_footnote_fixture(path)
+    md = convert_pdf(path)
+    # Each reference resolves to the note belonging to its own source.
+    assert "Body claim[^p1-1] needs" in md
+    assert "Alpha[^p1-1-2]" in md
+    assert "Beta[^p1-1-3]" in md
+    # Every definition is present exactly once, under a unique label.
+    assert md.count("[^p1-1]:") == 1
+    assert "[^p1-1]: Zone note for the body claim." in md
+    assert "[^p1-1-2]: Alpha table note." in md
+    assert "[^p1-1-3]: Beta table note." in md
+
+
+def test_two_section_tables_reusing_a_marker_get_unique_labels(tmp_path):
+    from make_fixture import build_two_section_tables_fixture
+
+    path = tmp_path / "twosections.pdf"
+    build_two_section_tables_fixture(path)
+    md = convert_pdf(path)
+    # Each run's row references its own run's note, not the first note printed "1".
+    assert "Attack (melee)[^p1-1]" in md
+    assert "Withdraw[^p1-1-2]" in md
+    assert md.count("[^p1-1]:") == 1
+    assert "[^p1-1]: Left table note." in md
+    assert "[^p1-1-2]: Right table note." in md
 
 
 def test_stat_matrix_table_one_table_with_value_columns(tmp_path):

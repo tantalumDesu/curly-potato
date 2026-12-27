@@ -26,6 +26,7 @@ bulletins and academic papers.
   table with one value column per header. Columns are found from the header
   cells, and each value is assigned by its position. Stat blocks that continue
   onto the next page with the same columns are merged into the same table.
+  Disable this reader on its own with `Options(matrix_tables=False)`.
 - **Rotated text** (such as vertical sidebars) is dropped before word
   extraction, so it does not mix into tables or prose.
 - **Section-headed reference tables** (a bold heading that repeats the value
@@ -37,7 +38,7 @@ bulletins and academic papers.
   Numbered notes that follow the table (`1 …`, `2 …`) become footnote
   definitions, with continuation lines joined. The reader is document-wide, so
   it works on tables that run over pages. Disable it with
-  `Options(sectioned_tables=False)`.
+  `Options(sectioned_tables=False)`; this does not affect stat-style matrices.
 - **Running page numbers** (a bare number in the top or bottom margin) are not
   content: they are skipped, so they never split a table.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
@@ -72,6 +73,8 @@ Options:
 | `--keep-margins` | off | Keep running headers, footers and page numbers. |
 | `--keep-contents` | off | Keep table-of-contents and index blocks. |
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
+| `--no-sectioned-tables` | off | Do not read section-headed reference tables (stat-style matrices still run). |
+| `--no-matrix-tables` | off | Do not read stat-style matrix tables (section-headed tables still run). |
 
 From Python:
 
@@ -81,6 +84,13 @@ from pdf2md import Options, convert_pdf
 markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 ```
 
+`convert_pdf` raises `OSError` when the file cannot be opened or read, and
+`ValueError` when the PDF cannot be parsed (corrupt or encrypted input) or
+contains no extractable text (for example a scanned document). The command
+line reports either as `error: ...` and exits with status 1. Output files
+are written atomically, so a failed conversion or write never leaves a
+partial `.md` file behind.
+
 ## Output conventions
 
 - Simple grids become GFM pipe tables. Tables with merged cells become HTML
@@ -88,7 +98,12 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
 - Line breaks inside a table cell appear as `<br>`.
 - Footnotes are listed after a `---` rule as `[^n]: text`. A marker that
   appears more than once in the document is labelled with its page, for
-  example `[^p3-1]`.
+  example `[^p3-1]`. If several notes on one page print the same marker,
+  later ones get an occurrence suffix (`[^p3-1-2]`), and references are
+  matched to the note from their own table, column or table run, so every
+  definition label stays unique.
+- Symbol glyphs whose font has no Unicode mapping (which would otherwise
+  appear as `(cid:NNN)`) are emitted as `•` placeholders.
 
 ## Limitations
 
