@@ -248,3 +248,74 @@ def build_split_table_fixture(path):
     shaded_table(330, 150, right)
     c.showPage()
     c.save()
+
+
+def build_section_table_fixture(path):
+    """A section-headed reference table split across two columns and two pages,
+    with a bare page number at the foot of each page and numbered notes at the end."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def y(top):
+        return height - top
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, y(top), s)
+
+    def marker(x, top, s, after):
+        c.setFont("Helvetica", 5.25)
+        c.drawString(x + stringWidth(after, "Helvetica", 9), y(top) + 4, s)
+
+    # ---- Page 1: left column, then right column --------------------------
+    text(72, 90, "Combat Actions", 12, "Helvetica-Bold")
+    text(72, 110, "Standard Action", 9, "Helvetica-Bold")
+    text(220, 110, "AoO", 9, "Helvetica-Bold")
+    text(250, 110, "Page", 9, "Helvetica-Bold")
+    text(72, 122, "Activate magic item")
+    text(84, 134, "Command")
+    text(220, 134, "No")
+    text(250, 134, "84")
+    text(72, 146, "Cast touch spell (1 round")
+    text(80, 158, "casting time) and touch one target")
+    text(220, 158, "Yes")
+    text(250, 158, "126")
+    text(72, 170, "Attack (melee)")
+    marker(72, 170, "1", "Attack (melee)")
+    text(220, 170, "No")
+    text(250, 170, "16")
+    text(72, 182, "Move Action", 9, "Helvetica-Bold")
+    text(220, 182, "AoO", 9, "Helvetica-Bold")
+    text(250, 182, "Page", 9, "Helvetica-Bold")
+    text(72, 194, "Light torch")
+    text(220, 194, "Yes")
+    text(250, 194, "—")
+
+    text(330, 110, "Move Action", 9, "Helvetica-Bold")
+    text(478, 110, "AoO", 9, "Helvetica-Bold")
+    text(508, 110, "Page", 9, "Helvetica-Bold")
+    text(330, 122, "Sheathe weapon")
+    text(478, 122, "Yes")
+    text(508, 122, "—")
+    text(330, 134, "Spur mount")
+    text(478, 134, "No")
+    text(508, 134, "89")
+    text(300, 800, "1", 9)  # running page number
+    c.showPage()
+
+    # ---- Page 2: left column table, numbered notes below ------------------
+    text(72, 90, "Full-Round Action", 9, "Helvetica-Bold")
+    text(220, 90, "AoO", 9, "Helvetica-Bold")
+    text(250, 90, "Page", 9, "Helvetica-Bold")
+    text(72, 102, "Withdraw")
+    marker(72, 102, "2", "Withdraw")
+    text(220, 102, "No")
+    text(250, 102, "94")
+    text(72, 600, "1 This note explains the column")
+    text(81, 612, "and wraps onto a second line.")
+    text(72, 624, "2 Second note text.")
+    text(300, 800, "2", 9)
+    c.showPage()
+    c.save()

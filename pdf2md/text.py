@@ -106,6 +106,19 @@ def flag_superscripts(lines: list[Line]) -> None:
                 w.sup = True
 
 
+# Ligatures (fi, fl) are sometimes extracted as separate pieces: "defi nes", "fi ght".
+LIGATURE_FRAGMENTS = {"fi", "fl", "ff", "ffi", "ffl"}
+
+
+def joins_fragment(prev: str, nxt: str) -> bool:
+    """True when a space between two extracted words is a ligature artefact."""
+    if not nxt or not nxt[:1].islower() or not prev:
+        return False
+    if prev in LIGATURE_FRAGMENTS:
+        return True
+    return len(prev) >= 3 and prev.isalpha() and prev.islower() and prev[-2:] in ("fi", "fl")
+
+
 def render_line(line: Line, resolve: Optional[Callable[[str], Optional[str]]] = None) -> str:
     """Join a line's words into text.
 
@@ -115,7 +128,7 @@ def render_line(line: Line, resolve: Optional[Callable[[str], Optional[str]]] = 
     out: list[str] = []
     prev: Optional[Word] = None
     for w in line.words:
-        if prev is not None and not w.sup and (w.x0 - prev.x1) >= 1.0:
+        if prev is not None and not w.sup and (w.x0 - prev.x1) >= 1.0 and not joins_fragment(prev.text, w.text):
             out.append(" ")
         if w.sup:
             label = resolve(w.text) if resolve else None

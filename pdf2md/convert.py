@@ -25,6 +25,7 @@ import pdfplumber
 from .footnotes import DEF_RE, normalize_label
 from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
+from .sectioned import PageInfo, read_tables
 from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
 
@@ -37,6 +38,7 @@ class Options:
     margin: float = 0.07  # top/bottom band (fraction of page height) checked for headers/footers
     page_markers: bool = False  # emit <!-- page N --> comments between pages
     strip_contents: bool = True  # drop table-of-contents and index blocks
+    sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
 
 
 @dataclass
@@ -55,17 +57,29 @@ class _Footnote:
     top: float
     bottom: float
     label: str = ""
+    fixed: bool = False  # label is printed in the source and must be kept as is
 
 
 @dataclass
 class _Block:
-    kind: str  # para | item | heading | table
+    kind: str  # para | item | heading | table | markdown
     top: float
     bottom: float
     order: tuple = (0, 0, 0.0)  # (band, column, top): reading-order sort key
     lines: list[Line] = field(default_factory=list)
     level: int = 0
     table: Optional[TableBlock] = None
+    text: str = ""  # pre-rendered Markdown (kind == "markdown")
+
+
+@dataclass
+class _Prep:
+    page: _Page
+    ruled: list
+    gutter: Optional[tuple]
+    lines: list[Line]
+    order: ReadingOrder
+    body: float  # body size of this page
 
 
 @dataclass
@@ -102,7 +116,9 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         if opts.strip_margins:
             strip_running_text(pages, opts.margin)
 
-        layouts = [_layout_page(p, body, opts) for p in pages]
+        preps = [_prepare(p, body, opts) for p in pages]
+        extra = _sectioned(preps, opts)
+        layouts = [_layout_page(pr, opts, extra) for pr in preps]
 
     if not any(p.words for p in pages):
         raise ValueError(
@@ -142,9 +158,8 @@ def _local_body(lines: list[Line], default: float) -> float:
     return counter.most_common(1)[0][0]
 
 
-def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
+def _prepare(p: _Page, body: float, opts: Options) -> _Prep:
     use_lines = opts.table_strategy in ("auto", "lines")
-    use_text = opts.table_strategy in ("auto", "text")
 
     ruled = find_ruled_tables(p.obj, p.words, body) if use_lines else []
     ruled_boxes = [t.bbox for t in ruled]
@@ -154,11 +169,31 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
     flag_superscripts(lines)
 
     # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
-    body = _local_body(lines, body)
+    local = _local_body(lines, body)
     order = ReadingOrder(lines, gutter)
     lines.sort(key=lambda ln: order.key_line(ln))
     if opts.strip_contents:
-        lines = strip_contents(lines, order.line_col, body)
+        lines = strip_contents(lines, order.line_col, local)
+    return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local)
+
+
+def _sectioned(preps: list[_Prep], opts: Options):
+    """Read section-headed tables over the whole document, so runs can cross pages."""
+    if not opts.sectioned_tables or opts.table_strategy == "none":
+        return None
+    pages = [
+        PageInfo(number=pr.page.number, lines=pr.lines, side_of=pr.order.line_col,
+                 key_of=pr.order.key_line, body=pr.body, height=pr.page.height)
+        for pr in preps
+    ]
+    return read_tables(pages)
+
+
+def _layout_page(pr: _Prep, opts: Options, extra) -> _Layout:
+    p, ruled, order, body = pr.page, pr.ruled, pr.order, pr.body
+    use_text = opts.table_strategy in ("auto", "text")
+    taken = extra.consumed.get(p.number, set()) if extra else set()
+    lines = [ln for ln in pr.lines if id(ln) not in taken]
 
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone
@@ -218,6 +253,12 @@ def _layout_page(p: _Page, body: float, opts: Options) -> _Layout:
         tb = a.table
         key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+    if extra:
+        for key, text in extra.blocks.get(p.number, []):
+            blocks.append(_Block(kind="markdown", top=key[2], bottom=key[2], order=key, text=text))
+        for note in extra.notes.get(p.number, []):
+            footnotes.append(_Footnote(raw=note.label, page=p.number, parts=[note.text],
+                                       top=0.0, bottom=0.0, fixed=True))
     blocks.sort(key=lambda b: b.order)
     return _Layout(number=p.number, blocks=blocks, footnotes=footnotes)
 
@@ -299,12 +340,17 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
     # Footnote labels: the printed marker when unique in the document, else
     # prefixed with the page number to avoid collisions.
     counts = Counter(fn.raw for lay in layouts for fn in lay.footnotes)
+    fixed_labels = {fn.raw for lay in layouts for fn in lay.footnotes if fn.fixed}
     doc_label: dict[str, str] = {}
     for lay in layouts:
         for fn in lay.footnotes:
-            fn.label = fn.raw if counts[fn.raw] == 1 else f"p{fn.page}-{fn.raw}"
-            if counts[fn.raw] == 1:
+            if fn.fixed:
+                fn.label = fn.raw  # resolved on its own page only (see page_map)
+            elif counts[fn.raw] == 1 and fn.raw not in fixed_labels:
+                fn.label = fn.raw
                 doc_label[fn.raw] = fn.label
+            else:
+                fn.label = f"p{fn.page}-{fn.raw}"
 
     chunks: list[str] = []
     all_footnotes: list[_Footnote] = []
@@ -325,6 +371,8 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
         for b in lay.blocks:
             if b.kind == "table":
                 chunks.append(("table", render_table(b.table, resolve)))
+            elif b.kind == "markdown":
+                chunks.append(("table", b.text))
             elif b.kind == "heading":
                 chunks.append(("heading", "#" * b.level + " " + _join_lines(b.lines, resolve)))
             elif b.kind == "item":

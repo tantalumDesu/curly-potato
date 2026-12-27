@@ -23,6 +23,18 @@ bulletins and academic papers.
   under an open bracket) join the row above them.
 - **Rotated text** (such as vertical sidebars) is dropped before word
   extraction, so it does not mix into tables or prose.
+- **Section-headed reference tables** (a bold heading that repeats the value
+  columns, such as `Standard Action | AoO | Page`) are read as one Markdown table
+  across columns and pages. Each row carries its section in an *Action Type*
+  column, and its parent row (for indented sub-items) in a *Group* column. A
+  section heading repeated at the top of the next column is not duplicated.
+  Wrapped labels are joined. Superscript markers become `[^n]` references.
+  Numbered notes that follow the table (`1 …`, `2 …`) become footnote
+  definitions, with continuation lines joined. The reader is document-wide, so
+  it works on tables that run over pages. Disable it with
+  `Options(sectioned_tables=False)`.
+- **Running page numbers** (a bare number in the top or bottom margin) are not
+  content: they are skipped, so they never split a table.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
   including alternating left/right page headers. Bare page numbers are removed.
@@ -81,12 +93,12 @@ markdown = convert_pdf("report.pdf", Options(table_strategy="auto"))
   full-width content. Column gutters are found from word positions, so pages
   with a table spanning the gutter, or with an unusual gutter such as a
   table of contents, may be read less accurately.
-- **Shaded-row tables** (section rows drawn as filled rectangles, not rules) are
-  read as borderless tables. Section rows such as "Standard Action" stay as
-  rows of their table only when they have a value cell; otherwise they appear
-  as a separate line before the table.
-- **Numbered notes in two columns** at body size (not small footnote type) are
-  read as plain paragraphs, not as footnote definitions.
+- **Section-headed tables** need bold section headings and value cells that
+  are `Yes`/`No`/`Maybe` or a page number at the end of the row. A table with
+  other value types is read by the general table detectors instead.
+- **Group membership** for sub-items is inferred from indentation, within each
+  column. A sub-item indented by a different amount than its parent may be
+  grouped differently.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.

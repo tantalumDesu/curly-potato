@@ -196,3 +196,28 @@ def test_intro_overhang_and_split_shaded_table(tmp_path):
     assert "Cast touch spell (1 round<br>casting time) and touch one target" in md
     assert "| Make dying friend stable | Yes 73 |" in md
     assert "Standard Action" in md and "Move Action" in md
+
+
+def test_section_table_across_columns_and_pages(tmp_path):
+    from make_fixture import build_section_table_fixture
+
+    path = tmp_path / "sections.pdf"
+    build_section_table_fixture(path)
+    md = convert_pdf(path)
+    # One table for the whole run: both columns and both pages.
+    assert md.count("| Action Type |") == 1
+    assert "## Combat Actions" in md
+    # Section rows, groups and wrapped labels.
+    assert "| Standard Action |  | Activate magic item |  |  |" in md
+    assert "| Standard Action | Activate magic item | Command | No | 84 |" in md
+    assert "| Standard Action |  | Cast touch spell (1 round casting time) and touch one target | Yes | 126 |" in md
+    # A section that repeats at the top of the next column is not duplicated.
+    assert md.count("| Move Action |") == 3
+    assert "| Move Action |  | Sheathe weapon | Yes | — |" in md
+    # Markers become references, and the numbered notes become definitions.
+    assert "| Standard Action |  | Attack (melee)[^1] | No | 16 |" in md
+    assert "| Full-Round Action |  | Withdraw[^2] | No | 94 |" in md
+    assert "[^1]: This note explains the column and wraps onto a second line." in md
+    assert "[^2]: Second note text." in md
+    # Running page numbers are not content.
+    assert "# 1" not in md and "# 2" not in md
