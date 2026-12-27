@@ -31,7 +31,16 @@ from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
-from .tables import NOTE_RE, AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
+from .tables import (
+    GUTTER_FACTOR,
+    NOTE_RE,
+    AlignedResult,
+    TableBlock,
+    _segments,
+    find_aligned_tables,
+    find_ruled_tables,
+    render_table,
+)
 from .text import BULLET_RE, Line, Word, clean_extracted_text, group_lines, flag_superscripts, render_line
 
 _TABLE_STRATEGIES = frozenset({"auto", "lines", "text", "none"})
@@ -75,7 +84,8 @@ class _Page:
     number: int
     height: float
     words: list[Word]
-    obj: object = None  # pdfplumber page
+    # Deliberately no pdfplumber page object: retaining one per page would
+    # keep the whole book's resolved objects alive (see _extract_serial).
 
 
 @dataclass
@@ -221,11 +231,56 @@ def _worker_count(opts: Options, npages: int) -> int:
 
 def _extract_parallel(path, npages: int, opts: Options, processes: int) -> list:
     use_lines = opts.table_strategy in ("auto", "lines")
-    chunksize = max(1, math.ceil(npages / (processes * 8)))
     ctx = multiprocessing.get_context()
     initargs = (str(path), opts.strip_margins, opts.margin, use_lines)
-    with ctx.Pool(processes=processes, initializer=_init_extract_worker, initargs=initargs) as pool:
-        return list(pool.imap(_extract_page_task, range(1, npages + 1), chunksize=chunksize))
+    with ctx.Pool(
+        processes=processes,
+        initializer=_init_extract_worker,
+        initargs=initargs,
+        # A worker's pdfplumber instance accumulates megabytes of resolved
+        # page objects per page, so recycle workers regularly to bound the
+        # memory of long, dense books (see _extract_serial).
+        maxtasksperchild=_WORKER_MAX_TASKS,
+    ) as pool:
+        pending = [pool.apply_async(_extract_page_task, (n,)) for n in range(1, npages + 1)]
+        try:
+            return [res.get(timeout=_STALL_SECONDS) for res in pending]
+        except multiprocessing.TimeoutError:
+            # A task that never returns means its worker died (hard crash,
+            # OOM kill); collecting results would otherwise wait forever.
+            pool.terminate()
+            raise ValueError(
+                f"{path}: page extraction stalled; a worker process appears "
+                "to have died (possibly out of memory). Try workers=1 or "
+                "free more memory."
+            ) from None
+
+
+_WORKER_MAX_TASKS = 25  # pages one worker interprets before it is recycled
+_STALL_SECONDS = 120  # no single page result may take longer than this
+_EXTRACT_BATCH = 25  # pages one pdfplumber instance interprets before reopening
+
+
+def _extract_serial(path, npages: int, opts: Options):
+    """Serial extraction: (pages, ruled tables by page), obj-free.
+
+    pdfplumber retains every interpreted page's resolved objects in the
+    open instance (roughly 12 MB per page on dense books), so the document
+    is reopened every _EXTRACT_BATCH pages and no page object outlives its
+    batch; keeping all of them would need gigabytes on book-length input.
+    Ruled tables are detected here, as in the worker processes, so the
+    prepared pages never need the pdfplumber page again.
+    """
+    use_lines = opts.table_strategy in ("auto", "lines")
+    pages: list[_Page] = []
+    ruled_by_page: dict[int, list] = {}
+    for start in range(1, npages + 1, _EXTRACT_BATCH):
+        with _open_pdf(path) as pdf:
+            for i in range(start, min(start + _EXTRACT_BATCH, npages + 1)):
+                height, words, filtered = _page_words(pdf.pages[i - 1], opts)
+                pages.append(_Page(number=i, height=height, words=words))
+                ruled_by_page[i] = find_ruled_tables(filtered, words, 0.0) if use_lines else []
+    return pages, ruled_by_page
 
 
 def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> str:
@@ -241,45 +296,45 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
             which needs OCR before conversion.
     """
     opts = options or Options()
+    # Page extraction (pdfminer's page interpretation) is most of the
+    # conversion cost and is independent per page, so it can run in
+    # parallel worker processes; everything after it stays in-process.
+    # Either way the extracted pages carry no pdfplumber objects (see
+    # _extract_serial), so conversion memory stays bounded on long books.
     with _open_pdf(path) as pdf:
-        # Page extraction (pdfminer's page interpretation) is most of the
-        # conversion cost and is independent per page, so it can run in
-        # parallel worker processes; everything after it stays in-process.
         npages = len(pdf.pages)
-        processes = _worker_count(opts, npages)
-        ruled_by_page: dict[int, list] = {}
-        pages: list[_Page] = []
-        if processes > 1:
-            extracted = _extract_parallel(path, npages, opts, processes)
-            pages = [_Page(number=n, height=h, words=w) for n, h, w, _r in extracted]
-            ruled_by_page = {n: r for n, _h, _w, r in extracted}
-        else:
-            for i, page in enumerate(pdf.pages, start=1):
-                height, words, filtered = _page_words(page, opts)
-                pages.append(_Page(number=i, height=height, words=words, obj=filtered))
+    processes = _worker_count(opts, npages)
+    pages: list[_Page] = []
+    ruled_by_page: dict[int, list] = {}
+    if processes > 1:
+        extracted = _extract_parallel(path, npages, opts, processes)
+        pages = [_Page(number=n, height=h, words=w) for n, h, w, _r in extracted]
+        ruled_by_page = {n: r for n, _h, _w, r in extracted}
+    else:
+        pages, ruled_by_page = _extract_serial(path, npages, opts)
 
-        # One line grouping per page serves both the body-size estimate and
-        # the running-text strip (each used to group the whole document).
-        full_lines = [group_lines(p.words) for p in pages]
-        body = _body_size(pages, full_lines)
-        if opts.strip_margins:
-            strip_running_text(pages, opts.margin, full_lines)
+    # One line grouping per page serves both the body-size estimate and
+    # the running-text strip (each used to group the whole document).
+    full_lines = [group_lines(p.words) for p in pages]
+    body = _body_size(pages, full_lines)
+    if opts.strip_margins:
+        strip_running_text(pages, opts.margin, full_lines)
 
-        # Stat-style matrix tables are read from raw words, before the column layout.
-        mres = _matrix(pages, body, opts)
-        preps: list[_Prep] = []
-        contents_open = False
-        for p in pages:
-            prep, contents_open = _prepare(
-                p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
-                ruled_by_page.get(p.number), contents_open,
-            )
-            preps.append(prep)
-        extra = _sectioned(preps, opts)
-        layouts = [
-            _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
-            for pr in preps
-        ]
+    # Stat-style matrix tables are read from raw words, before the column layout.
+    mres = _matrix(pages, body, opts)
+    preps: list[_Prep] = []
+    contents_open = False
+    for p in pages:
+        prep, contents_open = _prepare(
+            p, body, opts, [(b[0], b[1], b[2]) for b, _ in mres.get(p.number, [])],
+            ruled_by_page.get(p.number), contents_open,
+        )
+        preps.append(prep)
+    extra = _sectioned(preps, opts)
+    layouts = [
+        _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
+        for pr in preps
+    ]
 
     if not any(p.words for p in pages):
         raise ValueError(
@@ -322,10 +377,9 @@ def _local_body(lines: list[Line], default: float) -> float:
 def _prepare(p: _Page, body: float, opts: Options, boxes=(), ruled=None, contents_open: bool = False):
     """Prepare one page. Returns ``(_Prep, contents_still_open)`` — the second
     value tells the next page that a contents/index block runs onto it."""
-    use_lines = opts.table_strategy in ("auto", "lines")
-
-    if ruled is None:  # serial extraction left detection to this stage
-        ruled = find_ruled_tables(p.obj, p.words, body) if use_lines and p.obj is not None else []
+    # Ruled tables are detected during extraction (in this process or the
+    # workers), so preparation never needs the pdfplumber page again.
+    ruled = ruled or []
     ruled_boxes = [t.bbox for t in ruled]
     numbers = _margin_numbers(p.words, p.height)
     body_words = [
@@ -382,13 +436,31 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
     text_lines: list[Line] = []
     current: Optional[_Footnote] = None
     current_group: Optional[tuple] = None
+    # Typical left edge of each column (mode of line starts over the whole
+    # page, so a lone line cannot trivially match its own position): a real
+    # footnote definition begins there, while a table cell that happens to
+    # start with a digit sits midway across its column.
+    starts: dict = {}
+    for ln in lines:
+        if ln.words:
+            col = order.group_line(ln)[1]
+            starts.setdefault(col, Counter())[round(ln.words[0].x0 / 2.0) * 2] += 1
+    left_edge = {c: counts.most_common(1)[0][0] for c, counts in starts.items()}
     for ln in lines:
         group = order.group_line(ln)
         text = render_line(ln)
         small = ln.size < body * 0.92
         if small and ln.top >= zone:
+            # A footnote is prose: one unbroken run of words. A line split
+            # into several segments by wide gaps is a table row, however it
+            # starts — class tables set in small type at the foot of a page
+            # ("0 — — — — — Inspire competence") are not footnotes, and
+            # eating them here would move whole tables to the end of the
+            # document as bogus footnote definitions.
+            prose_line = len(_segments(ln, GUTTER_FACTOR * body)) == 1
+            at_margin = bool(ln.words) and ln.words[0].x0 - left_edge.get(group[1], 0.0) <= ln.size
             m = DEF_RE.match(text)
-            if m:
+            if m and prose_line and at_margin:
                 current = _Footnote(
                     raw=normalize_label(m.group(1)),
                     page=p.number,
@@ -400,7 +472,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
                 current_group = group
                 footnotes.append(current)
                 continue
-            if current is not None and group == current_group and ln.top - current.bottom < 1.5 * ln.size:
+            if (
+                current is not None and prose_line and group == current_group
+                and ln.top - current.bottom < 1.5 * ln.size
+            ):
                 current.parts.append(text)
                 current.bottom = ln.bottom
                 continue
@@ -559,7 +634,10 @@ def _table_notes(text_lines, consumed, a, g, body, order, page: int):
             continue
         text = render_line(ln)
         m = NOTE_RE.match(text)
-        if m and ln.top - bottom <= 12 * ln.size:
+        # Notes begin at the table's left edge; a digit-led cell midway
+        # across the table ("... 1 Feat, ...") is a row, not a note.
+        at_edge = bool(ln.words) and ln.words[0].x0 - a.table.bbox[0] <= ln.size
+        if m and at_edge and ln.top - bottom <= 12 * ln.size and len(_segments(ln, GUTTER_FACTOR * body)) == 1:
             current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
                                 parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom,
                                 scope=("table", id(a.table)))

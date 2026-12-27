@@ -735,3 +735,48 @@ def build_wrapped_label_fixture(path):
     label_value(72, 154, "dead:", "Use the class level for the check")
     c.showPage()
     c.save()
+
+
+def build_bottom_table_footnote_fixture(path):
+    """A small-type numeric table in the footnote zone, plus one real note.
+
+    Class tables set in small type at the foot of a page have rows that
+    begin with digits ("0 — — — Inspire competence"); they are table rows,
+    not footnote definitions, and must not be moved to the end of the
+    document as footnotes. A digit-led cell midway across the column
+    ("1 Feat, ...") is not a footnote either: notes begin at the margin.
+    The genuine note ("1 Genuine note...") must still be collected.
+    """
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=10, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "Bards cast spells according to the table below, which is")
+    text(72, 104, "set in small type at the foot of this page for reference.")
+
+    def cell(x, top, s):
+        text(x, top, s, size=7.5)
+
+    cell(72, 560, "0")
+    cell(150, 560, "—")
+    cell(220, 560, "—")
+    cell(290, 560, "—")
+    cell(360, 560, "Inspire competence")
+    cell(72, 576, "1")
+    cell(150, 576, "0")
+    cell(220, 576, "—")
+    cell(290, 576, "—")
+    cell(360, 576, "Inspire courage")
+    cell(72, 592, "2")
+    cell(150, 592, "1")
+    cell(220, 592, "0")
+    cell(290, 592, "—")
+    cell(360, 592, "Suggestion")
+    cell(360, 624, "1 Feat, improved grab")
+    text(72, 700, "1 Genuine note for the table above.", size=7)
+    c.showPage()
+    c.save()
