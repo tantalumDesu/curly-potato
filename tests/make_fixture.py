@@ -657,3 +657,81 @@ def build_index_continuation_fixture(path):
     text(72, 182, "index and must survive conversion fully intact here.")
     c.showPage()
     c.save()
+
+
+def build_justified_stat_fixture(path):
+    """A 3.0-style stat block whose Attacks/Damage lines carry wide justified
+    gaps at the same x, mimicking the two-segment rows of epic monsters."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "ATROPAL", 14, "Helvetica-Bold")
+    text(72, 112, "Hit Dice:", font="Helvetica-Bold")
+    text(125, 112, "66d12 (429 hp)")
+    text(72, 126, "Attacks:", font="Helvetica-Bold")
+    text(122, 126, "2 touches +49 melee;")
+    text(330, 126, "eye ray +30 ranged")
+    text(72, 140, "Damage:", font="Helvetica-Bold")
+    text(125, 140, "Touch 2d6 Con drain/19-20,")
+    text(330, 140, "eye ray negative level")
+    text(72, 154, "Saves:", font="Helvetica-Bold")
+    text(112, 154, "Fort +22, Ref +26, Will +43")
+    c.showPage()
+    c.save()
+
+
+def build_shaded_table_fixture(path):
+    """A borderless class table whose alternate rows are shaded with filled
+    rectangles (the Epic Level Handbook style), with no drawn rules."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "TABLE 1: THE EPIC TEST", 10, "Helvetica-Bold")
+    text(72, 98, "Level", font="Helvetica-Bold")
+    text(150, 98, "Special", font="Helvetica-Bold")
+    for r in range(6):
+        top = 112 + r * 16
+        if r % 2 == 0:  # shaded band behind alternate rows
+            c.setFillGray(0.85)
+            c.rect(70, H - top - 11, 190, 13, stroke=0, fill=1)
+            c.setFillGray(0)
+        text(72, top, f"{21 + r}{('st', 'nd', 'rd', 'th', 'th', 'th')[r]}")
+        text(150, top, "Bonus feat" if r in (2, 5) else "—")
+    text(72, 230, "Prose after the table stays prose and is not a row.")
+    c.showPage()
+    c.save()
+
+
+def build_wrapped_label_fixture(path):
+    """Stat rows whose bold labels wrap before the colon, plus an all-bold
+    title line that must stay separate from the label below it."""
+    width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    def label_value(x, top, label, value):
+        text(x, top, label, font="Helvetica-Bold")
+        text(x + stringWidth(label, "Helvetica-Bold", 9) + 4, top, value)
+
+    text(72, 80, "Large Magical Beast", font="Helvetica-Bold")
+    label_value(72, 94, "Hit Dice:", "3d10+12 (28 hp)")
+    text(72, 112, "Skill Points at Each", font="Helvetica-Bold")
+    label_value(72, 124, "Additional Level:", "2 + Int modifier")
+    text(72, 142, "Turn or Rebuke Un-", font="Helvetica-Bold")
+    label_value(72, 154, "dead:", "Use the class level for the check")
+    c.showPage()
+    c.save()

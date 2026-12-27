@@ -609,3 +609,39 @@ def test_index_continuing_onto_next_page_is_removed(tmp_path):
     assert "Topic number" not in md and "Zebra topic" not in md
     assert "Afterword Heading" in md
     assert "genuine content that follows the" in md
+
+
+def test_stat_block_attacks_damage_not_a_table(tmp_path):
+    from make_fixture import build_justified_stat_fixture
+
+    path = tmp_path / "stat30.pdf"
+    build_justified_stat_fixture(path)
+    md = convert_pdf(path)
+    assert "Attacks:" in md and "2 touches +49 melee" in md
+    assert "Damage:" in md and "eye ray negative level" in md
+    assert "|" not in md
+
+
+def test_shaded_alternating_rows_form_one_table(tmp_path):
+    from make_fixture import build_shaded_table_fixture
+
+    path = tmp_path / "shaded.pdf"
+    build_shaded_table_fixture(path)
+    md = convert_pdf(path)
+    assert md.count("| Level | Special |") == 1
+    assert "| 21st | — |\n| 22nd | — |\n| 23rd | Bonus feat |" in md
+    assert "| 26th | Bonus feat |" in md
+    assert "Prose after the table stays prose" in md
+
+
+def test_wrapped_bold_labels_join_but_titles_stay_separate(tmp_path):
+    from make_fixture import build_wrapped_label_fixture
+
+    path = tmp_path / "wrapped.pdf"
+    build_wrapped_label_fixture(path)
+    md = convert_pdf(path)
+    lines = md.splitlines()
+    assert "Skill Points at Each Additional Level: 2 + Int modifier" in lines
+    assert "Turn or Rebuke Undead: Use the class level for the check" in lines
+    assert "Large Magical Beast" in lines
+    assert "Hit Dice: 3d10+12 (28 hp)" in lines
