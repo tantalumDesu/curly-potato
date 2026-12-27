@@ -319,3 +319,35 @@ def build_section_table_fixture(path):
     text(300, 800, "2", 9)
     c.showPage()
     c.save()
+
+
+def build_stat_matrix_fixture(path):
+    """A stat-style table: bold column headers across one line, bold row labels
+    that end in a colon (some with two words), values in one column each."""
+    from reportlab.lib.pagesizes import A4 as PAGE
+
+    width, height = PAGE
+    c = canvas.Canvas(str(path), pagesize=PAGE)
+
+    def text(x, top, s, font="Helvetica", size=9):
+        c.setFont(font, size)
+        c.drawString(x, height - top, s)
+
+    text(72, 90, "Animated Object", "Helvetica-Bold", 12)
+    text(110, 110, "Animated Object, Tiny", "Helvetica-Bold")
+    text(230, 110, "Animated Object, Small", "Helvetica-Bold")
+    text(390, 110, "Animated Object, Medium", "Helvetica-Bold")
+    rows = [
+        ("Hit Dice:", "1/2 d10 (2 hp)", "1d10+10 (15 hp)", "2d10+20 (31 hp)"),
+        ("Base Attack/Grapple:", "+0/–9", "+0/–4", "+1/+2"),
+        ("Attack:", "Slam +1 melee", "Slam +1 melee", "Slam +2 melee"),
+        ("Challenge Rating:", "1/2", "1", "2"),
+    ]
+    top = 124
+    for label, *vals in rows:
+        text(72, top, label, "Helvetica-Bold")
+        for x, v in zip((110, 230, 390), vals):
+            text(x, top, v)
+        top += 12
+    c.showPage()
+    c.save()

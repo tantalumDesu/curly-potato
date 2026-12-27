@@ -221,3 +221,17 @@ def test_section_table_across_columns_and_pages(tmp_path):
     assert "[^2]: Second note text." in md
     # Running page numbers are not content.
     assert "# 1" not in md and "# 2" not in md
+
+
+def test_stat_matrix_table_one_table_with_value_columns(tmp_path):
+    from make_fixture import build_stat_matrix_fixture
+
+    path = tmp_path / "stats.pdf"
+    build_stat_matrix_fixture(path)
+    md = convert_pdf(path)
+    # One table with a column per stat block, and the two-word labels kept whole.
+    assert sum(1 for ln in md.splitlines() if ln.startswith("| --- |")) == 1
+    assert "| Animated Object, Tiny | Animated Object, Small | Animated Object, Medium |" in md
+    assert "| Base Attack/Grapple: | +0/–9 | +0/–4 | +1/+2 |" in md
+    assert "| Hit Dice: | 1/2 d10 (2 hp) | 1d10+10 (15 hp) | 2d10+20 (31 hp) |" in md
+    assert "| Challenge Rating: | 1/2 | 1 | 2 |" in md

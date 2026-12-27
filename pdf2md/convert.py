@@ -25,6 +25,7 @@ import pdfplumber
 from .footnotes import DEF_RE, normalize_label
 from .cleanup import strip_contents, strip_running_text
 from .layout import ReadingOrder, detect_gutter, group_columns
+from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
 from .tables import AlignedResult, TableBlock, find_aligned_tables, find_ruled_tables, render_table
 from .text import BULLET_RE, Line, Word, group_lines, flag_superscripts, render_line
@@ -116,9 +117,14 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
         if opts.strip_margins:
             strip_running_text(pages, opts.margin)
 
+        # Stat-style matrix tables are read from raw words, before the column layout.
+        mres = _matrix(pages, body, opts)
         preps = [_prepare(p, body, opts) for p in pages]
         extra = _sectioned(preps, opts)
-        layouts = [_layout_page(pr, opts, extra) for pr in preps]
+        layouts = [
+            _layout_page(pr, opts, extra, mres.get(pr.page.number, []))
+            for pr in preps
+        ]
 
     if not any(p.words for p in pages):
         raise ValueError(
@@ -177,6 +183,18 @@ def _prepare(p: _Page, body: float, opts: Options) -> _Prep:
     return _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local)
 
 
+def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
+    """Find stat-style matrix tables; their words are removed from the pages."""
+    if not opts.sectioned_tables or opts.table_strategy == "none":
+        return {}
+    res = read_matrix([MPage(number=p.number, words=p.words, body=body, height=p.height) for p in pages])
+    for p in pages:
+        gone = res.consumed.get(p.number)
+        if gone:
+            p.words = [w for w in p.words if id(w) not in gone]
+    return res.blocks
+
+
 def _sectioned(preps: list[_Prep], opts: Options):
     """Read section-headed tables over the whole document, so runs can cross pages."""
     if not opts.sectioned_tables or opts.table_strategy == "none":
@@ -189,7 +207,7 @@ def _sectioned(preps: list[_Prep], opts: Options):
     return read_tables(pages)
 
 
-def _layout_page(pr: _Prep, opts: Options, extra) -> _Layout:
+def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=()) -> _Layout:
     p, ruled, order, body = pr.page, pr.ruled, pr.order, pr.body
     use_text = opts.table_strategy in ("auto", "text")
     taken = extra.consumed.get(p.number, set()) if extra else set()
@@ -253,6 +271,9 @@ def _layout_page(pr: _Prep, opts: Options, extra) -> _Layout:
         tb = a.table
         key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key))
+    for bbox, text in matrix_blocks:
+        key = order.box_key(bbox[0], bbox[1], bbox[2])
+        blocks.append(_Block(kind="markdown", top=bbox[2], bottom=bbox[3], order=key, text=text))
     if extra:
         for key, text in extra.blocks.get(p.number, []):
             blocks.append(_Block(kind="markdown", top=key[2], bottom=key[2], order=key, text=text))
