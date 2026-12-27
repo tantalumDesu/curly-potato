@@ -124,6 +124,8 @@ def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
             if len(sg) >= 2 and spans and title_before and any(
                 not any(x0 <= b1 + 4.0 and x1 >= b0 - 4.0 for b0, b1 in spans) for x0, x1 in sg
             ):
+                # The title line belongs to neither table: it is left out as text.
+                cur.pop()
                 if cur:
                     out.append(cur)
                 cur, spans = [], []
