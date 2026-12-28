@@ -87,6 +87,11 @@ def main(argv=None) -> int:
         "--keep-contents", action="store_true", help="keep table-of-contents and index blocks"
     )
     parser.add_argument(
+        "--keep-front-matter",
+        action="store_true",
+        help="keep cover, designer-credit and legal/address pages",
+    )
+    parser.add_argument(
         "--page-markers", action="store_true", help="insert <!-- page N --> comments"
     )
     parser.add_argument(
@@ -122,6 +127,7 @@ def main(argv=None) -> int:
             strip_margins=not args.keep_margins,
             page_markers=args.page_markers,
             strip_contents=not args.keep_contents,
+            strip_front_matter=not args.keep_front_matter,
             sectioned_tables=not args.no_sectioned_tables,
             matrix_tables=not args.no_matrix_tables,
             strip_tables=not args.no_strip_tables,

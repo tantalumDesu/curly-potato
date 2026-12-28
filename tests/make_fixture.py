@@ -1034,3 +1034,122 @@ def build_strip_table_fixture(path):
     text(72, 324, "notes on how to use the items.")
     c.showPage()
     c.save()
+
+
+def build_small_note_fixture(path):
+    """Notes set only slightly smaller than the body text (8.8pt on 9.5pt,
+    the Book of Exalted Deeds footnote style).
+
+    The 8.8pt note must still be collected as a footnote definition; a line
+    at full body size in the same zone must stay prose.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "The body text runs at nine and a half points throughout the")
+    text(72, 104, "page, and the notes below sit only slightly smaller.")
+    text(72, 750, "1 This note is set at eight point eight and is collected.", size=8.8)
+    text(72, 764, "2 Full body size digits here stay prose, not footnotes.")
+    c.showPage()
+    c.save()
+
+
+def build_glued_marker_fixture(path):
+    """A note whose marker is glued to its first word ("*New spell described…"),
+    the Book of Exalted Deeds spell-glossary style.
+
+    Symbol and superscript-digit markers glued to the word still open a
+    definition; an ASCII digit glued to a letter ("2nd") never does.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    s = "body claim"
+    text(72, 90, s)
+    c.setFont("Helvetica", 6)
+    c.drawString(72 + stringWidth(s, "Helvetica", 9.5), H - 90 + 4, "*")
+    text(72 + stringWidth(s + "*", "Helvetica", 9.5) + 1, 90, " needs a cited source here")
+    text(72, 104, "The 2nd level of the dungeon is dark and full of 1.5 mile walks.")
+    text(72, 750, "*New spell described in Chapter 6 of this book.", size=8.8)
+    c.showPage()
+    c.save()
+
+
+def build_decorative_folio_fixture(path):
+    """A folio set in a much larger size than the body, sharing the last
+    body line's baseline (the Rules Compendium prints a 22.5pt folio at
+    0.87 of the page height).
+
+    The oversized folio is still a page number and is dropped; a body-sized
+    bare number on the same line is content and stays.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "The chapter body fills the page and ends with this line,")
+    text(72, 104, "which continues down near the very bottom margin here.")
+    text(72, 731, "and the last prose line sits beside the big decorative folio")
+    # The oversized decorative folio, far right of the prose on the same
+    # baseline: its glyph top reaches ~0.86 of the page height, like the
+    # Rules Compendium's folios.
+    c.setFont("Helvetica", 22.5)
+    c.drawString(540, H - 742, "30")
+    # A body-sized bare number on the same line is content.
+    text(380, 731, "2003", size=9.5)
+    c.showPage()
+    c.save()
+
+
+def build_front_matter_fixture(path) -> None:
+    """A cover banner page, a credits/legal page, then real prose.
+
+    The reader wants title/credit/legal pages gone; the prose page proves the
+    rule does not swallow content that mentions similar words.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    # Page 1: the web-banner cover, two short lines and nothing else.
+    c.setFont("Helvetica-Bold", 16)
+    c.drawString(72, H - 120, "PLAY MORE")
+    c.setFont("Helvetica-Bold", 20)
+    c.drawString(72, H - 160, "Free Roleplaying Accessory")
+
+    # Page 2: credits set letter-spaced, plus the legal/address block.
+    def spaced_label(y, label, name):
+        c.setFont("Helvetica-Bold", 9)
+        c.drawString(72, H - y, " ".join(label))
+        c.setFont("Helvetica", 9)
+        c.drawString(200, H - y, name)
+
+    c.showPage()
+    spaced_label(120, list("DESIGN"), "Andy Collins")
+    spaced_label(140, list("EDITORS"), "Julia Martin, John Doe")
+    spaced_label(160, list("ADDITIONALDESIGN"), "Skip Williams")
+    c.setFont("Helvetica", 8)
+    c.drawString(72, H - 700, "\u00a9 2003 Wizards of the Coast, Inc. All rights reserved.")
+    c.drawString(72, H - 712, "P.O. Box 707, Renton WA 98057. Visit our website at www.example.com")
+
+    # Page 3: content. It mentions editors and a copyright in passing and must stay.
+    c.showPage()
+    c.setFont("Helvetica", 9.5)
+    c.drawString(72, H - 100, "The editor of the gazette records every beast in the archive.")
+    c.drawString(72, H - 115, "Entries older than a copyright year are moved to the vault below.")
+    c.drawString(72, H - 130, "Fees for the archive are listed in the table on the next page.")
+    c.save()

@@ -11,6 +11,10 @@ SUPERSCRIPT_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 MARKER_RE = re.compile(r"^(?:\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})$")
 BULLET_RE = re.compile(r"^[•●▪◦·\-–—*]\s+")
 _CID_RE = re.compile(r"\(cid:\d+\)")
+# Decorative border glyphs of sidebar boxes in the WotC 3.5 books map to the
+# letters p, q, r and s, printing runs like "pqqqqrs" mid-page. They are
+# ornament, not words.
+_ORNAMENT_RE = re.compile(r"^[a-z]?p?q{2,}r?s?$", re.IGNORECASE)
 
 
 def clean_extracted_text(text: str) -> str:
@@ -20,6 +24,11 @@ def clean_extracted_text(text: str) -> str:
     converter targets they are symbol or bullet glyphs whose font lacks a
     ToUnicode map, so a bullet is a safer visible placeholder than leaking the
     extractor's internal notation into the Markdown.
+
+    Ornament runs ("pqqqqrs") are not blanked here: they are flagged as
+    hidden words instead (see :func:`is_ornament`), because emptying their
+    text before layout changes structure decisions (gutters, table columns)
+    that were tuned with them present.
     """
     return _CID_RE.sub("•", text)
 
@@ -34,6 +43,7 @@ class Word:
     size: float
     sup: bool = False  # True when the word is a superscript footnote marker
     bold: bool = False
+    hidden: bool = False  # ornament run: shapes structure, never rendered
 
     @property
     def mid(self) -> float:
@@ -44,22 +54,38 @@ class Word:
 class Line:
     words: list[Word] = field(default_factory=list)
     side: Optional[int] = None  # column assigned when the page is split into columns
+    # Lazily cached geometry. Lines are immutable once group_lines returns
+    # (only flag_superscripts touches them later, flipping word flags), so
+    # the cached values are exactly what recomputing would give.
+    _top: Optional[float] = field(default=None, init=False, repr=False, compare=False)
+    _bottom: Optional[float] = field(default=None, init=False, repr=False, compare=False)
+    _x0: Optional[float] = field(default=None, init=False, repr=False, compare=False)
+    _x1: Optional[float] = field(default=None, init=False, repr=False, compare=False)
+    _size: Optional[float] = field(default=None, init=False, repr=False, compare=False)
 
     @property
     def top(self) -> float:
-        return min(w.top for w in self.words)
+        if self._top is None:
+            self._top = min(w.top for w in self.words)
+        return self._top
 
     @property
     def bottom(self) -> float:
-        return max(w.bottom for w in self.words)
+        if self._bottom is None:
+            self._bottom = max(w.bottom for w in self.words)
+        return self._bottom
 
     @property
     def x0(self) -> float:
-        return min(w.x0 for w in self.words)
+        if self._x0 is None:
+            self._x0 = min(w.x0 for w in self.words)
+        return self._x0
 
     @property
     def x1(self) -> float:
-        return max(w.x1 for w in self.words)
+        if self._x1 is None:
+            self._x1 = max(w.x1 for w in self.words)
+        return self._x1
 
     @property
     def mid(self) -> float:
@@ -76,15 +102,30 @@ class Line:
         """Font size of the line's text: the size carrying the most characters.
 
         Superscript markers are ignored, and a one-character bullet cannot
-        outvote the words around it.
+        outvote the words around it. The vote is cached because the words are
+        frozen once the line is built; flag_superscripts resets the cache for
+        the lines it flags.
         """
-        weight: dict[float, int] = {}
-        for w in self.words:
-            if not w.sup:
-                weight[round(w.size, 1)] = weight.get(round(w.size, 1), 0) + max(len(w.text), 1)
-        if not weight:
-            return max(w.size for w in self.words)
-        return max(weight, key=lambda k: (weight[k], k))
+        if self._size is None:
+            self._size = vote_size(self.words)
+        return self._size
+
+
+def vote_size(words: list[Word]) -> float:
+    """The font size carrying the most characters in ``words``.
+
+    Superscript markers are ignored, and a one-character bullet cannot
+    outvote the words around it. Empty word lists fall back to the largest
+    size present.
+    """
+    weight: dict[float, int] = {}
+    for w in words:
+        if not w.sup:
+            key = round(w.size, 1)
+            weight[key] = weight.get(key, 0) + max(len(w.text), 1)
+    if not weight:
+        return max(w.size for w in words)
+    return max(weight, key=lambda k: (weight[k], k))
 
 
 def group_lines(words: list[Word]) -> list[Line]:
@@ -118,12 +159,15 @@ def group_lines(words: list[Word]) -> list[Line]:
                     best, best_d = i, d
         if best < 0:
             lines.append(Line([w]))
-            stats.append([w_mid, lines[-1].size])
+            # vote_size, not the cached property: caches must stay empty
+            # while lines are still growing.
+            stats.append([w_mid, vote_size(lines[-1].words)])
             line_bucket.append(_bucket(w_mid))
             buckets.setdefault(line_bucket[-1], []).append(len(lines) - 1)
         else:
-            lines[best].words.append(w)
-            stats[best] = [lines[best].mid, lines[best].size]
+            ln = lines[best]
+            ln.words.append(w)
+            stats[best] = [sum(x.mid for x in ln.words) / len(ln.words), vote_size(ln.words)]
             new_bucket = _bucket(stats[best][0])
             if new_bucket != line_bucket[best]:
                 buckets[line_bucket[best]].remove(best)
@@ -144,6 +188,8 @@ def flag_superscripts(lines: list[Line]) -> None:
             smaller = w.size < 0.85 * prev.size
             if attached and smaller and MARKER_RE.match(w.text):
                 w.sup = True
+        # Flagged markers change the size vote (they are excluded from it).
+        ln._size = None
 
 
 # Ligatures (fi, fl) are sometimes extracted as separate pieces: "defi nes", "fi ght".
@@ -159,15 +205,33 @@ def joins_fragment(prev: str, nxt: str) -> bool:
     return len(prev) >= 3 and prev.isalpha() and prev.islower() and prev[-2:] in ("fi", "fl")
 
 
-def render_line(line: Line, resolve: Optional[Callable[[str], Optional[str]]] = None) -> str:
+def is_ornament(text: str) -> bool:
+    """True for sidebar-border ornament runs ("pqqqqrs", "fpqqqrs", "pqqrs")."""
+    return bool(_ORNAMENT_RE.match(text))
+
+
+def render_line(
+    line: Line, resolve: Optional[Callable[[str], Optional[str]]] = None,
+    skip_hidden: bool = False,
+) -> str:
     """Join a line's words into text.
 
     Superscript markers become ``[^label]`` when ``resolve`` maps them to a
     footnote label; otherwise they are emitted as plain text.
+
+    Words flagged ``hidden`` (ornament runs) take part in every structural
+    decision — gutters, line grouping, table columns, row continuation —
+    because removing them beforehand measurably regroups whole pages (an
+    ornament word is one more row or segment to every heuristic). They are
+    skipped only here, when text is actually emitted, so callers must pass
+    ``skip_hidden=True`` at output sites and keep the default at detection
+    sites.
     """
     out: list[str] = []
     prev: Optional[Word] = None
     for w in line.words:
+        if skip_hidden and w.hidden:
+            continue
         if (
             prev is not None
             and not w.sup

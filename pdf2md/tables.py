@@ -535,7 +535,9 @@ def _build(
 # ------------------------------------------------------------------- rendering
 
 def _cell_markdown(cell: Cell, resolve: Callable[[str], Optional[str]]) -> str:
-    return "<br>".join(render_line(ln, resolve) for ln in cell.lines if ln.words)
+    return "<br>".join(
+        render_line(ln, resolve, skip_hidden=True) for ln in cell.lines if ln.words
+    )
 
 
 def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str:
@@ -565,7 +567,9 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
             if cell.colspan > 1:
                 attrs += f' colspan="{cell.colspan}"'
             text = "<br>".join(
-                html.escape(render_line(ln, resolve)) for ln in cell.lines if ln.words
+                html.escape(render_line(ln, resolve, skip_hidden=True))
+                for ln in cell.lines
+                if ln.words
             )
             out.append(f"<{tag}{attrs}>{text}</{tag}>")
         out.append("</tr>")

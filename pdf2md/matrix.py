@@ -321,7 +321,10 @@ def _chunk(
         s = starts[j]
         nxt = starts[j + 1] - 4.0 if j + 1 < len(starts) else float("inf")
         words = [w for w in header if s - 4.0 <= w.x0 < nxt]
-        parts = [" ".join(w.text for w in ln) for ln in _line_groups(words)]
+        parts = [
+            " ".join(w.text for w in ln if not w.hidden)
+            for ln in _line_groups(words)
+        ]
         columns.append(("<br>".join(parts), s))
         consumed.extend(words)
     for ws in label_cells.values():
@@ -332,7 +335,9 @@ def _chunk(
 
     rows: list[tuple[str, list[str]]] = []
     for i, lab in enumerate(labels):
-        label = " ".join(w.text for w in label_cells.get(i, [])) or lab.text
+        label = (
+            " ".join(w.text for w in label_cells.get(i, []) if not w.hidden) or lab.text
+        )
         values = [_cell_text(kept_cells.get((i, j), [])) for j in valid]
         rows.append((label, values))
 
@@ -355,7 +360,9 @@ def _chunk(
 
 def _cell_text(words: list[Word]) -> str:
     """Wrapped cell text: lines in order, joined with spaces, verbatim."""
-    return " ".join(" ".join(w.text for w in ln) for ln in _line_groups(words))
+    return " ".join(
+        " ".join(w.text for w in ln if not w.hidden) for ln in _line_groups(words)
+    )
 
 
 # ---------------------------------------------------------------- output

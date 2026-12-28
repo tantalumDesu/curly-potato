@@ -340,9 +340,14 @@ def _render(chain: list[_Strip], valued: bool, words: list[Word]) -> tuple[str, 
     k = 0
     for s in chain:
         for e in s.entries:
-            row = [_escape_cell(e.num.text), _escape_cell(" ".join(w.text for w in e.name))]
+            row = [
+                _escape_cell(e.num.text),
+                _escape_cell(" ".join(w.text for w in e.name if not w.hidden)),
+            ]
             if valued:
-                row.append(_escape_cell(" ".join(w.text for w in lefts[k])))
+                row.append(
+                    _escape_cell(" ".join(w.text for w in lefts[k] if not w.hidden))
+                )
                 consumed.extend(lefts[k])
             k += 1
             rows.append(row)

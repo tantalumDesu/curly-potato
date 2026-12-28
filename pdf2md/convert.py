@@ -26,7 +26,7 @@ from typing import Callable, Optional, Union
 import pdfplumber
 from pdfplumber.utils.exceptions import PdfminerException
 
-from .cleanup import strip_contents, strip_running_text
+from .cleanup import is_front_matter, strip_contents, strip_front_toc_tail, strip_running_text
 from .footnotes import DEF_RE, normalize_label
 from .layout import ReadingOrder, detect_gutter, group_columns
 from .matrix import MPage, read_matrix
@@ -49,6 +49,7 @@ from .text import (
     clean_extracted_text,
     flag_superscripts,
     group_lines,
+    is_ornament,
     render_line,
 )
 
@@ -74,6 +75,7 @@ class Options:
     margin: float = 0.07  # top/bottom band (fraction of page height) checked for headers/footers
     page_markers: bool = False  # emit <!-- page N --> comments between pages
     strip_contents: bool = True  # drop table-of-contents and index blocks
+    strip_front_matter: bool = True  # drop cover/credits/legal front-matter pages
     sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
     matrix_tables: bool = True  # read stat-style matrix tables (independent of sectioned_tables)
     strip_tables: bool = True  # read roll tables whose entries snake across page strips
@@ -191,18 +193,26 @@ def _page_words(page, opts: Options):
             if not (_is_white(w.get("non_stroking_color"))
                     and (w["top"] < edge or w["bottom"] > page.height - edge))
         ]
-    words = [
-        Word(
-            text=clean_extracted_text(w["text"]),
-            x0=float(w["x0"]),
-            x1=float(w["x1"]),
-            top=float(w["top"]),
-            bottom=float(w["bottom"]),
-            size=float(w.get("size") or 0.0),
-            bold=_is_bold(str(w.get("fontname", ""))),
+    words = []
+    for w in raw:
+        text = w["text"]
+        # Ornament runs keep their text and ride along as hidden words: every
+        # structural heuristic (gutter search, table columns, row continuation)
+        # was tuned with them present, and dropping them upfront measurably
+        # regroups pages. They are skipped only when text is rendered.
+        hidden = is_ornament(text)
+        words.append(
+            Word(
+                text=text if hidden else clean_extracted_text(text),
+                x0=float(w["x0"]),
+                x1=float(w["x1"]),
+                top=float(w["top"]),
+                bottom=float(w["bottom"]),
+                size=float(w.get("size") or 0.0),
+                bold=_is_bold(str(w.get("fontname", ""))),
+                hidden=hidden,
+            )
         )
-        for w in raw
-    ]
     return height, words, page
 
 
@@ -412,12 +422,21 @@ def _prepare(
     # workers), so preparation never needs the pdfplumber page again.
     ruled = ruled or []
     ruled_boxes = [t.bbox for t in ruled]
-    numbers = _margin_numbers(p.words, p.height)
+    # The gutter is measured on exactly the words the pre-folio rules fed it:
+    # a decorative folio is one more text row, and dropping it first can
+    # change the row count the gutter search tolerates, which flips the
+    # elected gutter and regroups the whole page (the BoED contents pages
+    # detach that way). The folio words are still removed before lines are
+    # formed, so they can never join a prose line.
+    base_numbers, numbers = _margin_number_sets(p.words, p.height)
+    gutter = detect_gutter(
+        [w for w in p.words if not any(_in_box(w, b) for b in ruled_boxes)
+         and id(w) not in base_numbers]
+    )
     body_words = [
         w for w in p.words
         if not any(_in_box(w, b) for b in ruled_boxes) and id(w) not in numbers
     ]
-    gutter = detect_gutter(body_words)
     lines = group_columns(body_words, gutter)
     flag_superscripts(lines)
 
@@ -426,8 +445,17 @@ def _prepare(
     order = ReadingOrder(lines, gutter, boxes)
     lines.sort(key=lambda ln: order.key_line(ln))
     still_open = False
+    if opts.strip_front_matter and is_front_matter(lines, p.number, local):
+        return (
+            _Prep(page=p, ruled=ruled, gutter=gutter, lines=[], order=order, body=local),
+            False,
+        )
     if opts.strip_contents:
-        lines, still_open = strip_contents(lines, order.line_col, local, continuing=contents_open)
+        lines, still_open = strip_contents(
+            lines, order.line_col, local, continuing=contents_open, page_number=p.number
+        )
+        if not still_open:
+            lines = strip_front_toc_tail(lines, p.number, local)
     return (
         _Prep(page=p, ruled=ruled, gutter=gutter, lines=lines, order=order, body=local),
         still_open,
@@ -499,7 +527,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
     for ln in lines:
         group = order.group_line(ln)
         text = render_line(ln)
-        small = ln.size < body * 0.92
+        # 0.92 would miss notes set only slightly smaller than the body (the
+        # Book of Exalted Deeds prints 8.8pt notes on 9.5pt body); the other
+        # guards (zone, prose, margin, marker) still screen the line.
+        small = ln.size < body * 0.95
         if small and ln.top >= zone:
             # A footnote is prose: one unbroken run of words. A line split
             # into several segments by wide gaps is a table row, however it
@@ -512,9 +543,9 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             m = DEF_RE.match(text)
             if m and prose_line and at_margin:
                 current = _Footnote(
-                    raw=normalize_label(m.group(1)),
+                    raw=normalize_label(m.group(1) or m.group(2)),
                     page=p.number,
-                    parts=[m.group(2)],
+                    parts=[m.group(3)],
                     top=ln.top,
                     bottom=ln.bottom,
                     scope=("group", p.number, group[0], group[1]),
@@ -683,7 +714,7 @@ def _table_notes(text_lines, consumed, a, g, body, order, page: int):
     for ln in text_lines:
         if id(ln) in consumed or id(ln) in ids or order.group_line(ln) != g:
             continue
-        if ln.top < bottom - 2 or ln.size >= body * 0.92:
+        if ln.top < bottom - 2 or ln.size >= body * 0.95:
             continue
         text = render_line(ln)
         m = NOTE_RE.match(text)
@@ -728,29 +759,73 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
-def _margin_numbers(words: list, height: float) -> set:
-    """ids of bare page numbers in the top or bottom margin. A number that shares
-    its line with other text is a footnote number, not a page number."""
+def _margin_number_sets(words: list, height: float) -> tuple[set, set]:
+    """ids of bare page numbers in the top or bottom margin, in two tiers.
+
+    Returns ``(default, oversized)``. The default tier is what the column
+    gutter was tuned on: isolated margin digits, plus digits that share their
+    visual line with text only in the extreme margin band far from every
+    other word on the line (a folio beside the last line of a column). The
+    oversized tier adds decorative folios set much larger than the text they
+    share a baseline with, slightly higher up the band (the Rules Compendium
+    prints 22.5pt folios at 0.87 of the page height): content digits never
+    dwarf the text they sit beside. Callers measuring the gutter must use the
+    default tier; line building uses the oversized tier.
+    """
+    base: set = set()
+    full: set = set()
     if not height:
-        return set()
-    out = set()
+        return base, full
+    # Words that could share the candidate's visual line, bucketed by a 2pt
+    # row grid so the neighbour search stays linear (|top1 - top2| <= 2 spans
+    # at most three buckets either side after rounding).
+    rows: dict[int, list] = {}
+    for o in words:
+        rows.setdefault(round(o.top / 2.0), []).append(o)
     for w in words:
         if not re.fullmatch(r"\d{1,4}", w.text.strip()):
             continue
         if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
             continue
-        neighbours = [o for o in words if o is not w and abs(o.top - w.top) <= 2.0]
+        bucket = round(w.top / 2.0)
+        peers = (
+            rows.get(bucket - 2, [])
+            + rows.get(bucket - 1, [])
+            + rows.get(bucket, [])
+            + rows.get(bucket + 1, [])
+            + rows.get(bucket + 2, [])
+        )
+        neighbours = [o for o in peers if o is not w and abs(o.top - w.top) <= 2.0]
         if not neighbours:
-            out.add(id(w))
+            base.add(id(w))
+            full.add(id(w))
+            continue
+        nearest = min(max(o.x0 - w.x1, w.x0 - o.x1) for o in neighbours)
+        if nearest <= 18.0:
             continue
         # A folio can share its visual line with text (e.g. the last line of a
-        # column): it is still a page number when it sits in the extreme margin
-        # band, far from every other word on the line.
-        if w.top > 0.90 * height or w.bottom < 0.05 * height:
-            nearest = min(max(o.x0 - w.x1, w.x0 - o.x1) for o in neighbours)
-            if nearest > 18.0:
-                out.add(id(w))
-    return out
+        # column): it is still a page number when it sits far from every other
+        # word on the line. In the extreme margin band that alone decides it.
+        extreme = w.top > 0.90 * height or w.bottom < 0.05 * height
+        if extreme:
+            base.add(id(w))
+        if extreme or (
+            (w.top > 0.86 * height or w.bottom < 0.05 * height)
+            and w.size >= 1.5 * max(o.size for o in neighbours)
+        ):
+            full.add(id(w))
+    return base, full
+
+
+def _margin_numbers(words: list, height: float, oversized: bool = False) -> set:
+    """ids of bare page numbers in the top or bottom margin.
+
+    See :func:`_margin_number_sets` for the two tiers; ``oversized=True``
+    selects the wider tier used for line building. A number that shares its
+    line with other text is a footnote number, not a page number.
+    """
+    base, full = _margin_number_sets(words, height)
+    return full if oversized else base
 
 
 def _starts_bold(ln: Line) -> bool:
@@ -890,7 +965,7 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
 
 
 def _join_lines(lines: list[Line], resolve: Callable[[str], Optional[str]]) -> str:
-    return _join_texts([render_line(ln, resolve) for ln in lines])
+    return _join_texts([render_line(ln, resolve, skip_hidden=True) for ln in lines])
 
 
 def _join_texts(texts: list[str]) -> str:
@@ -1007,12 +1082,13 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
                     )
                 chunks.append(("table", text))
             elif b.kind == "heading":
-                chunks.append((
-                    "heading",
-                    "#" * b.level + " " + _join_lines(
-                        b.lines, lambda marker, _r=resolve, _g=group_scope: _r(marker, (_g,))
-                    ),
-                ))
+                text = _join_lines(
+                    b.lines, lambda marker, _r=resolve, _g=group_scope: _r(marker, (_g,))
+                )
+                # A heading made only of dropped ornament tokens would emit
+                # a bare "###"; skip it entirely.
+                if text.strip():
+                    chunks.append(("heading", "#" * b.level + " " + text))
             elif b.kind == "item":
                 text = BULLET_RE.sub(
                     "",
@@ -1021,6 +1097,8 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
                     ),
                     count=1,
                 )
+                if not text.strip():
+                    continue
                 chunks.append(("item", "- " + text))
             else:
                 chunks.append((

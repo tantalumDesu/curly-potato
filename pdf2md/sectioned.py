@@ -79,7 +79,7 @@ class Extraction:
 # ---------------------------------------------------------------- word helpers
 
 def _plain(words: list[Word]) -> str:
-    return " ".join(w.text for w in words)
+    return " ".join(w.text for w in words if not w.hidden)
 
 
 def _is_sup_marker(w: Word) -> bool:

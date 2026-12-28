@@ -12,8 +12,12 @@ _SYMBOL_NAMES = {"*": "star", "†": "dagger", "‡": "ddagger", "§": "sect", "
 # A footnote definition starts with a marker followed by whitespace, e.g.
 # "1 Adjusted for FX.", "2. Excludes one-offs", "(3) Estimate", "* Preliminary".
 # "1.5 million" does not match because the marker must be followed by whitespace.
+# A marker may also sit glued to the first word ("*New spell described…"), but
+# only for symbol and superscript-digit markers: an ASCII digit glued to a
+# letter is part of the word ("2nd level", "1.5 million"), never a marker.
 DEF_RE = re.compile(
-    r"^\s*(\(\d{1,3}\)|\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})(?:[.)]\s+|\s+)(\S.*)$"
+    r"^\s*(?:(\(\d{1,3}\)|\d{1,3}|[*†‡§¶]{1,3}|[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3})(?:[.)]\s+|\s+)"
+    r"|([*†‡§¶⁰¹²³⁴⁵⁶⁷⁸⁹])(?=[A-Za-z]))(\S.*)$"
 )
 
 

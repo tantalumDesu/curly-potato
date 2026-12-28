@@ -52,7 +52,13 @@ bulletins and academic papers.
   it works on tables that run over pages. Disable it with
   `Options(sectioned_tables=False)`; this does not affect stat-style matrices.
 - **Running page numbers** (a bare number in the top or bottom margin) are not
-  content: they are skipped, so they never split a table.
+  content: they are skipped, so they never split a table. Oversized decorative
+  folios count as page numbers even when they share a baseline with the last
+  line of a column.
+- **Print front matter** (the cover banner, the designer-credit page and the
+  legal/address page) is dropped; sidebar-border ornament runs are dropped
+  from the text while still shaping the layout. Disable with
+  `Options(strip_front_matter=False)` or `--keep-front-matter`.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
   including alternating left/right page headers. Bare page numbers are removed,
@@ -90,6 +96,7 @@ Options:
 | `--footnote-zone F` | `0.5` | Small text below this fraction of page height can be read as footnotes. |
 | `--keep-margins` | off | Keep running headers and footers. Bare page numbers are always removed. |
 | `--keep-contents` | off | Keep table-of-contents and index blocks. |
+| `--keep-front-matter` | off | Keep the cover banner, designer-credit and legal/address pages. |
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
 | `--no-sectioned-tables` | off | Do not read section-headed reference tables (stat-style matrices still run). |
 | `--no-matrix-tables` | off | Do not read stat-style matrix tables (section-headed tables still run). |
@@ -151,6 +158,13 @@ partial `.md` file behind.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.
+- **Tables that share baselines with prose** cannot always be told apart from
+  the prose around them. A captioned table whose rows are set at body-adjacent
+  size and on the same baselines as surrounding prose defeats the guards that
+  separate tables from text; across the roughly 1,800 audited pages only two
+  such tables were found (both rendered as prose), and a body-size numbered
+  note sharing those baselines can leave stray fragments after an appendix
+  table.
 - **Roll tables that snake across strips** are detected only when they chain:
   the first strip starts at 0 or 1, every next strip continues the sequence
   side by side, and the whole table holds at least 16 entries. A shorter

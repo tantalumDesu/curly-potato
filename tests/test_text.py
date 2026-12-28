@@ -2,28 +2,32 @@
 
 import random
 
-from pdf2md.text import Line, Word, group_lines
+from pdf2md.text import Line, Word, group_lines, vote_size
 
 
 def _reference_group_lines(words):
     """The original exhaustive clustering, kept as the behavioural oracle.
 
     Every word is tested against every line built so far; the nearest line
-    within tolerance wins, with ties going to the earliest line.
+    within tolerance wins, with ties going to the earliest line. Line values
+    are recomputed from the words on every comparison — the oracle grows
+    lines in place, so the production Line's cached geometry must not leak
+    into it.
     """
     lines = []
     for w in sorted(words, key=lambda w: (w.top, w.x0)):
         best, best_d = None, None
         for ln in lines:
-            d = abs(w.mid - ln.mid)
-            tol = 0.5 * max(w.size, ln.size)
+            mid = sum(x.mid for x in ln.words) / len(ln.words)
+            d = abs(w.mid - mid)
+            tol = 0.5 * max(w.size, vote_size(ln.words))
             if d <= tol and (best_d is None or d < best_d):
                 best, best_d = ln, d
         if best is None:
             lines.append(Line([w]))
         else:
             best.words.append(w)
-    lines.sort(key=lambda ln: ln.top)
+    lines.sort(key=lambda ln: min(w.top for w in ln.words))
     for ln in lines:
         ln.words.sort(key=lambda w: w.x0)
     return lines

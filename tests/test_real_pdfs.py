@@ -63,7 +63,10 @@ def test_every_footnote_reference_has_a_definition(md):
 def test_no_page_becomes_an_empty_marker_only_section(pdf_path):
     from pdf2md import Options as Opts
 
-    marked = convert_pdf(pdf_path, Opts(workers=1, page_markers=True))
+    # Front-matter pages (cover, credits, legal) are dropped on purpose, so
+    # the guard runs with that stripping disabled: its job is to catch pages
+    # whose *content* the converter failed to carry over.
+    marked = convert_pdf(pdf_path, Opts(workers=1, page_markers=True, strip_front_matter=False))
     sections = marked.split("<!-- page ")[2:]
     assert sections, "page markers were requested but none appear"
     for i, section in enumerate(sections, start=1):

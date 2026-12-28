@@ -276,6 +276,70 @@ def test_cli_rejects_out_of_range_footnote_zone(fixture_pdf, capsys):
     assert "footnote_zone" in capsys.readouterr().err
 
 
+def test_front_matter_pages_are_dropped(tmp_path):
+    # The reader wants the cover, designer credits and legal/address pages
+    # gone; content that merely mentions similar words stays.
+    from make_fixture import build_front_matter_fixture
+
+    path = tmp_path / "frontmatter.pdf"
+    build_front_matter_fixture(path)
+    md = convert_pdf(path)
+    assert "PLAY MORE" not in md
+    assert "Julia Martin" not in md
+    assert "P.O. Box" not in md
+    assert "The editor of the gazette records every beast" in md
+
+
+def test_sidebar_ornament_glyphs_are_hidden():
+    # WotC 3.5 books draw sidebar borders with a font whose glyphs map to the
+    # letters p, q, r and s; the runs are ornament, never words. They are
+    # flagged hidden rather than blanked: their geometry still shapes layout
+    # (gutters, table columns), and only rendered text skips them.
+    from pdf2md.text import clean_extracted_text, is_ornament
+
+    for token in ("pqqqqrs", "pqqqqqqqqqqqqqqqqqqqqrs", "Pqqqqrs", "fpqqqqrs", "pqqrs"):
+        assert is_ornament(token), token
+        assert clean_extracted_text(token) == token, token
+    for word in ("square", "spqr", "quest", "purpose", "pqr", "thoqqua"):
+        assert not is_ornament(word), word
+
+
+def test_notes_slightly_smaller_than_the_body_are_collected(tmp_path):
+    from make_fixture import build_small_note_fixture
+
+    path = tmp_path / "smallnote.pdf"
+    build_small_note_fixture(path)
+    md = convert_pdf(path)
+    assert "[^1]: This note is set at eight point eight and is collected." in md
+    lines = md.splitlines()
+    assert "2 Full body size digits here stay prose, not footnotes." in lines
+
+
+def test_glued_marker_opens_a_definition(tmp_path):
+    from make_fixture import build_glued_marker_fixture
+
+    path = tmp_path / "glued.pdf"
+    build_glued_marker_fixture(path)
+    md = convert_pdf(path)
+    # The star glued to the note's first word still opens the definition...
+    assert "[^star]: New spell described in Chapter 6 of this book." in md
+    # ...and the glued reference in the body resolves to it.
+    assert "body claim[^star] needs a cited source here" in md
+    # An ASCII digit glued to a letter ("2nd", "1.5") is a word, not a marker.
+    assert "The 2nd level of the dungeon is dark and full of 1.5 mile walks." in md
+
+
+def test_decorative_oversized_folio_is_removed(tmp_path):
+    from make_fixture import build_decorative_folio_fixture
+
+    path = tmp_path / "bigfolio.pdf"
+    build_decorative_folio_fixture(path)
+    md = convert_pdf(path)
+    assert " 30" not in md and not md.rstrip().endswith("30")
+    assert "2003" in md  # a body-sized bare number on the line is content
+    assert "decorative folio" in md
+
+
 def test_unresolved_cid_glyphs_do_not_leak():
     from pdf2md.text import clean_extracted_text
 
