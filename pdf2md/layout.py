@@ -11,7 +11,8 @@ from __future__ import annotations
 from bisect import bisect_right
 from typing import Optional
 
-from .text import Line, Word, group_lines
+from .tables import GUTTER_FACTOR, _segments
+from .text import Line, Word, flag_superscripts, group_lines
 
 FULL = -1  # column value for lines that cross the gutter
 LEFT, RIGHT = 0, 1
@@ -30,6 +31,16 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
     A strict search (no row may cross) is tried first. The lenient search,
     which tolerates a few crossing rows, can widen a gutter into a neighbouring
     line that is only just short of the gutter, so it is the fallback.
+
+    When both fail, the search retries without the rows that span the middle
+    of the page. A boxed sidebar or banner set across the full page width
+    crosses every middle run — Unearthed Arcana's "Behind the Curtain" pages
+    carry such a callout at the foot — yet the body above it is plainly two
+    columns, and the spanning rows are band-splitters anyway: the lines they
+    form read as their own band after the body. The retry only fires for a
+    contiguous block of several spanning rows: a lone wide row is as likely
+    to be a heading or a table row on a single-column page, whose own column
+    gaps must never be taken for a gutter.
     """
     if len(words) < 2 * MIN_COLUMN_WORDS:
         return None
@@ -37,7 +48,61 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
         found = _find_gutter(words, min_gap, strict)
         if found is not None:
             return found
+    spanning = _mid_spanning_rows(words)
+    if not spanning or len(spanning) * 2 > len({_row_of(w) for w in words}):
+        return None
+    rows = sorted(spanning)
+    block = 1
+    for a, b in zip(rows, rows[1:]):
+        block = block + 1 if b - a <= 12 else 1
+        if block >= 4:
+            break
+    else:
+        return None
+    rest = [w for w in words if _row_of(w) not in spanning]
+    for strict in (True, False):
+        found = _find_gutter(rest, min_gap, strict)
+        if found is not None:
+            return found
     return None
+
+
+def _row_of(w: Word) -> int:
+    return round(w.top / 2.0)
+
+
+def _mid_spanning_rows(words: list[Word]) -> set[int]:
+    """Rows (2pt buckets) whose words run across the middle of the page.
+
+    A row counts when one unbroken run of its words covers everything from
+    left of the 30% mark to right of the 70% mark. Prose beside a column
+    gutter never does; a full-width sidebar line does.
+    """
+    if not words:
+        return set()
+    x0 = min(w.x0 for w in words)
+    x1 = max(w.x1 for w in words)
+    lo_mid, hi_mid = x0 + 0.3 * (x1 - x0), x0 + 0.7 * (x1 - x0)
+    row_words: dict[int, list] = {}
+    for w in words:
+        row_words.setdefault(_row_of(w), []).append(w)
+    spanning: set[int] = set()
+    for row, ws in row_words.items():
+        ws.sort(key=lambda w: w.x0)
+        lo = hi = None
+        for w in ws:
+            if lo is None:
+                lo, hi = w.x0, w.x1
+            elif w.x0 - hi <= max(3.0 * w.size, 12.0):
+                # Word gaps (a few points) stay inside one run; only a
+                # genuine column gutter — dozens of points wide — splits it.
+                hi = max(hi, w.x1)
+            else:
+                lo, hi = w.x0, w.x1
+            if lo <= lo_mid and hi >= hi_mid:
+                spanning.add(row)
+                break
+    return spanning
 
 
 def _find_gutter(words: list[Word], min_gap: float, strict: bool) -> Optional[tuple[float, float]]:
@@ -145,6 +210,81 @@ def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> l
         for ln in group_lines(bucket):
             ln.side = side
             out.append(ln)
+    return out
+
+
+def regroup_full_bands(
+    lines: list[Line], words: list[Word], gutter: Optional[tuple[float, float]], body: float
+) -> list[Line]:
+    """Re-group the words of full-width blocks with their own gutter.
+
+    A boxed sidebar set across the page's full width does not obey the page's
+    column gutter: its text runs in columns of its own, set closer together
+    than body columns, so the page gutter slices its lines mid-stream and
+    scatters the words. The block's rows are the ones whose words run across
+    the middle of the page (``_mid_spanning_rows``); when such rows are a
+    minority of the page and form a run of several lines, they are treated as
+    a little page of their own: a gutter is elected from the block's words
+    alone — ornament frames excluded, and a tighter minimum gap than the page
+    warrants, since box columns sit close together — and the block's words are
+    re-grouped with it. The re-grouped lines read in order after the body.
+
+    A block whose election lands on the page gutter (the block obeys the page
+    layout after all) is left as grouped. So is a cluster of fewer than four
+    rows: a lone wide heading or banner groups better under the page gutter,
+    where its halves keep their neighbours' baselines.
+    """
+    spanning = _mid_spanning_rows(words)
+    if not spanning or len(spanning) * 2 > len({_row_of(w) for w in words}):
+        return lines
+    rows = sorted(spanning)
+    clusters: list[list[int]] = []
+    current = [rows[0]]
+    for row in rows[1:]:
+        if row - current[-1] <= 12:
+            current.append(row)
+        else:
+            clusters.append(current)
+            current = [row]
+    clusters.append(current)
+    out = lines
+    for cluster in clusters:
+        if len(cluster) < 4:
+            continue
+        top = cluster[0] * 2.0 - 3.0
+        bottom = cluster[-1] * 2.0 + 3.0
+        region = [w for w in words if top <= w.top <= bottom]
+        if len(region) < 2 * MIN_COLUMN_WORDS:
+            continue
+        elect = [w for w in region if not w.hidden]
+        gutter2 = _find_gutter(elect, 8.0, True) or _find_gutter(elect, 8.0, False)
+        if gutter2 is None or (
+            gutter is not None
+            and abs(gutter2[0] - gutter[0]) <= 4.0
+            and abs(gutter2[1] - gutter[1]) <= 4.0
+        ):
+            continue
+        fresh = group_columns(region, gutter2)
+        flag_superscripts(fresh)
+        # A re-group must actually un-fuse the page gutter's joined rows.
+        # Ordinary multi-column body text re-grouped with an inner gap (the
+        # Book of Exalted Deeds sets spell pages in three narrow columns)
+        # fuses exactly as many lines as it separates, and reading order
+        # then interleaves the halves mid-sentence; a boxed sidebar's sliced
+        # rows come out whole instead. Count the lines the gap threshold
+        # splits into two or more segments before and after, and keep the
+        # re-group only when it strictly reduces them.
+        fused_before = sum(
+            1
+            for ln in lines
+            if top <= ln.top <= bottom and len(_segments(ln, GUTTER_FACTOR * body)) >= 2
+        )
+        fused_after = sum(
+            1 for ln in fresh if len(_segments(ln, GUTTER_FACTOR * body)) >= 2
+        )
+        if fused_after >= fused_before:
+            continue
+        out = [ln for ln in out if not (top <= ln.top <= bottom)] + fresh
     return out
 
 

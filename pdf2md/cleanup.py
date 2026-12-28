@@ -152,6 +152,25 @@ def _is_continuation_entry(line: Line, body: float) -> bool:
     )
 
 
+def _strong_entry(line: Line) -> bool:
+    """A line that points at a page: a dot leader, a trailing page reference,
+    or a bare page number.
+
+    Entry-shaped prose fragments (``_is_entry``'s short-line arm) are not
+    evidence that a block is a contents/index block: a wrapped sentence can
+    begin with the word "contents" ("contents to empty into a nearby body"),
+    and every short line around it then reads as an entry. A block is only
+    condemned when at least one member actually references a page — the one
+    thing entries exist for.
+    """
+    text = render_line(line).strip()
+    if not text:
+        return False
+    if LEADER_RE.search(text) or LEADER_TAIL_RE.search(text) or ENTRY_TAIL_RE.search(text):
+        return True
+    return bool(re.fullmatch(r"\d+|[ivxlc]+", text, re.IGNORECASE))
+
+
 def strip_contents(
     lines: list[Line], group_of: Callable[[Line], Hashable], body: float, continuing: bool = False,
     page_number: int = 0,
@@ -200,7 +219,7 @@ def strip_contents(
     while i < len(lines):
         if _is_contents_heading(lines[i]):
             end, members, entries = _block(lines, i, group_of, body)
-            if entries >= MIN_ENTRIES:
+            if entries >= MIN_ENTRIES and any(_strong_entry(lines[m]) for m in members):
                 accepted = True
                 drop.update(members)
                 drop.add(i)
@@ -222,11 +241,23 @@ def strip_contents(
                 front = 0 < page_number <= FRONT_MATTER_PAGES
                 for k, ln in enumerate(lines):
                     within = front or lines[i].top - 2.0 <= ln.top <= bottom + 2.0
-                    if (
-                        k not in drop
-                        and within
-                        and (_is_entry(ln) or len(ln.words) <= 3)
-                    ):
+                    if front:
+                        # Page-wide: the staggering can put trailing entries
+                        # anywhere. But prose on a mixed front page (a
+                        # contents block above, a chapter opener below — the
+                        # Magic Item Compendium's page 3) is not entries:
+                        # _is_entry's "short non-sentence" arm reads plain
+                        # prose lines as entries, so the page-wide sweep
+                        # demands a dot leader or a page-reference tail.
+                        text_k = render_line(ln).strip()
+                        entry_like = (
+                            bool(LEADER_RE.search(text_k) or LEADER_TAIL_RE.search(text_k))
+                            or bool(ENTRY_TAIL_RE.search(text_k))
+                            or len(ln.words) <= 3
+                        )
+                    else:
+                        entry_like = _is_entry(ln) or len(ln.words) <= 3
+                    if k not in drop and within and entry_like:
                         drop.add(k)
                 i = end + 1
                 continue

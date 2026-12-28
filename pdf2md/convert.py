@@ -27,8 +27,8 @@ import pdfplumber
 from pdfplumber.utils.exceptions import PdfminerException
 
 from .cleanup import is_front_matter, strip_contents, strip_front_toc_tail, strip_running_text
-from .footnotes import DEF_RE, normalize_label
-from .layout import ReadingOrder, detect_gutter, group_columns
+from .footnotes import DEF_RE, OR_COMPARATIVE_RE, normalize_label
+from .layout import ReadingOrder, detect_gutter, group_columns, regroup_full_bands
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
 from .strips import read_strips
@@ -100,6 +100,10 @@ class _Page:
     number: int
     height: float
     words: list[Word]
+    # Baselines (0.5pt grid) of words the matrix/strip readers took: their
+    # rows never become lines, so readers downstream of layout cannot see
+    # what a straddling table's other half sits beside.
+    consumed_rows: frozenset = frozenset()
     # Deliberately no pdfplumber page object: retaining one per page would
     # keep the whole book's resolved objects alive (see _extract_serial).
 
@@ -112,6 +116,7 @@ class _Footnote:
     top: float
     bottom: float
     label: str = ""
+    printed: str = ""  # marker as printed, before normalizing ("01", "1", "*")
     fixed: bool = False  # label belongs to a scoped reader (sectioned tables), not a page note
     scope: Optional[tuple] = None  # source this note belongs to: column group, table, or run
 
@@ -439,8 +444,11 @@ def _prepare(
     ]
     lines = group_columns(body_words, gutter)
     flag_superscripts(lines)
-
-    # Body size is estimated per page: the booklet mixes 9pt prose with 8pt tables.
+    # Body size is estimated per page: the booklet mixes 9pt prose with 8pt
+    # tables. Estimated before the band re-group (which needs it to judge
+    # fused lines) and again after, on the final line set.
+    local = _local_body(lines, body)
+    lines = regroup_full_bands(lines, body_words, gutter, local)
     local = _local_body(lines, body)
     order = ReadingOrder(lines, gutter, boxes)
     lines.sort(key=lambda ln: order.key_line(ln))
@@ -472,6 +480,7 @@ def _matrix(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
     for p in pages:
         gone = res.consumed.get(p.number)
         if gone:
+            p.consumed_rows |= frozenset(round(w.top * 2.0) for w in p.words if id(w) in gone)
             p.words = [w for w in p.words if id(w) not in gone]
     return res.blocks
 
@@ -486,6 +495,7 @@ def _strips(pages: list[_Page], body: float, opts: Options) -> dict[int, list]:
     for p in pages:
         gone = res.consumed.get(p.number)
         if gone:
+            p.consumed_rows |= frozenset(round(w.top * 2.0) for w in p.words if id(w) in gone)
             p.words = [w for w in p.words if id(w) not in gone]
     return res.blocks
 
@@ -524,7 +534,28 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             col = order.group_line(ln)[1]
             starts.setdefault(col, Counter())[round(ln.words[0].x0 / 2.0) * 2] += 1
     left_edge = {c: counts.most_common(1)[0][0] for c, counts in starts.items()}
+    # Baseline map for _is_aligned_run: every baseline and the column groups
+    # that have a line on it.
+    top_groups: dict = {}
     for ln in lines:
+        top_groups.setdefault(round(ln.top * 2.0), set()).add(order.group_line(ln))
+    # Every line with its position, so lines released from a bogus note run
+    # (see _release_run) can flow back into the text in place.
+    kept: dict[int, Line] = {}
+    note_runs: list[list[tuple[_Footnote, int]]] = []  # consecutive defs, with line index
+    last_was_def = False
+    # Rows of a table that straddles the gutter are split into per-column
+    # lines, and the value column's line can then open with a digit (a CR or
+    # level column value left of the split: "1 Acid resistance 5, air
+    # mastery, …"). That line is prose-shaped and at the column edge, but it
+    # shares its baseline with a multi-segment line in the sibling column —
+    # the rest of the table row. A real note never does, so such lines never
+    # open a definition.
+    rowish: list[bool] = [
+        len(_segments(ln, GUTTER_FACTOR * body)) >= 2 for ln in lines
+    ]
+    for k, ln in enumerate(lines):
+        kept[k] = ln
         group = order.group_line(ln)
         text = render_line(ln)
         # 0.92 would miss notes set only slightly smaller than the body (the
@@ -539,9 +570,37 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             # eating them here would move whole tables to the end of the
             # document as bogus footnote definitions.
             prose_line = len(_segments(ln, GUTTER_FACTOR * body)) == 1
+            m0 = DEF_RE.match(text)
+            # The baseline guard screens numeric candidates only: a "*"/"†"
+            # note is never a row tail (rows begin with values). And the
+            # sibling must be table-like — small type and split into cell
+            # segments; multi-column pages (the Dungeon Master's Guide's
+            # magic-item tables) set real notes beside other tables' rows.
+            label0 = normalize_label(m0.group(1) or m0.group(2)) if m0 else ""
+            shares_row = (
+                label0.isdigit()
+                and any(
+                    rowish[j]
+                    and j != k
+                    and lines[j].size < body * 0.95
+                    and abs(lines[j].top - ln.top) < 2.5
+                    for j in range(len(lines))
+                )
+            )
             at_margin = bool(ln.words) and ln.words[0].x0 - left_edge.get(group[1], 0.0) <= ln.size
             m = DEF_RE.match(text)
-            if m and prose_line and at_margin:
+            if (
+                m
+                and prose_line
+                and not shares_row
+                and at_margin
+                and not OR_COMPARATIVE_RE.match(m.group(3))
+                # A note opens with a sentence; a body whose first word is
+                # lowercase is a mid-sentence fragment of prose beside a
+                # sidebar ("1 minute (sixty checks per hour!) to 10
+                # minutes…" beside the Rules Compendium's design box).
+                and not m.group(3)[:1].islower()
+            ):
                 current = _Footnote(
                     raw=normalize_label(m.group(1) or m.group(2)),
                     page=p.number,
@@ -549,9 +608,28 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
                     top=ln.top,
                     bottom=ln.bottom,
                     scope=("group", p.number, group[0], group[1]),
+                    printed=(m.group(1) or m.group(2)),
                 )
                 current_group = group
                 footnotes.append(current)
+                # Runs are column-local: roll rows in separate columns form
+                # separate runs, and a def only continues a run when it sits
+                # directly below the previous entry (a real note a few lines
+                # below a hook table starts its own run). Lines from other
+                # columns interleaved between two rows (two-column lore
+                # pages) neither join nor break the run. Entries are
+                # (def, line indices, group).
+                prev = note_runs[-1][-1][0] if last_was_def and note_runs else None
+                adjacent = (
+                    prev is not None
+                    and note_runs[-1][0][2] == group
+                    and ln.top - prev.bottom < 1.5 * ln.size
+                )
+                if adjacent:
+                    note_runs[-1].append((current, [k], group))
+                else:
+                    note_runs.append([(current, [k], group)])
+                last_was_def = True
                 continue
             if (
                 current is not None and prose_line and group == current_group
@@ -559,9 +637,40 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             ):
                 current.parts.append(text)
                 current.bottom = ln.bottom
+                if note_runs:
+                    fn, ks, _g = note_runs[-1][-1]
+                    note_runs[-1][-1] = (fn, [*ks, k], group)
+                last_was_def = True
                 continue
         current = None
-        text_lines.append(ln)
+        # A non-def line in another column (left-column prose interleaved
+        # with a right-column lore table on the same baselines) does not
+        # break a run; a line in the run's own column does.
+        if current is None or group == current_group:
+            last_was_def = False
+
+    # A run of consecutive small digit-led lines can be a printed roll or
+    # lore table, not notes: d20 hook tables zero-pad their entries
+    # ("01 Talk your way out of a bargain with a kolyarut.") and lore tables
+    # step their DCs by more than one ("32 …", "37 …", "42 …"). Real note
+    # runs count 1, 2, 3 … — release runs shaped like tables back to the
+    # text, in place. A run of label-led lines is a small-print stat block
+    # caught by the zone; it is released the same way.
+    # Indices consumed by definitions that stay notes; every other line,
+    # including lines released from table-shaped runs, flows into the text.
+    consumed: set[int] = set()
+    for run in note_runs:
+        table_shaped = (
+            _is_table_shaped_run(run)
+            or _is_statblock_run(run)
+            or _is_aligned_run(run, top_groups)
+        )
+        for fn, ks, _group in run:
+            if table_shaped:
+                footnotes.remove(fn)
+            else:
+                consumed.update(ks)
+    text_lines = [kept[k] for k in sorted(kept) if k not in consumed]
 
     # Borderless tables are searched within one band and column at a time, so
     # that text from neighbouring columns is never joined into a row.
@@ -581,9 +690,24 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
     consumed: set = set()
     for _, a in aligned:
         consumed |= a.line_ids
+    # Labels any aligned fragment on the page references by superscript.
+    # A table's notes can sit beside the *other* half of a table straddling
+    # the gutter, and the marker can live in a fragment other than the one
+    # the note is filed under, so the reference check is page-wide.
+    page_refs: set = set()
+    for _, a in aligned:
+        for cell in a.table.origins():
+            for ln in cell.lines:
+                for w in ln.words:
+                    if w.sup:
+                        for part in re.split(r"[,;/]", w.text):
+                            page_refs.add(normalize_label(part))
     # Numbered notes set directly below a table are its footnotes, wherever they sit on the page.
     for g, a in aligned:
-        notes, ids = _table_notes(text_lines, consumed, a, g, body, order, p.number)
+        notes, ids = _table_notes(
+            text_lines, consumed, a, g, body, order, p.number, ruled,
+            extra_rows=p.consumed_rows, page_refs=page_refs,
+        )
         footnotes.extend(notes)
         consumed |= ids
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
@@ -705,9 +829,49 @@ def _split_sidebar_group(lines: list[Line], order: ReadingOrder) -> list[Line]:
     return out
 
 
-def _table_notes(text_lines, consumed, a, g, body, order, page: int):
+def _ruled_row_tops(ruled) -> set:
+    """Top edge of every cell of every ruled table on a page, on the 0.5pt grid."""
+    tops: set = set()
+    for tb in ruled or ():
+        try:
+            origins = tb.origins()
+        except AttributeError:
+            continue
+        for cell in origins:
+            tops.add(round(cell.bbox[1] * 2.0))
+    return tops
+
+
+def _table_notes(
+    text_lines, consumed, a, g, body, order, page: int, ruled=(), extra_rows=frozenset(),
+    page_refs=frozenset(),
+):
     """Footnotes that follow a borderless table in its column: "1 If ...", "2 The ..."."""
     bottom = a.table.bbox[3]
+    # Lines of the neighbouring column(s) by top, for the straddle guard
+    # below: a table that runs across the page gutter is grouped into
+    # per-column lines, and its trailing cells can sit directly below a
+    # detected fragment of the same table, digit-led and prose-shaped —
+    # exactly what its numbered notes would look like. Real notes are
+    # typeset on their own baselines; the right half of a table row always
+    # shares its baseline with the row's left half, which is digit-led
+    # (a level, rank or ordinal cell) or split into cell segments by wide
+    # gaps. Prose never looks like that.
+    other_lines: dict[int, list] = {}
+    for ln in text_lines:
+        # Consumed lines stay in the census: a table straddling the gutter is
+        # often split between readers, one half consumed as an aligned table
+        # in its own column, the other half sitting below a fragment of the
+        # same table as "notes". Only the unconsumed half was visible above.
+        if order.group_line(ln) != g:
+            other_lines.setdefault(round(ln.top * 2.0), []).append(ln)
+    # A table can also straddle the gutter against a table whose words never
+    # became lines at all: the ruled reader drops them into cells, and the
+    # matrix/strip readers remove them from the page before layout. Their
+    # row tops are still known (cells, and the consumed words' baselines) —
+    # a "note" whose baseline is one of them is that table's row tail,
+    # not a note.
+    row_tops = _ruled_row_tops(ruled) | extra_rows
     found: list[_Footnote] = []
     ids: set = set()
     current: Optional[_Footnote] = None
@@ -721,13 +885,43 @@ def _table_notes(text_lines, consumed, a, g, body, order, page: int):
         # Notes begin at the table's left edge; a digit-led cell midway
         # across the table ("... 1 Feat, ...") is a row, not a note.
         at_edge = bool(ln.words) and ln.words[0].x0 - a.table.bbox[0] <= ln.size
+        after = text[m.end() - 1:].lstrip() if m else ""
+        label = normalize_label(m.group(0).split()[0]) if m else ""
+        # A "*" or "†" note is never a table's row tail (rows begin with
+        # values), so the baseline guards apply only to numeric labels.
+        # Their siblings must also be table rows: set in small type, split
+        # into cell segments by wide gaps or digit-led — the left half of a
+        # straddling row opens with the row's level or rank. A note column
+        # set beside another table (the Dungeon Master's Guide's magic-item
+        # pages) can share its baselines too; such notes are kept through
+        # ``page_refs`` — the fragment that references them by superscript.
+        rowish = round(ln.top * 2.0) in row_tops or (
+            label.isdigit()
+            and any(
+                sib.size < body * 0.95
+                and (
+                    len(_segments(sib, GUTTER_FACTOR * body)) >= 2
+                    or re.match(r"\d", sib.words[0].text)
+                )
+                for sib in other_lines.get(round(ln.top * 2.0), ())
+            )
+        )
         if (
             m
             and at_edge
-            and ln.top - bottom <= 12 * ln.size
+            and not OR_COMPARATIVE_RE.match(after)
             and len(_segments(ln, GUTTER_FACTOR * body)) == 1
+            and (not rowish or label in page_refs)
+            and (
+                # The first note sits within a dozen line-heights of the
+                # table; later notes chain from the previous one, so a notes
+                # column that runs alongside a long table (the Book of
+                # Exalted Deeds' cohort table) keeps its lower entries.
+                (current is None and ln.top - bottom <= 12 * ln.size)
+                or (current is not None and ln.top - current.bottom < 6 * ln.size)
+            )
         ):
-            current = _Footnote(raw=normalize_label(m.group(0).split()[0]), page=page,
+            current = _Footnote(raw=label, page=page,
                                 parts=[text[m.end() - 1:].lstrip()], top=ln.top, bottom=ln.bottom,
                                 scope=("table", id(a.table)))
             found.append(current)
@@ -826,6 +1020,90 @@ def _margin_numbers(words: list, height: float, oversized: bool = False) -> set:
     """
     base, full = _margin_number_sets(words, height)
     return full if oversized else base
+
+
+def _is_aligned_run(run: list[tuple[_Footnote, list, tuple]], top_groups: dict) -> bool:
+    """True when a collected note run is really the split rows of a table.
+
+    A table that straddles the page gutter is grouped into per-column lines:
+    one column keeps the row's leading cells, the other its trailing cells,
+    and every row becomes a pair of lines on exactly the same baseline. When
+    the trailing cells open with a digit (a level or CR value left of the
+    split), the zone collector reads them as numbered notes. Real notes are
+    typeset on their own baseline grid, so their tops do not coincide with
+    the neighbouring column's lines; a run whose entries all sit exactly on
+    a sibling line's baseline is table rows.
+    """
+    if len(run) < 3:
+        return False
+    # A "*" or "†" note run is never a table's value column: those markers
+    # label genuine footnotes, several to a table. Only numeric labels can
+    # be row values.
+    if not all(fn.raw.isdigit() for fn, _ks, _group in run):
+        return False
+    aligned = 0
+    for fn, _ks, group in run:
+        groups = top_groups.get(round(fn.top * 2.0))
+        if groups and len(groups - {group}) > 0:
+            aligned += 1
+    return aligned == len(run)
+
+
+def _is_table_shaped_run(run: list[tuple[_Footnote, list, tuple]]) -> bool:
+    """True when a run of consecutive small digit-led lines is a printed
+    table, not notes.
+
+    Two shapes are recognised: any zero-padded marker ("01"–"09" — notes are
+    never printed with a leading zero), and three or more numeric labels
+    stepping by a constant other than one (lore-table DCs run 10, 15, 20 …;
+    notes run 1, 2, 3 …). Runs mixing symbol markers with digits are notes.
+    """
+    if any(re.fullmatch(r"0\d", fn.printed.strip()) for fn, _ks, _group in run):
+        return True
+    if len(run) < 3:
+        return False
+    labels = [fn.raw for fn, _ks, _group in run]
+    if not all(label.isdigit() for label in labels):
+        return False
+    values = [int(label) for label in labels]
+    # Notes on a page count 1, 2, 3 … — strictly increasing. A run whose
+    # labels repeat or fall is a table's value column (level adjustment,
+    # challenge rating: 1, 1, 2, 2, 2, 3 …) split off its row by the page
+    # gutter, not notes.
+    if any(b <= a for a, b in zip(values, values[1:])):
+        return True
+    step = values[1] - values[0]
+    return step != 1 and all(b - a == step for a, b in zip(values, values[1:]))
+
+
+_STAT_LABELS = (
+    "AC", "hp", "Fort", "Ref", "Will", "Init", "Speed", "Melee", "Ranged",
+    "Space", "Reach", "SQ", "SA", "Abilities", "Feats", "Skills", "Languages",
+    "Weakness", "Possessions", "Base Atk", "Atk Options", "Special Actions",
+    "Spell-Like Abilities", "Psionics", "Combat Gear", "Aura", "Senses",
+    "Full Attack", "Attack", "Gear", "Saves", "SR", "DR", "Immune", "Resist",
+    "Bloodline", "Mysteries Known", "Masteries Known", "Paths", "Fundamentals",
+)
+
+
+def _is_statblock_run(run: list[tuple[_Footnote, list, tuple]]) -> bool:
+    """True when a collected note run is really a small-print stat block.
+
+    A stat block caught by the footnote zone (the "Bartleby CR 4" blocks of
+    the Tome of Magic start below the zone line) follows its opener line with
+    a run of label-led lines: Init +6; …, AC 16, …, hp 12 (4 HD), Fort +2, ….
+    Real notes are prose; even a long run of them does not open line after
+    line with a stat label. Requiring several label-led lines keeps the
+    release away from ordinary notes.
+    """
+    lines = [part.strip() for fn, _ks, _group in run for part in fn.parts]
+    if len(lines) < 6:
+        return False
+    led = sum(
+        1 for text in lines
+        if any(text.startswith(label + " ") for label in _STAT_LABELS)
+    )
+    return led >= 4 and led * 3 >= len(lines)
 
 
 def _starts_bold(ln: Line) -> bool:
