@@ -20,6 +20,12 @@ DEF_RE = re.compile(
     r"|([*†‡§¶⁰¹²³⁴⁵⁶⁷⁸⁹])(?=[A-Za-z]))(\S.*)$"
 )
 
+# Table rows whose first column is a score range ("30 or higher Pool of the
+# Endless: …", "10 or more ranks in Hide …") start with what looks like a
+# marker, but the digit belongs to the range phrase: a real note never
+# continues as "or higher"/"or more". Both note collectors screen for this.
+OR_COMPARATIVE_RE = re.compile(r"or (?:higher|lower|more|less|fewer)\b", re.IGNORECASE)
+
 
 def sup_to_ascii(text: str) -> str:
     """Turn superscript digit glyphs ("¹²") into plain digits ("12")."""

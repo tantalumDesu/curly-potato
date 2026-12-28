@@ -276,6 +276,41 @@ def test_cli_rejects_out_of_range_footnote_zone(fixture_pdf, capsys):
     assert "footnote_zone" in capsys.readouterr().err
 
 
+def test_roll_table_run_stays_prose(tmp_path):
+    # A zero-padded d20-style hook table ("01 …", "02 …" …) is a printed
+    # table, not notes: as a run it stays prose in place, while a genuine
+    # note on the same page is still collected.
+    from make_fixture import build_roll_table_fixture
+
+    path = tmp_path / "rolltable.pdf"
+    build_roll_table_fixture(path)
+    md = convert_pdf(path)
+    import re as _re
+
+    assert not _re.search(r"\[\^\d+\]:\s*Talk your way", md)
+    assert "01 Talk your way out of a bargain" in md
+    assert "03 Negotiate peace between a town and a tribe." in md
+    assert "[^1]: This note is real and must be collected." in md
+
+
+def test_score_range_rows_are_not_footnotes(tmp_path):
+    # A row whose first column is a score range ("30 or higher ...") starts
+    # with what looks like a marker; the digit belongs to the range phrase,
+    # so the row stays prose while the real note beside it is collected.
+    from make_fixture import build_range_row_fixture
+
+    path = tmp_path / "rangerow.pdf"
+    build_range_row_fixture(path)
+    md = convert_pdf(path)
+    import re as _re
+
+    assert not _re.search(
+        r"\[\^[^\]]+\]:\s*or (?:higher|lower|more|less)\b", md
+    )
+    assert "30 or higher Pool of the Endless" in md
+    assert "[^1]: This note is real and must be collected." in md
+
+
 def test_front_matter_pages_are_dropped(tmp_path):
     # The reader wants the cover, designer credits and legal/address pages
     # gone; content that merely mentions similar words stays.

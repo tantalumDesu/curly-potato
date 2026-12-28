@@ -1153,3 +1153,65 @@ def build_front_matter_fixture(path) -> None:
     c.drawString(72, H - 115, "Entries older than a copyright year are moved to the vault below.")
     c.drawString(72, H - 130, "Fees for the archive are listed in the table on the next page.")
     c.save()
+
+
+def build_range_row_fixture(path) -> None:
+    """An affiliation-style table row that starts with a score range.
+
+    Rows like "30 or higher Pool of the Endless: ..." share the page bottom
+    with real notes and start with what looks like a marker; the digit belongs
+    to the range, so the row must stay prose while the real note is collected.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+    # Two long body-size lines first, so the page's body-size vote lands on
+    # 9.5 and the 9.0 rows below count as "small".
+    c.setFont("Helvetica", 9.5)
+    c.drawString(
+        72, H - 396, "The affiliation table below lists the titles and the "
+        "benefits that a character earns for service."
+    )
+    c.drawString(
+        72, H - 410, "The score ranges in its first column are the thresholds "
+        "that the character has to reach and hold."
+    )
+    c.setFont("Helvetica", 9.0)  # small: zone-collector eligible
+    c.drawString(72, H - 432, "23 or 29 Pool of Influence: +8 circumstance bonus.")
+    c.drawString(72, H - 446, "30 or higher Pool of the Endless: Gain detect magic at will.")
+    c.drawString(72, H - 460, "1 This note is real and must be collected.")
+    c.save()
+
+
+def build_roll_table_fixture(path) -> None:
+    """A d20-style hook table (zero-padded entries) beside a real note.
+
+    The roll rows start with what looks like markers and sit in the footnote
+    zone; as a run they are a printed table ("01 …", "02 …" …), so they must
+    stay prose in place while the genuine note ("1 Real note …") is collected.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+    # Body-size lines so the page's size vote lands on 9.5.
+    c.setFont("Helvetica", 9.5)
+    c.drawString(
+        72, H - 396, "The hooks table below gives the Game Master a ready set "
+        "of adventure seeds for the district."
+    )
+    c.drawString(
+        72, H - 410, "Each entry is indexed by a d20 roll so it can be picked "
+        "at the table without preparation."
+    )
+    c.setFont("Helvetica", 9.0)
+    c.drawString(72, H - 432, "d% Hook")
+    for i, hook in enumerate(
+        (
+            "Talk your way out of a bargain with a kolyarut.",
+            "Become leader of a thieves' guild.",
+            "Negotiate peace between a town and a tribe.",
+        )
+    ):
+        c.drawString(72, H - 448 - 12 * i, f"0{i + 1} {hook}")
+    c.drawString(72, H - 500, "1 This note is real and must be collected.")
+    c.save()

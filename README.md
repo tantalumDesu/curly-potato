@@ -161,10 +161,14 @@ partial `.md` file behind.
 - **Tables that share baselines with prose** cannot always be told apart from
   the prose around them. A captioned table whose rows are set at body-adjacent
   size and on the same baselines as surrounding prose defeats the guards that
-  separate tables from text; across the roughly 1,800 audited pages only two
-  such tables were found (both rendered as prose), and a body-size numbered
-  note sharing those baselines can leave stray fragments after an appendix
-  table.
+  separate tables from text (four instances across the roughly 2,600 audited
+  pages, each rendered as prose); pages with three text streams — two narrow
+  sub-columns beside a sidebar — can lose parts of the middle stream, and a
+  page whose columns have no clean gutter (a table whose value column
+  interleaves the prose column's ragged left edge) can fuse into one table.
+  Printed roll and lore tables (d20 hook tables, DC-led lore entries) stay in
+  place as text; only a lone lore row stranded on its page by a page break is
+  still read as a footnote definition.
 - **Roll tables that snake across strips** are detected only when they chain:
   the first strip starts at 0 or 1, every next strip continues the sequence
   side by side, and the whole table holds at least 16 entries. A shorter
@@ -177,6 +181,10 @@ partial `.md` file behind.
   "Index"). A contents page with no heading is not removed.
 - A footnote marker with no matching definition on its page is kept as plain
   text, and a definition with no marker in the text is still listed.
+- A numbered note set beside another table's rows can be read as prose in
+  place instead of a footnote definition (the guards that keep a straddling
+  table's rows out of the footnotes share their baselines); the note text is
+  never dropped, only not filed as a definition.
 - Images, charts and equations are not extracted.
 
 ## Tests
