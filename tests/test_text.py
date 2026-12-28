@@ -2,28 +2,32 @@
 
 import random
 
-from pdf2md.text import Line, Word, group_lines
+from pdf2md.text import Line, Word, group_lines, vote_size
 
 
 def _reference_group_lines(words):
     """The original exhaustive clustering, kept as the behavioural oracle.
 
     Every word is tested against every line built so far; the nearest line
-    within tolerance wins, with ties going to the earliest line.
+    within tolerance wins, with ties going to the earliest line. Line values
+    are recomputed from the words on every comparison — the oracle grows
+    lines in place, so the production Line's cached geometry must not leak
+    into it.
     """
     lines = []
     for w in sorted(words, key=lambda w: (w.top, w.x0)):
         best, best_d = None, None
         for ln in lines:
-            d = abs(w.mid - ln.mid)
-            tol = 0.5 * max(w.size, ln.size)
+            mid = sum(x.mid for x in ln.words) / len(ln.words)
+            d = abs(w.mid - mid)
+            tol = 0.5 * max(w.size, vote_size(ln.words))
             if d <= tol and (best_d is None or d < best_d):
                 best, best_d = ln, d
         if best is None:
             lines.append(Line([w]))
         else:
             best.words.append(w)
-    lines.sort(key=lambda ln: ln.top)
+    lines.sort(key=lambda ln: min(w.top for w in ln.words))
     for ln in lines:
         ln.words.sort(key=lambda w: w.x0)
     return lines
@@ -50,3 +54,39 @@ def test_group_lines_matches_exhaustive_search():
             )
         )
     assert _texts(group_lines(words)) == _texts(_reference_group_lines(words))
+
+
+def test_normal_size_variation_on_one_baseline_clusters():
+    # "Dragons®" set a point larger than the words beside it stays on the line.
+    words = [
+        Word("Dungeons", 71, 130, 85.2, 94.2, 9.0),
+        Word("Dragons", 131, 185, 84.0, 94.9, 10.9),
+    ]
+    assert len(group_lines(words)) == 1
+
+
+def test_word_far_below_stays_separate():
+    words = [
+        Word("one", 71, 96, 85.2, 94.2, 9.0),
+        Word("two", 71, 96, 110.0, 119.0, 9.0),
+    ]
+    assert len(group_lines(words)) == 2
+
+
+def test_oversized_decorative_word_joins_the_body_line():
+    """Documents a known limitation: clustering is by vertical midpoint with a
+    tolerance of half the larger size, so an oversized decorative word whose
+    midpoint falls on a body line joins it — the Player's Handbook chapter
+    ornament "CHARACTERS" (18pt) lands inside the 9pt introduction line and
+    corrupts it ("... the game CHARACTERS that defines ..."). A future change
+    that keeps oversized decoration out of body lines flips this on purpose.
+    """
+    body = [
+        Word("This", 71, 96, 85.2, 94.2, 9.0),
+        Word("is the", 97, 130, 85.2, 94.2, 9.0),
+        Word("game", 292, 320, 85.2, 94.2, 9.0),
+    ]
+    ornament = Word("CHARACTERS", 464, 560, 85.2, 103.2, 18.0)
+    lines = group_lines([*body, ornament])
+    assert len(lines) == 1
+    assert [w.text for w in lines[0].words] == ["This", "is the", "game", "CHARACTERS"]

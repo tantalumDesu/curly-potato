@@ -13,7 +13,8 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
-from typing import Callable, Hashable
+from collections.abc import Hashable
+from typing import Callable
 
 from .text import BULLET_RE, Line, group_lines, render_line
 
@@ -23,7 +24,9 @@ RECURRING_MIN_SHARE = 0.1  # a header word must appear near the edge on this sha
 # (low on purpose: left and right page headers each appear on only half the pages)
 
 CONTENTS_HEADING_RE = re.compile(r"^(table of )?contents$|^index( of .*)?$", re.IGNORECASE)
-ENTRY_TAIL_RE = re.compile(r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*[-–,]\s*(\d+|[ivxlc]+))*\s*,?$", re.IGNORECASE)
+ENTRY_TAIL_RE = re.compile(
+    r"(\.{3,}|\s)\s*(\d+|[ivxlc]+)(\s*[-–,]\s*(\d+|[ivxlc]+))*\s*,?$", re.IGNORECASE
+)
 MIN_ENTRIES = 3  # entry lines needed after a contents/index heading
 
 
@@ -79,7 +82,8 @@ LEADER_TAIL_RE = re.compile(r"(?:\.\s*){3,}$")
 
 
 def _is_entry(line: Line) -> bool:
-    """A contents/index line: ends in a page reference, or is a short fragment that is not a sentence."""
+    """A contents/index line: ends in a page reference, or is a short
+    fragment that is not a sentence."""
     text = render_line(line).strip()
     # A dot leader is unmistakable, however long the line: on multi-column
     # contents pages two entries can share one line, and a page number can be
@@ -149,7 +153,8 @@ def _is_continuation_entry(line: Line, body: float) -> bool:
 
 
 def strip_contents(
-    lines: list[Line], group_of: Callable[[Line], Hashable], body: float, continuing: bool = False
+    lines: list[Line], group_of: Callable[[Line], Hashable], body: float, continuing: bool = False,
+    page_number: int = 0,
 ) -> tuple[list[Line], bool]:
     """Drop contents and index blocks from a page's lines (given in reading order).
 
@@ -177,7 +182,10 @@ def strip_contents(
             ln = lines[i]
             text = render_line(ln)
             if (
-                (ln.size >= 1.25 * body and not (LEADER_RE.search(text) or LEADER_TAIL_RE.search(text)))
+                (
+                    ln.size >= 1.25 * body
+                    and not (LEADER_RE.search(text) or LEADER_TAIL_RE.search(text))
+                )
                 or (len(ln.words) > 12 and not _is_entry(ln))
                 or BULLET_RE.match(text)
             ):
@@ -204,12 +212,22 @@ def strip_contents(
                     k -= 1
                 # Entries in other columns sort after this column's lines, so
                 # the scan may never reach them; sweep entry-like lines and
-                # short fragments across the block's whole vertical span.
+                # short fragments across the block's whole vertical span. On a
+                # front page the span is not enough — staggered multi-column
+                # contents set the last entries well below the block ("Demons
+                # by CR . . . 157" hung alone on the page after the block) —
+                # so there every leftover entry-like line belongs to the
+                # block.
                 bottom = max((lines[m].bottom for m in members), default=lines[i].bottom)
+                front = 0 < page_number <= FRONT_MATTER_PAGES
                 for k, ln in enumerate(lines):
-                    if k not in drop and lines[i].top - 2.0 <= ln.top <= bottom + 2.0:
-                        if _is_entry(ln) or len(ln.words) <= 3:
-                            drop.add(k)
+                    within = front or lines[i].top - 2.0 <= ln.top <= bottom + 2.0
+                    if (
+                        k not in drop
+                        and within
+                        and (_is_entry(ln) or len(ln.words) <= 3)
+                    ):
+                        drop.add(k)
                 i = end + 1
                 continue
         i += 1
@@ -220,7 +238,10 @@ def strip_contents(
 
 
 def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
-    """Scan a contents block from its heading. Returns (last index, indices to drop, entry count)."""
+    """Scan a contents block from its heading.
+
+    Returns (last index, indices to drop, entry count).
+    """
     group = group_of(lines[start])
     members: list[int] = []
     entries = 0
@@ -260,3 +281,109 @@ def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
         or (group_of(lines[m]) != group and lines[m].top <= block_bottom + 2.0)
     ]
     return last, members, entries
+
+
+# --------------------------------------------------------------- front matter
+# Print front matter carries no game content: the designer-credit page, the
+# legal/licensing and publisher-address page, and the web-banner cover. The
+# reader asked for exactly these to be gone.
+#
+# Role labels are only counted on lines that *look* like credit labels — set
+# letter-spaced in small caps ("E D I T O R S") or opening a line as
+# "Designers:" — because running prose can contain the same generic words
+# ("...designers, developers, and editors who commented..." opens the Rules
+# Compendium's introduction). The legal phrases are distinctive enough to
+# count wherever they appear. Matching runs against the page's text with all
+# whitespace squeezed out and upper-cased, so letter-spaced roles compact to
+# their word; longer phrases come first so a match on a longer marker is not
+# re-counted by a shorter one it contains.
+_ROLE_MARKERS = (
+    "MANAGINGDEVELOPER", "DIRECTOROFRPGR&D", "VISUALCREATIVE",
+    "CREATIVEDIRECTOR", "ADDITIONALDESIGN", "EDITORIALASSISTANCE",
+    "MANAGINGEDITOR", "PRODUCTIONMANAGER", "CATEGORYMANAGER",
+    "DESIGNMANAGER", "WEBDEVELOPMENT", "CORED&DCREATIVE", "ARTDIRECTOR",
+    "BASEDONTHEORIGINAL", "GRAPHICDESIGN", "DEVELOPMENT", "DEVELOPER",
+    "PLAYTESTERS", "EDITORIAL", "EDITORS", "EDITING", "COVERART", "EDITOR",
+    "DESIGNERS", "AUTHORS", "DESIGN",
+)
+_ROLE_RE = re.compile("|".join(re.escape(m) for m in _ROLE_MARKERS))
+_LEGAL_MARKERS = (
+    "ALLRIGHTSRESERVED", "P.O.BOX", "VISITOURWEBSITEATWWW",
+    "WIZARDSOFTHECOAST,INC", "DISTRIBUTEDWORLDWIDE", "D20SYSTEMLICENSE",
+    "U.S.,CANADA", "EUROPEANHEADQUARTERS", "ASIA,PACIFIC", "ISBN",
+    "MADEINTHEU.S.A", "FENNLTD",
+)
+_LEGAL_RE = re.compile("|".join(re.escape(m) for m in _LEGAL_MARKERS))
+MIN_CREDIT_KINDS = 3  # distinct markers needed to condemn a page
+FRONT_MATTER_PAGES = 12  # credits live at the front; never scan deeper
+
+
+def _letterspaced(text: str) -> bool:
+    """True for a line set in letter-spaced caps ("E D I T O R S Julia Martin,")."""
+    alpha = [w for w in text.split() if any(c.isalpha() for c in w)]
+    return len(alpha) >= 4 and sum(1 for w in alpha if len(w) == 1) >= 0.6 * len(alpha)
+
+
+def is_front_matter(lines: list[Line], page_number: int, body: float = 10.0) -> bool:
+    """True when a page is publisher front matter: designer credits, the
+    legal/licensing and address block, or a cover banner with no prose.
+
+    Credits need several *distinct* markers so a content page that merely
+    mentions editors or a copyright once is never condemned.
+    """
+    if page_number > FRONT_MATTER_PAGES:
+        return False
+    texts = [t for t in (render_line(ln).strip() for ln in lines) if t]
+    if not texts:
+        return False
+    kinds: set[str] = set()
+    for t in texts:
+        compact = re.sub(r"\s+", "", t).upper()
+        if _letterspaced(t):
+            kinds.update(_ROLE_RE.findall(compact))
+        m = re.match(r"[A-Z&]+:", compact)
+        if m and _ROLE_RE.fullmatch(m.group(0)[:-1]):
+            kinds.add(m.group(0)[:-1])
+        kinds.update(_LEGAL_RE.findall(compact))
+    if len(kinds) >= MIN_CREDIT_KINDS:
+        return True
+    # A cover page: a couple of short banner lines in display type and no
+    # prose (every line well above body size, so content pages never match).
+    return (
+        page_number <= 2
+        and len(texts) <= 3
+        and all(ln.size >= 1.12 * body and len(render_line(ln)) <= 60 for ln in lines)
+        and sum(len(t) for t in texts) < 120
+    )
+
+
+def strip_front_toc_tail(lines: list[Line], page_number: int, body: float) -> list[Line]:
+    """Drop a contents-page tail that carries no heading (front pages only).
+
+    Some books start or continue their contents block without a "Contents"
+    heading on the page — the block's heading sat on the title/credits page
+    before it, so no block is ever accepted there. When a *front* page is
+    dominated by entry lines (dot leaders ending in page references) and
+    carries no big content heading, it is a contents tail and is dropped
+    wholesale: pages dominated by entry lines (a merged multi-column contents
+    page), and nearly-empty pages holding only one or two trailing entries.
+
+    A page with a heading-sized line is kept whole: the front of a monster
+    book carries a real appendix ("Alphabetical Listing of Monsters") whose
+    entry lines are just as dense as a contents page's. Kept off the back of
+    the book on purpose too: the "Monsters Ranked by Challenge Rating"
+    appendixes the reader chose to keep sit far past the front matter.
+    """
+    if page_number > FRONT_MATTER_PAGES:
+        return lines
+    texts = [t for t in (render_line(ln).strip() for ln in lines) if t]
+    if not texts:
+        return lines
+    if any(ln.size >= 1.3 * body for ln in lines if ln.words):
+        return lines
+    leaders = sum(len(LEADER_RE.findall(t)) for t in texts)
+    if len(texts) <= 3 and leaders >= 1:
+        return []
+    if leaders >= 5 and leaders >= 0.8 * len(texts):
+        return []
+    return lines

@@ -34,6 +34,9 @@ HEADER_WINDOW = 40.0  # how far above the first label a header may sit (pt)
 LAST_ROW_HEIGHT = 16.0  # height of the last row band (pt)
 CELL_GAP = 18.0  # horizontal gap (pt) within one column that ends a cell
 HEADER_CELL_GAP = 10.0  # horizontal gap (pt) between two header cells on one line
+# How far right of the family's first chunk a same-page chunk must start to
+# count as a new column block of the same table rather than a second table.
+COLUMN_MERGE_GAP = 20.0
 
 
 @dataclass
@@ -61,7 +64,8 @@ class _Chunk:
 @dataclass
 class MatrixResult:
     consumed: dict[int, set] = field(default_factory=dict)  # page -> ids of consumed words
-    blocks: dict[int, list[tuple[tuple, str]]] = field(default_factory=dict)  # page -> (bbox, markdown)
+    # page -> (bbox, markdown)
+    blocks: dict[int, list[tuple[tuple, str]]] = field(default_factory=dict)
 
 
 def read_matrix(pages: list[MPage]) -> MatrixResult:
@@ -73,15 +77,50 @@ def read_matrix(pages: list[MPage]) -> MatrixResult:
     by_key: dict[tuple, list[_Chunk]] = {}
     for c in chunks:
         by_key.setdefault((c.family, c.labels), []).append(c)
-    families = list(by_key.values())
+    # The same family and row-label set also occurs for two *different* tables
+    # (repeated stat blocks are common in monster books), so chunks merge into
+    # one table only while they are geometrically adjacent: beside the previous
+    # chunk on the same page (more value columns, overlapping vertically), or
+    # directly below it on the next page (a continuation whose columns overlap
+    # what was read so far). Anything further away starts a separate table.
+    families = [run for fam in by_key.values() for run in _adjacent_runs(fam)]
 
     res = MatrixResult()
     for fam in sorted(families, key=lambda f: (f[0].page, f[0].top)):
         first = fam[0]
         for c in fam:
             res.consumed.setdefault(c.page, set()).update(id(w) for w in c.consumed)
-        res.blocks.setdefault(first.page, []).append(((first.x0, first.x1, first.top, first.bottom), _render(fam)))
+        res.blocks.setdefault(first.page, []).append(
+            ((first.x0, first.x1, first.top, first.bottom), _render(fam))
+        )
     return res
+
+
+def _adjacent_runs(chunks: list[_Chunk]) -> list[list[_Chunk]]:
+    """Split a family's chunks (in page, top order) into runs of adjacent ones."""
+    runs: list[list[_Chunk]] = []
+    for c in chunks:
+        if runs and _continues_run(runs[-1], c):
+            runs[-1].append(c)
+        else:
+            runs.append([c])
+    return runs
+
+
+def _continues_run(run: list[_Chunk], c: _Chunk) -> bool:
+    """True when chunk ``c`` belongs to the table built so far in ``run``."""
+    x0 = min(ch.x0 for ch in run)
+    x1 = max(ch.x1 for ch in run)
+    top = min(ch.top for ch in run)
+    bottom = max(ch.bottom for ch in run)
+    if c.page == run[-1].page:
+        # Side by side: a new block of value columns, overlapping vertically.
+        overlap = min(bottom, c.bottom) - max(top, c.top)
+        return c.x0 - x0 > COLUMN_MERGE_GAP and overlap > 0.0
+    if c.page == run[-1].page + 1:
+        # A continuation on the next page: its columns overlap what was read.
+        return c.x0 < x1 and c.x1 > x0
+    return False
 
 
 # ---------------------------------------------------------------- detection
@@ -142,7 +181,9 @@ def _find_chunks(p: MPage) -> list[_Chunk]:
     return out
 
 
-def _try(p: MPage, labels: list[_Anchor], out: list[_Chunk], label_ids: set, all_labels: list[_Anchor]) -> None:
+def _try(
+    p: MPage, labels: list[_Anchor], out: list[_Chunk], label_ids: set, all_labels: list[_Anchor]
+) -> None:
     if len(labels) < 3:
         return
     chunk = _chunk(p, labels, label_ids, all_labels)
@@ -162,7 +203,9 @@ def _line_groups(words: list[Word], tol: float = 2.5) -> list[list[Word]]:
     return lines
 
 
-def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_Anchor]) -> Optional[_Chunk]:
+def _chunk(
+    p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_Anchor]
+) -> Optional[_Chunk]:
     body = p.body
     lx = min(w.x0 for w in labels)
     first_top = labels[0].top
@@ -191,9 +234,10 @@ def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_An
         # A header line holds one cell per column: split it where the gap is wide.
         prev = None
         for w in ln:
-            if prev is None or w.x0 - prev.x1 > HEADER_CELL_GAP:
-                if not starts or w.x0 - starts[-1] > 4.0:
-                    starts.append(w.x0)
+            if (prev is None or w.x0 - prev.x1 > HEADER_CELL_GAP) and (
+                not starts or w.x0 - starts[-1] > 4.0
+            ):
+                starts.append(w.x0)
             prev = w
     starts.sort()
     if not starts or starts[0] < lx + 10:
@@ -277,7 +321,10 @@ def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_An
         s = starts[j]
         nxt = starts[j + 1] - 4.0 if j + 1 < len(starts) else float("inf")
         words = [w for w in header if s - 4.0 <= w.x0 < nxt]
-        parts = [" ".join(w.text for w in ln) for ln in _line_groups(words)]
+        parts = [
+            " ".join(w.text for w in ln if not w.hidden)
+            for ln in _line_groups(words)
+        ]
         columns.append(("<br>".join(parts), s))
         consumed.extend(words)
     for ws in label_cells.values():
@@ -288,7 +335,9 @@ def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_An
 
     rows: list[tuple[str, list[str]]] = []
     for i, lab in enumerate(labels):
-        label = " ".join(w.text for w in label_cells.get(i, [])) or lab.text
+        label = (
+            " ".join(w.text for w in label_cells.get(i, []) if not w.hidden) or lab.text
+        )
         values = [_cell_text(kept_cells.get((i, j), [])) for j in valid]
         rows.append((label, values))
 
@@ -311,7 +360,9 @@ def _chunk(p: MPage, labels: list[_Anchor], label_ids: set, all_labels: list[_An
 
 def _cell_text(words: list[Word]) -> str:
     """Wrapped cell text: lines in order, joined with spaces, verbatim."""
-    return " ".join(" ".join(w.text for w in ln) for ln in _line_groups(words))
+    return " ".join(
+        " ".join(w.text for w in ln if not w.hidden) for ln in _line_groups(words)
+    )
 
 
 # ---------------------------------------------------------------- output

@@ -17,12 +17,15 @@ which GitHub and most Markdown renderers display correctly.
 from __future__ import annotations
 
 import html
+import logging
 import math
 import re
 from dataclasses import dataclass, field
 from typing import Callable, Optional
 
 from .text import Line, Word, layout_words, render_line
+
+logger = logging.getLogger(__name__)
 
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
 GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two cells
@@ -91,7 +94,15 @@ def find_ruled_tables(page, words: list[Word], body: float) -> list[TableBlock]:
     """Tables bounded by ruling lines, found by pdfplumber."""
     try:
         found = page.find_tables(table_settings=LINES_SETTINGS)
-    except Exception:  # pdfplumber can fail on malformed pages; degrade to plain text
+    # A broad catch on purpose: pdfplumber raises varied errors on malformed pages.
+    except Exception:
+        # Degrade to plain text, but leave a trace: silent table loss is
+        # otherwise undiagnosable from the Markdown output alone.
+        logger.debug(
+            "ruled-table detection failed on page %s",
+            getattr(page, "page_number", "?"),
+            exc_info=True,
+        )
         return []
     out = []
     for t in found:
@@ -211,7 +222,8 @@ def _segments(ln: Line, gutter: float) -> list[tuple[float, float]]:
 
 
 def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
-    """Runs of line indices: rows (2+ segments), each optionally followed by one continuation line."""
+    """Runs of line indices: rows (2+ segments), each optionally followed by one
+    continuation line."""
     blocks: list[list[int]] = []
     cur: list[int] = []
 
@@ -237,7 +249,8 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
         if is_row(i):
             cur.append(i)
         elif cur and (is_row(cur[-1]) or (_continues(ln) and any(is_row(j) for j in cur))):
-            cur.append(i)  # a cell label may wrap over several lines, each one continuing in lowercase
+            # A cell label may wrap over several lines, each one continuing in lowercase.
+            cur.append(i)
         else:
             flush()
     flush()
@@ -275,7 +288,7 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
     rows: list[list[int]] = []
     base = min(segs[i][0][0] for i in block if segs[i]) if block else 0.0
     texts = {i: render_line(lines[i]) for i in block}
-    for k, i in enumerate(block):
+    for i in block:
         text = texts[i]
         if rows:
             prev_text = texts[rows[-1][-1]]
@@ -307,7 +320,9 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
     # Each column must be used by at least two data rows, else it is a coincidence.
     if len(data) >= 2:
         for c0, c1 in cols:
-            users = {r for r in data for x0, x1 in segs[rows[r][0]] if x0 <= c1 + 2 and x1 >= c0 - 2}
+            users = {
+                r for r in data for x0, x1 in segs[rows[r][0]] if x0 <= c1 + 2 and x1 >= c0 - 2
+            }
             if len(users) < 2:
                 return None
 
@@ -435,7 +450,9 @@ def _distance(bbox, x, y) -> float:
     return (dx * dx + dy * dy) ** 0.5
 
 
-def _build(cells_bbox, words, body, detector, forced: frozenset | set = frozenset()) -> Optional[TableBlock]:
+def _build(
+    cells_bbox, words, body, detector, forced: frozenset | set = frozenset()
+) -> Optional[TableBlock]:
     """Turn cell rectangles into a grid with spans; drop spacer rows and columns."""
     xs = _cluster([c[0] for c in cells_bbox] + [c[2] for c in cells_bbox])
     ys = _cluster([c[1] for c in cells_bbox] + [c[3] for c in cells_bbox])
@@ -450,7 +467,10 @@ def _build(cells_bbox, words, body, detector, forced: frozenset | set = frozense
         c1, r1 = max(c1, c0 + 1), max(r1, r0 + 1)
         cell = Cell(bbox=tuple(bb), row=r0, col=c0, rowspan=r1 - r0, colspan=c1 - c0)
         key = (r0, c0)
-        if key not in origins or cell.rowspan * cell.colspan > origins[key].rowspan * origins[key].colspan:
+        if (
+            key not in origins
+            or cell.rowspan * cell.colspan > origins[key].rowspan * origins[key].colspan
+        ):
             origins[key] = cell
     cell_list = list(origins.values())
 
@@ -515,7 +535,9 @@ def _build(cells_bbox, words, body, detector, forced: frozenset | set = frozense
 # ------------------------------------------------------------------- rendering
 
 def _cell_markdown(cell: Cell, resolve: Callable[[str], Optional[str]]) -> str:
-    return "<br>".join(render_line(ln, resolve) for ln in cell.lines if ln.words)
+    return "<br>".join(
+        render_line(ln, resolve, skip_hidden=True) for ln in cell.lines if ln.words
+    )
 
 
 def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str:
@@ -544,7 +566,11 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
                 attrs += f' rowspan="{cell.rowspan}"'
             if cell.colspan > 1:
                 attrs += f' colspan="{cell.colspan}"'
-            text = "<br>".join(html.escape(render_line(ln, resolve)) for ln in cell.lines if ln.words)
+            text = "<br>".join(
+                html.escape(render_line(ln, resolve, skip_hidden=True))
+                for ln in cell.lines
+                if ln.words
+            )
             out.append(f"<{tag}{attrs}>{text}</{tag}>")
         out.append("</tr>")
     out.append("</table>")

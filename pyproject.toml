@@ -9,12 +9,26 @@ description = "Convert PDFs to Markdown, with irregular table and footnote handl
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["pdfplumber>=0.11"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
+
+[project.urls]
+Homepage = "https://github.com/tantalumDesu/curly-potato"
 
 [project.optional-dependencies]
 # reportlab 5.x declares Python >=3.9 support but fails to import there, so
 # Python 3.9 gets the last 4.2.x release for generating test fixtures.
 dev = [
     "pytest>=8",
+    "pytest-cov>=5",
+    "ruff>=0.8",
     "reportlab>=4.2,<4.3; python_version < \"3.10\"",
     "reportlab>=4; python_version >= \"3.10\"",
 ]
@@ -25,6 +39,27 @@ pdf2md = "pdf2md.__main__:main"
 [tool.setuptools]
 packages = ["pdf2md"]
 
+[tool.setuptools.package-data]
+pdf2md = ["py.typed"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+# The codebase targets Python 3.9 and writes annotations in that dialect, so
+# the PEP 604 rewrites (UP045/UP007) stay off. The other ignores are
+# deliberate patterns: lazy imports keep each test's fixtures visible
+# (PLC0415); fixtures and docstrings use typographic characters on purpose
+# (RUF001/RUF002); split() reads better than a list literal for fixture
+# sentences (SIM905); the geometry helpers are guard chains (PLR0911).
+select = ["E4", "E7", "E9", "E501", "W", "F", "I", "B", "SIM", "RUF", "UP", "PL"]
+ignore = [
+    "UP045", "UP007",
+    "PLC0415", "RUF001", "RUF002", "SIM905", "PLR0911",
+    "PLR2004", "PLR0912", "PLR0913", "PLR0915", "PLR0917", "PLW0108",
+]

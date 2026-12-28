@@ -29,7 +29,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from typing import Optional
 
-from .matrix import CELL_GAP, MPage, MatrixResult, _escape_cell, _line_groups
+from .matrix import CELL_GAP, MatrixResult, MPage, _escape_cell, _line_groups
 from .text import Word
 
 NUM_RE = re.compile(r"^(\d{1,3})\+?$")
@@ -199,20 +199,20 @@ def _has_value_column(chain: list[_Strip]) -> bool:
     right-aligned within each strip.
     """
     lefts = _leftovers(chain)
-    have = [l for l in lefts if l]
+    have = [tail for tail in lefts if tail]
     if len(have) < 0.6 * len(lefts):
         return False
-    if sum(1 for l in have if len(l) <= MAX_VALUE_WORDS) < 0.9 * len(have):
+    if sum(1 for tail in have if len(tail) <= MAX_VALUE_WORDS) < 0.9 * len(have):
         return False
-    if sum(1 for l in have if any(c.isdigit() for c in l[0].text)) < 0.7 * len(have):
+    if sum(1 for tail in have if any(c.isdigit() for c in tail[0].text)) < 0.7 * len(have):
         return False
     pos = 0
     for s in chain:
-        own = [l for l in lefts[pos:pos + len(s.entries)] if l]
+        own = [tail for tail in lefts[pos:pos + len(s.entries)] if tail]
         pos += len(s.entries)
         if not own:
             return False
-        ends = Counter(round(l[-1].x1 / 6.0) * 6 for l in own)
+        ends = Counter(round(tail[-1].x1 / 6.0) * 6 for tail in own)
         if ends.most_common(1)[0][1] < 0.8 * len(own):
             return False
     return True
@@ -319,7 +319,7 @@ def _render(chain: list[_Strip], valued: bool, words: list[Word]) -> tuple[str, 
     # midpoint boundary they pass; headers sit roughly over their column.
     anchors = [first.numx, first.namex]
     if valued:
-        starts = sorted(l[0].x0 for l in lefts[:len(first.entries)] if l)
+        starts = sorted(tail[0].x0 for tail in lefts[:len(first.entries)] if tail)
         anchors.append(starts[len(starts) // 2])
     bounds = [(a + b) / 2.0 for a, b in zip(anchors, anchors[1:])]
     cells = ["", "", ""]
@@ -340,9 +340,14 @@ def _render(chain: list[_Strip], valued: bool, words: list[Word]) -> tuple[str, 
     k = 0
     for s in chain:
         for e in s.entries:
-            row = [_escape_cell(e.num.text), _escape_cell(" ".join(w.text for w in e.name))]
+            row = [
+                _escape_cell(e.num.text),
+                _escape_cell(" ".join(w.text for w in e.name if not w.hidden)),
+            ]
             if valued:
-                row.append(_escape_cell(" ".join(w.text for w in lefts[k])))
+                row.append(
+                    _escape_cell(" ".join(w.text for w in lefts[k] if not w.hidden))
+                )
                 consumed.extend(lefts[k])
             k += 1
             rows.append(row)

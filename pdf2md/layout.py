@@ -53,25 +53,51 @@ def _find_gutter(words: list[Word], min_gap: float, strict: bool) -> Optional[tu
 
     base = int(x0)
     nbins = int(x1) - base + 2
-    rows_at: list[set] = [set() for _ in range(nbins)]
+    # Distinct rows crossing each bin, counted with per-row merged intervals
+    # and a +1/-1 difference array. The counts are exactly those of binning
+    # every word into a per-bin row set, but the work is per word-piece run
+    # rather than per covered bin, which is a large win on dense pages.
+    row_words: dict[int, list] = {}
     for w in words:
-        r = row_of[id(w)]
-        for b in range(int(w.x0), int(w.x1) + 1):
-            rows_at[b - base].add(r)
+        row_words.setdefault(row_of[id(w)], []).append(w)
+    diff = [0] * (nbins + 1)
+    for ws in row_words.values():
+        ws.sort(key=lambda w: w.x0)
+        lo: Optional[int] = None
+        hi = 0
+        for w in ws:
+            a, b = int(w.x0), int(w.x1)
+            if lo is None:
+                lo, hi = a, b
+            elif a <= hi + 1:  # overlapping or touching bins: one crossing run
+                hi = max(hi, b)
+            else:
+                diff[lo - base if lo > base else 0] += 1
+                diff[min(hi - base + 1, nbins)] -= 1
+                lo, hi = a, b
+        if lo is not None:
+            diff[lo - base if lo > base else 0] += 1
+            diff[min(hi - base + 1, nbins)] -= 1
 
     best: Optional[tuple[int, int]] = None
     run_start: Optional[int] = None
     lo_mid, hi_mid = x0 + 0.3 * width, x0 + 0.7 * width
+    crossed = 0
     for i in range(nbins + 1):
         pos = base + i
-        crossed = len(rows_at[i]) if i < nbins else 10**9
+        if i < nbins:
+            crossed += diff[i]
+        else:
+            crossed = 10**9  # end the scan the way the binned version did
         if crossed <= tolerance and run_start is None:
             run_start = pos
         elif crossed > tolerance and run_start is not None:
             run = (run_start, pos)
-            if run[0] >= lo_mid and run[1] <= hi_mid and run[1] - run[0] >= min_gap:
-                if best is None or run[1] - run[0] > best[1] - best[0]:
-                    best = run
+            if (
+                run[0] >= lo_mid and run[1] <= hi_mid and run[1] - run[0] >= min_gap
+                and (best is None or run[1] - run[0] > best[1] - best[0])
+            ):
+                best = run
             run_start = None
     if best is None:
         return None

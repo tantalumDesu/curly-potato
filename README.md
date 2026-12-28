@@ -12,10 +12,12 @@ bulletins and academic papers.
   slightly off their numbers are still assigned to the right column. Prose is
   not mistaken for a table, and neither is a bulleted list.
 - **Footnotes**: small-font lines in the lower half of a page that start with a
-  marker (`1`, `2.`, `(3)`, `*`, `†`) become footnote definitions, and their
-  wrapped continuation lines are joined back on. Superscript markers in the
-  body and in table cells become `[^label]` references, so they link properly
-  in GitHub and most Markdown renderers.
+  marker (`1`, `2.`, `(3)`, `*`, `†`, `¹`) become footnote definitions, and
+  their wrapped continuation lines are joined back on. Superscript markers in
+  the body and in table cells become `[^label]` references, so they link
+  properly in GitHub and most Markdown renderers. Markers printed as
+  superscript digit glyphs (`¹²³`) are matched too, even when set at body
+  size inside section-headed tables.
 - **Irregular layouts:** a table split across two columns is read as two
   tables. A line that overhangs the column gutter is assigned to the column
   holding most of its text, so a column intro is not read after the other
@@ -25,7 +27,11 @@ bulletins and academic papers.
   value column per header such as `Tiny | Small | Medium`) are read as one
   table with one value column per header. Columns are found from the header
   cells, and each value is assigned by its position. Stat blocks that continue
-  onto the next page with the same columns are merged into the same table.
+  onto the next page with the same columns are merged into the same table. A
+  chunk joins the table only while it is adjacent: beside the previous chunk
+  on the same page (more value columns), or directly below it on the next
+  page (a continuation whose columns overlap what was read so far), so
+  identical label sets further apart are read as separate tables.
   Disable this reader on its own with `Options(matrix_tables=False)`.
 - **Snaking strip tables** (roll tables whose entries run down one narrow
   strip and continue at the top of the next, such as `01 Alcove · 32 Dung
@@ -46,7 +52,13 @@ bulletins and academic papers.
   it works on tables that run over pages. Disable it with
   `Options(sectioned_tables=False)`; this does not affect stat-style matrices.
 - **Running page numbers** (a bare number in the top or bottom margin) are not
-  content: they are skipped, so they never split a table.
+  content: they are skipped, so they never split a table. Oversized decorative
+  folios count as page numbers even when they share a baseline with the last
+  line of a column.
+- **Print front matter** (the cover banner, the designer-credit page and the
+  legal/address page) is dropped; sidebar-border ornament runs are dropped
+  from the text while still shaping the layout. Disable with
+  `Options(strip_front_matter=False)` or `--keep-front-matter`.
 - Headings (by font size and weight), bullet lists, hyphenated line breaks.
 - **Clean-up for digital output:** running headers and footers are removed,
   including alternating left/right page headers. Bare page numbers are removed,
@@ -82,8 +94,9 @@ Options:
 | --- | --- | --- |
 | `--tables {auto,lines,text,none}` | `auto` | `lines`: ruled tables only. `text`: borderless tables only. `none`: keep tables as text. |
 | `--footnote-zone F` | `0.5` | Small text below this fraction of page height can be read as footnotes. |
-| `--keep-margins` | off | Keep running headers, footers and page numbers. |
+| `--keep-margins` | off | Keep running headers and footers. Bare page numbers are always removed. |
 | `--keep-contents` | off | Keep table-of-contents and index blocks. |
+| `--keep-front-matter` | off | Keep the cover banner, designer-credit and legal/address pages. |
 | `--page-markers` | off | Insert `<!-- page N -->` comments. |
 | `--no-sectioned-tables` | off | Do not read section-headed reference tables (stat-style matrices still run). |
 | `--no-matrix-tables` | off | Do not read stat-style matrix tables (section-headed tables still run). |
@@ -133,14 +146,33 @@ partial `.md` file behind.
 - **Section-headed tables** need bold section headings and value cells that
   are `Yes`/`No`/`Maybe` or a page number at the end of the row. A table with
   other value types is read by the general table detectors instead.
-- **Stat-style matrices** need a bold label on each row. A matrix whose labels
-  are not bold is read by the general table detectors.
+- **Stat-style matrices** need a bold label on each row, and at least three
+  of them: a matrix with one or two bold rows is read by the general table
+  detectors. A matrix whose labels are not bold is read by the general table
+  detectors too. Two tables with the same header prefix and the same row
+  labels that sit on consecutive pages are treated as one continuing table,
+  since a continuation and a repeated table look alike on the page.
 - **Group membership** for sub-items is inferred from indentation, within each
   column. A sub-item indented by a different amount than its parent may be
   grouped differently.
 - **Borderless tables** depend on consistent column alignment. A table with
   very ragged alignment may be read as text. Use `--tables lines` if a table is
   ruled, or check the output of a borderless table against the PDF.
+- **Tables that share baselines with prose** cannot always be told apart from
+  the prose around them. A captioned table whose rows are set at body-adjacent
+  size and on the same baselines as surrounding prose defeats the guards that
+  separate tables from text; across the roughly 1,800 audited pages only two
+  such tables were found (both rendered as prose), and a body-size numbered
+  note sharing those baselines can leave stray fragments after an appendix
+  table.
+- **Roll tables that snake across strips** are detected only when they chain:
+  the first strip starts at 0 or 1, every next strip continues the sequence
+  side by side, and the whole table holds at least 16 entries. A shorter
+  table, a sequence starting elsewhere, or a single strip with no snake is
+  left as plain text.
+- **Oversized decorative words** (chapter-opening ornaments set several times
+  the body size) can share a line's vertical midpoint with body text and are
+  merged into that line, since lines are clustered by midpoint.
 - **Contents and index blocks** are found from their heading ("Contents",
   "Index"). A contents page with no heading is not removed.
 - A footnote marker with no matching definition on its page is kept as plain
@@ -150,8 +182,17 @@ partial `.md` file behind.
 ## Tests
 
 ```bash
+pip install -e ".[dev]"
 pytest
 ```
 
 The test suite generates its own PDFs with reportlab (`tests/make_fixture.py`),
-so no sample documents are stored in the repository.
+so no sample documents are stored in the repository. CI runs `ruff check
+pdf2md tests` as a separate lint job and reports coverage on every test run.
+
+Any PDFs placed in the repository root (the large sample books are gitignored)
+are picked up by `tests/test_real_pdfs.py` as smoke tests: each file up to
+2 MB is converted end to end and checked for output that is identical between
+serial and parallel extraction, for unmapped glyphs, and for footnote
+references that resolve to a definition. The module skips when no PDFs are
+present; set `PDF2MD_SMOKE_MAX_BYTES` to include larger books.
