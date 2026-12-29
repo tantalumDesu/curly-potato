@@ -119,7 +119,7 @@ def test_package_version_matches_installed_metadata():
     try:
         expected = version("pdf2md")
     except PackageNotFoundError:
-        expected = "0.2.0"  # source-tree fallback
+        expected = "0.2.1"  # source-tree fallback
     assert pdf2md.__version__ == expected
 
 
