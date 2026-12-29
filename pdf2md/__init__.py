@@ -9,4 +9,4 @@ __all__ = ["Options", "convert_pdf"]
 try:
     __version__ = version("pdf2md")
 except PackageNotFoundError:  # running from a source tree without installing
-    __version__ = "0.2.1"
+    __version__ = "0.2.2"
