@@ -1,10 +1,17 @@
 """Smoke tests over the PDFs placed in the repository root.
 
-The large sample books are untracked test material (gitignored), so in a
-fresh checkout or in CI — where no PDFs are present — this module skips
-entirely. When PDFs are present, every file up to MAX_BYTES is converted
-end to end: the point is to exercise the heuristics against real-world
-layout, which the synthetic fixtures in make_fixture.py approximate.
+The sample books are tracked in the repository (force-added past the `*.pdf`
+ignore pattern, because `md/` is generated from exactly these files), so in a
+normal checkout — CI included — each file up to MAX_BYTES is converted end to
+end. That cap is what limits coverage, not tracking: 14 of the 41 books are
+under 2 MB, so the biggest tomes stay out of every matrix leg and are covered
+instead by the byte comparison in test_golden_corpus.py. The module skips
+entirely only when no PDFs are present at all.
+
+The point of the smoke tests is to exercise the heuristics against real-world
+layout, which the synthetic fixtures in make_fixture.py approximate; they assert
+structure (serial/parallel agreement, no unmapped glyphs, resolvable footnotes)
+rather than exact output, so they survive an intended change to the corpus.
 
 Run everything, large books included, with a bigger cap:
 

@@ -4,6 +4,40 @@ Notable changes to `pdf2md`. The package reads its version from the
 installed distribution metadata (`importlib.metadata`), so the version here
 tracks `pyproject.toml`.
 
+## Unreleased
+
+Test infrastructure, not behaviour: no `pdf2md/` file changes, so the corpus in
+`md/` is byte-for-byte what 0.2.2 produces (verified for all 41 books, nine of
+them by re-conversion in `tests/test_golden_corpus.py`).
+
+- **The shipped corpus is now a gate.** `tests/test_golden_corpus.py` asserts a
+  set of budgets over `md/` (invalid GFM data rows and header-disagreeing
+  delimiter rows must stay 0; bogus header rows, HTML table fallbacks and
+  wrapped-prose rows stay under their ceilings; GFM tables, data rows, recovered
+  columns and `<th>` rows stay above their floors), and that no corpus file
+  carries unmapped glyphs, leaked tracebacks, dangling footnote references or
+  page markers. It reads `md/` alone, so it runs in every CI matrix leg.
+- **Nine books are compared byte for byte.** Under `PDF2MD_GOLDEN=1`, the same
+  module converts *Player's Handbook*, *Dungeon Master's Guide*, *Monster
+  Manual*, *Spell Compendium*, *Rules Compendium*, *Cityscape*, *Complete
+  Divine*, *Epic Level Handbook* and the *3.5 Update Booklet* — chosen for
+  covering every remaining flagged table rather than for size — and fails on any
+  difference from `md/`, with the first differing lines in the message. CI runs
+  it as a separate `golden-corpus` job, about five minutes.
+- **`PINNED_PDFPLUMBER`** records which pdfplumber release produced `md/`, so a
+  dependency bump surfaces as "regenerate the corpus and read it" instead of
+  looking like a regression in the readers.
+
+Fixed
+
+- `tools/scan_gfm_tables.py` now flags a table whose delimiter row disagrees
+  with its header (`gfm_bad_separator`). GFM parses no table in that case — the
+  block renders as literal pipes — and the counter only covered data rows, so a
+  corpus-wide audit could report zero invalid rows while such a table sat in it.
+  The shipped corpus has none. Found by trying to make the new gate fail.
+- `tools/scan_bogus_headers.py` exposes `scan_file()`, so the gate asserts the
+  scanner's own count instead of restating its rules.
+
 ## 0.2.2 - 2026-12-29
 
 Page-layout fixes rather than table fixes: the malformed tables that were left in
