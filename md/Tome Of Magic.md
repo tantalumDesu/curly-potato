@@ -180,29 +180,31 @@ Table 1–1: The Binder
 
 Base
 
-|  | Attack | Fort | Ref |
-| --- | --- | --- | --- |
-| Level | Bonus | Save | Save |
-| 1st | +0 | +2 | +0 |
-| 2nd | +1 | +3 | +0 |
-| 3rd | +2 | +3 | +1 |
-| 4th | +3 | +4 | +1 |
-| 5th | +3 | +4 | +1 |
-| 6th | +4 | +5 | +2 |
-| 7th | +5 | +5 | +2 |
-| 8th | +6/+1 | +6 | +2 |
-| 9th | +6/+1 | +6 | +3 |
-| 10th | +7/+2 | +7 | +3 |
-| 11th | +8/+3 | +7 | +3 |
-| 12th | +9/+4 | +8 | +4 |
-| 13th | +9/+4 | +8 | +4 |
-| 14th | +10/+5 | +9 | +4 |
-| 15th | +11/+6/+1 | +9 | +5 |
-| 16th | +12/+7/+2 | +10 | +5 |
-| 17th | +12/+7/+2 | +10 | +5 |
-| 18th | +13/+8/+3 | +11 | +6 |
-| 19th | +14/+9/+4 | +11 | +6 |
-| 20th | +15/+10/+5 | +12 | +6 |
+Maximum
+
+|  | Attack | Fort | Ref | Will |  | Vestige |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special | Level |
+| 1st | +0 | +2 | +0 | +2 | Soul binding (1 vestige) | 1st |
+| 2nd | +1 | +3 | +0 | +3 | Pact augmentation (1 ability), suppress sign | 1st |
+| 3rd | +2 | +3 | +1 | +3 | — | 2nd |
+| 4th | +3 | +4 | +1 | +4 | Bonus feat | 2nd |
+| 5th | +3 | +4 | +1 | +4 | Pact augmentation (2 abilities) | 3rd |
+| 6th | +4 | +5 | +2 | +5 | Soul guardian (immune to fear) | 3rd |
+| 7th | +5 | +5 | +2 | +5 | — | 4th |
+| 8th | +6/+1 | +6 | +2 | +6 | Soul binding (2 vestiges) | 4th |
+| 9th | +6/+1 | +6 | +3 | +6 | Soul guardian (slippery mind) | 4th |
+| 10th | +7/+2 | +7 | +3 | +7 | Pact augmentation (3 abilities) | 5th |
+| 11th | +8/+3 | +7 | +3 | +7 | Bonus feat | 5th |
+| 12th | +9/+4 | +8 | +4 | +8 | — | 6th |
+| 13th | +9/+4 | +8 | +4 | +8 | Soul guardian (immune to energy drain and negative levels) | 6th |
+| 14th | +10/+5 | +9 | +4 | +9 | Soul binding (3 vestiges) | 6th |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | — | 7th |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | Pact augmentation (4 abilities) | 7th |
+| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 8th |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | Bonus feat | 8th |
+| 19th | +14/+9/+4 | +11 | +6 | +11 | Soul guardian (mind blank) | 8th |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
 
 Class Skills (2 + Int modifier per level, ×
 
@@ -211,32 +213,6 @@ Augmentation Abilities hit points resistance 5 (acid, cold, electricity, fire, o
 Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities. ability multiple times,
 
 Hit Die: d8
-
-Maximum
-
-| Will |  | Vestige |
-| --- | --- | --- |
-| Save | Special | Level |
-| +2 | Soul binding (1 vestige) | 1st |
-| +3 | Pact augmentation (1 ability), suppress sign | 1st |
-| +3 | — | 2nd |
-| +4 | Bonus feat | 2nd |
-| +4 | Pact augmentation (2 abilities) | 3rd |
-| +5 | Soul guardian (immune to fear) | 3rd |
-| +5 | — | 4th |
-| +6 | Soul binding (2 vestiges) | 4th |
-| +6 | Soul guardian (slippery mind) | 4th |
-| +7 | Pact augmentation (3 abilities) | 5th |
-| +7 | Bonus feat | 5th |
-| +8 | — | 6th |
-| +8 | Soul guardian (immune to energy drain and negative levels) | 6th |
-| +9 | Soul binding (3 vestiges) | 6th |
-| +9 | — | 7th |
-| +10 | Pact augmentation (4 abilities) | 7th |
-| +10 | — | 8th |
-| +11 | Bonus feat | 8th |
-| +11 | Soul guardian (mind blank) | 8th |
-| +12 | Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
 
 4 at 1st level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather
 
@@ -442,66 +418,53 @@ and force him to talk his way out, or you can use them as a reason to seek out o
 
 Table 1–2: Vestiges by Level
 
-Vestige
+|  |  |  | Special | offer proof one way or the other generally muddy the issue |
+| --- | --- | --- | --- | --- |
+| Level | Vestige | Binding DC |  |  |
+|  |  |  | Requirement | still further, either by claiming that vestiges are unholy and |
+| 1st | Amon | 20 | Yes | accursed beings that damn those who deal with them, or by |
+| 1st | Aym | 15 |  |  |
+|  |  |  | No |  |
+| 1st | Leraje | 15 | Yes | disavowing the creatures’ existence entirely. |
+| 1st | Naberius | 15 | Yes |  |
+| 1st | Ronove | 15 | Yes | SPECIAL REQUIREMENT |
+| 2nd | Dahlver-Nar | 17 | Yes | If the vestige imposes any special requirements on its sum- |
+| 2nd | Haagenti | 17 | Yes | moning, they are given in the next element of the description. |
+| 2nd | Malphas | 15 |  |  |
+|  |  |  | No |  |
+|  |  |  | Yes | Special requirements vary widely depending on the nature of |
+| 2nd | Savnok | 20 |  |  |
+| 3rd | Andromalius | 20 | Yes | the individual vestige. For example, a vestige might require |
+| 3rd | Focalor | 20 | Yes | that its seal be drawn in a particular place, or that the binder |
+| 3rd | Karsus | 25 | Yes | possess a certain item or attribute. If a binder does not fulfill |
+| 3rd | Paimon | 20 | No | the vestige’s special requirement, it does not manifest when |
+| 4th | Agares | 22 | Yes | summoned, and the attempt to bind with it fails. |
+| 4th | Andras | 22 |  |  |
+| 4th | Buer | 20 |  |  |
+| 4th | Eurynome | 21 |  |  |
+| 4th | Tenebrous | 21 |  |  |
+| 5th | Acererak | 25 |  |  |
+| 5th | Balam | 25 |  |  |
+| 5th | Dantalion | 25 |  |  |
+| 5th | Geryon | 25 |  |  |
+| 5th | Otiax | 25 |  |  |
+| 6th | Chupoclops | 25 |  |  |
+| 6th | Haures | 25 |  |  |
+| 6th | Ipos | 26 |  |  |
+| 6th | Shax | 26 |  |  |
+| 6th | Zagan | 25 |  |  |
+| 7th | Eligor | 30 |  |  |
+| 7th | Marchosias | 30 |  |  |
+| 8th | Halphax | 32 |  |  |
+| 8th | Orthos | 35 |  |  |
 
-| Level | Vestige | Binding DC |
-| --- | --- | --- |
-| 1st | Amon | 20 |
-| 1st | Aym | 15 |
-| 1st | Leraje | 15 |
-| 1st | Naberius | 15 |
-| 1st | Ronove | 15 |
-| 2nd | Dahlver-Nar | 17 |
-| 2nd | Haagenti | 17 |
-| 2nd | Malphas | 15 |
-| 2nd | Savnok | 20 |
-| 3rd | Andromalius | 20 |
-| 3rd | Focalor | 20 |
-| 3rd | Karsus | 25 |
-| 3rd | Paimon | 20 |
-| 4th | Agares | 22 |
-| 4th | Andras | 22 |
-| 4th | Buer | 20 |
-| 4th | Eurynome | 21 |
-| 4th | Tenebrous | 21 |
-| 5th | Acererak | 25 |
-| 5th | Balam | 25 |
-| 5th | Dantalion | 25 |
-| 5th | Geryon | 25 |
-| 5th | Otiax | 25 |
-| 6th | Chupoclops | 25 |
-| 6th | Haures | 25 |
-| 6th | Ipos | 26 |
-| 6th | Shax | 26 |
-| 6th | Zagan | 25 |
-| 7th | Eligor | 30 |
-| 7th | Marchosias | 30 |
-| 8th | Halphax | 32 |
-| 8th | Orthos | 35 |
+Vestige
 
 LEGEND This element of the description relates the origin legend associated with each vestige. Although binder scholars point to similar legends among the general populace (and sometimes even to historical figures) to back up their claims, these backgrounds are in large part apocryphal and known only to binders. The historical information on which each legend is based has been gathered through the years by questing for information about them. The legend detailed in this section represents the most widely accepted version, but pact magic grimoires differ and many theories exist. The religious
 
 ## MAKING VESTIGES DIFFERENT
 
 The vestiges in this book were designed as spirits to which a character of any alignment might bind while still maintaining the taboo feel that pacts with otherworldly beings carry in real-world mythology. When using pact magic in your game, you could give it a different place in the campaign world by changing the nature of the vestiges or even replacing them with other creatures. For example, in your campaign, pact magic might be practiced only by good creatures who make deals with celestial beings. Alternatively, it might be wholly the province of evil or foolish mortals who make promises to fiendish forces. Vestiges might even be alien entities, totemic spirits, the souls of ancestors or great heroes, or some other entities of your organizations and secular authorities that might be able to
-
-| Special | offer proof one way or the other generally muddy the issue |
-| --- | --- |
-| Requirement | still further, either by claiming that vestiges are unholy and |
-| Yes | accursed beings that damn those who deal with them, or by |
-| No |  |
-| Yes | disavowing the creatures’ existence entirely. |
-| Yes |  |
-| Yes | SPECIAL REQUIREMENT |
-| Yes | If the vestige imposes any special requirements on its sum- |
-| Yes | moning, they are given in the next element of the description. |
-| No |  |
-| Yes | Special requirements vary widely depending on the nature of |
-| Yes | the individual vestige. For example, a vestige might require |
-| Yes | that its seal be drawn in a particular place, or that the binder |
-| Yes | possess a certain item or attribute. If a binder does not fulfill |
-| No | the vestige’s special requirement, it does not manifest when |
-| Yes | summoned, and the attempt to bind with it fails. |
 
 No Yes
 
@@ -614,7 +577,7 @@ The size of the earth elemental you can summon depends on your effective binder 
 | 11th–14th | Medium |
 | 15th–18th | Large |
 | 19th or higher | Huge |
-| Fear Immunity: You have immunity<br>cal and mundane sources. | to fear from |
+| Fear Immunity: You have immunity<br>cal and mundane sources. | to fear from both magi- |
 
 True Speech: You can speak, understand, read, and write all languages spoken by creatures within 30 feet of you. To use an unfamiliar language, you must hear it spoken and see the speaker. Once you have used it, you can continue to do so for as long as your pact with Agares lasts. When speaking or writing in a language with which you are not familiar, you cannot lie.
 
@@ -841,12 +804,19 @@ the villains—
 
 rest were living. This group set out to murder Chupoclops and thus accomplish what deities could not. The furious battle lasted for seven days, and each day ended with
 
-| VVeessttiiggee LLeevveell:: 66tthh | the death of one |
-| --- | --- |
-| BBiinnddiinngg DDCC:: 2255 | member of the |
-| SSppeecciiaall | group that had |
-| RReeqquuiirreemmeenntt:: YYeess | come to kill the<br>great monster. |
-| the last hero struck down Chupoclops with her dying blow. | On the last day, |
+| VVeessttiiggee LLeevveell:: 66tthh | the death of one |  |  |
+| --- | --- | --- | --- |
+| BBiinnddiinngg DDCC:: 2255 | member of the | Size | Bite Damage |
+| SSppeecciiaall | group that had | Diminutive or Fine | 1 |
+| RReeqquuiirreemmeenntt:: YYeess | come to kill the<br>great monster. | Tiny | 1d2 |
+|  |  | Small | 1d3 |
+|  |  | Medium | 1d4 |
+| the last hero struck down Chupoclops with her dying blow. | On the last day, |  |  |
+|  |  | Large | 1d6 |
+|  |  | Huge | 1d8 |
+|  |  | Gargantuan | 2d6 |
+|  |  | Colossal | 2d8 |
+|  |  | You add your Strength modifier to your<br>cannot use this ability if you do not show Chupoclops’s<br>sign. | damage roll. You |
 
 Chupoclops, never a creature defined by the normal rules of the universe, became a vestige after its death. Binder scholars claim that adventurers still encounter its enormous corpse in the misty Ethereal Plane. Now that the monster can no longer destroy hope, some say it will exist forever, and thus, so will the world.
 
@@ -867,18 +837,6 @@ Ethereal Watcher: At will as a move action, you can become ethereal (as if using
 Ghost Touch: Your melee attacks can strike incorporeal creatures, and their normal 50% chance to avoid damage does not apply to your melee attacks.
 
 Poison Bite: You gain a natural bite attack that deals damage according to your size, as given on the table below.
-
-| Size | Bite Damage |
-| --- | --- |
-| Diminutive or Fine | 1 |
-| Tiny | 1d2 |
-| Small | 1d3 |
-| Medium | 1d4 |
-| Large | 1d6 |
-| Huge | 1d8 |
-| Gargantuan | 2d6 |
-| Colossal | 2d8 |
-| You add your Strength modifier to your<br>cannot use this ability if you do not show Chupoclops’s<br>sign. | damage roll. |
 
 Pounce: If you charge a foe, you can make a full attack, including a bite attack, at the end of the charge.
 
@@ -1994,7 +1952,7 @@ Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
-| 1st | +1 | +2 | +0 | +0 | Aligned strike, patron<br>vestige, soul binding |
+| 1st | +1 | +2 | +0 | +0 | Aligned strike, patron<br>vestige, soul binding +1 |
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +2 | +3 | +0 | +0 | Soul binding +2,<br>vestige’s protection |
 | 3rd | +3 | +3 | +1 | +1 | Soul binding +3,<br>vestige’s protection<br>aura |
@@ -4569,8 +4527,8 @@ Table 2–2: Uses per Mystery per Day Class ——————— Mystery Level 
 | 18th | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 |
 | 19th | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 |
 | 20th | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 |
-| Bonus<br>equal to half the total number of paths you have access to,<br>rounded down. For instance, most shadowcasters know the<br>first mystery of two different paths at 2nd level, so they gain<br>one bonus feat. If you learn the first mystery of a third path at | Feats: |  | Beginning | at | 2nd | level, | you | gain | bonus |
-| 3rd level,<br>the first mystery of yet another path at 4th level, you know<br>four paths, and therefore gain a second bonus feat. Thus, you<br>have a choice: fully master fewer paths and gain access to more<br>high-level mysteries, or branch out into more paths and gain<br>more feats but fewer high-level mysteries. You do not gain a | you | still | have | only | one | bonus | feat, | but if | you |
+| Bonus<br>equal to half the total number of paths you have access to,<br>rounded down. For instance, most shadowcasters know the<br>first mystery of two different paths at 2nd level, so they gain<br>one bonus feat. If you learn the first mystery of a third path at | Feats: |  | Beginning | at | 2nd | level, | you | gain | bonus feats |
+| 3rd level,<br>the first mystery of yet another path at 4th level, you know<br>four paths, and therefore gain a second bonus feat. Thus, you<br>have a choice: fully master fewer paths and gain access to more<br>high-level mysteries, or branch out into more paths and gain<br>more feats but fewer high-level mysteries. You do not gain a | you | still | have | only | one | bonus | feat, | but if | you learn |
 
 Umbral Sight (Su): When you reach 3rd level, your vision extends slightly into the Plane of Shadow. You gain darkvision out to 30 feet. If you already have darkvision, or gain it from some other source, the effective distance of that vision is increased by 30 feet. At 11th level, you become able to see perfectly in complete darkness, even magical darkness, out to 60 feet.
 
@@ -5755,7 +5713,7 @@ image
 
 cast dusk and dawn or ephemeral
 
-| Shadow Vision[^p137-1] | Wis 15, ability to cast<br>bend perspective or truth |
+| Shadow Vision[^p137-1] | Wis 15, ability to cast<br>bend perspective or truth revealed |
 | --- | --- |
 | Unseen Arrow | Unseen weapon class feature |
 | Metashadow Feats | Prerequisites |
@@ -7606,11 +7564,18 @@ more It grants its wearer a +2 bonus on Hide and Move Silently checks.
 
 Only armor that is made from cloth or leather can be crafted using shadow silk. Padded, leather, or hide armor can be made from the material. These shadow silk armors are treated as light armor. The maximum Dexterity bonus is increased by 2, and armor check penalties are lessened by 2 (to a minimum of 0). The arcane spell failure chance in areas of shadowy illumination or darkness is reduced by 15% (minimum 0%).
 
-| Shadow<br>Armor | Silk Armor<br>Cost | Maximum<br>Bonus | Armor<br>Dex Bonus | Arcane Spell<br>Check Penalty |
-| --- | --- | --- | --- | --- |
-| Padded | 1,500 gp | +1 | +10 | 0 |
-| Leather | 1,750 gp | +2 | +8 | 0 |
-| Hide | 2,500 gp | +3 | +6 | –1 |
+A shadow striking
+
+greatsword
+
+Speed
+
+| Shadow<br>Armor | Silk Armor<br>Cost | Maximum<br>Bonus | Armor<br>Dex Bonus | Arcane Spell<br>Check Penalty |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Failure Chance | (30 ft.) | (20 ft.) | Weight |
+| Padded | 1,500 gp | +1 | +10 | 0 | 5% (light)/0% (shadow) | 30 ft. | 20 ft. | 2.5 lb. |
+| Leather | 1,750 gp | +2 | +8 | 0 | 10% (light)/0% (shadow) | 30 ft. | 20 ft. | 4 lb. |
+| Hide | 2,500 gp | +3 | +6 | –1 | 20% (light)/5% (shadow) | 30 ft. | 20 ft. | 5.5 lb. |
 
 A shadow striking weapon takes on the properties of a creature it hits, developing the ability to overcome damage reduction.
 
@@ -7629,16 +7594,6 @@ Aura/Caster Level: Moderate universal (shadow). CL 9th.
 Construction: Craft Magic Arms and Armor, creation of the weapon must take place on the Plane of Shadow.
 
 Price: +3 bonus.
-
-A shadow striking greatsword
-
-Speed
-
-| Failure Chance | (30 ft.) | (20 ft.) | Weight |
-| --- | --- | --- | --- |
-| 5% (light)/0% (shadow) | 30 ft. | 20 ft. | 2.5 lb. |
-| 10% (light)/0% (shadow) | 30 ft. | 20 ft. | 4 lb. |
-| 20% (light)/5% (shadow) | 30 ft. | 20 ft. | 5.5 lb. |
 
 ## RINGS AND WONDROUS ITEMS
 
@@ -9415,7 +9370,7 @@ Starting Age: As wizard.
 
 Table 3–2: The Truenamer Hit Die: d6
 
-| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | —————Utterances<br>Lexicon of the Lexicon<br>Evolving Mind Crafted | of the<br>Tool | Known—————<br>Lexicon<br>Perfected |
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | —————Utterances<br>Lexicon of the Lexicon<br>Evolving Mind Crafted | of the<br>Tool | Known—————<br>Lexicon of the<br>Perfected Map |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +0 | +0 | +2 | Known personal truename | 1 | — | — |
 | 2nd | +1 | +0 | +0 | +3 | Knowledge focus | 2 | — | — |

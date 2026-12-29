@@ -3213,7 +3213,7 @@ The maurezhi can reach a maximum of 20 Hit Dice through advancement. Its damage 
 | 10–14 | 20/+2 | 21 | 11 |
 | 15–19 | 20/+2 | 22 | 12 |
 | 20 | 30/+3 | 23 | 13 |
-| Paralysis<br>or bite attack must succeed on a Fortitude save (DC 10 + | (Ex): Any | creature hit by a |  |
+| Paralysis<br>or bite attack must succeed on a Fortitude save (DC 10 + | (Ex): Any | creature hit by a | maurezhi’s claw |
 
 1/2 maurezhi’s HD + maurezhi’s Con modifier) or be paralyzed for 1d6+4 minutes.
 
@@ -4265,7 +4265,7 @@ Rock Catching (Ex): A normal fensir can catch Small, Medium-size, or Large rocks
 | Medium-size | 20 |
 | Large | 25 |
 | Huge | 30 |
-| Spell-Like Abilities:<br>will —transmute<br>mud to rock,<br>transmute<br>rock to |  |
+| Spell-Like Abilities:<br>will —transmute<br>mud to rock,<br>transmute<br>rock to | At |
 
 Rakka mud. Caster level 9th; save DC 8 (normal fensir) or 9 (rakka) + spell level.
 
@@ -6119,7 +6119,7 @@ Attacks and Damage: A huecuva retains all the attacks of the base creature and a
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Special Attacks:<br>attacks of the base creature. In addition, huecuvas expose | A |
+| Special Attacks:<br>attacks of the base creature. In addition, huecuvas expose | A huecuva retains all the special |
 
 any victims hit with a natural attack to a deadly disease known as huecuva blight.
 
@@ -14341,12 +14341,58 @@ Skills: A ghostly visage has a +4 racial bonus on Bluff and Intimidate checks.
 
 # APPENDIX 3:
 
-| Cerebral symbiont,<br>mind leech ........................1/8 | Crypt thing................................3<br>Dark creeper.............................3 |
-| --- | --- |
-| Cerebral symbiont,<br>psionic sinew....................1/8 | Imp, bloodbag..........................3<br>Imp, euphoric...........................3 |
-| Fiendish symbiont,<br>fiendish familiar................1/8 | Khaasta.....................................3<br>Maug.........................................3 |
-| Fiendish symbiont,<br>gutworm............................1/8 | Nerra, kalareem........................3<br>Senmurv....................................3 |
-| Fiendish symbiont,<br>soul tick.............................1/8 | Spriggan....................................3<br>Swarm, vipers...........................3 |
+RANKED BY
+
+CHALLENGE RATING
+
+| Cerebral symbiont,<br>mind leech ........................1/8 | Crypt thing................................3<br>Dark creeper.............................3 | Fensir, rakka..............................8 | Ocularon.................................12 |
+| --- | --- | --- | --- |
+|  |  | Formian, armadon....................8 | Rilmani, cuprilach ..................12 |
+| Cerebral symbiont,<br>psionic sinew....................1/8 | Imp, bloodbag..........................3<br>Imp, euphoric...........................3 | Golem, blood golem<br>of Hextor...............................8 | Skybleeder...............................12 |
+| Fiendish symbiont,<br>fiendish familiar................1/8 | Khaasta.....................................3<br>Maug.........................................3 | Jackal lord.................................8 | Demodand, kelubar................13 |
+|  |  | Megatherium............................8 | Ethergaunt, white...................13 |
+| Fiendish symbiont,<br>gutworm............................1/8 | Nerra, kalareem........................3<br>Senmurv....................................3 | Swarm, bloodfiend locust........8 | Ironmaw..................................13 |
+|  |  |  | Living holocaust.....................13 |
+| Fiendish symbiont,<br>soul tick.............................1/8 | Spriggan....................................3<br>Swarm, vipers...........................3 | Bhut ..........................................9 | Sarkrith, spelleater .................13 |
+|  |  | Canomorph, vultivor 5th-level<br>rogue.........................................9 | Steel predator.........................13 |
+|  |  | Chwidencha..............................9 | Demon, alkilith.......................14 |
+|  |  | Demon, maurezhi ....................9 | Demon, blood fiend...............14 |
+|  |  | Deva, movanic..........................9 | Sunwyrm.................................14 |
+|  |  | Dire rhinoceros.........................9 |  |
+|  |  | Ethergaunt, red.........................9 | Aoa, sphere.............................15 |
+|  |  | Fhorge.......................................9 | Hullathoin...............................15 |
+|  |  | Half-troll barbazu<br>(template).............................9 | Sea drake ................................15<br>Tunnel terror...........................15 |
+|  |  | Indricothere..............................9 |  |
+|  |  | Kelp angler................................9 | Demodand, shator.................16 |
+|  |  | Rilmani, ferrumach...................9 | Flame snake, greater..............16 |
+|  |  | Rukanyr.....................................9 | Swarm, ant, abyssal ...............16 |
+|  |  | Yugoloth, piscoloth ..................9 | Zodar ......................................16 |
+|  |  | Abyssal ghoul .........................10 | Demon, wastrilith...................17 |
+|  |  | Darkweaver.............................10 | Disenchanter ..........................17 |
+|  |  | Ethereal ooze..........................10 | Ethergaunt, black....................17 |
+|  |  | Gathra.....................................10 | Golem, hellfire........................17 |
+|  |  | Golem, brain...........................10 | Inevitable, quarut ...................17 |
+|  |  | Kelpie ......................................10 | Lucent worm...........................17 |
+|  |  | Maelephant.............................10 | Maulgoth ................................17 |
+|  |  | Shedu......................................10 | Rilmani, aurumach.................17 |
+|  |  | Sporebat..................................10 | Spectral lurker ........................17 |
+|  |  | Swarm, scarab beetle.............10 |  |
+|  |  | Varrangoin, rager....................10 | Blackstone gigant...................18 |
+|  |  |  | Devil, xerfilstyx........................18 |
+|  |  | Canomorph, shadurakul | Giant, shadow ........................18 |
+|  |  | 6th-level fighter...................11 | Golem, demonflesh................18 |
+|  |  | Demodand, farastu ................11 | Inevitable, varakhut................18 |
+|  |  | Formian, observer ..................11 | Yuan-ti, anathema ..................18 |
+|  |  | Phiuhl......................................11 |  |
+|  |  | Sarkrith, thane........................11 | Century worm.........................19 |
+|  |  | Spirit of the air........................11 | Chronotyryn............................19 |
+|  |  | Swarm, cranium rat,<br>greater pack........................11 | Crawling head.........................20 |
+|  |  | Ulgurstasta .............................11 |  |
+|  |  | Varrangoin, arcanist...............11 | Demon, myrmyxicus ..............21 |
+|  |  | Wicker man.............................11 | Thunder worm........................21 |
+|  |  | Bonespear...............................12 | Devil, paeliryoth......................22 |
+|  |  | Deva, monadic .......................12 |  |
+|  |  | Octopus tree...........................12 | Demon, klurichir ....................25 |
 
 Yugoloth, skeroloth ..................3 Mongrelfolk...........................1/3 Dark stalker...............................4
 
@@ -14387,57 +14433,6 @@ Yugoloth, skeroloth ..................3 Mongrelfolk...........................1/
 |  | Slasrath.....................................7 |
 | Aoa, droplet..............................3 | Swordwraith, 5th-level |
 | Bloodthorn................................3 | human fighter.......................7 |
-
-# RANKED BY CHALLENGE RATING
-
-| Fensir, rakka..............................8 | Ocularon.................................12 |
-| --- | --- |
-| Formian, armadon....................8 | Rilmani, cuprilach ..................12 |
-| Golem, blood golem<br>of Hextor...............................8 | Skybleeder...............................12 |
-| Jackal lord.................................8 | Demodand, kelubar................13 |
-| Megatherium............................8 | Ethergaunt, white...................13 |
-| Swarm, bloodfiend locust........8 | Ironmaw..................................13 |
-|  | Living holocaust.....................13 |
-| Bhut ..........................................9 | Sarkrith, spelleater .................13 |
-| Canomorph, vultivor 5th-level<br>rogue.........................................9 | Steel predator.........................13 |
-| Chwidencha..............................9 | Demon, alkilith.......................14 |
-| Demon, maurezhi ....................9 | Demon, blood fiend...............14 |
-| Deva, movanic..........................9 | Sunwyrm.................................14 |
-| Dire rhinoceros.........................9 |  |
-| Ethergaunt, red.........................9 | Aoa, sphere.............................15 |
-| Fhorge.......................................9 | Hullathoin...............................15 |
-| Half-troll barbazu<br>(template).............................9 | Sea drake ................................15<br>Tunnel terror...........................15 |
-| Indricothere..............................9 |  |
-| Kelp angler................................9 | Demodand, shator.................16 |
-| Rilmani, ferrumach...................9 | Flame snake, greater..............16 |
-| Rukanyr.....................................9 | Swarm, ant, abyssal ...............16 |
-| Yugoloth, piscoloth ..................9 | Zodar ......................................16 |
-| Abyssal ghoul .........................10 | Demon, wastrilith...................17 |
-| Darkweaver.............................10 | Disenchanter ..........................17 |
-| Ethereal ooze..........................10 | Ethergaunt, black....................17 |
-| Gathra.....................................10 | Golem, hellfire........................17 |
-| Golem, brain...........................10 | Inevitable, quarut ...................17 |
-| Kelpie ......................................10 | Lucent worm...........................17 |
-| Maelephant.............................10 | Maulgoth ................................17 |
-| Shedu......................................10 | Rilmani, aurumach.................17 |
-| Sporebat..................................10 | Spectral lurker ........................17 |
-| Swarm, scarab beetle.............10 |  |
-| Varrangoin, rager....................10 | Blackstone gigant...................18 |
-|  | Devil, xerfilstyx........................18 |
-| Canomorph, shadurakul | Giant, shadow ........................18 |
-| 6th-level fighter...................11 | Golem, demonflesh................18 |
-| Demodand, farastu ................11 | Inevitable, varakhut................18 |
-| Formian, observer ..................11 | Yuan-ti, anathema ..................18 |
-| Phiuhl......................................11 |  |
-| Sarkrith, thane........................11 | Century worm.........................19 |
-| Spirit of the air........................11 | Chronotyryn............................19 |
-| Swarm, cranium rat,<br>greater pack........................11 | Crawling head.........................20 |
-| Ulgurstasta .............................11 |  |
-| Varrangoin, arcanist...............11 | Demon, myrmyxicus ..............21 |
-| Wicker man.............................11 | Thunder worm........................21 |
-| Bonespear...............................12 | Devil, paeliryoth......................22 |
-| Deva, monadic .......................12 |  |
-| Octopus tree...........................12 | Demon, klurichir ....................25 |
 
 # FIENDISH FUN
 

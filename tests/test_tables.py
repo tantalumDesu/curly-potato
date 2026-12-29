@@ -5,12 +5,15 @@ import logging
 import pytest
 
 from pdf2md.tables import (
+    AlignedResult,
     Cell,
     TableBlock,
+    _build,
     _segments,
     find_aligned_tables,
     find_ruled_tables,
     render_table,
+    stitch_straddle_halves,
 )
 from pdf2md.text import Line, Word
 
@@ -183,3 +186,157 @@ def test_label_column_cell_reads_labels_not_column_names():
     assert _label_column_cell(absorbed)
     assert _label_column_cell(wrapped)  # empty cell under a label: a wrapped value
     assert not _label_column_cell(column_name)
+
+
+# ------------------------------------------------- straddling table halves
+
+GUTTER = (315.0, 337.0)  # the band a two-column page reads as its gutter
+
+
+def _tb(rows, top0=80.0, step=10.0):
+    """A text-detected grid: ``rows`` is a list of rows of (text, x0, x1)."""
+    grid, origins = [], []
+    for r, row in enumerate(rows):
+        top = top0 + r * step
+        cells = []
+        for c, (text, x0, x1) in enumerate(row):
+            words = [_w(text, x0, x1, top)] if text else []
+            cell = Cell(bbox=(x0, top, x1, top + step), row=r, col=c,
+                        lines=[Line(words, side=0)])
+            cells.append(cell)
+            origins.append(cell)
+        grid.append(cells)
+    bbox = (
+        min(c.bbox[0] for c in origins),
+        min(c.bbox[1] for c in origins),
+        max(c.bbox[2] for c in origins),
+        max(c.bbox[3] for c in origins),
+    )
+    return TableBlock(bbox=bbox, detector="text", grid=grid)
+
+
+def _cell_texts(tb):
+    return [
+        " / ".join(" ".join(w.text for w in ln.words) for ln in c.lines) if c else None
+        for row in tb.grid
+        for c in row
+    ]
+
+
+def test_stitch_joins_the_halves_of_one_wide_table():
+    left = _tb([[("Score", 70, 90), ("Mod", 120, 150)],
+                [("1", 70, 78), ("–5", 120, 138)],
+                [("2–3", 70, 88), ("–4", 120, 138)],
+                [("4–5", 70, 88), ("–3", 120, 138)]])
+    # The left half's ink reaches 350, inside the band: the boundary that cut it
+    # is a table column gap, not the page gutter.
+    left = TableBlock(bbox=(70, 80, 350, 120), detector="text", grid=left.grid)
+    right = _tb([[("4th", 340, 360), ("5th", 400, 420)],
+                 [("", 340, 360), ("—", 400, 420)],
+                 [("—", 340, 360), ("—", 400, 420)],
+                 [("—", 340, 360), ("—", 400, 420)]])
+    right = TableBlock(bbox=(340, 80, 420, 120), detector="text", grid=right.grid)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, moved = stitch_straddle_halves(found, GUTTER)
+    assert len(out) == 1
+    tb = out[0][1].table
+    assert (tb.nrows, tb.ncols) == (4, 4)
+    assert tb.bbox[0] == 70 and tb.bbox[2] == 420
+    assert out[0][1].line_ids == {1, 2}
+    assert moved == set()
+    # the right half's columns were renumbered onto the merged grid
+    assert [c.col for row in tb.grid for c in row if c] == [0, 1, 2, 3] * 4
+
+
+def test_stitch_leaves_side_by_side_tables_alone():
+    left = _tb([[("d6", 70, 90), ("dc", 120, 150)],
+                [("1", 70, 78), ("2", 120, 138)],
+                [("2", 70, 78), ("3", 120, 138)],
+                [("3", 70, 78), ("5", 120, 138)]])
+    left = TableBlock(bbox=(70, 80, 311, 120), detector="text", grid=left.grid)
+    right = _tb([[("size", 338, 360), ("speed", 400, 420)],
+                [("M", 338, 348), ("30", 400, 420)],
+                [("M", 338, 348), ("20", 400, 420)],
+                [("L", 338, 348), ("50", 400, 420)]])
+    right = TableBlock(bbox=(338, 80, 578, 120), detector="text", grid=right.grid)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    assert [r.table.ncols for _, r in out] == [2, 2]  # two tables, both kept
+
+
+def test_stitch_pairs_rows_by_baseline_not_by_index():
+    left = _tb([[(str(r), 70, 90)] for r in range(6)])
+    left = TableBlock(bbox=(70, 80, 330, 140), detector="text", grid=left.grid)
+    right = _tb([[(f"r{r}", 340, 380)] for r in (3, 4, 5, 6)], top0=110.0)
+    right = TableBlock(bbox=(340, 110, 380, 145), detector="text", grid=right.grid)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    tb = out[0][1].table
+    assert tb.ncols == 2
+    texts = _cell_texts(tb)
+    # the half that starts at the fourth printed row fills that row, not the first
+    assert texts[:8] == ["0", None, "1", None, "2", None, "3", "r3"]
+    assert texts[8:14] == ["4", "r4", "5", "r5", None, "r6"]  # and a row only one half has is kept
+
+
+def test_merged_cell_overflow_is_spread_over_the_rows_it_was_set_over():
+    left = _tb([[(str(r), 70, 90)] for r in range(6)])
+    left = TableBlock(bbox=(70, 80, 330, 140), detector="text", grid=left.grid)
+    right = _tb([[("4th", 340, 360)], [("—", 340, 360)], [("—", 340, 360)]])
+    # one right-hand cell holding the header plus the merged cell's line, repeated
+    head = right.grid[0][0]
+    head.lines = [head.lines[0], Line([_w("can't cast", 340, 420, 90)], side=1),
+                  Line([_w("can't cast", 340, 420, 100)], side=1),
+                  Line([_w("can't cast", 340, 420, 110)], side=1)]
+    right = TableBlock(bbox=(340, 80, 420, 150), detector="text", grid=right.grid)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    texts = _cell_texts(out[0][1].table)
+    # one copy per printed row it was set over; the header keeps its own label
+    assert texts[1] == "4th / can't cast"
+    assert [texts[i] for i in (3, 5)] == ["—"] * 2
+    assert [texts[i] for i in (7, 9)] == ["can't cast"] * 2
+    assert texts[11] is None
+
+
+def test_header_band_follows_the_stitched_table(capsys):
+    left = _tb([[("Score", 70, 90), ("Mod", 120, 150)],
+                [("1", 70, 78), ("–5", 120, 138)],
+                [("2–3", 70, 88), ("–4", 120, 138)],
+                [("4–5", 70, 88), ("–3", 120, 138)]])
+    left = TableBlock(bbox=(70, 80, 350, 120), detector="text", grid=left.grid)
+    right = _tb([[("4th", 340, 360)], [("—", 340, 360)], [("—", 340, 360)],
+                 [("—", 340, 360)]])
+    right = TableBlock(bbox=(340, 80, 360, 120), detector="text", grid=right.grid)
+    band = Line([_w("Bonus", 340, 380, 70), _w("Spells", 384, 420, 70)], side=1)
+    prose = Line([_w("the rest of the sentence.", 340, 470, 60)], side=1)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, moved = stitch_straddle_halves(found, GUTTER, [band, prose], body=9.0)
+    assert moved == {id(band)}  # the label travels with the table; prose stays
+    assert out[0][1].caption.startswith("Bonus Spells")
+
+
+def test_overrunning_word_stays_in_a_text_table():
+    cells = [(70, 80, 110, 90), (110, 80, 150, 90), (70, 90, 110, 100), (110, 90, 150, 100)]
+    words = [_w("Score", 72, 95, 82), _w("Mod", 112, 130, 82), _w("1", 72, 78, 92),
+             _w("can't", 155, 185, 92)]  # past the grid's right edge
+    tb = _build(cells, words, 9.0, "text")
+    assert "can't" in " ".join(_cell_texts(tb))
+    assert _build(cells, words, 9.0, "lines") is not None
+    assert "can't" not in " ".join(_cell_texts(_build(cells, words, 9.0, "lines")))
+
+
+def test_blank_grid_position_is_an_empty_gfm_cell():
+    """A stitched table's rows are not all filled; GFM can say so, HTML cannot."""
+    a = Cell(bbox=(0, 0, 40, 10), row=0, col=0, lines=[Line([_w("Score", 0, 40, 0)], side=0)])
+    b = Cell(bbox=(40, 0, 90, 10), row=0, col=1, lines=[Line([_w("Mod", 40, 90, 0)], side=0)])
+    c = Cell(bbox=(0, 10, 40, 20), row=1, col=0, lines=[Line([_w("1", 0, 40, 10)], side=0)])
+    tb = TableBlock(bbox=(0, 0, 90, 20), detector="text", grid=[[a, b], [c, None]])
+    assert render_table(tb, lambda marker: None) == "| Score | Mod |\n| --- | --- |\n| 1 |  |"
+
+
+def test_html_cells_keep_apostrophes():
+    tb = _grid_with_colspan()
+    tb.grid[0][0].lines = [Line([_w("Bear's", 0, 40, 0), _w("Endurance", 44, 90, 0)], side=0)]
+    md = render_table(tb, lambda marker: None)
+    assert "Bear's Endurance" in md and "&#x27;" not in md

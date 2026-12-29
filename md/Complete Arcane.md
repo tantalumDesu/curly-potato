@@ -372,55 +372,33 @@ Religion: Some warmages favor Boccob (deity of magic), while others follow Wee J
 
 Table 1–2: The Warmage Base Attack Fort Ref Will death and magic). Many warmages revere no deity at all.
 
-| Level | Bonus | Save | Save | Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +0 | +2 | Armored mage (light),<br>warmage edge |
-| 2nd | +1 | +0 | +0 | +3 | — |
-| 3rd | +1 | +1 | +1 | +3 | Advanced learning |
-| 4th | +2 | +1 | +1 | +4 | — |
-| 5th | +2 | +1 | +1 | +4 | — |
-| 6th | +3 | +2 | +2 | +5 | Advanced learning |
-| 7th | +3 | +2 | +2 | +5 | Sudden Empower |
-| 8th | +4 | +2 | +2 | +6 | Armored mage (medium) |
-| 9th | +4 | +3 | +3 | +6 | — |
-| 10th | +5 | +3 | +3 | +7 | Sudden Enlarge |
-| 11th | +5 | +3 | +3 | +7 | Advanced learning |
-| 12th | +6/+1 | +4 | +4 | +8 | — |
-| 13th | +6/+1 | +4 | +4 | +8 | — |
-| 14th | +7/+2 | +4 | +4 | +9 | — |
-| 15th | +7/+2 | +5 | +5 | +9 | Sudden Widen |
-| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning |
-| 17th | +8/+3 | +5 | +5 | +10 | — |
-| 18th | +9/+4 | +6 | +6 | +11 | — |
-| 19th | +9/+4 | +6 | +6 | +11 | — |
-| 20th | +10/+5 | +6 | +6 | +12 | Sudden Maximize |
-
-Background: Warmages are chosen (or apply) to attend special arcane war colleges. Such colleges are not for the weak of spirit. The rigors of both body and mind bear little resemblance to the apprenticeship undergone by regular wizards, or the self-taught fumbling of sorcerers. Warmage colleges are more similar to boot camps sponsored by large nation-states. Throughout their training, warmages are forced to wear ponderous garments (meant to familiarize their bodies with the limitations of movement in armor) while drilling constantly with spells, most of which are too high in level to be cast by the student. This vigorous drilling instills the spells in a warmage’s unconscious mind, so that as he grows in power later in life, those spells become available for his use without his needing a spellbook. After their training, warmages share a deep feeling of camaraderie with their fellow students and continue to feel a slight affection for any well-run military outfit.
-
 ——————— Spells per Day ———————
 
-| 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 5 | 3 | — | — | — | — | — | — | — | — |
-| 6 | 4 | — | — | — | — | — | — | — | — |
-| 6 | 5 | — | — | — | — | — | — | — | — |
-| 6 | 6 | 3 | — | — | — | — | — | — | — |
-| 6 | 6 | 4 | — | — | — | — | — | — | — |
-| 6 | 6 | 5 | 3 | — | — | — | — | — | — |
-| 6 | 6 | 6 | 4 | — | — | — | — | — | — |
-| 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
-| 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
-| 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
+| Level | Bonus | Save | Save | Save | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +0 | +2 | Armored mage (light),<br>warmage edge | 5 | 3 | — | — | — | — | — | — | — | — |
+|  |  |  |  |  |  | 6 | 4 | — | — | — | — | — | — | — | — |
+| 2nd | +1 | +0 | +0 | +3 | — |  |  |  |  |  |  |  |  |  |  |
+| 3rd | +1 | +1 | +1 | +3 | Advanced learning | 6 | 5 | — | — | — | — | — | — | — | — |
+| 4th | +2 | +1 | +1 | +4 | — | 6 | 6 | 3 | — | — | — | — | — | — | — |
+| 5th | +2 | +1 | +1 | +4 | — | 6 | 6 | 4 | — | — | — | — | — | — | — |
+| 6th | +3 | +2 | +2 | +5 | Advanced learning | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th | +3 | +2 | +2 | +5 | Sudden Empower | 6 | 6 | 6 | 4 | — | — | — | — | — | — |
+| 8th | +4 | +2 | +2 | +6 | Armored mage (medium) | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th | +4 | +3 | +3 | +6 | — | 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
+| 10th | +5 | +3 | +3 | +7 | Sudden Enlarge | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th | +5 | +3 | +3 | +7 | Advanced learning | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
+| 12th | +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th | +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
+| 14th | +7/+2 | +4 | +4 | +9 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th | +7/+2 | +5 | +5 | +9 | Sudden Widen | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
+| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th | +8/+3 | +5 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th | +9/+4 | +6 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th | +10/+5 | +6 | +6 | +12 | Sudden Maximize | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
+
+Background: Warmages are chosen (or apply) to attend special arcane war colleges. Such colleges are not for the weak of spirit. The rigors of both body and mind bear little resemblance to the apprenticeship undergone by regular wizards, or the self-taught fumbling of sorcerers. Warmage colleges are more similar to boot camps sponsored by large nation-states. Throughout their training, warmages are forced to wear ponderous garments (meant to familiarize their bodies with the limitations of movement in armor) while drilling constantly with spells, most of which are too high in level to be cast by the student. This vigorous drilling instills the spells in a warmage’s unconscious mind, so that as he grows in power later in life, those spells become available for his use without his needing a spellbook. After their training, warmages share a deep feeling of camaraderie with their fellow students and continue to feel a slight affection for any well-run military outfit.
 
 Races: Most warmages are humans or half-elves. But the toughness of spirit needed to survive a term at an arcane war college can manifest itself in any of the common races. It is rare for savage humanoids to be accepted into a war college, though some of the more organized societies might set up their own war colleges for arcane spellcasters.
 
@@ -538,7 +516,7 @@ Light crossbow (1d8/19–20, range inc. 80 ft., 4 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 3 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Spellcraft | 4 | Int | — |
 | Concentration | 4 | Con | — |
@@ -2781,18 +2759,21 @@ Table 2–18: The Sublime Chord
 
 Base does, including the ability to replace a known sublime chord spell with a new spell at every even-numbered class level beginning at 4th.
 
-| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +0 | +2 | Bardic lore, bardic |
-| 2nd | +1 | +0 | +0 | +3 | Song of arcane power |
-| 3rd | +1 | +1 | +1 | +3 | — |
-| 4th | +2 | +1 | +1 | +4 | — |
-| 5th | +2 | +1 | +1 | +4 | — |
-| 6th | +3 | +2 | +2 | +5 | Song of timelessness |
-| 7th | +3 | +2 | +2 | +5 | — |
-| 8th | +4 | +2 | +2 | +6 | — |
-| 9th | +4 | +3 | +3 | +6 | — |
-| 10th | +5 | +3 | +3 | +7 | Song of cosmic fire |
+Spells per Day
+
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | 4th<br>music 2 | 5th<br>1 | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
+| 1st | +0 | +0 | +0 | +2 | Bardic lore, bardic |  |  |  |  |  |  |
+| 2nd | +1 | +0 | +0 | +3 | Song of arcane power | 2 | 2 | — | — | — | — |
+| 3rd | +1 | +1 | +1 | +3 | — | 3 | 2 | 1 | — | — | — |
+| 4th | +2 | +1 | +1 | +4 | — | 3 | 3 | 2 | — | — | — |
+| 5th | +2 | +1 | +1 | +4 | — | 3 | 3 | 2 | 1 | — | — |
+| 6th | +3 | +2 | +2 | +5 | Song of timelessness | 4 | 3 | 3 | 2 | — | — |
+| 7th | +3 | +2 | +2 | +5 | — | 4 | 4 | 3 | 2 | 1 | — |
+| 8th | +4 | +2 | +2 | +6 | — | 4 | 4 | 3 | 3 | 2 | — |
+| 9th | +4 | +3 | +3 | +6 | — | 4 | 4 | 4 | 3 | 2 | 1 |
+| 10th | +5 | +3 | +3 | +7 | Song of cosmic fire | 5 | 4 | 4 | 3 | 3 | 2 |
 
 Bardic Knowledge: A sublime chord continues to collect the odd bits of lore and knowledge that bards acquire. She can add her sublime chord class level to her bardic knowledge checks, so her bardic knowledge checks have a bonus equal to her bard level + her sublime chord level + her Int modifier.
 
@@ -2811,20 +2792,6 @@ Song of Arcane Power (Su): A sublime chord of 2nd level or higher with 12 or mor
 | The spell to be enhanced<br>be cast by the end of the sublime chord’s next turn, or else<br>the song fades with no effect (other than consuming a bardic<br>music use). | by the song of arcane power must |
 
 Song of Timelessness (Su): A sublime chord of 6th level or higher with 16 or more ranks in a Perform skill knows the song of timelessness. As a standard action, she can envelop a single creature within 60 feet in a field of timelessness, provided she has line of effect to the target (see page 176 of the Player’s Handbook). The subject is entitled to a Will save
-
-Spells per Day
-
-| 4th<br>2 | 5th<br>1 | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
-| --- | --- | --- | --- | --- | --- |
-| 2 | 2 | — | — | — | — |
-| 3 | 2 | 1 | — | — | — |
-| 3 | 3 | 2 | — | — | — |
-| 3 | 3 | 2 | 1 | — | — |
-| 4 | 3 | 3 | 2 | — | — |
-| 4 | 4 | 3 | 2 | 1 | — |
-| 4 | 4 | 3 | 3 | 2 | — |
-| 4 | 4 | 4 | 3 | 2 | 1 |
-| 5 | 4 | 4 | 3 | 3 | 2 |
 
 (DC 10 + sublime chord level + Cha modifier) to negate the effect.
 
@@ -2976,37 +2943,26 @@ Table 2–20: The Suel Arcanamach
 
 Base
 
-| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
-| --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 |
-| 2nd | +1 | +0 | +3 | +3 |
-| 3rd | +2 | +1 | +3 | +3 |
-| 4th | +3 | +1 | +4 | +4 |
-| 5th | +3 | +1 | +4 | +4 |
-| 6th | +4 | +2 | +5 | +5 |
-| 7th | +5 | +2 | +5 | +5 |
-| 8th | +6 | +2 | +6 | +6 |
-| 9th | +6 | +3 | +6 | +6 |
-| 10th | +7 | +3 | +7 | +7 |
+Spells per Day
+
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Special | 1st | 2nd | 3rd | 4th | 5th |
+| 1st | +0 | +0 | +2 | +2 | Ignore spell failure chance 5%,<br>tenacious spells | 1 | — | — | — | — |
+| 2nd | +1 | +0 | +3 | +3 |  |  |  |  |  |  |
+|  |  |  |  |  | Dispelling strike 1/day | 1 | 0 | — | — | — |
+| 3rd | +2 | +1 | +3 | +3 | Extended spellstrength | 2 | 1 | — | — | — |
+| 4th | +3 | +1 | +4 | +4 | Ignore spell failure chance 10% | 2 | 2 | 0 | — | — |
+| 5th | +3 | +1 | +4 | +4 | — | 3 | 2 | 1 | — | — |
+| 6th | +4 | +2 | +5 | +5 | Dispelling strike 2/day | 3 | 3 | 2 | 0 | — |
+| 7th | +5 | +2 | +5 | +5 | Ignore spell failure chance 15% | 3 | 3 | 2 | 1 | — |
+| 8th | +6 | +2 | +6 | +6 | — | 4 | 3 | 3 | 2 | 0 |
+| 9th | +6 | +3 | +6 | +6 | — | 4 | 4 | 3 | 2 | 1 |
+| 10th | +7 | +3 | +7 | +7 | Dispelling strike 3/day, ignore<br>spell failure chance 20% | 4 | 4 | 3 | 3 | 2 |
 
 Charisma per day, and at 10th level he can use it three times per day.
 
 Extended Spellstrength (Ex): Beginning at 3rd level, a Suel arcanamach knows how to extend the duration of spells that he casts on himself. The duration of any of his Suel arcanamach spells with which he targets himself is doubled, as if affected by the Extend Spell feat (but without any adjustment to the spell’s effective level or casting time).
-
-Spells per Day
-
-| Special | 1st | 2nd | 3rd | 4th | 5th |
-| --- | --- | --- | --- | --- | --- |
-| Ignore spell failure chance 5%,<br>tenacious spells | 1 | — | — | — | — |
-| Dispelling strike 1/day | 1 | 0 | — | — | — |
-| Extended spellstrength | 2 | 1 | — | — | — |
-| Ignore spell failure chance 10% | 2 | 2 | 0 | — | — |
-| — | 3 | 2 | 1 | — | — |
-| Dispelling strike 2/day | 3 | 3 | 2 | 0 | — |
-| Ignore spell failure chance 15% | 3 | 3 | 2 | 1 | — |
-| — | 4 | 3 | 3 | 2 | 0 |
-| — | 4 | 4 | 3 | 2 | 1 |
-| Dispelling strike 3/day, ignore<br>spell failure chance 20% | 4 | 4 | 3 | 3 | 2 |
 
 For instance, a bull’s strength spell cast by a 3rd-level Suel arcanamach on himself has a duration of 6 minutes rather than 3 minutes.
 
@@ -9001,7 +8957,7 @@ Table 5–1: Spellbooks
 | Vellum | 2 lb. | +0 | 3 | 50 gp |
 | Bone or ivory | 4 lb. | +0 | 4 | 100 gp |
 | Metal foil | 20 lb. | +1 | 8 | 500 gp |
-| The weight,<br>unusual construction is the sum of its cover and page con-<br>struction. For example, a book made with a steel plate cover<br>(hard metal) and copper foil pages weighs 25 pounds, has<br>hardness 8, 13 hit points, and costs 700 gold pieces. | hardness, | hit points, and cost | of a | spellbook |
+| The weight,<br>unusual construction is the sum of its cover and page con-<br>struction. For example, a book made with a steel plate cover<br>(hard metal) and copper foil pages weighs 25 pounds, has<br>hardness 8, 13 hit points, and costs 700 gold pieces. | hardness, | hit points, and cost | of a | spellbook of |
 
 All fine books can be purchased with a waterproof double slipcase of chased and tooled leather, strong enough to protect against driving rain or burial in snow but not against prolonged immersion. Special physical treatments (such as baths in secret herbal tinctures and alchemical solutions designed to retard fire and mold damage) are included in the above costs.
 
@@ -9136,27 +9092,29 @@ Mithralmist Shirt: Forged from a silver-white mithral alloy, a mithralmist shirt
 
 Table 5–2: New Magic Items (cont’d)
 
-| Staffs | Cost |
-| --- | --- |
-| Night | 30,000 gp |
-| Eyes | 34,700 gp |
-| Entrapment | 36,750 gp |
-| Skulls | 39,200 gp |
-| Opening | 42,200 gp |
-| Vision | 42,800 gp |
-| Ethereal action | 57,300 gp |
-| Transportation | 67,500 gp |
-| Fiendish darkness | 98,200 gp |
-| Mastery | 223,000 gp |
-| Wondrous Items | Cost |
-| Powder of the black veil | 750 gp |
-| Vest of resistance +1 | 1,000 gp |
-| Contract of Nepthas | 1,400 gp |
-| Aroma of dreams | 1,500 gp |
-| Fochluchan bandore | 1,900 gp |
-| Dust of dispersion | 2,100 gp |
-| Mac-Fuirmidh cithern | 2,900 gp |
-| Vest of resistance +2 | 4,000 gp |
+| Staffs | Cost | Wondrous Items | Cost |
+| --- | --- | --- | --- |
+| Night | 30,000 gp | Aroma of curdled death | 4,500 gp |
+| Eyes | 34,700 gp | Lenses of darkness | 7,700 gp |
+| Entrapment | 36,750 gp | Chasuble of fell power, lesser | 8,000 gp |
+| Skulls | 39,200 gp | Vest of resistance +3 | 9,000 gp |
+| Opening | 42,200 gp | Doss lute | 9,800 gp |
+| Vision | 42,800 gp | Belt of many pockets | 11,000 gp |
+| Ethereal action | 57,300 gp | Sending stones (pair) | 15,000 gp |
+| Transportation | 67,500 gp | Vest of resistance +4 | 16,000 gp |
+| Fiendish darkness | 98,200 gp | Chasuble of fell power, greater | 18,000 gp |
+| Mastery | 223,000 gp | Thought bottle | 20,000 gp |
+|  |  | Book of blood | 21,300 gp |
+| Wondrous Items | Cost |  |  |
+|  |  | Canaith mandolin | 23,400 gp |
+| Powder of the black veil | 750 gp | Vest of resistance +5 | 25,000 gp |
+| Vest of resistance +1 | 1,000 gp | Rug of welcome | 30,000 gp |
+| Contract of Nepthas | 1,400 gp | Cli lyre | 37,600 gp |
+| Aroma of dreams | 1,500 gp | Phoenix helm | 53,000 gp |
+| Fochluchan bandore | 1,900 gp | Anstruth harp | 60,000 gp |
+| Dust of dispersion | 2,100 gp | Ollamh harp | 83,600 gp |
+| Mac-Fuirmidh cithern | 2,900 gp | Belt of spell resistance | 90,000 gp |
+| Vest of resistance +2 | 4,000 gp | Dyrr’s impervious vestment | 123,000 gp |
 
 per use, up to seven times per day. Finally, once per day, the wearer of this armor can assume gaseous form for up to 10 minutes.
 
@@ -9167,29 +9125,6 @@ The Spiteful Imp: Forged in the shape of an imp’s face grinning with malicious
 Strong transmutation; CL 12th; Craft Magic Arms and Armor, animate objects, poison, produce flame; Price 46,245 gp.
 
 of
-
-| Wondrous Items | Cost |
-| --- | --- |
-| Aroma of curdled death | 4,500 gp |
-| Lenses of darkness | 7,700 gp |
-| Chasuble of fell power, lesser | 8,000 gp |
-| Vest of resistance +3 | 9,000 gp |
-| Doss lute | 9,800 gp |
-| Belt of many pockets | 11,000 gp |
-| Sending stones (pair) | 15,000 gp |
-| Vest of resistance +4 | 16,000 gp |
-| Chasuble of fell power, greater | 18,000 gp |
-| Thought bottle | 20,000 gp |
-| Book of blood | 21,300 gp |
-| Canaith mandolin | 23,400 gp |
-| Vest of resistance +5 | 25,000 gp |
-| Rug of welcome | 30,000 gp |
-| Cli lyre | 37,600 gp |
-| Phoenix helm | 53,000 gp |
-| Anstruth harp | 60,000 gp |
-| Ollamh harp | 83,600 gp |
-| Belt of spell resistance | 90,000 gp |
-| Dyrr’s impervious vestment | 123,000 gp |
 
 ## NEW WEAPON SPECIAL ABILITIES
 
@@ -9684,7 +9619,7 @@ An effigy built with the Craft Construct feat uses a body built from wood, leath
 | Huge | 10,000 gp |
 | Gargantuan | 25,000 gp |
 | Colossal | 50,000 gp |
-| The market price<br>its body plus 2,000 gp per Hit Die. The cost to create is equal<br>to the cost of the body plus 1,000 gp and 80 XP per Hit Die,<br>and creating an effigy creature requires a minimum caster<br>level equal to the creature’s Hit Dice. | of an effigy |
+| The market price<br>its body plus 2,000 gp per Hit Die. The cost to create is equal<br>to the cost of the body plus 1,000 gp and 80 XP per Hit Die,<br>and creating an effigy creature requires a minimum caster<br>level equal to the creature’s Hit Dice. | of an effigy creature is equal to the cost of |
 
 # ELEMENTAL GRUE
 

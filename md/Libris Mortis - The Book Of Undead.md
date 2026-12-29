@@ -298,7 +298,7 @@ The hunger felt by an undead with the need for sustenance is akin to an addictio
 | --- | --- | --- | --- |
 | Inescapable craving | 1 day | 25 | 1d6 Wis |
 | Diet dependent | 3 days | 15 | 2d4 Wis |
-| Satiation: An undead with<br>ity damage each day unless it makes a successful DC 25 Will<br>save. A diet-dependent undead takes ability damage every three<br>days unless it makes a successful DC 15 Will save. Each time<br>an undead feeds on its preferred morsel, it is satiated and need<br>not make these saving throws for the satiation period noted on | an | inescapable craving | takes |
+| Satiation: An undead with<br>ity damage each day unless it makes a successful DC 25 Will<br>save. A diet-dependent undead takes ability damage every three<br>days unless it makes a successful DC 15 Will save. Each time<br>an undead feeds on its preferred morsel, it is satiated and need<br>not make these saving throws for the satiation period noted on | an | inescapable craving | takes abil- |
 
 the table. After the satiation period wears off, the undead once again grows hungry.
 
@@ -1733,28 +1733,31 @@ Bite: A ghoul has a bite attack that is a natural weapon dealing the indicated d
 
 Table 2–4: The Mohrg
 
-| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
-| --- | --- | --- | --- | --- | --- |
-| 1st | 1d12 | +0 | +0 | +0 | +2 |
-| 2nd | 2d12 | +1 | +0 | +0 | +3 |
-| 3rd | 2d12 | +1 | +0 | +0 | +3 |
-| 4th | 3d12 | +1 | +1 | +1 | +3 |
-| 5th | 4d12 | +2 | +1 | +1 | +4 |
-| 6th | 4d12 | +2 | +1 | +1 | +4 |
-| 7th | 5d12 | +2 | +1 | +1 | +4 |
-| 8th | 6d12 | +3 | +2 | +2 | +5 |
-| 9th | 6d12 | +3 | +2 | +2 | +5 |
-| 10th | 7d12 | +3 | +2 | +2 | +5 |
-| 11th | 8d12 | +3 | +2 | +2 | +6 |
-| 12th | 8d12 | +4 | +2 | +2 | +6 |
-| 13th | 9d12 | +4 | +3 | +3 | +6 |
-| 14th | 10d12 | +5 | +3 | +3 | +7 |
-| 15th | 10d12 | +5 | +3 | +3 | +7 |
-| 16th | 11d12 | +5 | +3 | +3 | +7 |
-| 17th | 12d12 | +6 | +4 | +4 | +8 |
-| 18th | 12d12 | +6 | +4 | +4 | +8 |
-| 19th | 13d12 | +6 | +4 | +4 | +8 |
-| 20th | 14d12 | +7 | +4 | +4 | +9 |
+Skill
+
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Points<br>(4 + Int mod) × 4 Feat, slam 1d4 | Special |
+| 1st | 1d12 | +0 | +0 | +0 | +2 |  |  |
+| 2nd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod | +2 Dex |
+| 3rd | 2d12 | +1 | +0 | +0 | +3 | — | +1 natural armor |
+| 4th | 3d12 | +1 | +1 | +1 | +3 | 4 + Int mod | Feat |
+| 5th | 4d12 | +2 | +1 | +1 | +4 | 4 + Int mod | +2 natural armor |
+| 6th | 4d12 | +2 | +1 | +1 | +4 | — | +2 Str |
+| 7th | 5d12 | +2 | +1 | +1 | +4 | 4 + Int mod | +3 natural armor |
+| 8th | 6d12 | +3 | +2 | +2 | +5 | 4 + Int mod | Feat |
+| 9th | 6d12 | +3 | +2 | +2 | +5 | — | +4 natural armor, improved grab |
+| 10th | 7d12 | +3 | +2 | +2 | +5 | 4 + Int mod | +2 Dex |
+| 11th | 8d12 | +3 | +2 | +2 | +6 | 4 + Int mod | +5 natural armor |
+| 12th | 8d12 | +4 | +2 | +2 | +6 | — | +2 Str, paralyzing touch 1/day |
+| 13th | 9d12 | +4 | +3 | +3 | +6 | 4 + Int mod | Feat, +6 natural armor |
+| 14th | 10d12 | +5 | +3 | +3 | +7 | 4 + Int mod | +2 Dex |
+| 15th | 10d12 | +5 | +3 | +3 | +7 | — | +7 natural armor, paralyzing touch 3/day |
+| 16th | 11d12 | +5 | +3 | +3 | +7 | 4 + Int mod | +2 Str |
+| 17th | 12d12 | +6 | +4 | +4 | +8 | 4 + Int mod | Feat, +8 natural armor |
+| 18th | 12d12 | +6 | +4 | +4 | +8 | — | +2 Dex, paralyzing touch at will |
+| 19th | 13d12 | +6 | +4 | +4 | +8 | 4 + Int mod | +9 natural armor |
+| 20th | 14d12 | +7 | +4 | +4 | +9 | 4 + Int mod | Create spawn, +2 Str |
 
 Silently for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive modifier. their normal bonus on their saving throws.
 
@@ -1763,30 +1766,6 @@ Silently for 24 hours. A delay poison or neutralize poison spell removes the eff
 A mohrg is the undead form of a horrifyingly evil individual, typically a mass murderer or similar villain, who died without atoning for his crimes. As punishment for a life of evil, a mohrg is tortured by an endless existence dominated by an all-consuming hatred of living things.
 
 Adventures: Like any other normally viciously evil undead creature, a mohrg that becomes an adventurer typically does so either to further its horrid goals or to atone for its vile ways.
-
-Skill
-
-| Points<br>(4 + Int mod) × 4 Feat, slam 1d4 | Special |
-| --- | --- |
-| 4 + Int mod | +2 Dex |
-| — | +1 natural armor |
-| 4 + Int mod | Feat |
-| 4 + Int mod | +2 natural armor |
-| — | +2 Str |
-| 4 + Int mod | +3 natural armor |
-| 4 + Int mod | Feat |
-| — | +4 natural armor, improved grab |
-| 4 + Int mod | +2 Dex |
-| 4 + Int mod | +5 natural armor |
-| — | +2 Str, paralyzing touch 1/day |
-| 4 + Int mod | Feat, +6 natural armor |
-| 4 + Int mod | +2 Dex |
-| — | +7 natural armor, paralyzing touch 3/day |
-| 4 + Int mod | +2 Str |
-| 4 + Int mod | Feat, +8 natural armor |
-| — | +2 Dex, paralyzing touch at will |
-| 4 + Int mod | +9 natural armor |
-| 4 + Int mod | Create spawn, +2 Str |
 
 Characteristics: Mohrgs are extraordinarily strong and agile, making them deadly combatants. A mohrg relies on its paralyzing tongue and improved grab ability to quickly neutralize an enemy, following up with brutal slam attacks.
 
@@ -2553,18 +2532,20 @@ Table 3–5: The Pale Master
 
 Base er. control using his animate dead ability.
 
-| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
-| --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +0 | +2 |
-| 2nd | +1 | +0 | +0 | +3 |
-| 3rd | +1 | +1 | +1 | +3 |
-| 4th | +2 | +1 | +1 | +4 |
-| 5th | +2 | +1 | +1 | +4 |
-| 6th | +3 | +2 | +2 | +5 |
-| 7th | +3 | +2 | +2 | +5 |
-| 8th | +4 | +2 | +2 | +6 |
-| 9th | +4 | +3 | +3 | +6 |
-| 10th | +5 | +3 | +3 | +7 |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Special | Spells per Day |
+| 1st | +0 | +0 | +0 | +2 | — |  |
+| 2nd | +1 | +0 | +0 | +3 | Animate dead | +1 level of existing arcane spellcasting class |
+| 3rd | +1 | +1 | +1 | +3 | Darkvision | +1 level of existing arcane spellcasting class |
+| 4th | +2 | +1 | +1 | +4 | Undead armor affinity (10%) | +1 level of existing arcane spellcasting class |
+| 5th | +2 | +1 | +1 | +4 | Control undead, deathless vigor | +1 level of existing arcane spellcasting class |
+| 6th | +3 | +2 | +2 | +5 | Undead graft, paralyzing touch | +1 level of existing arcane spellcasting class |
+| 7th | +3 | +2 | +2 | +5 | Tough as bone, weakening touch | +1 level of existing arcane spellcasting class |
+| 8th | +4 | +2 | +2 | +6 | Undead armor affinity (20%),<br>degenerative touch | +1 level of existing arcane spellcasting class |
+| 9th | +4 | +3 | +3 | +6 |  |  |
+|  |  |  |  |  | Undead cohort, destructive touch | +1 level of existing arcane spellcasting class |
+| 10th | +5 | +3 | +3 | +7 | Deathless mastery,<br>deathless master’s touch | +1 level of existing arcane spellcasting class |
 
 Deathless Vigor (Ex): Beginning at 5th level, a pale master’s body becomes more akin to the undying flesh of his undead associates. The character gains a +4 bonus on Fortitude saves except against effects that also work on objects.
 
@@ -2573,19 +2554,6 @@ Undead Graft (Su): At 6th level, a pale master gives in to terrible necrophiliac
 Additionally, the undead graft allows him to deliver horrible touch attacks. A pale master can use this ability once per day at 6th level, twice per day at 8th level, and three times per day at 10th level. The character must declare that he is using this ability before making the attack roll; a failed attack roll still expends that use of the ability. Each time he makes a touch attack using this ability, the pale master can select from any of the effects described below for which he meets the prerequisite class level. The save DC for the pale master’s touch attacks is 10 + his pale master class level + his Cha modifier.
 
 Paralyzing Touch: Any living foe except for an elf that is hit by a pale master’s touch attack must succeed on a Fortitude save or be paralyzed for 1d4+1 rounds. Prerequisite: Class level 6th.
-
-| Special | Spells per Day |
-| --- | --- |
-| — |  |
-| Animate dead | +1 level of existing arcane spellcasting class |
-| Darkvision | +1 level of existing arcane spellcasting class |
-| Undead armor affinity (10%) | +1 level of existing arcane spellcasting class |
-| Control undead, deathless vigor | +1 level of existing arcane spellcasting class |
-| Undead graft, paralyzing touch | +1 level of existing arcane spellcasting class |
-| Tough as bone, weakening touch | +1 level of existing arcane spellcasting class |
-| Undead armor affinity (20%),<br>degenerative touch | +1 level of existing arcane spellcasting class |
-| Undead cohort, destructive touch | +1 level of existing arcane spellcasting class |
-| Deathless mastery,<br>deathless master’s touch | +1 level of existing arcane spellcasting class |
 
 Weakening Touch: A living foe hit by a pale master’s touch attack takes 1d6 points of Strength damage (no save). A creature reduced to Strength 0 dies. Prerequisite: Class level 7th.
 
@@ -8206,7 +8174,7 @@ Bonus Hit Points: Because its body is a mass of stone, a revived fossil is hard 
 | Huge | 40 |
 | Gargantuan | 60 |
 | Colossal | 80 |
-| Damage Reduction 10/Adamantine:<br>to animated stone statues. | Revived fossils are |
+| Damage Reduction 10/Adamantine:<br>to animated stone statues. | Revived fossils are similar |
 
 Immunity to Cold (Ex): Revived fossils are not affected by cold.
 
@@ -8802,7 +8770,7 @@ Damage: The amount of damage a swarm-shifter deals with its swarm attack is base
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| Space/Reach:<br>creature is in swarm form, it has a<br>space of 10 feet. In swarm form, it has a<br>reach of 0 feet, it cannot make attacks of<br>opportunity, and it provokes attacks of<br>opportunity when it enters a crea- | When the |
+| Space/Reach:<br>creature is in swarm form, it has a<br>space of 10 feet. In swarm form, it has a<br>reach of 0 feet, it cannot make attacks of<br>opportunity, and it provokes attacks of<br>opportunity when it enters a crea- | When the base |
 
 ture’s space. The swarm can A swarm-shifter occupy another creature’s mummy king druid space and moves through other creatures’ squares without impediment and vice versa. The swarm can move through holes and cracks large enough for its component creatures.
 

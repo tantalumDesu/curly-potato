@@ -2260,19 +2260,22 @@ Base
 
 Attack Fort Ref Will
 
-Level Bonus Save Save Save Special
+Masks
 
-| 1st | +0 | +0 | +2 | +2 | Persona masks |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +1 | +0 | +3 | +3 | — |
-| 3rd | +1 | +1 | +3 | +3 | Mask specialist |
-| 4th | +2 | +1 | +4 | +4 | — |
-| 5th | +2 | +1 | +4 | +4 | Many faces (2, move) |
-| 6th | +3 | +2 | +5 | +5 | Hidden mask |
-| 7th | +3 | +2 | +5 | +5 | — |
-| 8th | +4 | +2 | +6 | +6 | Many faces (3, swift) |
-| 9th | +4 | +3 | +6 | +6 | — |
-| 10th | +5 | +3 | +7 | +7 | Many faces (4, immediate) |
+|  |  |  |  |  |  | Spellcasting | Known |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +2 | +2 | Persona masks | — | 2 |
+| 2nd | +1 | +0 | +3 | +3 | — | +1 level of existing spellcasting class | 3 |
+| 3rd | +1 | +1 | +3 | +3 | Mask specialist | — | 4 |
+| 4th | +2 | +1 | +4 | +4 | — | +1 level of existing spellcasting class | 4 |
+| 5th | +2 | +1 | +4 | +4 | Many faces (2, move) | — | 5 |
+| 6th | +3 | +2 | +5 | +5 | Hidden mask | — | 5 |
+| 7th | +3 | +2 | +5 | +5 | — | +1 level of existing spellcasting class | 6 |
+| 8th | +4 | +2 | +6 | +6 | Many faces (3, swift) | — | 6 |
+| 9th | +4 | +3 | +6 | +6 | — | +1 level of existing spellcasting class | 7 |
+| 10th | +5 | +3 | +7 | +7 | Many faces (4, immediate) | — | 7 |
+
+Level Bonus Save Save Save Special
 
 Class Skills (4 + Int modifier per level): Appraise, Bluff, Craft,
 
@@ -2295,21 +2298,6 @@ Gladiator: This wyvern-hide mask is shaped like the face of a grim warrior . Sca
 You gain proficiency with all martial and exotic weapons . You also gain a +1 competence bonus on attack rolls and weapon damage rolls . As you advance in the master of
 
 ### Die: d6
-
-Masks
-
-| Spellcasting | Known |
-| --- | --- |
-| — | 2 |
-| +1 level of existing spellcasting class | 3 |
-| — | 4 |
-| +1 level of existing spellcasting class | 4 |
-| — | 5 |
-| — | 5 |
-| +1 level of existing spellcasting class | 6 |
-| — | 6 |
-| +1 level of existing spellcasting class | 7 |
-| — | 7 |
 
 Disguise, Forgery, Perform, Sleight of Hand, Speak Language.
 
@@ -5582,17 +5570,19 @@ If the subject of this poison fails the initial saving throw, its ability to cas
 
 ### Table 5–4: Poisons
 
-| Poison | Type Craft (Poison-<br>making) DC |
-| --- | --- |
-| Blasphemix | Injury DC 22 22 |
-| Elemental rime | Injury DC 16 18 |
-| Goodbye kiss | Ingested/Injury DC 15 15 |
-| Gorgon’s hair | Contact DC 16* 18 |
-| Salvo | Injury DC 15 12 |
-| Siren’s breath | Inhaled DC 18 16 |
-| Slow death | Injury DC 14 19 |
-| Zealot’s blade | Injury DC 14* 19 |
-| *See text for details.<br>on a caster level check (DC 15 + spell level) each time it<br>attempts to cast a divine spell . Failure means the spell<br>is lost and has no effect . |  |
+| Poison | Type Craft (Poison-<br>making) DC | Initial Damage | Secondary Damage | Price |
+| --- | --- | --- | --- | --- |
+|  |  | Special* | –1 CL (divine spells) | 750 gp |
+| Blasphemix | Injury DC 22 22 |  |  |  |
+| Elemental rime | Injury DC 16 18 | 1d4 Dex plus<br>vulnerability to fire | 1d4 Dex | 200 gp |
+| Goodbye kiss | Ingested/Injury DC 15 15 |  |  |  |
+|  |  | Exhaustion* | Exhaustion or unconsciousness* | 350 gp |
+| Gorgon’s hair | Contact DC 16* 18 | 1d6 Str | 1d4 Str | 300 gp |
+| Salvo | Injury DC 15 12 | 1d4 ability* | 1d4 ability* | 100 gp |
+| Siren’s breath | Inhaled DC 18 16 | Special* | Special* | 300 gp |
+| Slow death | Injury DC 14 19 | 1d6 hp/round* | n/a | 250 gp |
+| Zealot’s blade | Injury DC 14* 19 | 1d4 Con | 1d4 Con | 350 gp |
+| *See text for details.<br>on a caster level check (DC 15 + spell level) each time it<br>attempts to cast a divine spell . Failure means the spell<br>is lost and has no effect . |  |  |  |  |
 
 Regardless of the outcome of the initial save, failing the secondary save applies a –1 penalty to the victim’s caster level for all divine spells it casts for the next 12 hours . If a creature is subjected to another dose of blasphemix before the effect of the first dose has run its course, the duration of the first dose’s effect ends .
 
@@ -5603,17 +5593,6 @@ Elemental Rime: This frosty blue liquid is concocted from ice found in frozen re
 In addition to a Craft (poisonmaking) check, creating a dose of elemental rime requires cessful DC 15 Knowledge (the planes) check .
 
 Goodbye Kiss: A sweetly flavored tincture from many of the same fungi and roots used in making the drow’s infamous sleeping poison, this venom is a standby of poisoners who don’t want to harm their victims . Goodbye kiss is a favorite of lotharios, swindlers, and others who want to avoid being followed . It can either be added to food (ingested) or used to coat a small needle (injury); the save DC is the same regardless of the method of application .
-
-| Initial Damage | Secondary Damage | Price |
-| --- | --- | --- |
-| Special* | –1 CL (divine spells) | 750 gp |
-| 1d4 Dex plus<br>vulnerability to fire | 1d4 Dex | 200 gp |
-| Exhaustion* | Exhaustion or unconsciousness* | 350 gp |
-| 1d6 Str | 1d4 Str | 300 gp |
-| 1d4 ability* | 1d4 ability* | 100 gp |
-| Special* | Special* | 300 gp |
-| 1d6 hp/round* | n/a | 250 gp |
-| 1d4 Con | 1d4 Con | 350 gp |
 
 A subject who fails either the initial or the secondary save becomes exhausted for 1 hour . Failing both saves renders the subject unconscious for 1 hour instead .
 
@@ -6317,38 +6296,28 @@ Gear: The organization’s main arsenal can be found at the Blind Tower itself (
 
 ## CasIng The bank
 
-1st Night
-
-| • | Bank closes, 5 bells—last customer leaves minutes later |
-| --- | --- |
-| • | Employees: two female humans, one male gnome, one male<br>dwarf; leave half-hour after closing |
-| • | Manager, male dwarf, leaves after 7 bells |
-| • | No traffic 7 to 8 bells |
-| • | Beggar sleeps on step, just before 9 bells |
-| • | No traffic 10 to 11 bells |
-| • | Bar around corner starts to empty just before midnight |
-|  | 2nd Night |
-| • | Same close, same departures |
-| • | Light traffic 7 to 8, no traffic 8 to 9 |
-| • | Beggar sleeps on step, just after 9 bells |
-| • | Light to no traffic 10 to 11 bells |
-
 3rd Night
 
-| • | Same close, employees stay longer, empty by 7 bells |
-| --- | --- |
-| • | No traffic 7 to 9 bells |
-| • | Light traffic 9 to 10 bells, beggar arrives but leaves |
-| • | No traffic 10 to 11 |
-| 4th | Night |
-| • | All employees leave by 7 bells |
-| • | No traffic 7 to 8 bells |
-| • | Light traffic after 8 bells—festival? |
-| 5th | Night |
-| • | Same close, employees stay to 6 bells |
-| • | Looks same—beggar? Seems gone |
-| 6th | Night |
-| • | Nothing new to report—recommend go with plan |
+|  |  | • | Same close, employees stay longer, empty by 7 bells |
+| --- | --- | --- | --- |
+| • | Bank closes, 5 bells—last customer leaves minutes later | • | No traffic 7 to 9 bells |
+| • | Employees: two female humans, one male gnome, one male<br>dwarf; leave half-hour after closing | • | Light traffic 9 to 10 bells, beggar arrives but leaves |
+|  |  | • | No traffic 10 to 11 |
+| • | Manager, male dwarf, leaves after 7 bells |  |  |
+|  |  | 4th | Night |
+| • | No traffic 7 to 8 bells |  |  |
+| • | Beggar sleeps on step, just before 9 bells | • | All employees leave by 7 bells |
+| • | No traffic 10 to 11 bells | • | No traffic 7 to 8 bells |
+| • | Bar around corner starts to empty just before midnight | • | Light traffic after 8 bells—festival? |
+|  | 2nd Night | 5th | Night |
+| • | Same close, same departures | • | Same close, employees stay to 6 bells |
+| • | Light traffic 7 to 8, no traffic 8 to 9 | • | Looks same—beggar? Seems gone |
+| • | Beggar sleeps on step, just after 9 bells |  |  |
+|  |  | 6th | Night |
+| • | Light to no traffic 10 to 11 bells |  |  |
+|  |  | • | Nothing new to report—recommend go with plan |
+
+1st Night
 
 any weapon of masterwork quality, even several of magical nature, might be found in the group’s stores, along with armor, adventuring gear, and minor, reusable magic items . A member can, at any time, borrow up to 3,000 gp worth of equipment from the Blind Tower . These items are considered to be on loan for one mission and must be returned upon its completion .
 

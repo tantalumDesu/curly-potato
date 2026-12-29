@@ -453,7 +453,6 @@ Racial Traits: Jungle dwarves have all the dwarf racial traits given in Chapter 
 - Low-Light Vision: A jungle dwarf can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. She retains the ability to distinguish color and detail under these conditions.
 - No darkvision.
 - +2 bonus on Heal, Knowledge (nature), and Survival checks: Jungle dwarves know a great deal about what lives in the jungle, and are adept at finding it (or avoiding it, as the case may be).
-
 - +2 bonus on Spot checks: Jungle dwarves have keen eyesight.
 - No stonecunning: Jungle dwarves live aboveground.
 - No racial bonus on Craft checks related to stone or metal items.
@@ -653,7 +652,6 @@ Members of water races often vary in appearance from their typical cousins. Comm
 
 - +1 racial bonus on attack rolls against creatures of the fire subtype, including extraplanar creatures from the Elemental Plane of Fire.
 - –2 penalty on all saving throws against spells, spell-like abilities, and supernatural abilities with the fire subtype or used by creatures of the fire subtype, including extraplanar creatures from the Elemental Plane of Fire.
-
 - Natural Swimmers: Members of water races have a swim speed equal to their base land speed. (If the creature already has a swim speed, it improves by 10 feet.) A water creature can move through water at its swim speed without making Swim checks. It has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. A water creature can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 Water Halflings Water halflings are identical with halflings as described in Chapter 2 of the Player’s Handbook, except for some differences in racial traits.
@@ -1741,78 +1739,128 @@ Table 1–3: Bloodline Strength
 | 56–85 | Intermediate |
 | 86–100 | Major |
 
-Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
-
 <table>
+<tr>
+<td>Intermediate Bloodlines</td>
+<td>Table 1–6: Major</td>
+<td>Bloodlines</td>
+</tr>
+<tr>
+<td>Bloodline Source</td>
+<td>d%</td>
+<td>Bloodline Source</td>
+</tr>
 <tr>
 <td>01–05</td>
 <td>Celestial</td>
 <td>01–05</td>
+<td>Celestial</td>
+<td>01–11</td>
+<td>Celestial</td>
 </tr>
 <tr>
 <td>06–10</td>
 <td>Demon</td>
 <td>06–10</td>
+<td>Demon</td>
+<td>12–22</td>
+<td>Demon</td>
 </tr>
 <tr>
 <td>11–15</td>
 <td>Devil</td>
 <td>11–15</td>
+<td>Devil</td>
+<td>23–33</td>
+<td>Devil</td>
 </tr>
 <tr>
 <td>16–19</td>
 <td>Doppelganger</td>
 <td>16–17</td>
+<td>Dragon, black</td>
+<td>34–40</td>
+<td>Dragon, gold</td>
 </tr>
 <tr>
 <td>20</td>
 <td>Dragon, black</td>
 <td>18–19</td>
+<td>Dragon, blue</td>
+<td>41–47</td>
+<td>Dragon, red</td>
 </tr>
 <tr>
 <td>21</td>
 <td>Dragon, blue</td>
 <td>20–21</td>
+<td>Dragon, brass</td>
+<td>48–57</td>
+<td>Dragon, silver</td>
 </tr>
 <tr>
 <td>22–23</td>
 <td>Dragon, brass</td>
 <td>22–23</td>
+<td>Dragon, bronze</td>
+<td>58–67</td>
+<td>Fey</td>
 </tr>
 <tr>
 <td>24–25</td>
 <td>Dragon, bronze</td>
 <td>24–25</td>
+<td>Dragon, copper</td>
+<td>68–76</td>
+<td>Genie, djinni</td>
 </tr>
 <tr>
 <td>26–27</td>
 <td>Dragon, copper</td>
 <td>26–28</td>
+<td>Dragon, gold</td>
+<td>77–83</td>
+<td>Genie, efreeti</td>
 </tr>
 <tr>
 <td>28–29</td>
 <td>Dragon, gold</td>
 <td>29–30</td>
+<td>Dragon, green</td>
+<td>84–90</td>
+<td>Giant, storm</td>
 </tr>
 <tr>
 <td>30</td>
 <td>Dragon, green</td>
 <td>31–33</td>
+<td>Dragon, red</td>
+<td>91–95</td>
+<td>Titan</td>
 </tr>
 <tr>
 <td>31–32</td>
 <td>Dragon, red</td>
 <td>34–37</td>
+<td>Dragon, silver</td>
+<td>96–100</td>
+<td>Vampire</td>
 </tr>
 <tr>
 <td>33–35</td>
 <td>Dragon, silver</td>
 <td>38–39</td>
+<td>Dragon, white</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>36</td>
 <td>Dragon, white</td>
 <td>40–44</td>
+<td>Elemental, air</td>
+<td>CREATING</td>
+<td>OTHER</td>
 </tr>
 <tr>
 <td>37–40</td>
@@ -1820,9 +1868,24 @@ Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
 <td>45–49</td>
 </tr>
 <tr>
+<td>Elemental, earth</td>
+<td>BLOODLINES</td>
+<td></td>
+</tr>
+<tr>
 <td>41–44</td>
 <td>Elemental, earth</td>
 <td>50–54</td>
+</tr>
+<tr>
+<td>Elemental, fire</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Elemental, water</td>
+<td>The bloodlines</td>
+<td>described here are by no</td>
 </tr>
 <tr>
 <td>45–48</td>
@@ -1833,46 +1896,75 @@ Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
 <td>49–52</td>
 <td>Elemental, water</td>
 <td>60–65</td>
+<td>Fey</td>
+<td>means a</td>
+<td>comprehensive list of all possible</td>
 </tr>
 <tr>
 <td>53–57</td>
 <td>Fey</td>
 <td>66–69</td>
+<td>Genie, djinni</td>
+<td>permutations.</td>
+<td>You might choose to create</td>
 </tr>
 <tr>
 <td>58–60</td>
 <td>Genie, djinni</td>
 <td>70–72</td>
+<td>Genie, efreeti</td>
+<td>bloodlines of</td>
+<td>creatures not included here,</td>
 </tr>
 <tr>
 <td>61–62</td>
 <td>Genie, efreeti</td>
 <td>73–75</td>
+<td>Giant, cloud</td>
+<td>to create more</td>
+<td>specialized celestial, demon,</td>
 </tr>
 <tr>
 <td>63–65</td>
 <td>Genie, jann</td>
 <td>76–78</td>
+<td>Giant, fire</td>
+<td>or devil bloodlines,</td>
+<td>or even to create more</td>
 </tr>
 <tr>
 <td>66–67</td>
 <td>Giant, cloud</td>
 <td>79–81</td>
+<td>Giant, frost</td>
+<td>potent versions</td>
+<td>of the bloodlines here for</td>
 </tr>
 <tr>
 <td>68–69</td>
 <td>Giant, fire</td>
 <td>82–84</td>
+<td>Giant, stone</td>
+<td>use in your game.</td>
+<td></td>
 </tr>
 <tr>
 <td>70–71</td>
 <td>Giant, frost</td>
 <td>85–87</td>
+<td>Giant, storm</td>
+<td>Table 1–7:</td>
+<td>Bloodline Trait Distribution</td>
 </tr>
 <tr>
 <td>72–74</td>
 <td>Giant, hill</td>
 <td>88</td>
+</tr>
+<tr>
+<td>Ogre</td>
+<td>gives you the</td>
+<td>basic framework for blood-</td>
 </tr>
 <tr>
 <td>75–76</td>
@@ -1941,35 +2033,7 @@ Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
 </tr>
 </table>
 
-| Intermediate Bloodlines | Table 1–6: Major | Bloodlines |
-| --- | --- | --- |
-| Bloodline Source | d% | Bloodline Source |
-| Celestial | 01–11 | Celestial |
-| Demon | 12–22 | Demon |
-| Devil | 23–33 | Devil |
-| Dragon, black | 34–40 | Dragon, gold |
-| Dragon, blue | 41–47 | Dragon, red |
-| Dragon, brass | 48–57 | Dragon, silver |
-| Dragon, bronze | 58–67 | Fey |
-| Dragon, copper | 68–76 | Genie, djinni |
-| Dragon, gold | 77–83 | Genie, efreeti |
-| Dragon, green | 84–90 | Giant, storm |
-| Dragon, red | 91–95 | Titan |
-| Dragon, silver | 96–100 | Vampire |
-| Dragon, white |  |  |
-| Elemental, air | CREATING | OTHER |
-| Elemental, earth | BLOODLINES |  |
-| Elemental, fire |  |  |
-| Elemental, water | The bloodlines | described here are by no |
-| Fey | means a | comprehensive list of all possible |
-| Genie, djinni | permutations. | You might choose to create |
-| Genie, efreeti | bloodlines of | creatures not included here, |
-| Giant, cloud | to create more | specialized celestial, demon, |
-| Giant, fire | or devil bloodlines, | or even to create more |
-| Giant, frost | potent versions | of the bloodlines here for |
-| Giant, stone | use in your game. |  |
-| Giant, storm | Table 1–7: | Bloodline Trait Distribution |
-| Ogre | gives you the | basic framework for blood- |
+Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
 
 Slaad Titan Troll Vampire Yuan-ti
 
@@ -2282,11 +2346,14 @@ paragon
 
 Table 1–11: The Gnome Paragon
 
-| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +2 | +0 | +2 | Illusion aptitude, |
-| 2nd | +1 | +3 | +0 | +3 | Mirror image |
-| 3rd<br>in the nature of their race and the love of new experience that<br>they seldom realize they champion and demonstrate the greatest<br>virtues of gnomekind. | +2 | +3 | +1 | +3 | Ability boost (Cha |
+Spells per Day
+
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +2 | +0 | +2 | Illusion aptitude, | keen senses | — |
+| 2nd | +1 | +3 | +0 | +3 | Mirror image |  | +1 level of bard |
+| 3rd<br>in the nature of their race and the love of new experience that<br>they seldom realize they champion and demonstrate the greatest<br>virtues of gnomekind. | +2 | +3 | +1 | +3 | Ability boost (Cha | +2) | +1 level of bard |
+|  |  |  |  |  |  | If a gnome paragon<br>no effect. | has no levels in bard, this class feature has |
 
 Races: Gnome paragons, like many other gnomes, prefer the company of dwarves over that of other races—but they enjoy social interaction with nearly any race. Gnome paragons are sincerely interested in experiencing what other races have to offer, making their company appealing to all but the most reclusive or staid individuals. Gnome paragons are even willing to interact with monstrous creatures, and good-aligned individuals from normally evil races find themselves welcome in gnome communities due to the efforts of gnome paragons.
 
@@ -2311,14 +2378,6 @@ Class Features All of the following are class features of the gnome paragon clas
 Weapon and Armor Proficiency: Gnome paragons are proficient with all simple weapons and with light armor.
 
 Spells per Day: At 2nd and 3rd level, a gnome paragon gains new spells per day and spells known as if he had also gained a level in bard. He does not, however, gain any other benefit a character of that class would have gained (bard class features, and so on). This essentially means that he adds the level of gnome paragon to his level in bard, then determines spells per day, spells known, and caster level accordingly.
-
-Spells per Day
-
-| keen senses | — |
-| --- | --- |
-|  | +1 level of bard |
-| +2) | +1 level of bard |
-| If a gnome paragon<br>no effect. | has no levels in bard, this class feature has |
 
 Illusion Aptitude (Ex): A gnome paragon may add his class level to his caster level to determine the effects of any illusion spells he casts, including those gained as innate abilities of the gnome race. This bonus stacks with the extra spellcasting levels gained from the gnome paragon’s spells per day entry (see above).
 
@@ -3730,7 +3789,7 @@ Table 2–2: Spells Known
 | 18th 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 2 | 1 |
 | 19th 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 3 | 2 |
 | 20th 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
-| Upon reaching<br>after that, a cleric or druid can choose to learn a new spell in<br>place of one he already knows. This functions identically to the<br>sorcerer’s ability to swap out known spells, except that a cleric<br>may never choose to lose a domain spell and a druid may never<br>choose to lose a summon nature’s ally spell. | 4th | level, | and | at | every |  | even-numbered |  | class |
+| Upon reaching<br>after that, a cleric or druid can choose to learn a new spell in<br>place of one he already knows. This functions identically to the<br>sorcerer’s ability to swap out known spells, except that a cleric<br>may never choose to lose a domain spell and a druid may never<br>choose to lose a summon nature’s ally spell. | 4th | level, | and | at | every |  | even-numbered |  | class level |
 
 For example, Jozan the cleric has chosen the domains of Good and Healing, which means that at 1st level, he automatically knows cure light wounds and protection from evil. In addition, he chooses four spells from the list of 0-level cleric spells (cure minor wounds, detect magic, light, and read magic) and two spells from the list of 1st-level cleric spells (bless and shield of faith). He now knows four 0-level spells and four 1st-level spells.
 
@@ -4386,29 +4445,31 @@ Multiclassing: A character can multiclass between arcane spellcaster and divine 
 
 Table 2–8: The Spellcaster
 
-|  | Base | Good | Poor |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Saves | Special | 0 |
-| 1st | +0 | +2 | +0 | Bonus feat | 4 |
-| 2nd | +1 | +3 | +0 |  | 5 |
-| 3rd | +1 | +3 | +1 |  | 5 |
-| 4th | +2 | +4 | +1 |  | 6 |
-| 5th | +2 | +4 | +1 | Bonus feat | 6 |
-| 6th | +3 | +5 | +2 |  | 6 |
-| 7th | +3 | +5 | +2 |  | 6 |
-| 8th | +4 | +6 | +2 |  | 6 |
-| 9th | +4 | +6 | +3 |  | 6 |
-| 10th | +5 | +7 | +3 | Bonus feat | 6 |
-| 11th | +5 | +7 | +3 |  | 6 |
-| 12th | +6/+1 | +8 | +4 |  | 6 |
-| 13th | +6/+1 | +8 | +4 |  | 6 |
-| 14th | +7/+2 | +9 | +4 |  | 6 |
-| 15th | +7/+2 | +9 | +5 | Bonus feat | 6 |
-| 16th | +8/+3 | +10 | +5 |  | 6 |
-| 17th | +8/+3 | +10 | +5 |  | 6 |
-| 18th | +9/+4 | +11 | +6 |  | 6 |
-| 19th | +9/+4 | +11 | +6 |  | 6 |
-| 20th | +10/+5 | +12 | +6 | Bonus feat | 6 |
+———––—————— Spells per Day ————————
+
+|  | Base | Good | Poor |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Saves | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| 1st | +0 | +2 | +0 | Bonus feat | 4 | 2 | — | — | — | — | — | — | — | — |
+| 2nd | +1 | +3 | +0 |  | 5 | 3 | — | — | — | — | — | — | — | — |
+| 3rd | +1 | +3 | +1 |  | 5 | 4 | — | — | — | — | — | — | — | — |
+| 4th | +2 | +4 | +1 |  | 6 | 5 | 2 | — | — | — | — | — | — | — |
+| 5th | +2 | +4 | +1 | Bonus feat | 6 | 5 | 3 | — | — | — | — | — | — | — |
+| 6th | +3 | +5 | +2 |  | 6 | 6 | 4 | 2 | — | — | — | — | — | — |
+| 7th | +3 | +5 | +2 |  | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 8th | +4 | +6 | +2 |  | 6 | 6 | 5 | 4 | 2 | — | — | — | — | — |
+| 9th | +4 | +6 | +3 |  | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 10th | +5 | +7 | +3 | Bonus feat | 6 | 6 | 6 | 5 | 4 | 2 | — | — | — | — |
+| 11th | +5 | +7 | +3 |  | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 12th | +6/+1 | +8 | +4 |  | 6 | 6 | 6 | 6 | 5 | 4 | 2 | — | — | — |
+| 13th | +6/+1 | +8 | +4 |  | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 14th | +7/+2 | +9 | +4 |  | 6 | 6 | 6 | 6 | 6 | 5 | 4 | 2 | — | — |
+| 15th | +7/+2 | +9 | +5 | Bonus feat | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 16th | +8/+3 | +10 | +5 |  | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 4 | 2 | — |
+| 17th | +8/+3 | +10 | +5 |  | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 18th | +9/+4 | +11 | +6 |  | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 4 | 2 |
+| 19th | +9/+4 | +11 | +6 |  | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 20th | +10/+5 | +12 | +6 | Bonus feat | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 Table 2–9: Spellcaster Spells Known
 
@@ -4451,31 +4512,6 @@ Class Skills: Choose any six skills as class skills, plus Craft.
 Skill Points: 2 + Int modifier (or four times this number at 1st level).
 
 Weapon and Armor Proficiency: All simple and martial weapons; light and medium armor; shields (but not tower shields).
-
-———––—————— Spells per Day ————————
-
-| 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2 | — | — | — | — | — | — | — | — |
-| 3 | — | — | — | — | — | — | — | — |
-| 4 | — | — | — | — | — | — | — | — |
-| 5 | 2 | — | — | — | — | — | — | — |
-| 5 | 3 | — | — | — | — | — | — | — |
-| 6 | 4 | 2 | — | — | — | — | — | — |
-| 6 | 5 | 3 | — | — | — | — | — | — |
-| 6 | 5 | 4 | 2 | — | — | — | — | — |
-| 6 | 6 | 5 | 3 | — | — | — | — | — |
-| 6 | 6 | 5 | 4 | 2 | — | — | — | — |
-| 6 | 6 | 6 | 5 | 3 | — | — | — | — |
-| 6 | 6 | 6 | 5 | 4 | 2 | — | — | — |
-| 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
-| 6 | 6 | 6 | 6 | 5 | 4 | 2 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 5 | 4 | 2 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 5 | 4 | 2 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 Bonus Feats: A warrior gets one bonus feat at 1st level, on e at 2nd level, and another one at every second class level (4th, 6th, and so on).
 
@@ -6036,48 +6072,37 @@ either be a noble title or it can describe a familial relationship:
 
 Maritime Background Activities
 
-| d% Activity Class | Feats |
-| --- | --- |
-| 01–12 Pirate Rogue | Dodge, Mobility |
-| 13–24 Military navy Fighter | Leadership, |
-|  | Weapon Focus |
-| 25–34 Sea trader Rogue<br>or bard | Negotiator,<br>Deft Hands |
+| d% Activity Class | Feats | Skills | Gear | Contacts | Rep | Recognition |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01–12 Pirate Rogue | Dodge, Mobility | Balance, Jump, | Weapon | Information | +1/2 | Rank, DC 22 |
+|  |  | Tumble, Bluff, Swim |  |  |  |  |
+| 13–24 Military navy Fighter | Leadership, |  |  |  |  |  |
+|  |  | Prof (sailor), | Weapon | Influence | +1/2 | Rank, DC 24 |
+|  | Weapon Focus | Swim, Use Rope |  |  |  |  |
+| 25–34 Sea trader Rogue<br>or bard | Negotiator,<br>Deft Hands | Appraise, | Wondrous item | Skill | +0 | Rank, DC 26 |
+|  |  | Sense Motive, | that aids interaction |  |  |  |
 
-| 35–44 Ship’s marine | Fighter | Power Attack, |
-| --- | --- | --- |
-|  |  | Improved Sunder |
-| 45–52 Stowaway | Rogue | Stealthy, |
-|  |  | Deceitful |
-| 53–62 Shipwrecked | Barbarian | Track, |
-|  |  | Self-Sufficient |
-| 63–72 Deckhand | Rogue<br>or fighter | Dodge,<br>Weapon Focus |
-| 73–82 Navigator | Bard<br>or wizard | Scribe Scroll,<br>Sp Focus (Trans) |
+Prof (sailor)
+
+| 35–44 Ship’s marine | Fighter | Power Attack, | Swim, Climb, | Light armor | Skill | +0 | Rank, DC 26 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Improved Sunder | Jump |  |  |  |  |
+| 45–52 Stowaway | Rogue | Stealthy, | Swim, Hide, | Item that | Influence | +0 | — |
+|  |  | Deceitful | Move Silently, | aids stealth |  |  |  |
+|  |  |  | Disguise, Bluff |  |  |  |  |
+| 53–62 Shipwrecked | Barbarian | Track, |  |  |  |  |  |
+|  |  |  | Swim, Survival, | Simple weapon | Skill | +0 | — |
+|  |  | Self-Sufficient | Craft (any), | or hand-crafted | item |  |  |
+|  |  |  | Spot, Listen |  |  |  |  |
+| 63–72 Deckhand | Rogue<br>or fighter | Dodge,<br>Weapon Focus |  |  |  |  |  |
+|  |  |  | Swim, Use Rope, | Weapon | Information | +0 | Rank, DC 26 |
+| 73–82 Navigator | Bard<br>or wizard | Scribe Scroll,<br>Sp Focus (Trans) |  |  |  |  |  |
 
 83–90 Wind-bringer Druid Sp Focus (Trans), or sorcerer Sp Focus (Conj)
 
 91–100 Chaplain Cleric Any metamagic
 
-| Skills | Gear | Contacts | Rep | Recognition |
-| --- | --- | --- | --- | --- |
-| Balance, Jump, | Weapon | Information | +1/2 | Rank, DC 22 |
-| Tumble, Bluff, Swim |  |  |  |  |
-| Prof (sailor), | Weapon | Influence | +1/2 | Rank, DC 24 |
-| Swim, Use Rope |  |  |  |  |
-| Appraise, | Wondrous item | Skill | +0 | Rank, DC 26 |
-| Sense Motive, | that aids interaction |  |  |  |
-
-Diplomacy, Swim, Prof (sailor)
-
-| Swim, Climb, | Light armor | Skill | +0 | Rank, DC 26 |
-| --- | --- | --- | --- | --- |
-| Jump |  |  |  |  |
-| Swim, Hide, | Item that | Influence | +0 | — |
-| Move Silently, | aids stealth |  |  |  |
-| Disguise, Bluff |  |  |  |  |
-| Swim, Survival, | Simple weapon | Skill | +0 | — |
-| Craft (any), | or hand-crafted | item |  |  |
-| Spot, Listen |  |  |  |  |
-| Swim, Use Rope, | Weapon | Information | +0 | Rank, DC 26 |
+Diplomacy, Swim,
 
 Prof (sailor), Climb, Jump Prof (sailor), Decipher Script, Know (geography), Spellcraft, Swim Spellcraft, Concentration, Know (geography), Swim, Prof (sailor) Heal, Swim, Prof (sailor)
 
@@ -6337,41 +6362,35 @@ A character’s defense bonus is derived from his character level and class, as 
 
 Table 4–1: Defense Bonus
 
-| Level | A[^p110-1] | B[^p110-2] | C[^p110-3] | D[^p110-4] |
-| --- | --- | --- | --- | --- |
-| 1st | +2 | +3 | +4 | +6 |
-| 2nd | +2 | +3 | +4 | +6 |
-| 3rd | +3 | +4 | +5 | +7 |
-| 4th | +3 | +4 | +5 | +7 |
-| 5th | +3 | +4 | +5 | +7 |
-| 6th | +4 | +5 | +6 | +8 |
-| 7th | +4 | +5 | +6 | +8 |
-| 8th | +4 | +5 | +6 | +8 |
-| 9th | +5 | +6 | +7 | +9 |
-| 10th | +5 | +6 | +7 | +9 |
-| 11th | +5 | +6 | +7 | +9 |
-| 12th | +6 | +7 | +8 | +10 |
-| 13th | +6 | +7 | +8 | +10 |
-| 14th | +6 | +7 | +8 | +10 |
-| 15th | +7 | +8 | +9 | +11 |
-| 16th | +7 | +8 | +9 | +11 |
-| 17th | +7 | +8 | +9 | +11 |
-| 18th | +8 | +9 | +10 | +12 |
-| 19th | +8 | +9 | +10 | +12 |
-| 20th | +8 | +9 | +10 | +12 |
+| Level | A[^p110-1] | B[^p110-2] | C[^p110-3] | D[^p110-4] |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1st | +2 | +3 | +4 | +6 |  |  |
+| 2nd | +2 | +3 | +4 | +6 |  |  |
+| 3rd | +3 | +4 | +5 | +7 |  |  |
+| 4th | +3 | +4 | +5 | +7 |  |  |
+| 5th | +3 | +4 | +5 | +7 |  |  |
+| 6th | +4 | +5 | +6 | +8 |  |  |
+| 7th | +4 | +5 | +6 | +8 |  |  |
+| 8th | +4 | +5 | +6 | +8 |  |  |
+| 9th | +5 | +6 | +7 | +9 |  |  |
+|  |  |  |  |  | Armor Proficiency | Defense Bonus Progression |
+| 10th | +5 | +6 | +7 | +9 |  |  |
+| 11th | +5 | +6 | +7 | +9 | None | Column A |
+| 12th | +6 | +7 | +8 | +10 | Light | Column B |
+| 13th | +6 | +7 | +8 | +10 | Light and medium | Column C |
+| 14th | +6 | +7 | +8 | +10 | Light, medium, and heavy | Column D |
+| 15th | +7 | +8 | +9 | +11 |  |  |
+| 16th | +7 | +8 | +9 | +11 |  |  |
+| 17th | +7 | +8 | +9 | +11 |  |  |
+| 18th | +8 | +9 | +10 | +12 |  |  |
+| 19th | +8 | +9 | +10 | +12 |  |  |
+| 20th | +8 | +9 | +10 | +12 |  |  |
 
 ## DEFENSE BONUSES FOR OTHER CLASSES
 
 For classes not mentioned here, determine a character’s class defense bonus based on the armor proficiency granted by the class (and only that gained from the class—you can’t take an Armor Proficiency feat to improve your defense bonus). Consult Table 4–2 below; the defense bonus progression refers to the indicated column on Table 4–1.
 
 Table 4–2: Defense Bonus for Other Classes
-
-| Armor Proficiency | Defense Bonus Progression |
-| --- | --- |
-| None | Column A |
-| Light | Column B |
-| Light and medium | Column C |
-| Light, medium, and heavy | Column D |
 
 ## MONSTER DEFENSE BONUSES
 
@@ -8047,412 +8066,212 @@ HOUSE RULE: METAMAGIC AND SORCERERS I A sorcerer who wants to make better use of
 
 Table 5–2: Metamagic Components
 
-| Spell Name | Metamagic Effect |
-| --- | --- |
-| Acid fog | Extended |
-| Acid splash | Enlarged |
-| Aid | Extended |
-| Air walk | Quickened |
-| Alarm | Widened |
-| Align weapon | Quickened |
-| Alter self | Silent and stilled |
-| Analyze dweomer | Enlarged |
-| Animal growth | Extended |
-| Animal messenger | Extended |
-| Animal shapes | Extended |
-| Animate dead | Silent |
-| Animate objects | Enlarged |
-| Animate plants | Silent |
-| Animate rope | Enlarged |
-| Antilife shell | Widened |
-| Antimagic field | Widened |
-| Antipathy | Extended |
-| Antiplant shell | Extended |
-| Arcane eye | Silent |
-| Arcane lock | Quickened |
-| Arcane mark | Silent |
-| Arcane sight | Extended |
-| Greater arcane sight | Extended |
-| Awaken | Empowered |
-| Baleful polymorph | Enlarged |
-| Bane | Silent |
-| Barkskin | Extended |
-| Bear’s endurance | Extended |
-| Mass bear’s endurance | Extended |
-| Bestow curse | Heightened +1 |
-| Bigby’s clenched fist | Stilled |
-| Bigby’s crushing hand | Stilled |
-| Bigby’s forceful hand | Stilled |
-| Bigby’s grasping hand | Stilled |
-| Bigby’s interposing hand | Stilled |
-| Blade barrier | Empowered |
-| Blasphemy | Heightened +2 |
-| Bull’s strength | Extended |
-| Mass bull’s strength | Extended |
-| Cat’s grace | Extended |
-| Mass cat’s grace | Extended |
-| Cause fear | Empowered |
-| Chain lightning | Maximized |
-| Changestaff | Extended |
-| Chaos hammer | Empowered |
-| Charm animal | Silent |
-| Charm monster | Quickened |
-| Mass charm monster | Silent |
-| Charm person | Stilled |
-| Chill metal | Extended |
-| Chill touch | Empowered |
-| Circle of death | Widened |
-| Clairaudience/clairvoyance | Extended |
-| Cloak of chaos | Extended |
-| Clone | — |
-| Cloudkill | Heightened +2 |
-| Color spray | Silent and stilled |
-| Command | Heightened +3 |
-| Greater command | Extended |
-| Command plants | Heightened +2 |
-| Command undead | Extended |
-| Commune | — |
-| Commune with nature | Widened (see spell |
-
 Minimum
 
-| Metamagic Component | Cost |
-| --- | --- |
-| Powdered gorgon hoof | 940 gp |
-| Rare toad skin | 20 gp |
-| Specially consecrated water | 340 gp |
-| Stoppered vial of elemental air | 3,500 gp |
-| Rare chalk | 1,000 gp |
-| Weapon with +1 enhancement bonus | 2,300 gp |
-| Mirror with silver filigree | 830 gp |
-| Herbs sprinkled on tindertwig | 940 gp |
-| Albino stag horn | 790 gp |
-| Miniscule collar with golden bell | 340 gp |
-| Rare variety of mistletoe | 1,200 gp |
-| Blood onyx | 570 gp |
-| Gold-spun marionette strings | 940 gp |
-| Rare uprooted sapling | 1,100 gp |
-| Brass thread | 190 gp |
-| Skull with graven runes | 3,300 gp |
-| Cold iron filings | 3,700 |
-| Alum soaked in ancient blood | 1,200 gp |
-| Rare oils | 640 gp |
-| Dire bat fur | 640 gp |
-| Platinum dust | 2,300 gp |
-| Rare paints | 20 gp |
-| Ground quartz | 790 gp |
-| Ground quartz | 1,100 gp |
-| Specially prepared otyugh dung | 1,700 gp |
-| Miniature silver cage | 790 gp |
-| Miniature clay mask | 190 gp |
-| Heartwood of venerable oak | 340 gp |
-| Distilled alcohol | 340 gp |
-| Distilled alcohol | 940 gp |
-| Eye of firenewt | 720 gp |
-| Ornate gold knuckles | 1,200 gp |
-| Ornate platinum knuckles | 1,400 gp |
-| Ornate bronze knuckles | 940 gp |
-| Ornate silver knuckles | 1,100 gp |
-| Ornate brass knuckles | 790 gp |
-| Slashing weapon with +1 enhancement bonus | 2,300 gp |
-| Specially prepared feather of an archon’s wing | 3,100 gp |
-| Adamantine powder | 340 gp |
-| Adamantine powder | 940 gp |
-| Vial of quicksilver | 340 gp |
-| Vial of quicksilver | 940 gp |
-| Ancient bones ground to powder | 700 gp |
-| Fist-sized chunk of magnetic stone | 4,350 gp |
-| +1 quarterstaff | 2,301 gp |
-| Protoplasm from Limbo | 1,900 gp |
-| Masterwork whip | 301 gp |
-| Garnets | 4,600 gp |
-| Garnets | 1,600 gp |
-| Rare oils | 250 gp |
-| Glacial spring water | 450 gp |
-| Gauntlet made of bone | 700 gp |
-| Powder of crushed black pearl | 4,850 gp |
-| Quartz | 650 gp |
-| Shield with +1 enhancement bonus | 1,153 gp |
-| — | — |
-| Distilled chlorine | 2,300 gp |
-| Crushed rubies, diamonds, and sapphires | 700 gp |
-| Carved ivory mask | 1,350 gp |
-| Carved ivory mask | 1,350 gp |
-| Alchemical defoliant | 1,900 gp |
-| Ritually defaced holy symbol of good deity | 450 gp |
-| —<br>Runic map of area | —<br>3,750 gp |
+| Spell Name | Metamagic Effect | Metamagic Component | Cost |
+| --- | --- | --- | --- |
+| Acid fog | Extended | Powdered gorgon hoof | 940 gp |
+| Acid splash | Enlarged | Rare toad skin | 20 gp |
+| Aid | Extended | Specially consecrated water | 340 gp |
+| Air walk | Quickened | Stoppered vial of elemental air | 3,500 gp |
+| Alarm | Widened | Rare chalk | 1,000 gp |
+| Align weapon | Quickened | Weapon with +1 enhancement bonus | 2,300 gp |
+| Alter self | Silent and stilled | Mirror with silver filigree | 830 gp |
+| Analyze dweomer | Enlarged | Herbs sprinkled on tindertwig | 940 gp |
+| Animal growth | Extended | Albino stag horn | 790 gp |
+| Animal messenger | Extended | Miniscule collar with golden bell | 340 gp |
+| Animal shapes | Extended | Rare variety of mistletoe | 1,200 gp |
+| Animate dead | Silent | Blood onyx | 570 gp |
+| Animate objects | Enlarged | Gold-spun marionette strings | 940 gp |
+| Animate plants | Silent | Rare uprooted sapling | 1,100 gp |
+| Animate rope | Enlarged | Brass thread | 190 gp |
+| Antilife shell | Widened | Skull with graven runes | 3,300 gp |
+| Antimagic field | Widened | Cold iron filings | 3,700 |
+| Antipathy | Extended | Alum soaked in ancient blood | 1,200 gp |
+| Antiplant shell | Extended | Rare oils | 640 gp |
+| Arcane eye | Silent | Dire bat fur | 640 gp |
+| Arcane lock | Quickened | Platinum dust | 2,300 gp |
+| Arcane mark | Silent | Rare paints | 20 gp |
+| Arcane sight | Extended | Ground quartz | 790 gp |
+| Greater arcane sight | Extended | Ground quartz | 1,100 gp |
+| Awaken | Empowered | Specially prepared otyugh dung | 1,700 gp |
+| Baleful polymorph | Enlarged | Miniature silver cage | 790 gp |
+| Bane | Silent | Miniature clay mask | 190 gp |
+| Barkskin | Extended | Heartwood of venerable oak | 340 gp |
+| Bear’s endurance | Extended | Distilled alcohol | 340 gp |
+| Mass bear’s endurance | Extended | Distilled alcohol | 940 gp |
+| Bestow curse | Heightened +1 | Eye of firenewt | 720 gp |
+| Bigby’s clenched fist | Stilled | Ornate gold knuckles | 1,200 gp |
+| Bigby’s crushing hand | Stilled | Ornate platinum knuckles | 1,400 gp |
+| Bigby’s forceful hand | Stilled | Ornate bronze knuckles | 940 gp |
+| Bigby’s grasping hand | Stilled | Ornate silver knuckles | 1,100 gp |
+| Bigby’s interposing hand | Stilled | Ornate brass knuckles | 790 gp |
+| Blade barrier | Empowered | Slashing weapon with +1 enhancement bonus | 2,300 gp |
+| Blasphemy | Heightened +2 | Specially prepared feather of an archon’s wing | 3,100 gp |
+| Bull’s strength | Extended | Adamantine powder | 340 gp |
+| Mass bull’s strength | Extended | Adamantine powder | 940 gp |
+| Cat’s grace | Extended | Vial of quicksilver | 340 gp |
+| Mass cat’s grace | Extended | Vial of quicksilver | 940 gp |
+| Cause fear | Empowered | Ancient bones ground to powder | 700 gp |
+| Chain lightning | Maximized | Fist-sized chunk of magnetic stone | 4,350 gp |
+| Changestaff | Extended | +1 quarterstaff | 2,301 gp |
+| Chaos hammer | Empowered | Protoplasm from Limbo | 1,900 gp |
+| Charm animal | Silent | Masterwork whip | 301 gp |
+| Charm monster | Quickened | Garnets | 4,600 gp |
+| Mass charm monster | Silent | Garnets | 1,600 gp |
+| Charm person | Stilled | Rare oils | 250 gp |
+| Chill metal | Extended | Glacial spring water | 450 gp |
+| Chill touch | Empowered | Gauntlet made of bone | 700 gp |
+| Circle of death | Widened | Powder of crushed black pearl | 4,850 gp |
+| Clairaudience/clairvoyance | Extended | Quartz | 650 gp |
+| Cloak of chaos | Extended | Shield with +1 enhancement bonus | 1,153 gp |
+| Clone | — | — | — |
+| Cloudkill | Heightened +2 | Distilled chlorine | 2,300 gp |
+| Color spray | Silent and stilled | Crushed rubies, diamonds, and sapphires | 700 gp |
+| Command | Heightened +3 | Carved ivory mask | 1,350 gp |
+| Greater command | Extended | Carved ivory mask | 1,350 gp |
+| Command plants | Heightened +2 | Alchemical defoliant | 1,900 gp |
+| Command undead | Extended | Ritually defaced holy symbol of good deity | 450 gp |
+| Commune | — | —<br>text) Runic map of area | —<br>3,750 gp |
+| Commune with nature | Widened (see spell |  |  |
 
-| Comprehend languages | Extended |
-| --- | --- |
-| Cone of cold | Heightened +1 |
-| Confusion | Widened |
-| Lesser confusion | Extended |
-| Consecrate | Extended |
-| Contact other plane | — |
-| Contagion | Silent |
-| Contingency | Extended |
-| Continual flame | Heightened +1 |
-| Control plants | Extended |
-| Control undead | Heightened +2 |
-| Control water | Extended |
-| Control weather | Extended |
-| Control winds | Heightened +2 |
-| Create food and water | — |
-| Create greater undead | — |
-| Create undead | — |
-| Create water | — |
-| Creeping doom | Extended |
-| Crushing despair | Widened |
-| Cure critical wounds | Empowered |
-| Mass cure critical wounds | Empowered |
-| Cure light wounds | Empowered |
-| Mass cure light wounds | Empowered |
-| Cure minor wounds | Quickened |
-| Cure moderate wounds | Empowered |
-| Mass cure moderate wounds | Empowered |
-| Cure serious wounds | Empowered |
-| Mass cure serious wounds | Empowered |
-| Curse water | — |
-| Dancing lights | Extended |
-| Darkness | Silent |
-| Darkvision | Extended |
-| Daylight | Silent and stilled |
-| Daze | Extended |
-| Daze monster | Quickened |
-| Death knell | Heightened +3 |
-| Death ward | Extended |
-| Deathwatch | Widened |
-| Deep slumber | Heightened +2 |
-| Deeper darkness | Silent |
-| Delay poison | Extended |
-| Delayed blast fireball | Extended |
-| Demand | Heightened +1 |
-| Desecrate | Extended |
-| Destruction | Silent and stilled |
-| Detect animals or plants | Enlarged |
-| Detect chaos | Silent and stilled |
-| Detect evil | Silent and stilled |
-| Detect good | Silent and stilled |
-| Detect law | Silent and stilled |
-| Detect magic | Silent and stilled |
-| Detect poison | Enlarged |
-| Detect scrying | Widened |
-| Detect secret doors | Extended |
-| Detect snares and pits | Extended |
-| Detect thoughts | Heightened +2 |
-| Detect undead | Extended |
-| Dictum | Heightened +2 |
-| Dimension door | Quickened |
-| Dimensional anchor | Extended |
-| Dimensional lock | Widened |
-| Diminish plants | Enlarged |
-| Discern lies | Enlarged |
-| Discern location | — |
-| Disguise self | Extended |
-| Disintegrate | Empowered |
+| Comprehend languages | Extended | Foreign lexicon | 250 gp |
+| --- | --- | --- | --- |
+| Cone of cold | Heightened +1 | Cone of carved quartz | 1,050 gp |
+| Confusion | Widened | Nutshells from treant | 3,150 gp |
+| Lesser confusion | Extended | Nutshell from druid-tended beech | 250 gp |
+| Consecrate | Extended | Holy water and gold dust | 450 gp |
+| Contact other plane | — | — | — |
+| Contagion | Silent | Skull of animal that died from disease | 750 gp |
+| Contingency | Extended | Rakshasa hide | 1,250 gp |
+| Continual flame | Heightened +1 | Ruby dust | 500 gp |
+| Control plants | Extended | Alchemical defoliant | 1,650 gp |
+| Control undead | Heightened +2 | Carved bone mask | 3,100 gp |
+| Control water | Extended | Water from the briny deep or sand from the trackless desert | 850 gp |
+| Control weather | Extended | Crystal sphere | 1,450 gp |
+| Control winds | Heightened +2 | Bottled smoke from Elemental Plane of Air | 2,300 gp |
+| Create food and water | — | — | — |
+| Create greater undead | — | — | — |
+| Create undead | — | — | — |
+| Create water | — | — | — |
+| Creeping doom | Extended | Rare jungle centipedes | 1,450 gp |
+| Crushing despair | Widened | Couatl tears | 3,150 gp |
+| Cure critical wounds | Empowered | Alchemical salve | 1,900 gp |
+| Mass cure critical wounds | Empowered | Copper loop from Positive Energy Plane | 3,900 gp |
+| Cure light wounds | Empowered | Alchemical salve | 700 gp |
+| Mass cure light wounds | Empowered | Copper loop from Positive Energy Plane | 2,300 gp |
+| Cure minor wounds | Quickened | Alchemical salve | 1,375 gp |
+| Cure moderate wounds | Empowered | Alchemical salve | 1,100 gp |
+| Mass cure moderate wounds | Empowered | Copper loop from Positive Energy Plane | 2,700 gp |
+| Cure serious wounds | Empowered | Alchemical salve | 1,500 gp |
+| Mass cure serious wounds | Empowered | Copper loop from Positive Energy Plane | 3,100 gp |
+| Curse water | — | — | — |
+| Dancing lights | Extended | Anarchic fireflies from Limbo | 25 gp |
+| Darkness | Silent | Coal mined and kept in total darkness | 450 gp |
+| Darkvision | Extended | Agate | 450 gp |
+| Daylight | Silent and stilled | Alchemical polish | 1,500 gp |
+| Daze | Extended | Wool from satyr-tended sheep | 25 gp |
+| Daze monster | Quickened | Umber hulk mandible | 3,000 gp |
+| Death knell | Heightened +3 | Runic funerary blessings | 1,950 gp |
+| Death ward | Extended | Henna, which tattoos creature touched | 850 gp |
+| Deathwatch | Widened | Black crystal lenses | 1,350 gp |
+| Deep slumber | Heightened +2 | Alchemical dreamwisp dust | 1,500 gp |
+| Deeper darkness | Silent | Oil extracted and kept in total darkness | 650 gp |
+| Delay poison | Extended | Specially prepared armadillo scales | 450 gp |
+| Delayed blast fireball | Extended | Fire opal | 1,450 gp |
+| Demand | Heightened +1 | Gold wire and small part of the subject | 1,850 gp |
+| Desecrate | Extended | Unholy water and gold dust | 450 gp |
+| Destruction | Silent and stilled | Holy or unholy symbol marked with anathema | 4,400 gp |
+| Detect animals or plants | Enlarged | Five +1 arrows | 235 gp |
+| Detect chaos | Silent and stilled | Ground glass lens | 700 gp |
+| Detect evil | Silent and stilled | Ground glass lens | 700 gp |
+| Detect good | Silent and stilled | Ground glass lens | 700 gp |
+| Detect law | Silent and stilled | Ground glass lens | 700 gp |
+| Detect magic | Silent and stilled | Short cold iron rod | 275 gp |
+| Detect poison | Enlarged | Specially prepared snake tongue | 25 gp |
+| Detect scrying | Widened | Jewel-studded domino mask | 3,150 gp |
+| Detect secret doors | Extended | Tangle of copper and silver wires | 250 gp |
+| Detect snares and pits | Extended | Darkwood divining rod | 250 gp |
+| Detect thoughts | Heightened +2 | Platinum disc | 1,100 gp |
+| Detect undead | Extended | Specially prepared jawless skull | 250 gp |
+| Dictum | Heightened +2 | Specially prepared protoplasm of a chaos beast | 3,100 gp |
+| Dimension door | Quickened | Gold ore mined from Astral Plane | 4,600 gp |
+| Dimensional anchor | Extended | Rune-engraved miniature anchor | 850 gp |
+| Dimensional lock | Widened | Adamantine weapon | varies |
+| Diminish plants | Enlarged | Masterwork pruning shears | 650 gp |
+| Discern lies | Enlarged | Set of golden scales | 850 gp |
+| Discern location | — | — | — |
+| Disguise self | Extended | Masterwork greasepaint | 250 gp |
+| Disintegrate | Empowered | Trapped voidstone | 3,100 gp |
 
-| Foreign lexicon | 250 gp |
-| --- | --- |
-| Cone of carved quartz | 1,050 gp |
-| Nutshells from treant | 3,150 gp |
-| Nutshell from druid-tended beech | 250 gp |
-| Holy water and gold dust | 450 gp |
-| — | — |
-| Skull of animal that died from disease | 750 gp |
-| Rakshasa hide | 1,250 gp |
-| Ruby dust | 500 gp |
-| Alchemical defoliant | 1,650 gp |
-| Carved bone mask | 3,100 gp |
-| Water from the briny deep or sand from the trackless desert | 850 gp |
-| Crystal sphere | 1,450 gp |
-| Bottled smoke from Elemental Plane of Air | 2,300 gp |
-| — | — |
-| — | — |
-| — | — |
-| — | — |
-| Rare jungle centipedes | 1,450 gp |
-| Couatl tears | 3,150 gp |
-| Alchemical salve | 1,900 gp |
-| Copper loop from Positive Energy Plane | 3,900 gp |
-| Alchemical salve | 700 gp |
-| Copper loop from Positive Energy Plane | 2,300 gp |
-| Alchemical salve | 1,375 gp |
-| Alchemical salve | 1,100 gp |
-| Copper loop from Positive Energy Plane | 2,700 gp |
-| Alchemical salve | 1,500 gp |
-| Copper loop from Positive Energy Plane | 3,100 gp |
-| — | — |
-| Anarchic fireflies from Limbo | 25 gp |
-| Coal mined and kept in total darkness | 450 gp |
-| Agate | 450 gp |
-| Alchemical polish | 1,500 gp |
-| Wool from satyr-tended sheep | 25 gp |
-| Umber hulk mandible | 3,000 gp |
-| Runic funerary blessings | 1,950 gp |
-| Henna, which tattoos creature touched | 850 gp |
-| Black crystal lenses | 1,350 gp |
-| Alchemical dreamwisp dust | 1,500 gp |
-| Oil extracted and kept in total darkness | 650 gp |
-| Specially prepared armadillo scales | 450 gp |
-| Fire opal | 1,450 gp |
-| Gold wire and small part of the subject | 1,850 gp |
-| Unholy water and gold dust | 450 gp |
-| Holy or unholy symbol marked with anathema | 4,400 gp |
-| Five +1 arrows | 235 gp |
-| Ground glass lens | 700 gp |
-| Ground glass lens | 700 gp |
-| Ground glass lens | 700 gp |
-| Ground glass lens | 700 gp |
-| Short cold iron rod | 275 gp |
-| Specially prepared snake tongue | 25 gp |
-| Jewel-studded domino mask | 3,150 gp |
-| Tangle of copper and silver wires | 250 gp |
-| Darkwood divining rod | 250 gp |
-| Platinum disc | 1,100 gp |
-| Specially prepared jawless skull | 250 gp |
-| Specially prepared protoplasm of a chaos beast | 3,100 gp |
-| Gold ore mined from Astral Plane | 4,600 gp |
-| Rune-engraved miniature anchor | 850 gp |
-| Adamantine weapon | varies |
-| Masterwork pruning shears | 650 gp |
-| Set of golden scales | 850 gp |
-| — | — |
-| Masterwork greasepaint | 250 gp |
-| Trapped voidstone | 3,100 gp |
-
-| Dismissal | Heightened +2 |
-| --- | --- |
-| Dispel chaos | Quickened |
-| Dispel evil | Quickened |
-| Dispel good | Quickened |
-| Dispel law | Quickened |
-| Dispel magic | Widened |
-| Greater dispel magic | Widened |
-| Displacement | Extended |
-| Disrupt undead | Enlarged |
-| Disrupting weapon | Extended |
-| Divination | — |
-| Divine favor | Extended |
-| Divine power | Silent and stilled |
-| Dominate animal | Enlarged |
-| Dominate monster | Enlarged |
-| Dominate person | Quickened |
-| Doom | Heightened +2 |
-| Drawmij’s instant summons | — |
-| Dream | — |
-| Eagle’s splendor | Extended |
-| Mass eagle’s splendor | Extended |
-| Earthquake | Widened |
-| Elemental swarm | Empowered |
-| Endure elements | Extended |
-| Energy drain | Empowered |
-| Enervation | Empowered |
-| Enlarge person | Extended |
-| Mass enlarge person | Extended |
-| Entangle | Widened |
-| Enthrall | Heightened +2 |
-| Entropic shield | Quickened |
-| Erase | Enlarged |
-| Ethereal jaunt | Extended |
-| Etherealness | Extended |
-| Evard’s black tentacles | Widened |
-| Expeditious retreat | Extended |
-| Explosive runes | Heightened +3 |
-| Eyebite | Extended |
-| Fabricate | — |
-| Faerie fire | Widened |
-| False life | Extended |
-| False vision | Widened |
-| Fear | Heightened +2 |
-| Feather fall | Enlarged |
-| Feeblemind | Heightened +2 |
-| Find the path | Extended |
-| Find traps | Extended |
-| Finger of death | Enlarged |
-| Fire seeds | Empowered |
-| Fire shield (either version) | Extended |
-| Fire storm | Maximized |
-| Fire trap | Heightened +3 |
-| Fireball | Widened |
-| Flame arrow | Empowered |
-| Flame blade | Extended |
-| Flame strike | Empowered |
-| Flaming sphere | Enlarged |
-| Flare | Silent |
-| Flesh to stone | Heighten +2 |
-| Fly | Extended |
-| Fog cloud | Quickened |
-| Forbiddance | Empowered |
-| Forcecage | Enlarged |
-| Foresight | Extended |
-| Fox’s cunning | Extended |
-
-| Specially blessed holy symbol | 2,100 gp |
-| --- | --- |
-| Sapphire | 5,400 gp |
-| Diamond | 5,400 gp |
-| Black opal | 5,400 gp |
-| Yellow corundum | 5,400 gp |
-| Cold iron statuette | 2,550 gp |
-| Cold iron statuette | 4,350 gp |
-| Specially prepared displacer beast teeth | 650 gp |
-| Dirt from hallowed grave | 25 gp |
-| Whetstone made from tombstone | 1,050 gp |
-| — | — |
-| Calligraphic scriptures | 250 gp |
-| Holy symbol made of platinum and gems | 1,900 gp |
-| Adamantine collar | 650 gp |
-| Emerald-studded adamantine collar | 1,850 gp |
-| Sapphire-studded adamantine collar | 5,400 gp |
-| Carved doll | 700 gp |
-| — | — |
-| — | — |
-| Emerald | 450 gp |
-| Emerald | 1,250 gp |
-| White granite from Elemental Plane of Earth | 5,550 gp |
-| Rare incense (air), alchemical liquids (water),<br>gems (fire), or mithral ore (earth) | 3,900 gp |
-| Potion of cure moderate wounds | 300 gp |
-| Specially prepared vampire’s skull | 3,900 gp |
-| Specially prepared wight’s skull | 1,900 gp |
-| Rare druid-tended beans | 250 gp |
-| Rare druid-tended berries | 850 gp |
-| Alchemical fertilizer | 1,350 gp |
-| Golden figurines | 1,100 gp |
-| Finely engraved platinum dice | 2,200 gp |
-| Rubber plant sap | 250 gp |
-| Chunk of ethereal solid | 1,450 gp |
-| Figurine carved from ethereal solid | 1,850 gp |
-| Nightcrawler essence | 3,150 gp |
-| Rare peppers | 250 gp |
-| Rare pigments | 2,550 gp |
-| Specially prepared beholder eyestalk | 1,250 gp |
-| — | — |
-| Druid-tended mushrooms | 1,350 gp |
-| Rare alcohol | 450 gp |
-| Ground jade dust | 4,000 gp |
-| Pinfeather from giant eagle | 1,900 gp |
-| Down from black goose | 250 gp |
-| Polished obsidian spheres | 2,300 gp |
-| Bracelet of lodestone | 1,250 gp |
-| Golden magnifying glass | 450 gp |
-| Specially embalmed finger | 1,450 gp |
-| Druid-tended acorns or berries | 2,700 gp |
-| Alchemically prepared phosphorus | 1,900 gp |
-| Cooled lava from erupting volcano | 7,000 gp |
-| Gold dust | 1,975 gp |
-| Fire opal | 1,900 gp |
-| Carved flint arrowhead | 1,500 gp |
-| Masterwork scimitar | 315 gp |
-| Brimstone from Elemental Plane of Fire | 2,300 gp |
-| Powdered cold iron | 450 gp |
-| Powdered magnesium | 25 gp |
-| Medusa head-snake | 2,700 gp |
-| Feather from albino falcon | 650 gp |
-| Cloudy diamonds | 3,000 gp |
-| Holy water and rare incenses<br>plus 1,500 gp per 60 ft. cube | 4,200 gp |
-| Ruby dust | 3,000 gp |
-| A celestial hummingbird’s feather | 1,850 gp |
-| Garnet | 450 gp |
+| Dismissal | Heightened +2 | Specially blessed holy symbol | 2,100 gp |
+| --- | --- | --- | --- |
+| Dispel chaos | Quickened | Sapphire | 5,400 gp |
+| Dispel evil | Quickened | Diamond | 5,400 gp |
+| Dispel good | Quickened | Black opal | 5,400 gp |
+| Dispel law | Quickened | Yellow corundum | 5,400 gp |
+| Dispel magic | Widened | Cold iron statuette | 2,550 gp |
+| Greater dispel magic | Widened | Cold iron statuette | 4,350 gp |
+| Displacement | Extended | Specially prepared displacer beast teeth | 650 gp |
+| Disrupt undead | Enlarged | Dirt from hallowed grave | 25 gp |
+| Disrupting weapon | Extended | Whetstone made from tombstone | 1,050 gp |
+| Divination | — | — | — |
+| Divine favor | Extended | Calligraphic scriptures | 250 gp |
+| Divine power | Silent and stilled | Holy symbol made of platinum and gems | 1,900 gp |
+| Dominate animal | Enlarged | Adamantine collar | 650 gp |
+| Dominate monster | Enlarged | Emerald-studded adamantine collar | 1,850 gp |
+| Dominate person | Quickened | Sapphire-studded adamantine collar | 5,400 gp |
+| Doom | Heightened +2 | Carved doll | 700 gp |
+| Drawmij’s instant summons | — | — | — |
+| Dream | — | — | — |
+| Eagle’s splendor | Extended | Emerald | 450 gp |
+| Mass eagle’s splendor | Extended | Emerald | 1,250 gp |
+| Earthquake | Widened | White granite from Elemental Plane of Earth | 5,550 gp |
+| Elemental swarm | Empowered | Rare incense (air), alchemical liquids (water),<br>gems (fire), or mithral ore (earth) | 3,900 gp |
+| Endure elements | Extended |  |  |
+|  |  | Potion of cure moderate wounds | 300 gp |
+| Energy drain | Empowered | Specially prepared vampire’s skull | 3,900 gp |
+| Enervation | Empowered | Specially prepared wight’s skull | 1,900 gp |
+| Enlarge person | Extended | Rare druid-tended beans | 250 gp |
+| Mass enlarge person | Extended | Rare druid-tended berries | 850 gp |
+| Entangle | Widened | Alchemical fertilizer | 1,350 gp |
+| Enthrall | Heightened +2 | Golden figurines | 1,100 gp |
+| Entropic shield | Quickened | Finely engraved platinum dice | 2,200 gp |
+| Erase | Enlarged | Rubber plant sap | 250 gp |
+| Ethereal jaunt | Extended | Chunk of ethereal solid | 1,450 gp |
+| Etherealness | Extended | Figurine carved from ethereal solid | 1,850 gp |
+| Evard’s black tentacles | Widened | Nightcrawler essence | 3,150 gp |
+| Expeditious retreat | Extended | Rare peppers | 250 gp |
+| Explosive runes | Heightened +3 | Rare pigments | 2,550 gp |
+| Eyebite | Extended | Specially prepared beholder eyestalk | 1,250 gp |
+| Fabricate | — | — | — |
+| Faerie fire | Widened | Druid-tended mushrooms | 1,350 gp |
+| False life | Extended | Rare alcohol | 450 gp |
+| False vision | Widened | Ground jade dust | 4,000 gp |
+| Fear | Heightened +2 | Pinfeather from giant eagle | 1,900 gp |
+| Feather fall | Enlarged | Down from black goose | 250 gp |
+| Feeblemind | Heightened +2 | Polished obsidian spheres | 2,300 gp |
+| Find the path | Extended | Bracelet of lodestone | 1,250 gp |
+| Find traps | Extended | Golden magnifying glass | 450 gp |
+| Finger of death | Enlarged | Specially embalmed finger | 1,450 gp |
+| Fire seeds | Empowered | Druid-tended acorns or berries | 2,700 gp |
+| Fire shield (either version) | Extended | Alchemically prepared phosphorus | 1,900 gp |
+| Fire storm | Maximized | Cooled lava from erupting volcano | 7,000 gp |
+| Fire trap | Heightened +3 | Gold dust | 1,975 gp |
+| Fireball | Widened | Fire opal | 1,900 gp |
+| Flame arrow | Empowered | Carved flint arrowhead | 1,500 gp |
+| Flame blade | Extended | Masterwork scimitar | 315 gp |
+| Flame strike | Empowered | Brimstone from Elemental Plane of Fire | 2,300 gp |
+| Flaming sphere | Enlarged | Powdered cold iron | 450 gp |
+| Flare | Silent | Powdered magnesium | 25 gp |
+| Flesh to stone | Heighten +2 | Medusa head-snake | 2,700 gp |
+| Fly | Extended | Feather from albino falcon | 650 gp |
+| Fog cloud | Quickened | Cloudy diamonds | 3,000 gp |
+| Forbiddance | Empowered | Holy water and rare incenses<br>plus 1,500 gp per 60 ft. cube | 4,200 gp |
+| Forcecage | Enlarged |  |  |
+|  |  | Ruby dust | 3,000 gp |
+| Foresight | Extended | A celestial hummingbird’s feather | 1,850 gp |
+| Fox’s cunning | Extended | Garnet | 450 gp |
 
 | Mass fox’s cunning | Extended |
 | --- | --- |
@@ -8528,547 +8347,280 @@ Garnet 1,250 gp Salve of slipperiness 1,000 gp Salve of slipperiness 1,000 gp Bo
 - — Rare inks 3,850 gp Sunrod and ground glass lenses 1,900 gp
 - — Glass statuette 1,850 gp Carved jade sphere 3,900 gp Bottled brimstone and sea mist 1,650 gp Obsidian holy symbol 3,150 gp Obsidian holy symbol 5,550 gp Obsidian holy symbol 1,350 gp Obsidian holy symbol 3,750 gp Obsidian holy symbol 1,375 gp Obsidian holy symbol 1,950 gp Obsidian holy symbol 4,350 gp Obsidian holy symbol 2,550 gp
 
-| Mass inflict serious wounds | Maximized |
-| --- | --- |
-| Insanity | Heightened +1 |
-| Insect plague | Extended |
-| Invisibility | Extended |
-| Greater invisibility | Extended |
-| Mass invisibility | Extended |
-| Invisibility purge | Extended |
-| Iron body | Extended |
-| Ironwood | Extended |
-| Jump | Quickened |
-| Keen edge | Extended |
-| Knock | Silent |
-| Know direction | — |
-| Legend lore | — |
-| Leomund’s secret chest | Extended |
-| Leomund’s secure shelter | Extended |
-| Leomund’s tiny hut | Extended |
-| Leomund’s trap | — |
-| Levitate | Enlarged |
-| Light | Silent |
-| Lightning bolt | Widened |
-| Limited wish | — |
-| Liveoak | Extended |
-| Locate creature | Enlarged |
-| Locate object | Enlarged |
-| Longstrider | Extended |
-| Lullaby | Widened |
-| Mage armor | Extended |
-| Mage hand | Enlarged |
-| Magic circle against chaos | Widened |
-| Magic circle against evil | Widened |
-| Magic circle against good | Widened |
-| Magic circle against law | Widened |
-| Magic fang | Extended |
-| Greater magic fang | Extended |
-| Magic jar | Extended |
-| Magic missile | Empowered |
-| Magic mouth | — |
-| Magic stone | Empowered |
-| Magic vestment | Extended |
-| Magic weapon | Extended |
-| Greater magic weapon | Extended |
-| Major creation | Extended |
-| Major image | Heightened +2 |
-| Make whole | Enlarged |
-| Mark of justice | — |
-| Maze | Enlarged |
-| Meld into stone | Extended |
-| Melf’s acid arrow | Empowered |
-| Mending | Enlarged |
-| Message | Enlarged |
-| Meteor swarm | Maximized |
-| Mind blank | Extended |
-| Mind fog | Heightened +3 |
-| Minor creation | Extended |
-| Minor image | Heightened +2 |
-| Miracle | — |
-| Mirage arcana | Heightened +3 |
-| Mirror image | Extended |
-| Misdirection | Heightened +2 |
-| Mislead | Heightened +1 |
-| Modify memory | Heightened +2 |
-| Moment of prescience | Quickened |
-| Mordenkainen’s disjunction | Enlarged and widened |
-| Mordenkainen’s faithful hound | Extended |
-| Mordenkainen’s lucubration | Quickened |
+| Mass inflict serious wounds | Maximized | Obsidian holy symbol | 4,950 gp |
+| --- | --- | --- | --- |
+| Insanity | Heightened +1 | Distilled water from Limbo | 1,450 gp |
+| Insect plague | Extended | Crooked staff with carved runes | 1,050 gp |
+| Invisibility | Extended | Janni eyelash | 450 gp |
+| Greater invisibility | Extended | Djinni eyelash | 850 gp |
+| Mass invisibility | Extended | Efreeti eyelash | 1,450 gp |
+| Invisibility purge | Extended | Crystal prism | 650 gp |
+| Iron body | Extended | Articulated iron doll | 1,650 gp |
+| Ironwood | Extended | Darkwood shaped into the object’s form | varies |
+| Jump | Quickened | Mithral springs | 2,200 gp |
+| Keen edge | Extended | Whetstone with pyrite veins running through it | 650 gp |
+| Knock | Silent | Golden key | 450 gp |
+| Know direction | — | — | — |
+| Legend lore | — | — | — |
+| Leomund’s secret chest | Extended | Net made of ethereal solid | 1,050 gp |
+| Leomund’s secure shelter | Extended | Miniscule model of cottage | 850 gp |
+| Leomund’s tiny hut | Extended | Necklace of crystal beads | 650 gp |
+| Leomund’s trap | — | — | — |
+| Levitate | Enlarged | Loop of manticore hide | 250 gp |
+| Light | Silent | Phosphorescent moss | 25 gp |
+| Lightning bolt | Widened | Blue dragon scales | 2,550 gp |
+| Limited wish | — | — | — |
+| Liveoak | Extended | Alchemical fertilizer | 1,250 gp |
+| Locate creature | Enlarged | Specially tanned hellhound fur | 850 gp |
+| Locate object | Enlarged | Forked twig of darkwood | 450 gp |
+| Longstrider | Extended | Cobblestone from ancient hippodrome | 250 gp |
+| Lullaby | Widened | Fancy resin | 725 gp |
+| Mage armor | Extended | Links of mithral chain | 250 gp |
+| Mage hand | Enlarged | Monkey’s paw | 25 gp |
+| Magic circle against chaos | Widened | Specially prepared holy symbol | 2,550 gp |
+| Magic circle against evil | Widened | Specially prepared holy symbol | 2,550 gp |
+| Magic circle against good | Widened | Specially prepared holy symbol | 2,550 gp |
+| Magic circle against law | Widened | Specially prepared holy symbol | 2,550 gp |
+| Magic fang | Extended | Specially prepared shark tooth | 250 gp |
+| Greater magic fang | Extended | Specially prepared dire shark tooth | 650 gp |
+| Magic jar | Extended | Gem or crystal | 1,100 gp |
+| Magic missile | Empowered | Two +3 arrows | 734 gp |
+| Magic mouth | — | — | — |
+| Magic stone | Empowered | Colorful marbles | 700 gp |
+| Magic vestment | Extended | Embroidered sash | 650 gp |
+| Magic weapon | Extended | Alchemically distilled blood | 250 gp |
+| Greater magic weapon | Extended | Alchemically purified blood | 750 gp |
+| Major creation | Extended | Phasm essence | 1,050 gp |
+| Major image | Heightened +2 | Rare pigments | 1,500 gp |
+| Make whole | Enlarged | Alchemical adhesive | 450 gp |
+| Mark of justice | — | — | — |
+| Maze | Enlarged | Engraved minotaur horn | 1,650 gp |
+| Meld into stone | Extended | Carved stone figurine | 650 gp |
+| Melf’s acid arrow | Empowered | Four masterwork darts | 1,200 gp |
+| Mending | Enlarged | Alchemical adhesive | 25 gp |
+| Message | Enlarged | Calligraphic inscriptions on vellum | 25 gp |
+| Meteor swarm | Maximized | Chunk of meteorite | 8,600 gp |
+| Mind blank | Extended | Malachite-studded headband | 1,650 gp |
+| Mind fog | Heightened +3 | Specially prepared mind flayer tentacle | 3,750 gp |
+| Minor creation | Extended | Roper sap | 850 gp |
+| Minor image | Heightened +2 | Rare pigments | 1,100 gp |
+| Miracle | — | — | — |
+| Mirage arcana | Heightened +3 | Mirror silvered in Bytopia | 3,750 gp |
+| Mirror image | Extended | Miniscule dolls of yourself | 450 gp |
+| Misdirection | Heightened +2 | Gold wire bent into a creature’s silhouette | 1,100 gp |
+| Mislead | Heightened +1 | Fancy marionette | 1,250 gp |
+| Modify memory | Heightened +2 | Alchemical smelling salts | 1,900 gp |
+| Moment of prescience | Quickened | Fine Elysian wine | 7,800 gp |
+| Mordenkainen’s disjunction | Enlarged and widened | Trapped voidstone | 8,600 gp |
+| Mordenkainen’s faithful hound | Extended | Specially prepared blink dog teeth | 1,050 gp |
+| Mordenkainen’s lucubration | Quickened | Ruby ring | 6,200 gp |
 
-| Obsidian holy symbol | 4,950 gp |
-| --- | --- |
-| Distilled water from Limbo | 1,450 gp |
-| Crooked staff with carved runes | 1,050 gp |
-| Janni eyelash | 450 gp |
-| Djinni eyelash | 850 gp |
-| Efreeti eyelash | 1,450 gp |
-| Crystal prism | 650 gp |
-| Articulated iron doll | 1,650 gp |
-| Darkwood shaped into the object’s form | varies |
-| Mithral springs | 2,200 gp |
-| Whetstone with pyrite veins running through it | 650 gp |
-| Golden key | 450 gp |
-| — | — |
-| — | — |
-| Net made of ethereal solid | 1,050 gp |
-| Miniscule model of cottage | 850 gp |
-| Necklace of crystal beads | 650 gp |
-| — | — |
-| Loop of manticore hide | 250 gp |
-| Phosphorescent moss | 25 gp |
-| Blue dragon scales | 2,550 gp |
-| — | — |
-| Alchemical fertilizer | 1,250 gp |
-| Specially tanned hellhound fur | 850 gp |
-| Forked twig of darkwood | 450 gp |
-| Cobblestone from ancient hippodrome | 250 gp |
-| Fancy resin | 725 gp |
-| Links of mithral chain | 250 gp |
-| Monkey’s paw | 25 gp |
-| Specially prepared holy symbol | 2,550 gp |
-| Specially prepared holy symbol | 2,550 gp |
-| Specially prepared holy symbol | 2,550 gp |
-| Specially prepared holy symbol | 2,550 gp |
-| Specially prepared shark tooth | 250 gp |
-| Specially prepared dire shark tooth | 650 gp |
-| Gem or crystal | 1,100 gp |
-| Two +3 arrows | 734 gp |
-| — | — |
-| Colorful marbles | 700 gp |
-| Embroidered sash | 650 gp |
-| Alchemically distilled blood | 250 gp |
-| Alchemically purified blood | 750 gp |
-| Phasm essence | 1,050 gp |
-| Rare pigments | 1,500 gp |
-| Alchemical adhesive | 450 gp |
-| — | — |
-| Engraved minotaur horn | 1,650 gp |
-| Carved stone figurine | 650 gp |
-| Four masterwork darts | 1,200 gp |
-| Alchemical adhesive | 25 gp |
-| Calligraphic inscriptions on vellum | 25 gp |
-| Chunk of meteorite | 8,600 gp |
-| Malachite-studded headband | 1,650 gp |
-| Specially prepared mind flayer tentacle | 3,750 gp |
-| Roper sap | 850 gp |
-| Rare pigments | 1,100 gp |
-| — | — |
-| Mirror silvered in Bytopia | 3,750 gp |
-| Miniscule dolls of yourself | 450 gp |
-| Gold wire bent into a creature’s silhouette | 1,100 gp |
-| Fancy marionette | 1,250 gp |
-| Alchemical smelling salts | 1,900 gp |
-| Fine Elysian wine | 7,800 gp |
-| Trapped voidstone | 8,600 gp |
-| Specially prepared blink dog teeth | 1,050 gp |
-| Ruby ring | 6,200 gp |
+| Mordenkainen’s magnificent<br>mansion | Extended | Miniature portal | 1,465 gp |
+| --- | --- | --- | --- |
+|  |  | Trapped fog from Plane of Shadow | 1,050 gp |
+| Mordenkainen’s private<br>sanctum | Extended |  |  |
+|  |  | Specially prepared hair from pegasus or nightmare | 2,200 gp |
+| Mount | Quickened |  |  |
+| Move earth | Enlarged | Rare soils from Elemental Plane of Earth | 1,250 gp |
+| Neutralize poison | Extended | Specially prepared yuan-ti tongue | 750 gp |
+| Nightmare | Heightened +2 | Rare spices | 2,300 gp |
+| Nondetection | Extended | Carved ebony lattice | 700 gp |
+| Nystul’s magic aura | Heightened +3 | Amethyst necklace | 1,350 gp |
+| Obscure object | Extended | Chimera scales | 550 gp |
+| Obscuring mist | Extended | Silver chalice | 250 gp |
+| Open/close | Enlarged | Silver key | 25 gp |
+| Order’s wrath | Empowered | Gear cog from Mechanus | 1,900 gp |
+| Otiluke’s freezing sphere | Empowered | Crystal sphere | 2,700 gp |
+| Otiluke’s resilient sphere | Enlarged | Crystal sphere | 850 gp |
+| Otiluke’s telekinetic sphere | Enlarged | Crystal sphere | 1,650 gp |
+| Otto’s irresistible dance | Silent | Embroidered shoes with gold buttons | 1,650 gp |
+| Overland flight | Extended | Specially prepared dragon wing-hide | 1,050 gp |
+| Owl’s wisdom | Extended | Opal | 450 gp |
+| Mass owl’s wisdom | Extended | Opal | 1,250 gp |
+| Passwall | Extended | Golden miniature shovel | 1,050 gp |
+| Pass without trace | Extended | Cloak of feathers | 250 gp |
+| Permanency | — | — | — |
+| Permanent image | Heightened +2 | Rare pigments | 2,700 gp |
+| Persistent image | Heightened +2 | Rare pigments | 2,300 gp |
+| Phantasmal killer | Heightened +1 | Nightmarish etchings | 850 gp |
+| Phantom steed | Extended | Platinum horseshoe | 650 gp |
+| Phase door | Silent | Jasper-studded key | 1,450 gp |
+| Planar ally | — | — | — |
+| Greater planar ally | — | — | — |
+| Lesser planar ally | — | — | — |
+| Planar binding | Heightened +2 | Silver filigree around magic circle | 2,700 gp |
+| Greater planar binding | Heightened +2 | Gold filigree around magic circle | 3,500 gp |
+| Lesser planar binding | Heightened +2 | Copper filigree around magic circle | 2,300 gp |
+| Plane shift | Quickened | Silk mantle with moonstones | 6,200 gp |
+| Plant growth | Enlarged | Alchemically treated seeds | 650 gp |
+| Poison | Maximized | Wyvern poison | 3,000 gp |
+| Polar ray | Enlarged | Pale sapphire | 1,650 gp |
+| Polymorph | Extended | Druid-tended silkworm cocoon | 850 gp |
+| Polymorph any object | Extended | Alchemically purified mercury | 1,650 gp |
+| Power word blind | Enlarged | Corundum | 1,450 gp |
+| Power word kill | Enlarged | Corundum | 1,850 gp |
+| Power word stun | Enlarged | Corundum | 1,650 gp |
+| Prayer | Widened | Blessed scriptures on vellum | 2,550 gp |
+| Prestidigitation | Enlarged | White silk gloves | 25 gp |
+| Prismatic sphere | Heightened +2 | Diamonds | 3,900 gp |
+| Prismatic spray | Heightened +2 | Diamonds | 3,100 gp |
+| Prismatic wall | Heightened +2 | Diamonds | 3,500 gp |
+| Produce flame | Silent | Ring carved from flint | 250 gp |
+| Programmed image | Heightened +2 | Rare pigments | 2,700 gp |
+| Project image | Extended | Distorted mirror | 1,450 gp |
+| Protection from arrows | Extended | Piece of bulette hide | 450 gp |
+| Protection from chaos | Extended | Powdered platinum | 250 gp |
+| Protection from energy | Extended | Spinels of red (fire), black (acid), green (sonic),<br>blue (electricity), or white (cold) | 650 gp |
+| Protection from evil | Extended |  |  |
+|  |  | Powdered platinum | 250 gp |
+| Protection from good | Extended | Powdered platinum | 250 gp |
+| Protection from law | Extended | Powdered platinum | 250 gp |
+| Protection from spells | Extended | Crushed diamond | 2,150 gp |
+| Prying eyes | Enlarged | Specially prepared beholder eyestalk | 1,050 gp |
+| Greater prying eyes | Enlarged | Specially prepared beholder center eye | 1,650 gp |
+| Purify food and drink | — | — | — |
+| Pyrotechnics | Heightened +2 | Fire source and alchemical accelerants | 1,100 gp |
+| Quench | Enlarged | Water from the extraplanar River Oceanus | 650 gp |
+| Rage | Extended | Fine mead | 650 gp |
+| Rainbow pattern | Heightened +2 | Smoky quartz prism | 1,900 gp |
 
-| Mordenkainen’s magnificent<br>mansion | Extended |
-| --- | --- |
-| Mordenkainen’s private<br>sanctum | Extended |
-| Mount | Quickened |
-| Move earth | Enlarged |
-| Neutralize poison | Extended |
-| Nightmare | Heightened +2 |
-| Nondetection | Extended |
-| Nystul’s magic aura | Heightened +3 |
-| Obscure object | Extended |
-| Obscuring mist | Extended |
-| Open/close | Enlarged |
-| Order’s wrath | Empowered |
-| Otiluke’s freezing sphere | Empowered |
-| Otiluke’s resilient sphere | Enlarged |
-| Otiluke’s telekinetic sphere | Enlarged |
-| Otto’s irresistible dance | Silent |
-| Overland flight | Extended |
-| Owl’s wisdom | Extended |
-| Mass owl’s wisdom | Extended |
-| Passwall | Extended |
-| Pass without trace | Extended |
-| Permanency | — |
-| Permanent image | Heightened +2 |
-| Persistent image | Heightened +2 |
-| Phantasmal killer | Heightened +1 |
-| Phantom steed | Extended |
-| Phase door | Silent |
-| Planar ally | — |
-| Greater planar ally | — |
-| Lesser planar ally | — |
-| Planar binding | Heightened +2 |
-| Greater planar binding | Heightened +2 |
-| Lesser planar binding | Heightened +2 |
-| Plane shift | Quickened |
-| Plant growth | Enlarged |
-| Poison | Maximized |
-| Polar ray | Enlarged |
-| Polymorph | Extended |
-| Polymorph any object | Extended |
-| Power word blind | Enlarged |
-| Power word kill | Enlarged |
-| Power word stun | Enlarged |
-| Prayer | Widened |
-| Prestidigitation | Enlarged |
-| Prismatic sphere | Heightened +2 |
-| Prismatic spray | Heightened +2 |
-| Prismatic wall | Heightened +2 |
-| Produce flame | Silent |
-| Programmed image | Heightened +2 |
-| Project image | Extended |
-| Protection from arrows | Extended |
-| Protection from chaos | Extended |
-| Protection from energy | Extended |
-| Protection from evil | Extended |
-| Protection from good | Extended |
-| Protection from law | Extended |
-| Protection from spells | Extended |
-| Prying eyes | Enlarged |
-| Greater prying eyes | Enlarged |
-| Purify food and drink | — |
-| Pyrotechnics | Heightened +2 |
-| Quench | Enlarged |
-| Rage | Extended |
-| Rainbow pattern | Heightened +2 |
+| Raise dead | — | — | — |
+| --- | --- | --- | --- |
+| Rary’s mnemonic enhancer | — | — | — |
+| Rary’s telepathic bond | Extended | Dragon eggshells | 1,050 gp |
+| Ray of enfeeblement | Enlarged | Ceremonial electrum dagger | 250 gp |
+| Ray of exhaustion | Heightened +1 | Alchemically distilled perspiration | 650 gp |
+| Ray of frost | Enlarged | White marble carved in icicle shape | 25 gp |
+| Read magic | Extended | Mineral prism | 25 gp |
+| Reduce animal | Heightened +3 | Topaz-studded links of iron | 1,950 gp |
+| Reduce person | Heightened +3 | Turquoise-studded links of iron | 1,350 gp |
+| Mass reduce person | Heightened +3 | Turquoise-studded links of iron | 3,150 gp |
+| Refuge | — | — | — |
+| Regenerate | Empowered | Specially prepared troll blood | 3,500 gp |
+| Reincarnate | — | — | — |
+| Remove blindness/deafness | Silent | Pearl-studded circlet | 650 gp |
+| Remove curse | — | — | — |
+| Remove disease | — | — | — |
+| Remove fear | Extended | Alchemically prepared war paint | 250 gp |
+| Remove paralysis | Enlarged | Burning incense | 450 gp |
+| Repel metal or stone | Widened | Druid-tended sapling | 5,550 gp |
+| Repel vermin | Widened | Rare snakeskin | 3,150 gp |
+| Repel wood | Widened | Miniature jeweled lantern | 4,350 gp |
+| Repulsion | Widened | Alchemical-ink tattoo (temporary) | 4,700 gp |
+| Resistance | Extended | Silk cloak | 25 gp |
+| Resist energy | Extended | Spinel of red (fire), black (acid), green (sonic),<br>blue (electricity), or white (cold) | 450 gp |
+| Restoration | — |  |  |
+|  |  | — | — |
+| Greater restoration | — | — | — |
+| Lesser restoration | Empowered | Alchemical balm | 1,100 gp |
+| Resurrection | — | — | — |
+| Reverse gravity | Quickened | Lodestone mined in Pandemonium | 7,400 gp |
+| Righteous might | Extended | Ritually prepared holy symbol | 1,050 gp |
+| Rope trick | Extended | Rope braided from spider silk | 450 gp |
+| Rusting grasp | Empowered | Ornate mithral gauntlet | 1,900 gp |
+| Sanctuary | Heightened +2 | Jasper necklace | 700 gp |
+| Scare | Extended | Ritually prepared bone from corporeal undead | 450 gp |
+| Scintillating pattern | Widened | Pearlescent prism | 5,550 gp |
+| Scorching ray | Empowered | Ruby from Elemental Plane of Fire | 1,100 gp |
+| Screen | Heightened +2 | Embroidered gauze scrim | 3,500 gp |
+| Scrying | Heightened +3 | Alchemically purified nitric acid | 3,150 gp |
+| Greater scrying | Heightened +2 | Alchemically purified nitric acid | 3,100 gp |
+| Sculpt sound | Enlarged | Rare clay | 650 gp |
+| Searing light | Maximized | Yellow topaz | 2,550 gp |
+| Secret page | — | — | — |
+| See invisibility | Extended | Powdered turquoise | 450 gp |
+| Seeming | Heightened +2 | Coral figurines | 2,300 gp |
+| Sending | — | — | — |
+| Sepia snake sigil | Heightened +2 | Powdered amber | 2,000 gp |
+| Sequester | Extended | Alchemical ointment | 1,450 gp |
+| Shades | Heightened +1 | Pearl from Plane of Shadow | 1,850 gp |
+| Shadow conjuration | Heightened +1 | Pearl from Plane of Shadow | 850 gp |
+| Greater shadow conjuration | Heightened +1 | Pearl from Plane of Shadow | 1,450 gp |
+| Shadow evocation | Heightened +1 | Diamond from Plane of Shadow | 1,050 gp |
+| Greater shadow evocation | Heightened +1 | Diamond from Plane of Shadow | 1,650 gp |
+| Shadow walk | Extended | Black tourmaline | 1,250 gp |
+| Shambler | Empowered | Rare herbs | 3,900 gp |
+| Shapechange | Extended | Aquamarine circlet | 1,850 gp |
+| Shatter | Widened | Carved crystal cubes | 1,950 gp |
+| Shield | Quickened | Jeweled bracelet | 2,200 gp |
+| Shield of faith | Extended | Ritually prepared parchment | 250 gp |
+| Shield of law | Extended | Shield with +1 enhancement bonus | 1,153 gp |
+| Shield other | Enlarged | Two emerald and platinum rings | 550 gp |
+| Shillelagh | Extended | Druid-tended oak club or quarterstaff | 250 gp |
+| Shocking grasp | Maximized | Ornate electrum gauntlet | 1,350 gp |
+| Shout | Widened | Ornate platinum gong | 3,150 gp |
+| Greater shout | Widened | Ornate platinum trumpet | 5,550 gp |
+| Shrink item | Extended | Alchemically purified mica | 650 gp |
+| Silence | Silent | Silver mask | 450 gp |
 
-| Miniature portal | 1,465 gp |
-| --- | --- |
-| Trapped fog from Plane of Shadow | 1,050 gp |
-| Specially prepared hair from pegasus or nightmare | 2,200 gp |
-| Rare soils from Elemental Plane of Earth | 1,250 gp |
-| Specially prepared yuan-ti tongue | 750 gp |
-| Rare spices | 2,300 gp |
-| Carved ebony lattice | 700 gp |
-| Amethyst necklace | 1,350 gp |
-| Chimera scales | 550 gp |
-| Silver chalice | 250 gp |
-| Silver key | 25 gp |
-| Gear cog from Mechanus | 1,900 gp |
-| Crystal sphere | 2,700 gp |
-| Crystal sphere | 850 gp |
-| Crystal sphere | 1,650 gp |
-| Embroidered shoes with gold buttons | 1,650 gp |
-| Specially prepared dragon wing-hide | 1,050 gp |
-| Opal | 450 gp |
-| Opal | 1,250 gp |
-| Golden miniature shovel | 1,050 gp |
-| Cloak of feathers | 250 gp |
-| — | — |
-| Rare pigments | 2,700 gp |
-| Rare pigments | 2,300 gp |
-| Nightmarish etchings | 850 gp |
-| Platinum horseshoe | 650 gp |
-| Jasper-studded key | 1,450 gp |
-| — | — |
-| — | — |
-| — | — |
-| Silver filigree around magic circle | 2,700 gp |
-| Gold filigree around magic circle | 3,500 gp |
-| Copper filigree around magic circle | 2,300 gp |
-| Silk mantle with moonstones | 6,200 gp |
-| Alchemically treated seeds | 650 gp |
-| Wyvern poison | 3,000 gp |
-| Pale sapphire | 1,650 gp |
-| Druid-tended silkworm cocoon | 850 gp |
-| Alchemically purified mercury | 1,650 gp |
-| Corundum | 1,450 gp |
-| Corundum | 1,850 gp |
-| Corundum | 1,650 gp |
-| Blessed scriptures on vellum | 2,550 gp |
-| White silk gloves | 25 gp |
-| Diamonds | 3,900 gp |
-| Diamonds | 3,100 gp |
-| Diamonds | 3,500 gp |
-| Ring carved from flint | 250 gp |
-| Rare pigments | 2,700 gp |
-| Distorted mirror | 1,450 gp |
-| Piece of bulette hide | 450 gp |
-| Powdered platinum | 250 gp |
-| Spinels of red (fire), black (acid), green (sonic),<br>blue (electricity), or white (cold) | 650 gp |
-| Powdered platinum | 250 gp |
-| Powdered platinum | 250 gp |
-| Powdered platinum | 250 gp |
-| Crushed diamond | 2,150 gp |
-| Specially prepared beholder eyestalk | 1,050 gp |
-| Specially prepared beholder center eye | 1,650 gp |
-| — | — |
-| Fire source and alchemical accelerants | 1,100 gp |
-| Water from the extraplanar River Oceanus | 650 gp |
-| Fine mead | 650 gp |
-| Smoky quartz prism | 1,900 gp |
-
-| Raise dead | — |
-| --- | --- |
-| Rary’s mnemonic enhancer | — |
-| Rary’s telepathic bond | Extended |
-| Ray of enfeeblement | Enlarged |
-| Ray of exhaustion | Heightened +1 |
-| Ray of frost | Enlarged |
-| Read magic | Extended |
-| Reduce animal | Heightened +3 |
-| Reduce person | Heightened +3 |
-| Mass reduce person | Heightened +3 |
-| Refuge | — |
-| Regenerate | Empowered |
-| Reincarnate | — |
-| Remove blindness/deafness | Silent |
-| Remove curse | — |
-| Remove disease | — |
-| Remove fear | Extended |
-| Remove paralysis | Enlarged |
-| Repel metal or stone | Widened |
-| Repel vermin | Widened |
-| Repel wood | Widened |
-| Repulsion | Widened |
-| Resistance | Extended |
-| Resist energy | Extended |
-| Restoration | — |
-| Greater restoration | — |
-| Lesser restoration | Empowered |
-| Resurrection | — |
-| Reverse gravity | Quickened |
-| Righteous might | Extended |
-| Rope trick | Extended |
-| Rusting grasp | Empowered |
-| Sanctuary | Heightened +2 |
-| Scare | Extended |
-| Scintillating pattern | Widened |
-| Scorching ray | Empowered |
-| Screen | Heightened +2 |
-| Scrying | Heightened +3 |
-| Greater scrying | Heightened +2 |
-| Sculpt sound | Enlarged |
-| Searing light | Maximized |
-| Secret page | — |
-| See invisibility | Extended |
-| Seeming | Heightened +2 |
-| Sending | — |
-| Sepia snake sigil | Heightened +2 |
-| Sequester | Extended |
-| Shades | Heightened +1 |
-| Shadow conjuration | Heightened +1 |
-| Greater shadow conjuration | Heightened +1 |
-| Shadow evocation | Heightened +1 |
-| Greater shadow evocation | Heightened +1 |
-| Shadow walk | Extended |
-| Shambler | Empowered |
-| Shapechange | Extended |
-| Shatter | Widened |
-| Shield | Quickened |
-| Shield of faith | Extended |
-| Shield of law | Extended |
-| Shield other | Enlarged |
-| Shillelagh | Extended |
-| Shocking grasp | Maximized |
-| Shout | Widened |
-| Greater shout | Widened |
-| Shrink item | Extended |
-| Silence | Silent |
-
-| — | — |
-| --- | --- |
-| — | — |
-| Dragon eggshells | 1,050 gp |
-| Ceremonial electrum dagger | 250 gp |
-| Alchemically distilled perspiration | 650 gp |
-| White marble carved in icicle shape | 25 gp |
-| Mineral prism | 25 gp |
-| Topaz-studded links of iron | 1,950 gp |
-| Turquoise-studded links of iron | 1,350 gp |
-| Turquoise-studded links of iron | 3,150 gp |
-| — | — |
-| Specially prepared troll blood | 3,500 gp |
-| — | — |
-| Pearl-studded circlet | 650 gp |
-| — | — |
-| — | — |
-| Alchemically prepared war paint | 250 gp |
-| Burning incense | 450 gp |
-| Druid-tended sapling | 5,550 gp |
-| Rare snakeskin | 3,150 gp |
-| Miniature jeweled lantern | 4,350 gp |
-| Alchemical-ink tattoo (temporary) | 4,700 gp |
-| Silk cloak | 25 gp |
-| Spinel of red (fire), black (acid), green (sonic),<br>blue (electricity), or white (cold) | 450 gp |
-| — | — |
-| — | — |
-| Alchemical balm | 1,100 gp |
-| — | — |
-| Lodestone mined in Pandemonium | 7,400 gp |
-| Ritually prepared holy symbol | 1,050 gp |
-| Rope braided from spider silk | 450 gp |
-| Ornate mithral gauntlet | 1,900 gp |
-| Jasper necklace | 700 gp |
-| Ritually prepared bone from corporeal undead | 450 gp |
-| Pearlescent prism | 5,550 gp |
-| Ruby from Elemental Plane of Fire | 1,100 gp |
-| Embroidered gauze scrim | 3,500 gp |
-| Alchemically purified nitric acid | 3,150 gp |
-| Alchemically purified nitric acid | 3,100 gp |
-| Rare clay | 650 gp |
-| Yellow topaz | 2,550 gp |
-| — | — |
-| Powdered turquoise | 450 gp |
-| Coral figurines | 2,300 gp |
-| — | — |
-| Powdered amber | 2,000 gp |
-| Alchemical ointment | 1,450 gp |
-| Pearl from Plane of Shadow | 1,850 gp |
-| Pearl from Plane of Shadow | 850 gp |
-| Pearl from Plane of Shadow | 1,450 gp |
-| Diamond from Plane of Shadow | 1,050 gp |
-| Diamond from Plane of Shadow | 1,650 gp |
-| Black tourmaline | 1,250 gp |
-| Rare herbs | 3,900 gp |
-| Aquamarine circlet | 1,850 gp |
-| Carved crystal cubes | 1,950 gp |
-| Jeweled bracelet | 2,200 gp |
-| Ritually prepared parchment | 250 gp |
-| Shield with +1 enhancement bonus | 1,153 gp |
-| Two emerald and platinum rings | 550 gp |
-| Druid-tended oak club or quarterstaff | 250 gp |
-| Ornate electrum gauntlet | 1,350 gp |
-| Ornate platinum gong | 3,150 gp |
-| Ornate platinum trumpet | 5,550 gp |
-| Alchemically purified mica | 650 gp |
-| Silver mask | 450 gp |
-
-| Silent image | Heightened +2 |
-| --- | --- |
-| Simulacrum | — |
-| Slay living | Heightened +3 |
-| Sleep | Heightened +2 |
-| Sleet storm | Extended |
-| Slow | Heightened +2 |
-| Snare | — |
-| Soften earth and stone | Enlarged |
-| Solid fog | Quickened |
-| Song of discord | Widened |
-| Soul bind | — |
-| Sound burst | Heightened +1 |
-| Speak with animals | Extended |
-| Speak with dead | Heightened +3 |
-| Speak with plants | Extended |
-| Spectral hand | Enlarged |
-| Spell immunity | Extended |
-| Greater spell immunity | Extended |
-| Spell resistance | Extended |
-| Spellstaff | — |
-| Spell turning | Empowered |
-| Spider climb | Extended |
-| Spike growth | Heightened +2 |
-| Spike stones | Heightened +2 |
-| Spiritual weapon | Enlarged |
-| Statue | Extended |
-| Status | Extended |
-| Stinking cloud | Empowered |
-| Stone shape | — |
-| Stoneskin | Extended |
-| Stone tell | Extended |
-| Stone to flesh | — |
-| Storm of vengeance | Empowered |
-| Suggestion | Heightened +2 |
-| Mass suggestion | Heightened +2 |
-| Summon instrument | — |
-| Summon monster I | Extended |
-| Summon monster II | Empowered |
-| Summon monster III | Empowered |
-| Summon monster IV | Empowered |
-| Summon monster V | Empowered |
-| Summon monster VI | Empowered |
-| Summon monster VII | Empowered |
-| Summon monster VIII | Empowered |
-| Summon monster IX | Empowered |
-| Summon nature’s ally I | Extended |
-| Summon nature’s ally II | Empowered |
-| Summon nature’s ally III | Empowered |
-| Summon nature’s ally IV | Empowered |
-| Summon nature’s ally V | Empowered |
-| Summon nature’s ally VI | Empowered |
-| Summon nature’s ally VII | Empowered |
-| Summon nature’s ally VIII | Empowered |
-| Summon nature’s ally IX | Empowered |
-| Summon swarm | Extended |
-| Sunbeam | Widened |
-| Sunburst | Widened |
-| Symbol of death | Heightened +2 |
-| Symbol of fear | Heightened +2 |
-| Symbol of insanity | Heightened +2 |
-| Symbol of pain | Heightened +2 |
-| Symbol of persuasion | Heightened +2 |
-| Symbol of sleep | Heightened +2 |
-| Symbol of stunning | Heightened +2 |
-| Symbol of weakness | Heightened +2 |
-| Sympathetic vibration | Extended |
-| Sympathy | Extended |
-
-| Rare pigments | 700 gp |
-| --- | --- |
-| — | — |
-| Obsidian headpiece | 3,750 gp |
-| Alchemical dreamwisp dust | 700 gp |
-| Hollow ivory bottle | 650 gp |
-| Liquid amber | 1,500 gp |
-| — | — |
-| Specially prepared mud from Hades | 450 gp |
-| Cloudy diamonds | 4,600 gp |
-| Rune-carved conch shell | 3,750 gp |
-| — | — |
-| Bone whistle | 450 gp |
-| Animal mask | 250 gp |
-| Golden caduceus | 2,550 gp |
-| Jade-studded mask | 650 gp |
-| Phosphor-limned glove | 450 gp |
-| Moonstone | 850 gp |
-| Moonstone | 1,650 gp |
-| Rakshasa claw | 1,050 gp |
-| — | — |
-| Zircon | 3,100 gp |
-| Drider fur | 450 gp |
-| Carved basalt dagger | 1,500 gp |
-| Carved obsidian dagger | 1,900 gp |
-| Masterwork version of weapon | varies |
-| Limestone figurine | 1,450 gp |
-| Electrum headband | 450 gp |
-| Sulfur from Elemental Plane of Fire | 1,500 gp |
-| — | — |
-| Diamond dust | 1,300 gp |
-| Stone mask | 1,250 gp |
-| — | — |
-| Heartwood from oak split by lightning | 3,900 gp |
-| Druid-tended honey | 1,500 gp |
-| Druid-tended honey | 2,700 gp |
-| — | — |
-| Pearl | 250 gp |
-| Pearl | 1,100 gp |
-| Pearl | 1,500 gp |
-| Pearl | 1,900 gp |
-| Pearl | 2,300 gp |
-| Pearl | 2,700 gp |
-| Pearl | 3,100 gp |
-| Pearl | 3,500 gp |
-| Pearl | 3,900 gp |
-| Druid-tended mistletoe | 250 gp |
-| Druid-tended mistletoe | 1,100 gp |
-| Druid-tended mistletoe | 1,500 gp |
-| Druid-tended mistletoe | 1,900 gp |
-| Druid-tended mistletoe | 2,300 gp |
-| Druid-tended mistletoe | 2,700 gp |
-| Druid-tended mistletoe | 3,100 gp |
-| Druid-tended mistletoe | 3,500 gp |
-| Druid-tended mistletoe | 3,900 gp |
-| Rune-embroidered red cloth | 450 gp |
-| Javelin with phosphorus runes | 4,950 gp |
-| Sunstone carved into graven image | 5,550 gp |
-| Powdered diamond and opal | 13,500 gp |
-| Powdered diamond and opal | 3,700 gp |
-| Powdered diamond and opal | 8,500 gp |
-| Powdered diamond and opal | 3,300 gp |
-| Powdered diamond and opal | 7,700 gp |
-| Powdered diamond and opal | 3,300 gp |
-| Powdered diamond and opal | 8,100 gp |
-| Powdered diamond and opal | 8,100 gp |
-| Set of masterwork tuning forks | 1,250 gp |
-| Crushed pearls | 2,150 gp |
+| Silent image | Heightened +2 | Rare pigments | 700 gp |
+| --- | --- | --- | --- |
+| Simulacrum | — | — | — |
+| Slay living | Heightened +3 | Obsidian headpiece | 3,750 gp |
+| Sleep | Heightened +2 | Alchemical dreamwisp dust | 700 gp |
+| Sleet storm | Extended | Hollow ivory bottle | 650 gp |
+| Slow | Heightened +2 | Liquid amber | 1,500 gp |
+| Snare | — | — | — |
+| Soften earth and stone | Enlarged | Specially prepared mud from Hades | 450 gp |
+| Solid fog | Quickened | Cloudy diamonds | 4,600 gp |
+| Song of discord | Widened | Rune-carved conch shell | 3,750 gp |
+| Soul bind | — | — | — |
+| Sound burst | Heightened +1 | Bone whistle | 450 gp |
+| Speak with animals | Extended | Animal mask | 250 gp |
+| Speak with dead | Heightened +3 | Golden caduceus | 2,550 gp |
+| Speak with plants | Extended | Jade-studded mask | 650 gp |
+| Spectral hand | Enlarged | Phosphor-limned glove | 450 gp |
+| Spell immunity | Extended | Moonstone | 850 gp |
+| Greater spell immunity | Extended | Moonstone | 1,650 gp |
+| Spell resistance | Extended | Rakshasa claw | 1,050 gp |
+| Spellstaff | — | — | — |
+| Spell turning | Empowered | Zircon | 3,100 gp |
+| Spider climb | Extended | Drider fur | 450 gp |
+| Spike growth | Heightened +2 | Carved basalt dagger | 1,500 gp |
+| Spike stones | Heightened +2 | Carved obsidian dagger | 1,900 gp |
+| Spiritual weapon | Enlarged | Masterwork version of weapon | varies |
+| Statue | Extended | Limestone figurine | 1,450 gp |
+| Status | Extended | Electrum headband | 450 gp |
+| Stinking cloud | Empowered | Sulfur from Elemental Plane of Fire | 1,500 gp |
+| Stone shape | — | — | — |
+| Stoneskin | Extended | Diamond dust | 1,300 gp |
+| Stone tell | Extended | Stone mask | 1,250 gp |
+| Stone to flesh | — | — | — |
+| Storm of vengeance | Empowered | Heartwood from oak split by lightning | 3,900 gp |
+| Suggestion | Heightened +2 | Druid-tended honey | 1,500 gp |
+| Mass suggestion | Heightened +2 | Druid-tended honey | 2,700 gp |
+| Summon instrument | — | — | — |
+| Summon monster I | Extended | Pearl | 250 gp |
+| Summon monster II | Empowered | Pearl | 1,100 gp |
+| Summon monster III | Empowered | Pearl | 1,500 gp |
+| Summon monster IV | Empowered | Pearl | 1,900 gp |
+| Summon monster V | Empowered | Pearl | 2,300 gp |
+| Summon monster VI | Empowered | Pearl | 2,700 gp |
+| Summon monster VII | Empowered | Pearl | 3,100 gp |
+| Summon monster VIII | Empowered | Pearl | 3,500 gp |
+| Summon monster IX | Empowered | Pearl | 3,900 gp |
+| Summon nature’s ally I | Extended | Druid-tended mistletoe | 250 gp |
+| Summon nature’s ally II | Empowered | Druid-tended mistletoe | 1,100 gp |
+| Summon nature’s ally III | Empowered | Druid-tended mistletoe | 1,500 gp |
+| Summon nature’s ally IV | Empowered | Druid-tended mistletoe | 1,900 gp |
+| Summon nature’s ally V | Empowered | Druid-tended mistletoe | 2,300 gp |
+| Summon nature’s ally VI | Empowered | Druid-tended mistletoe | 2,700 gp |
+| Summon nature’s ally VII | Empowered | Druid-tended mistletoe | 3,100 gp |
+| Summon nature’s ally VIII | Empowered | Druid-tended mistletoe | 3,500 gp |
+| Summon nature’s ally IX | Empowered | Druid-tended mistletoe | 3,900 gp |
+| Summon swarm | Extended | Rune-embroidered red cloth | 450 gp |
+| Sunbeam | Widened | Javelin with phosphorus runes | 4,950 gp |
+| Sunburst | Widened | Sunstone carved into graven image | 5,550 gp |
+| Symbol of death | Heightened +2 | Powdered diamond and opal | 13,500 gp |
+| Symbol of fear | Heightened +2 | Powdered diamond and opal | 3,700 gp |
+| Symbol of insanity | Heightened +2 | Powdered diamond and opal | 8,500 gp |
+| Symbol of pain | Heightened +2 | Powdered diamond and opal | 3,300 gp |
+| Symbol of persuasion | Heightened +2 | Powdered diamond and opal | 7,700 gp |
+| Symbol of sleep | Heightened +2 | Powdered diamond and opal | 3,300 gp |
+| Symbol of stunning | Heightened +2 | Powdered diamond and opal | 8,100 gp |
+| Symbol of weakness | Heightened +2 | Powdered diamond and opal | 8,100 gp |
+| Sympathetic vibration | Extended | Set of masterwork tuning forks | 1,250 gp |
+| Sympathy | Extended | Crushed pearls | 2,150 gp |
 
 | Tasha’s hideous laughter | Enlarged |
 | --- | --- |
@@ -11747,21 +11299,15 @@ Table 6–5: Sanity Loss from Creatures
 
 —————————————
 
-| Monster Type | Up to Tiny | Small |
-| --- | --- | --- |
-| Aberration, dragon, ooze, outsider, undead | 1/1d4 | 1/1d4 |
-| Elemental, fey, plant, vermin | 0/1d4 | 1/1d4 |
-| Construct, giant, magical beast,<br>monstrous humanoid | 0/1 | 0/1d4 |
-| Animal, humanoid | 0/0[^p196-1] | 0/1[^p196-1] |
-
 Monster Size —————————————
 
-| Medium | Large | Huge | Gargantuan | Colossal |
-| --- | --- | --- | --- | --- |
-| 1/1d6 | 1/1d10 | 1d4/1d10 | 1d6/1d10 | 1d6/2d10 |
-| 1/1d6 | 1/1d8 | 1/1d10 | 1d4/1d10 | 1d4/2d6 |
-| 0/1d6 | 1/1d6 | 2/2d6 | 2/2d6 | 3/3d6 |
-| 0/1[^p196-1] | 0/1d4[^p196-1] | 0/1d4 | 0/1d4 | 0/1d6 |
+| Monster Type | Up to Tiny | Small | Medium | Large | Huge | Gargantuan | Colossal |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Aberration, dragon, ooze, outsider, undead | 1/1d4 | 1/1d4 | 1/1d6 | 1/1d10 | 1d4/1d10 | 1d6/1d10 | 1d6/2d10 |
+| Elemental, fey, plant, vermin | 0/1d4 | 1/1d4 | 1/1d6 | 1/1d8 | 1/1d10 | 1d4/1d10 | 1d4/2d6 |
+| Construct, giant, magical beast,<br>monstrous humanoid | 0/1 | 0/1d4 | 0/1d6 | 1/1d6 | 2/2d6 | 2/2d6 | 3/3d6 |
+|  |  |  | 0/1[^p196-1] | 0/1d4[^p196-1] | 0/1d4 | 0/1d4 | 0/1d6 |
+| Animal, humanoid | 0/0[^p196-1] | 0/1[^p196-1] |  |  |  |  |  |
 
 appearance
 
@@ -11972,20 +11518,20 @@ Table 6–8: Duration of Temporary Insanity
 | --- | --- | --- |
 | 01–80 | Short-term | 1d10+4 rounds |
 | 81–100 | Long-term | 1d10×10 hours |
-| 6–9:<br>d% | Short-Term Temporary<br>Effect | Insanity Effects |
+| Table 6–9:<br>d% | Short-Term Temporary<br>Effect | Insanity Effects |
 | 01–20 | Character faints (can be<br>action taking 1 round; thereafter,<br>shaken until duration expires). | awakened by vigorous<br>character is |
 | 21–30 | Character has a screaming fi | t. |
 | 31–40 | Character flees in panic. |  |
 | 41–50 | Character shows physical<br>outburst (laughing, crying, | hysterics or emotional<br>and so on). |
-| 51–55 | Character babbles in incoherent<br>logorrhea (a torrent of coherent | rapid speech<br>speech). |
+| 51–55 | Character babbles in incoherent<br>logorrhea (a torrent of coherent | rapid speech or in<br>speech). |
 | 56–60 | Character gripped by intense<br>rooting her to the spot. | phobia, perhaps |
-| 61–65 | Character becomes homicidal,<br>nearest person as efficiently | dealing harm<br>as possible. |
-| 66–70 | Character has hallucinations<br>at the discretion of the DM). | or delusions |
-| 71–75 | Character gripped with<br>(saying or doing whatever | echopraxia or echolalia<br>those nearby say or |
-| 76–80 | Character gripped with strange<br>desire (dirt, slime, cannibalism, | or deviant<br>and so on). |
+| 61–65 | Character becomes homicidal,<br>nearest person as efficiently | dealing harm to<br>as possible. |
+| 66–70 | Character has hallucinations<br>at the discretion of the DM). | or delusions (details |
+| 71–75 | Character gripped with<br>(saying or doing whatever | echopraxia or echolalia<br>those nearby say or do). |
+| 76–80 | Character gripped with strange<br>desire (dirt, slime, cannibalism, | or deviant eating<br>and so on). |
 | 81–90 | Character falls into a stupor<br>position, oblivious to events | (assumes fetal<br>around her). |
-| 91–99 | Character becomes catatonic<br>no will or interest; may be led<br>actions but takes no independent | (can stand but<br>or forced to<br>action). |
-| 100 | Roll on Table 6–10: Long-Term | Temporary |
+| 91–99 | Character becomes catatonic<br>no will or interest; may be led<br>actions but takes no independent | (can stand but has<br>or forced to simple<br>action). |
+| 100 | Roll on Table 6–10: Long-Term | Temporary Insanity |
 
 Effects.
 
@@ -12667,30 +12213,31 @@ Table 6–13: Alternative Experience Point Progression
 
 Class Cross-Class
 
-| Character |  | Skill Max | Skill Max |  | Ability Score |
-| --- | --- | --- | --- | --- | --- |
-| Level | XP | Ranks | Ranks | Feats | Increases |
-| 1st | 0 | 4 | 2 | 1st | — |
-| 2nd | 1,000 | 5 | 2-1/2 | — | — |
-| 3rd | 3,000 | 6 | 3 | 2nd | — |
-| 4th | 6,000 | 7 | 3-1/2 | — | 1st |
-| 5th | 10,000 | 8 | 4 | — | — |
-| 6th | 16,000 | 9 | 4-1/2 | 3rd | — |
-| 7th | 24,000 | 10 | 5 | — | — |
-| 8th | 36,000 | 11 | 5-1/2 | — | 2nd |
-| 9th | 52,000 | 12 | 6 | 4th | — |
-| 10th | 76,000 | 13 | 6-1/2 | — | — |
-| 11th | 110,000 | 14 | 7 | — | — |
-| 12th | 160,000 | 15 | 7-1/2 | 5th | 3rd |
-| 13th | 220,000 | 16 | 8 | — | — |
-| 14th | 320,000 | 17 | 8-1/2 | — | — |
-| 15th | 440,000 | 18 | 9 | 6th | — |
-| 16th | 640,000 | 19 | 9-1/2 | — | 4th |
-| 17th | 890,000 | 20 | 10 | — | — |
-| 18th | 1,300,000 | 21 | 10-1/2 | 7th | — |
-| 19th | 1,800,000 | 22 | 11 | — | — |
-| 20th | 2,600,000 | 23 | 11-1/2 | — | 5th |
-| XP to go<br>needs 1,000,000 XP (500,000 × 2) to go from 20th level to 21st<br>level (2,600,000 XP to 3,600,000 XP). | from 18th | to 19th level | (1,800,000 | minus | 1,300,000), he |
+| Character |  | Skill Max | Skill Max |  | Ability Score |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | XP | Ranks | Ranks | Feats | Increases |  |  |  |  |
+| 1st | 0 | 4 | 2 | 1st | — |  |  |  |  |
+| 2nd | 1,000 | 5 | 2-1/2 | — | — |  |  |  |  |
+| 3rd | 3,000 | 6 | 3 | 2nd | — |  |  |  |  |
+| 4th | 6,000 | 7 | 3-1/2 | — | 1st |  |  |  |  |
+| 5th | 10,000 | 8 | 4 | — | — |  |  |  |  |
+| 6th | 16,000 | 9 | 4-1/2 | 3rd | — |  |  |  |  |
+| 7th | 24,000 | 10 | 5 | — | — |  |  |  |  |
+| 8th | 36,000 | 11 | 5-1/2 | — | 2nd | Monster CR | XP Award | Monster CR | XP Award |
+| 9th | 52,000 | 12 | 6 | 4th | — | 1 | 300 | 11 | 14,000 |
+| 10th | 76,000 | 13 | 6-1/2 | — | — | 2 | 600 | 12 | 19,000 |
+| 11th | 110,000 | 14 | 7 | — | — | 3 | 900 | 13 | 29,000 |
+| 12th | 160,000 | 15 | 7-1/2 | 5th | 3rd | 4 | 1,200 | 14 | 38,000 |
+| 13th | 220,000 | 16 | 8 | — | — | 5 | 1,800 | 15 | 58,000 |
+| 14th | 320,000 | 17 | 8-1/2 | — | — | 6 | 2,400 | 16 | 77,000 |
+| 15th | 440,000 | 18 | 9 | 6th | — | 7 | 3,600 | 17 | 120,000 |
+| 16th | 640,000 | 19 | 9-1/2 | — | 4th | 8 | 4,800 | 18 | 150,000 |
+| 17th | 890,000 | 20 | 10 | — | — | 9 | 7,200 | 19 | 230,000 |
+| 18th | 1,300,000 | 21 | 10-1/2 | 7th | — | 10 | 9,600 | 20 | 310,000 |
+| 19th | 1,800,000 | 22 | 11 | — | — |  |  |  |  |
+|  |  |  |  |  |  | For monsters<br>a monster of that CR minus 2. For instance, a CR 22 monster is<br>worth twice as much as a CR 20 monster, or 620,000 XP. | beyond CR 20, | simply double the XP | reward for |
+| 20th | 2,600,000 | 23 | 11-1/2 | — | 5th |  |  |  |  |
+| XP to go<br>needs 1,000,000 XP (500,000 × 2) to go from 20th level to 21st<br>level (2,600,000 XP to 3,600,000 XP). | from 18th | to 19th level | (1,800,000 | minus | 1,300,000), he |  |  |  |  |
 
 Experienced players may be alarmed—the XP totals on Table 6–13 are big numbers. But XP awards per monster are commensurately larger (see Table 6–14: Experience Award [Single Monster], below). Regardless of a character’s level relative to the rest of the party, he gets the same numerical XP award, so the math at the end of the night is a lot easier. Table 2–6 on page 38 of the Dungeon Master’s Guide is no longer used. Monsters just have flat XP awards, which are divided up among the participants.
 
@@ -12701,20 +12248,6 @@ It still takes thirteen encounters or so to attain a new level. There’s still 
 Table 6–14 gives the award for a typical monster of each CR, irrespective of character or party level.
 
 Table 6–14: Experience Award (Single Monster)
-
-| Monster CR | XP Award | Monster CR | XP Award |
-| --- | --- | --- | --- |
-| 1 | 300 | 11 | 14,000 |
-| 2 | 600 | 12 | 19,000 |
-| 3 | 900 | 13 | 29,000 |
-| 4 | 1,200 | 14 | 38,000 |
-| 5 | 1,800 | 15 | 58,000 |
-| 6 | 2,400 | 16 | 77,000 |
-| 7 | 3,600 | 17 | 120,000 |
-| 8 | 4,800 | 18 | 150,000 |
-| 9 | 7,200 | 19 | 230,000 |
-| 10 | 9,600 | 20 | 310,000 |
-| For monsters<br>a monster of that CR minus 2. For instance, a CR 22 monster is<br>worth twice as much as a CR 20 monster, or 620,000 XP. | beyond CR 20, | simply double the XP | reward for |
 
 ## CRAFTING MAGIC ITEMS
 

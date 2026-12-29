@@ -4096,7 +4096,7 @@ SUMMON SEELIE ALLY
 </tr>
 <tr>
 <td>Seelie:</td>
-<td>Pixie (can&#x27;t cast Otto&#x27;s irresistible dance; with<br>sleep arrows, but not memory loss arrows)</td>
+<td>Pixie (can't cast Otto's irresistible dance; with<br>sleep arrows, but not memory loss arrows)</td>
 </tr>
 <tr>
 <td></td>
@@ -4130,7 +4130,7 @@ SUMMON SEELIE ALLY
 </tr>
 <tr>
 <td></td>
-<td>Will o&#x27; wisp</td>
+<td>Will o' wisp</td>
 </tr>
 </table>
 

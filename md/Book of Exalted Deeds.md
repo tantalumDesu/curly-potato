@@ -1061,21 +1061,24 @@ half as much, and a Large weapon weighs twice as much.
 
 Table 3–2: Ravages
 
-| Ravage | Type | Initial |
-| --- | --- | --- |
-| Golden ice | Contact DC 14 | 1d6 Dex |
-| Celestial lightsblood | Ingested DC 20 | 1d4 Dex |
-| Jade water | Injury DC 14 | 1d4 Wis |
-| Purified couatl venom | Injury DC 16 | 2d4 Str |
-| Unicorn blood | Injury DC 17 | 1d3 Str |
-| Table 3–3: Afflictions |  |  |
-| Affliction | Infection | DC |
-| Eternal torpor | Contact | 14 |
-| Consuming passion | Contact | 17 |
-| Depraved decadence | Ingested | 18 |
-| Pride in vain | Ingested | 20 |
-| Raging desire | Inhaled | 15 |
-| Haunting conscience<br>unconsciousness as its initial damage, is also not inherently evil<br>to use. | Inhaled | 16 |
+1d4 Str 500 gp
+
+| Ravage | Type | Initial |  |  |
+| --- | --- | --- | --- | --- |
+| Golden ice | Contact DC 14 | 1d6 Dex |  |  |
+| Celestial lightsblood | Ingested DC 20 | 1d4 Dex |  |  |
+| Jade water | Injury DC 14 | 1d4 Wis |  |  |
+| Purified couatl venom | Injury DC 16 | 2d4 Str |  |  |
+| Unicorn blood | Injury DC 17 | 1d3 Str |  |  |
+| Table 3–3: Afflictions |  |  |  |  |
+| Affliction | Infection | DC | Incubation | Damage |
+| Eternal torpor | Contact | 14 | 1 day | 1d6 Dex |
+| Consuming passion | Contact | 17 | 1d3 days | 1d4 Int |
+| Depraved decadence | Ingested | 18 | 1d6 days | 1d4 Str |
+| Pride in vain | Ingested | 20 | 1 day | 1d6 Cha |
+| Raging desire | Inhaled | 15 | 1 day | 1d3 Con |
+| Haunting conscience<br>unconsciousness as its initial damage, is also not inherently evil<br>to use. | Inhaled | 16 | 1d3 days | 1d4 Wis |
+|  |  |  | Table 3–2 or Table 3–3, plus its Charisma<br>mental or evil undead takes an extra 1 point of damage, and an<br>evil outsider or an evil cleric of an evil deity takes an extra | bonus. An evil ele- |
 
 | Secondary Damage | Price |
 | --- | --- |
@@ -1096,16 +1099,6 @@ In contrast to most diseases and poisons, all ravages and afflictions are supern
 Ravages can be crafted or purchased, just like poisons. Afflictions can be brought upon an evil creature through the use of the affliction spell (see Chapter 6: Magic), and particularly holy sites or relics might afflict evil creatures that enter or touch them. Spells that negate poison and disease function against ravages and afflictions, but they require the caster to make a caster level check against the save DC of the ravage or affliction in order to successfully negate it.
 
 Ravages and afflictions deal damage only to evil creatures. Any evil creature takes damage equal to that listed on either
-
-| Incubation | Damage |
-| --- | --- |
-| 1 day | 1d6 Dex |
-| 1d3 days | 1d4 Int |
-| 1d6 days | 1d4 Str |
-| 1 day | 1d6 Cha |
-| 1 day | 1d3 Con |
-| 1d3 days | 1d4 Wis |
-| Table 3–2 or Table 3–3, plus its Charisma<br>mental or evil undead takes an extra 1 point of damage, and an<br>evil outsider or an evil cleric of an evil deity takes an extra | bonus. |
 
 2points of damage. If more than one kind of damage is listed, the creature’s Charisma modifier and additional damage are added to each kind of damage.
 
@@ -1216,7 +1209,7 @@ Table 3–4: Good Spell Components
 | Unicorn blood | 500 gp |
 | Unicorn horn (sliver) | 55 gp |
 | Unicorn tail hair | 25 gp |
-| Ambrosia (Distilled Joy): A<br>from distilled joy, ambrosia is celestial food, the heavenly suste-<br>nance of Celestia. Created by means of the distilled joy spell,<br>ambrosia can be used as a special spell component, in addition<br>to the other uses mentioned in the spell description. | mysterious |
+| Ambrosia (Distilled Joy): A<br>from distilled joy, ambrosia is celestial food, the heavenly suste-<br>nance of Celestia. Created by means of the distilled joy spell,<br>ambrosia can be used as a special spell component, in addition<br>to the other uses mentioned in the spell description. | mysterious substance made |
 
 As an optional component, ambrosia automatically increases the effective caster level of a single good spell by +2. This increase doesn’t stack with previous applications of distilled joy or any other bonuses to effective caster level.
 
@@ -1944,19 +1937,22 @@ Regardless of their backgrounds, anointed knights often form bonds of friendship
 
 Table 5–1: The Anointed Knight
 
-|  | Base | Fort | Ref |
-| --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save |
-| 1st | +1 | +2 | +0 |
-| 2nd | +2 | +3 | +0 |
-| 3rd | +3 | +3 | +1 |
-| 4th | +4 | +4 | +1 |
-| 5th | +5 | +4 | +1 |
-| 6th | +6 | +5 | +2 |
-| 7th | +7 | +5 | +2 |
-| 8th | +8 | +6 | +2 |
-| 9th | +9 | +6 | +3 |
-| 10th<br>wherever they may reside. They oppose the warriors of darkness<br>(as described in the Book of Vile Darkness), and the<br>one trait they share with their evil counterparts<br>is a lack of subtlety. An anointed knight<br>would much rather go head-to-head with<br>her enemies than work behind the<br>scenes or try to organize any form<br>of passive resistance. | +10 | +7 | +3 |
+Will
+
+|  | Base | Fort | Ref |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +1 | +2 | +0 | +2 | Anoint self |
+| 2nd | +2 | +3 | +0 | +3 | Anoint ancestral weapon |
+| 3rd | +3 | +3 | +1 | +3 | Bonus feat |
+| 4th | +4 | +4 | +1 | +4 | Anoint self |
+| 5th | +5 | +4 | +1 | +4 | Anoint ancestral weapon |
+| 6th | +6 | +5 | +2 | +5 | Bonus feat |
+| 7th | +7 | +5 | +2 | +5 | Anoint self |
+| 8th | +8 | +6 | +2 | +6 | Anoint ancestral weapon |
+| 9th | +9 | +6 | +3 | +6 | Bonus feat |
+| 10th<br>wherever they may reside. They oppose the warriors of darkness<br>(as described in the Book of Vile Darkness), and the<br>one trait they share with their evil counterparts<br>is a lack of subtlety. An anointed knight<br>would much rather go head-to-head with<br>her enemies than work behind the<br>scenes or try to organize any form<br>of passive resistance. | +10 | +7 | +3 | +7 | Anoint self |
+|  |  |  |  | Weapon<br>proficient with all simple and martial weapons, all types of<br>armor, and shields. | and Armor Proficiency: An anointed knight is |
 
 Hit Die: d10.
 
@@ -1983,22 +1979,6 @@ Skill Points at Each Level: 2 + Int modifier.
 ### CLASS FEATURES
 
 All of the following are class features of the anointed knight prestige class.
-
-Will
-
-| Save | Special |
-| --- | --- |
-| +2 | Anoint self |
-| +3 | Anoint ancestral weapon |
-| +3 | Bonus feat |
-| +4 | Anoint self |
-| +4 | Anoint ancestral weapon |
-| +5 | Bonus feat |
-| +5 | Anoint self |
-| +6 | Anoint ancestral weapon |
-| +6 | Bonus feat |
-| +7 | Anoint self |
-| Weapon<br>proficient with all simple and martial weapons, all types of<br>armor, and shields. | and Armor Proficiency: An anointed knight is |
 
 Anoint Self (Su): An anointed knight concocts a magic oil with which to anoint herself, at a cost of 100 gp (for alchemical components). She can make only one dose of the oil each time this class feature is gained (at 1st, 4th, 7th, and 10th level). Creating the oil takes 1 hour. Level + Cha Modifier Ability/Effect 2 or lower Holy Sight: The knight An anointed gains the Alertness feat. knight 3–4 Celestial Strategy: The knight gains the Combat Reflexes feat. 5–6 Unbroken Flesh: The knight gains damage reduction 3/–. 7–8 Divine Clarity: The knight’s Intelligence, Wisdom, or Charisma score improves by 1. 9 Call to Battle: Three times per day, the knight gains an extra +3 bonus on her attack roll when charging. 10 Deep Strike: Three times per day, on a successful attack, the knight deals an extra 2d6 points of damage. 11+ Inspired Strike: Three times per day, the knight can take a single extra attack at her highest attack bonus as a free action.
 
@@ -2245,19 +2225,19 @@ The mysteries of the seventh mounting heaven, the celestial layer of Chronias, a
 
 The path of the celestial mystic is esoteric and mysterious, and appeals most commonly to wizards and other characters with an academic interest in the planes, particularly the upper planes, their denizens, and the fabric of reality itself. A Clerics, sorcerers, and monks are often drawn to the class as well. Barbarians, druids, fighters, rangers, Table 5–4: The Celestial Mystic they have a strong ethic of involvement in the world even as heart’s they seek to transform it, and strive to live out their increasing ally III, goodness by helping the weak and helpless. Thus, they are often found as part of adventuring groups (made up of similarly high-minded individuals) or otherwise actively involved in fighting evil or promoting good.
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +0 | +2 |
-| 2nd | +1 | +0 | +0 | +3 |
-| 3rd | +1 | +1 | +1 | +3 |
-| 4th | +2 | +1 | +1 | +4 |
-| 5th | +2 | +1 | +1 | +4 |
-| 6th | +3 | +2 | +2 | +5 |
-| 7th | +3 | +2 | +2 | +5 |
-| 8th | +4 | +2 | +2 | +6 |
-| 9th | +4 | +3 | +3 | +6 |
-| 10th | +5 | +3 | +3 | +7 |
+|  | Base | Fort | Ref | Will |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
+| 1st | +0 | +0 | +0 | +2 | Blessing of the Silver Heaven | — |
+| 2nd | +1 | +0 | +0 | +3 | Celestial spells | +1 level of existing class |
+| 3rd | +1 | +1 | +1 | +3 | Blessing of the Golden Heaven | +1 level of existing class |
+| 4th | +2 | +1 | +1 | +4 |  | +1 level of existing class |
+| 5th | +2 | +1 | +1 | +4 | Blessing of the Pearly Heaven | +1 level of existing class |
+| 6th | +3 | +2 | +2 | +5 |  | +1 level of existing class |
+| 7th | +3 | +2 | +2 | +5 | Blessing of the Crystal Heaven | +1 level of existing class |
+| 8th | +4 | +2 | +2 | +6 | Blessing of the Platinum Heaven | +1 level of existing class |
+| 9th | +4 | +3 | +3 | +6 | Blessing of the Glittering Heaven | +1 level of existing class |
+| 10th | +5 | +3 | +3 | +7 | Blessing of the Illuminated Heaven | +1 level of existing class |
 
 Hit Die: d4.
 
@@ -2286,19 +2266,6 @@ All of the following are class features of the celestial mystic prestige class.
 Weapon and Armor Proficiency: Celestial mystics gain no proficiency with any celestial mystic weapon or armor.
 
 Blessing of the Silver Heaven (Su): A 1st-level celestial mystic gains electricity resistance 10 and a +2 sacred bonus on
-
-| Special | Spells per Day |
-| --- | --- |
-| Blessing of the Silver Heaven | — |
-| Celestial spells | +1 level of existing class |
-| Blessing of the Golden Heaven | +1 level of existing class |
-|  | +1 level of existing class |
-| Blessing of the Pearly Heaven | +1 level of existing class |
-|  | +1 level of existing class |
-| Blessing of the Crystal Heaven | +1 level of existing class |
-| Blessing of the Platinum Heaven | +1 level of existing class |
-| Blessing of the Glittering Heaven | +1 level of existing class |
-| Blessing of the Illuminated Heaven | +1 level of existing class |
 
 saving throws against disease, poison, and petrification. In addition, a magic circle against evil effect always surrounds the mystic, identical with the spell cast by a cleric whose level equals the celestial mystic’s character level.
 
@@ -2368,16 +2335,16 @@ Table 5–5: The Champion of Gwynharwyf
 | 8th | +8 | +6 | +2 | +2 | Damage reduction 4/— | 2 | 1 | 1 | 1 |
 | 9th | +9 | +6 | +3 | +3 | Smite evil 3/day | 2 | 2 | 1 | 1 |
 | 10th | +10 | +7 | +3 | +3 | Damage reduction 5/—, energy resistance 10 | 2 | 2 | 2 | 1 |
-| the spell’s<br>with a<br>spells.<br>are based<br>against<br>level + the | level, so a<br>Wisdom of 10 or lower<br>Champion of Gwynharwyf<br>on Wisdom, and<br>these spells have a<br>champion’s Wisdom | champion<br>cannot<br>saving<br>DC of | of Gwynharwyf<br>cast<br>bonus spells<br>throws<br>10 + spell<br>modifier. | these | A champion of<br>Gwynharwyf Furious<br>at 2nd<br>harwyf can<br>even while<br>spellcasting | level, a<br>cast<br>raging.<br>class, | Casting<br>champion<br>her<br>If she<br>she cannot | (Ex):<br>of<br>champion<br>has<br>cast | Starting<br>Gwyn-<br>spells<br>another<br>spells |
+| + the spell’s<br>with a<br>spells.<br>are based<br>against<br>level + the | level, so a<br>Wisdom of 10 or lower<br>Champion of Gwynharwyf<br>on Wisdom, and<br>these spells have a<br>champion’s Wisdom | champion<br>cannot<br>saving<br>DC of | of Gwynharwyf<br>cast<br>bonus spells<br>throws<br>10 + spell<br>modifier. | these | A champion of<br>Gwynharwyf Furious<br>at 2nd<br>harwyf can<br>even while<br>spellcasting | level, a<br>cast<br>raging.<br>class, | Casting<br>champion<br>her<br>If she<br>she cannot | (Ex):<br>of<br>champion<br>has<br>cast | Starting<br>Gwyn-<br>spells<br>another<br>spells |
 | When the<br>given spell<br>spells for | champion gets 0<br>level (for instance,<br>a 1st level | spells<br>1st-level<br>champion | of a<br>of |  | from that class<br>that she gains<br>Damage | while<br>from<br>Reduction | raging,<br>her | only the<br>champion<br>(Ex): | spells<br>levels.<br>Starting |
-| Gwynharwyf),<br>bonus<br>entitled | she gets only<br>spells she would be<br>to based on her | the |  |  | at 3rd level, a<br>wyf gains the ability to<br>of injury from each | shrug<br>blow | champion<br>off<br>or attack. | of<br>some<br>Subtract | Gwynhar-<br>amount |
+| Gwynharwyf),<br>bonus<br>entitled | she gets only<br>spells she would be<br>to based on her | the |  |  | at 3rd level, a<br>wyf gains the ability to<br>of injury from each | shrug<br>blow | champion<br>off<br>or attack. | of<br>some<br>Subtract | Gwynhar-<br>amount<br>2 |
 | Wisdom<br>spell level. | score for that |  |  |  | from the damage the<br>she is dealt damage | champion<br>from a | takes<br>weapon | each<br>or | time<br>natural |
 | The | champion of |  |  |  | attack. At 6th level, and | every | 2 levels |  | thereafter, |
-| Gwynharwyf’s<br>list appears<br>champion<br>prepares<br>a cleric<br>champion<br>neously | spell<br>below. A<br>of Gwynharwyf<br>and casts spells just<br>does (though<br>cannot<br>cast cure spells). | a<br>sponta- |  |  | this damage reduction<br>reduction can reduce damage<br>Resist Enchantment (Su): At<br>Gwynharwyf gains a +2 morale<br>throws against Enchantment<br>Fearsome Fury (Su): At<br>Gwynharwyf can strike terror | rises<br>to<br>3rd<br>spells<br>4th<br>into | by 1<br>0 but<br>level, a<br>bonus<br>or<br>level, a<br>the | point.<br>not below<br>champion<br>on all<br>effects.<br>champion<br>hearts | Damage<br>saving<br>of her |
+| Gwynharwyf’s<br>list appears<br>champion<br>prepares<br>as a cleric<br>champion<br>neously | spell<br>below. A<br>of Gwynharwyf<br>and casts spells just<br>does (though<br>cannot<br>cast cure spells). | a<br>sponta- |  |  | this damage reduction<br>reduction can reduce damage<br>Resist Enchantment (Su): At<br>Gwynharwyf gains a +2 morale<br>throws against Enchantment<br>Fearsome Fury (Su): At<br>Gwynharwyf can strike terror | rises<br>to<br>3rd<br>spells<br>4th<br>into | by 1<br>0 but<br>level, a<br>bonus<br>or<br>level, a<br>the | point.<br>not below<br>champion<br>on all<br>effects.<br>champion<br>hearts | Damage<br>0.<br>of<br>saving<br>of<br>of her |
 | Detect<br>champion<br>detect evil<br>ability | Evil (Sp): At will,<br>of Gwynharwyf<br>, as the spell. She<br>even while raging. | a<br>can use<br>can use | this |  | foes while she rages. When<br>makes an Intimidate check.<br>within 30 feet of her while she is<br>save against a DC equal to her Intimidate | she<br>Any<br>raging | enters<br>enemy<br>must<br>check | a rage,<br>that<br>make a<br>result. | she<br>comes<br>Will<br>Those |
-| Rage<br>class levels<br>how often<br>greater<br>barian<br>improve | (Ex): A champion of<br>to her barbarian<br>she can rage and<br>rage, tireless rage, and<br>class abilities. She<br>any other barbarian | levels<br>when<br>mighty<br>does<br>class | Gwynharwyf adds<br>to determine<br>she gains the<br>rage bar-<br>not gain<br>abilities. | her<br>or | who fail become shaken for 1d4+1<br>the rage, whichever is longer.<br>Energy Resistance (Su): At<br>Gwynharwyf grows closer to her<br>acid, cold, and electricity resistance<br>increases to 10 at 10th | rounds<br>5th<br>eladrin<br>level. | or the<br>level, a<br>5. This | duration<br>champion<br>patrons, | gaining<br>resistance |
+| Rage<br>class levels<br>how often<br>greater<br>barian<br>improve | (Ex): A champion of<br>to her barbarian<br>she can rage and<br>rage, tireless rage, and<br>class abilities. She<br>any other barbarian | levels<br>when<br>mighty<br>does<br>class | Gwynharwyf adds<br>to determine<br>she gains the<br>rage bar-<br>not gain<br>abilities. | her<br>or | who fail become shaken for 1d4+1<br>the rage, whichever is longer.<br>Energy Resistance (Su): At<br>Gwynharwyf grows closer to her<br>acid, cold, and electricity resistance<br>increases to 10 at 10th | rounds<br>5th<br>eladrin<br>level. | or the<br>level, a<br>5. This | duration<br>champion<br>patrons, | of<br>of<br>gaining<br>resistance |
 | Smite | Evil (Su): |  |  |  | Immune to | Charm |  | and | Compul- |
-| Once per<br>pion of<br>may<br>evil with one normal<br>melee | day, a cham-<br>Gwynharwyf<br>attempt to smite<br>attack. She adds her |  |  |  | sion (Ex): A<br>Gwynharwyf is completely<br>compulsion spells.<br>CHAMPION OF GWYNHARWYF | 7th-level | immune | champion<br>to charm<br>SPELL | and<br>LIST |
+| Once per<br>pion of<br>may<br>evil with one normal<br>melee | day, a cham-<br>Gwynharwyf<br>attempt to smite<br>attack. She adds her |  |  |  | sion (Ex): A<br>Gwynharwyf is completely<br>compulsion spells.<br>CHAMPION OF GWYNHARWYF | 7th-level | immune | champion<br>to charm<br>SPELL | of<br>and<br>LIST |
 | Charisma<br>damage<br>smites a<br>ability is | bonus to her attack<br>per champion of<br>creature that is not<br>still used up for that | roll<br>Gwynharwyf<br>evil, the<br>day. | and deals<br>level.<br>smite has | 1 extra<br>If she<br>no effect | point of Champions of Gwynharwyf choose<br>accidentally lowing list:<br>but the 1st Level: bless, bless weapon, cure<br>detect undead, divine favor, divine sacrifice | their<br>light<br>*, | spells<br>wounds,<br>endure | from the<br>detect<br>elements, | fol-<br>poison,<br>lesser |
 | A<br>per day. | 5th-level champion of<br>At 9th level, she can | Gwynharwyf<br>use this | can<br>ability | smite<br>three times | evil twice restoration, magic weapon, protection from<br>per day. fear, resistance, virtue. | evil, | read | magic, | remove |
 | Divine<br>gains a | Grace (Su): A<br>bonus equal to her | 2nd-level<br>Charisma | champion<br>bonus on | of<br>all saving | Gwynharwyf 2nd Level: bull’s strength, delay<br>throws. wisdom, remove paralysis, resist energy, | poison,<br>shield | eagle’s<br>other, | splendor,<br>warcry*. | owl’s |
@@ -2500,34 +2467,21 @@ All of the following are class features of the emissary of Barachiel prestige cl
 
 Table 5–7: The Emissary of Barachiel
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +0 | +2 |
-| 2nd | +1 | +0 | +0 | +3 |
-| 3rd | +2 | +1 | +1 | +3 |
-| 4th | +3 | +1 | +1 | +4 |
-| 5th | +3 | +1 | +1 | +4 |
-| 6th | +4 | +2 | +2 | +5 |
-| 7th | +5 | +2 | +2 | +5 |
-| 8th | +6 | +2 | +2 | +6 |
-| 9th | +6 | +3 | +3 | +6 |
-| 10th | +7 | +3 | +3 | +7 |
-
 Spells per Day
 
-| Special | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-| Calling | 0 | — | — | — |
-|  | 1 | — | — | — |
-| Conversion | 2 | 0 | — | — |
-|  | 3 | 1 | — | — |
-| Sustenance | 3 | 2 | 0 | — |
-|  | 3 | 3 | 1 | — |
-|  | 3 | 3 | 2 | 0 |
-|  | 3 | 3 | 3 | 1 |
-|  | 3 | 3 | 3 | 2 |
-|  | 3 | 3 | 3 | 3 |
+|  | Base | Fort | Ref | Will |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
+| 1st | +0 | +0 | +0 | +2 | Calling | 0 | — | — | — |
+| 2nd | +1 | +0 | +0 | +3 |  | 1 | — | — | — |
+| 3rd | +2 | +1 | +1 | +3 | Conversion | 2 | 0 | — | — |
+| 4th | +3 | +1 | +1 | +4 |  | 3 | 1 | — | — |
+| 5th | +3 | +1 | +1 | +4 | Sustenance | 3 | 2 | 0 | — |
+| 6th | +4 | +2 | +2 | +5 |  | 3 | 3 | 1 | — |
+| 7th | +5 | +2 | +2 | +5 |  | 3 | 3 | 2 | 0 |
+| 8th | +6 | +2 | +2 | +6 |  | 3 | 3 | 3 | 1 |
+| 9th | +6 | +3 | +3 | +6 |  | 3 | 3 | 3 | 2 |
+| 10th | +7 | +3 | +3 | +7 |  | 3 | 3 | 3 | 3 |
 
 |  | Emissary of Barachiel Spells Known |
 | --- | --- |
@@ -2747,7 +2701,7 @@ Table 5–10: The Fist of Raziel
 | 9th | +9 | +6 | +3 | +3 | Smite evil 5/day (chain) | +1 level of existing class |
 | 10th | +10 | +7 | +3 | +3 | Holy martial strike | +1 level of existing class |
 | If the<br>uses from<br>adin levels.<br>level plus<br>with the | fist of Raziel has<br>her fist of Raziel<br>Her damage<br>her paladin class<br>smite ability granted | paladin<br>levels to<br>bonus<br>level.<br>by the | levels as<br>the daily<br>equals her<br>This ability<br>Destruction | well, add<br>uses from<br>fist of Raziel<br>does not<br>domain. | the daily level in a divine spellcasting class to<br>her pal- adding the prestige class level. She<br>class other benefit a character of that class<br>stack chance of turning or destroying<br>mount, and so on). If the | which she belonged before<br>does not, however, gain any<br>would have gained (improved<br>undead, improved special<br>character had more than one |
-| In<br>Raziel<br>ever she | addition to the basic<br>gains special abilities<br>smites. | function of<br>that | smiting<br>operate | evil, a fist<br>when- | divine spellcasting class before<br>she must decide to which<br>Raziel level for the purpose | becoming a fist of Raziel,<br>class she adds each fist of<br>of determining spells per day. |
+| In<br>of Raziel<br>ever she | addition to the basic<br>gains special abilities<br>smites. | function of<br>that | smiting<br>operate | evil, a fist<br>when- | divine spellcasting class before<br>she must decide to which<br>Raziel level for the purpose | becoming a fist of Raziel,<br>class she adds each fist of<br>of determining spells per day. |
 | Good-Aligned:<br>smites evil,<br>purposes<br>had the Exalted Smite feat. | At 1st level,<br>her weapon is<br>of overcoming damage | whenever<br>considered | a fist of<br>good-aligned<br>reduction, as if | Raziel<br>for<br>she | Sanctify Martial<br>Raziel gains the Sanctify<br>bonus feat. | Strike: At 4th level, a fist of<br>Martial Strike feat as a |
 
 Confirming: At 3rd level, whenever a fist of Raziel smites evil, all critical rolls are automatically successful (so every threat is a critical hit). This works even if the weapon has a magical effect related to critical hits, unlike the similar effect of the bless weapon spell. A fist of Raziel Holy: At 5th level, whenever a fist of Raziel smites evil, her weapon is considered holy, dealing an extra 2d6 points of damage against evil creatures. This additional damage stacks with the extra damage she deals from the smite. However, it does not stack with the benefit of the Sanctify Martial Strike feat or with the extra damage dealt by a weapon with the holy weapon property.
@@ -2828,19 +2782,19 @@ A lion of Talisid
 
 Table 5–12: The Lion of Talisid sider (native), and she gains damage reduction 10/unholy.
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +0 | +2 | +0 | +2 |
-| 2nd | +1 | +3 | +0 | +3 |
-| 3rd | +2 | +3 | +1 | +3 |
-| 4th | +3 | +4 | +1 | +4 |
-| 5th | +3 | +4 | +1 | +4 |
-| 6th | +4 | +5 | +2 | +5 |
-| 7th | +5 | +5 | +2 | +5 |
-| 8th | +6 | +6 | +2 | +6 |
-| 9th | +6 | +6 | +3 | +6 |
-| 10th | +7 | +7 | +3 | +7 |
+|  | Base | Fort | Ref | Will |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
+| 1st | +0 | +2 | +0 | +2 | Animal companion, lion’s courage | +1 level of existing class |
+| 2nd | +1 | +3 | +0 | +3 | Scent | +1 level of existing class |
+| 3rd | +2 | +3 | +1 | +3 | Wild shape (1/day) | +1 level of existing class |
+| 4th | +3 | +4 | +1 | +4 | Exalted Companion, wild shape (2/day) | +1 level of existing class |
+| 5th | +3 | +4 | +1 | +4 | Lion’s pounce, wild shape (3/day) | +1 level of existing class |
+| 6th | +4 | +5 | +2 | +5 | Wild shape (Large) | +1 level of existing class |
+| 7th | +5 | +5 | +2 | +5 | Lion’s swiftness | +1 level of existing class |
+| 8th | +6 | +6 | +2 | +6 | Wild shape (4/day) | +1 level of existing class |
+| 9th | +6 | +6 | +3 | +6 | Wild shape (Tiny) | +1 level of existing class |
+| 10th | +7 | +7 | +3 | +7 | Leonal’s roar | +1 level of existing class |
 
 # LION OF TALISID
 
@@ -2849,19 +2803,6 @@ The undisputed ruler of the guardinals, Talisid the Celestial Lion is an enormou
 Druids and rangers most commonly become lions of Talisid, and only a character with an animal companion can enter the class. Multiclass druid/rangers also commonly adopt the class, and less commonly, fighter/druids or cleric/rangers.
 
 Like their guardinal patron, lions of Talisid usually work alone or in small groups of close companions, rarely with other lions. NPC lions of Talisid can be found wandering the wilder-
-
-| Special | Spells per Day |
-| --- | --- |
-| Animal companion, lion’s courage | +1 level of existing class |
-| Scent | +1 level of existing class |
-| Wild shape (1/day) | +1 level of existing class |
-| Exalted Companion, wild shape (2/day) | +1 level of existing class |
-| Lion’s pounce, wild shape (3/day) | +1 level of existing class |
-| Wild shape (Large) | +1 level of existing class |
-| Lion’s swiftness | +1 level of existing class |
-| Wild shape (4/day) | +1 level of existing class |
-| Wild shape (Tiny) | +1 level of existing class |
-| Leonal’s roar | +1 level of existing class |
 
 ness, fighting any who would defile the natural world with evil. They are particularly concerned with areas where some evil presence corrupts nature itself, manifesting evil weather and vile corrupted creatures.
 
@@ -3259,19 +3200,22 @@ Deadly Charge (Ex): At 4th level, a skylord deals an extra 2d6 points of damage 
 
 Table 5–17: The Slayer of Domiel
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +2 | +0 |
-| 2nd | +1 | +0 | +3 | +0 |
-| 3rd | +2 | +1 | +3 | +1 |
-| 4th | +3 | +1 | +4 | +1 |
-| 5th | +3 | +1 | +4 | +1 |
-| 6th | +4 | +2 | +5 | +2 |
-| 7th | +5 | +2 | +5 | +2 |
-| 8th | +6 | +2 | +6 | +2 |
-| 9th | +6 | +3 | +6 | +3 |
-| 10th | +7 | +3 | +7 | +3 |
+Spells per Day
+
+|  | Base | Fort | Ref | Will |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
+| 1st | +0 | +0 | +2 | +0 | Death touch 1/day, detect evil<br>sneak attack +1d6 | 0 | — | — | — |
+| 2nd | +1 | +0 | +3 | +0 |  |  |  |  |  |
+|  |  |  |  |  | Divine grace | 1 | — | — | — |
+| 3rd | +2 | +1 | +3 | +1 | Sneak attack +2d6 | 1 | 0 | — | — |
+| 4th | +3 | +1 | +4 | +1 | Death touch 2/day | 1 | 1 | — | — |
+| 5th | +3 | +1 | +4 | +1 | Sneak attack +3d6 | 1 | 1 | 0 | — |
+| 6th | +4 | +2 | +5 | +2 | Improved evasion | 1 | 1 | 1 | — |
+| 7th | +5 | +2 | +5 | +2 | Sneak attack +4d6 | 2 | 1 | 1 | 0 |
+| 8th | +6 | +2 | +6 | +2 | Death touch 3/day | 2 | 1 | 1 | 1 |
+| 9th | +6 | +3 | +6 | +3 | Sneak attack +5d6 | 2 | 2 | 1 | 1 |
+| 10th | +7 | +3 | +7 | +3 | Death touch 4/day | 2 | 2 | 2 | 1 |
 
 Mounts Storm Kinship (Su): At 6th level, a skylord is less likely to lose his bearings in a storm. He retains full visibility during rains and storms and does not take the usual penalties on Search, Spot, and Listen checks (see Weather in the Dungeon Master’s Guide). This ability is not imparted to the skylord’s mount.
 
@@ -3282,21 +3226,6 @@ Summon Tempest (Sp): At 10th level, once per week, the skylord can summon a temp
 Assassins, of course, are evil by their nature and the nature of what they do: committing murder for money is a completely evil act. However, sometimes the skill set of an assassin is required for more noble purposes. Claiming the power of the paragon archon Domiel, the slayers of Domiel are a disciplined, secretive order of stealthy spies and—when the need arises—assassins who serve the cause of law and good. Rather than relying entirely on stealth and poison, the slayers of Domiel use supernatural means to dispatch evil foes.
 
 Rogues most commonly become slayers of Domiel. On very rare occasions, the order accepts former assassins who have repented and atoned for their past evil deeds and wish to become slayers. Some slayers also have monk, fighter, or even paladin levels. Sorcerer/ rogues and cleric/ rogues are also found among their numbers. Slayers of Domiel often work closely with other lawful good characters, but not often with other slayers. Every slayer has a superior in the order responsible for mentoring, A slayer of Domiel training, and supervising her
-
-Spells per Day
-
-| Special | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-| Death touch 1/day, detect evil<br>sneak attack +1d6 | 0 | — | — | — |
-| Divine grace | 1 | — | — | — |
-| Sneak attack +2d6 | 1 | 0 | — | — |
-| Death touch 2/day | 1 | 1 | — | — |
-| Sneak attack +3d6 | 1 | 1 | 0 | — |
-| Improved evasion | 1 | 1 | 1 | — |
-| Sneak attack +4d6 | 2 | 1 | 1 | 0 |
-| Death touch 3/day | 2 | 1 | 1 | 1 |
-| Sneak attack +5d6 | 2 | 2 | 1 | 1 |
-| Death touch 4/day | 2 | 2 | 2 | 1 |
 
 progress, but some slayers go for months between meetings with their superiors. Few slayers know of more than one or two other slayers besides their mentors.
 
@@ -3444,19 +3373,19 @@ Track Evil (Su): A 5th-level stalker can use the Track feat to track an evil cre
 
 Table 5–19: The Swanmay scent). The DC for tracking a normal aura increases by 2 every 10 minutes, for tracking a strong aura by 2 every hour, and for tracking an overwhelming aura by 2 every day. This ability otherwise follows the rules for the Track feat. The stalker can ignore the effects of surface conditions and poor visibility.
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +1 | +2 | +0 | +0 |
-| 2nd | +2 | +3 | +0 | +0 |
-| 3rd | +3 | +3 | +1 | +1 |
-| 4th | +4 | +4 | +1 | +1 |
-| 5th | +5 | +4 | +1 | +1 |
-| 6th | +6 | +5 | +2 | +2 |
-| 7th | +7 | +5 | +2 | +2 |
-| 8th | +8 | +6 | +2 | +2 |
-| 9th | +9 | +6 | +3 | +3 |
-| 10th | +10 | +7 | +3 | +3 |
+|  | Base | Fort | Ref | Will |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
+| 1st | +1 | +2 | +0 | +0 | Shifting 1/day, spell resistance, wild empathy | — |
+| 2nd | +2 | +3 | +0 | +0 | Shifting 2/day, favored enemy | +1 level of existing class |
+| 3rd | +3 | +3 | +1 | +1 | Shifting 3/day, low-light vision | +1 level of existing class |
+| 4th | +4 | +4 | +1 | +1 | Charm person 3/day, wild empathy +2 | +1 level of existing class |
+| 5th | +5 | +4 | +1 | +1 | Speak with animals | +1 level of existing class |
+| 6th | +6 | +5 | +2 | +2 | Shifting 4/day, speak with plants | +1 level of existing class |
+| 7th | +7 | +5 | +2 | +2 | Charm monster 2/day | +1 level of existing class |
+| 8th | +8 | +6 | +2 | +2 | Wild empathy +4 | +1 level of existing class |
+| 9th | +9 | +6 | +3 | +3 |  |  |
+| 10th | +10 | +7 | +3 | +3 |  |  |
 
 Smite Evil (Su): Once per day, a 6th-level stalker of Kharash may attempt to smite evil with one normal unarmed strike. He adds a +4 bonus to his attack roll and deals 1 extra point of damage per class level. This bonus damage stacks with favored enemy bonuses. If he accidentally smites a creature that is not evil, the smite has no effect but it is still used up for of the that day.
 
@@ -3465,17 +3394,6 @@ At 8th level, a stalker of Kharash can use this ability twice per day, and at 10
 # SWANMAY
 
 Swanmays are members of a secretive order sworn to protect wilderness areas from evil. Their most distinctive feature is their ability to adopt the form of a swan, which they use primarily for mobility. The order accepts only women who are committed to the cause of good and who already possess a strong affinity for the natural world. Only druids and rangers can become swanmays. It is very rare for even multiclass characters to join the swanmay order. Swanmays often live in communal lodges near bodies of water secluded in deep A swanmay forests. On the rare occasions when
-
-| Special | Spells per Day |
-| --- | --- |
-| Shifting 1/day, spell resistance, wild empathy | — |
-| Shifting 2/day, favored enemy | +1 level of existing class |
-| Shifting 3/day, low-light vision | +1 level of existing class |
-| Charm person 3/day, wild empathy +2 | +1 level of existing class |
-| Speak with animals | +1 level of existing class |
-| Shifting 4/day, speak with plants | +1 level of existing class |
-| Charm monster 2/day | +1 level of existing class |
-| Wild empathy +4 | +1 level of existing class |
 
 +1 level of existing class Shifting 5/day, wild empathy +6, fey transformation +1 level of existing class
 
@@ -3632,7 +3550,7 @@ Celestial Spells: Once she reaches 2nd level, a troubadour of within 30 feet of 
 
 | stars can<br>troubadour<br>ter 6 that<br>she can<br>spell list,<br>she has a<br>that level). | cast spells as if she<br>can learn and cast<br>has a celestial or<br>otherwise cast the<br>it is of a level of spells<br>sufficient ability | were<br>any<br>eladrin<br>spell (it<br>that<br>score to | an eladrin.<br>spell described<br>component,<br>appears<br>she can<br>cast spells | Specifically,<br>in<br>as long<br>on her<br>cast, and<br>of | the with this ability increases the<br>Chap- 11d4 points of<br>as badour. Song<br>ing ability.<br>Sanctified<br>dour of stars<br>though | morale bonus to +4 and deals<br>nonlethal damage to the trou-<br>of hope is a sonic, mind-affect-<br>Spells: A 6th-level trouba-<br>can use sanctified spells as<br>they were among her spells |
 | --- | --- | --- | --- | --- | --- | --- |
-| Spells<br>numbered<br>acter gains<br>known<br>also gained<br>an arcane<br>casting<br>which she<br>before<br>prestige<br>spontaneously<br>sorcerer<br>does not,<br>benefit a<br>music<br>the character<br>before<br>which<br>the purpose<br>day and | per Day/Spells<br>troubadour of<br>new spells per<br>as if she had<br>a level<br>spell-<br>class to<br>belonged<br>adding the<br>class level. The class<br>cast spells (as<br>or bard does).<br>however, gain any<br>character of that<br>abilities, improved<br>had more than<br>becoming a troubadour<br>class she adds each<br>of determining<br>spells known. | Known:<br>stars level,<br>day<br>must<br>a<br>She<br>other<br>class<br>familiar<br>one<br>of<br>spells | At each<br>the char-<br>and spells<br>would have<br>abilities,<br>arcane<br>stars, she must<br>troubadour level<br>per | even-<br>gained<br>and so on).<br>spellcasting class<br>decide<br>for | known.<br>Eladrin<br>badour of<br>eladrin form,<br>once per<br>her class level.<br>Celestial<br>troubadour of<br>Perform<br>music<br>feet<br>(bardic as though<br>If dour’s<br>class level.<br>ation | Form (Sp): At 7th level, a trou-<br>stars gains the ability to use<br>as the spell (see Chapter 6),<br>day. Her caster level is equal to<br>Symphony (Su): A 9th-level<br>stars with 15 or more ranks in<br>can, as an additional bardic<br>effect, create an effect that<br>duplicates the holy word spell.<br>Nongood creatures within 30<br>of the troubadour are affected<br>by the spell. The trouba-<br>caster level is equal to her<br>Using the Words of Cre-<br>with this effect grants the trou-<br>badour a +4 bonus on her<br>caster level check to<br>overcome spell resistance |
+| Spells<br>numbered<br>acter gains<br>known<br>also gained<br>in an arcane<br>casting<br>which she<br>before<br>prestige<br>spontaneously<br>sorcerer<br>does not,<br>benefit a<br>music<br>the character<br>before<br>to which<br>the purpose<br>day and | per Day/Spells<br>troubadour of<br>new spells per<br>as if she had<br>a level<br>spell-<br>class to<br>belonged<br>adding the<br>class level. The class<br>cast spells (as<br>or bard does).<br>however, gain any<br>character of that<br>abilities, improved<br>had more than<br>becoming a troubadour<br>class she adds each<br>of determining<br>spells known. | Known:<br>stars level,<br>day<br>must<br>a<br>She<br>other<br>class<br>familiar<br>one<br>of<br>spells | At each<br>the char-<br>and spells<br>would have<br>abilities,<br>arcane<br>stars, she must<br>troubadour level<br>per | even-<br>gained<br>and so on).<br>spellcasting class<br>decide<br>for | known.<br>Eladrin<br>badour of<br>eladrin form,<br>once per<br>her class level.<br>Celestial<br>troubadour of<br>Perform<br>music<br>feet<br>(bardic as though<br>If dour’s<br>class level.<br>ation | Form (Sp): At 7th level, a trou-<br>stars gains the ability to use<br>as the spell (see Chapter 6),<br>day. Her caster level is equal to<br>Symphony (Su): A 9th-level<br>stars with 15 or more ranks in<br>can, as an additional bardic<br>effect, create an effect that<br>duplicates the holy word spell.<br>Nongood creatures within 30<br>of the troubadour are affected<br>by the spell. The trouba-<br>caster level is equal to her<br>Using the Words of Cre-<br>with this effect grants the trou-<br>badour a +4 bonus on her<br>caster level check to<br>overcome spell resistance |
 | Starmantle<br>level, a<br>the ability | (Sp): At 3rd<br>troubadour of stars<br>to use starmantle | gains<br>, as the | spell |  |  | and deals 15d4 points of<br>nonlethal damage to<br>the troubadour. Celestial |
 |  |  |  |  |  | A troubadour of stars symphony | is a sonic effect. |
 | Table 5–21: | The Troubadour | of | Stars |  |  |  |
@@ -7679,7 +7597,6 @@ Each willing mortal participant in the spell gains certain attributes of the par
 - Each participant gains a singular spell-like ability, usable at will unless otherwise indicated on Table 7–1.
 - Participants channeling a paragon of the Celestial Hebdomad (Barachiel, Domiel, Erathaol, Pistis Sophia, Raziel, Sealtiel, or Zaphkiel) gain the archon subtype.
 - Participants channeling a paragon of the Five Companions (Bharrai, Kharash, Manath, Sathia, Talisid, or Vhara) gain the guardinal subtype.
-
 - Participants channeling a paragon of the Court of Stars (Faerinaal, Gwynharwyf, or Morwel) gain the eladrin subtype.
 - As a move action, each participant can use greater teleport at will (caster level 14th), except that it can transport only himself and up to 100 pounds of objects.
 - Each participant can speak with any creature that has a language, as though using a tongues spell cast by a 20th-level cleric. This ability is always active.
@@ -9649,7 +9566,6 @@ Traits
 - Cannot use the run action.
 - Uses Charisma modifier for Concentration checks.
 - Not at risk of death from massive damage, but when reduced to 0 hp or less, it is immediately destroyed.
-
 - Not affected by raise dead and reincarnate spells or abilities. Resurrection and true resurrection can affect the deathless if they are willing. These spells turn deathless creatures back into the living creatures they were before becoming deathless.
 - Evil clerics can turn or destroy deathless creatures as good clerics turn or destroy undead. Good clerics and paladins can rebuke, command, or bolster deathless creatures as evil clerics rebuke, command, or bolster undead.
 - Deathless creatures gain the same benefits from consecrate and hallow as undead do from desecrate and unhallow, and they are hindered by desecrate and unhallow as undead are by consecrate and hallow. Hide from undead and undeath to death also work against deathless. Detect undead and deathwatch also reveal deathless, and allow the caster to distinguish deathless creatures from undead. Evil casters can be stunned by overwhelming auras of deathless creatures as good casters can be stunned by overwhelming undead auras. Use the “undead” line in the detect evil spell description when deathless are in the area of a detect good spell. Deathless are healed by disrupt undead and damaged by unholy water as undead are by holy water. Deathless are not affected by disrupting weapons. Spells that have greater than normal effect against undead creatures—including chill touch, magic stone, searing light, sunbeam, sunburst, and wall of fire—do not have these enhanced effects against deathless creatures. Deathless take only 1d6 points of damage per two caster levels from searing light. Spells such as command undead, control undead, create un- Aleax dead, create greater undead, and halt undead do not affect or create deathless creatures.

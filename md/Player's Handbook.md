@@ -269,31 +269,33 @@ TABLE 1–1: ABILITY MODIFIERS AND BONUS SPELLS
 
 ———————————————————
 
-| Score | Modifier | 0 | 1st | 2nd | 3rd |
-| --- | --- | --- | --- | --- | --- |
-| 1 | –5 |  |  | —————————————————— |  |
-| 2–3 | –4 |  |  | —————————————————— |  |
-| 4–5 | –3 |  |  | —————————————————— |  |
-| 6–7 | –2 |  |  | —————————————————— |  |
-| 8–9 | –1 |  |  | —————————————————— |  |
-| 10–11 | 0 | — | — | — | — |
-| 12–13 | +1 | — | 1 | — | — |
-| 14–15 | +2 | — | 1 | 1 | — |
-| 16–17 | +3 | — | 1 | 1 | 1 |
-| 18–19 | +4 | — | 1 | 1 | 1 |
-| 20–21 | +5 | — | 2 | 1 | 1 |
-| 22–23 | +6 | — | 2 | 2 | 1 |
-| 24–25 | +7 | — | 2 | 2 | 2 |
-| 26–27 | +8 | — | 2 | 2 | 2 |
-| 28–29 | +9 | — | 3 | 2 | 2 |
-| 30–31 | +10 | — | 3 | 3 | 2 |
-| 32–33 | +11 | — | 3 | 3 | 3 |
-| 34–35 | +12 | — | 3 | 3 | 3 |
-| 36–37 | +13 | — | 4 | 3 | 3 |
-| 38–39 | +14 | — | 4 | 4 | 3 |
-| 40–41 | +15 | — | 4 | 4 | 4 |
-| 42–43 | +16 | — | 4 | 4 | 4 |
-| 44–45<br>etc. . . . | +17 | — | 5 | 4 | 4 |
+Bonus Spells (by Spell Level) ——————————————————
+
+| Score | Modifier | 0 | 1st | 2nd | 3rd | 4th<br>cast spells tied to this ability —————————————————— | 5th | 6th | 7th | 8th | 9th |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | –5 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
+| 2–3 | –4 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
+| 4–5 | –3 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
+| 6–7 | –2 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
+| 8–9 | –1 |  |  | —————————————————— | Can’t |  |  |  |  |  |  |
+| 10–11 | 0 | — | — | — | — | — | — | — | — | — | — |
+| 12–13 | +1 | — | 1 | — | — | — | — | — | — | — | — |
+| 14–15 | +2 | — | 1 | 1 | — | — | — | — | — | — | — |
+| 16–17 | +3 | — | 1 | 1 | 1 | — | — | — | — | — | — |
+| 18–19 | +4 | — | 1 | 1 | 1 | 1 | — | — | — | — | — |
+| 20–21 | +5 | — | 2 | 1 | 1 | 1 | 1 | — | — | — | — |
+| 22–23 | +6 | — | 2 | 2 | 1 | 1 | 1 | 1 | — | — | — |
+| 24–25 | +7 | — | 2 | 2 | 2 | 1 | 1 | 1 | 1 | — | — |
+| 26–27 | +8 | — | 2 | 2 | 2 | 2 | 1 | 1 | 1 | 1 | — |
+| 28–29 | +9 | — | 3 | 2 | 2 | 2 | 2 | 1 | 1 | 1 | 1 |
+| 30–31 | +10 | — | 3 | 3 | 2 | 2 | 2 | 2 | 1 | 1 | 1 |
+| 32–33 | +11 | — | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 1 | 1 |
+| 34–35 | +12 | — | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 1 |
+| 36–37 | +13 | — | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 |
+| 38–39 | +14 | — | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 2 |
+| 40–41 | +15 | — | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 |
+| 42–43 | +16 | — | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 |
+| 44–45<br>etc. . . . | +17 | — | 5 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
 
 Intelligence score of 15, so she’s smart enough to get one bonus 1stlevel spell and one bonus 2nd-level spell. (She will not actually get the 2nd-level spell until she is 3rd level wizard, since that’s the minimum level a wizard must be to cast 2nd-level spells.)
 
@@ -317,29 +319,6 @@ You apply your character’s Strength modifier to:
 
 - Melee attack rolls.
 - Damage rolls when using a melee weapon or a thrown weapon (including a sling). (Exceptions: Off-hand attacks receive only one
-
-Bonus Spells (by Spell Level) ——————————————————
-
-| 4th<br>cast spells tied to this ability ——————————————————<br>cast spells tied to this ability ——————————————————<br>cast spells tied to this ability ——————————————————<br>cast spells tied to this ability ——————————————————<br>cast spells tied to this ability —————————————————— | 5th | 6th | 7th | 8th | 9th |
-| --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — |
-| — | — | — | — | — | — |
-| — | — | — | — | — | — |
-| — | — | — | — | — | — |
-| 1 | — | — | — | — | — |
-| 1 | 1 | — | — | — | — |
-| 1 | 1 | 1 | — | — | — |
-| 1 | 1 | 1 | 1 | — | — |
-| 2 | 1 | 1 | 1 | 1 | — |
-| 2 | 2 | 1 | 1 | 1 | 1 |
-| 2 | 2 | 2 | 1 | 1 | 1 |
-| 2 | 2 | 2 | 2 | 1 | 1 |
-| 3 | 2 | 2 | 2 | 2 | 1 |
-| 3 | 3 | 2 | 2 | 2 | 2 |
-| 3 | 3 | 3 | 2 | 2 | 2 |
-| 3 | 3 | 3 | 3 | 2 | 2 |
-| 4 | 3 | 3 | 3 | 3 | 2 |
-| 4 | 4 | 3 | 3 | 3 | 3 |
 
 half the character’s Strength bonus, while two-handed attacks receive one and a half times the Strength bonus. A Strength penalty, but not a bonus, applies to attacks made with a bow that is not a composite bow.)
 
@@ -376,7 +355,6 @@ You apply your character’s Dexterity modifier to:
 - Ranged attack rolls, including those for attacks made with bows, crossbows, throwing axes, and other ranged weapons.
 - Armor Class (AC), provided that the character can react to the attack.
 - Reflex saving throws, for avoiding fireballs and other attacks that you can escape by moving quickly.
-
 - Balance, Escape Artist, Hide, Move Silently, Open Lock, Ride, Sleight of Hand, Tumble, and Use Rope checks. These are the skills that have Dexterity as their key ability.
 
 Average Dexterity Scores
@@ -494,7 +472,6 @@ You apply your character’s Charisma modifier to:
 
 - Bluff, Diplomacy, Disguise, Gather Information, Handle Animal, Intimidate, Perform, and Use Magic Device checks. These are the skills that have Charisma as their key ability.
 - Checks that represent an attempt to influence others.
-
 - Turning checks for clerics and paladins attempting to turn zombies, vampires, and other undead.
 
 Sorcerers and bards get bonus spells based on their Charisma scores. The minimum Charisma score needed to cast a sorcerer or bard spell is 10 + the spell’s level.
@@ -652,7 +629,6 @@ Adventurers: Human adventurers are the most audacious, daring, and ambitious mem
 - 1 extra feat at 1st level, because humans are quick to master specialized tasks and varied in their talents. See Chapter 5: Feats.
 - 4 extra skill points at 1st level and 1 extra skill point at each additional level, since humans are versatile and capable. (The 4 skill points at 1st level are added on as a bonus, not multiplied in; see Chapter 4: Skills.)
 - Automatic Language: Common. Bonus Languages: Any (other than secret languages, such as Druidic). See other racial lists for common languages or the Speak Language skill (page 82) for a more comprehensive list. Humans mingle with all kinds of other folk and thus can learn any language found in an area.
-
 - Favored Class: Any. When determining whether a multiclass human takes an experience point penalty, her highest-level class does not count. (See XP for Multiclass Characters, page 60.)
 
 # DWARVES
@@ -691,7 +667,6 @@ Adventurers: A dwarven adventurer may be motivated by crusading zeal, a love of 
 - Medium: As Medium creatures, dwarves have no special bonuses or penalties due to their size.
 - Dwarf base land speed is 20 feet. However, dwarves can move at this speed even when wearing medium or heavy armor or whose speed is reduced in such conditions).
 - Darkvision: Dwarves can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and dwarves can function just fine with no light at all.
-
 - Stonecunning: This ability grants a dwarf a +2 racial bonus on Search checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A dwarf who merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a dwarf can use the Search skill to find stonework traps as a rogue can. A dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Dwarves have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.
 - Weapon Familiarity: Dwarves may treat dwarven waraxes and dwarven urgroshes (see Chapter 7:Equipment) as martial weapons, rather than exotic weapons.
 - Stability: Dwarves are exceptionally stable on their feet. A dwarf gains a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).
@@ -1172,58 +1147,35 @@ A barbarian who gains a level in any other class automatically gains literacy. A
 
 Rage (Ex): A barbarian can fly into a screaming blood frenzy a certain number of times per day. In a rage, a barbarian gains phenomenal strength and durability but becomes reckless and less able to defend himself. He temporarily gains a +4 bonus to Strength, a +4 bonus to Constitution, and a +2 morale bonus on Will saves, but he takes a –2 penalty to Armor Class. Table 3–3: The Barbarian
 
-|  | Base | Fort | Ref |
-| --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save |
-| 1st | +1 | +2 | +0 |
-| 2nd | +2 | +3 | +0 |
-| 3rd | +3 | +3 | +1 |
-| 4th | +4 | +4 | +1 |
-| 5th | +5 | +4 | +1 |
-| 6th | +6 /+1 | +5 | +2 |
-| 7th | +7/+2 | +5 | +2 |
-| 8th | +8/+3 | +6 | +2 |
-| 9th | +9/+4 | +6 | +3 |
-| 10th | +10/+5 | +7 | +3 |
-| 11th | +11/+6/+1 | +7 | +3 |
-| 12th | +12/ +7/ +2 | +8 | +4 |
-| 13th | +13/+8/+3 | +8 | +4 |
-| 14th | +14/+9/+4 | +9 | +4 |
-| 15th | +15/+10/+5 | +9 | +5 |
-| 16th | +16/+11/+6/+1 | +10 | +5 |
-| 17th | +17/+12/+7/+2 | +10 | +5 |
-| 18th | +18/ +13/ +8/ +3 | +11 | +6 |
-| 19th | +19/+14/+9/+4 | +11 | +6 |
-| 20th | +20/+15/+10/+5 | +12 | +6 |
+Will
+
+|  | Base | Fort | Ref |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +1 | +2 | +0 | +0 | Fast movement, illiteracy, rage 1/day |
+| 2nd | +2 | +3 | +0 | +0 | Uncanny dodge |
+| 3rd | +3 | +3 | +1 | +1 | Trap sense +1 |
+| 4th | +4 | +4 | +1 | +1 | Rage 2/day |
+| 5th | +5 | +4 | +1 | +1 | Improved uncanny dodge |
+| 6th | +6 /+1 | +5 | +2 | +2 | Trap sense +2, |
+| 7th | +7/+2 | +5 | +2 | +2 | Damage reduction 1/— |
+| 8th | +8/+3 | +6 | +2 | +2 | Rage 3/day |
+| 9th | +9/+4 | +6 | +3 | +3 | Trap sense +3 |
+| 10th | +10/+5 | +7 | +3 | +3 | Damage reduction 2/— |
+| 11th | +11/+6/+1 | +7 | +3 | +3 | Greater rage |
+| 12th | +12/ +7/ +2 | +8 | +4 | +4 | Rage 4/day, trap sense +4, |
+| 13th | +13/+8/+3 | +8 | +4 | +4 | Damage reduction 3/— |
+| 14th | +14/+9/+4 | +9 | +4 | +4 | Indomitable will |
+| 15th | +15/+10/+5 | +9 | +5 | +5 | Trap sense +5 |
+| 16th | +16/+11/+6/+1 | +10 | +5 | +5 | Damage reduction 4/—, rage 5/day |
+| 17th | +17/+12/+7/+2 | +10 | +5 | +5 | Tireless rage |
+| 18th | +18/ +13/ +8/ +3 | +11 | +6 | +6 | Trap sense +6, |
+| 19th | +19/+14/+9/+4 | +11 | +6 | +6 | Damage reduction 5/— |
+| 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Mighty rage, rage 6/day |
 
 The increase in Constitution increases the barbarian’s hit points by 2 points per level, but these hit points go away at the end of the rage when his Constitution score drops back to normal. (These extra hit points are not lost first the way temporary hit points are; see Temporary Hit Points, page 146.) While raging, a barbarian cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except for Balance, Escape Artist, Intimidate, and Ride), the Concentration skill, or any abilities that require patience or concentration, nor can he cast spells or activate magic items that require a command word, a spell trigger (such as a wand), or spell completion (such as a scroll) to function. He can use any feat he has except Combat Expertise, item creation feats, and metamagic Krusk feats. A fit of rage lasts for a number of rounds equal to 3 + the character’s (newly improved) Constitution modifier. A barbarian may prematurely end his rage. At the end of the rage, the barbarian loses the rage modifiers and restrictions and becomes fatigued (–2 penalty to Strength, –2 penalty to Dexterity, can’t charge or run) for the duration of the current encounter (unless he is a 17th-level barbarian, at which point this limitation no longer applies; see below).
 
 A barbarian can fly into a rage only once per encounter. At 1st level he can use his rage ability once per day. At 4th level and every four levels thereafter, he can use it one additional time per day (to a maximum of six times per day at 20th level). Entering a rage takes no time itself, but a barbarian can do it only during his action (see Initiative, page 136), not in response to someone else’s action. A barbarian can’t, for example, fly into a rage when
-
-Will
-
-| Save | Special |
-| --- | --- |
-| +0 | Fast movement, illiteracy, rage 1/day |
-| +0 | Uncanny dodge |
-| +1 | Trap sense +1 |
-| +1 | Rage 2/day |
-| +1 | Improved uncanny dodge |
-| +2 | Trap sense +2, |
-| +2 | Damage reduction 1/— |
-| +2 | Rage 3/day |
-| +3 | Trap sense +3 |
-| +3 | Damage reduction 2/— |
-| +3 | Greater rage |
-| +4 | Rage 4/day, trap sense +4, |
-| +4 | Damage reduction 3/— |
-| +4 | Indomitable will |
-| +5 | Trap sense +5 |
-| +5 | Damage reduction 4/—, rage 5/day |
-| +5 | Tireless rage |
-| +6 | Trap sense +6, |
-| +6 | Damage reduction 5/— |
-| +6 | Mighty rage, rage 6/day |
 
 struck down by an arrow in order to get the extra hit points from the increased Constitution, although the extra hit points would be of benefit if he had gone into a rage earlier in the round, before the arrow struck
 
@@ -1261,7 +1213,7 @@ Dagger (1d4, crit 19–20/×2, range inc. 10 ft., 1 lb., light, piercing).
 
 Skill Selection: Pick a number of skills equal to 4 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Climb | 4 | Str | –1 |
 | Survival | 4 | Wis | — |
@@ -1304,28 +1256,32 @@ Races: Bards are commonly human, gnome, elf, or half-elf. Humans take well to th
 
 Table 3–4: The Bard though few Bards are exceedingly rare among the savage humanoids, except on the road among centaurs. Centaur bards sometimes train the children of devoted to humans or other humanoids.
 
-| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
-| --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 |
-| 2nd | +1 | +0 | +3 | +3 |
-| 3rd | +2 | +1 | +3 | +3 |
-| 4th | +3 | +1 | +4 | +4 |
-| 5th | +3 | +1 | +4 | +4 |
-| 6th | +4 | +2 | +5 | +5 |
-| 7th | +5 | +2 | +5 | +5 |
-| 8th | +6/+1 | +2 | +6 | +6 |
-| 9th | +6/+1 | +3 | +6 | +6 |
-| 10th | +7/+2 | +3 | +7 | +7 |
-| 11th | +8/+3 | +3 | +7 | +7 |
-| 12th | +9/+4 | +4 | +8 | +8 |
-| 13th | +9/+4 | +4 | +8 | +8 |
-| 14th | +10/+5 | +4 | +9 | +9 |
-| 15th | +11/+6/+1 | +5 | +9 | +9 |
-| 16th | +12/+7/+2 | +5 | +10 | +10 |
-| 17th | +12/+7/+2 | +5 | +10 | +10 |
-| 18th | +13/+8/+3 | +6 | +11 | +11 |
-| 19th | +14/+9/+4 | +6 | +11 | +11 |
-| 20th | +15/+10/+5 | +6 | +12 | +12 |
+––—— Spells per Day ——–—
+
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| 1st | +0 | +0 | +2 | +2 | Bardic music, bardic knowledge,<br>countersong, fascinate, inspire courage +1 | 2 | — | — | — | — | — | — |
+| 2nd | +1 | +0 | +3 | +3 |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | 3 | 0 | — | — | — | — | — |
+| 3rd | +2 | +1 | +3 | +3 | Inspire competence | 3 | 1 | — | — | — | — | — |
+| 4th | +3 | +1 | +4 | +4 |  | 3 | 2 | 0 | — | — | — | — |
+| 5th | +3 | +1 | +4 | +4 |  | 3 | 3 | 1 | — | — | — | — |
+| 6th | +4 | +2 | +5 | +5 | Suggestion | 3 | 3 | 2 | — | — | — | — |
+| 7th | +5 | +2 | +5 | +5 |  | 3 | 3 | 2 | 0 | — | — | — |
+| 8th | +6/+1 | +2 | +6 | +6 | Inspire courage +2 | 3 | 3 | 3 | 1 | — | — | — |
+| 9th | +6/+1 | +3 | +6 | +6 | Inspire greatness | 3 | 3 | 3 | 2 | — | — | — |
+| 10th | +7/+2 | +3 | +7 | +7 |  | 3 | 3 | 3 | 2 | 0 | — | — |
+| 11th | +8/+3 | +3 | +7 | +7 |  | 3 | 3 | 3 | 3 | 1 | — | — |
+| 12th | +9/+4 | +4 | +8 | +8 | Song of freedom | 3 | 3 | 3 | 3 | 2 | — | — |
+| 13th | +9/+4 | +4 | +8 | +8 |  | 3 | 3 | 3 | 3 | 2 | 0 | — |
+| 14th | +10/+5 | +4 | +9 | +9 | Inspire courage +3 | 4 | 3 | 3 | 3 | 3 | 1 | — |
+| 15th | +11/+6/+1 | +5 | +9 | +9 | Inspire heroics, | 4 | 4 | 3 | 3 | 3 | 2 | — |
+| 16th | +12/+7/+2 | +5 | +10 | +10 |  | 4 | 4 | 4 | 3 | 3 | 2 | 0 |
+| 17th | +12/+7/+2 | +5 | +10 | +10 |  | 4 | 4 | 4 | 4 | 3 | 3 | 1 |
+| 18th | +13/+8/+3 | +6 | +11 | +11 | Mass suggestion | 4 | 4 | 4 | 4 | 4 | 3 | 2 |
+| 19th | +14/+9/+4 | +6 | +11 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 3 |
+| 20th | +15/+10/+5 | +6 | +12 | +12 | Inspire courage +4, | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 Other Classes: A bard works well from a with companions of other classes. He he is often serves as the spokesman of the run- Gimble became informal
 
@@ -1341,29 +1297,6 @@ Bards have the following game statistics.
 
 Abilities: Charisma determines how powerful a spell a bard can cast, how many spells he can cast per day, and how hard
 
-| Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Bardic music, bardic knowledge,<br>countersong, fascinate, inspire courage +1 | 2 | — | — | — | — | — | — |
-|  | 3 | 0 | — | — | — | — | — |
-| Inspire competence | 3 | 1 | — | — | — | — | — |
-|  | 3 | 2 | 0 | — | — | — | — |
-|  | 3 | 3 | 1 | — | — | — | — |
-| Suggestion | 3 | 3 | 2 | — | — | — | — |
-|  | 3 | 3 | 2 | 0 | — | — | — |
-| Inspire courage +2 | 3 | 3 | 3 | 1 | — | — | — |
-| Inspire greatness | 3 | 3 | 3 | 2 | — | — | — |
-|  | 3 | 3 | 3 | 2 | 0 | — | — |
-|  | 3 | 3 | 3 | 3 | 1 | — | — |
-| Song of freedom | 3 | 3 | 3 | 3 | 2 | — | — |
-|  | 3 | 3 | 3 | 3 | 2 | 0 | — |
-| Inspire courage +3 | 4 | 3 | 3 | 3 | 3 | 1 | — |
-| Inspire heroics, | 4 | 4 | 3 | 3 | 3 | 2 | — |
-|  | 4 | 4 | 4 | 3 | 3 | 2 | 0 |
-|  | 4 | 4 | 4 | 4 | 3 | 3 | 1 |
-| Mass suggestion | 4 | 4 | 4 | 4 | 4 | 3 | 2 |
-|  | 4 | 4 | 4 | 4 | 4 | 4 | 3 |
-| Inspire courage +4, | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-
 party, using his social skills for the party’s benefit. In a party without a wizard or sorcerer, the bard contributes his magic. In a party without a rogue, he uses his skills. A bard is curious about the ways of more focused or dedicated adventurers, so he often tries to pick up pointers from fighters, sorcerers, and rogues.
 
 Role: The bard is perhaps the
@@ -1371,8 +1304,6 @@ Role: The bard is perhaps the
 match the stealth of the ranger or the rogue, the spellcasting power of the cleric or the wizard, or the combat prowess of the barbarian or the fighter. However, he makes all the other characters better at what they do, and he can often fill in
 
 For a typical group of four characters, the bard is perhaps the most useful fifth character to
-
-––—— Spells per Day ——–—
 
 those spells are to resist (see Spells, below). Charisma, Dexterity, and Intelligence are important for many of the bard’s class skills.
 
@@ -1479,7 +1410,7 @@ Light crossbow (1d6, crit 19–20/×2, range inc. 80 ft., 2 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 6 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Perform (string instruments) | 4 | Cha | — |
 | Spellcraft | 4 | Int | — |
@@ -1491,7 +1422,7 @@ Skill Selection: Pick a number of skills equal to 6 + Int modifier.
 | Knowledge (any one) | 4 | Int | — |
 | Sleight of Hand | 4 | Dex | –1 |
 | Disguise | 4 | Cha | — |
-| Feat: If Dexterity is 13<br>lower, Improved Initiative instead. | or higher, | Dodge; if Dexterity |  |
+| Feat: If Dexterity is 13<br>lower, Improved Initiative instead. | or higher, | Dodge; if Dexterity | is 12 or |
 
 Spells Known: 0 level—detect magic, ghost sound, light, read magic.
 
@@ -1565,7 +1496,7 @@ Every deity has a favored weapon (see Deities, page 106), and his or her clerics
 
 ———————— Spells per Day[^p31-1] ——–—————
 
-| 0<br>3 | 1st<br>1+1 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
+| 0<br>undead 3 | 1st<br>1+1 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | 2+1 | — | — | — | — | — | — | — | — |
 | 4 | 2+1 | 1+1 | — | — | — | — | — | — | — |
@@ -1586,7 +1517,7 @@ Every deity has a favored weapon (see Deities, page 106), and his or her clerics
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 |
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 |
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 4+1 | 4+1 |
-| spells,<br>spells are in addition to any bonus spells the cleric may receive for having a | a cleric | gets a | domain | spell for | each spell | level, | starting | at 1st. |  |
+| 9th-level spells,<br>spells are in addition to any bonus spells the cleric may receive for having a | a cleric | gets a | domain | spell for | each spell | level, | starting | at 1st. |  |
 
 Table 3–7: Deities Deity Alignment Domains Typical Worshipers Heironeous, god of valor Lawful good Good, Law, War Paladins, fighters, monks Moradin, god of the dwarves Lawful good Earth, Good, Law, Protection Dwarves Yondalla, goddess of the halflings Lawful good Good, Law, Protection Halflings Ehlonna, goddess of the woodlands Neutral good Animal, Good, Plant, Sun Elves, gnomes, half-elves, halflings,
 
@@ -1751,8 +1682,6 @@ Table 3–8: The Druid
 | Level Attack Bonus | Save | Save | Save Special |
 | 1st +0 | +2 | +0 | +2 Animal companion, |
 
-———————————— Spells per Day ——–—————————
-
 | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 | 1 | — | — | — | — | — | — | — | — |
@@ -1761,26 +1690,31 @@ empathy
 
 nature sense, wild
 
-| 2nd | +1 | +3 | +0 | +3 | Woodland stride |
-| --- | --- | --- | --- | --- | --- |
-| 3rd | +2 | +3 | +1 | +3 | Trackless step |
-| 4th | +3 | +4 | +1 | +4 | Resist nature’s lure |
-| 5th | +3 | +4 | +1 | +4 | Wild shape (1/day) |
-| 6th | +4 | +5 | +2 | +5 | Wild shape (2/day) |
-| 7th | +5 | +5 | +2 | +5 | Wild shape (3/day) |
-| 8th | +6/+1 | +6 | +2 | +6 | Wild shape (Large) |
-| 9th | +6/+1 | +6 | +3 | +6 | Venom immunity |
-| 10th | +7/+2 | +7 | +3 | +7 | Wild shape (4/day) |
-| 11th | +8/+3 | +7 | +3 | +7 | Wild shape (Tiny) |
-| 12th | +9/+4 | +8 | +4 | +8 | Wild shape (plant) |
-| 13th | +9/+4 | +8 | +4 | +8 | A thousand faces |
-| 14th | +10/+5 | +9 | +4 | +9 | Wild shape (5/day) |
-| 15th | +11/+6/+1 | +9 | +5 | +9 | Timeless body,<br>wild shape (Huge) |
-| 16th | +12/+7/+2 | +10 | +5 | +10 | Wild shape<br>(elemental 1/day) |
-| 17th | +12/+7/+2 | +10 | +5 | +10 |  |
-| 18th | +13/+8/+3 | +11 | +6 | +11 | Wild shape (6/day,<br>elemental 2/day) |
-| 19th | +14/+9/+4 | +11 | +6 | +11 |  |
-| 20th | +15/+10/+5 | +12 | +6 | +12 | Wild shape (elemental |
+———————————— Spells per Day ——–—————————
+
+| 2nd | +1 | +3 | +0 | +3 | Woodland stride | 4 | 2 | — | — | — | — | — | — | — | — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3rd | +2 | +3 | +1 | +3 | Trackless step | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | +3 | +4 | +1 | +4 | Resist nature’s lure | 5 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | +3 | +4 | +1 | +4 | Wild shape (1/day) | 5 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | +4 | +5 | +2 | +5 | Wild shape (2/day) | 5 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | +5 | +5 | +2 | +5 | Wild shape (3/day) | 6 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | +6/+1 | +6 | +2 | +6 | Wild shape (Large) | 6 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | +6/+1 | +6 | +3 | +6 | Venom immunity | 6 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | +7/+2 | +7 | +3 | +7 | Wild shape (4/day) | 6 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | +8/+3 | +7 | +3 | +7 | Wild shape (Tiny) | 6 | 5 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | +9/+4 | +8 | +4 | +8 | Wild shape (plant) | 6 | 5 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | +9/+4 | +8 | +4 | +8 | A thousand faces | 6 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | +10/+5 | +9 | +4 | +9 | Wild shape (5/day) | 6 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | Timeless body,<br>wild shape (Huge) | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — |
+|  |  |  |  |  |  | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | Wild shape<br>(elemental 1/day) |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 |
+| 17th | +12/+7/+2 | +10 | +5 | +10 |  |  |  |  |  |  |  |  |  |  |  |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | Wild shape (6/day,<br>elemental 2/day) | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 |
+|  |  |  |  |  |  | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 |
+| 19th | +14/+9/+4 | +11 | +6 | +11 |  |  |  |  |  |  |  |  |  |  |  |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | Wild shape (elemental | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 |
 
 3/day, Huge elemental)
 
@@ -1795,27 +1729,6 @@ Bonus Languages: A druid’s bonus language options include Sylvan, the language
 A druid also knows Druidic, a secret language known only to druids, which she learns upon becoming a 1st-level druid. Druidic is a free language for a druid; that is, she knows it in addition to her regular allotment of languages and it doesn’t take up a language slot. Druids are forbidden to teach this language to nondruids. Druidic has its own alphabet.
 
 Animal Companion (Ex): A druid may begin play with an animal companion selected from the following list: badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf. If the DM’s campaign takes place wholly or partly in an aquatic environment, the DM may add the following creatures to the druid’s list of options: crocodile, porpoise, Medium shark, and squid. This animal is a loyal companion that accompanies the druid on her adventures as appropriate for its kind.
-
-| 4 | 2 | — | — | — | — | — | — | — | — |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 2 | 1 | — | — | — | — | — | — | — |
-| 5 | 3 | 2 | — | — | — | — | — | — | — |
-| 5 | 3 | 2 | 1 | — | — | — | — | — | — |
-| 5 | 3 | 3 | 2 | — | — | — | — | — | — |
-| 6 | 4 | 3 | 2 | 1 | — | — | — | — | — |
-| 6 | 4 | 3 | 3 | 2 | — | — | — | — | — |
-| 6 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
-| 6 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
-| 6 | 5 | 4 | 4 | 3 | 2 | 1 | — | — | — |
-| 6 | 5 | 4 | 4 | 3 | 3 | 2 | — | — | — |
-| 6 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — | — |
-| 6 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — | — |
-| 6 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — |
-| 6 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — |
-| 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 |
-| 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 |
-| 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 |
-| 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 |
 
 A 1st-level druid’s companion is completely typical for its kind except as noted in the sidebar on page 36. As a druid advances in level, the animal’s power increases as shown on the table in the sidebar.
 
@@ -1964,7 +1877,7 @@ Sling (1d4, crit ×2, rang inc. 50 ft., 0 lb., Medium, Bludgeoning).
 
 Skill Selection: Pick a number of skills equal to 4 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Spellcraft | 4 | Int | — |
 | Concentration | 4 | Con | — |
@@ -2099,7 +2012,7 @@ Weapons: Greatsword (2d6, crit 19–20/×2, 8 lb., two-handed, slashing). Shortb
 
 Skill Selection: Pick a number of skills equal to 3 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Climb | 4 | Str | –4 |
 | Jump | 4 | Str | –4 |
@@ -2228,7 +2141,7 @@ A monk also deals more damage with her unarmed strikes than a normal person woul
 
 Table 3–11: Small or Large Monk Unarmed Damage
 
-| Level | Damage (Small Monk) Damage(Large |  |
+| Level | Damage (Small Monk) Damage(Large | Monk) |
 | --- | --- | --- |
 | 1st–3rd | 1d4 | 1d8 |
 | 4th–7th | 1d6 | 2d6 |
@@ -2338,29 +2251,33 @@ Races: Humans, with their ambitious souls, make great paladins. Half-elves, who 
 
 Table 3–12: The Paladin duties to family, clan, and king. Elf paladins are few, and they tend to follow quests that take them far and wide because their lawful bent puts them out of synch with life among the elves. Members of the other common races rarely hear the call to become paladins.
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +1 | +2 | +0 | +0 |
-| 2nd | +2 | +3 | +0 | +0 |
-| 3rd | +3 | +3 | +1 | +1 |
-| 4th | +4 | +4 | +1 | +1 |
-| 5th | +5 | +4 | +1 | +1 |
-| 6th | +6/+1 | +5 | +2 | +2 |
-| 7th | +7/+2 | +5 | +2 | +2 |
-| 8th | +8/+3 | +6 | +2 | +2 |
-| 9th | +9/+4 | +6 | +3 | +3 |
-| 10th | +10/+5 | +7 | +3 | +3 |
-| 11th | +11/+6/+1 | +7 | +3 | +3 |
-| 12th | +12/+7/+2 | +8 | +4 | +4 |
-| 13th | +13/+8/+3 | +8 | +4 | +4 |
-| 14th | +14/+9/+4 | +9 | +4 | +4 |
-| 15th | +15/+10/+5 | +9 | +5 | +5 |
-| 16th | +16/+11/+6/+1 | +10 | +5 | +5 |
-| 17th | +17/+12/+7/+2 | +10 | +5 | +5 |
-| 18th | +18/+13/+8/+3 | +11 | +6 | +6 |
-| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |
-| 20th | +20/+15/+10/+5 | +12 | +6 | +6 |
+Alhandra
+
+———— Spells per Day ————
+
+|  | Base | Fort | Ref | Will |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
+| 1st | +1 | +2 | +0 | +0 | Aura of good, detect evil, smite evil 1/day | — | — | — | — |
+| 2nd | +2 | +3 | +0 | +0 | Divine grace, lay on hands | — | — | — | — |
+| 3rd | +3 | +3 | +1 | +1 | Aura of courage, divine health | — | — | — | — |
+| 4th | +4 | +4 | +1 | +1 | Turn undead | 0 | — | — | — |
+| 5th | +5 | +4 | +1 | +1 | Smite evil 2/day, special mount, | 0 | — | — | — |
+| 6th | +6/+1 | +5 | +2 | +2 | Remove disease 1/week | 1 | — | — | — |
+| 7th | +7/+2 | +5 | +2 | +2 |  | 1 | — | — | — |
+| 8th | +8/+3 | +6 | +2 | +2 |  | 1 | 0 | — | — |
+| 9th | +9/+4 | +6 | +3 | +3 | Remove disease 2/week | 1 | 0 | — | — |
+| 10th | +10/+5 | +7 | +3 | +3 | Smite evil 3/day, | 1 | 1 | — | — |
+| 11th | +11/+6/+1 | +7 | +3 | +3 |  | 1 | 1 | 0 | — |
+| 12th | +12/+7/+2 | +8 | +4 | +4 | Remove disease 3/week | 1 | 1 | 1 | — |
+| 13th | +13/+8/+3 | +8 | +4 | +4 |  | 1 | 1 | 1 | — |
+| 14th | +14/+9/+4 | +9 | +4 | +4 |  | 2 | 1 | 1 | 0 |
+| 15th | +15/+10/+5 | +9 | +5 | +5 | Remove disease 4/week, smite evil 4/day | 2 | 1 | 1 | 1 |
+| 16th | +16/+11/+6/+1 | +10 | +5 | +5 |  | 2 | 2 | 1 | 1 |
+| 17th | +17/+12/+7/+2 | +10 | +5 | +5 |  | 2 | 2 | 2 | 1 |
+| 18th | +18/+13/+8/+3 | +11 | +6 | +6 | Remove disease 5/week | 3 | 2 | 2 | 1 |
+| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |  |  |  |  |  |
+| 20th | +20/+15/+10/+5 | +12 | +6 | +6 |  |  |  |  |  |
 
 Among the savage humanoids, paladins are all but unheard of.
 
@@ -2377,31 +2294,6 @@ Abilities: Charisma enhances a paladin’s healing, self-protective capabilities
 Alignment: Lawful good.
 
 Hit Die: d10.
-
-Alhandra
-
-———— Spells per Day ————
-
-| Special | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-| Aura of good, detect evil, smite evil 1/day | — | — | — | — |
-| Divine grace, lay on hands | — | — | — | — |
-| Aura of courage, divine health | — | — | — | — |
-| Turn undead | 0 | — | — | — |
-| Smite evil 2/day, special mount, | 0 | — | — | — |
-| Remove disease 1/week | 1 | — | — | — |
-|  | 1 | — | — | — |
-|  | 1 | 0 | — | — |
-| Remove disease 2/week | 1 | 0 | — | — |
-| Smite evil 3/day, | 1 | 1 | — | — |
-|  | 1 | 1 | 0 | — |
-| Remove disease 3/week | 1 | 1 | 1 | — |
-|  | 1 | 1 | 1 | — |
-|  | 2 | 1 | 1 | 0 |
-| Remove disease 4/week, smite evil 4/day | 2 | 1 | 1 | 1 |
-|  | 2 | 2 | 1 | 1 |
-|  | 2 | 2 | 2 | 1 |
-| Remove disease 5/week | 3 | 2 | 2 | 1 |
 
 Smite evil 5/day
 
@@ -2547,29 +2439,31 @@ Characteristics: A ranger can use a variety of weapons and is quite capable in c
 
 Table 3–13: The Ranger makes it easier for him to find and defeat such foes. experienced ranger has such a tie to nature that he can upon natural power to cast divine spells, much as a
 
-|  | Base | Fort | Ref | Will |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
-| 1st | +1 | +2 | +2 | +0 | 1st favored enemy, Track, |
-| 2nd | +2 | +3 | +3 | +0 | Combat style |
-| 3rd | +3 | +3 | +3 | +1 | Endurance |
-| 4th | +4 | +4 | +4 | +1 | Animal companion |
-| 5th | +5 | +4 | +4 | +1 | 2nd favored enemy |
-| 6th | +6/+1 | +5 | +5 | +2 | Improved combat style |
-| 7th | +7/+2 | +5 | +5 | +2 | Woodland stride |
-| 8th | +8/+3 | +6 | +6 | +2 | Swift tracker |
-| 9th | +9/+4 | +6 | +6 | +3 | Evasion |
-| 10th | +10/+5 | +7 | +7 | +3 | 3rd favored enemy, |
-| 11th | +11/+6/+1 | +7 | +7 | +3 | Combat style mastery |
-| 12th | +12/+7/+2 | +8 | +8 | +4 |  |
-| 13th | +13/+8/+3 | +8 | +8 | +4 | Camouflage |
-| 14th | +14/+9/+4 | +9 | +9 | +4 |  |
-| 15th | +15/+10/+5 | +9 | +9 | +5 | 4th favored enemy, |
-| 16th | +16/+11/+6/+1 | +10 | +10 | +5 |  |
-| 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight |
-| 18th | +18/+13/+8/+3 | +11 | +11 | +6 |  |
-| 19th | +19/+14/+9/+4 | +11 | +11 | +6 |  |
-| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |
+———— Spells per Day ————
+
+|  | Base | Fort | Ref | Will |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | 1st<br>wild empathy — | 2nd<br>— | 3rd<br>— | 4th<br>— |
+| 1st | +1 | +2 | +2 | +0 | 1st favored enemy, Track, |  |  |  |  |
+| 2nd | +2 | +3 | +3 | +0 | Combat style | — | — | — | — |
+| 3rd | +3 | +3 | +3 | +1 | Endurance | — | — | — | — |
+| 4th | +4 | +4 | +4 | +1 | Animal companion | 0 | — | — | — |
+| 5th | +5 | +4 | +4 | +1 | 2nd favored enemy | 0 | — | — | — |
+| 6th | +6/+1 | +5 | +5 | +2 | Improved combat style | 1 | — | — | — |
+| 7th | +7/+2 | +5 | +5 | +2 | Woodland stride | 1 | — | — | — |
+| 8th | +8/+3 | +6 | +6 | +2 | Swift tracker | 1 | 0 | — | — |
+| 9th | +9/+4 | +6 | +6 | +3 | Evasion | 1 | 0 | — | — |
+| 10th | +10/+5 | +7 | +7 | +3 | 3rd favored enemy, | 1 | 1 | — | — |
+| 11th | +11/+6/+1 | +7 | +7 | +3 | Combat style mastery | 1 | 1 | 0 | — |
+| 12th | +12/+7/+2 | +8 | +8 | +4 |  | 1 | 1 | 1 | — |
+| 13th | +13/+8/+3 | +8 | +8 | +4 | Camouflage | 1 | 1 | 1 | — |
+| 14th | +14/+9/+4 | +9 | +9 | +4 |  | 2 | 1 | 1 | 0 |
+| 15th | +15/+10/+5 | +9 | +9 | +5 | 4th favored enemy, | 2 | 1 | 1 | 1 |
+| 16th | +16/+11/+6/+1 | +10 | +10 | +5 |  | 2 | 2 | 1 | 1 |
+| 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight | 2 | 2 | 2 | 1 |
+| 18th | +18/+13/+8/+3 | +11 | +11 | +6 |  | 3 | 2 | 2 | 1 |
+| 19th | +19/+14/+9/+4 | +11 | +11 | +6 |  | 3 | 3 | 3 | 2 |
+| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |  |  |  |  |
 
 Rangers can be of any alignment. Most are good, and usually function as protectors of the wild areas. In this role, a ranger seeks out and destroys or Soveliss drives off evil creatures that threaten the wilderness. Good rangers also protect those who travel through the wilderness, serving sometimes as guides and sometimes as unseen guardians. Most rangers are also chaotic, preferring to follow the ebb and flow of nature or of their own hearts instead of rigid rules. Evil rangers, though rare, are much to be feared. They revel in nature’s thoughtless cruelty and seek to emulate her most fearsome predators. They gain divine spells just as good rangers do, for nature herself is indifferent to good and evil.
 
@@ -2578,29 +2472,6 @@ Religion: Though a ranger gains his divine spells from the power of nature, he l
 Background: Some rangers gained their training as part of special military teams, but most learned their skills from solitary masters who accepted them as students and assistants. The rangers of a particular master may count themselves as cohorts, or they may be rivals for the status of best student and thus the rightful heir to their master’s fame.
 
 Races: Elves often choose the ranger’s path. They are at home in the woods, and they have the grace to move stealthily. Half-elves who feel their elf parents’ connection to the woods are also likely to adopt this class. Humans are
-
-———— Spells per Day ————
-
-| 1st<br>— | 2nd<br>— | 3rd<br>— | 4th<br>— |
-| --- | --- | --- | --- |
-| — | — | — | — |
-| — | — | — | — |
-| 0 | — | — | — |
-| 0 | — | — | — |
-| 1 | — | — | — |
-| 1 | — | — | — |
-| 1 | 0 | — | — |
-| 1 | 0 | — | — |
-| 1 | 1 | — | — |
-| 1 | 1 | 0 | — |
-| 1 | 1 | 1 | — |
-| 1 | 1 | 1 | — |
-| 2 | 1 | 1 | 0 |
-| 2 | 1 | 1 | 1 |
-| 2 | 2 | 1 | 1 |
-| 2 | 2 | 2 | 1 |
-| 3 | 2 | 2 | 1 |
-| 3 | 3 | 3 | 2 |
 
 often rangers as well, being adaptable enough to learn their way around the woods even if it doesn’t come naturally to them. Halforcs may find the life of a ranger more comfortable than life among cruel and taunting humans (or orcs). Gnome rangers are more common than gnome fighters, but still they tend to remain in their own lands rather than adventure among “the big people.” Dwarf rangers are rare, but they can be quite effective. Instead of living in the surface wilderness, they are at home in the endless caverns beneath the earth. Here they hunt down and destroy the enemies of dwarvenkind with the relentless precision for which dwarves are known. Dwarf rangers are often known as cavers. Halfling rangers are highly respected for their ability to help communities of halflings prosper as they pursue their nomadic lifestyle.
 
@@ -2711,7 +2582,7 @@ Longbow (1d8, crit ×3, range inc. 100 ft., 3 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 6 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Survival | 4 | Wis | — |
 | Hide | 4 | Dex | –1 |
@@ -2744,29 +2615,31 @@ Rogues have a sixth sense when it comes to avoiding danger. Experienced rogues d
 
 Table 3–15: The Rogue
 
-|  | Base | Fort | Ref |
-| --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save |
-| 1st | +0 | +0 | +2 |
-| 2nd | +1 | +0 | +3 |
-| 3rd | +2 | +1 | +3 |
-| 4th | +3 | +1 | +4 |
-| 5th | +3 | +1 | +4 |
-| 6th | +4 | +2 | +5 |
-| 7th | +5 | +2 | +5 |
-| 8th | +6/+1 | +2 | +6 |
-| 9th | +6/+1 | +3 | +6 |
-| 10th | +7/+2 | +3 | +7 |
-| 11th | +8/+3 | +3 | +7 |
-| 12th | +9/+4 | +4 | +8 |
-| 13th | +9/+4 | +4 | +8 |
-| 14th | +10/+5 | +4 | +9 |
-| 15th | +11/+6/+1 | +5 | +9 |
-| 16th | +12/+7/+2 | +5 | +10 |
-| 17th | +12/+7/+2 | +5 | +10 |
-| 18th | +13/+8/+3 | +6 | +11 |
-| 19th | +14/+9/+4 | +6 | +11 |
-| 20th | +15/+10/+5 | +6 | +12 |
+Will
+
+|  | Base | Fort | Ref |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +2 | +0 | Sneak attack +1d6, trapfinding |
+| 2nd | +1 | +0 | +3 | +0 | Evasion |
+| 3rd | +2 | +1 | +3 | +1 | Sneak attack +2d6, trap sense +1 |
+| 4th | +3 | +1 | +4 | +1 | Uncanny dodge |
+| 5th | +3 | +1 | +4 | +1 | Sneak attack +3d6 |
+| 6th | +4 | +2 | +5 | +2 | Trap sense +2 |
+| 7th | +5 | +2 | +5 | +2 | Sneak attack +4d6 |
+| 8th | +6/+1 | +2 | +6 | +2 | Improved uncanny dodge |
+| 9th | +6/+1 | +3 | +6 | +3 | Sneak attack +5d6, trap sense +3 |
+| 10th | +7/+2 | +3 | +7 | +3 | Special ability |
+| 11th | +8/+3 | +3 | +7 | +3 | Sneak attack +6d6 |
+| 12th | +9/+4 | +4 | +8 | +4 | Trap sense +4 |
+| 13th | +9/+4 | +4 | +8 | +4 | Sneak attack +7d6, special ability |
+| 14th | +10/+5 | +4 | +9 | +4 | — |
+| 15th | +11/+6/+1 | +5 | +9 | +5 | Sneak attack +8d6, trap sense +5 |
+| 16th | +12/+7/+2 | +5 | +10 | +5 | Special ability |
+| 17th | +12/+7/+2 | +5 | +10 | +5 | Sneak attack +9d6 |
+| 18th | +13/+8/+3 | +6 | +11 | +6 | Trap sense +6 |
+| 19th | +14/+9/+4 | +6 | +11 | +6 | Sneak attack +10d6, special ability |
+| 20th | +15/+10/+5 | +6 | +12 | +6 | — |
 
 Alignment: Rogues follow opportunity, not ideals. They are more likely to be chaotic than lawful, they are a diverse bunch, so they may be of any alignment.
 
@@ -2783,31 +2656,6 @@ Rogues are common among brutal humanoids, especially goblins and bugbears. Rogue
 Other Classes: Rogues love and hate working with members of other classes. They excel when protected by warriors and supported by spellcasters. There are plenty of times, however, that they wish everyone else was as quiet, guileful, and patient as they. Rogues are particularly wary of paladins, so they endeavor to prove themselves useful when contact with paladins is unavoidable.
 
 Role: The rogue’s role in a group can vary dramatically based on her skill selection—from charismatic con artist to cunning burglar to agile combatant—but most rogues share certain aspects. They aren’t capable of prolonged melee combat, so they focus on opportunistic sneak attacks or ranged attacks. The rogue’s stealth and her trapfinding ability make her one of the best scouts in the game.
-
-Will
-
-| Save | Special |
-| --- | --- |
-| +0 | Sneak attack +1d6, trapfinding |
-| +0 | Evasion |
-| +1 | Sneak attack +2d6, trap sense +1 |
-| +1 | Uncanny dodge |
-| +1 | Sneak attack +3d6 |
-| +2 | Trap sense +2 |
-| +2 | Sneak attack +4d6 |
-| +2 | Improved uncanny dodge |
-| +3 | Sneak attack +5d6, trap sense +3 |
-| +3 | Special ability |
-| +3 | Sneak attack +6d6 |
-| +4 | Trap sense +4 |
-| +4 | Sneak attack +7d6, special ability |
-| +4 | — |
-| +5 | Sneak attack +8d6, trap sense +5 |
-| +5 | Special ability |
-| +5 | Sneak attack +9d6 |
-| +6 | Trap sense +6 |
-| +6 | Sneak attack +10d6, special ability |
-| +6 | — |
 
 ## GAME RULE INFORMATION
 
@@ -2883,7 +2731,7 @@ Dagger (1d3, crit 19–20/×2, range inc. 10 ft., 1/2 lb., light, piercing).
 
 Skill Selection: Pick a number of skills equal to 8 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Move Silently | 4 | Dex | 0 |
 | Hide | 4 | Dex | 0 |
@@ -3094,7 +2942,7 @@ Light crossbow (1d8, crit 19–20/×2, range inc. 80 ft., 4 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 3 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Spellcraft | 4 | Int | — |
 | Concentration | 4 | Con | — |
@@ -3129,30 +2977,33 @@ Characteristics: The wizard’s strength is her spells. Everything else is secon
 
 Table 3–18: The Wizard learn to manipulate her spells so they go farther, work better, or are improved in some other way.
 
-|  | Base | Fort | Ref | Will |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
-| 1st | +0 | +0 | +0 | +2 | Summon familiar, |
-|  |  |  |  |  | Scribe scroll |
-| 2nd | +1 | +0 | +0 | +3 |  |
-| 3rd | +1 | +1 | +1 | +3 |  |
-| 4th | +2 | +1 | +1 | +4 |  |
-| 5th | +2 | +1 | +1 | +4 | Bonus feat |
-| 6th | +3 | +2 | +2 | +5 |  |
-| 7th | +3 | +2 | +2 | +5 |  |
-| 8th | +4 | +2 | +2 | +6 |  |
-| 9th | +4 | +3 | +3 | +6 |  |
-| 10th | +5 | +3 | +3 | +7 | Bonus feat |
-| 11th | +5 | +3 | +3 | +7 |  |
-| 12th | +6/+1 | +4 | +4 | +8 |  |
-| 13th | +6/+1 | +4 | +4 | +8 |  |
-| 14th | +7/+2 | +4 | +4 | +9 |  |
-| 15th | +7/+2 | +5 | +5 | +9 | Bonus feat |
-| 16th | +8/+3 | +5 | +5 | +10 |  |
-| 17th | +8/+3 | +5 | +5 | +10 |  |
-| 18th | +9/+4 | +6 | +6 | +11 |  |
-| 19th | +9/+4 | +6 | +6 | +11 |  |
-| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |
+——––————————— Spells per Day ———————————
+
+|  | Base | Fort | Ref | Will |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| 1st | +0 | +0 | +0 | +2 | Summon familiar, | 3 | 1 | — | — | — | — | — | — | — | — |
+|  |  |  |  |  | Scribe scroll |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | 4 | 2 | — | — | — | — | — | — | — | — |
+| 2nd | +1 | +0 | +0 | +3 |  |  |  |  |  |  |  |  |  |  |  |
+| 3rd | +1 | +1 | +1 | +3 |  | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | +2 | +1 | +1 | +4 |  | 4 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | +2 | +1 | +1 | +4 | Bonus feat | 4 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | +3 | +2 | +2 | +5 |  | 4 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | +3 | +2 | +2 | +5 |  | 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | +4 | +2 | +2 | +6 |  | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | +4 | +3 | +3 | +6 |  | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | +5 | +3 | +3 | +7 | Bonus feat | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | +5 | +3 | +3 | +7 |  | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | +6/+1 | +4 | +4 | +8 |  | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | +6/+1 | +4 | +4 | +8 |  | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | +7/+2 | +4 | +4 | +9 |  | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | +7/+2 | +5 | +5 | +9 | Bonus feat | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
+| 18th | +9/+4 | +6 | +6 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
+| 19th | +9/+4 | +6 | +6 | +11 |  |  |  |  |  |  | 4 | 4 | 4 | 3 |  |
+| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |  |  |  |  |  | 4 | 4 | 4 | 4 |  |
 
 Some wizards prefer to specialize in a certain type of magic. Specialization makes a wizard more powerful in her chosen field, but it denies her access to some of the spells that lie outside that field. (See School Specialization, page 57.)
 
@@ -3169,31 +3020,6 @@ Races: Humans take to magic for any of various reasons: curiosity, ambition, lus
 Elves are enthralled by magic, and many of them become wizards for love of the art. Elf wizards see themselves as artists, and they hold magic in high regard as a wondrous mystery, as opposed to the more pragmatic human wizards, who see magic more as a set of tools or tricks.
 
 Illusion magic comes so simply to gnomes that becoming an illusionist is just natural to brighter and more talented ones. Gnome wizards who don’t specialize in the school of illusion are rare, but they don’t suffer under any special stigma.
-
-——––————————— Spells per Day ———————————
-
-| 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 | 1 | — | — | — | — | — | — | — | — |
-| 4 | 2 | — | — | — | — | — | — | — | — |
-| 4 | 2 | 1 | — | — | — | — | — | — | — |
-| 4 | 3 | 2 | — | — | — | — | — | — | — |
-| 4 | 3 | 2 | 1 | — | — | — | — | — | — |
-| 4 | 3 | 3 | 2 | — | — | — | — | — | — |
-| 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
-| 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
-| 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
-| 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
-| 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
-| 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
-| 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
-| 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
-| 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
-| 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
-| 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
-| 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
-|  |  |  |  |  | 4 | 4 | 4 | 3 |  |
-|  |  |  |  |  | 4 | 4 | 4 | 4 |  |
 
 Half-elf wizards feel both the elf’s attraction to magic and the Class Skills human’s drive to conquer and understand. Some of the most pow- The wizard’s class skills (and the key ability for each skill) are erful wizards are half-elves. Concentration (Con), Craft (Int), Decipher Script (Int), Knowledge Dwarf and halfling wizards are rare because their societies don’t (all skills, taken individually) (Int), Profession (Wis), and Spellcraft encourage the study of magic. Half-orc wizards are rare because few (Int). See Chapter 4: Skills for skill half-orcs have the brains necessary for wizardry.
 
@@ -3273,7 +3099,7 @@ Light crossbow (1d8, crit 19–20/×2, range inc. 80 ft., 4 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 2 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Spellcraft | 4 | Int | — |
 | Concentration | 4 | Con | — |
@@ -3528,53 +3354,57 @@ check. Performing routine tasks in normal situations is generally so easy that n
 
 ### Table 4–2: Skills
 
-| Skill | Bbn | Brd | Clr | Drd | Ftr |
-| --- | --- | --- | --- | --- | --- |
-| Appraise | • | • | • | • | • |
-| Balance | • | • | • | • | • |
-| Bluff | • | • | • | • | • |
-| Climb | • | • | • | • | • |
-| Concentration | • | • | • | • | • |
-| Craft | • | • | • | • | • |
-| Decipher Script | • | • | • | • | • |
-| Diplomacy | • | • | • | • | • |
-| Disable Device | • | • | • | • | • |
-| Disguise | • | • | • | • | • |
-| Escape Artist | • | • | • | • | • |
-| Forgery | • | • | • | • | • |
-| Gather Information | • | • | • | • | • |
-| Handle Animal | • | • | • | • | • |
-| Heal | • | • | • | • | • |
-| Hide | • | • | • | • | • |
-| Intimidate | • | • | • | • | • |
-| Jump | • | • | • | • | • |
-| Knowledge (arcana) | • | • | • | • | • |
-| Knowledge (architecture<br>and engineering) | • | • | • | • | • |
-| Knowledge (dungeoneering) | • | • | • | • | • |
-| Knowledge (geography) | • | • | • | • | • |
-| Knowledge (history) | • | • | • | • | • |
-| Knowledge (local) | • | • | • | • | • |
-| Knowledge (nature) | • | • | • | • | • |
-| Knowledge (nobility<br>and royalty) | • | • | • | • | • |
-| Knowledge (religion) | • | • | • | • | • |
-| Knowledge (the planes) | • | • | • | • | • |
-| Listen | • | • | • | • | • |
-| Move Silently | • | • | • | • | • |
-| Open Lock | • | • | • | • | • |
-| Perform | • | • | • | • | • |
-| Profession | • | • | • | • | • |
-| Ride | • | • | • | • | • |
-| Search | • | • | • | • | • |
-| Sense Motive | • | • | • | • | • |
-| Sleight of Hand | • | • | • | • | • |
-| Speak Language | • | • | • | • | • |
-| Spellcraft | • | • | • | • | • |
-| Spot | • | • | • | • | • |
-| Survival | • | • | • | • | • |
-| Swim | • | • | • | • | • |
-| Tumble | • | • | • | • | • |
-| Use Magic Device | • | • | • | • | • |
-| Use Rope | • | • | • | • | • |
+Key
+
+| Skill | Bbn | Brd | Clr | Drd | Ftr | Mnk | Pal | Rgr | Rog | Sor | Wiz | Untrained | Ability |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Appraise | • | • | • | • | • | • | • | • | • | • | • | Yes | Int |
+| Balance | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex1 |
+| Bluff | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Climb | • | • | • | • | • | • | • | • | • | • | • | Yes | Str1 |
+| Concentration | • | • | • | • | • | • | • | • | • | • | • | Yes | Con |
+| Craft | • | • | • | • | • | • | • | • | • | • | • | Yes | Int |
+| Decipher Script | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Diplomacy | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Disable Device | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Disguise | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Escape Artist | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex1 |
+| Forgery | • | • | • | • | • | • | • | • | • | • | • | Yes | Int |
+| Gather Information | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Handle Animal | • | • | • | • | • | • | • | • | • | • | • | No | Cha |
+| Heal | • | • | • | • | • | • | • | • | • | • | • | Yes | Wis |
+| Hide | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex1 |
+| Intimidate | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Jump | • | • | • | • | • | • | • | • | • | • | • | Yes | Str1 |
+| Knowledge (arcana) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Knowledge (architecture<br>and engineering) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+|  |  |  |  |  |  | • | • | • | • | • | • | No | Int |
+| Knowledge (dungeoneering) | • | • | • | • | • |  |  |  |  |  |  |  |  |
+| Knowledge (geography) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Knowledge (history) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Knowledge (local) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Knowledge (nature) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Knowledge (nobility<br>and royalty) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+|  |  |  |  |  |  | • | • | • | • | • | • | No | Int |
+| Knowledge (religion) | • | • | • | • | • |  |  |  |  |  |  |  |  |
+| Knowledge (the planes) | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Listen | • | • | • | • | • | • | • | • | • | • | • | Yes | Wis |
+| Move Silently | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex1 |
+| Open Lock | • | • | • | • | • | • | • | • | • | • | • | No | Dex |
+| Perform | • | • | • | • | • | • | • | • | • | • | • | Yes | Cha |
+| Profession | • | • | • | • | • | • | • | • | • | • | • | No | Wis |
+| Ride | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex |
+| Search | • | • | • | • | • | • | • | • | • | • | • | Yes | Int |
+| Sense Motive | • | • | • | • | • | • | • | • | • | • | • | Yes | Wis |
+| Sleight of Hand | • | • | • | • | • | • | • | • | • | • | • | No | Dex1 |
+| Speak Language | • | • | • | • | • | • | • | • | • | • | • | No | None |
+| Spellcraft | • | • | • | • | • | • | • | • | • | • | • | No | Int |
+| Spot | • | • | • | • | • | • | • | • | • | • | • | Yes | Wis |
+| Survival | • | • | • | • | • | • | • | • | • | • | • | Yes | Wis |
+| Swim | • | • | • | • | • | • | • | • | • | • | • | Yes | Str2 |
+| Tumble | • | • | • | • | • | • | • | • | • | • | • | No | Dex1 |
+| Use Magic Device | • | • | • | • | • | • | • | • | • | • | • | No | Cha |
+| Use Rope | • | • | • | • | • | • | • | • | • | • | • | Yes | Dex |
 
 1 Armor check penalty applies to checks. 2 Double the normal armor check penalty applies to checks.
 
@@ -3583,56 +3413,6 @@ check. Performing routine tasks in normal situations is generally so easy that n
 A skill check takes into account a character’s training (skill rank), natural talent (ability modifier), and luck (the die roll). It may also take into account his or her race’s knack for doing certain things (racial bonus) or what armor he or she is wearing (armor check penalty), or a certain feat the character possesses, among other things. For instance, a character who has the Skill Focus feat (page 100) related to a certain skill gets a +3 bonus on all checks involving that skill.
 
 To make a skill check, roll 1d20 and add your character’s skill modifier for that skill. The skill modifier incorporates the character’s ranks in that skill and the ability modifier for that skill’s key ability, plus any other miscellaneous modifiers that may apply, including racial bonuses and armor check penalties. The higher the result, the
-
-Key
-
-| Mnk | Pal | Rgr | Rog | Sor | Wiz | Untrained | Ability |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| • | • | • | • | • | • | Yes | Int |
-| • | • | • | • | • | • | Yes | Dex1 |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | Yes | Str1 |
-| • | • | • | • | • | • | Yes | Con |
-| • | • | • | • | • | • | Yes | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | Yes | Dex1 |
-| • | • | • | • | • | • | Yes | Int |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | No | Cha |
-| • | • | • | • | • | • | Yes | Wis |
-| • | • | • | • | • | • | Yes | Dex1 |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | Yes | Str1 |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | Yes | Wis |
-| • | • | • | • | • | • | Yes | Dex1 |
-| • | • | • | • | • | • | No | Dex |
-| • | • | • | • | • | • | Yes | Cha |
-| • | • | • | • | • | • | No | Wis |
-| • | • | • | • | • | • | Yes | Dex |
-| • | • | • | • | • | • | Yes | Int |
-| • | • | • | • | • | • | Yes | Wis |
-| • | • | • | • | • | • | No | Dex1 |
-| • | • | • | • | • | • | No | None |
-| • | • | • | • | • | • | No | Int |
-| • | • | • | • | • | • | Yes | Wis |
-| • | • | • | • | • | • | Yes | Wis |
-| • | • | • | • | • | • | Yes | Str2 |
-| • | • | • | • | • | • | No | Dex1 |
-| • | • | • | • | • | • | No | Cha |
-| • | • | • | • | • | • | Yes | Dex |
 
 - Class skill
 - Cross-class skill
@@ -4164,13 +3944,15 @@ INFLUENCING NPC ATTITUDES
 
 Use the table below to determine the effectiveness of Diplomacy checks (or Charisma checks) made to influence the attitude of a nonplayer character, or wild empathy checks made to influence the attitude of an animal or magical beast. The Dungeon Master’s Guide has more information on NPC attitudes.
 
-| Initial<br>Attitude | ————— New Attitude (DC to<br>Hostile Unfriendly Indifferent | achieve)—————<br>Friendly | Helpful |
-| --- | --- | --- | --- |
-| Hostile | Less than 20 20 25 | 35 | 50 |
-| Unfriendly | Less than 5 5 15 | 25 | 40 |
-| Indifferent | — Less than 1 1 | 15 | 30 |
-| Friendly | — — Less than 1 | 1 | 20 |
-| Helpful | — — — | Less than 1 | 1 |
+|  |  |  |  | Attitude | Means | Possible Actions |
+| --- | --- | --- | --- | --- | --- | --- |
+| Initial<br>Attitude | ————— New Attitude (DC to<br>Hostile Unfriendly Indifferent | achieve)—————<br>Friendly | Helpful | Hostile | Will take risks to hurt | you Attack, interfere, berate, flee |
+|  |  |  |  | Unfriendly | Wishes you ill | Mislead, gossip, avoid,<br>watch suspiciously, insult |
+| Hostile | Less than 20 20 25 | 35 | 50 |  |  |  |
+| Unfriendly | Less than 5 5 15 | 25 | 40 | Indifferent | Doesn’t much care | Socially expected interaction |
+| Indifferent | — Less than 1 1 | 15 | 30 | Friendly | Wishes you well | Chat, advise, offer limited<br>help, advocate |
+| Friendly | — — Less than 1 | 1 | 20 |  |  |  |
+| Helpful | — — — | Less than 1 | 1 | Helpful | Will take risks to help | you Protect, back up, heal, aid |
 
 Action: The amount of time needed to make a Disable Device check depends on the task, as noted above. Disabling a simple device takes 1 round and is a full-round action. An intricate or complex device requires 1d4 or 2d4 rounds.
 
@@ -4193,14 +3975,6 @@ Check: Your Disguise check result determines how good the disguise is, and it is
 The effectiveness of your disguise depends in part on how much you’re attempting to change your appearance.
 
 For example, if a character encounters a nonplayer character whose initial attitude is hostile, that character needs to get a result of 20 or higher on a Diplomacy check (or Charisma check) to change that NPC’s attitude. On any result less than 20, the NPC’s attitude is unchanged. On a result of 20 to 24, the NPC’s attitude improves to unfriendly.
-
-| Attitude | Means | Possible Actions |
-| --- | --- | --- |
-| Hostile | Will take risks to hurt | you Attack, interfere, berate, flee |
-| Unfriendly | Wishes you ill | Mislead, gossip, avoid,<br>watch suspiciously, insult |
-| Indifferent | Doesn’t much care | Socially expected interaction |
-| Friendly | Wishes you well | Chat, advise, offer limited<br>help, advocate |
-| Helpful | Will take risks to help | you Protect, back up, heal, aid |
 
 | Disguise | Disguise Check Modifier |
 | --- | --- |
@@ -4332,7 +4106,7 @@ Check: The DC depends on what you are trying to do.
 | Fighting | 20 | Performance | 15 |
 | Guarding | 20 | Riding | 15 |
 | Heavy labor | 15 |  |  |
-| Handle an Animal:<br>perform a task or trick that it knows. For instance, to command a<br>trained attack dog to attack a foe requires a DC 10 Handle Animal<br>check. If the animal is wounded or has taken any nonlethal damage<br>or ability score damage, the DC increases by 2. If your check<br>succeeds, the animal performs the task or trick on its next action. | This task | involves commanding an animal |  |
+| Handle an Animal:<br>perform a task or trick that it knows. For instance, to command a<br>trained attack dog to attack a foe requires a DC 10 Handle Animal<br>check. If the animal is wounded or has taken any nonlethal damage<br>or ability score damage, the DC increases by 2. If your check<br>succeeds, the animal performs the task or trick on its next action. | This task | involves commanding an animal | to |
 
 “Push” an Animal: To push an animal means to get it to perform a task or trick that it doesn’t know but is physically capable of performing. This category also covers making an animal perform a forced march or forcing it to hustle for more than 1 hour between sleep cycles (see Chapter 9: Adventuring). If the animal is wounded or has taken any nonlethal damage or ability score damage, the DC increases by 2. If your check succeeds, the animal performs the task or trick on its next action.
 
@@ -5126,7 +4900,7 @@ With this skill, you can make firm knots, undo tricky knots, and bind prisoners 
 
 Check: Most tasks with a rope are relatively simple. The DCs for various tasks utilizing this skill are summarized on the table below.
 
-| Rope DC | Task |
+| Use Rope DC | Task |
 | --- | --- |
 | 10 | Tie a firm knot |
 | 101 | Secure a grappling hook |
@@ -6394,7 +6168,7 @@ Several modifiers may apply to the Survival check, as given on the below.
 | Overcast or moonless night | +6 |
 | Moonlight | +3 |
 | Fog or precipitation<br>party hides trail (and moves at half speed) | +3<br>+5 |
-| For a group of mixed sizes, apply only the modifier for the<br>category. |  |
+| For a group of mixed sizes, apply only the modifier for the<br>category. | largest size |
 
 Apply only the largest modifier from this category.
 
@@ -6717,7 +6491,7 @@ Table 6–4: Random Starting Ages
 | Half-elf | 20 years | +1d6 | +2d6 | +3d6 |
 | Half-orc | 14 years | +1d4 | +1d6 | +2d6 |
 | Halfling | 20 years | +2d4 | +3d6 | +4d6 |
-| With age,<br>her mental ability scores increase (see Table 6–5: Aging Effects). The<br>effects of each aging step are cumulative. However, none of a<br>character’s ability scores can be reduced below 1 in this way. | a character’s | physical ability | scores | decrease and |
+| With age,<br>her mental ability scores increase (see Table 6–5: Aging Effects). The<br>effects of each aging step are cumulative. However, none of a<br>character’s ability scores can be reduced below 1 in this way. | a character’s | physical ability | scores | decrease and his or |
 
 For example, when a human reaches 35 years of age, his Strength, Dexterity, and Constitution scores each drop 1 point, while his Intelligence, Wisdom, and Charisma scores each increase by 1 point. When he becomes 53 years old, his physical abilities all drop an additional 2 points, while his mental ability scores increase by 1 again. So far he has lost a total of 3 points from his Strength, Constitution, and Dexterity scores and gained a total of 2 points to his Wisdom, Intelligence, and Charisma scores because of the effects of aging.
 
@@ -7074,106 +6848,69 @@ Crossbow, Repeating: The repeating crossbow or light) holds 5 crossbow bolts. As
 
 You can fire a repeating crossbow with one hand or
 
-Table 7–5: Weapons ing crossbow in each hand in the same manner as you would a normal crossbow of the same size. However, you must fire the weapon with two hands in order to use the reloading lever, and you must use two hands to load a new case of bolts. the penalty for bonus on Sleight of Hand checks made to conceal a dagger on your (whether heavy body (see the Sleight of Hand skill, page 81). bolts, you can Loading a new punch behind it, making it capable of deadly strikes. attacks of Essentially, it is a small javelin. fire a repeat-
+Table 7–5: Weapons ing crossbow in each hand in the same manner as you would a normal crossbow of the same size. However, you must fire the weapon with two hands in order to use the reloading lever, and you must use two hands to load a new case of bolts. the penalty for bonus on Sleight of Hand checks made to conceal a dagger on your (whether heavy body (see the Sleight of Hand skill, page 81). bolts, you can Loading a new punch behind it, making it capable of deadly strikes. attacks of Essentially, it is a small javelin.
 
-| Simple Weapons | Cost | Dmg (S) |
-| --- | --- | --- |
-| Unarmed Attacks |  |  |
-| Gauntlet | 2 gp | 1d2 |
-| Unarmed strike | — | 1d23 |
-| Light Melee Weapons |  |  |
-| Dagger | 2 gp | 1d3 |
-| Dagger, punching | 2 gp | 1d3 |
-| Gauntlet, spiked | 5 gp | 1d3 |
-| Mace, light | 5 gp | 1d4 |
-| Sickle | 6 gp | 1d4 |
-| One-Handed Melee Weapons |  |  |
-| Club | — | 1d4 |
-| Mace, heavy | 12 gp | 1d6 |
-| Morningstar | 8 gp | 1d6 |
-| Shortspear | 1 gp | 1d4 |
-| Two-Handed Melee Weapons |  |  |
-| Longspear[^4] | 5 gp | 1d6 |
-| Quarterstaff5 | — | 1d4/1d4 |
-| Spear | 2 gp | 1d6 |
-| Ranged Weapons |  |  |
-| Crossbow, heavy | 50 gp | 1d8 |
-| Bolts, crossbow (10) | 1 gp | — |
-| Crossbow, light | 35 gp | 1d6 |
-| Bolts, crossbow (10) | 1 gp | — |
-| Dart | 5 sp | 1d3 |
-| Javelin | 1 gp | 1d4 |
-| Sling | — | 1d3 |
-| Bullets, sling (10) | 1 sp | — |
-| Martial Weapons | Cost | Dmg (S) |
-| Light Melee Weapons |  |  |
-| Axe, throwing | 8 gp | 1d4 |
-| Hammer, light | 1 gp | 1d3 |
-| Handaxe | 6 gp | 1d4 |
-| Kukri | 8 gp | 1d3 |
-| Pick, light | 4 gp | 1d3 |
-| Sap | 1 gp | 1d43 |
-| Shield, light | special | 1d2 |
-| Spiked armor | special | 1d4 |
-| Spiked shield, light | special | 1d3 |
-| Sword, short | 10 gp | 1d4 |
-| One-Handed Melee Weapons |  |  |
-| Battleaxe | 10 gp | 1d6 |
-| Flail | 8 gp | 1d6 |
-| Longsword | 15 gp | 1d6 |
-| Pick, heavy | 8 gp | 1d4 |
-| Rapier | 20 gp | 1d4 |
-| Scimitar | 15 gp | 1d4 |
-| Shield, heavy | special | 1d3 |
-| Spiked shield, heavy | special | 1d4 |
-| Trident | 15 gp | 1d6 |
-| Warhammer | 12 gp | 1d6 |
+fire a repeat-
 
-| Dmg (M) | Critical | Range Increment | Weight1 | Type2 |
-| --- | --- | --- | --- | --- |
-| 1d3 | ×2 | — | 1 lb. | Bludgeoning |
-| 1d33 | ×2 | — | — | Bludgeoning |
-| 1d4 | 19–20/×2 | 10 ft. | 1 lb. | Piercing or slashing |
-| 1d4 | ×3 | — | 1 lb. | Piercing |
-| 1d4 | ×2 | — | 1 lb. | Piercing |
-| 1d6 | ×2 | — | 4 lb. | Bludgeoning |
-| 1d6 | ×2 | — | 2 lb. | Slashing |
-| 1d6 | ×2 | 10 ft. | 3 lb. | Bludgeoning |
-| 1d8 | ×2 | — | 8 lb. | Bludgeoning |
-| 1d8 | ×2 | — | 6 lb. | Bludgeoning and piercing |
-| 1d6 | ×2 | 20 ft. | 3 lb. | Piercing |
-| 1d8 | ×3 | — | 9 lb. | Piercing |
-| 1d6/1d6 | ×2 | — | 4 lb. | Bludgeoning |
-| 1d8 | ×3 | 20 ft. | 6 lb. | Piercing |
-| 1d10 | 19–20/×2 | 120 ft. | 8 lb. | Piercing |
-| — | — | — | 1 lb. | — |
-| 1d8 | 19–20/×2 | 80 ft. | 4 lb. | Piercing |
-| — | — | — | 1 lb. | — |
-| 1d4 | ×2 | 20 ft. | 1/2 lb. | Piercing |
-| 1d6 | ×2 | 30 ft. | 2 lb. | Piercing |
-| 1d4 | ×2 | 50 ft. | 0 lb. | Bludgeoning |
-| — | — | — | 5 lb. | — |
-| Dmg (M) | Critical | Range Increment | Weight1 | Type2 |
-| 1d6 | ×2 | 10 ft. | 2 lb. | Slashing |
-| 1d4 | ×2 | 20 ft. | 2 lb. | Bludgeoning |
-| 1d6 | ×3 | — | 3 lb. | Slashing |
-| 1d4 | 18–20/×2 | — | 2 lb. | Slashing |
-| 1d4 | ×4 | — | 3 lb. | Piercing |
-| 1d63 | ×2 | — | 2 lb. | Bludgeoning |
-| 1d3 | ×2 | — | special | Bludgeoning |
-| 1d6 | ×2 | — | special | Piercing |
-| 1d4 | ×2 | — | special | Piercing |
-| 1d6 | 19–20/×2 | — | 2 lb. | Piercing |
-| 1d8 | ×3 | — | 6 lb. | Slashing |
-| 1d8 | ×2 | — | 5 lb. | Bludgeoning |
-| 1d8 | 19–20/×2 | — | 4 lb. | Slashing |
-| 1d6 | ×4 | — | 6 lb. | Piercing |
-| 1d6 | 18–20/×2 | — | 2 lb. | Piercing |
-| 1d6 | 18–20/×2 | — | 4 lb. | Slashing |
-| 1d4 | ×2 | — | special | Bludgeoning |
-| 1d6 | ×2 | — | special | Piercing |
-| 1d8 | ×2 | 10 ft. | 4 lb. | Piercing |
-| 1d8 | ×3 | — | 5 lb. | Bludgeoning |
+| Simple Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight1 | Type2 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Unarmed Attacks |  |  |  |  |  |  |  |
+|  |  |  | 1d3 | ×2 | — | 1 lb. | Bludgeoning |
+| Gauntlet | 2 gp | 1d2 |  |  |  |  |  |
+| Unarmed strike | — | 1d23 | 1d33 | ×2 | — | — | Bludgeoning |
+| Light Melee Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d4 | 19–20/×2 | 10 ft. | 1 lb. | Piercing or slashing |
+| Dagger | 2 gp | 1d3 |  |  |  |  |  |
+| Dagger, punching | 2 gp | 1d3 | 1d4 | ×3 | — | 1 lb. | Piercing |
+| Gauntlet, spiked | 5 gp | 1d3 | 1d4 | ×2 | — | 1 lb. | Piercing |
+| Mace, light | 5 gp | 1d4 | 1d6 | ×2 | — | 4 lb. | Bludgeoning |
+| Sickle | 6 gp | 1d4 | 1d6 | ×2 | — | 2 lb. | Slashing |
+| One-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d6 | ×2 | 10 ft. | 3 lb. | Bludgeoning |
+| Club | — | 1d4 |  |  |  |  |  |
+| Mace, heavy | 12 gp | 1d6 | 1d8 | ×2 | — | 8 lb. | Bludgeoning |
+| Morningstar | 8 gp | 1d6 | 1d8 | ×2 | — | 6 lb. | Bludgeoning and piercing |
+| Shortspear | 1 gp | 1d4 | 1d6 | ×2 | 20 ft. | 3 lb. | Piercing |
+| Two-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d8 | ×3 | — | 9 lb. | Piercing |
+| Longspear[^4] | 5 gp | 1d6 |  |  |  |  |  |
+| Quarterstaff5 | — | 1d4/1d4 | 1d6/1d6 | ×2 | — | 4 lb. | Bludgeoning |
+| Spear | 2 gp | 1d6 | 1d8 | ×3 | 20 ft. | 6 lb. | Piercing |
+| Ranged Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d10 | 19–20/×2 | 120 ft. | 8 lb. | Piercing |
+| Crossbow, heavy | 50 gp | 1d8 |  |  |  |  |  |
+| Bolts, crossbow (10) | 1 gp | — | — | — | — | 1 lb. | — |
+| Crossbow, light | 35 gp | 1d6 | 1d8 | 19–20/×2 | 80 ft. | 4 lb. | Piercing |
+| Bolts, crossbow (10) | 1 gp | — | — | — | — | 1 lb. | — |
+| Dart | 5 sp | 1d3 | 1d4 | ×2 | 20 ft. | 1/2 lb. | Piercing |
+| Javelin | 1 gp | 1d4 | 1d6 | ×2 | 30 ft. | 2 lb. | Piercing |
+| Sling | — | 1d3 | 1d4 | ×2 | 50 ft. | 0 lb. | Bludgeoning |
+| Bullets, sling (10) | 1 sp | — | — | — | — | 5 lb. | — |
+| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight1 | Type2 |
+| Light Melee Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d6 | ×2 | 10 ft. | 2 lb. | Slashing |
+| Axe, throwing | 8 gp | 1d4 |  |  |  |  |  |
+| Hammer, light | 1 gp | 1d3 | 1d4 | ×2 | 20 ft. | 2 lb. | Bludgeoning |
+| Handaxe | 6 gp | 1d4 | 1d6 | ×3 | — | 3 lb. | Slashing |
+| Kukri | 8 gp | 1d3 | 1d4 | 18–20/×2 | — | 2 lb. | Slashing |
+| Pick, light | 4 gp | 1d3 | 1d4 | ×4 | — | 3 lb. | Piercing |
+| Sap | 1 gp | 1d43 | 1d63 | ×2 | — | 2 lb. | Bludgeoning |
+| Shield, light | special | 1d2 | 1d3 | ×2 | — | special | Bludgeoning |
+| Spiked armor | special | 1d4 | 1d6 | ×2 | — | special | Piercing |
+| Spiked shield, light | special | 1d3 | 1d4 | ×2 | — | special | Piercing |
+| Sword, short | 10 gp | 1d4 | 1d6 | 19–20/×2 | — | 2 lb. | Piercing |
+| One-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  |  | 1d8 | ×3 | — | 6 lb. | Slashing |
+| Battleaxe | 10 gp | 1d6 |  |  |  |  |  |
+| Flail | 8 gp | 1d6 | 1d8 | ×2 | — | 5 lb. | Bludgeoning |
+| Longsword | 15 gp | 1d6 | 1d8 | 19–20/×2 | — | 4 lb. | Slashing |
+| Pick, heavy | 8 gp | 1d4 | 1d6 | ×4 | — | 6 lb. | Piercing |
+| Rapier | 20 gp | 1d4 | 1d6 | 18–20/×2 | — | 2 lb. | Piercing |
+| Scimitar | 15 gp | 1d4 | 1d6 | 18–20/×2 | — | 4 lb. | Slashing |
+| Shield, heavy | special | 1d3 | 1d4 | ×2 | — | special | Bludgeoning |
+| Spiked shield, heavy | special | 1d4 | 1d6 | ×2 | — | special | Piercing |
+| Trident | 15 gp | 1d6 | 1d8 | ×2 | 10 ft. | 4 lb. | Piercing |
+| Warhammer | 12 gp | 1d6 | 1d8 | ×3 | — | 5 lb. | Bludgeoning |
 
 Dagger: The dagger is a common secondary weapon. You get a +2
 
@@ -7519,62 +7256,42 @@ Weight: This column gives the weight of the armor sized for a Medium wearer. Arm
 
 ### Table 7–6: Armor and Shields
 
-|  |  | Armor/Shield | Maximum |
-| --- | --- | --- | --- |
-| Armor | Cost | Bonus | Dex Bonus |
-| Light armor |  |  |  |
-| Padded | 5 gp | +1 | +8 |
-| Leather | 10 gp | +2 | +6 |
-| Studded leather | 25 gp | +3 | +5 |
-| Chain shirt | 100 gp | +4 | +4 |
-| Medium armor |  |  |  |
-| Hide | 15 gp | +3 | +4 |
-| Scale mail | 50 gp | +4 | +3 |
-| Chainmail | 150 gp | +5 | +2 |
-| Breastplate | 200 gp | +5 | +3 |
-| Heavy armor |  |  |  |
-| Splint mail | 200 gp | +6 | +0 |
-| Banded mail | 250 gp | +6 | +1 |
-| Half-plate | 600 gp | +7 | +0 |
-| Full plate | 1,500 gp | +8 | +1 |
-| Shields |  |  |  |
-| Buckler | 15 gp | +1 | — |
-| Shield, light wooden | 3 gp | +1 | — |
-| Shield, light steel | 9 gp | +1 | — |
-| Shield, heavy wooden | 7 gp | +2 | — |
-| Shield, heavy steel | 20 gp | +2 | — |
-| Shield, tower | 30 gp | +43 | +2 |
-| Extras |  |  |  |
-| Armor spikes | +50 gp | — | — |
-| Gauntlet, locked | 8 gp | — | — |
-| Shield spikes | +10 gp | — | — |
+|  |  | Armor/Shield | Maximum | Armor | Arcane Spell | —–— Speed | ——– |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Armor | Cost | Bonus | Dex Bonus | Check Penalty | Failure Chance | (30 ft.) | (20 ft.) | Weight1 |
+| Light armor |  |  |  |  |  |  |  |  |
+|  |  |  |  | 0 | 5% | 30 ft. | 20 ft. | 10 lb. |
+| Padded | 5 gp | +1 | +8 |  |  |  |  |  |
+| Leather | 10 gp | +2 | +6 | 0 | 10% | 30 ft. | 20 ft. | 15 lb. |
+| Studded leather | 25 gp | +3 | +5 | –1 | 15% | 30 ft. | 20 ft. | 20 lb. |
+| Chain shirt | 100 gp | +4 | +4 | –2 | 20% | 30 ft. | 20 ft. | 25 lb. |
+| Medium armor |  |  |  |  |  |  |  |  |
+|  |  |  |  | –3 | 20% | 20 ft. | 15 ft. | 25 lb. |
+| Hide | 15 gp | +3 | +4 |  |  |  |  |  |
+| Scale mail | 50 gp | +4 | +3 | –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
+| Chainmail | 150 gp | +5 | +2 | –5 | 30% | 20 ft. | 15 ft. | 40 lb. |
+| Breastplate | 200 gp | +5 | +3 | –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
+| Heavy armor |  |  |  |  |  |  |  |  |
+|  |  |  |  | –7 | 40% | 20 ft.2 | 15 ft.2 | 45 lb. |
+| Splint mail | 200 gp | +6 | +0 |  |  |  |  |  |
+| Banded mail | 250 gp | +6 | +1 | –6 | 35% | 20 ft.2 | 15 ft.2 | 35 lb. |
+| Half-plate | 600 gp | +7 | +0 | –7 | 40% | 20 ft.2 | 15 ft.2 | 50 lb. |
+| Full plate | 1,500 gp | +8 | +1 | –6 | 35% | 20 ft.2 | 15 ft.2 | 50 lb. |
+| Shields |  |  |  |  |  |  |  |  |
+|  |  |  |  | –1 | 5% | — | — | 5 lb. |
+| Buckler | 15 gp | +1 | — |  |  |  |  |  |
+| Shield, light wooden | 3 gp | +1 | — | –1 | 5% | — | — | 5 lb. |
+| Shield, light steel | 9 gp | +1 | — | –1 | 5% | — | — | 6 lb. |
+| Shield, heavy wooden | 7 gp | +2 | — | –2 | 15% | — | — | 10 lb. |
+| Shield, heavy steel | 20 gp | +2 | — | –2 | 15% | — | — | 15 lb. |
+| Shield, tower | 30 gp | +43 | +2 | –10 | 50% | — | — | 45 lb. |
+| Extras |  |  |  |  |  |  |  |  |
+|  |  |  |  | — | — | — | — | +10 lb. |
+| Armor spikes | +50 gp | — | — |  |  |  |  |  |
+| Gauntlet, locked | 8 gp | — | — | Special | 4 | — | — | +5 lb. |
+| Shield spikes | +10 gp | — | — | —<br>for Small characters weighs half as much, and armor fitted for Large | — | — | — | +5 lb. |
 
 1 Weight figures are for armor sized to fit Medium characters. Armor fitted characters weighs twice as much.
-
-| Armor | Arcane Spell | —–— Speed | ——– |  |
-| --- | --- | --- | --- | --- |
-| Check Penalty | Failure Chance | (30 ft.) | (20 ft.) | Weight1 |
-| 0 | 5% | 30 ft. | 20 ft. | 10 lb. |
-| 0 | 10% | 30 ft. | 20 ft. | 15 lb. |
-| –1 | 15% | 30 ft. | 20 ft. | 20 lb. |
-| –2 | 20% | 30 ft. | 20 ft. | 25 lb. |
-| –3 | 20% | 20 ft. | 15 ft. | 25 lb. |
-| –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
-| –5 | 30% | 20 ft. | 15 ft. | 40 lb. |
-| –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
-| –7 | 40% | 20 ft.2 | 15 ft.2 | 45 lb. |
-| –6 | 35% | 20 ft.2 | 15 ft.2 | 35 lb. |
-| –7 | 40% | 20 ft.2 | 15 ft.2 | 50 lb. |
-| –6 | 35% | 20 ft.2 | 15 ft.2 | 50 lb. |
-| –1 | 5% | — | — | 5 lb. |
-| –1 | 5% | — | — | 5 lb. |
-| –1 | 5% | — | — | 6 lb. |
-| –2 | 15% | — | — | 10 lb. |
-| –2 | 15% | — | — | 15 lb. |
-| –10 | 50% | — | — | 45 lb. |
-| — | — | — | — | +10 lb. |
-| Special | 4 | — | — | +5 lb. |
-| —<br>for Small characters weighs half as much, and armor fitted for Large | — | — | — | +5 lb. |
 
 quadruple.
 
@@ -7886,10 +7603,50 @@ A creature that is glued to the floor (or unable to fly) can break free by makin
 
 Thunderstone: You can throw this stone as a ranged attack with a range increment of 20 feet. When it strikes a hard surface (or is struck hard), it creates a deafening bang that is treated as a sonic attack. Each creature within a 10-foot-radius spread must make a DC 15 Fortitude save or be deafened for 1 hour. A deafened creature, in addition to the obvious effects, takes a –4 penalty on initiative and has a 20% chance to miscast and lose any spell with a verbal component that it tries to cast.
 
-| Thieves’ tools,<br>masterwork | 100 gp | 2 lb. | Wine<br>Common |
-| --- | --- | --- | --- |
-| Tool, masterwork | 50 gp | 1 lb. | Fine (bottle) |
-| Water clock | 1,000 gp | 200 lb. |  |
+| Thieves’ tools,<br>masterwork | 100 gp | 2 lb. | Wine<br>Common (pitcher) |  |  | Keelboat | 3,000 gp | — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 2 sp | 6 lb. | Longship | 10,000 gp | — |
+| Tool, masterwork | 50 gp | 1 lb. | Fine (bottle) | 10 gp | 1-1/2 lb. | Rowboat | 50 gp | 100 lb. |
+| Water clock | 1,000 gp | 200 lb. |  |  |  | Oar | 2 gp | 10 lb. |
+
+|  |  |  |  | Gear |  | Sailing ship | 10,000 gp — |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Clothing |  |  | Item |  |  |  |  |
+|  |  |  |  | Cost | Weight | Sled | 20 gp 300 lb. |
+| Item | Cost | Weight | Barding |  |  | Wagon | 35 gp 400 lb. |
+|  |  |  |  | ×2 | ×1 | Warship | 25,000 gp — |
+| Artisan’s outfit | 1 gp | 4 lb.1 | Medium creature |  |  |  |  |
+| Cleric’s vestments | 5 gp | 6 lb. 1 | Large creature | ×4 | ×2 |  |  |
+|  |  |  |  | 2 gp | 1 lb. | Spellcasting and | Services |
+| Cold weather outfit | 8 gp | 7 lb. 1 | Bit and bridle |  |  |  |  |
+| Courtier’s outfit | 30 gp | 6 lb. 1 | Dog, guard | 25 gp | — | Service | Cost |
+| Entertainer’s outfit | 3 gp | 4 lb. 1 | Dog, riding | 150 gp | — | Coach cab | 3 cp per mile |
+| Explorer’s outfit | 10 gp | 8 lb. 1 | Donkey or mule | 8 gp | — | Hireling, trained | 3 sp per day |
+| Monk’s outfit | 5 gp | 2 lb. 1 | Feed (per day) | 5 cp | 10 lb. | Hireling, untrained | 1 sp per day |
+| Noble’s outfit | 75 gp | 10 lb. 1 | Horse |  |  | Messenger | 2 cp per mile |
+| Peasant’s outfit | 1 sp | 2 lb. 1 | Horse, heavy | 200 gp | — | Road or gate toll | 1 cp |
+| Royal outfit | 200 gp | 15 lb. 1 | Horse, light | 75 gp | — | Ship’s passage | 1 sp per mile |
+| Scholar’s outfit | 5 gp | 6 lb. 1 | Pony | 30 gp | — | Spell, 0-level | Caster level × 5 gp2 |
+| Traveler’s outfit | 1 gp | 5 lb. 1 | Warhorse, heavy | 400 gp | — | Spell, 1st-level | Caster level × 10 gp2 |
+|  |  |  | Warhorse, light | 150 gp | — | Spell, 2nd-level | Caster level × 20 gp2 |
+| Food, Drink, and | Lodging |  | Warpony | 100 gp | — | Spell, 3rd-level | Caster level × 30 gp2 |
+| Item | Cost | Weight | Saddle |  |  | Spell, 4th-level | Caster level × 40 gp2 |
+| Ale |  |  | Military | 20 gp | 30 lb. | Spell, 5th-level | Caster level × 50 gp2 |
+| Gallon | 2 sp | 8 lb. | Pack | 5 gp | 15 lb. | Spell, 6th-level | Caster level × 60 gp2 |
+| Mug | 4 cp | 1 lb. | Riding | 10 gp | 25 lb. | Spell, 7th-level | Caster level × 70 gp2 |
+| Banquet (per person) | 10 gp | — | Saddle, Exotic |  |  | Spell, 8th-level | Caster level × 80 gp2 |
+| Bread, per loaf | 2 cp | 1/2 lb. | Military | 60 gp | 40 lb. | Spell, 9th-level | Caster level × 90 gp2 |
+| Cheese, hunk of | 1 sp | 1/2 lb. | Pack | 15 gp | 20 lb. |  |  |
+| Inn stay (per day) |  |  | Riding | 30 gp | 30 lb. | — No weight, or no weight | worth noting. |
+| Good | 2 gp | — | Saddlebags | 4 gp | 8 lb. | 1 These items weigh | one-quarter this amount |
+| Common | 5 sp | — | Stabling (per day) | 5 sp | — | when made for Small<br>for Small characters<br>normal amount. | characters. Containers<br>also carry one-quarter the |
+| Poor | 2 sp | — |  |  |  |  |  |
+| Meals (per day) |  |  | Transport |  |  |  |  |
+|  |  |  |  | Cost | Weight | 2 See spell description | for additional costs. If |
+| Good | 5 sp | — | Item |  |  |  |  |
+| Common | 3 sp | — | Carriage | 100 gp | 600 lb. | the additional costs put | the spell’s total cost |
+| Poor | 1 sp | — | Cart | 15 gp | 200 lb. | above 3,000 gp, that | spell is not generally |
+| Meat, chunk of | 3 sp | 1/2 lb. | Galley | 30,000 gp | — | available, except by the | DM’s permission. |
 
 Since you don’t need to hit a specific target, you can simply aim at a particular 5-foot square. Treat the target square as AC 5; if you miss, see Throw Splash Weapon, page 158, to determine where the thunderstone lands.
 
@@ -7905,82 +7662,9 @@ Artisan’s Tools: These special tools include the items needed to pursue any cr
 
 Artisan’s Tools, Masterwork: These tools serve the same purpose as artisan’s tools (above), but masterwork artisan’s tools are the
 
-|  |  | Keelboat | 3,000 gp | — |
-| --- | --- | --- | --- | --- |
-| 2 sp | 6 lb. | Longship | 10,000 gp | — |
-| 10 gp | 1-1/2 lb. | Rowboat | 50 gp | 100 lb. |
-|  |  | Oar | 2 gp | 10 lb. |
-
-| Gear |  | Sailing ship | 10,000 gp — |
-| --- | --- | --- | --- |
-| Cost | Weight | Sled | 20 gp 300 lb. |
-|  |  | Wagon | 35 gp 400 lb. |
-| ×2 | ×1 | Warship | 25,000 gp — |
-| ×4 | ×2 |  |  |
-| 2 gp | 1 lb. | Spellcasting and | Services |
-| 25 gp | — | Service | Cost |
-| 150 gp | — | Coach cab | 3 cp per mile |
-| 8 gp | — | Hireling, trained | 3 sp per day |
-| 5 cp | 10 lb. | Hireling, untrained | 1 sp per day |
-|  |  | Messenger | 2 cp per mile |
-| 200 gp | — | Road or gate toll | 1 cp |
-| 75 gp | — | Ship’s passage | 1 sp per mile |
-| 30 gp | — | Spell, 0-level | Caster level × 5 gp2 |
-| 400 gp | — | Spell, 1st-level | Caster level × 10 gp2 |
-| 150 gp | — | Spell, 2nd-level | Caster level × 20 gp2 |
-| 100 gp | — | Spell, 3rd-level | Caster level × 30 gp2 |
-|  |  | Spell, 4th-level | Caster level × 40 gp2 |
-| 20 gp | 30 lb. | Spell, 5th-level | Caster level × 50 gp2 |
-| 5 gp | 15 lb. | Spell, 6th-level | Caster level × 60 gp2 |
-| 10 gp | 25 lb. | Spell, 7th-level | Caster level × 70 gp2 |
-|  |  | Spell, 8th-level | Caster level × 80 gp2 |
-| 60 gp | 40 lb. | Spell, 9th-level | Caster level × 90 gp2 |
-| 15 gp | 20 lb. |  |  |
-| 30 gp | 30 lb. | — No weight, or no weight | worth noting. |
-| 4 gp | 8 lb. | 1 These items weigh | one-quarter this amount |
-| 5 sp | — | when made for Small<br>for Small characters<br>normal amount. | characters. Containers<br>also carry one-quarter the |
-| Cost | Weight | 2 See spell description | for additional costs. If |
-| 100 gp | 600 lb. | the additional costs put | the spell’s total cost |
-| 15 gp | 200 lb. | above 3,000 gp, that | spell is not generally |
-| 30,000 gp | — | available, except by the | DM’s permission. |
-
 Related
 
 Mounts and
-
-| Clothing |  |  | Item |
-| --- | --- | --- | --- |
-| Item | Cost | Weight | Barding |
-| Artisan’s outfit | 1 gp | 4 lb.1 | Medium creature |
-| Cleric’s vestments | 5 gp | 6 lb. 1 | Large creature |
-| Cold weather outfit | 8 gp | 7 lb. 1 | Bit and bridle |
-| Courtier’s outfit | 30 gp | 6 lb. 1 | Dog, guard |
-| Entertainer’s outfit | 3 gp | 4 lb. 1 | Dog, riding |
-| Explorer’s outfit | 10 gp | 8 lb. 1 | Donkey or mule |
-| Monk’s outfit | 5 gp | 2 lb. 1 | Feed (per day) |
-| Noble’s outfit | 75 gp | 10 lb. 1 | Horse |
-| Peasant’s outfit | 1 sp | 2 lb. 1 | Horse, heavy |
-| Royal outfit | 200 gp | 15 lb. 1 | Horse, light |
-| Scholar’s outfit | 5 gp | 6 lb. 1 | Pony |
-| Traveler’s outfit | 1 gp | 5 lb. 1 | Warhorse, heavy |
-|  |  |  | Warhorse, light |
-| Food, Drink, and | Lodging |  | Warpony |
-| Item | Cost | Weight | Saddle |
-| Ale |  |  | Military |
-| Gallon | 2 sp | 8 lb. | Pack |
-| Mug | 4 cp | 1 lb. | Riding |
-| Banquet (per person) | 10 gp | — | Saddle, Exotic |
-| Bread, per loaf | 2 cp | 1/2 lb. | Military |
-| Cheese, hunk of | 1 sp | 1/2 lb. | Pack |
-| Inn stay (per day) |  |  | Riding |
-| Good | 2 gp | — | Saddlebags |
-| Common | 5 sp | — | Stabling (per day) |
-| Poor | 2 sp | — |  |
-| Meals (per day) |  |  | Transport |
-| Good | 5 sp | — | Item |
-| Common | 3 sp | — | Carriage |
-| Poor | 1 sp | — | Cart |
-| Meat, chunk of | 3 sp | 1/2 lb. | Galley |
 
 perfect tools for the job, so you get a +2 circumstance bonus on Craft checks made with them.
 
@@ -9041,7 +8725,7 @@ Unlike when someone uses a reach weapon, a creature with greater than normal nat
 
 Table 8–4: Creature Size and Scale
 
-| Creature<br>Size | Example<br>Creature | Space[^p149-1] Natural |  |
+| Creature<br>Size | Example<br>Creature | Space[^p149-1] Natural | Reach[^p149-1] |
 | --- | --- | --- | --- |
 | Fine | Fly | 1/2 ft. | 0 |
 | Diminutive | Toad | 1 ft. | 0 |
@@ -9678,7 +9362,7 @@ Table 9–2: Carrying Loads
 | Load | Dex | Penalty | (30 ft.) | (20 ft.) | Run |
 | Medium | +3 | –3 | 20 ft. | 15 ft. | x4 |
 | Heavy | +1 | –6 | 20 ft. | 15 ft. | x3 |
-| Quadrupeds,<br>acters can. Instead of the multipliers given above, multiply the value<br>corresponding to the creature’s Strength score from Table 9–1 by<br>the appropriate modifier, as follows: Fine ×1/4, Diminutive ×1/2, | such | as horses, can | carry | heavier loads | than |
+| Quadrupeds,<br>acters can. Instead of the multipliers given above, multiply the value<br>corresponding to the creature’s Strength score from Table 9–1 by<br>the appropriate modifier, as follows: Fine ×1/4, Diminutive ×1/2, | such | as horses, can | carry | heavier loads | than char- |
 
 Tiny ×3/4, Small ×1, Medium ×1-1/2, Large ×3, Huge ×6, Gargantuan ×12, Colossal ×24.
 
@@ -25505,9 +25189,9 @@ On Target: You appear where you want to be.
 | Off Target: You appear safely a<br>distance away from the destination<br>random direction. Distance off target | random<br>in a<br>is | Teleport, Greater<br>Conjuration<br>Level: Sor/Wiz 7, | (Teleportation)<br>Travel 7 |  |
 | --- | --- | --- | --- | --- |
 | 1d10×1d10% of the distance that was | to be |  |  |  |
-| traveled. For example, if you tried to travel |  | This spell functions<br>that there is no | like<br>range limit | teleport, except<br>and there is |
+| traveled. For example, if you tried to travel |  | This spell functions<br>that there is no | like<br>range limit | teleport, except<br>and there is no |
 | 120 miles, landed off target, and rolled<br>and 3 on the two d10s, then you would | 5<br>be | chance you arrive<br>you need not have | off target.<br>seen the | In addition,<br>destination, |
-| 15% off target. That’s 18 miles, in this | case. | but in that case | you must | have at least |
+| 15% off target. That’s 18 miles, in this | case. | but in that case | you must | have at least a |
 | The DM determines the direction<br>target randomly, such as by rolling 1d8<br>designating 1 as north, 2 as northeast,<br>so forth. If you were teleporting<br>coastal city and would up 18 miles<br>sea, you could be in trouble. | off<br>and<br>and<br>to a<br>out at | reliable description<br>you are teleporting<br>description from<br>ularly precise map).<br>port with insufficient<br>misleading | of the<br>(such<br>someone else<br>If you<br>information<br>information), | place to which<br>as a detailed<br>or a partic-<br>attempt to tele-<br>(or with<br>you disappear |
 | Similar Area: You wind up in an<br>that’s visually or thematically similar to | area<br>the | and simply reappear<br>location. Interplanar | in<br>travel is | your original<br>not possible. |
 | Teleport |  |  |  |  |

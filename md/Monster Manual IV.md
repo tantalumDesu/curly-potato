@@ -6542,7 +6542,7 @@ Damage: A web mummy has a slam attack. If the base creature does not have this a
 | Huge | 2d6 |
 | Gargantuan | 3d6 |
 | Colossal | 4d6 |
-| Attack Options:<br>options of the base creature and gains the attack option<br>described below. | A web |
+| Attack Options:<br>options of the base creature and gains the attack option<br>described below. | A web mummy loses all the attack |
 
 Enraged (Ex): If a web mummy’s creator tomb spider is destroyed, the mummy becomes enraged, gaining a +2 bonus on attack rolls and damage rolls for the next 10 minutes.
 
@@ -9015,16 +9015,18 @@ The creature can detect opponents within 30 feet by sense of smell. If the oppon
 
 Creature Sizes Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
 
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |
-| --- | --- | --- | --- | --- | --- |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. |  |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |
+|  |  |  |  |  |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0) | (in squares)<br>— |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |  |  | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |  |  |  |  |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 | – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 | – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. |  | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
 - Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
 
@@ -9043,16 +9045,6 @@ Size: The nine size categories are (in ascending order) Fine, Diminutive, Tiny, 
 Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for spreads (see Aiming a Spell, PH 175). The range of the spread is measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to attempt saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
 
 Spell-Like (Sp) Abilities: Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, material, focus, or XP components). They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
-
-|  | Space | Reach (Tall) | Reach |
-| --- | --- | --- | --- |
-| Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0)<br>0 ft. (0) | (in squares)<br>—<br>— |
-| – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 
 A spell-like ability usually has a limit on how often it can be used. A spell-like ability that can be used at will has no use limit. Using a spell-like ability is a standard action unless otherwise noted, and doing so while threatened provokes attacks of opportunity. It is possible to make a successful Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
@@ -9105,7 +9097,7 @@ Swarm Attack: Creatures that have the swarm subtype don’t make standard melee 
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and<br>other special abilities usually give a creature immunity (or<br>at least resistance) to damage from a swarm. Some swarms<br>also have acid, poison, blood drain, or other kinds of attacks<br>in addition to normal damage. | are nonmagical, unless the swarm’s |
+| A swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and<br>other special abilities usually give a creature immunity (or<br>at least resistance) to damage from a swarm. Some swarms<br>also have acid, poison, blood drain, or other kinds of attacks<br>in addition to normal damage. | are nonmagical, unless the swarm’s |
 
 Swarms do not threaten creatures in their square, and do not make attacks of opportunity with their swarm attack. However, they distract foes whose squares they occupy, as described below.
 

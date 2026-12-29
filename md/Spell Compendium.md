@@ -449,7 +449,7 @@ Each creature within the spell’s area gains a 30-foot enhancement bonus to its
 
 | they leave the original area. | AMORPHOUS FORM |
 | --- | --- |
-| Material Component: A tail feather<br>from a bird of prey. | Transmutation<br>Level: Assassin 3, sorcerer/wizard |
+| Material Component: A tail feather<br>from a bird of prey. | Transmutation<br>Level: Assassin 3, sorcerer/wizard 3 |
 |  | Components: S, M |
 | AMANUENSIS | Casting Time: 1 standard action |
 
@@ -10685,7 +10685,7 @@ Level: Cleric 9, sorcerer/wizard 9
 | --- | --- |
 | Casting Time: 10 minutes | Transmutation |
 | Range: Medium (100 ft. + 10 ft./level) | Level: Sorcerer/wizard 2 |
-| Effect: Two or more summoned<br>creatures, no two of which are<br>more than 30 ft. apart | Components: V, S, M<br>Casting Time: 1 standard<br>Range: Touch |
+| Effect: Two or more summoned<br>creatures, no two of which are<br>more than 30 ft. apart | Components: V, S, M<br>Casting Time: 1 standard action<br>Range: Touch |
 | Duration: 10 minutes/level (D) | Target: Creature touched |
 | Saving Throw: None | Duration: 10 minutes/level |
 | Spell Resistance: No | Saving Throw: None |
@@ -13276,9 +13276,9 @@ Transmutation
 
 Level: Cleric 6, sorcerer/wizard 8
 
-| Components: V, S, M | MANTLE OF GOOD |
-| --- | --- |
-| Area: 25-ft.-radius emanation<br>centered on a point in space | Abjuration [Good]<br>Level: Cleric 3, Elysium 3, |
+Components: V, S, M MANTLE OF GOOD
+
+Area: 25-ft.-radius emanation centered on a point in space
 
 Saving Throw: None
 
@@ -13319,6 +13319,10 @@ Level: Blackguard 3, cleric 3, Hades 3
 You invoke the powers of evil, and a dark, wavering field of unholy energy wraps around you like a cloak.
 
 This spell functions like mantle of chaos,
+
+Abjuration [Good]
+
+Level: Cleric 3, Elysium 3, paladin 3
 
 You invoke the powers of good, and a shimmering white field of holy energy swaddles you.
 
@@ -17453,7 +17457,6 @@ Each version of this spell can target one of the hazards described below and “
 - A 5-foot-diameter hole is created in a wall of force, forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it might be able to wriggle free.
 - Acreaturethathasbeenpolymorphed, turned to stone, or otherwise transformed from its natural state is returned to its natural form.
 - A magic jar spell is dispelled if a ruby ray of reversal targets the crystal holding the caster’s soul.
-
 - Webs, slime, grease, and other substances that would hamper movement are destroyed in a 20-foot-radius spread.
 
 Focus: A ruby worth at least 500 gp.

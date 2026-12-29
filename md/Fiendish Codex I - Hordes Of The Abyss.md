@@ -1853,18 +1853,13 @@ Rutterkins favor weapons over natural attacks, but few wear armor. If forced, a 
 
 RUTTERKIN WEAPONS
 
-| Weapon | Cost | Damage | Critical |
-| --- | --- | --- | --- |
-| Snap-tong | 250 gp | 1d10 | ×2 |
-| Tri-blade | 35 gp | 2d4 | ×2 |
-| Snap-tong: This<br>one or more crescent-shaped pincers designed close around it. | short polearm | ends in a sharp | spike |
+| Weapon | Cost | Damage | Critical | Range Incr. | Weight | Type |
+| --- | --- | --- | --- | --- | --- | --- |
+| Snap-tong | 250 gp | 1d10 | ×2 | — | 10 lb. | Piercing |
+| Tri-blade | 35 gp | 2d4 | ×2 | 20 ft.<br>of damage (plus the wielder’s Strength modifier) each round the<br>hold is maintained. | 3 lb. | Slashing |
+| Snap-tong: This<br>one or more crescent-shaped pincers designed close around it. | short polearm | ends in a sharp | spike that has |  |  |  |
 
 A proficient wielder that hits an opponent of at least one size category smaller can attempt to start a grapple as a free action without provoking an attack of opportunity. If the wielder gets a hold, the snap-tong grabs the opponent and deals 1d10 points
-
-| Range Incr. | Weight | Type |
-| --- | --- | --- |
-| — | 10 lb. | Piercing |
-| 20 ft.<br>of damage (plus the wielder’s Strength modifier) each round the<br>hold is maintained. | 3 lb. | Slashing |
 
 Tri-blade: This thrown weapon consists of a three-bladed wedge launched from a slinglike device. Rutterkins usually carry five of these for use in ranged combat.
 
@@ -3851,7 +3846,6 @@ increases by one die type, as if the creature had become one size category large
 Target Size Base Claw Damage Fine 1d2 Diminutive 1d3 Tiny 1d4 Small 1d6 Medium 1d8 Large 2d6 Huge 2d8 Gargantuan 4d6 Colossal 2d8
 
 - Rend (Ex): If the subject hits a target with both claw attacks in a single round, it can rend the flesh, dealing damage equal to the twice its claw damage, modified by double its Strength modifier.
-
 - The subject gains darkvision out to 60 feet, or its existing darkvision extends by 60 feet.
 - +2 profane bonus to Strength and Constitution.
 - –2 penalty to Dexterity.
@@ -5874,133 +5868,74 @@ The Tower of Science: A complex tower of hammered metal plates completely domina
 
 Table 5–19: Endless Maze Encounters d% Encounter 01–30 Eight fiendish minotaurs (MM 107, 188) round a corner within sight of the PCs. The band is led by a mighty bulezau (page 33). 31–50 A lost traveler from another layer staggers into the corridor from a side passage about 40 feet away. Roll on the encounter tables from one of the following layers: Androlynne (01–20), Azzagrat (21-40), Pazunia (41–50), Shendilavri (51–60), Thanatos (61–80), or Yeenoghu’s Realm (81–100). If the rolled encounter does not make sense within the context of the maze, roll again or choose a more appropriate encounter. 51–60 The maze opens into a wide, high-ceilinged chamber inhabited by a 12-headed hydra (MM 155) ordered to block the progress of intruders. 61–70 The PCs come upon the half-eaten corpse of a victim who became lost and starved in the maze. Equip the dead NPC with magical gear suitable for an NPC equivalent to the party’s level. 71–80 Three brutish ghours (Lost Empires of Faerûn 168) bully an unarmed gnoll escapee. If rescued, the gnoll reveals himself to be Grakellan (CE male gnoll sorcerer 11), an important personal attendant of Yeenoghu. The grateful gnoll invites the PCs to be his guests at the roaming mansion of the Prince of Gnolls if they agree to return him to Yeenoghu’s Realm. 81–90 A lone Abyssal skulker (Monster Manual II 57) stalks the maze in search of sentient food. 91–100 A massive goristro (page 40) barks a feral challenge at the PCs as they enter a wide, manycolumned gallery.
 
-| Name | Title |
-| --- | --- |
-| Abraxas | The Unfathomable |
-| Adimarchus | Prince of Madness |
-| Ahazu | The Seizer |
-| Ahrimanes | Chief of the Cacodaemons |
-| Aldinach (f) | The Lady of Change |
-| Alrunes (f) | The Soothing Spirit |
-| Alvarez | The Purging Duke |
-| Alzrius | Lord of Infernal Light |
-| Anarazel | The Daring Darkness |
-| Ansitif | The Befouler |
-| Ardat (f) | The Unavowed |
-| Areex (o) | The Forgotten Prince |
-| Arzial | The Blooded Baron |
-| Aseroth | The Winter Warlock |
-| Asima (o, d) | The Unanticipated |
-| Astaroth (d) | Diabolus |
-| Azael (d) | The Ensnared |
-| Azazel | Prince of Scapegoats |
-| Baltazo | The Seeping Sovereign |
-| Baphomet | Prince of Beasts |
-| Barbu (f) | The Unwelcome Guest |
-| Bayemon | Of the Unhealing Wound |
-| Bechard (o) | The Rotting Husk |
-| Cabiri (o) | The Watching Master |
-| Charun | The Hammerer |
-| Dagon (o) | Prince of the Depths |
-| Demogorgon | The Prince of Demons |
-| Dwiergus | The Chrysalis Prince |
-| Eblis | Of the Unbended Knee |
-| Eldanoth | The Bloodless Scion |
-| Eltab | Lord of the Hidden Layer |
-| Fraz-Urb’luu | Prince of Deception |
-| Graz’zt | The Dark Prince |
-| Gresil | Custodian of Records |
-| Haagenti | Lord of Alchemy |
-| Ilsidahur | The Howling King |
-| Juiblex | The Faceless Lord |
-| J’zzalshrak (f) | The Errant General |
-| Kardum | Lord of the Balors |
-| Kerzit | Guardian of the Tome |
-| Kostchtchie | Prince of Wrath |
-| Lamashtu (f) | She Who Erases |
-| Laraie | The Stalking Terror |
-| Lazbral’thull | The Butcher |
-| Lissa’aere (f) | The Noxious |
-| Lolth (f) | Demon Queen of Spiders |
-| Luperico | The Baron of Sloth |
-| Lynkhab (f) | Lady of Regret |
-| Malgarius | The Demon Tree |
-| Mastiphal | The Hunting Sovereign |
-| Munkir | The White Guardian |
-| Nekir | The Black Guardian |
-| Nocticula (f) | The Undeniable |
-| Obox-ob (o) | Prince of Vermin |
-| Orcus | Prince of the Undead |
-| Pale Night (o) | The Mother of Demons |
-| Pazuzu (o) | Prince of the Lower |
-|  | Aerial Kingdoms |
-| Rhyxali | Queen of Shadow Demons |
+| Name | Title | Concerns | Layer |
+| --- | --- | --- | --- |
+| Abraxas | The Unfathomable | Magic words, arcane secrets, talismans | 17: Death’s Reward |
+| Adimarchus | Prince of Madness | Insanity | 507: Occipitus |
+| Ahazu | The Seizer | Night, abduction | — |
+| Ahrimanes | Chief of the Cacodaemons | Exiles, wanderers | 452: Ahriman-abad |
+| Aldinach (f) | The Lady of Change | Transformation | 1: Pazunia |
+| Alrunes (f) | The Soothing Spirit | Protection, sisterhood | — |
+| Alvarez | The Purging Duke | Inquisition, torture | 57: Torturous Truth |
+| Alzrius | Lord of Infernal Light | Fire, destruction | 601: Conflagratum |
+| Anarazel | The Daring Darkness | Adventurers | 79: The Emessu Tunnels |
+| Ansitif | The Befouler | Corruption of religious sites and relics | 73: The Wells of Darkness |
+| Ardat (f) | The Unavowed | Secret or failing marriages, harpies | — |
+| Areex (o) | The Forgotten Prince | Unknown | 73: The Wells of Darkness |
+| Arzial | The Blooded Baron | Subterfuge | 45, 46, 47: Azzagrat |
+| Aseroth | The Winter Warlock | Cold, ice | 566: Soulfreeze |
+| Asima (o, d) | The Unanticipated | Ill surprises | 4: The Grand Abyss |
+| Astaroth (d) | Diabolus | Prophecy | — |
+| Azael (d) | The Ensnared | Rebellion, war | 422: Yeenoghu’s Realm |
+| Azazel | Prince of Scapegoats | Blame, absolution | 137: Outcasts’ End |
+| Baltazo | The Seeping Sovereign | Diplomacy, strategy | 1: Pazunia |
+| Baphomet | Prince of Beasts | Minotaurs, beasts | 600: The Endless Maze |
+| Barbu (f) | The Unwelcome Guest | Discord, ruined peace | — |
+| Bayemon | Of the Unhealing Wound | The afflicted | — |
+| Bechard (o) | The Rotting Husk | Decomposition, obsolescence | 422: Yeenoghu’s Realm |
+| Cabiri (o) | The Watching Master | Observation | 73: The Wells of Darkness |
+| Charun | The Hammerer | Massacres | — |
+| Dagon (o) | Prince of the Depths | Creatures of the deep aquatic | 89: The Shadowsea |
+| Demogorgon | The Prince of Demons | Demonkind | 88: The Gaping Maw |
+| Dwiergus | The Chrysalis Prince | The shaping of demonic races | 558: Fleshforges |
+| Eblis | Of the Unbended Knee | Refusal to surrender | 1: Pazunia |
+| Eldanoth | The Bloodless Scion | Crime | 359: The Arc of Eternity |
+| Eltab | Lord of the Hidden Layer | Hatred, retribution | 248: The Hidden Layer |
+| Fraz-Urb’luu | Prince of Deception | Lies, subterfuge, illusion | 176: Hollow’s Heart |
+| Graz’zt | The Dark Prince | Tyrants, despots, guile, debauchery | 45, 46, 47: Azzagrat |
+| Gresil | Custodian of Records | Abyssal lore | — |
+| Haagenti | Lord of Alchemy | Alchemy | 548: Garavond |
+| Ilsidahur | The Howling King | Bar-lgura | 90: The Guttering Grove |
+| Juiblex | The Faceless Lord | Oozes, slimes, and jellies | 222: Shedaklah |
+| J’zzalshrak (f) | The Errant General | Blood War campaigns | — |
+| Kardum | Lord of the Balors | Balors, fire | 21: The Sixth Pyre |
+| Kerzit | Guardian of the Tome | The Tome of the Black Heart | — |
+| Kostchtchie | Prince of Wrath | Frost giants, wrath, rage | 23: The Iron Wastes |
+| Lamashtu (f) | She Who Erases | Monstrous birth, deformity | 503: Torremor |
+| Laraie | The Stalking Terror | Pursuit | — |
+| Lazbral’thull | The Butcher | Torture, bloodletting | 73: The Wells of Darkness |
+| Lissa’aere (f) | The Noxious | Poison gas | 27: Malignebula |
+| Lolth (f) | Demon Queen of Spiders | Drow, spiders | 66: The Demonweb |
+| Luperico | The Baron of Sloth | Sloth, darkness | 128: Slugbed |
+| Lynkhab (f) | Lady of Regret | Depression, desire | 297: The Sighing Cliffs |
+| Malgarius | The Demon Tree | Evil sylvan creatures | — |
+| Mastiphal | The Hunting Sovereign | Pursuit of prey | 1: Pazunia |
+| Munkir | The White Guardian | Afterlife, the back door to Paradise | 77: The Gates of Heaven |
+| Nekir | The Black Guardian | Afterlife, the back door to Paradise | 77: The Gates of Heaven |
+| Nocticula (f) | The Undeniable | Night | 72: Darklight |
+| Obox-ob (o) | Prince of Vermin | Vermin | 663: Zionyn |
+| Orcus | Prince of the Undead | Undead, Abyssal ascension,<br>escape from death | 113: Thanatos |
+| Pale Night (o) | The Mother of Demons |  |  |
+|  |  | Motherhood | 600: The Endless Maze |
+| Pazuzu (o) | Prince of the Lower | Flying creatures, corruption | 1: Pazunia, 503: Torremor |
+|  | Aerial Kingdoms |  |  |
+|  |  | Shadow demons, secrets | 49: Shaddonon |
+| Rhyxali | Queen of Shadow Demons |  |  |
+|  |  | Yuan-ti | 111: The Mind of Evil |
 
 Sch’theraqpasstt The Serpent Reborn
 
 # APPENDIX I: LORDS OF THE ABYSS
-
-| Concerns | Layer |
-| --- | --- |
-| Magic words, arcane secrets, talismans | 17: Death’s Reward |
-| Insanity | 507: Occipitus |
-| Night, abduction | — |
-| Exiles, wanderers | 452: Ahriman-abad |
-| Transformation | 1: Pazunia |
-| Protection, sisterhood | — |
-| Inquisition, torture | 57: Torturous Truth |
-| Fire, destruction | 601: Conflagratum |
-| Adventurers | 79: The Emessu Tunnels |
-| Corruption of religious sites and relics | 73: The Wells of Darkness |
-| Secret or failing marriages, harpies | — |
-| Unknown | 73: The Wells of Darkness |
-| Subterfuge | 45, 46, 47: Azzagrat |
-| Cold, ice | 566: Soulfreeze |
-| Ill surprises | 4: The Grand Abyss |
-| Prophecy | — |
-| Rebellion, war | 422: Yeenoghu’s Realm |
-| Blame, absolution | 137: Outcasts’ End |
-| Diplomacy, strategy | 1: Pazunia |
-| Minotaurs, beasts | 600: The Endless Maze |
-| Discord, ruined peace | — |
-| The afflicted | — |
-| Decomposition, obsolescence | 422: Yeenoghu’s Realm |
-| Observation | 73: The Wells of Darkness |
-| Massacres | — |
-| Creatures of the deep aquatic | 89: The Shadowsea |
-| Demonkind | 88: The Gaping Maw |
-| The shaping of demonic races | 558: Fleshforges |
-| Refusal to surrender | 1: Pazunia |
-| Crime | 359: The Arc of Eternity |
-| Hatred, retribution | 248: The Hidden Layer |
-| Lies, subterfuge, illusion | 176: Hollow’s Heart |
-| Tyrants, despots, guile, debauchery | 45, 46, 47: Azzagrat |
-| Abyssal lore | — |
-| Alchemy | 548: Garavond |
-| Bar-lgura | 90: The Guttering Grove |
-| Oozes, slimes, and jellies | 222: Shedaklah |
-| Blood War campaigns | — |
-| Balors, fire | 21: The Sixth Pyre |
-| The Tome of the Black Heart | — |
-| Frost giants, wrath, rage | 23: The Iron Wastes |
-| Monstrous birth, deformity | 503: Torremor |
-| Pursuit | — |
-| Torture, bloodletting | 73: The Wells of Darkness |
-| Poison gas | 27: Malignebula |
-| Drow, spiders | 66: The Demonweb |
-| Sloth, darkness | 128: Slugbed |
-| Depression, desire | 297: The Sighing Cliffs |
-| Evil sylvan creatures | — |
-| Pursuit of prey | 1: Pazunia |
-| Afterlife, the back door to Paradise | 77: The Gates of Heaven |
-| Afterlife, the back door to Paradise | 77: The Gates of Heaven |
-| Night | 72: Darklight |
-| Vermin | 663: Zionyn |
-| Undead, Abyssal ascension,<br>escape from death | 113: Thanatos |
-| Motherhood | 600: The Endless Maze |
-| Flying creatures, corruption | 1: Pazunia, 503: Torremor |
-| Shadow demons, secrets | 49: Shaddonon |
-| Yuan-ti | 111: The Mind of Evil |
 
 | Name Title Concerns | Layer |
 | --- | --- |
@@ -6823,7 +6758,7 @@ ASPECT OF BAPHOMET LORE Characters with ranks in Knowledge (the planes) can lear
 
 —Telepathy.
 
-| DC | Result Languages Abyssal, Common; telepathy |
+| DC | Result Languages Abyssal, Common; telepathy 100 ft. |
 | --- | --- |
 | 18 | This is a manifestation of Baphomet, the demon<br>prince of beasts. The PC can learn all of his outsider AC 23, touch 12, flat-footed 20<br>traits. (–1 size, +3 Dex, +11 natural) |
 | 23 | Aspects of Baphomet are very like minotaurs in how hp 85 (9 HD); DR 10/cold iron and good<br>they fight, charging and using their horns in addition to<br>their glaives. Immune electricity, poison |

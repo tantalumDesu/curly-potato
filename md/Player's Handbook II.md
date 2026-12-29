@@ -112,24 +112,20 @@ Spells: A beguiler casts arcane spells, which are drawn from the beguiler spell 
 
 Table 1–1: The Beguiler Hit Die: d6 Base Attack Fort Ref Will Level Bonus Save Save Save Special
 
-| 1st | +0 | +0 | +0 | +2 | Armored mage, trapfinding |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +1 | +0 | +0 | +3 | Cloaked casting (+1 DC), |
-| 3rd | +1 | +1 | +1 | +3 | Advanced learning |
-| 4th | +2 | +1 | +1 | +4 | — |
-| 5th | +2 | +1 | +1 | +4 | Silent Spell |
+— Spells per Day —
+
+| 1st | +0 | +0 | +0 | +2 | Armored mage, trapfinding | 5<br>surprise casting 6 | 3<br>4 | — — — — — — — — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 | Cloaked casting (+1 DC), |  |  | — — — — — — — — |
+| 3rd | +1 | +1 | +1 | +3 | Advanced learning | 6 | 5 | — — — — — — — — |
+| 4th | +2 | +1 | +1 | +4 | — | 6 | 6 | 3 — — — — — — — |
+| 5th | +2 | +1 | +1 | +4 | Silent Spell | 6 | 6 | 4 — — — — — — — |
 
 | 6th | +3 | +2 | +2 | +5 | Surprise casting (move |
 | --- | --- | --- | --- | --- | --- |
 | 7th | +3 | +2 | +2 | +5 | Advanced learning |
 
-- Spells per Day — 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
-
-| 5<br>6 | 3<br>4 | — — — — — — — —<br>— — — — — — — — |
-| --- | --- | --- |
-| 6 | 5 | — — — — — — — — |
-| 6 | 6 | 3 — — — — — — — |
-| 6 | 6 | 4 — — — — — — — |
+0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
 
 | 6 | 6 | 5 | 3 — — — — — — |
 | --- | --- | --- | --- |
@@ -761,12 +757,12 @@ You might sometimes feel you have too many options, too many things you can do i
 | 5 | 4 | — | — | — | — |
 | 6 | 5 | — | — | — | — |
 | 6 | 5 | 2 | — | — | — |
-| 6<br>6 | 6<br>6 | 3<br>5 | —<br>— | —<br>— | —<br>— |
+| 6<br>shield) 6 | 6<br>6 | 3<br>5 | —<br>— | —<br>— | —<br>— |
 | 6 | 7 | 6 | — | — | — |
 | 6 | 7 | 6 | 2 | — | — |
 | 6 | 8 | 7 | 3 | — | — |
 | 6 | 8 | 7 | 5 | — | — |
-| 6<br>6 | 8<br>9 | 8<br>8 | 6<br>6 | —<br>2 | —<br>— |
+| 6<br>(full attack) 6 | 8<br>9 | 8<br>8 | 6<br>6 | —<br>2 | —<br>— |
 | 6 | 9 | 8 | 7 | 3 | — |
 | 6 | 9 | 8 | 7 | 5 | — |
 | 6 | 9 | 9 | 8 | 6 | — |
@@ -3979,7 +3975,7 @@ The maximum number of spells of a certain level that you can grant to your famil
 | 12th–14th | 2 | 1 | — |
 | 15th–17th | 3 | 2 | 1 |
 | 18th–20th | 4 | 3 | 2 |
-| The familiar uses<br>cannot cast spells that have a gp or XP cost, or that require<br>a focus. A familiar does not need somatic, material, or<br>verbal components to cast a spell that was granted to it by<br>this feat. | 1/2 your | caster level | as its |
+| The familiar uses<br>cannot cast spells that have a gp or XP cost, or that require<br>a focus. A familiar does not need somatic, material, or<br>verbal components to cast a spell that was granted to it by<br>this feat. | 1/2 your | caster level | as its caster level. It |
 
 ## STALWART DEFENSE
 
@@ -10076,7 +10072,7 @@ Affiliation
 
 | Score | Title: Benefits and Duties |
 | --- | --- |
-| 30 or higher | Golden Helm Exalted: Spend 10% fewer<br>experience points than normal when<br>a magic item. |
+| 30 or higher | Golden Helm Exalted: Spend 10% fewer<br>experience points than normal when crafting<br>a magic item. |
 
 Executive Powers: Craft, gift, trade.
 
@@ -10233,11 +10229,7 @@ Affiliation Score Modifier Character level +1/2 PC’s level 10 or more ranks in
 
 Titles, Benefits, and Duties: As you advance through guild’s ranks, you improve your skills as a rogue and gain to equipment that will help you perform cons, heists, and shakedowns for the guild. You also become the ciary of the guild’s skill at procuring lucre.
 
-Title: Benefits and Duties
-
-| 3 or lower | No affiliation. |
-| --- | --- |
-| 4–10 | Probationary Footpad: Your jobs are<br>sanctioned so you do not incur the<br>score penalty for an out-of-guild job. |
+Title: Benefits and Duties 3 or lower No affiliation. 4–10 Probationary Footpad: Your jobs are sanctioned so you do not incur the affiliation score penalty for an out-of-guild job.
 
 Affiliation Score Title: Benefits and Duties 11–15 Hood: You must run the gauntlet and be initiated. If you survive, you gain an income of 200 gp/month. you must purchase equipment only from the guild, which maintains supply houses selling everything in the Player’s Handbook and items of 1,000 gp value or less from the Dungeon Master’s Guide. 16–22 Bravo: In the city, +4 insight bonus on Hide and Move Silently checks and +2 circumstance bonus on Sleight of Hand checks. The City Watch recognizes you if its Spot check beats your opposed Disguise check and attacks on sight. 23–29 Made Man: You can fence up to 3,000 gp of items for 90% market value each month. Income of 400 gp/month to spend at guild supply houses as above. Travel with impunity through the Sewerworkers Union’s sewers and the Chimney Sweeps’ rooftops. 30 or higher Insurance Boss, Chief Solicitor, or Beggar-
 
@@ -10787,7 +10779,7 @@ Table 8–2: Class Feature Retraining Options
 | Class | Option |
 | --- | --- |
 | Cleric* | Choice of domains (each domain<br>counts as a separate choice) |
-| Neutral cleric | Choice to turn or to rebuke undead<br>(can be changed only if deity allows |
+| Neutral cleric | Choice to turn or to rebuke undead<br>(can be changed only if deity allows it) |
 | Druid or ranger | Choice of animal companion |
 | Fighter, monk,<br>or wizard | Choice of bonus feat |
 | Ranger | Choice of combat style |
@@ -10933,7 +10925,7 @@ Table 8–3: Reducing Ability Scores
 | 11 | 10 | 1 |
 | 10 | 9 | 1 |
 | 9 | 8 | 1 |
-| 8–4: | Improving Ability | Scores |
+| Table 8–4: | Improving Ability | Scores |
 | Old Score | New Score | Point Cost |
 | 30 | 31 | 10 |
 | 29 | 30 | 9 |
@@ -11493,48 +11485,52 @@ Barbarian
 
 Destroyer
 
-| H | Power Attack |
-| --- | --- |
-| 1st | Cleave |
-| 3rd | Mad Foam Rager* |
-| 6th | Weapon Focus (greataxe) |
-| 9th | Improved Critical (greataxe) |
-| 12th | Improved Sunder |
-| 15th | Defensive Sweep* |
-| 18th | Overwhelming Assault* |
-| Bard |  |
-|  | Controller |
-| H | Skill Focus (Perform) |
-| 1st | Negotiator |
-| 3rd | Wanderer’s Diplomacy* |
-| 6th | Combat Panache* |
-| 9th | Master Manipulator* |
-| 12th | Spell Focus (enchantment) |
-| 15th | Improved Feint |
-| 18th | Fade into Violence* |
-| Beguiler |  |
-|  | Controller |
-| H | Spell Focus (enchantment) |
-| 1st | Improved Initiative |
-| 3rd | Greater Spell Focus (enchantment) |
-| 5th† | Silent Spell |
-| 6th | Arcane Thesis* |
-| 9th | Spell Penetration |
-| 10th† | Still Spell |
-| 12th | Heighten Spell |
-| 15th | Scribe Scroll |
-| 18th | Greater Spell Penetration |
-| Cleric |  |
-|  | Defender |
-| H | Extra Turning |
-| 1st | Improved Turning |
-| 3rd | Iron Will |
-| 6th | Spell Focus (evocation) |
-| 9th | Sacred Radiance* |
-| 12th | Combat Casting |
-| 15th | Tower Shield Proficiency |
-| 18th | Lunging Strike* |
-| To use<br>entitled to, then start at the beginning of the chosen progres-<br>sion and take that number of feats. If your character is not<br>human, you can still start with the feat labeled “H,” but this<br>often isn’t necessary. | this table, find the number of feats your character is |
+Combat Reflexes Weapon Focus (spiked chain)
+
+Vexing Flanker* Power Attack
+
+| H | Power Attack |  |  |
+| --- | --- | --- | --- |
+| 1st | Cleave |  |  |
+| 3rd | Mad Foam Rager* |  |  |
+| 6th | Weapon Focus (greataxe) |  |  |
+| 9th | Improved Critical (greataxe) |  |  |
+| 12th | Improved Sunder |  |  |
+| 15th | Defensive Sweep* |  |  |
+| 18th | Overwhelming Assault* |  |  |
+| Bard |  |  |  |
+|  | Controller |  |  |
+| H | Skill Focus (Perform) |  |  |
+| 1st | Negotiator |  |  |
+| 3rd | Wanderer’s Diplomacy* |  |  |
+| 6th | Combat Panache* |  |  |
+| 9th | Master Manipulator* |  |  |
+| 12th | Spell Focus (enchantment) |  |  |
+| 15th | Improved Feint |  |  |
+| 18th | Fade into Violence* |  |  |
+| Beguiler |  |  |  |
+|  | Controller | Investigator | Trickster |
+| H | Spell Focus (enchantment) | Spell Focus (enchantment) | Spell Focus (illusion) |
+| 1st | Improved Initiative | Stealthy | Combat Expertise |
+| 3rd | Greater Spell Focus (enchantment) | Wanderer’s Diplomacy* | Improved Feint |
+| 5th† | Silent Spell | Silent Spell | Silent Spell |
+| 6th | Arcane Thesis* | Quick Draw | Fade into Violence* |
+| 9th | Spell Penetration | Eschew Materials | Acrobatic Strike* |
+| 10th† | Still Spell | Still Spell | Still Spell |
+| 12th | Heighten Spell | Weapon Finesse | Shadow Striker* |
+| 15th | Scribe Scroll | Spell Penetration | Spell Penetration |
+| 18th | Greater Spell Penetration |  |  |
+| Cleric |  |  |  |
+|  | Defender |  |  |
+| H | Extra Turning |  |  |
+| 1st | Improved Turning |  |  |
+| 3rd | Iron Will |  |  |
+| 6th | Spell Focus (evocation) |  |  |
+| 9th | Sacred Radiance* |  |  |
+| 12th | Combat Casting |  |  |
+| 15th | Tower Shield Proficiency |  |  |
+| 18th | Lunging Strike* |  |  |
+| To use<br>entitled to, then start at the beginning of the chosen progres-<br>sion and take that number of feats. If your character is not<br>human, you can still start with the feat labeled “H,” but this<br>often isn’t necessary. | this table, find the number of feats your character is |  |  |
 
 For example, a 7th-level half-orc barbarian has three feats. If you’re using the destroyer progression, you would need to take the “H” feat, Power Attack, since that feat is a prerequisite for Cleave.
 
@@ -11562,18 +11558,6 @@ Some of the progressions require certain ability scores to meet their prerequisi
 | Combat Reflexes | Weapon Focus (spiked chain) |
 | Vexing Flanker* | Power Attack |
 
-| Investigator | Trickster |
-| --- | --- |
-| Spell Focus (enchantment) | Spell Focus (illusion) |
-| Stealthy | Combat Expertise |
-| Wanderer’s Diplomacy* | Improved Feint |
-| Silent Spell | Silent Spell |
-| Quick Draw | Fade into Violence* |
-| Eschew Materials | Acrobatic Strike* |
-| Still Spell | Still Spell |
-| Weapon Finesse | Shadow Striker* |
-| Spell Penetration | Spell Penetration |
-
 Greater Spell Focus (enchantment) Greater Spell Focus (illusion)
 
 | Destroyer | Healer |
@@ -11593,123 +11577,80 @@ Table A–3: Feat Progressions by Party Role
 
 Dragon Shaman Defender
 
-| H | Armor Proficiency (heavy) |
-| --- | --- |
-| 1st | Shield Specialization* (heavy) |
-| 2nd† | Skill Focus |
-| 3rd | Shield Ward* |
-| 6th | Active Shield Defense* |
-| 8th† | Skill Focus |
-| 9th | Improved Natural Armor1 |
-| 12th | Weapon Focus (morningstar) |
-| 15th | Blind-Fight |
-| 16th† | Skill Focus |
-| 18th | Armor Specialization* (heavy) |
+|  |  | Destroyer | Second-Rank Warrior |
+| --- | --- | --- | --- |
+| H | Armor Proficiency (heavy) | Power Attack | Combat Reflexes |
+| 1st | Shield Specialization* (heavy) | Cleave | Power Attack |
+| 2nd† | Skill Focus | Skill Focus | Skill Focus |
+| 3rd | Shield Ward* | Weapon Focus (morningstar) | Weapon Focus (longspear) |
+| 6th | Active Shield Defense* | Ability Focus1 (breath weapon) | Hindering Opportunist* |
+| 8th† | Skill Focus | Skill Focus | Skill Focus |
+| 9th | Improved Natural Armor1 | Brutal Strike* | Short Haft* |
+| 12th | Weapon Focus (morningstar) | Improved Critical (morningstar) | Lunging Strike* |
+| 15th | Blind-Fight | Improved Sunder | Stalwart Defense* |
+| 16th† | Skill Focus | Skill Focus | Skill Focus |
+| 18th | Armor Specialization* (heavy) | Shield Specialization* (heavy) | Improved Critical (longspear) |
 
 † Bonus feat; see page 13 for options. 1 See Monster Manual, page 303.
 
 Druid
 
-Beastmaster
+|  |  | Feral Beast | Warden |
+| --- | --- | --- | --- |
+| H | Animal Affinity | Combat Casting | Spell Focus (conjuration) |
+| 1st | Companion Spellbond* | Alertness | Augment Summoning |
+| 3rd | Combat Casting | Keen-Eared Scout* | Shield Specialization* (heavy) |
+| 6th | Combat Reflexes | Natural Spell | Extend Spell |
+| 9th | Empower Spell | Improved Natural Attack (any)1 | Imbued Summoning* |
+| 12th | Quicken Spell | Power Attack | Shield Ward* |
+| 15th | Vexing Flanker* | Flay* | Spell Penetration |
+| 18th | Extend Spell | Improved Bull Rush | Armor Specialization* (medium) |
 
-| H | Animal Affinity |
-| --- | --- |
-| 1st | Companion Spellbond* |
-| 3rd | Combat Casting |
-| 6th | Combat Reflexes |
-| 9th | Empower Spell |
-| 12th | Quicken Spell |
-| 15th | Vexing Flanker* |
-| 18th | Extend Spell |
+Beastmaster
 
 1 See Monster Manual, page 304.
 
 Duskblade
 
-Blaster
+Improved Bull Rush Armor Specialization* (medium)
 
-| H | Weapon Focus (ranged spell) |
-| --- | --- |
-| 1st | Point Blank Shot |
-| 2nd† | Combat Casting |
-| 3rd | Precise Shot |
-| 6th | Empower Spell |
-| 9th | Improved Critical (ranged spell) |
-| 12th | Improved Precise Shot |
-| 15th | Spell Penetration |
-| 18th | Greater Spell Penetration |
+|  |  | Defender | Skirmisher |
+| --- | --- | --- | --- |
+| H | Weapon Focus (ranged spell) | Toughness | Weapon Focus (any one-handed) |
+| 1st | Point Blank Shot | Combat Expertise | Dodge |
+| 2nd† | Combat Casting | Combat Casting | Combat Casting |
+| 3rd | Precise Shot | Arcane Toughness* | Mobility |
+| 6th | Empower Spell | Shield Specialization* (heavy) | Spring Attack |
+| 9th | Improved Critical (ranged spell) | Shield Ward* | Improved Critical (any one-handed) |
+| 12th | Improved Precise Shot | Armor Specialization* (medium) | Combat Tactician* |
+| 15th | Spell Penetration | Craft Magic Arms and Armor | Combat Expertise |
+| 18th | Greater Spell Penetration | Weapon Focus (longsword) | Whirlwind Attack |
+
+Blaster
 
 † Bonus feat.
 
 Favored Soul
 
-Defender
+|  |  | Healer | Vanguard |
+| --- | --- | --- | --- |
+| H | Armor Proficiency (heavy) | Spontaneous Healer1 | Combat Focus* |
+| 1st | Shield Specialization* (heavy) | Augment Healing1 | Combat Casting |
+| 3rd | Weapon Focus† | Weapon Focus† | Weapon Focus† |
+| 3rd | Shield Ward* | Combat Casting | Power Attack |
+| 6th | Combat Focus* | Brew Potion | Cleave |
+| 9th | Active Shield Defense* | Craft Wand | Craft Magic Arms and Armor |
+| 12th | Weapon Specialization† | Weapon Specialization† | Weapon Specialization† |
+| 12th | Combat Vigor* | Scribe Scroll | Combat Vigor* |
+| 15th | Blind-Fight | Reach Spell1 | Improved Critical (deity’s<br>favored weapon) |
+| 18th | Combat Awareness* |  |  |
+|  |  | Flyby Attack | Armor Specialization* |
 
-| H | Armor Proficiency (heavy) |
-| --- | --- |
-| 1st | Shield Specialization* (heavy) |
-| 3rd | Weapon Focus† |
-| 3rd | Shield Ward* |
-| 6th | Combat Focus* |
-| 9th | Active Shield Defense* |
-| 12th | Weapon Specialization† |
-| 12th | Combat Vigor* |
-| 15th | Blind-Fight |
-| 18th | Combat Awareness* |
+Defender
 
 † Bonus feat; applies to deity’s favored weapon. 1 See Complete Divine.
 
 (cont.)
-
-| Destroyer | Second-Rank Warrior |
-| --- | --- |
-| Power Attack | Combat Reflexes |
-| Cleave | Power Attack |
-| Skill Focus | Skill Focus |
-| Weapon Focus (morningstar) | Weapon Focus (longspear) |
-| Ability Focus1 (breath weapon) | Hindering Opportunist* |
-| Skill Focus | Skill Focus |
-| Brutal Strike* | Short Haft* |
-| Improved Critical (morningstar) | Lunging Strike* |
-| Improved Sunder | Stalwart Defense* |
-| Skill Focus | Skill Focus |
-| Shield Specialization* (heavy) | Improved Critical (longspear) |
-
-| Feral Beast | Warden |
-| --- | --- |
-| Combat Casting | Spell Focus (conjuration) |
-| Alertness | Augment Summoning |
-| Keen-Eared Scout* | Shield Specialization* (heavy) |
-| Natural Spell | Extend Spell |
-| Improved Natural Attack (any)1 | Imbued Summoning* |
-| Power Attack | Shield Ward* |
-| Flay* | Spell Penetration |
-| Improved Bull Rush | Armor Specialization* (medium) |
-
-| Defender | Skirmisher |
-| --- | --- |
-| Toughness | Weapon Focus (any one-handed) |
-| Combat Expertise | Dodge |
-| Combat Casting | Combat Casting |
-| Arcane Toughness* | Mobility |
-| Shield Specialization* (heavy) | Spring Attack |
-| Shield Ward* | Improved Critical (any one-handed) |
-| Armor Specialization* (medium) | Combat Tactician* |
-| Craft Magic Arms and Armor | Combat Expertise |
-| Weapon Focus (longsword) | Whirlwind Attack |
-
-| Healer | Vanguard |
-| --- | --- |
-| Spontaneous Healer1 | Combat Focus* |
-| Augment Healing1 | Combat Casting |
-| Weapon Focus† | Weapon Focus† |
-| Combat Casting | Power Attack |
-| Brew Potion | Cleave |
-| Craft Wand | Craft Magic Arms and Armor |
-| Weapon Specialization† | Weapon Specialization† |
-| Scribe Scroll | Combat Vigor* |
-| Reach Spell1 | Improved Critical (deity’s<br>favored weapon) |
-| Flyby Attack | Armor Specialization* |
 
 Table A–3: Feat Progressions by Party Role
 
@@ -11717,66 +11658,80 @@ Fighter
 
 Archer
 
-| H | Point Blank Shot |
-| --- | --- |
-| 1st | Precise Shot |
-| 1st† | Weapon Focus (longbow) |
-| 2nd† | Rapid Shot |
-| 3rd | Dodge |
-| 4th† | Weapon Specialization (longbow) |
-| 6th | Mobility |
-| 6th† | Shot on the Run |
-| 8th† | Greater Weapon Focus (longbow) |
-| 9th | Ranged Weapon Mastery* (piercing) |
-| 10th† | Manyshot |
-| 12th | Armor Specialization* (medium) |
-| 12th† | Greater Weapon Specialization<br>(longbow) |
-| 14th† | Improved Precise Shot |
-| 15th | Improved Critical (longbow) |
-| 16th† | Improved Initiative |
-| 18th† | Quick Draw |
-| 18th | Weapon Supremacy* (longbow) |
-| 20th† | Penetrating Shot* |
+Combat Expertise Improved Bull Rush
+
+Greater Weapon Focus (longsword) Greater Weapon Focus
+
+(greatsword)
+
+Melee Weapon Mastery* (slashing) Melee Weapon Mastery* (slashing)
+
+| H | Point Blank Shot |  |  |
+| --- | --- | --- | --- |
+| 1st | Precise Shot |  |  |
+| 1st† | Weapon Focus (longbow) |  |  |
+| 2nd† | Rapid Shot |  |  |
+| 3rd | Dodge |  |  |
+| 4th† | Weapon Specialization (longbow) |  |  |
+| 6th | Mobility |  |  |
+| 6th† | Shot on the Run |  |  |
+| 8th† | Greater Weapon Focus (longbow) |  |  |
+| 9th | Ranged Weapon Mastery* (piercing) |  |  |
+| 10th† | Manyshot | Improved Disarm | Improved Critical (greatsword) |
+| 12th | Armor Specialization* (medium) | Armor Specialization* (heavy) | Armor Specialization* (heavy) |
+| 12th† | Greater Weapon Specialization<br>(longbow) | Greater Weapon Specialization<br>(longsword) | Greater Weapon Specialization<br>(greatsword) |
+| 14th† | Improved Precise Shot | Vexing Flanker* | Slashing Flurry* |
+| 15th | Improved Critical (longbow) | Defensive Sweep* | Overwhelming Assault* |
+| 16th† | Improved Initiative | Power Attack | Intimidating Strike |
+| 18th† | Quick Draw | Improved Initiative | Improved Initiative |
+| 18th | Weapon Supremacy* (longbow) | Weapon Supremacy* (longsword) | Weapon Supremacy* (greatsword) |
+| 20th† | Penetrating Shot* | Robilar’s Gambit* | Cometary Collision* |
 
 † Bonus feat.
 
 Hexblade
 
-Defender
+Robilar’s Gambit* Cometary Collision*
 
-| H | Ability Focus1 (hexblade’s curse) |
-| --- | --- |
-| 1st | Armor Proficiency (medium) |
-| 3rd | Battle Caster2 |
-| 5th† | Spell Focus (necromancy) |
-| 6th | Combat Casting |
-| 9th | Practiced Spellcaster2 |
-| 10th† | Greater Spell Focus (necromancy) |
-| 12th | Armor Specialization (medium) |
-| 15th | Extra Slot2 (3rd) |
-| 15th† | Spell Penetration |
-| 18th | Extra Spell2 (3rd) |
-| 20th† | Greater Spell Penetration |
+|  |  | Destroyer | Skirmisher |
+| --- | --- | --- | --- |
+| H | Ability Focus1 (hexblade’s curse) | Power Attack | Ability Focus1 (hexblade’s curse) |
+| 1st | Armor Proficiency (medium) | Cleave | Dodge |
+| 3rd | Battle Caster2 | Weapon Focus (any two-handed) | Mobility |
+| 5th† | Spell Focus (necromancy) | Combat Casting | Spell Focus (enchantment) |
+| 6th | Combat Casting | Power Critical | Spring Attack |
+| 9th | Practiced Spellcaster2 | Improved Critical (any two-handed<br>weapon) | Dash[^3] |
+| 10th† | Greater Spell Focus (necromancy) |  |  |
+|  |  | Spell Focus (necromancy) | Greater Spell Focus (enchantment) |
+| 12th | Armor Specialization (medium) | Power Critical[^3] | Bounding Assault* |
+| 15th | Extra Slot2 (3rd) | Improved Toughness[^3] | Elusive Target[^3] |
+| 15th† | Spell Penetration | Greater Spell Focus (necromancy) | Spell Penetration |
+| 18th | Extra Spell2 (3rd) | Defensive Sweep* | Rapid Blitz* |
+| 20th† | Greater Spell Penetration | Spell Penetration | Greater Spell Penetration |
+
+Defender
 
 †Bonus feat. 1 See Monster Manual, page 303. 2 See Complete Arcane. 3 See Complete Warrior.
 
 Knight
 
-Cavalier
+|  |  | Defender | Destroyer |
+| --- | --- | --- | --- |
+| H | Skill Focus (Ride) | Shield Specialization* (heavy) | Power Attack |
+| 1st | Mounted Combat | Weapon Focus (any one-handed) | Cleave |
+| 2nd† | Weapon Focus (lance) | Mounted Combat | Mounted Combat |
+| 3rd | Shield Specialization* (heavy) | Shield Ward* | Improved Bull Rush |
+| 5th† | Ride-By Attack | Endurance | Endurance |
+| 6th | Short Haft* | Ability Focus1 (test of mettle) | Weapon Focus (any one-handed) |
+| 9th | Improved Critical (lance) | Improved Critical (any one-handed<br>weapon) | Cometary Collision* |
+| 10th† | Spirited Charge |  |  |
+|  |  | Diehard | Diehard |
+| 12th | Armor Specialization* (heavy) | Armor Specialization* (heavy) | Ability Focus1 (daunting challenge) |
+| 15th† | Trample | Iron Will | Great Fortitude |
+| 15th | Power Attack | Indomitable Soul* | Steadfast Determination* |
+| 18th | Lunging Strike* | Defensive Sweep* | Armor Specialization* (heavy) |
 
-| H | Skill Focus (Ride) |
-| --- | --- |
-| 1st | Mounted Combat |
-| 2nd† | Weapon Focus (lance) |
-| 3rd | Shield Specialization* (heavy) |
-| 5th† | Ride-By Attack |
-| 6th | Short Haft* |
-| 9th | Improved Critical (lance) |
-| 10th† | Spirited Charge |
-| 12th | Armor Specialization* (heavy) |
-| 15th† | Trample |
-| 15th | Power Attack |
-| 18th | Lunging Strike* |
+Cavalier
 
 † Bonus feat. 1 See Monster Manual, page 303.
 
@@ -11794,65 +11749,23 @@ Cavalier
 | Combat Expertise | Improved Bull Rush |
 | Greater Weapon Focus (longsword) | Greater Weapon Focus<br>(greatsword) |
 
-Melee Weapon Mastery* (slashing) Melee Weapon Mastery* (slashing)
-
-| Improved Disarm | Improved Critical (greatsword) |
-| --- | --- |
-| Armor Specialization* (heavy) | Armor Specialization* (heavy) |
-| Greater Weapon Specialization<br>(longsword) | Greater Weapon Specialization<br>(greatsword) |
-| Vexing Flanker* | Slashing Flurry* |
-| Defensive Sweep* | Overwhelming Assault* |
-| Power Attack | Intimidating Strike |
-| Improved Initiative | Improved Initiative |
-| Weapon Supremacy* (longsword) | Weapon Supremacy* (greatsword) |
-| Robilar’s Gambit* | Cometary Collision* |
-
-| Destroyer | Skirmisher |
-| --- | --- |
-| Power Attack | Ability Focus1 (hexblade’s curse) |
-| Cleave | Dodge |
-| Weapon Focus (any two-handed) | Mobility |
-| Combat Casting | Spell Focus (enchantment) |
-| Power Critical | Spring Attack |
-| Improved Critical (any two-handed<br>weapon) | Dash[^3] |
-| Spell Focus (necromancy) | Greater Spell Focus (enchantment) |
-| Power Critical[^3] | Bounding Assault* |
-| Improved Toughness[^3] | Elusive Target[^3] |
-| Greater Spell Focus (necromancy) | Spell Penetration |
-| Defensive Sweep* | Rapid Blitz* |
-| Spell Penetration | Greater Spell Penetration |
-
-| Defender | Destroyer |
-| --- | --- |
-| Shield Specialization* (heavy) | Power Attack |
-| Weapon Focus (any one-handed) | Cleave |
-| Mounted Combat | Mounted Combat |
-| Shield Ward* | Improved Bull Rush |
-| Endurance | Endurance |
-| Ability Focus1 (test of mettle) | Weapon Focus (any one-handed) |
-| Improved Critical (any one-handed<br>weapon) | Cometary Collision* |
-| Diehard | Diehard |
-| Armor Specialization* (heavy) | Ability Focus1 (daunting challenge) |
-| Iron Will | Great Fortitude |
-| Indomitable Soul* | Steadfast Determination* |
-| Defensive Sweep* | Armor Specialization* (heavy) |
-
 Table A–3: Feat Progressions by Party Role
 
 Marshal
 
-Defender
+|  |  | Second-Rank Warrior | Vanguard |
+| --- | --- | --- | --- |
+| H | Shield Specialization* (heavy) | Combat Reflexes | Improved Initiative |
+| 1st | Shield Ward* | Deft Opportunist1 | Battlefield Inspiration1 |
+| 1st2 | Skill Focus (Diplomacy) | Skill Focus (Diplomacy) | Skill Focus (Diplomacy) |
+| 3rd | Armor Proficiency (heavy) | Weapon Focus (reach weapon) | Weapon Focus (any) |
+| 6th | Goad1 | Hindering Opportunist* | Intimidating Strike* |
+| 9th | Shieldmate1 | Short Haft* | Endurance |
+| 12th | Blind-Fight | Distracting Attack1 | Diehard |
+| 15th | Combat Expertise | Stalwart Defense* | Daunting Presence1 |
+| 18th | Armor Specialization* (heavy) | Lunging Strike* | Overwhelming Assault* |
 
-| H | Shield Specialization* (heavy) |
-| --- | --- |
-| 1st | Shield Ward* |
-| 1st2 | Skill Focus (Diplomacy) |
-| 3rd | Armor Proficiency (heavy) |
-| 6th | Goad1 |
-| 9th | Shieldmate1 |
-| 12th | Blind-Fight |
-| 15th | Combat Expertise |
-| 18th | Armor Specialization* (heavy) |
+Defender
 
 1 From Miniatures Handbook.
 
@@ -11860,20 +11773,21 @@ Defender
 
 Monk
 
-Defender
+|  |  | Destroyer | Skirmisher |
+| --- | --- | --- | --- |
+| H | Combat Focus* | Improved Natural Attack | Improved Initiative |
+| 1st† | Stunning Fist | Improved Grapple | Stunning Fist |
+| 1st | Dodge | Weapon Focus (unarmed strike) | Ability Focus1 (stunning fist) |
+| 2nd† | Deflect Arrows | Combat Reflexes | Deflect Arrows |
+| 3rd | Versatile Unarmed Strike* | Power Attack | Dodge |
+| 6th† | Improved Trip | Improved Trip | Improved Disarm |
+| 6th | Leap of the Heavens* | Improved Bull Rush | Mobility |
+| 9th | Combat Defense* | Improved Overrun | Spring Attack |
+| 12th | Combat Vigor* | Cleave | Weapon Focus (unarmed strike) |
+| 15th | Fiery Fist* | Improved Sunder | Blind-Fight |
+| 18th | Fiery Ki Defense* | Great Cleave | Improved Critical (unarmed strike) |
 
-| H | Combat Focus* |
-| --- | --- |
-| 1st† | Stunning Fist |
-| 1st | Dodge |
-| 2nd† | Deflect Arrows |
-| 3rd | Versatile Unarmed Strike* |
-| 6th† | Improved Trip |
-| 6th | Leap of the Heavens* |
-| 9th | Combat Defense* |
-| 12th | Combat Vigor* |
-| 15th | Fiery Fist* |
-| 18th | Fiery Ki Defense* |
+Defender
 
 1 See Monster Manual, page 303. † Bonus feat.
 
@@ -11881,57 +11795,35 @@ Paladin
 
 Cavalier
 
-| H | Mounted Combat |
-| --- | --- |
-| 1st | Ride-By Attack |
-| 3rd | Mounted Archery |
-| 6th | Spirited Charge |
-| 9th | Trample |
-| 12th | Power Attack |
-| 15th | Improved Critical (lance) |
-| 18th | Shield Specialization* (heavy) |
-| Ranger |  |
-|  | Archer |
-| H | Point Blank Shot |
-| 1st | Precise Shot |
-| 1st† | Track |
-| 2nd† | Rapid Shot |
-| 3rd | Weapon Focus (longbow) |
-| 6th | Dodge |
-| 9th | Mobility |
-| 12th | Improved Initiative |
-| 15th | Shot on the Run |
-| 18th | Far Shot |
+Improved Sunder Sacred Radiance*
+
+Divine Fortune* Shield Ward*
+
+| H | Mounted Combat |  |  |
+| --- | --- | --- | --- |
+| 1st | Ride-By Attack |  |  |
+| 3rd | Mounted Archery |  |  |
+| 6th | Spirited Charge |  |  |
+| 9th | Trample |  |  |
+| 12th | Power Attack |  |  |
+| 15th | Improved Critical (lance) |  |  |
+| 18th | Shield Specialization* (heavy) |  |  |
+| Ranger |  |  |  |
+|  | Archer | Hunter | Skirmisher |
+| H | Point Blank Shot | Blind-Fight | Dodge |
+| 1st | Precise Shot | Alertness | Mobility |
+| 1st† | Track | Track | Track |
+| 2nd† | Rapid Shot | Rapid Shot or Two-Weapon Fighting | Two-Weapon Fighting |
+| 3rd | Weapon Focus (longbow) | Keen-Eared Scout* | Combat Reflexes |
+| 6th | Dodge | Combat Focus* | Spring Attack |
+| 9th | Mobility | Combat Vigor* | Shadow Striker* |
+| 12th | Improved Initiative | Combat Awareness* | Two-Weapon Pounce* |
+| 15th | Shot on the Run | Weapon Focus (longbow) | Two-Weapon Rend* |
+| 18th | Far Shot | Combat Strike* | Improved Critical (short sword) |
 
 † Bonus feat.
 
 (cont.)
-
-| Second-Rank Warrior | Vanguard |
-| --- | --- |
-| Combat Reflexes | Improved Initiative |
-| Deft Opportunist1 | Battlefield Inspiration1 |
-| Skill Focus (Diplomacy) | Skill Focus (Diplomacy) |
-| Weapon Focus (reach weapon) | Weapon Focus (any) |
-| Hindering Opportunist* | Intimidating Strike* |
-| Short Haft* | Endurance |
-| Distracting Attack1 | Diehard |
-| Stalwart Defense* | Daunting Presence1 |
-| Lunging Strike* | Overwhelming Assault* |
-
-| Destroyer | Skirmisher |
-| --- | --- |
-| Improved Natural Attack | Improved Initiative |
-| Improved Grapple | Stunning Fist |
-| Weapon Focus (unarmed strike) | Ability Focus1 (stunning fist) |
-| Combat Reflexes | Deflect Arrows |
-| Power Attack | Dodge |
-| Improved Trip | Improved Disarm |
-| Improved Bull Rush | Mobility |
-| Improved Overrun | Spring Attack |
-| Cleave | Weapon Focus (unarmed strike) |
-| Improved Sunder | Blind-Fight |
-| Great Cleave | Improved Critical (unarmed strike) |
 
 | Destroyer | Vanguard |
 | --- | --- |
@@ -11944,78 +11836,73 @@ Cavalier
 | Improved Sunder | Sacred Radiance* |
 | Divine Fortune* | Shield Ward* |
 
-| Hunter | Skirmisher |
-| --- | --- |
-| Blind-Fight | Dodge |
-| Alertness | Mobility |
-| Track | Track |
-| Rapid Shot or Two-Weapon Fighting | Two-Weapon Fighting |
-| Keen-Eared Scout* | Combat Reflexes |
-| Combat Focus* | Spring Attack |
-| Combat Vigor* | Shadow Striker* |
-| Combat Awareness* | Two-Weapon Pounce* |
-| Weapon Focus (longbow) | Two-Weapon Rend* |
-| Combat Strike* | Improved Critical (short sword) |
-
 Table A–3: Feat Progressions by Party Role
 
 Rogue
 
 Archer
 
-| H | Point Blank Shot |
-| --- | --- |
-| 1st | Precise Shot |
-| 3rd | Rapid Reload |
-| 6th | Deadeye Shot* |
-| 9th | Rapid Shot |
-| 12th | Crossbow Sniper* |
-| 15th | Weapon Focus (light crossbow) |
-| 18th | Improved Precise Shot |
-| Scout |  |
-|  | Archer |
-| H | Point Blank Shot |
-| 1st | Precise Shot |
-| 3rd | Weapon Focus (shortbow) |
-| 4th† | Dodge |
-| 6th | Mobility |
-| 8th† | Shot on the Run |
-| 9th | Improved Initiative |
-| 12th† | Quick Draw |
-| 12th | Improved Critical (shortbow) |
-| 15th | Telling Blow* |
-| 16th† | Danger Sense1 |
-| 18th | Improved Precise Shot |
-| 20th† | Quick Reconnoiter1 |
-| † Bonus | feat. |
-| 1 See | Complete Adventurer. |
+Dodge Keen-Eared Scout*
+
+Combat Cloak Expert* Spectral Skirmisher*
+
+| H | Point Blank Shot |  |  |
+| --- | --- | --- | --- |
+| 1st | Precise Shot |  |  |
+| 3rd | Rapid Reload |  |  |
+| 6th | Deadeye Shot* |  |  |
+| 9th | Rapid Shot |  |  |
+| 12th | Crossbow Sniper* |  |  |
+| 15th | Weapon Focus (light crossbow) |  |  |
+| 18th | Improved Precise Shot |  |  |
+| Scout |  |  |  |
+|  | Archer | Hunter | Skirmisher |
+| H | Point Blank Shot | Track | Dodge |
+| 1st | Precise Shot | Alertness | Two-Weapon Fighting |
+| 3rd | Weapon Focus (shortbow) | Keen-Eared Scout* | Weapon Focus (short sword) |
+| 4th† | Dodge | Skill Focus (Survival) | Mobility |
+| 6th | Mobility | Point Blank Shot | Two-Weapon Defense |
+| 8th† | Shot on the Run | Brachiation1 | Spring Attack |
+| 9th | Improved Initiative | Precise Shot | Two-Weapon Pounce* |
+| 12th† | Quick Draw | Improved Initiative | Quick Draw |
+| 12th | Improved Critical (shortbow) | Weapon Focus (shortbow) | Improved Two-Weapon Fighting |
+| 15th | Telling Blow* | Deadeye Shot* | Dual Strike1 |
+| 16th† | Danger Sense1 | Blind-Fight | Blind-Fight |
+| 18th | Improved Precise Shot | Improved Critical (shortbow) | Telling Blow* |
+| 20th† | Quick Reconnoiter1 | Danger Sense | Improved Initiative |
+| † Bonus | feat. |  |  |
+| 1 See | Complete Adventurer. |  |  |
 
 Sorcerer
 
 Battle Mage
 
-| H | Toughness |
-| --- | --- |
-| 1st | Bonded Familiar* |
-| 3rd | Improved Counterspell |
-| 6th | Arcane Toughness* |
-| 9th | Spell-Linked Familiar* |
-| 12th | Dampen Spell* |
-| 15th | Combat Familiar* |
-| 18th | Lurking Familiar* |
-| Swashbuckler |  |
-|  | Destroyer |
-| H | Weapon Focus (short sword) |
-| 1st† | Weapon Finesse |
-| 1st | Two-Weapon Fighting |
-| 3rd | Two-Weapon Defense |
-| 6th | Improved Two-Weapon Fighting |
-| 9th | Two-Weapon Pounce* |
-| 12th | Improved Two-Weapon Defense1 |
-| 15th | Greater Two-Weapon Fighting |
-| 18th | Two-Weapon Rend* |
-| † Bonus | feat. |
-| 1 See | Complete Warrior. |
+Empower Spell Infernal Sorcerer Resistance*
+
+Widen Spell Extend Spell
+
+| H | Toughness |  |  |
+| --- | --- | --- | --- |
+| 1st | Bonded Familiar* |  |  |
+| 3rd | Improved Counterspell |  |  |
+| 6th | Arcane Toughness* |  |  |
+| 9th | Spell-Linked Familiar* |  |  |
+| 12th | Dampen Spell* |  |  |
+| 15th | Combat Familiar* |  |  |
+| 18th | Lurking Familiar* |  |  |
+| Swashbuckler |  |  |  |
+|  | Destroyer | Duelist | Skirmisher |
+| H | Weapon Focus (short sword) | Weapon Focus (rapier) | Dodge |
+| 1st† | Weapon Finesse | Weapon Finesse | Weapon Finesse |
+| 1st | Two-Weapon Fighting | Combat Expertise | Mobility |
+| 3rd | Two-Weapon Defense | Improved Feint | Dash1 |
+| 6th | Improved Two-Weapon Fighting | Dodge | Spring Attack |
+| 9th | Two-Weapon Pounce* | Melee Evasion* | Combat Acrobat* |
+| 12th | Improved Two-Weapon Defense1 | Improved Disarm | Bounding Assault* |
+| 15th | Greater Two-Weapon Fighting | Tumbling Feint* | Combat Tactician* |
+| 18th | Two-Weapon Rend* | Combat Cloak Expert* | Rapid Blitz* |
+| † Bonus | feat. |  |  |
+| 1 See | Complete Warrior. |  |  |
 
 (cont.)
 
@@ -12030,22 +11917,6 @@ Battle Mage
 | Dodge | Keen-Eared Scout* |
 | Combat Cloak Expert* | Spectral Skirmisher* |
 
-| Hunter | Skirmisher |
-| --- | --- |
-| Track | Dodge |
-| Alertness | Two-Weapon Fighting |
-| Keen-Eared Scout* | Weapon Focus (short sword) |
-| Skill Focus (Survival) | Mobility |
-| Point Blank Shot | Two-Weapon Defense |
-| Brachiation1 | Spring Attack |
-| Precise Shot | Two-Weapon Pounce* |
-| Improved Initiative | Quick Draw |
-| Weapon Focus (shortbow) | Improved Two-Weapon Fighting |
-| Deadeye Shot* | Dual Strike1 |
-| Blind-Fight | Blind-Fight |
-| Improved Critical (shortbow) | Telling Blow* |
-| Danger Sense | Improved Initiative |
-
 | Blaster | Infernal Summoner |
 | --- | --- |
 | Lightning Reflexes | Infernal Sorcerer Heritage* |
@@ -12057,120 +11928,72 @@ Battle Mage
 | Empower Spell | Infernal Sorcerer Resistance* |
 | Widen Spell | Extend Spell |
 
-| Duelist | Skirmisher |
-| --- | --- |
-| Weapon Focus (rapier) | Dodge |
-| Weapon Finesse | Weapon Finesse |
-| Combat Expertise | Mobility |
-| Improved Feint | Dash1 |
-| Dodge | Spring Attack |
-| Melee Evasion* | Combat Acrobat* |
-| Improved Disarm | Bounding Assault* |
-| Tumbling Feint* | Combat Tactician* |
-| Combat Cloak Expert* | Rapid Blitz* |
-
 Table A–3: Feat Progressions by Party Role
 
 Warlock
 
-Blaster
+|  |  | Controller | Problem Solver |
+| --- | --- | --- | --- |
+| H | Point Blank Shot | Necropolis Born1 | Skill Focus (Use Magic Device) |
+| 1st | Precise Shot | Intimidating Strike* | Communicator1 |
+| 3rd | Weapon Focus (ranged spell) | Ability Focus2 (eldritch blast) | Spell Hand1 |
+| 6th | Point Blank Shot | Sudden Extend1 | Ranged Spell Specialization1 |
+| 9th | Spell Penetration | Precise Shot | Extra Invocation1 (least) |
+| 12th | Maximize Spell-Like Ability1<br>(eldritch blast) | Extra Invocation1 (lesser) | Extra Invocation1 (lesser) |
+|  |  | Quicken Spell-Like Ability2<br>(eldritch blast) | Spell Penetration |
+| 15th | Quicken Spell-Like Ability2<br>(eldritch blast) |  |  |
+| 18th | Ability Focus2 (eldritch blast) | Extra Invocation1 (greater) | Extra Invocation1 (greater) |
 
-| H | Point Blank Shot |
-| --- | --- |
-| 1st | Precise Shot |
-| 3rd | Weapon Focus (ranged spell) |
-| 6th | Point Blank Shot |
-| 9th | Spell Penetration |
-| 12th | Maximize Spell-Like Ability1<br>(eldritch blast) |
-| 15th | Quicken Spell-Like Ability2<br>(eldritch blast) |
-| 18th | Ability Focus2 (eldritch blast) |
+Blaster
 
 1 See Complete Arcane. 2 See Monster Manual, page 303.
 
 Warmage
 
-Battle Mage
+|  |  | Blaster | Sharpshooter |
+| --- | --- | --- | --- |
+| H | Battle Caster1 | Lightning Reflexes | Point Blank Shot |
+| 1st | Toughness | Spell Focus (evocation) | Precise Shot |
+| 3rd | Weapon Finesse | Greater Spell Focus (evocation) | Weapon Focus (ranged spell) |
+| 6th | Arcane Toughness* | Extra Edge1 | Ranged Spell Specialization1 |
+| 7th† | Sudden Empower1 | Sudden Empower1 | Sudden Empower1 |
+| 9th | Armor Proficiency (heavy) | Spell Penetration | Spell Penetration |
+| 10th† | Sudden Enlarge1 | Sudden Enlarge1 | Sudden Enlarge1 |
+| 12th | Extra Edge1 | Greater Spell Penetration | Split Ray1 |
+| 15th† | Sudden Widen1 | Sudden Widen1 | Sudden Widen1 |
+| 15th | Lunging Strike* | Arcane Mastery1 | Extra Slot1 (6th) |
+| 18th | Twin Spell1 | Repeat Spell1 | Improved Critical (ranged spell) |
+| 20th† | Sudden Maximize1 | Sudden Maximize1 | Sudden Maximize1 |
 
-| H | Battle Caster1 |
-| --- | --- |
-| 1st | Toughness |
-| 3rd | Weapon Finesse |
-| 6th | Arcane Toughness* |
-| 7th† | Sudden Empower1 |
-| 9th | Armor Proficiency (heavy) |
-| 10th† | Sudden Enlarge1 |
-| 12th | Extra Edge1 |
-| 15th† | Sudden Widen1 |
-| 15th | Lunging Strike* |
-| 18th | Twin Spell1 |
-| 20th† | Sudden Maximize1 |
+Battle Mage
 
 1 See Complete Arcane.
 
 Wizard
 
-Blaster
+Sudden Maximize1 Sudden Maximize1
 
-| H | Combat Casting |
-| --- | --- |
-| 1st† | Scribe Scroll |
-| 1st | Spell Focus (evocation) |
-| 3rd | Spell Penetration |
-| 5th† | Craft Wand |
-| 6th | Arcane Toughness* |
-| 9th | Precise Shot |
-| 10th† | Empower Spell |
-| 12th | Craft Staff |
-| 15th† | Maximize Spell |
-| 15th | Greater Spell Penetration |
-| 18th | Arcane Thesis* |
-| 20th† | Quicken Spell |
+|  |  | Controller | Problem Solver |
+| --- | --- | --- | --- |
+| H | Combat Casting | Spell Focus (enchantment) | Combat Familiar* |
+| 1st† | Scribe Scroll | Scribe Scroll | Scribe Scroll |
+| 1st | Spell Focus (evocation) | Greater Spell Focus (enchantment) | Grenadier* |
+| 3rd | Spell Penetration | Spell Penetration | Mad Alchemist* |
+| 5th† | Craft Wand | Heighten Spell | Brew Potion |
+| 6th | Arcane Toughness* | Improved Counterspell | Craft Wondrous Item |
+| 9th | Precise Shot | Dampen Spell* | Spell-Linked Familiar* |
+| 10th† | Empower Spell | Silent Spell | Craft Wand |
+| 12th | Craft Staff | Spell Penetration | Eschew Materials |
+| 15th† | Maximize Spell | Craft Staff | Extend Spell |
+| 15th | Greater Spell Penetration | Improved Initiative | Elven Spell Lore* |
+| 18th | Arcane Thesis* | Greater Spell Penetration | Spell Penetration |
+| 20th† | Quicken Spell | Quicken Spell | Quicken Spell |
+
+Blaster
 
 † Bonus feat.
 
 (cont.)
-
-| Controller | Problem Solver |
-| --- | --- |
-| Necropolis Born1 | Skill Focus (Use Magic Device) |
-| Intimidating Strike* | Communicator1 |
-| Ability Focus2 (eldritch blast) | Spell Hand1 |
-| Sudden Extend1 | Ranged Spell Specialization1 |
-| Precise Shot | Extra Invocation1 (least) |
-| Extra Invocation1 (lesser) | Extra Invocation1 (lesser) |
-| Quicken Spell-Like Ability2<br>(eldritch blast) | Spell Penetration |
-| Extra Invocation1 (greater) | Extra Invocation1 (greater) |
-
-| Blaster | Sharpshooter |
-| --- | --- |
-| Lightning Reflexes | Point Blank Shot |
-| Spell Focus (evocation) | Precise Shot |
-| Greater Spell Focus (evocation) | Weapon Focus (ranged spell) |
-| Extra Edge1 | Ranged Spell Specialization1 |
-| Sudden Empower1 | Sudden Empower1 |
-| Spell Penetration | Spell Penetration |
-| Sudden Enlarge1 | Sudden Enlarge1 |
-| Greater Spell Penetration | Split Ray1 |
-| Sudden Widen1 | Sudden Widen1 |
-| Arcane Mastery1 | Extra Slot1 (6th) |
-| Repeat Spell1 | Improved Critical (ranged spell) |
-| Sudden Maximize1 | Sudden Maximize1 |
-
-| Controller | Problem Solver |
-| --- | --- |
-| Spell Focus (enchantment) | Combat Familiar* |
-| Scribe Scroll | Scribe Scroll |
-| Greater Spell Focus (enchantment) | Grenadier* |
-| Spell Penetration | Mad Alchemist* |
-| Heighten Spell | Brew Potion |
-| Improved Counterspell | Craft Wondrous Item |
-| Dampen Spell* | Spell-Linked Familiar* |
-| Silent Spell | Craft Wand |
-| Spell Penetration | Eschew Materials |
-| Craft Staff | Extend Spell |
-| Improved Initiative | Elven Spell Lore* |
-| Greater Spell Penetration | Spell Penetration |
-| Quicken Spell | Quicken Spell |
 
 If you have some ideas for your character’s personality,
 
@@ -12325,7 +12148,7 @@ Table A–8: Armor Enhancement Bonuses
 | +8* | 64,000 gp |
 | +9* | 81,000 gp |
 | +10* | 100,000 gp |
-| *A suit of armor or shield<br>bonus above +5 unless it is epic; instead, the armor has<br>one or more special properties. See DMG 217. | cannot have |
+| *A suit of armor or shield<br>bonus above +5 unless it is epic; instead, the armor has<br>one or more special properties. See DMG 217. | cannot have an enhancement |
 
 If your character is a sorcerer, monk, wizard, or other character who doesn’t wear armor, spend some gold on other defensive items instead. Bracers of armor are a good choice, and you might supplement these with a ring of protection and/or an amulet of natural armor. A cloak of displacement is an excellent choice if you can afford it, and a ring of invisibility is one of the best protection items around.
 

@@ -1291,9 +1291,9 @@ Depending on the tavern, not every activity discussed below will be available (o
 
 Getting Drunk: In D&D, social drinking has no adverse consequences. Inebriation matters only when PCs are actively trying to services (45%), poor residences (20%).
 
-| achieve that<br>rules are | state, perhaps as part of a drinking<br>intentionally simple (and far kinder | game. Thus, these<br>than real life). | skill checks.<br>As an exception to the usual | rules, a character can |
+| achieve that<br>rules are | state, perhaps as part of a drinking<br>intentionally simple (and far kinder | game. Thus, these<br>than real life). | skill checks.<br>As an exception to the usual | rules, a character can use a Knowl- |
 | --- | --- | --- | --- | --- |
-| A PC can<br>counts as a<br>d% | safely consume a number of drinks<br>tankard of ale, a glass of wine,<br>“Blank and Blank” | per hour (a “drink”<br>or a shot of the hard<br>Creatures | edge skill untrained if it’s the<br>someone takes the time beforehand<br>Characters | relevant skill for a game,<br>to explain the<br>People/Place Names |
+| A PC can<br>counts as a<br>d% | safely consume a number of drinks<br>tankard of ale, a glass of wine,<br>“Blank and Blank” | per hour (a “drink”<br>or a shot of the hard<br>Creatures | edge skill untrained if it’s the<br>someone takes the time beforehand<br>Characters | relevant skill for a game, as long as<br>to explain the rules to her.<br>People/Place Names |
 | 01–10 | Thistle and Owl | Dragon Rampant | Brazen Strumpet | Sarlitti’s |
 | 11–20 | Barrel and River | Black Horse | Grimacing Ghost | Bulwark Corner |
 | 21–30 | Dragon and Flea | Quick Brown Fox | Sailor’s Rest | Caffeter and Sons |
@@ -2719,24 +2719,24 @@ Table 3–1: The Ebonmar Infilitrator Hit Die: d6
 | 4th | +3 | +1 | +4 | +1 | Uncanny dodge, |
 | 5th | +3 | +1 | +4 | +1 | Sneak attack +2d6 |
 
-Spells per Day 1st 2nd 3rd 4th +1, speed reader, spells 0 — — — 1 — — —
+Spells per Day 1st 2nd 3rd 4th +1, speed reader, spells 0 — — —
 
 anticipation
 
-| 6th | +4 | +2 | +5 | +2 | Combat |
-| --- | --- | --- | --- | --- | --- |
-| 7th | +5 | +2 | +5 | +2 | Piercing insight |
-| 8th | +6 | +2 | +6 | +2 | Hide in plain sight, |
-| 9th | +6 | +3 | +6 | +3 | Hyper-awareness |
-| 10th | +7 | +3 | +7 | +3 | Piercing insight |
+1 — — —
 
-+1 2 0 — — piercing insight +2 3 1 — — 3 2 0 —
++1 2 0 — —
 
-| +2 | 3 | 3 | 1 | — |
-| --- | --- | --- | --- | --- |
-| +3<br>sneak attack +3d6 | 3<br>3 | 3<br>3 | 2<br>3 | 0<br>1 |
-|  | 3 | 3 | 3 | 2 |
-| +4, shadow in the night | 3 | 3 | 3 | 3 |
+piercing insight +2 3 1 — —
+
+3 2 0 —
+
+| 6th | +4 | +2 | +5 | +2 | Combat | +2 | 3 | 3 | 1 | — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7th | +5 | +2 | +5 | +2 | Piercing insight | +3<br>sneak attack +3d6 | 3 | 3 | 2<br>3 | 0<br>1 |
+| 8th | +6 | +2 | +6 | +2 | Hide in plain sight, |  | 3 | 3 |  |  |
+| 9th | +6 | +3 | +6 | +3 | Hyper-awareness |  | 3 | 3 | 3 | 2 |
+| 10th | +7 | +3 | +7 | +3 | Piercing insight | +4, shadow in the night | 3 | 3 | 3 | 3 |
 
 anticipation
 

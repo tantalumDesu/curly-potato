@@ -234,7 +234,7 @@ Secondary Category Rank Form Form Least devils 1 Lemure
 
 3 Spined devil
 
-| 4 | Bearded devil |
+| Lesser devils 4 | Bearded devil |
 | --- | --- |
 | 5 | Imp |
 | 6 | Steel devil |
@@ -4434,7 +4434,7 @@ Whenever the subject successfully makes a grapple check to grab a foe, pin a foe
 | Huge | 5d8 |
 | Gargantuan | 6d8 |
 | Colossal | 7d8 |
-| The subject also gains<br>stacks with the resistance granted by other evil investiture spells<br>(but not with multiple castings of investiture of the barbed devil). | resistance |
+| The subject also gains<br>stacks with the resistance granted by other evil investiture spells<br>(but not with multiple castings of investiture of the barbed devil). | resistance to fire 10. This resistance |
 
 While this spell is in effect, magic weapons with the evil outsider bane special ability have full effect against the subject of the investiture.
 
@@ -6590,7 +6590,6 @@ That said, directly confronting an archdevil in the seat of his power is a class
 
 - Advance the aspect’s Hit Dice by an amount appropriate for your campaign’s needs. The archdevil’s base attack bonus, saving throws, skills, feats, and ability score improvements should increase as appropriate for an outsider.
 - Add “epic” to the weapon qualities required to overcome the archdevil’s damage reduction.
-
 - The archdevil’s new spell resistance should equal its new CR +13.
 - Increase all the archdevil’s ability scores by 2 for every 5 Hit Dice you advance it by, in addition to any increases it might gain due to increased Hit Dice.
 - Archdevils gain the following spell-like abilities, if they don’t have them already, usable at will: blasphemy, create greater undead, plane shift, and unholy aura. Feel free to add a few new spell-like abilities over and above these, but keep in mind that adding too many can make the archdevil difficult to run. Increase an archdevil’s caster level for spell-like abilities by 1 for every 2 Hit Dice you advance it by, but remember that large increases in caster level can grossly overpower certain abilities (blasphemy, for example).

@@ -90,28 +90,30 @@ A favored soul
 
 Table 1–1: The Favored Soul by human favored souls in civilized lands is Pelor, god of the sun. Among nonhuman races, favored souls most commonly worship the chief deity of their racial pantheon. Unlike clerics, favored souls are not able to devote themselves to a cause or a source of divine power instead of a deity.
 
-| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- |
-| 1st +0 | +2 | +2 | +2 | — |
-| 2nd +1 | +3 | +3 | +3 | — |
-| 3rd +2 | +3 | +3 | +3 | Deity’s weapon focus |
-| 4th +3 | +4 | +4 | +4 | — |
-| 5th +3 | +4 | +4 | +4 | Energy resistance (1st type) |
-| 6th +4 | +5 | +5 | +5 | — |
-| 7th +5 | +5 | +5 | +5 | — |
-| 8th +6/+1 | +6 | +6 | +6 | — |
-| 9th +6/+1 | +6 | +6 | +6 | — |
-| 10th +7/+2 | +7 | +7 | +7 | Energy resistance (2nd type) |
-| 11th +8/+3 | +7 | +7 | +7 | — |
-| 12th +9/+4 | +8 | +8 | +8 | Deity’s weapon specialization |
-| 13th +9/+4 | +8 | +8 | +8 | — |
-| 14th +10/+5 | +9 | +9 | +9 | — |
-| 15th +11/+6/+1 | +9 | +9 | +9 | Energy resistance (3rd type) |
-| 16th +12/+7/+2 | +10 | +10 | +10 | — |
-| 17th +12/+7/+2 | +10 | +10 | +10 | Wings |
-| 18th +13/+8/+3 | +11 | +11 | +11 | — |
-| 19th +14/+9/+4 | +11 | +11 | +11 | — |
-| 20th +15/+10/+5 | +12 | +12 | +12 | Damage reduction |
+—————— Spells per Day ——————
+
+| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st +0 | +2 | +2 | +2 | — | 5 | 3 | — | — | — | — | — | — | — | — |
+| 2nd +1 | +3 | +3 | +3 | — | 6 | 4 | — | — | — | — | — | — | — | — |
+| 3rd +2 | +3 | +3 | +3 | Deity’s weapon focus | 6 | 5 | — | — | — | — | — | — | — | — |
+| 4th +3 | +4 | +4 | +4 | — | 6 | 6 | 3 | — | — | — | — | — | — | — |
+| 5th +3 | +4 | +4 | +4 | Energy resistance (1st type) | 6 | 6 | 4 | — | — | — | — | — | — | — |
+| 6th +4 | +5 | +5 | +5 | — | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th +5 | +5 | +5 | +5 | — | 6 | 6 | 6 | 4 | — | — | — | — | — | — |
+| 8th +6/+1 | +6 | +6 | +6 | — | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th +6/+1 | +6 | +6 | +6 | — | 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
+| 10th +7/+2 | +7 | +7 | +7 | Energy resistance (2nd type) | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th +8/+3 | +7 | +7 | +7 | — | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
+| 12th +9/+4 | +8 | +8 | +8 | Deity’s weapon specialization | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th +9/+4 | +8 | +8 | +8 | — | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
+| 14th +10/+5 | +9 | +9 | +9 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th +11/+6/+1 | +9 | +9 | +9 | Energy resistance (3rd type) | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
+| 16th +12/+7/+2 | +10 | +10 | +10 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th +12/+7/+2 | +10 | +10 | +10 | Wings | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
+| 18th +13/+8/+3 | +11 | +11 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th +14/+9/+4 | +11 | +11 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th +15/+10/+5 | +12 | +12 | +12 | Damage reduction | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
 
 Background:
 
@@ -121,29 +123,7 @@ Favored souls, as naturally inclined divine channelers, are also born loners. Un
 
 Races: The innate talent of spontaneously channeling divine power is unpredictable, and it can show up in any of the common races. Divine spellcasters from savage lands or from among brutal humanoid tribes (such as orcs or half-orcs) are more often favored souls than clerics.
 
-—————— Spells per Day —————— 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
-
-| 5 | 3 | — | — | — | — | — | — | — | — |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 6 | 4 | — | — | — | — | — | — | — | — |
-| 6 | 5 | — | — | — | — | — | — | — | — |
-| 6 | 6 | 3 | — | — | — | — | — | — | — |
-| 6 | 6 | 4 | — | — | — | — | — | — | — |
-| 6 | 6 | 5 | 3 | — | — | — | — | — | — |
-| 6 | 6 | 6 | 4 | — | — | — | — | — | — |
-| 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
-| 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
-| 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
+0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
 
 Other Classes: Favored souls have the most in common with members of other self-taught classes, especially sorcerers, but also druids and rogues. They sometimes find themselves at odds with members of the more disciplined classes, specifically clerics, whom they sometimes view as too wrapped up in doctrine and rigidly defined attitudes.
 
@@ -228,7 +208,7 @@ Light crossbow (1d8, crit 19–20/×2, range inc. 80 ft., 4 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 3 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Spellcraft | 4 | Int | — |
 | Concentration | 4 | Con | — |
@@ -440,7 +420,7 @@ Light crossbow (1d8, crit 19–20/×2, range inc. 80 ft., 4 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 5 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Concentration | 4 | Con | — |
 | Diplomacy | 4 | Cha | — |
@@ -491,28 +471,31 @@ A spirit shaman
 
 Table 1–5: The Spirit Shaman
 
-| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- |
-| 1st +0 | +2 | +0 | +2 | Spirit guide, wild |
-| 2nd +1 | +3 | +0 | +3 | Chastise spirits |
-| 3rd +2 | +3 | +1 | +3 | Detect spirits |
-| 4th +3 | +4 | +1 | +4 | Blessing of the spirits |
-| 5th +3 | +4 | +1 | +4 | Follow the guide |
-| 6th +4 | +5 | +2 | +5 | Ghost warrior |
-| 7th +5 | +5 | +2 | +5 | Warding of the spirits |
-| 8th +6/+1 | +6 | +2 | +6 | — |
-| 9th +6/+1 | +6 | +3 | +6 | Spirit form 1/day |
-| 10th +7/+2 | +7 | +3 | +7 | Guide magic |
-| 11th +8/+3 | +7 | +3 | +7 | Recall spirit |
-| 12th +9/+4 | +8 | +4 | +8 | — |
-| 13th +9/+4 | +8 | +4 | +8 | Exorcism |
-| 14th +10/+5 | +9 | +4 | +9 | — |
-| 15th +11/+6/+1 | +9 | +5 | +9 | Spirit form 2/day |
-| 16th +12/+7/+2 | +10 | +5 | +10 | Weaken spirits |
-| 17th +12/+7/+2 | +10 | +5 | +10 | Spirit journey |
-| 18th +13/+8/+3 | +11 | +6 | +11 | — |
-| 19th +14/+9/+4 | +11 | +6 | +11 | Favored of the spirits |
-| 20th +15/+10/+5 | +12 | +6 | +12 | Spirit form 3/day,<br>spirit who walks |
+—————— Spells per Day ——————
+
+| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 0<br>empathy 3 | 1st<br>2 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
+| 1st +0 | +2 | +0 | +2 | Spirit guide, wild |  |  |  |  |  |  |  |  |  |  |
+| 2nd +1 | +3 | +0 | +3 | Chastise spirits | 4 | 3 | — | — | — | — | — | — | — | — |
+| 3rd +2 | +3 | +1 | +3 | Detect spirits | 5 | 4 | 2 | — | — | — | — | — | — | — |
+| 4th +3 | +4 | +1 | +4 | Blessing of the spirits | 6 | 5 | 3 | — | — | — | — | — | — | — |
+| 5th +3 | +4 | +1 | +4 | Follow the guide | 6 | 6 | 4 | 2 | — | — | — | — | — | — |
+| 6th +4 | +5 | +2 | +5 | Ghost warrior | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th +5 | +5 | +2 | +5 | Warding of the spirits | 6 | 6 | 6 | 4 | 2 | — | — | — | — | — |
+| 8th +6/+1 | +6 | +2 | +6 | — | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th +6/+1 | +6 | +3 | +6 | Spirit form 1/day | 6 | 6 | 6 | 6 | 4 | 2 | — | — | — | — |
+| 10th +7/+2 | +7 | +3 | +7 | Guide magic | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th +8/+3 | +7 | +3 | +7 | Recall spirit | 6 | 6 | 6 | 6 | 6 | 4 | 2 | — | — | — |
+| 12th +9/+4 | +8 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th +9/+4 | +8 | +4 | +8 | Exorcism | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 | — | — |
+| 14th +10/+5 | +9 | +4 | +9 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th +11/+6/+1 | +9 | +5 | +9 | Spirit form 2/day | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 | — |
+| 16th +12/+7/+2 | +10 | +5 | +10 | Weaken spirits | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th +12/+7/+2 | +10 | +5 | +10 | Spirit journey | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 |
+| 18th +13/+8/+3 | +11 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th +14/+9/+4 | +11 | +6 | +11 | Favored of the spirits | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th +15/+10/+5 | +12 | +6 | +12 | Spirit form 3/day,<br>spirit who walks | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 Class Skills The spirit shaman’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Listen (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Spot (Wis), Survival (Wis), and Swim (Str). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
@@ -527,30 +510,6 @@ All of the following are class features of the spirit shaman.
 Weapon and Armor Proficiency: A spirit shaman is proficient with the club, dagger, dart, hand axe, javelin, longspear, quarterstaff, shortspear, spear, sling, shortbow, throwing axe, and with light armor and shields. These are the weapons commonly used by the tribal societies in which spirit shamans are found.
 
 Spells: A spirit shaman casts divine spells from the druid spell list. She can cast any spell she has retrieved,
-
-—————— Spells per Day ——————
-
-| 0<br>3 | 1st<br>2 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 3 | — | — | — | — | — | — | — | — |
-| 5 | 4 | 2 | — | — | — | — | — | — | — |
-| 6 | 5 | 3 | — | — | — | — | — | — | — |
-| 6 | 6 | 4 | 2 | — | — | — | — | — | — |
-| 6 | 6 | 5 | 3 | — | — | — | — | — | — |
-| 6 | 6 | 6 | 4 | 2 | — | — | — | — | — |
-| 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
-| 6 | 6 | 6 | 6 | 4 | 2 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 4 | 2 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | 2 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
-| 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 much like a bard or sorcerer can cast any spell she knows without preparing it ahead of time.
 
@@ -688,7 +647,7 @@ Shortbow (1d6, crit ×3, range inc. 60 ft., 2 lb., piercing).
 
 Skill Selection: Pick a number of skills equal to 5 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
+| Skill | Ranks | Ability Armor | Check Penalty |
 | --- | --- | --- | --- |
 | Concentration | 4 | Con | — |
 | Diplomacy | 4 | Cha | — |
@@ -1270,18 +1229,23 @@ Dispel Magic (Sp): A 3rd-level consecrated harrier can use dispel magic as a spe
 
 Raina Derrylan, Table 2–5: The Consecrated Harrier spell-like ability. She may use this ability a number of times per day equal to her Wisdom modifier (minimum 1).
 
-| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +0 | +0 | +2 | Blessing of scripture |
-| 2nd | +2 | +0 | +0 | +3 | Sanctified sight |
-| 3rd | +3 | +1 | +1 | +3 | Dispel magic |
-| 4th | +4 | +1 | +1 | +4 | Crushing despair |
-| 5th | +5 | +1 | +1 | +4 | Blessing of scripture |
-| 6th | +6 | +2 | +2 | +5 | False vision |
-| 7th | +7 | +2 | +2 | +5 | — |
-| 8th | +8 | +2 | +2 | +6 | Implacable hunt |
-| 9th | +9 | +3 | +3 | +6 | — |
-| 10th | +10 | +3 | +3 | +7 | Blessing of scripture |
+a consecrated harrier
+
+————Spells per Day————
+
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | 1st | 2nd | 3rd | 4th |
+| 1st | +1 | +0 | +0 | +2 | Blessing of scripture | +2, detect chaos | 0 | — | — | — |
+| 2nd | +2 | +0 | +0 | +3 | Sanctified sight |  | 1 | — | — | — |
+| 3rd | +3 | +1 | +1 | +3 | Dispel magic |  | 1 | 0 | — | — |
+| 4th | +4 | +1 | +1 | +4 | Crushing despair |  | 1 | 1 | — | — |
+| 5th | +5 | +1 | +1 | +4 | Blessing of scripture | +4 | 1 | 1 | 0 | — |
+| 6th | +6 | +2 | +2 | +5 | False vision |  | 1 | 1 | 1 | — |
+| 7th | +7 | +2 | +2 | +5 | — |  | 2 | 1 | 1 | 0 |
+| 8th | +8 | +2 | +2 | +6 | Implacable hunt |  | 2 | 1 | 1 | 1 |
+| 9th | +9 | +3 | +3 | +6 | — |  | 2 | 2 | 1 | 1 |
+| 10th | +10 | +3 | +3 | +7 | Blessing of scripture | +6, faultless hunt | 2 | 2 | 2 | 1 |
 
 Crushing Despair (Sp): Starting at 4th level, a consecrated harrier can use crushing despair as a spell-like ability. She may use this ability a number of times per day equal to her Wisdom modifier (minimum 1).
 
@@ -1289,22 +1253,7 @@ False Vision (Sp): A 6th-level consecrated harrier can use false vision as a spe
 
 Implacable Hunt (Su): Beginning at 8th level, if the consecrated harrier wounds a target and the target escapes, the consecrated harrier always knows the direction in which her target lies and the approximate distance (within 10% of the total distance) between her and her target. If the target is within 50 feet, the consecrated harrier can pinpoint
 
-the target’s precise location. This ability only works if the consecrated harrier and her target are on the same plane of existence. Implacable hunt can be used simultaneously against different targets, as long as each of those individual targets is part of a group that is, in total, the harrier’s target for her current mission. a consecrated harrier
-
-————Spells per Day————
-
-|  | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-| +2, detect chaos | 0 | — | — | — |
-|  | 1 | — | — | — |
-|  | 1 | 0 | — | — |
-|  | 1 | 1 | — | — |
-| +4 | 1 | 1 | 0 | — |
-|  | 1 | 1 | 1 | — |
-|  | 2 | 1 | 1 | 0 |
-|  | 2 | 1 | 1 | 1 |
-|  | 2 | 2 | 1 | 1 |
-| +6, faultless hunt | 2 | 2 | 2 | 1 |
+the target’s precise location. This ability only works if the consecrated harrier and her target are on the same plane of existence. Implacable hunt can be used simultaneously against different targets, as long as each of those individual targets is part of a group that is, in total, the harrier’s target for her current mission.
 
 Faultless Hunt (Su): At 10th level, a consecrated harrier who establishes an implacable hunt can intensify this to a faultless hunt, enabling her to locate her quarry even across planar boundaries. Unlike an implacable hunt, which can affect several individuals at the same time, only one faultless hunt against a single individual can be pursued at one time. For the consecrated harrier to begin a faultless hunt, she must abandon any faultless hunt that she is already conducting.
 
@@ -1500,22 +1449,16 @@ divine crusader
 
 electricity
 
-| 5th | +3 | +4 | +1 | +4 | Weapon |
-| --- | --- | --- | --- | --- | --- |
-| 6th | +4 | +5 | +2 | +5 | Resistance to acid 5 |
-| 7th | +5 | +5 | +2 | +5 | Darkvision |
-| 8th | +6 | +6 | +2 | +6 | — |
-| 9th | +6 | +6 | +3 | +6 | Resistance to acid<br>electricity 10 |
-| 10th | +7 | +7 | +3 | +7 | Perfect self |
+| 5th | +3 | +4 | +1 | +4 | Weapon | 3 | 2 | 2 | 1 | 0 — — — — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +5 | +2 | +5 | Resistance to acid 5 | 3 | 3 | 2 | 2 | 1 0 — — — |
+| 7th | +5 | +5 | +2 | +5 | Darkvision | 3 | 3 | 3 | 2 | 2 1 0 — — |
+| 8th | +6 | +6 | +2 | +6 | — | 3<br>and 3 | 3 | 3 | 3 | 2 2 1 0 —<br>3 2 2 1 0 |
+| 9th | +6 | +6 | +3 | +6 | Resistance to acid<br>electricity 10 |  | 3 | 3 | 3 |  |
+|  |  |  |  |  |  | 3 | 3 | 3 | 3 | 3 3 2 2 1 |
+| 10th | +7 | +7 | +3 | +7 | Perfect self |  |  |  |  |  |
 
 5 2 1 0 — — — — — — 2 2 1 0 — — — — —
-
-| 3 | 2 | 2 | 1 | 0 — — — — |
-| --- | --- | --- | --- | --- |
-| 3 | 3 | 2 | 2 | 1 0 — — — |
-| 3 | 3 | 3 | 2 | 2 1 0 — — |
-| 3<br>3 | 3<br>3 | 3<br>3 | 3<br>3 | 2 2 1 0 —<br>3 2 2 1 0 |
-| 3 | 3 | 3 | 3 | 3 3 2 2 1 |
 
 Specialization
 
@@ -2230,18 +2173,20 @@ A hospitaler faces a special restriction in multiclassing. A hospitaler who gain
 
 Table 2–13: The Hospitaler abilities. The path of the hospitaler, like that of the paladin, requires a constant heart. Once you have turned off the path, you may never return.
 
-| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on |
-| 2nd | +2 | +3 | +0 | +0 | — |
-| 3rd | +3 | +3 | +1 | +1 | Remove disease |
-| 4th | +4 | +4 | +1 | +1 | — |
-| 5th | +5 | +4 | +1 | +1 | Bonus feat |
-| 6th | +6 | +5 | +2 | +2 | — |
-| 7th | +7 | +5 | +2 | +2 | Remove disease |
-| 8th | +8 | +6 | +2 | +2 | — |
-| 9th | +9 | +6 | +3 | +3 | Bonus feat |
-| 10th | +10 | +7 | +3 | +3 | — |
+Spells per Day
+
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on | hands | — |
+| 2nd | +2 | +3 | +0 | +0 | — |  | +1 level of existing divine class |
+| 3rd | +3 | +3 | +1 | +1 | Remove disease | 1/week | +1 level of existing divine class |
+| 4th | +4 | +4 | +1 | +1 | — |  | +1 level of existing divine class |
+| 5th | +5 | +4 | +1 | +1 | Bonus feat |  | — |
+| 6th | +6 | +5 | +2 | +2 | — |  | +1 level of existing divine class |
+| 7th | +7 | +5 | +2 | +2 | Remove disease | 2/week | +1 level of existing divine class |
+| 8th | +8 | +6 | +2 | +2 | — |  |  |
+| 9th | +9 | +6 | +3 | +3 | Bonus feat |  |  |
+| 10th | +10 | +7 | +3 | +3 | — |  |  |
 
 ## SAMPLE HOSPITALER
 
@@ -2254,17 +2199,6 @@ Smite Evil (Su): Rowena can attempt to smite evil with one normal melee attack. 
 Aura of Courage (Su): Rowena is immune to fear, magical or otherwise. Allies within 10
 
 Rowena, a hospitaler
-
-Spells per Day
-
-| hands | — |
-| --- | --- |
-|  | +1 level of existing divine class |
-| 1/week | +1 level of existing divine class |
-|  | +1 level of existing divine class |
-|  | — |
-|  | +1 level of existing divine class |
-| 2/week | +1 level of existing divine class |
 
 +1 level of existing divine class
 
@@ -2656,18 +2590,19 @@ Special: Adopting this prestige class requires the sanction of a church or order
 
 Table 2–17: The Sacred Exorcist of other classes CLASS SKILLS The sacred exorcist’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
-| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
-| --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | 0 | +2 |
-| 2nd | +1 | +0 | 0 | +3 |
-| 3rd | +2 | +1 | +1 | +3 |
-| 4th | +3 | +1 | +1 | +4 |
-| 5th | +3 | +1 | +1 | +4 |
-| 6th | +4 | +2 | +2 | +5 |
-| 7th | +5 | +2 | +2 | +5 |
-| 8th | +6 | +2 | +2 | +6 |
-| 9th | +6 | +3 | +3 | +6 |
-| 10th | +7 | +3 | +3 | +7 |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Special | Spells per Day |
+| 1st | +0 | +0 | 0 | +2 | Exorcism, turn undead | +1 level of existing class |
+| 2nd | +1 | +0 | 0 | +3 | Detect evil, resist possession | +1 level of existing class |
+| 3rd | +2 | +1 | +1 | +3 | Chosen foe +1 | +1 level of existing class |
+| 4th | +3 | +1 | +1 | +4 | Dispel evil 1/week | +1 level of existing class |
+| 5th | +3 | +1 | +1 | +4 | Consecrated presence | +1 level of existing class |
+| 6th | +4 | +2 | +2 | +5 | Chosen foe +2 | +1 level of existing class |
+| 7th | +5 | +2 | +2 | +5 | Dispel evil 2/week | +1 level of existing class |
+| 8th | +6 | +2 | +2 | +6 | Holy aura 1/day | +1 level of existing class |
+| 9th | +6 | +3 | +3 | +6 | Chosen foe +3 | +1 level of existing class |
+| 10th | +7 | +3 | +3 | +7 | Dispel evil 3/week | +1 level of existing class |
 
 Skill Points at Each Level: 2 + Int modifier.
 
@@ -2680,19 +2615,6 @@ Weapon and Armor Proficiency: Sacred exorcists are proficient with all simple we
 Spells per Day/
 
 Spells Known: A sacred exorcist advances in spellcasting ability as well as learning the skills of exorcism. Thus, when a new sacred exorcist level is gained, the character gains new spells per day as if she had also gained a level in whatever spellcasting class she belonged to before she added the prestige class. She does not, however, exor- gain any other benefit a character of that church to be class would have gained (improved chance of controlling or will and upright rebuking undead, more frequent remove disease, and so on). This means that she adds the level of sacred exorcist to the
-
-| Special | Spells per Day |
-| --- | --- |
-| Exorcism, turn undead | +1 level of existing class |
-| Detect evil, resist possession | +1 level of existing class |
-| Chosen foe +1 | +1 level of existing class |
-| Dispel evil 1/week | +1 level of existing class |
-| Consecrated presence | +1 level of existing class |
-| Chosen foe +2 | +1 level of existing class |
-| Dispel evil 2/week | +1 level of existing class |
-| Holy aura 1/day | +1 level of existing class |
-| Chosen foe +3 | +1 level of existing class |
-| Dispel evil 3/week | +1 level of existing class |
 
 level of another spellcasting class the character has, then determines spells per day accordingly.
 
@@ -3250,18 +3172,21 @@ Rogues and bards usually have the skills a temple raider needs, whereas only a f
 
 Table 2–22: The Temple Raider of Olidammara
 
-| Class Base<br>Level Attack | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 | Trapfinding, trap sense +1 |
-| 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 |
-| 3rd | +2 | +1 | +3 | +3 | Uncanny dodge |
-| 4th | +3 | +1 | +4 | +4 | Trap sense +2 |
-| 5th | +3 | +1 | +4 | +4 | Sneak attack +2d6 |
-| 6th | +4 | +2 | +5 | +5 | Improved uncanny dodge |
-| 7th | +5 | +2 | +5 | +5 | Trap sense +3 |
-| 8th | +6 | +2 | +6 | +6 | Sneak attack +3d6 |
-| 9th | +6 | +3 | +6 | +6 | Skill mastery |
-| 10th | +7 | +3 | +7 | +7 | Luck domain, trap sense +4 |
+Spells per Day
+
+| Class Base<br>Level Attack | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | 1st | 2nd | 3rd | 4th |
+| 1st | +0 | +0 | +2 | +2 | Trapfinding, trap sense +1 | 0 | — | — | — |
+| 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 | 1 | — | — | — |
+| 3rd | +2 | +1 | +3 | +3 | Uncanny dodge | 1 | 0 | — | — |
+| 4th | +3 | +1 | +4 | +4 | Trap sense +2 | 1 | 1 | — | — |
+| 5th | +3 | +1 | +4 | +4 | Sneak attack +2d6 | 1 | 1 | 0 | — |
+| 6th | +4 | +2 | +5 | +5 | Improved uncanny dodge | 1 | 1 | 1 | — |
+| 7th | +5 | +2 | +5 | +5 | Trap sense +3 | 2 | 1 | 1 | 0 |
+| 8th | +6 | +2 | +6 | +6 | Sneak attack +3d6 | 2 | 1 | 1 | 1 |
+| 9th | +6 | +3 | +6 | +6 | Skill mastery | 2 | 2 | 1 | 1 |
+| 10th | +7 | +3 | +7 | +7 | Luck domain, trap sense +4 | 2 | 2 | 2 | 1 |
 
 To qualify to become a temple raider of Olidammara, a character must fulfill all the following criteria.
 
@@ -3270,21 +3195,6 @@ Alignment: Any chaotic.
 Base Attack Bonus: +5.
 
 Skills: Disable Device 4 ranks, Knowledge (religion) 1 rank, Open Lock 4 ranks, Search 8 ranks.
-
-Spells per Day
-
-| 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- |
-| 0 | — | — | — |
-| 1 | — | — | — |
-| 1 | 0 | — | — |
-| 1 | 1 | — | — |
-| 1 | 1 | 0 | — |
-| 1 | 1 | 1 | — |
-| 2 | 1 | 1 | 0 |
-| 2 | 1 | 1 | 1 |
-| 2 | 2 | 1 | 1 |
-| 2 | 2 | 2 | 1 |
 
 Special: The character must worship Olidammara and be invited to join the ranks of the temple raiders by at least three current members of that prestige class.
 
@@ -3651,7 +3561,7 @@ Sense Void (Su): Twice per day, Pariana can reach out with her mind and sense th
 | Up to 10 miles (same province) | 15 |
 | Up to 100 miles (same clan’s territory) | 20 |
 | Up to 1,000 miles (another clan’s territory) | 25 |
-| Possessions: Ring of protection +2, cloak of resistance<br>of natural armor +1, masterwork dagger, headband of intellect | +1, |
+| Possessions: Ring of protection +2, cloak of resistance<br>of natural armor +1, masterwork dagger, headband of intellect | +1, amulet |
 
 +2, 700 gp
 
@@ -5291,79 +5201,61 @@ Cleric Training: Bahamut’s few nondragon clerics learn the Platinum Dragon’s
 
 Table 5–1: Core Deities
 
-| Name | Portfolio |
-| --- | --- |
-| Bahamut | good dragons, wind |
-| Boccob | magic, knowledge |
-| Corellon Larethian | elves, magic, music, arts |
-| Ehlonna | forests, flora and fauna,<br>fertility |
-| Erythnul | slaughter, panic |
-| Fharlanghn | roads, travel, distance |
-| Garl Glittergold | gnomes, humor,<br>gemcutting |
-| Gruumsh | orcs, war, territory |
-| Heironeous | valor, chivalry, war, daring |
-| Hextor | tyranny, war, conflict,<br>fitness |
-| Kord | strength, athletics,<br>courage |
-| Kurtulmak | kobolds, traps |
-| Lolth | drow, spiders, darkness |
-| Moradin | dwarves, smithing,<br>engineering |
-| Nerull | death, murder, underworld |
-| Obad-Hai | nature, freedom, hunting,<br>beasts |
-| Olidammara | rogues, music, revelry,<br>tricks |
-| Pelor | sun, light, healing |
-| St. Cuthbert | retribution, wisdom, zeal,<br>discipline |
-| Tiamat | evil dragons, conquest |
-| Vecna | secrets, intrigue |
-| Wee Jas | death, magic, vanity |
-| Yondalla | halflings, explorers |
+| Name | Portfolio | AL | Domains | Fav Weapon | Rank |
+| --- | --- | --- | --- | --- | --- |
+| Bahamut | good dragons, wind | LG | Air, Cold*, Good, Luck, Protection | bite or heavy pick | L |
+| Boccob | magic, knowledge | N | Knowledge, Magic, Mind*, | quarterstaff | G |
+|  |  |  | Oracle*, Trickery |  |  |
+| Corellon Larethian | elves, magic, music, arts |  |  |  |  |
+|  |  | CG | Chaos, Community*, Good, | longsword | G |
+|  |  |  | Protection, War |  |  |
+| Ehlonna | forests, flora and fauna,<br>fertility |  |  |  |  |
+|  |  | NG | Animal, Celerity*, Good, | longsword | I |
+|  |  |  | Plant, Sun |  |  |
+| Erythnul | slaughter, panic | CE | Chaos, Evil, Madness*, Trickery, | morningstar | I |
+|  |  |  | War |  |  |
+| Fharlanghn | roads, travel, distance |  |  |  |  |
+|  |  | N | Celerity*, Luck, Protection, | quarterstaff | I |
+|  |  |  | Travel, Weather* |  |  |
+| Garl Glittergold | gnomes, humor,<br>gemcutting |  |  |  |  |
+|  |  | NG | Community*, Creation*, Good, | battleaxe | G |
+|  |  |  | Protection, Trickery |  |  |
+| Gruumsh | orcs, war, territory | CE | Chaos, Domination*, Evil, | spear | G |
+|  |  |  | Strength, War |  |  |
+| Heironeous | valor, chivalry, war, daring |  |  |  |  |
+|  |  | LG | Glory*, Good, Inquisition*, | longsword | I |
+|  |  |  | Law, War |  |  |
+| Hextor | tyranny, war, conflict,<br>fitness |  |  |  |  |
+|  |  | LE | Destruction, Domination*, Evil, | flail | I |
+|  |  |  | Law, War |  |  |
+| Kord | strength, athletics,<br>courage | CG | Chaos, Competition*, Good, | greatsword | I |
+|  |  |  | Luck, Strength |  |  |
+| Kurtulmak | kobolds, traps | LE | Evil, Law, Luck, Trickery | spear | I |
+| Lolth | drow, spiders, darkness | CE | Chaos, Destruction, Evil, Trickery | whip | I |
+| Moradin | dwarves, smithing,<br>engineering | LG | Creation*, Earth, Good, Law, | warhammer | G |
+|  |  |  | Protection |  |  |
+| Nerull | death, murder, underworld | NE | Death, Evil, Pestilence*, Trickery | scythe | G |
+| Obad-Hai | nature, freedom, hunting,<br>beasts | N | Air, Animal, Earth, Fire, Plant, | quarterstaff | I |
+|  |  |  | Water, Weather* |  |  |
+| Olidammara | rogues, music, revelry,<br>tricks | CN | Celerity*, Chaos, Luck, Mind*, | rapier | I |
+|  |  |  | Trickery |  |  |
+| Pelor | sun, light, healing | NG | Glory*, Good, Healing, Strength, | heavy mace | G |
+|  |  |  | Sun |  |  |
+| St. Cuthbert | retribution, wisdom, zeal,<br>discipline |  |  |  |  |
+|  |  | LN | Destruction, Domination*, Law, | heavy mace | I |
+|  |  |  | Protection, Strength |  |  |
+| Tiamat | evil dragons, conquest | LE | Destruction, Evil, Law, Trickery | bite or heavy pick | L |
+| Vecna | secrets, intrigue | NE | Evil, Knowledge, Madness*, Magic | dagger | L |
+| Wee Jas | death, magic, vanity | LN | Death, Domination*, Law, | dagger | I |
+|  |  |  | Magic, Mind* |  |  |
+| Yondalla | halflings, explorers |  |  |  |  |
+|  |  | LG | Community*, Creation*, Good, | short sword | G |
 
 The relationship is one of teacher and student, with the duo typically traveling to see the effects of injustice and cruelty firsthand.
 
 Quests: Wherever honest folk struggle under the yoke of oppression, Bahamut’s followers are found, striving to protect the righteous from evil. Sometimes worshipers of Bahamut wear their affiliation proudly, charging into battle with the Platinum Dragon as their standard. Just as often, however, the worshipers work undercover and behind the scenes. Common missions include rescuing a village from a rapacious warlord, breaking up a cabal of foul necromancers, or riding at the vanguard of an army that assaults the gates of Hell itself.
 
 Prayers: Many of Bahamut’s proverbs take the form “To
-
-| AL | Domains | Fav Weapon | Rank |
-| --- | --- | --- | --- |
-| LG | Air, Cold*, Good, Luck, Protection | bite or heavy pick | L |
-| N | Knowledge, Magic, Mind*, | quarterstaff | G |
-|  | Oracle*, Trickery |  |  |
-| CG | Chaos, Community*, Good, | longsword | G |
-|  | Protection, War |  |  |
-| NG | Animal, Celerity*, Good, | longsword | I |
-|  | Plant, Sun |  |  |
-| CE | Chaos, Evil, Madness*, Trickery, | morningstar | I |
-|  | War |  |  |
-| N | Celerity*, Luck, Protection, | quarterstaff | I |
-|  | Travel, Weather* |  |  |
-| NG | Community*, Creation*, Good, | battleaxe | G |
-|  | Protection, Trickery |  |  |
-| CE | Chaos, Domination*, Evil, | spear | G |
-|  | Strength, War |  |  |
-| LG | Glory*, Good, Inquisition*, | longsword | I |
-|  | Law, War |  |  |
-| LE | Destruction, Domination*, Evil, | flail | I |
-|  | Law, War |  |  |
-| CG | Chaos, Competition*, Good, | greatsword | I |
-|  | Luck, Strength |  |  |
-| LE | Evil, Law, Luck, Trickery | spear | I |
-| CE | Chaos, Destruction, Evil, Trickery | whip | I |
-| LG | Creation*, Earth, Good, Law, | warhammer | G |
-|  | Protection |  |  |
-| NE | Death, Evil, Pestilence*, Trickery | scythe | G |
-| N | Air, Animal, Earth, Fire, Plant, | quarterstaff | I |
-|  | Water, Weather* |  |  |
-| CN | Celerity*, Chaos, Luck, Mind*, | rapier | I |
-|  | Trickery |  |  |
-| NG | Glory*, Good, Healing, Strength, | heavy mace | G |
-|  | Sun |  |  |
-| LN | Destruction, Domination*, Law, | heavy mace | I |
-|  | Protection, Strength |  |  |
-| LE | Destruction, Evil, Law, Trickery | bite or heavy pick | L |
-| NE | Evil, Knowledge, Madness*, Magic | dagger | L |
-| LN | Death, Domination*, Law, | dagger | I |
-|  | Magic, Mind* |  |  |
-| LG | Community*, Creation*, Good, | short sword | G |
 
 Law, Protection
 
@@ -6045,14 +5937,48 @@ Table 5–2: Other Greyhawk Deities
 | Rao | peace, serenity |
 | Telchur | winter, cold |
 
+|  |  | AL | Domains | Fav Weapon | Rank |
+| --- | --- | --- | --- | --- | --- |
+|  |  | CE | Chaos, Earth, Evil, War | spiked gauntlet | L |
+|  |  | N | Animal, Community*, Law, Pact*, | quarterstaff | L |
+|  |  |  | Strength |  |  |
+|  |  | N | Knowledge, Oracle*, Protection, | shortspear | I |
+|  |  |  | Travel |  |  |
+|  |  | LN | Law, Oracle*, Protection, Travel | sling | L |
+|  |  | LG | Good, Knowledge, Law, Magic | dart | L |
+|  |  | N | Plant, Travel, Water, Weather* | spear | L |
+|  |  | NE | Death, Destruction, Evil, | quarterstaff | G |
+|  |  |  | Pestilence* |  |  |
+|  |  | N | Chaos, Knowledge, Law, Luck, | dagger | G |
+|  |  |  | Oracle* |  |  |
+|  |  | CE | Chaos, Evil, Trickery | greatsword | D |
+|  |  | N | Competition*, Destruction, | quarterstaff | L |
+|  |  |  | Fire, War |  |  |
+|  |  | CG | Chaos, Good, Knowledge, | rapier | L |
+|  |  |  | Magic, Travel |  |  |
+|  |  | CN | Animal, Chaos, Competition*, | battleaxe | L |
+|  |  |  | Strength |  |  |
+|  |  | N | Knowledge, Pact*, Travel, Trickery | light crossbow | L |
+|  |  | LN | Law, Protection, Travel, Water | trident | L |
+|  |  | LG | Good, Inquisition*, Knowledge, | quarterstaff | I |
+|  |  |  | Law, Sun |  |  |
+|  |  | CN | Animal, Chaos, Travel, Water, | trident | I |
+|  |  |  | Weather* |  |  |
+|  |  | NE | Destruction, Evil, Fire | longsword | L |
+|  |  | LG | Community*, Good, Knowledge, | light mace | G |
+|  |  |  | Luck, Purification* |  |  |
+|  |  | CN | Air, Chaos, Cold*, Strength | spear | L |
+|  |  | NE | Chaos, Destruction, Evil, Force*, | check toee | I |
+|  |  |  | Madness* |  |  |
+|  |  | CG | Chaos, Good, Liberation*, | spear | L |
+|  |  |  | Summoner* |  |  |
+| Wastri | bigotry, amphibians | LN | Animal, Law, Purification*, War | glaive | D |
+| Xan Yae | shadows, stealth | N | Celerity*, Knowledge, Trickery, War | falchion | L |
+| Zuoken | monks, mental powers | N<br>this book. | Celerity*, Knowledge, Strength, War | nunchaku | D |
+
 Tharizdun insanity, entropy
 
 Trithereon individuality, liberty
-
-| Wastri | bigotry, amphibians |
-| --- | --- |
-| Xan Yae | shadows, stealth |
-| Zuoken | monks, mental powers |
 
 Beltar Lesser Goddess (Chaotic Evil) Once the goddess of mines, Beltar was supplanted by other deities including Moradin and Garl Glittergold. She craves revenge, and she hates almost everything that doesn’t worship her. She appears as a decrepit hag. Her followers— mostly barbaric dwellers in vast underground caverns—are relentless raiders and explorers, taking anything they can find in the darkness.
 
@@ -6065,45 +5991,6 @@ Bralm Lesser Goddess (Neutral) Bralm’s clerics urge everyone to cheerfully tak
 Portfolio: Insects, industry.
 
 Domains: Animal, Community*, Law, Celestian Intermediate God (Neutral) Fharlanghn’s brother, Celestian, is depicted as an ebonyskinned man who travels in the sky rather than the land. Most of his clerics are astronomers or sailors, and they’re adept at divinations.
-
-| AL | Domains | Fav Weapon | Rank |
-| --- | --- | --- | --- |
-| CE | Chaos, Earth, Evil, War | spiked gauntlet | L |
-| N | Animal, Community*, Law, Pact*, | quarterstaff | L |
-|  | Strength |  |  |
-| N | Knowledge, Oracle*, Protection, | shortspear | I |
-|  | Travel |  |  |
-| LN | Law, Oracle*, Protection, Travel | sling | L |
-| LG | Good, Knowledge, Law, Magic | dart | L |
-| N | Plant, Travel, Water, Weather* | spear | L |
-| NE | Death, Destruction, Evil, | quarterstaff | G |
-|  | Pestilence* |  |  |
-| N | Chaos, Knowledge, Law, Luck, | dagger | G |
-|  | Oracle* |  |  |
-| CE | Chaos, Evil, Trickery | greatsword | D |
-| N | Competition*, Destruction, | quarterstaff | L |
-|  | Fire, War |  |  |
-| CG | Chaos, Good, Knowledge, | rapier | L |
-|  | Magic, Travel |  |  |
-| CN | Animal, Chaos, Competition*, | battleaxe | L |
-|  | Strength |  |  |
-| N | Knowledge, Pact*, Travel, Trickery | light crossbow | L |
-| LN | Law, Protection, Travel, Water | trident | L |
-| LG | Good, Inquisition*, Knowledge, | quarterstaff | I |
-|  | Law, Sun |  |  |
-| CN | Animal, Chaos, Travel, Water, | trident | I |
-|  | Weather* |  |  |
-| NE | Destruction, Evil, Fire | longsword | L |
-| LG | Community*, Good, Knowledge, | light mace | G |
-|  | Luck, Purification* |  |  |
-| CN | Air, Chaos, Cold*, Strength | spear | L |
-| NE | Chaos, Destruction, Evil, Force*, | check toee | I |
-|  | Madness* |  |  |
-| CG | Chaos, Good, Liberation*, | spear | L |
-|  | Summoner* |  |  |
-| LN | Animal, Law, Purification*, War | glaive | D |
-| N | Celerity*, Knowledge, Trickery, War | falchion | L |
-| N<br>this book. | Celerity*, Knowledge, Strength, War | nunchaku | D |
 
 Portfolio: Astronomy, wanderers.
 
@@ -6239,82 +6126,55 @@ Zuoken Demigod (Neutral) Once a human martial artist, Zuoken attained mental and
 
 Table 5–3: Monster Deities into godhood several centuries ago. His clerics watch over creatures with psionics or other mental powers, safeguarding them from harm. Zuoken encourages his followers to be disciplined, serene masters of their minds and bodies. His symbol is a striking fist, and his favored weapon is the nunchaku.
 
-| Name | Portfolio | AL |
-| --- | --- | --- |
-| Annam | giants | N |
-| Blibdoolpoolp | kuo-toas | CE |
-| Callarduran | svirfneblin | N |
-| Smoothhands |  |  |
-| Deep Sashelas | aquatic elves | CG |
-| Diirinka | derro | CE |
-| Eadro | locathahs, merfolk | N |
-| Great Mother | beholders | CE |
-| Grolantor | hill giants, ettins, ogres | CE |
-| Hiatea | female giants | NG |
-| Hruggek | bugbears | CE |
-| Iallanis | cloud giants, storm giants,<br>stone giants | NG |
-| Ilsensine | mind flayers | LE |
-| Kaelthiere | salamanders, efreet, azer | NE |
-| Laduguer | duergar | LE |
-| Laogzed | troglodytes | CE |
-| Maglubiyet | goblins, hobgoblins | NE |
-| Memnor | evil cloud giants | NE |
-| Merrshaulk | yuan-ti | CE |
-| Panzuriel | merrows, scrags, krakens | NE |
-| Sekolah | sahuagin | LE |
-| Semuanya | lizardfolk | N |
-| Shekinester | nagas | N |
-| Skoraeus | stone giants | N |
-| Stonebones |  |  |
-| Sixin | xills | LE |
-| Skerrit | centaurs | NG |
-| Stronmaus | storm giants, cloud giants | CG |
-| Surtr | fire giants | LE |
-| Thrym | frost giants | CE |
-| Vaprak | ogres, trolls | CE |
+| Name | Portfolio | AL | Domains | Fav Weapon | Rank |
+| --- | --- | --- | --- | --- | --- |
+| Annam | giants | N | Knowledge, Magic, Plant, Sun | slam or shortspear | G |
+| Blibdoolpoolp | kuo-toas | CE | Destruction, Evil, Water | pincer staff | I |
+| Callarduran | svirfneblin | N | Earth, Good, Healing, Protection | battleaxe | I |
+| Smoothhands |  |  |  |  |  |
+|  |  |  | Chaos, Good, Protection, Water | trident | I |
+| Deep Sashelas | aquatic elves | CG |  |  |  |
+| Diirinka | derro | CE | Chaos, Dream, Evil, Magic, Trickery | dagger | I |
+| Eadro | locathahs, merfolk | N | Animal, Protection, Water | spear | I |
+| Great Mother | beholders | CE | Chaos, Death, Evil, Strength | bite or greataxe | G |
+| Grolantor | hill giants, ettins, ogres | CE | Chaos, Death, Earth, Evil | club | I |
+| Hiatea | female giants | NG | Animal, Good, Plant, Sun | spear | G |
+| Hruggek | bugbears | CE | Knowledge, Law, Magic | morningstar | I |
+| Iallanis | cloud giants, storm giants,<br>stone giants | NG | Good, Healing, Strength, Sun | slam or battleaxe | L |
+|  |  |  | Evil, Knowledge, Law, Magic, | unarmed strike | G |
+| Ilsensine | mind flayers | LE |  |  |  |
+|  |  |  | Mind* | or tentacle |  |
+| Kaelthiere | salamanders, efreet, azer | NE |  |  |  |
+|  |  |  | Destruction, Evil, Fire, War | spear | I |
+| Laduguer | duergar | LE | Domination*, Earth, Evil, Law, War | warhammer | I |
+| Laogzed | troglodytes | CE | Chaos, Death, Destruction, Evil | javelin | D |
+| Maglubiyet | goblins, hobgoblins | NE | Chaos, Destruction, Evil, Trickery | battleaxe | G |
+| Memnor | evil cloud giants | NE | Death, Evil, Trickery | morningstar | I |
+| Merrshaulk | yuan-ti | CE | Chaos, Destruction, Evil, Plant | longsword | I |
+| Panzuriel | merrows, scrags, krakens | NE | Destruction, Evil, War, Water | quarterstaff | I |
+| Sekolah | sahuagin | LE | Evil, Law, Strength, War | trident | L |
+| Semuanya | lizardfolk | N | Animal, Plant, Water | greatclub | L |
+| Shekinester | nagas | N | Destruction, Knowledge, Magic, | bite or dagger | G |
+|  |  |  | Protection |  |  |
+| Skoraeus | stone giants | N |  |  |  |
+|  |  |  | Earth, Healing, Knowledge, | warhammer | I |
+| Stonebones |  |  | Protection |  |  |
+| Sixin | xills | LE | Evil, Law, Strength, Travel | short sword | I |
+| Skerrit | centaurs | NG | Animal, Healing, Plant, Sun | spear | L |
+| Stronmaus | storm giants, cloud giants | CG | Chaos, Good, Protection, War, | warhammer | G |
+|  |  |  | Weather* |  |  |
+| Surtr | fire giants | LE |  |  |  |
+|  |  |  | Evil, Fire, Law, Strength, War | greatsword | L |
+| Thrym | frost giants | CE | Chaos, Cold*, Destruction, Evil, | greataxe | L |
+|  |  |  | War |  |  |
+| Vaprak | ogres, trolls | CE |  |  |  |
+|  |  |  | Chaos, Destruction, Evil, Strength | greatclub | D |
 
 Portfolio: Monks, mental powers.
 
 Domains: Celerity*, Knowledge, Strength, War.
 
 The table below is divided into core deities, other Greyhawk deities, and monster deities. Some monster deities such as Kurtulmak and Gruumsh appear in the core deities chart because they have portfolios that extend beyond the monster race they represent. Kurtulmak is as much the god of traps as he is the god of kobolds, so he appears among the core deities. Semuanya, on the other hand, cares little for affairs that don’t affect the such lizardfolk who worship him, so he’s listed among the him monster deities.
-
-| Domains | Fav Weapon | Rank |
-| --- | --- | --- |
-| Knowledge, Magic, Plant, Sun | slam or shortspear | G |
-| Destruction, Evil, Water | pincer staff | I |
-| Earth, Good, Healing, Protection | battleaxe | I |
-| Chaos, Good, Protection, Water | trident | I |
-| Chaos, Dream, Evil, Magic, Trickery | dagger | I |
-| Animal, Protection, Water | spear | I |
-| Chaos, Death, Evil, Strength | bite or greataxe | G |
-| Chaos, Death, Earth, Evil | club | I |
-| Animal, Good, Plant, Sun | spear | G |
-| Knowledge, Law, Magic | morningstar | I |
-| Good, Healing, Strength, Sun | slam or battleaxe | L |
-| Evil, Knowledge, Law, Magic, | unarmed strike | G |
-| Mind* | or tentacle |  |
-| Destruction, Evil, Fire, War | spear | I |
-| Domination*, Earth, Evil, Law, War | warhammer | I |
-| Chaos, Death, Destruction, Evil | javelin | D |
-| Chaos, Destruction, Evil, Trickery | battleaxe | G |
-| Death, Evil, Trickery | morningstar | I |
-| Chaos, Destruction, Evil, Plant | longsword | I |
-| Destruction, Evil, War, Water | quarterstaff | I |
-| Evil, Law, Strength, War | trident | L |
-| Animal, Plant, Water | greatclub | L |
-| Destruction, Knowledge, Magic, | bite or dagger | G |
-| Protection |  |  |
-| Earth, Healing, Knowledge, | warhammer | I |
-| Protection |  |  |
-| Evil, Law, Strength, Travel | short sword | I |
-| Animal, Healing, Plant, Sun | spear | L |
-| Chaos, Good, Protection, War, | warhammer | G |
-| Weather* |  |  |
-| Evil, Fire, Law, Strength, War | greatsword | L |
-| Chaos, Cold*, Destruction, Evil, | greataxe | L |
-| War |  |  |
-| Chaos, Destruction, Evil, Strength | greatclub | D |
 
 nticipation of events in the afterlife drives many characters’ behaviors. Where do the faithful go when they die? What they do when they get there? Of course, the way a religion manifests in everyday life also influences people’s actions. A full discussion of the divine world includes both the afterlife and the daily life of the devoted.
 
@@ -11811,17 +11671,18 @@ Skill Points at Each Level: 2 + Int modifier.
 
 The Dweomerkeeper Class Level Base Attack Bonus Fort Save Ref Save Will Save
 
-| 1st | +0 | +0 | +0 | +2 |
-| --- | --- | --- | --- | --- |
-| 2nd | +1 | +0 | +0 | +3 |
-| 3rd | +1 | +1 | +1 | +3 |
-| 4th | +2 | +1 | +1 | +4 |
-| 5th | +2 | +1 | +1 | +4 |
-| 6th | +3 | +2 | +2 | +5 |
-| 7th | +3 | +2 | +2 | +5 |
-| 8th | +4 | +2 | +2 | +6 |
-| 9th | +4 | +3 | +3 | +6 |
-| 10th | +5 | +3 | +3 | +7 |
+|  |  |  |  |  | Special | Spells per Day/Spells Known |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +0 | +2 | Mantle of spells 1 | +1 level of existing spellcasting class |
+| 2nd | +1 | +0 | +0 | +3 | Arcane sight | +1 level of existing spellcasting class |
+| 3rd | +1 | +1 | +1 | +3 | Mantle of spells 2 | +1 level of existing spellcasting class |
+| 4th | +2 | +1 | +1 | +4 | Supernatural spell 1/day | +1 level of existing spellcasting class |
+| 5th | +2 | +1 | +1 | +4 | Mantle of spells 3 | +1 level of existing spellcasting class |
+| 6th | +3 | +2 | +2 | +5 | Supernatural spell 2/day | +1 level of existing spellcasting class |
+| 7th | +3 | +2 | +2 | +5 | Mantle of spells 4 | +1 level of existing spellcasting class |
+| 8th | +4 | +2 | +2 | +6 | Supernatural spell 3/day | +1 level of existing spellcasting class |
+| 9th | +4 | +3 | +3 | +6 | Mantle of spells 5 | +1 level of existing spellcasting class |
+| 10th | +5 | +3 | +3 | +7 | Cloak of mysteries,<br>supernatural spell 4/day | +1 level of existing spellcasting class |
 
 CLASS FEATURES All the following are features of the dweomerkeeper prestige class.
 
@@ -11832,19 +11693,6 @@ Spells per Day/Spells Known: When a new level of dweomerkeeper is gained, the ch
 Mantle of Spells: At 1st level, a dweomerkeeper creates a personal mantle of arcane and/or divine spells. She chooses one arcane or divine spell that she can cast, and thereafter she can convert prepared spells of that spell’s type (arcane or divine) into the chosen spell, so long as the level of the spell to be converted is equal to or greater than that of the chosen spell. This ability functions just like a good cleric’s ability to spontaneously convert prepared spells into cure spells. At every odd-numbered dweomerkeeper level after 1st, the character chooses another spell to add to her mantle.
 
 Arcane Sight (Su): Upon attaining 2nd level, a dweomerkeeper can use arcane sight at will. This ability functions like the spell of the same name, except that its duration is concentration.
-
-| Special | Spells per Day/Spells Known |
-| --- | --- |
-| Mantle of spells 1 | +1 level of existing spellcasting class |
-| Arcane sight | +1 level of existing spellcasting class |
-| Mantle of spells 2 | +1 level of existing spellcasting class |
-| Supernatural spell 1/day | +1 level of existing spellcasting class |
-| Mantle of spells 3 | +1 level of existing spellcasting class |
-| Supernatural spell 2/day | +1 level of existing spellcasting class |
-| Mantle of spells 4 | +1 level of existing spellcasting class |
-| Supernatural spell 3/day | +1 level of existing spellcasting class |
-| Mantle of spells 5 | +1 level of existing spellcasting class |
-| Cloak of mysteries,<br>supernatural spell 4/day | +1 level of existing spellcasting class |
 
 Supernatural Spell (Su): At 4th level, the dweomerkeeper is so attuned to the fabric of magic that she can manifest spell effects with almost no effort whatsoever. Once per day as a standard action, she can use any one spell with a casting time of up to 1 standard action as a supernatural ability. The spell chosen must be one that is currently available to the dweomerkeeper (that is, one that she has prepared or that she knows and has a spell slot of the appropriate level available to cast), but she can decide at the moment of casting to use this ability. The spell functions as it normally would and is expended normally, but the dweomerkeeper does not require any components, does not provoke attacks of opportunity, and ignores the target’s spell resistance, just as if she were using a supernatural ability instead of a spell. At every even-numbered level after the 4th, the dweomerkeeper gains one additional use of this ability per day.
 

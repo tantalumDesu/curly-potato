@@ -2245,7 +2245,7 @@ Resistance to
 | 4–7 | 5 | 5/magic |
 | 8–11 | 10 | 5/magic |
 | 12 or more | 10 | 10/magic |
-| the base<br>ties, use the better value. | creature already has one or | more of these special |
+| If the base<br>ties, use the better value. | creature already has one or | more of these special quali- |
 
 If a celestial creature gains damage reduction, its natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
@@ -4177,22 +4177,15 @@ Baatezu Traits: A baatezu possesses the following traits (unless otherwise noted
 
 —Resistance to acid 10 and cold 10.
 
+|  |  |  | CR 8 | Erinyes | A fallen angel that delivers death from her<br>fiery bow. |
+| --- | --- | --- | --- | --- | --- |
+| CR 1 | Lemure | Mindless, tormented creature that attacks<br>in mobs. | CR 9 | Bone devil | Osyluth. Hateful fiend with a dangerous<br>sting. |
+| CR 2 | Imp | Clever devil that aids evil mortals with dark<br>counsel and trickery. | CR 11 | Barbed devil | Hamatula. Elite infernal warrior with impal-<br>ing spikes. |
+| CR 5 | Bearded devil | Barbazu. Ferocious warrior that frenzies with<br>a saw-toothed glaive. | CR 13 | Ice devil | Gelugon. Insectlike horror promising a cold<br>death. |
+| CR 6 | Chain devil | Kyton. Murderous torturer with an infernal<br>command of chains. | CR 16 | Horned devil | Cornugon. Gargoylelike fiend armed with a<br>spiked chain. |
+| CR 7 | Hellcat | Bezekira. Infernal, invisible catlike devil the<br>size of a tiger. | CR 20 | Pit fiend | Lord of devils, with great strength and deadly<br>power. |
+
 DEVILS BY CHALLENGE RATING A quick overview of the devils that follow over the next few pages:
-
-| CR 1 | Lemure | Mindless, tormented creature that attacks<br>in mobs. |
-| --- | --- | --- |
-| CR 2 | Imp | Clever devil that aids evil mortals with dark<br>counsel and trickery. |
-| CR 5 | Bearded devil | Barbazu. Ferocious warrior that frenzies with<br>a saw-toothed glaive. |
-| CR 6 | Chain devil | Kyton. Murderous torturer with an infernal<br>command of chains. |
-| CR 7 | Hellcat | Bezekira. Infernal, invisible catlike devil the<br>size of a tiger. |
-
-| CR 8 | Erinyes | A fallen angel that delivers death from her<br>fiery bow. |
-| --- | --- | --- |
-| CR 9 | Bone devil | Osyluth. Hateful fiend with a dangerous<br>sting. |
-| CR 11 | Barbed devil | Hamatula. Elite infernal warrior with impal-<br>ing spikes. |
-| CR 13 | Ice devil | Gelugon. Insectlike horror promising a cold<br>death. |
-| CR 16 | Horned devil | Cornugon. Gargoylelike fiend armed with a<br>spiked chain. |
-| CR 20 | Pit fiend | Lord of devils, with great strength and deadly<br>power. |
 
 —See in Darkness (Su): All baatezu can see perfectly in darkness of any kind, even that created by a deeper darkness spell. —Summon (Sp): Baatezu share the ability to summon others of their kind (the success chance and type of baatezu summoned are noted in each monster description). —Telepathy.
 
@@ -6377,7 +6370,7 @@ Dragon Space/Reach, Attacks, and Damage
 | Huge | 15 ft./10 ft. (15 ft. with bite) | 2d8 |
 | Gargantuan | 20 ft./15 ft. (20 ft. with bite) | 4d6 |
 | Colossal | 30 ft./20 ft. (30 ft. with bite) | 4d8 |
-| *A dragon’s bite<br>dragon’s size.<br>sweep affects a half-circle with a radius of 30 feet (or | attack has reach as if the creature were one | size |
+| *A dragon’s bite<br>dragon’s size.<br>sweep affects a half-circle with a radius of 30 feet (or | attack has reach as if the creature were one | size category |
 
 40 feet for a Colossal dragon), extending from an intersection on the edge of the dragon’s space in any direction. Creatures within the swept area are affected if they are four or more size categories smaller than the dragon. A tail sweep automatically deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus (round down). Affected creatures can attempt Reflex saves to take half damage (DC equal to that of the dragon’s breath weapon).
 
@@ -6465,20 +6458,21 @@ A pair of mated dragons beyond mature adult age usually splits up, independence 
 
 Black Dragons by Age apart. Older females continue to mate and lay eggs, but only one parent stays in the lair to raise young. Often an older female lays many clutches of eggs, keeping one to tend herself and one for her mate, and leaving the rest untended. Sometimes a female dragon places an egg or a wyrmling with nondraconic foster parents.
 
-| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |
-| --- | --- | --- | --- |
-| Wyrmling | T | 4d12+4 (30) | 11 10 13 8 11 |
-| Very young | S | 7d12+7 (52) | 13 10 13 8 11 |
-| Young | M | 10d12+20 (85) | 15 10 15 10 11 |
-| Juvenile | M | 13d12+26 (110) | 17 10 15 10 11 |
-| Young adult | L | 16d12+48 (152) | 19 10 17 12 13 |
-| Adult | L | 19d12+76 (199) | 23 10 19 12 13 |
-| Mature adult | H | 22d12+110 (253) | 27 10 21 14 15 |
-| Old | H | 25d12+125 (287) | 29 10 21 14 15 |
-| Very old | H | 28d12+168 (350) | 31 10 23 16 17 |
-| Ancient | H | 31d12+186 (387) | 33 10 23 16 17 |
-| Wyrm | G | 34d12+238 (459) | 35 10 25 18 19 |
-| Great wyrm | G | 37d12+296 (536) | 37 10 27 20 21 |
+|  |  |  |  | Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 4d12+4 (30) | 11 10 13 8 11 | 8 | +4/–4 | +6 | +5 | +4 | +4 | 2d4 (13) | — |
+| Very young | S | 7d12+7 (52) | 13 10 13 8 11 | 8 | +7/+4 | +9 | +6 | +5 | +5 | 4d4 (14) | — |
+| Young | M | 10d12+20 (85) | 15 10 15 10 11 | 10 | +10/+12 | +12 | +9 | +7 | +7 | 6d4 (17) | — |
+| Juvenile | M | 13d12+26 (110) | 17 10 15 10 11 | 10 | +13/+16 | +16 | +10 | +8 | +8 | 8d4 (18) | — |
+| Young adult | L | 16d12+48 (152) | 19 10 17 12 13 | 12 | +16/+24 | +19 | +13 | +10 | +11 | 10d4 (21) | 19 |
+| Adult | L | 19d12+76 (199) | 23 10 19 12 13 | 12 | +19/+29 | +24 | +15 | +11 | +12 | 12d4 (23) | 20 |
+| Mature adult | H | 22d12+110 (253) | 27 10 21 14 15 | 14 | +22/+38 | +28 | +18 | +13 | +15 | 14d4 (26) | 23 |
+| Old | H | 25d12+125 (287) | 29 10 21 14 15 | 14 | +25/+42 | +32 | +19 | +14 | +16 | 16d4 (27) | 24 |
+| Very old | H | 28d12+168 (350) | 31 10 23 16 17 | 16 | +28/+46 | +36 | +22 | +16 | +19 | 18d4 (30) | 27 |
+| Ancient | H | 31d12+186 (387) | 33 10 23 16 17 | 16 | +31/+50 | +40 | +23 | +17 | +20 | 20d4 (31) | 28 |
+| Wyrm | G | 34d12+238 (459) | 35 10 25 18 19 | 18 | +34/+58 | +42 | +26 | +19 | +23 | 22d4 (34) | 31 |
+| Great wyrm | G | 37d12+296 (536) | 37 10 27 20 21 | 20 | +37/+62 | +46 | +28 | +20 | +25 | 24d4 (36) | 33 |
 
 ## DRAGONHIDE
 
@@ -6512,59 +6506,29 @@ Black dragons are evil-tempered, cunning, and malevolent, characteristics that a
 
 Black dragon are sometimes known as skull dragons because of their skeletal faces. Adding to the skeletal impression is the gradual deterioration of the hide around the base of the horn and the cheekbones. This deterioration increases with age and does not harm the dragon. On hatching, a black dragon’s scales
 
-| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 8 | +4/–4 | +6 | +5 | +4 | +4 | 2d4 (13) | — |
-| 8 | +7/+4 | +9 | +6 | +5 | +5 | 4d4 (14) | — |
-| 10 | +10/+12 | +12 | +9 | +7 | +7 | 6d4 (17) | — |
-| 10 | +13/+16 | +16 | +10 | +8 | +8 | 8d4 (18) | — |
-| 12 | +16/+24 | +19 | +13 | +10 | +11 | 10d4 (21) | 19 |
-| 12 | +19/+29 | +24 | +15 | +11 | +12 | 12d4 (23) | 20 |
-| 14 | +22/+38 | +28 | +18 | +13 | +15 | 14d4 (26) | 23 |
-| 14 | +25/+42 | +32 | +19 | +14 | +16 | 16d4 (27) | 24 |
-| 16 | +28/+46 | +36 | +22 | +16 | +19 | 18d4 (30) | 27 |
-| 16 | +31/+50 | +40 | +23 | +17 | +20 | 20d4 (31) | 28 |
-| 18 | +34/+58 | +42 | +26 | +19 | +23 | 22d4 (34) | 31 |
-| 20 | +37/+62 | +46 | +28 | +20 | +25 | 24d4 (36) | 33 |
-
 Black Dragon Abilities by Age
 
-| Age | Speed | Initiative |
-| --- | --- | --- |
-| Wyrmling | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 |
-| Very young | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 |
-| Young | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Juvenile | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Young adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Mature adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Very old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Ancient | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 |
-| Wyrm | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 |
-| Great wyrm<br>are thin, small, and glossy. As the dragon ages,<br>larger, thicker, and duller, helping it camouflage itself in<br>swamps and marshes. | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 |
+| Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Wyrmling | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 | 15 (+2 size,+3 natural),<br>touch 12, flat-footed 15 | Immunity to acid, water breathing | — | — |
+| Very young | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 | 17 (+1 size,+6 natural)<br>touch 11, flat-footed 17 |  | — | — |
+| Young | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 19 (+9 natural),<br>touch 10, flat-footed 19 |  | — | — |
+| Juvenile | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 22 (+12 natural),<br>touch 10, flat-footed 22 | Darkness | — | — |
+| Young adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 24 (–1 size,+15 natural),<br>touch 9, flat-footed 24 | DR 5/magic | 1st | 17 |
+| Adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 27 (–1 size,+18 natural),<br>touch 9, flat-footed 27 | Corrupt water | 3rd | 18 |
+| Mature adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 29 (–2 size,+21 natural),<br>touch 8, flat-footed 29 | DR 10/magic | 5th | 21 |
+| Old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 32 (–2 size,+24 natural),<br>touch 8, flat-footed 32 | Plant growth | 7th | 22 |
+| Very old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 35 (–2 size,+27 natural),<br>touch 8, flat-footed 35 | DR 15/magic | 9th | 23 |
+| Ancient | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 38 (–2 size,+30 natural),<br>touch 8, flat-footed 38 | Insect plague | 11th | 25 |
+| Wyrm | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 39 (–4 size,+33 natural),<br>touch 6, flat-footed 39 | DR 20/magic | 13th | 26 |
+| Great wyrm<br>are thin, small, and glossy. As the dragon ages,<br>larger, thicker, and duller, helping it camouflage itself in<br>swamps and marshes. | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–4 size,+36 natural),<br>touch 6, flat-footed 42<br>they become Combat | Charm reptiles | 15th | 28 |
+|  |  |  | Black dragons<br>roundings as cover. When fighting in heavily forested swamps<br>and marshes, they try to stay in the water or on the ground; trees<br>and leafy canopies limit their aerial maneuverability. When out-<br>matched, a black dragon attempts to fly out of sight, so as not to<br>leave tracks, and hide in a deep pond or bog.<br>hunt for red Breath<br>within the lair weapon, a | prefer to ambush their targets,<br>Weapon (Su): A black dragon has<br>line of acid. | using their<br>one type of | sur-<br>breath |
+|  |  |  | Water<br>dragons some- indefinitely<br>of gold, abilities | Breathing (Ex): A black dragon can<br>and can freely use its breath weapon,<br>while submerged. | breathe underwater<br>spells, and | other |
+|  |  |  | Corrupt<br>can stagnate 10 cubic feet of water, making it become still, foul,<br>and unable to support animal life. The ability spoils liq- | Water (Sp): Once per day an adult or<br>uids containing water. Magic<br>potions) and items in a<br>must succeed on a Will<br>that of the dragon’s<br>ence) or<br>ability<br>a | older black<br>items (such<br>creature’s possession<br>save (DC<br>frightful<br>become fouled.<br>is the equivalent<br>1st-level spell.<br>range is equal<br>that of the<br>on’s<br>presence. | dragon<br>as<br>equal to<br>pres-<br>This<br>of<br>Its<br>to<br>drag-<br>frightful |
 
 Black dragons lair in large, damp caves and multichambered underground caverns. They smell of rotting vegetation and foul water, with an acidic undertone. Older dragons hide the entrance to their lairs using plant growth. Black dragons dine primarily on fish, mollusks, and other aquatic creatures. They also meat but like to “pickle” it by letting it lie in ponds for days before eating it.
 
 Black dragons are especially fond of coins. Older times capture and question humanoids about stockpiles silver, and platinum coins before killing them.
-
-| AC | Special Abilities | Caster Level | SR |
-| --- | --- | --- | --- |
-| 15 (+2 size,+3 natural),<br>touch 12, flat-footed 15 | Immunity to acid, water breathing | — | — |
-| 17 (+1 size,+6 natural)<br>touch 11, flat-footed 17 |  | — | — |
-| 19 (+9 natural),<br>touch 10, flat-footed 19 |  | — | — |
-| 22 (+12 natural),<br>touch 10, flat-footed 22 | Darkness | — | — |
-| 24 (–1 size,+15 natural),<br>touch 9, flat-footed 24 | DR 5/magic | 1st | 17 |
-| 27 (–1 size,+18 natural),<br>touch 9, flat-footed 27 | Corrupt water | 3rd | 18 |
-| 29 (–2 size,+21 natural),<br>touch 8, flat-footed 29 | DR 10/magic | 5th | 21 |
-| 32 (–2 size,+24 natural),<br>touch 8, flat-footed 32 | Plant growth | 7th | 22 |
-| 35 (–2 size,+27 natural),<br>touch 8, flat-footed 35 | DR 15/magic | 9th | 23 |
-| 38 (–2 size,+30 natural),<br>touch 8, flat-footed 38 | Insect plague | 11th | 25 |
-| 39 (–4 size,+33 natural),<br>touch 6, flat-footed 39 | DR 20/magic | 13th | 26 |
-| 42 (–4 size,+36 natural),<br>touch 6, flat-footed 42<br>become Combat | Charm reptiles | 15th | 28 |
-| Black dragons<br>roundings as cover. When fighting in heavily forested swamps<br>and marshes, they try to stay in the water or on the ground; trees<br>and leafy canopies limit their aerial maneuverability. When out-<br>matched, a black dragon attempts to fly out of sight, so as not to<br>leave tracks, and hide in a deep pond or bog.<br>for red Breath<br>the lair weapon, a | prefer to ambush their targets,<br>Weapon (Su): A black dragon has<br>line of acid. | using their<br>one type of | sur-<br>breath |
-| Water<br>some- indefinitely<br>of gold, abilities | Breathing (Ex): A black dragon can<br>and can freely use its breath weapon,<br>while submerged. | breathe underwater<br>spells, and | other |
-| Corrupt<br>can stagnate 10 cubic feet of water, making it become still, foul,<br>and unable to support animal life. The ability spoils liq- | Water (Sp): Once per day an adult or<br>uids containing water. Magic<br>potions) and items in a<br>must succeed on a Will<br>that of the dragon’s<br>ence) or<br>ability<br>a | older black<br>items (such<br>creature’s possession<br>save (DC<br>frightful<br>become fouled.<br>is the equivalent<br>1st-level spell.<br>range is equal<br>that of the<br>on’s<br>presence. | dragon<br>as<br>equal to<br>pres-<br>This<br>of<br>Its<br>to<br>drag-<br>frightful |
 
 Black dragon
 
@@ -6690,20 +6654,21 @@ Skills and Feats: Bluff +20, Concentration +15, Diplomacy +13, Hide +0, Intimida
 
 Red Dragons by Age
 
-| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |
-| --- | --- | --- | --- |
-| Wyrmling | M | 7d12+14 (59) | 17 10 15 10 11 |
-| Very young | L | 10d12+30 (95) | 21 10 17 12 13 |
-| Young | L | 13d12+39 (123) | 25 10 17 12 13 |
-| Juvenile | L | 16d12+64 (168) | 29 10 19 14 15 |
-| Young adult | H | 19d12+95 (218) | 31 10 21 14 15 |
-| Adult | H | 22d12+110 (253) | 33 10 21 16 19 |
-| Mature adult | H | 25d12+150 (312) | 33 10 23 18 19 |
-| Old | G | 28d12+196 (378) | 35 10 25 20 21 |
-| Very old | G | 31d12+248 (449) | 37 10 27 22 23 |
-| Ancient | G | 34d12+306 (527) | 39 10 29 24 25 |
-| Wyrm | G | 37d12+370 (610) | 41 10 31 24 25 |
-| Great wyrm | C | 40d12+400 (660) | 45 10 31 26 27 |
+|  |  |  |  | Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |  |  |  |  |  |  |  |  |
+| Wyrmling | M | 7d12+14 (59) | 17 10 15 10 11 | 10 | +7/+10 | +10 | +7 | +5 | +5 | 2d10 (15) | — |
+| Very young | L | 10d12+30 (95) | 21 10 17 12 13 | 12 | +10/+19 | +14 | +10 | +7 | +8 | 4d10 (18) | — |
+| Young | L | 13d12+39 (123) | 25 10 17 12 13 | 12 | +13/+24 | +19 | +11 | +8 | +9 | 6d10 (19) | — |
+| Juvenile | L | 16d12+64 (168) | 29 10 19 14 15 | 14 | +16/+29 | +24 | +14 | +10 | +12 | 8d10 (22) | — |
+| Young adult | H | 19d12+95 (218) | 31 10 21 14 15 | 14 | +19/+37 | +27 | +16 | +11 | +13 | 10d10 (24) | 21 |
+| Adult | H | 22d12+110 (253) | 33 10 21 16 19 | 16 | +22/+41 | +31 | +18 | +13 | +17 | 12d10 (26) | 24 |
+| Mature adult | H | 25d12+150 (312) | 33 10 23 18 19 | 18 | +25/+44 | +34 | +20 | +14 | +18 | 14d10 (28) | 26 |
+| Old | G | 28d12+196 (378) | 35 10 25 20 21 | 20 | +28/+52 | +36 | +23 | +16 | +21 | 16d10 (31) | 29 |
+| Very old | G | 31d12+248 (449) | 37 10 27 22 23 | 22 | +31/+56 | +40 | +25 | +17 | +23 | 18d10 (33) | 31 |
+| Ancient | G | 34d12+306 (527) | 39 10 29 24 25 | 24 | +34/+60 | +44 | +28 | +19 | +26 | 20d10 (36) | 34 |
+| Wyrm | G | 37d12+370 (610) | 41 10 31 24 25 | 24 | +37/+64 | +48 | +30 | +20 | +27 | 22d10 (38) | 35 |
+| Great wyrm | C | 40d12+400 (660) | 45 10 31 26 27 | 26 | +40/+73 | +49 | +32 | +22 | +30 | 24d10 (40) | 38 |
 
 (nature) +18, Listen +25, Move Silently +20, Search +23, Sense Motive +11, Spellcraft +25, Spot +25, Swim +16; Alertness, Cleave, Flyby Attack, Hover, Improved Natural Attack (bite), Power Attack, Wingover.
 
@@ -6734,21 +6699,6 @@ Challenge Ratings: Wyrmling 4; very young 5; young 7; juvenile 10; young adult 1
 Treasure: Triple standard
 
 Alignment: Always chaotic evil
-
-| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | +7/+10 | +10 | +7 | +5 | +5 | 2d10 (15) | — |
-| 12 | +10/+19 | +14 | +10 | +7 | +8 | 4d10 (18) | — |
-| 12 | +13/+24 | +19 | +11 | +8 | +9 | 6d10 (19) | — |
-| 14 | +16/+29 | +24 | +14 | +10 | +12 | 8d10 (22) | — |
-| 14 | +19/+37 | +27 | +16 | +11 | +13 | 10d10 (24) | 21 |
-| 16 | +22/+41 | +31 | +18 | +13 | +17 | 12d10 (26) | 24 |
-| 18 | +25/+44 | +34 | +20 | +14 | +18 | 14d10 (28) | 26 |
-| 20 | +28/+52 | +36 | +23 | +16 | +21 | 16d10 (31) | 29 |
-| 22 | +31/+56 | +40 | +25 | +17 | +23 | 18d10 (33) | 31 |
-| 24 | +34/+60 | +44 | +28 | +19 | +26 | 20d10 (36) | 34 |
-| 24 | +37/+64 | +48 | +30 | +20 | +27 | 22d10 (38) | 35 |
-| 26 | +40/+73 | +49 | +32 | +22 | +30 | 24d10 (40) | 38 |
 
 Red Dragon Abilities by Age
 
@@ -6815,20 +6765,21 @@ Typical Sorcerer Spells Known (6/8/8/7/7/7/5; save DC 16 + spell level): 0—arc
 
 White Dragons by Age chill touch, divine favor, magic missile, shield; 2nd—cat’s grace, cure moderate wounds, darkness, detect thoughts, invisibility; 3rd—deeper darkness, dispel magic, haste, protection from elements; 4th—charm monster, emotion, restoration, spell immunity; 5th—circle of doom, feeblemind, shadow evocation; 6th—acid fog, heal.
 
-| Age | Size | Hit Dice (hp) | Str Dex Con | Int | Wis |
-| --- | --- | --- | --- | --- | --- |
-| Wyrmling | T | 3d12+3 (22) | 11 10 13 | 6 | 11 |
-| Very young | S | 6d12+6 (45) | 13 10 13 | 6 | 11 |
-| Young | M | 9d12+18 (76) | 15 10 15 | 6 | 11 |
-| Juvenile | M | 12d12+24 (102) | 17 10 15 | 8 | 11 |
-| Young adult | L | 15d12+45 (142) | 19 10 17 | 8 | 11 |
-| Adult | L | 18d12+72 (189) | 23 10 19 | 10 | 11 |
-| Mature adult | H | 21d12+105 (241) | 27 10 21 | 12 | 13 |
-| Old | H | 24d12+120 (276) | 29 10 21 | 12 | 13 |
-| Very old | H | 27d12+162 (337) | 31 10 23 | 14 | 15 |
-| Ancient | H | 30d12+180 (375) | 33 10 23 | 14 | 15 |
-| Wyrm | G | 33d12+231 (445) | 35 10 25 | 14 | 15 |
-| Great wyrm | G | 36d12+288 (522) | 37 10 27 | 18 | 19 |
+|  |  |  |  |  |  | Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Age | Size | Hit Dice (hp) | Str Dex Con | Int | Wis |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 3d12+3 (22) | 11 10 13 | 6 | 11 | 6 | +3/–5 | +5 | +4 | +3 | +3 | 1d6 (12) | — |
+| Very young | S | 6d12+6 (45) | 13 10 13 | 6 | 11 | 6 | +6/+3 | +8 | +6 | +5 | +5 | 2d6 (14) | — |
+| Young | M | 9d12+18 (76) | 15 10 15 | 6 | 11 | 6 | +9/+11 | +11 | +8 | +6 | +6 | 3d6 (16) | — |
+| Juvenile | M | 12d12+24 (102) | 17 10 15 | 8 | 11 | 8 | +12/+15 | +15 | +10 | +8 | +8 | 4d6 (18) | — |
+| Young adult | L | 15d12+45 (142) | 19 10 17 | 8 | 11 | 10 | +15/+23 | +18 | +12 | +9 | +9 | 5d6 (20) | 17 |
+| Adult | L | 18d12+72 (189) | 23 10 19 | 10 | 11 | 12 | +18/+28 | +23 | +15 | +11 | +11 | 6d6 (23) | 20 |
+| Mature adult | H | 21d12+105 (241) | 27 10 21 | 12 | 13 | 12 | +21/+37 | +27 | +17 | +12 | +13 | 7d6 (25) | 21 |
+| Old | H | 24d12+120 (276) | 29 10 21 | 12 | 13 | 12 | +24/+41 | +31 | +19 | +14 | +15 | 8d6 (27) | 23 |
+| Very old | H | 27d12+162 (337) | 31 10 23 | 14 | 15 | 14 | +27/+45 | +35 | +21 | +15 | +17 | 9d6 (29) | 25 |
+| Ancient | H | 30d12+180 (375) | 33 10 23 | 14 | 15 | 14 | +30/+49 | +39 | +23 | +17 | +19 | 10d6 (31) | 27 |
+| Wyrm | G | 33d12+231 (445) | 35 10 25 | 14 | 15 | 16 | +33/+57 | +41 | +25 | +18 | +20 | 11d6 (33) | 29 |
+| Great wyrm | G | 36d12+288 (522) | 37 10 27 | 18 | 19 | 18 | +36/+61 | +45 | +28 | +20 | +24 | 12d6 (36) | 32 |
 
 Tail Sweep (Ex): Half-circle 30 ft. in diameter, Small or smaller opponents take 2d6+19 points of bludgeoning damage, Reflex DC 33 half.
 
@@ -6863,21 +6814,6 @@ The scales of a wyrmling white dragon glisten like mirrors. As the dragon ages, 
 White dragons’ lairs are usually icy caves and deep underground chambers that open away from the warming rays of the sun. They store all of their treasure within the lair, preferably in caverns coated in ice, which reflect the gems. White dragons are especially fond of diamonds.
 
 Although white dragons are able to eat nearly anything, they are very particular and will consume only food that has been frozen. Usually a dragon devours a creature killed by its breath weapon while the carcass is still stiff and frigid. It buries other kills in snowbanks until they are suitably frozen.
-
-| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 6 | +3/–5 | +5 | +4 | +3 | +3 | 1d6 (12) | — |
-| 6 | +6/+3 | +8 | +6 | +5 | +5 | 2d6 (14) | — |
-| 6 | +9/+11 | +11 | +8 | +6 | +6 | 3d6 (16) | — |
-| 8 | +12/+15 | +15 | +10 | +8 | +8 | 4d6 (18) | — |
-| 10 | +15/+23 | +18 | +12 | +9 | +9 | 5d6 (20) | 17 |
-| 12 | +18/+28 | +23 | +15 | +11 | +11 | 6d6 (23) | 20 |
-| 12 | +21/+37 | +27 | +17 | +12 | +13 | 7d6 (25) | 21 |
-| 12 | +24/+41 | +31 | +19 | +14 | +15 | 8d6 (27) | 23 |
-| 14 | +27/+45 | +35 | +21 | +15 | +17 | 9d6 (29) | 25 |
-| 14 | +30/+49 | +39 | +23 | +17 | +19 | 10d6 (31) | 27 |
-| 16 | +33/+57 | +41 | +25 | +18 | +20 | 11d6 (33) | 29 |
-| 18 | +36/+61 | +45 | +28 | +20 | +24 | 12d6 (36) | 32 |
 
 White dragons’ natural enemies are frost giants, who kill the Freezing Fog (Sp): An old or older white dragon can use this abildragons for food and armor and capture them to use as guards.
 
@@ -6946,20 +6882,23 @@ The dragon’s head has a massive plate at the forehead and bladelike horns at t
 
 Brass Dragons by Age
 
-| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |
-| --- | --- | --- | --- |
-| Wyrmling | T | 4d12+4 (30) | 11 10 13 10 11 |
-| Very young | S | 7d12+7 (52) | 13 10 13 10 11 |
-| Young | M | 10d12+20 (85) | 15 10 15 12 13 |
-| Juvenile | M | 13d12+26 (110) | 17 10 15 12 13 |
-| Young adult | L | 16d12+48 (152) | 19 10 17 14 15 |
-| Adult | L | 19d12+76 (199) | 23 10 19 14 15 |
-| Mature adult | H | 22d12+110 (253) | 27 10 21 16 17 |
-| Old | H | 25d12+125 (287) | 29 10 21 16 17 |
-| Very old | H | 28d12+168 (350) | 31 10 23 18 19 |
-| Ancient | H | 31d12+186 (387) | 33 10 23 18 19 |
-| Wyrm | G | 34d12+238 (459) | 35 10 25 20 21 |
-| Great wyrm | G | 37d12+296 (536) | 37 10 27 20 21 |
+younger brass dragons
+
+|  |  |  |  | Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 4d12+4 (30) | 11 10 13 10 11 | 10 | +4/–4 | +6 | +5 | +4 | +4 | 1d6 (13) | — |
+| Very young | S | 7d12+7 (52) | 13 10 13 10 11 | 10 | +7/+4 | +9 | +6 | +5 | +5 | 2d6 (14) | — |
+| Young | M | 10d12+20 (85) | 15 10 15 12 13 | 12 | +10/+12 | +12 | +9 | +7 | +8 | 3d6 (17) | — |
+| Juvenile | M | 13d12+26 (110) | 17 10 15 12 13 | 12 | +13/+16 | +16 | +10 | +8 | +9 | 4d6 (18) | — |
+| Young adult | L | 16d12+48 (152) | 19 10 17 14 15 | 14 | +16/+24 | +19 | +13 | +10 | +12 | 5d6 (21) | 20 |
+| Adult | L | 19d12+76 (199) | 23 10 19 14 15 | 14 | +19/+29 | +24 | +15 | +11 | +13 | 6d6 (23) | 21 |
+| Mature adult | H | 22d12+110 (253) | 27 10 21 16 17 | 16 | +22/+38 | +28 | +18 | +13 | +16 | 7d6 (26) | 24 |
+| Old | H | 25d12+125 (287) | 29 10 21 16 17 | 16 | +25/+42 | +32 | +19 | +14 | +17 | 8d6 (27) | 25 |
+| Very old | H | 28d12+168 (350) | 31 10 23 18 19 | 18 | +28/+46 | +36 | +22 | +16 | +20 | 9d6 (30) | 28 |
+| Ancient | H | 31d12+186 (387) | 33 10 23 18 19 | 18 | +31/+50 | +40 | +23 | +17 | +21 | 10d6 (31) | 29 |
+| Wyrm | G | 34d12+238 (459) | 35 10 25 20 21 | 20 | +34/+58 | +42 | +26 | +19 | +24 | 11d6 (34) | 32 |
+| Great wyrm | G | 37d12+296 (536) | 37 10 27 20 21 | 20 | +37/+62 | +46 | +28 | +20 | +25 | 12d6 (36) | 33 |
 
 Brass dragons are notoriously talkative. They may have useful information, but usually share it only after long rambling and hinting for a gift.
 
@@ -6973,22 +6912,9 @@ Because they share similar habitats, blue dragons are brass dragons’ worst ene
 
 Combat
 
-Brass dragons would rather talk than fight. If an intelligent creature tries to leave without engaging in conversation, the dragon might force compliance in a fit of pique, using suggestion or a dose of sleep gas. A creature put to sleep may wake to find itself pinned or buried to the neck in the sand until the dragon’s thirst for small talk is slaked. When faced with real danger, younger brass dragons fly out of sight, then
+Brass dragons would rather talk than fight. If an intelligent creature tries to leave without engaging in conversation, the dragon might force compliance in a fit of pique, using suggestion or a dose of sleep gas. A creature put to sleep may wake to find itself pinned or buried to the neck in the sand until the dragon’s thirst for small talk is slaked. When faced with real danger,
 
-| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | +4/–4 | +6 | +5 | +4 | +4 | 1d6 (13) | — |
-| 10 | +7/+4 | +9 | +6 | +5 | +5 | 2d6 (14) | — |
-| 12 | +10/+12 | +12 | +9 | +7 | +8 | 3d6 (17) | — |
-| 12 | +13/+16 | +16 | +10 | +8 | +9 | 4d6 (18) | — |
-| 14 | +16/+24 | +19 | +13 | +10 | +12 | 5d6 (21) | 20 |
-| 14 | +19/+29 | +24 | +15 | +11 | +13 | 6d6 (23) | 21 |
-| 16 | +22/+38 | +28 | +18 | +13 | +16 | 7d6 (26) | 24 |
-| 16 | +25/+42 | +32 | +19 | +14 | +17 | 8d6 (27) | 25 |
-| 18 | +28/+46 | +36 | +22 | +16 | +20 | 9d6 (30) | 28 |
-| 18 | +31/+50 | +40 | +23 | +17 | +21 | 10d6 (31) | 29 |
-| 20 | +34/+58 | +42 | +26 | +19 | +24 | 11d6 (34) | 32 |
-| 20 | +37/+62 | +46 | +28 | +20 | +25 | 12d6 (36) | 33 |
+fly out of sight, then
 
 ### Brass Dragon Abilities by Age
 
@@ -7016,7 +6942,7 @@ Breath Frightful Base Attack/ Fort Ref Will Weapon Presence Age Size Hit Dice (h
 | The dragon has a<br>and eyes. The ribs<br>horns. The dragon<br>on its lower jaw<br>chin. It has a<br>beaklike snout and<br>a small head frill,<br>well as a tall neck frill. | ribbed and fluted crest sweeping<br>in the crests end in curving<br>also has small horns<br>and<br>as | back from | its cheeks eggs, sleep, | or store treasure underwater. A<br>dragons<br>and some varieties<br>especially prize shark<br>dine on the occasional | smell of sea<br>lingers<br>them.<br>eat aquatic<br>of seafood.<br>meat. They<br>pearl. | spray<br>about<br>Bronze<br>plants<br>They<br>also |
 | The scent of<br>surrounds the<br>and its scales<br>metallic, golden<br>brown cast. | the sea<br>dragon,<br>have a |  |  | Combat<br>Bronze dragons<br>mals<br>bribe<br>with food) or<br>magically. They | dislike killing<br>and would<br>them (perhaps<br>force them<br>use detect | ani-<br>rather<br>away<br>thoughts |
 | Bronze drag-<br>ons are in-<br>quisitive and<br>enjoy polymorphing<br>small, friendly<br>observe adventurers.<br>fascinated by<br>joining an army<br>just cause—and<br>good pay. | into<br>animals to<br>They are<br>warfare, eagerly<br>for a |  |  | to learn intelligent<br>tions. When attacking<br>opponents with fog cloud<br>if flying, snatch them up.<br>opponents they conjure<br>their tails to smash<br>If a dragon | creatures’<br>they blind<br>and then charge<br>Against seafaring<br>up a storm or<br>the vessels’<br>is inclined to<br>lenient, ships<br>be merely<br>calmed, fogbound, | inten-<br>their<br>or,<br>use<br>hulls.<br>be<br>might<br>be- |
-| A bronze wyrm-<br>ling’s scales<br>yellow tinged<br>green, showing<br>a hint of bronze.<br>the dragon<br>slowly to a darker, | are<br>with<br>only<br>As<br>approaches adulthood, its color<br>rich bronze tone. Very old | deepens<br>dragons | develop Bronze dragon | or<br>(Su): | broken-masted.<br>Breath Weapon<br>Bronze<br>have two types<br>breath weapon,<br>line of<br>ning and a | dragons<br>of<br>light-<br>cone |
+| A bronze wyrm-<br>ling’s scales<br>yellow tinged<br>green, showing<br>a hint of bronze.<br>the dragon<br>slowly to a darker, | are<br>with<br>only<br>As<br>approaches adulthood, its color<br>rich bronze tone. Very old | deepens<br>dragons | develop Bronze dragon | or<br>(Su): | broken-masted.<br>Breath Weapon<br>Bronze<br>have two types<br>breath weapon,<br>line of<br>ning and a | dragons<br>of<br>a<br>light-<br>cone |
 | Bronze Dragon | Abilities by Age |  |  |  |  |  |
 | Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
 | Wyrmling | 40 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 | 16 (+1 size, +5 natural),<br>touch 11, flat-footed 16 | Immunity to electricity,<br>water breathing, speak with animals | — | — |
@@ -7169,20 +7095,21 @@ Gold dragon
 
 ### Gold Dragons by Age
 
-| Age | Size | Hit Dice (hp) | Str | Dex | Con | Int | Wis |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Wyrmling | M | 8d12+16 (68) | 17 | 10 | 15 | 14 | 15 |
-| Very young | L | 11d12+33 (104) | 21 | 10 | 17 | 16 | 17 |
-| Young | L | 14d12+42 (133) | 25 | 10 | 17 | 16 | 17 |
-| Juvenile | L | 17d12+68 (178) | 29 | 10 | 19 | 18 | 19 |
-| Young adult | H | 20d12+100 (230) | 31 | 10 | 21 | 18 | 19 |
-| Adult | H | 23d12+115 (264) | 33 | 10 | 21 | 20 | 21 |
-| Mature adult | H | 26d12+156 (325) | 35 | 10 | 23 | 20 | 21 |
-| Old | G | 29d12+203 (391) | 39 | 10 | 25 | 24 | 25 |
-| Very old | G | 32d12+256 (464) | 41 | 10 | 27 | 26 | 27 |
-| Ancient | G | 35d12+315 (542) | 43 | 10 | 29 | 28 | 29 |
-| Wyrm | C | 38d12+380 (627) | 45 | 10 | 31 | 30 | 31 |
-| Great wyrm | C | 41d12+451 (717) | 47 | 10 | 33 | 32 | 33 |
+|  |  |  |  |  |  |  |  | Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Age | Size | Hit Dice (hp) | Str | Dex | Con | Int | Wis |  |  |  |  |  |  |  |  |
+| Wyrmling | M | 8d12+16 (68) | 17 | 10 | 15 | 14 | 15 | 14 | +8/+11 | +11 | +8 | +6 | +8 | 2d10 (16) | — |
+| Very young | L | 11d12+33 (104) | 21 | 10 | 17 | 16 | 17 | 16 | +11/+20 | +15 | +10 | +7 | +10 | 4d10 (18) | — |
+| Young | L | 14d12+42 (133) | 25 | 10 | 17 | 16 | 17 | 16 | +14/+25 | +20 | +12 | +9 | +12 | 6d10 (20) | — |
+| Juvenile | L | 17d12+68 (178) | 29 | 10 | 19 | 18 | 19 | 18 | +17/+30 | +25 | +14 | +10 | +14 | 8d10 (22) | — |
+| Young adult | H | 20d12+100 (230) | 31 | 10 | 21 | 18 | 19 | 18 | +20/+38 | +28 | +17 | +12 | +16 | 10d10 (25) | 24 |
+| Adult | H | 23d12+115 (264) | 33 | 10 | 21 | 20 | 21 | 20 | +23/+42 | +32 | +18 | +13 | +18 | 12d10 (26) | 26 |
+| Mature adult | H | 26d12+156 (325) | 35 | 10 | 23 | 20 | 21 | 20 | +26/+46 | +36 | +21 | +15 | +20 | 14d10 (29) | 28 |
+| Old | G | 29d12+203 (391) | 39 | 10 | 25 | 24 | 25 | 24 | +29/+55 | +39 | +23 | +16 | +23 | 16d10 (31) | 31 |
+| Very old | G | 32d12+256 (464) | 41 | 10 | 27 | 26 | 27 | 26 | +32/+59 | +43 | +26 | +18 | +26 | 18d10 (34) | 34 |
+| Ancient | G | 35d12+315 (542) | 43 | 10 | 29 | 28 | 29 | 28 | +35/+63 | +47 | +28 | +19 | +28 | 20d10 (36) | 36 |
+| Wyrm | C | 38d12+380 (627) | 45 | 10 | 31 | 30 | 31 | 30 | +38/+71 | +47 | +31 | +21 | +31 | 22d10 (39) | 39 |
+| Great wyrm | C | 41d12+451 (717) | 47 | 10 | 33 | 32 | 33 | 32 | +41/+75 | +51 | +33 | +22 | +33 | 24d10 (41) | 41 |
 
 old, very old, ancient, wyrm, or great wyrm: solitary, pair, or family (1–2 and 2–5 offspring)
 
@@ -7202,38 +7129,23 @@ Gold dragons are graceful, sinuous, and wise. They hate injustice and foul play,
 
 On hatching, a gold dragon’s scales are dark yellow with golden metallic flecks. The flecks get larger as the dragon matures until, at the
 
-| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 14 | +8/+11 | +11 | +8 | +6 | +8 | 2d10 (16) | — |
-| 16 | +11/+20 | +15 | +10 | +7 | +10 | 4d10 (18) | — |
-| 16 | +14/+25 | +20 | +12 | +9 | +12 | 6d10 (20) | — |
-| 18 | +17/+30 | +25 | +14 | +10 | +14 | 8d10 (22) | — |
-| 18 | +20/+38 | +28 | +17 | +12 | +16 | 10d10 (25) | 24 |
-| 20 | +23/+42 | +32 | +18 | +13 | +18 | 12d10 (26) | 26 |
-| 20 | +26/+46 | +36 | +21 | +15 | +20 | 14d10 (29) | 28 |
-| 24 | +29/+55 | +39 | +23 | +16 | +23 | 16d10 (31) | 31 |
-| 26 | +32/+59 | +43 | +26 | +18 | +26 | 18d10 (34) | 34 |
-| 28 | +35/+63 | +47 | +28 | +19 | +28 | 20d10 (36) | 36 |
-| 30 | +38/+71 | +47 | +31 | +21 | +31 | 22d10 (39) | 39 |
-| 32 | +41/+75 | +51 | +33 | +22 | +33 | 24d10 (41) | 41 |
-
 Gold Dragon Abilities by Age
 
-| Age | Speed | Initiative | AC |
-| --- | --- | --- | --- |
-| Wyrmling | 60 ft., fly 200 ft. (poor),<br>swim 60 ft | +0 | 17 (+7 natural)<br>touch 10, |
-| Very young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 19 (–1 size,<br>touch 9, |
-| Young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 22 (–1 size,<br>touch 9, |
-| Juvenile | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 25 (–1 size,<br>touch 9, |
-| Young adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 27 (–2 size,<br>touch 8, |
-| Adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 30 (–2 size,<br>touch 8, |
-| Mature adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 33 (–2 size,<br>touch 8, |
-| Old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 34 (–4 size,<br>touch 6, |
-| Very old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 37 (–4 size,<br>touch 6, |
-| Ancient | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 40 (–4 size,<br>touch 6, |
-| Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size,<br>touch 2, |
-| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, |
-| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains |
+| Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Wyrmling | 60 ft., fly 200 ft. (poor),<br>swim 60 ft | +0 | 17 (+7 natural)<br>touch 10, | Alternate form, immunity to fire,<br>flat-footed 17 vulnerability to cold, water breathing | — | — |
+| Very young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 19 (–1 size,<br>touch 9, | +10 natural)<br>flat-footed 19 | — | — |
+| Young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 22 (–1 size,<br>touch 9, | +13 natural)<br>flat-footed 22 | 1st | — |
+| Juvenile | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 25 (–1 size,<br>touch 9, | +16 natural) Bless<br>flat-footed 25 | 3rd | — |
+| Young adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 27 (–2 size,<br>touch 8, | +19 natural) DR 5/magic<br>flat-footed 27 | 5th | 21 |
+| Adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 30 (–2 size,<br>touch 8, | +22 natural Luck bonus<br>flat-footed 30 | 7th | 23 |
+| Mature adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 33 (–2 size,<br>touch 8, | +25 natural) DR 10/magic<br>flat-footed 33 | 9th | 25 |
+| Old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 34 (–4 size,<br>touch 6, | +28 natural) Geas/quest, detect gems<br>flat-footed 34 | 11th | 27 |
+| Very old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 37 (–4 size,<br>touch 6, | +31 natural) DR 15/magic<br>flat-footed 37 | 13th | 28 |
+| Ancient | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 40 (–4 size,<br>touch 6, | +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
+| Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size,<br>touch 2, | +37 natural) DR 20/magic<br>flat-footed 39 | 17th | 31 |
+| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, | +40 natural) Foresight<br>flat-footed 42<br>as arcane spells.<br>gem, it and every good creature in a 10-foot radius per age category<br>of the dragon receives a +1 luck bonus on all saving throws and<br>similar rolls, as for a stone of good luck (see the item description,<br>page 267 of the Dungeon Master’s Guide). If the dragon gives an<br>enspelled gem to another creature, only that bearer gets the<br>bonus. The effect lasts 1d3 hours plus 3 hours per age category of<br>the dragon but ends if the gem is destroyed. This ability is the<br>equivalent of a 2nd-level spell. | 19th | 33 |
+| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains |  |  |  |
 
 Gold dragons can live anywhere. Their lairs are secluded and always made of stone, whether caves or castles. These usually have loyal guards: animals appropriate to the terrain, storm giants, or good cloud giants. Giants usually form a mutual defensive agreement with a dragon.
 
@@ -7248,21 +7160,6 @@ Alternate Form (Su): A gold dragon can assume any animal or humanoid form of Med
 Water Breathing (Ex): A gold dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged (the cone of fire becomes a cone of superheated steam underwater).
 
 Luck Bonus (Sp): Once per day an adult or older gold dragon can touch a gem, usually one embedded in the dragon’s hide, and enspell it to bring good luck. As long as the dragon carries the
-
-| Special Abilities | Caster Level | SR |
-| --- | --- | --- |
-| Alternate form, immunity to fire,<br>flat-footed 17 vulnerability to cold, water breathing | — | — |
-| +10 natural)<br>flat-footed 19 | — | — |
-| +13 natural)<br>flat-footed 22 | 1st | — |
-| +16 natural) Bless<br>flat-footed 25 | 3rd | — |
-| +19 natural) DR 5/magic<br>flat-footed 27 | 5th | 21 |
-| +22 natural Luck bonus<br>flat-footed 30 | 7th | 23 |
-| +25 natural) DR 10/magic<br>flat-footed 33 | 9th | 25 |
-| +28 natural) Geas/quest, detect gems<br>flat-footed 34 | 11th | 27 |
-| +31 natural) DR 15/magic<br>flat-footed 37 | 13th | 28 |
-| +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
-| +37 natural) DR 20/magic<br>flat-footed 39 | 17th | 31 |
-| +40 natural) Foresight<br>flat-footed 42<br>as arcane spells.<br>gem, it and every good creature in a 10-foot radius per age category<br>of the dragon receives a +1 luck bonus on all saving throws and<br>similar rolls, as for a stone of good luck (see the item description,<br>page 267 of the Dungeon Master’s Guide). If the dragon gives an<br>enspelled gem to another creature, only that bearer gets the<br>bonus. The effect lasts 1d3 hours plus 3 hours per age category of<br>the dragon but ends if the gem is destroyed. This ability is the<br>equivalent of a 2nd-level spell. | 19th | 33 |
 
 Detect Gems (Sp): An old or older gold dragon can use this ability three times per day. This is a divination effect similar to a detect magic spell, except that it finds only gems. The dragon can scan a 60-degree arc each round: By concentrating for 1 round it knows if there are any gems within the arc; 2 rounds of concentration reveal the exact number of gems; and 3 rounds reveal their exact location, type, and value. This ability is the equivalent of a 2ndlevel spell.
 
@@ -12488,7 +12385,7 @@ Special Attacks: A half-dragon retains all the special attacks of the base creat
 | Copper | 60-foot | line of acid |  |
 | Gold | 30-foot | cone of fire |  |
 | Silver | 30-foot | cone of cold |  |
-| Special Qualities:<br>the base creature, plus darkvision out to 60 feet and low-light<br>vision. A half-dragon has immunity to sleep and paralysis effects,<br>and an additional immunity based on its dragon variety. | A half-dragon | has all the special | qualities |
+| Special Qualities:<br>the base creature, plus darkvision out to 60 feet and low-light<br>vision. A half-dragon has immunity to sleep and paralysis effects,<br>and an additional immunity based on its dragon variety. | A half-dragon | has all the special | qualities of |
 | Dragon |  | Dragon |  |
 | Variety | Immunity | Variety | Immunity |
 | Black | Acid | Brass | Fire |
@@ -12623,7 +12520,7 @@ Damage: Half-fiends have bite and claw attacks. If the base creature does not ha
 | Huge | 2d6 | 1d8 |
 | Gargantuan | 3d6 | 2d6 |
 | Colossal | 4d6 | 3d6 |
-| Special Attacks: A<br>the base creature and gains the following special attack. | half-fiend retains all | the special attacks |
+| Special Attacks: A<br>the base creature and gains the following special attack. | half-fiend retains all | the special attacks of |
 
 Smite Good (Su): Once per day the creature can make a normal melee attack to deal extra damage equal to its HD (maximum of +20) against a good foe.
 
@@ -16466,8 +16363,6 @@ Spells: Dark nagas cast spells as 7th-level sorcerers.
 
 Typical Sorcerer Spells Known (6/7/7/5; save DC 13 + spell level): 0—daze, detect magic, light, mage hand, open/close, ray of frost, read magic; 1st—expeditious retreat, magic missile, ray of enfeeblement, shield, silent image; 2nd—cat’s grace, invisibility, scorching ray; 3rd—displacement, lightning bolt.
 
-Resistance : Dark nagas have a +2 racial bonus on saving throws against all charm effects (not included in the statistics block).
-
 |  | to Charm |
 | --- | --- |
 | Detect Thoughts (Su): thoughts ability is always | as the spell active. |
@@ -16476,7 +16371,7 @@ Resistance : Dark nagas have a +2 racial bonus on saving throws against all char
 | Poison (Ex): damage | Injury or 1d10 Con. |
 | Spit (Ex): A | guardian |
 
-A dark naga can continuously use
+Resistance saving throws against all charm effects (not included in the statistics block).
 
 | detect | (caster level 9th; Will DC 15 negates). |
 | --- | --- |
@@ -16521,11 +16416,7 @@ Treasure:
 
 Celestial and Common.
 
-Combat standard action. This is a ranged touch attack with no range increment. Opponents hit by this attack must make successful saves (see above) to avoid the effect.
-
-| Guardian<br>off | warn |
-| --- | --- |
-| If<br>may<br>poison.<br>ondary<br>naga can spit its venom up to 30 feet as a | they<br>or spit<br>contact,<br>The |
+Combat Guardian off If may poison. contact, Fortitude DC 19, initial and secondary naga can spit its venom up to 30 feet as a standard action. This is a ranged touch attack with no range increment. Opponents hit by this attack must make successful saves (see above) to avoid the effect.
 
 Spells: Guardian nagas cast spells as 9th-level sorcerers, and can also cast spells from the cleric list and from the Good and Law domains. The cleric spells and domain spells are considered arcane spells for a guardian naga, meaning that the creature does not need a divine focus to cast them.
 
@@ -16586,6 +16477,16 @@ Naga
 Spirit nagas are named for their habit of inhabiting ruined and dismal places; they are thoroughly evil and seek to do harm whenever they can.
 
 Spirit nagas speak Abyssal and Common.
+
+: Dark nagas have a +2 racial bonus on
+
+A dark naga can continuously use
+
+warn
+
+they or spit
+
+The save DC is Constitution-based.
 
 Combat Spirit nagas meet foes boldly so as to use their gaze attacks to best effect. They quickly slither forward to bite foes that avert their eyes.
 
@@ -19793,14 +19694,19 @@ Speed: Winged skeletons can’t use their wings to fly. If the base creature fle
 
 Armor Class: Natural armor bonus changes to a number based on the skeleton’s size:
 
-| Tiny or smaller | +0 |
-| --- | --- |
-| Small | +1 |
-| Medium or Large | +2 |
-| Huge | +3 |
-| Gargantuan | +6 |
-| Colossal | +10 |
-| Attacks: A skeleton retains<br>tured weapon attacks, and weapon proficiencies of the base crea-<br>ture, except for attacks that can’t work without flesh (such as a<br>mind flayer’s tentacle attacks). A creature with hands gains one<br>claw attack per hand; the skeleton can strike with each of its claw<br>attacks at its full attack bonus. A skeleton’s base attack bonus is<br>equal to 1/2 its Hit Dice. | all |
+Tiny or smaller +0
+
+Small +1
+
+Medium or Large +2
+
+Huge +3
+
+Gargantuan +6
+
+Colossal +10
+
+Attacks: A skeleton retains all the natural weapons, manufactured weapon attacks, and weapon proficiencies of the base creature, except for attacks that can’t work without flesh (such as a mind flayer’s tentacle attacks). A creature with hands gains one claw attack per hand; the skeleton can strike with each of its claw attacks at its full attack bonus. A skeleton’s base attack bonus is equal to 1/2 its Hit Dice.
 
 Damage: Natural and manufactured weapons deal damage normally. A claw attack deals damage depending on the skeleton’s size. (If the base creature already had claw attacks with its hands, use the skeleton claw damage only if it’s better.)
 
@@ -19813,7 +19719,7 @@ Damage: Natural and manufactured weapons deal damage normally. A claw attack dea
 | Huge | 1d8 |
 | Gargantuan | 2d6 |
 | Colossal | 2d8 |
-| Special Attacks: A<br>special attacks. | skeleton |
+| Special Attacks: A<br>special attacks. | skeleton retains none of the base creature’s |
 
 Special Qualities: A skeleton loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks. A skeleton gains the following special qualities. Immunity to Cold (Ex): Skeletons are not affected by cold. Damage Reduction 5/Bludgeoning: Skeletons lack flesh or internal organs.
 
@@ -22458,7 +22364,7 @@ Damage: Vampires have slam attacks. If the base creature does not have this atta
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Special Attacks: A<br>the base creature and gains those described below. Saves have a | vampire retains |
+| Special Attacks: A<br>the base creature and gains those described below. Saves have a | vampire retains all the special attacks of |
 
 DC of 10 + 1/2 vampire’s HD + vampire’s Cha modifier unless noted otherwise.
 
@@ -23694,7 +23600,7 @@ Damage: Natural and manufactured weapons deal damage normally. A slam attack dea
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Special Attacks: A<br>special attacks. | zombie |
+| Special Attacks: A<br>special attacks. | zombie retains none of the base creature’s |
 
 Special Qualities: A zombie loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks. A zombie gains the following special quality.
 
@@ -27108,7 +27014,7 @@ A monstrous spider can move across its own web at its climb speed and can pinpoi
 | Huge | 16 | 20 | 14 |
 | Gargantuan | 20 | 24 | 16 |
 | Colossal | 28 | 32 | 18 |
-| Tremorsense<br>point any creature or object within 60 feet in contact with the<br>ground, or within any range in contact with the spider’s webs. | (Ex): A monstrous | spider can | detect and |
+| Tremorsense<br>point any creature or object within 60 feet in contact with the<br>ground, or within any range in contact with the spider’s webs. | (Ex): A monstrous | spider can | detect and pin- |
 
 Skills: Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher.
 
@@ -27585,6 +27491,19 @@ If you are interested in creating your own monsters for a particular game or cam
 
 Table 5–1: Creature Size, Ability Scores, and Damage
 
+|  |  |  |  |  |  | Maximum | Slam or |  | Claw or | Gore or |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Size | CR | Str | Dex | Con | HD | HD | Tentacle | Bite | Sting | Tail |
+| Fine | – | 1 | 16–27 | 2–11 | — | 2 | — | 1 | — | — |
+| Diminutive | – | 1 | 14–25 | 4–13 | — | 4 | 1 | 1d2 | 1 | 1 |
+| Tiny | – | 2–5 | 12–23 | 4–15 | — | 6 | 1 | 1d3 | 1d2 | 1d2 |
+| Small | – | 4–11 | 10–21 | 6–17 | 1/2 | — | 1d3 | 1d4 | 1d3 | 1d4 |
+| Medium | – | 8–19 | 8–19 | 8–19 | 1 | — | 1d4 | 1d6 | 1d4 | 1d6 |
+| Large | 2 | 18–27 | 6–17 | 10–23 | 2 | — | 1d6 | 1d8 | 1d6 | 1d8 |
+| Huge |  | 24–33 | 4–15 | 12–27 |  | — | 1d8 | 2d6 | 1d8 | 2d6 |
+| Gargantuan |  | 30–41 | 4–13 | 14–31 |  | — | 2d6 | 2d8 | 2d6 | 2d8 |
+| Colossal |  | 36–49 | 2–11 | 18–39 |  | — | 2d8 | 4d6 | 2d8 | 4d6 |
+
 As you proceed through the steps of creating your monster, use your target CR to guide your decisions about what value to assign. Your final monster design may or may not match the target CR, but you will be much less likely to create a monster that never misses or can’t be hit.
 
 # CREATING THE MONSTER
@@ -27609,34 +27528,9 @@ Minimum CR: This column gives the minimum target CR you should assign to a creat
 
 Str, Dex, Con: These numbers are typical values for a creature of the indicated size. The creature’s type influences which end of the given range a monster falls into; for example, since giants are often at the high end of the Strength range for their size, a Large giant’s Strength score should be closer to 27 than 18.
 
-|  | Maximum | Slam or |  | Claw or | Gore or |
-| --- | --- | --- | --- | --- | --- |
-| HD | HD | Tentacle | Bite | Sting | Tail |
-| — | 2 | — | 1 | — | — |
-| — | 4 | 1 | 1d2 | 1 | 1 |
-| — | 6 | 1 | 1d3 | 1d2 | 1d2 |
-| 1/2 | — | 1d3 | 1d4 | 1d3 | 1d4 |
-| 1 | — | 1d4 | 1d6 | 1d4 | 1d6 |
-| 2 | — | 1d6 | 1d8 | 1d6 | 1d8 |
-|  | — | 1d8 | 2d6 | 1d8 | 2d6 |
-|  | — | 2d6 | 2d8 | 2d6 | 2d8 |
-|  | — | 2d8 | 4d6 | 2d8 | 4d6 |
-
 Minimum
 
 Minimum
-
-| Size | CR | Str | Dex | Con |
-| --- | --- | --- | --- | --- |
-| Fine | – | 1 | 16–27 | 2–11 |
-| Diminutive | – | 1 | 14–25 | 4–13 |
-| Tiny | – | 2–5 | 12–23 | 4–15 |
-| Small | – | 4–11 | 10–21 | 6–17 |
-| Medium | – | 8–19 | 8–19 | 8–19 |
-| Large | 2 | 18–27 | 6–17 | 10–23 |
-| Huge |  | 24–33 | 4–15 | 12–27 |
-| Gargantuan |  | 30–41 | 4–13 | 14–31 |
-| Colossal |  | 36–49 | 2–11 | 18–39 |
 
 Ability score guidelines for some creature types are given below.
 
@@ -27963,7 +27857,7 @@ Recommended
 | 3–5 | 5 |
 | 6–13 | 10 |
 | 14–20 | 15 |
-| even if<br>tures in the game world often cannot hurt the creature, nor can the<br>player character’s cohorts or any creatures they summon. | player characters can hurt the monster, lesser crea- |
+| Remember, even if<br>tures in the game world often cannot hurt the creature, nor can the<br>player character’s cohorts or any creatures they summon. | player characters can hurt the monster, lesser crea- |
 
 poor saving throws should be roughly equal to its target CR. For example, if you are designing a CR 6 monster, a good save bonus of +9 and a poor save bonus of +6 should give the monster a decent chance to save against the player characters’ attacks without making their attacks ineffectual.
 
@@ -28973,18 +28867,18 @@ Scent (Ex): This special quality allows a creature to detect approaching enemies
 
 Table 7–1: Creature Sizes
 
-| Size | AC/Attack | Grapple | Hide |  |
-| --- | --- | --- | --- | --- |
-| Category | Modifier | Modifier | Modifier | Dimension* |
-| Fine | +8 | –16 | +16 | 6 in. or less |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. |
-| Colossal | –8 | +16 | –16 | 64 ft. or more |
+| Size | AC/Attack | Grapple | Hide |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Category | Modifier | Modifier | Modifier | Dimension* | Weight** | (in squares) | (in squares) | (in squares) |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more<br>creature made of stone will weigh considerably more. A gaseous creature | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
 
 The creature can detect opponents within 30 feet by sense of smell. If the opponent is upwind, the range increases to 60 feet; if downwind, it drops to 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. Overpowering scents, such as skunk musk or troglodyte stench, can be detected at triple normal range.
 
@@ -29001,19 +28895,6 @@ Traits: A shapechanger possesses the following traits (unless otherwise noted in
 Size: The nine size categories are (in ascending order) Fine, Diminutive, Tiny, Small, Medium, Large, Huge, Gargantuan, and Colossal. A creature’s size provides a modifier to its Armor Class and attack bonus, a modifier on grapple checks it attempts, and a modifier on Hide checks. Table 7–1: Creature Sizes provides a summary of the attributes that apply to each size category.
 
 Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for spreads (see Aiming a Spell, page 175 of the Player’s Handbook). The range of the spread is measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to make saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that
-
-|  | Space | Reach (Tall) | Reach (Long) |
-| --- | --- | --- | --- |
-| Weight** | (in squares) | (in squares) | (in squares) |
-| 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
-| 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
-| 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| 8 – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| 60 – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
-| 125 tons or more<br>creature made of stone will weigh considerably more. A gaseous creature | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
 
 deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
 
@@ -29076,7 +28957,7 @@ Swarm Attack: Creatures with the swarm subtype don’t make standard melee attac
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| swarm’s attacks<br>states otherwise. Damage reduction sufficient to reduce a swarm<br>attack’s damage to 0, being incorporeal, and other special abilities<br>usually give a creature immunity (or at least resistance) to damage<br>from a swarm. Some swarms also have acid, poison, blood drain, or<br>other special attacks in addition to normal damage. | are nonmagical, unless the swarm’s description |
+| A swarm’s attacks<br>states otherwise. Damage reduction sufficient to reduce a swarm<br>attack’s damage to 0, being incorporeal, and other special abilities<br>usually give a creature immunity (or at least resistance) to damage<br>from a swarm. Some swarms also have acid, poison, blood drain, or<br>other special attacks in addition to normal damage. | are nonmagical, unless the swarm’s description |
 
 Swarms do not threaten creatures in their square, and do not make attacks of opportunity with their swarm attack. However, they distract foes whose squares they occupy, as described below. Distraction (Ex): Any living creature vulnerable to a swarm’s damage that begins its turn with a swarm in its square is nauseated for 1 round; a Fortitude save (DC 10 + 1/2 swarm’s HD + swarm’s Con modifier; the exact DC is given in a swarm’s description) negates the effect. Spellcasting or concentrating on spells within the area of a swarm requires a Concentration check (DC 20 + spell level). Using skills that involve patience and concentration requires a DC 20 Concentration check.
 
@@ -30031,57 +29912,33 @@ Annam (giants): unarmed attack Blibdoolpoolp (kuo-toa): pincer staff Callarduran
 
 ## Table A–1: Monstrous Deities
 
-| Deity | Alignment |
-| --- | --- |
-| Blibdoolpoolp | Chaotic evil |
-| Callarduran Smoothhands | Neutral |
-| Deep Sashelas | Chaotic good |
-| Diirinka | Chaotic evil |
-| Eadro | Neutral |
-| Great Mother | Chaotic evil |
-| Gruumsh | Chaotic evil |
-| Hruggek | Chaotic evil |
-| Kaelthiere | Neutral evil |
-| Kurtulmak | Lawful evil |
-| Laduguer | Lawful evil |
-| Laogzed | Chaotic evil |
-| Lolth | Chaotic evil |
-| Maglubiyet | Neutral evil |
-| Merrshaulk | Chaotic evil |
-| Panzuriel | Neutral evil |
-| Sekolah | Lawful evil |
-| Semuanya | Neutral |
-| Shekinester | Neutral |
-| Sixin | Lawful evil |
-| Skerrit | Neutral good |
+| Deity | Alignment | Domains | Typical Worshipers |
+| --- | --- | --- | --- |
+| Blibdoolpoolp | Chaotic evil | Destruction, Evil, Water | Kuo-toa |
+| Callarduran Smoothhands | Neutral | Earth, Good, Healing, Protection | Svirfneblin |
+| Deep Sashelas | Chaotic good | Chaos, Good, Protection, Water | Aquatic elves |
+| Diirinka | Chaotic evil | Chaos, Evil, Magic, Trickery | Derro |
+| Eadro | Neutral | Animal, Protection, Water | Locathahs, merfolk |
+| Great Mother | Chaotic evil | Chaos, Death, Evil, Strength | Beholders |
+| Gruumsh | Chaotic evil | Chaos, Evil, Strength, War | Orcs |
+| Hruggek | Chaotic evil | Chaos, Evil, Trickery, War | Bugbears |
+| Kaelthiere | Neutral evil | Destruction, Evil, Fire, War (spear) | Evil fire creatures |
+| Kurtulmak | Lawful evil | Evil, Law, Luck, Trickery | Kobolds |
+| Laduguer | Lawful evil | Earth, Evil, Law, War | Duergar |
+| Laogzed | Chaotic evil | Chaos, Death, Destruction, Evil | Troglodytes |
+| Lolth | Chaotic evil | Chaos, Destruction, Evil, Trickery | Driders, drow (elves) |
+| Maglubiyet | Neutral evil | Chaos, Destruction, Evil, Trickery | Goblins, hobgoblins |
+| Merrshaulk | Chaotic evil | Chaos, Destruction, Evil, Plant | Yuan-ti |
+| Panzuriel | Neutral evil | Destruction, Evil, War, Water | Evil aquatic creatures |
+| Sekolah | Lawful evil | Evil, Law, Strength, War | Sahuagin |
+| Semuanya | Neutral | Animal, Plant, Water | Lizardfolk |
+| Shekinester | Neutral | Destruction, Knowledge, Magic, Protection | Nagas |
+| Sixin | Lawful evil | Evil, Law, Strength, Travel | Xill |
+| Skerrit | Neutral good | Animal, Healing, Plant, Sun | Centaur |
 
 ### Monster Manual v.3.5 Errata
 
 ©2006 Wizards
-
-| Domains | Typical Worshipers |
-| --- | --- |
-| Destruction, Evil, Water | Kuo-toa |
-| Earth, Good, Healing, Protection | Svirfneblin |
-| Chaos, Good, Protection, Water | Aquatic elves |
-| Chaos, Evil, Magic, Trickery | Derro |
-| Animal, Protection, Water | Locathahs, merfolk |
-| Chaos, Death, Evil, Strength | Beholders |
-| Chaos, Evil, Strength, War | Orcs |
-| Chaos, Evil, Trickery, War | Bugbears |
-| Destruction, Evil, Fire, War (spear) | Evil fire creatures |
-| Evil, Law, Luck, Trickery | Kobolds |
-| Earth, Evil, Law, War | Duergar |
-| Chaos, Death, Destruction, Evil | Troglodytes |
-| Chaos, Destruction, Evil, Trickery | Driders, drow (elves) |
-| Chaos, Destruction, Evil, Trickery | Goblins, hobgoblins |
-| Chaos, Destruction, Evil, Plant | Yuan-ti |
-| Destruction, Evil, War, Water | Evil aquatic creatures |
-| Evil, Law, Strength, War | Sahuagin |
-| Animal, Plant, Water | Lizardfolk |
-| Destruction, Knowledge, Magic, Protection | Nagas |
-| Evil, Law, Strength, Travel | Xill |
-| Animal, Healing, Plant, Sun | Centaur |
 
 ### 2/17/06 Page 6
 

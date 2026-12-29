@@ -485,7 +485,6 @@ When you are running a published adventure, this preparation often amounts to re
 If you are designing an adventure on your own, your preparation requires (obviously) a lot more time. This preparation might include any of the following elements.
 
 - Maps of the area (large scale) and of specific smaller areas where encounters are likely to occur. These can be as simple and sketchy or as detailed as you like.
-
 - A key to the map or maps detailing special areas and what might be encountered in each one, including foes, allies, treasure, traps, environmental situations, and possibly even descriptions of what the PCs see, hear, and experience upon entering an area.
 - NPC listings that include their statistics and notes on their potential reactions.
 - Bookmarks in the rulebooks (or notes listing page numbers) for rules that might need to be referenced.
@@ -749,7 +748,7 @@ Diagonal Movement When moving diagonally on a grid, the first square moved count
 
 Armor and Encumbrance The Player’s Handbook explains the effect of armor and encumbrance on creatures with base speeds of 20 feet or 30 feet. The table below provides reduced speed figures for all base speeds from 20 feet to 100 feet (in 10-foot increments).
 
-| Base Speed | Reduced Speed | Base Speed Reduced |  |
+| Base Speed | Reduced Speed | Base Speed Reduced | Speed |
 | --- | --- | --- | --- |
 | 20 ft. | 15 ft. | 70 ft. | 50 ft. |
 | 30 ft. | 20 ft. | 80 ft. | 55 ft. |
@@ -773,19 +772,22 @@ Move Backward: The ability to move backward without turning around.
 
 Table 2–1: Maneuverability
 
-|  | Perfect<br>(Will-o’-wisp) | Good<br>(Beholder) |
-| --- | --- | --- |
-| Minimum forward speed | None | None |
-| Hover | Yes | Yes |
-| Move backward | Yes | Yes |
-| Reverse | Free | –5 ft. |
-| Turn | Any | 90º/5 ft. |
-| Turn in place | Any | +90º/–5 |
-| Maximum turn | Any | Any |
-| Up angle | Any | Any |
-| Up speed | Full | Half |
-| Down angle | Any | Any |
-| Down speed | Double | Double |
+Maneuverability and Example Creature
+
+|  | Perfect<br>(Will-o’-wisp) | Good<br>(Beholder) | Average<br>(Gargoyle) | Poor<br>(Wyvern) | Clumsy<br>(Manticore) |
+| --- | --- | --- | --- | --- | --- |
+| Minimum forward speed | None | None | Half | Half | Half |
+| Hover | Yes | Yes | No | No | No |
+| Move backward | Yes | Yes | No | No | No |
+| Reverse | Free | –5 ft. | No | No | No |
+| Turn | Any | 90º/5 ft. | 45º/5 ft.<br>ft. +45º/–5 ft. | 45º/5 ft.<br>No | 45º/10 ft.<br>No |
+| Turn in place | Any | +90º/–5 |  |  |  |
+| Maximum turn | Any | Any | 90º | 45º | 45º |
+| Up angle | Any | Any | 60º | 45º | 45º |
+| Up speed | Full | Half | Half | Half | Half |
+| Down angle | Any | Any | Any | 45º | 45º |
+| Down speed | Double | Double | Double | Double | Double |
+|  |  |  | 5 ft. | 10 ft. | 20 ft. |
 
 Between down and up
 
@@ -816,22 +818,6 @@ Sometimes a chase occurs overland and could last all day, with the two sides onl
 ## MOVING AROUND IN SQUARES
 
 The characters are all within a corridor only 5 feet wide. A fighter stands at the end of the corridor, at a dead end. He’s been poisoned and is dying. The cleric wants to get at the fighter to help, but two other characters are between them. Thus, there’s no way for the cleric to get next to the fighter and cast neutralize poison. You can rule that it’s okay for the cleric to squeeze past the characters who are in the way, cast the spell, and then move back to where she previously stood. In general, when the characters aren’t engaged in round-byround combat, they should be able to move anywhere and in any manner that you can imagine real people could. A 5-foot square, for instance, can hold several characters; they just can’t all fight effectively in that small space. The rules for movement of miniatures are important for combat, but outside combat they can impose unnecessary hindrances on character activities.
-
-Maneuverability and Example Creature
-
-| Average<br>(Gargoyle) | Poor<br>(Wyvern) | Clumsy<br>(Manticore) |
-| --- | --- | --- |
-| Half | Half | Half |
-| No | No | No |
-| No | No | No |
-| No | No | No |
-| 45º/5 ft.<br>+45º/–5 ft. | 45º/5 ft.<br>No | 45º/10 ft.<br>No |
-| 90º | 45º | 45º |
-| 60º | 45º | 45º |
-| Half | Half | Half |
-| Any | 45º | 45º |
-| Double | Double | Double |
-| 5 ft. | 10 ft. | 20 ft. |
 
 # BONUS TYPES
 
@@ -1141,7 +1127,7 @@ Table 2–3: Decreasing Weapon Damage by Size
 | 2d6 | 1d10 | 1d8 | 1d6 | 1d4 |
 | 2d8 | 2d6 | 1d10 | 1d8 | 1d6 |
 | 2d10 | 2d8 | 2d6 | 1d10 | 1d8 |
-| A weapon<br>than 1 point of damage have no effect. Once a weapon only deals 1<br>point of damage, it’s not a weapon if it shrinks further. | can only decrease | in size so | far. Weapons that | deal |
+| A weapon<br>than 1 point of damage have no effect. Once a weapon only deals 1<br>point of damage, it’s not a weapon if it shrinks further. | can only decrease | in size so | far. Weapons that | deal less |
 
 ## SPLASH WEAPONS
 
@@ -1167,7 +1153,7 @@ VARIANT: SOFTER CRITICAL HITS Instead of making critical hits more lethal, you c
 | 20 | — | ×2 | — |
 | 19–20 | 20 | ×3 | ×2 |
 | 18–20 | 19–20 | ×4 | ×3 |
-| This variant makes feats<br>ranges less valuable, it slightly decreases the value of a monster’s<br>immunity to critical hits, and it reduces randomness in combat. | and | magical powers that | improve |
+| This variant makes feats<br>ranges less valuable, it slightly decreases the value of a monster’s<br>immunity to critical hits, and it reduces randomness in combat. | and | magical powers that | improve threat |
 
 VARIANT: CRITICAL MISSES (FUMBLES) If you want to model the chance that in combat a character could fumble his weapon, then when a player rolls a 1 on his attack roll, have him make a DC 10 Dexterity check. If he fails, his character fumbles. You need to decide what it means to fumble, but in general, that character should probably lose a turn of activity as he regains his balance, picks up a dropped weapon, clears his head, steadies himself, or whatever. Fumbles are not appropriate to all games. They can add excitement or interest to combat, but they can also detract from the fun. They certainly add more randomness to combat. Add this variant rule only after careful consideration.
 
@@ -1286,12 +1272,55 @@ Riding: Soveliss rides his horse along rocky terrain, making no roll to perform 
 
 ### Table 2–5: Difficulty Class Examples
 
-| DC | Example |
-| --- | --- |
-| –10 | Hear the sounds of a pitched battle |
-| 0 | Track ten hill giants across a muddy field |
-| 5 | Climb a knotted rope |
-| 5 | Hear people talking on the other side of a door |
+| DC | Example | Roll (Key Ability) | Who Could Do It |
+| --- | --- | --- | --- |
+| –10 | Hear the sounds of a pitched battle | Listen (Wis) | A commoner on the other side of a stone wall |
+| 0 | Track ten hill giants across a muddy field | Search (Int) | The village fool hustling at full speed at night |
+| 5 | Climb a knotted rope | Climb (Str) | An average human carrying a 75-pound pack |
+| 5 | Hear people talking on the other side of a door | Listen (Wis) | An absent-minded sage being distracted by allies |
+|  |  | Balance (Dex) | A 1st-level rogue |
+|  |  | Search (Int) | A 1st-level commoner |
+|  |  | Search (Int) | A 1st-level commoner |
+|  |  | Use Rope (Dex) | A 1st-level commoner |
+|  |  | Gather Information (Cha) | A 1st-level commoner |
+|  |  | — (Str or Dex) | A 1st-level commoner |
+|  |  | Appraise (Int) | A 1st-level rogue |
+|  |  | Will save (Wis) | A 1st-level wizard or a low-level fighter |
+|  |  | — (Str) | A fighter |
+|  |  | Heal (Wis) | A 1st-level cleric |
+|  |  | Diplomacy (Cha) | A 1st-level paladin |
+|  |  | Jump (Str) | A 1st-level fighter |
+|  |  | Tumble (Dex) | A low-level monk |
+|  |  | Bluff (Cha) | A 1st-level rogue |
+|  |  | Spellcraft (Int) | A wizard (but not anyone untrained in spells) |
+|  |  | Will save (Wis) | A low-level monk or a high-level fighter |
+|  |  | — (Str) | An enraged half-orc barbarian |
+|  |  | Concentration (Con) | A low-level wizard |
+|  |  | Search (Int) | A smart, 1st-level half-elf rogue |
+|  |  | — (Int) | A low-level wizard with Int 12 or higher |
+|  |  | Spot (Wis) | A low-level ranger |
+|  |  | Open Lock (Dex) | A dexterous, 1st-level halfling rogue (but not anyone<br>untrained at picking locks) |
+|  |  | Gather Information (Cha) | A low-level bard |
+|  |  | Reflex save (Dex) | A mid-level rogue or a high-level paladin |
+|  |  | Balance (Dex) | A low-level rogue |
+|  |  | Handle Animal (Cha) | A mid-level ranger |
+|  |  | Move Silently (Dex) | A low-level rogue |
+|  |  | Escape Artist (Dex) | A low-level rogue |
+|  |  | Melee attack (Str) | A mid-level fighter |
+|  |  | Fortitude save (Con) | A high-level fighter |
+|  |  | Ranged attack (Dex) | A high-level fighter |
+|  |  | Sense Motive (Wis) | A mid-level rogue |
+|  |  | Diplomacy (Cha) | A high-level bard |
+|  |  | Gather Information (Cha) | A high-level bard |
+|  |  | Jump (Str) | A 20th-level ranger wearing light armor or a mid-level<br>barbarian wearing light armor (who really only needs<br>a 22 because his speed is higher) |
+|  |  | Disable Device (Int) | A high-level rogue (but not anyone of another class) |
+|  |  | Search (Int) | A high-level rogue |
+|  |  | — (Str) | A fire giant |
+|  |  | Wild empathy (Cha) | A high-level druid (and only a druid or ranger) |
+|  |  | Climb (Str) | A high-level barbarian |
+|  |  | Decipher Script (Int) | A high-level wizard |
+|  |  | Open Lock (Dex) | A high-level rogue |
+|  |  | Survival (Wis)<br>opposed but sometimes<br>roll. The ability that modifies the roll is in parentheses. A “—” in this<br>or ability column means<br>base save bonuses, or base attack bonuses apply. | A 20th-level ranger who has maxed out his Survival<br>skill and has been fighting goblinoids as his<br>favored enemy since 1st level<br>a saving throw, an ability check, or even an attack<br>that the check is an ability check and no skill ranks, |
 
 <table>
 <tr>
@@ -1453,56 +1482,6 @@ Riding: Soveliss rides his horse along rocky terrain, making no roll to perform 
 | 43 | Track a goblin that passed over hard rocks<br>a week ago, and it snowed yesterday |
 
 1 This number is actually the average roll on the opponent’s check rather than a fixed number. 2 Actual DC may be higher or lower depending on the caster user. 3 This is the target’s adjusted Armor Class. DC: The number a character needs to roll to succeed. Example: An example of a task with that DC. Roll (Key Ability): The roll the character makes, usually a skill
-
-| Roll (Key Ability) | Who Could Do It |
-| --- | --- |
-| Listen (Wis) | A commoner on the other side of a stone wall |
-| Search (Int) | The village fool hustling at full speed at night |
-| Climb (Str) | An average human carrying a 75-pound pack |
-| Listen (Wis) | An absent-minded sage being distracted by allies |
-| Balance (Dex) | A 1st-level rogue |
-| Search (Int) | A 1st-level commoner |
-| Search (Int) | A 1st-level commoner |
-| Use Rope (Dex) | A 1st-level commoner |
-| Gather Information (Cha) | A 1st-level commoner |
-| — (Str or Dex) | A 1st-level commoner |
-| Appraise (Int) | A 1st-level rogue |
-| Will save (Wis) | A 1st-level wizard or a low-level fighter |
-| — (Str) | A fighter |
-| Heal (Wis) | A 1st-level cleric |
-| Diplomacy (Cha) | A 1st-level paladin |
-| Jump (Str) | A 1st-level fighter |
-| Tumble (Dex) | A low-level monk |
-| Bluff (Cha) | A 1st-level rogue |
-| Spellcraft (Int) | A wizard (but not anyone untrained in spells) |
-| Will save (Wis) | A low-level monk or a high-level fighter |
-| — (Str) | An enraged half-orc barbarian |
-| Concentration (Con) | A low-level wizard |
-| Search (Int) | A smart, 1st-level half-elf rogue |
-| — (Int) | A low-level wizard with Int 12 or higher |
-| Spot (Wis) | A low-level ranger |
-| Open Lock (Dex) | A dexterous, 1st-level halfling rogue (but not anyone<br>untrained at picking locks) |
-| Gather Information (Cha) | A low-level bard |
-| Reflex save (Dex) | A mid-level rogue or a high-level paladin |
-| Balance (Dex) | A low-level rogue |
-| Handle Animal (Cha) | A mid-level ranger |
-| Move Silently (Dex) | A low-level rogue |
-| Escape Artist (Dex) | A low-level rogue |
-| Melee attack (Str) | A mid-level fighter |
-| Fortitude save (Con) | A high-level fighter |
-| Ranged attack (Dex) | A high-level fighter |
-| Sense Motive (Wis) | A mid-level rogue |
-| Diplomacy (Cha) | A high-level bard |
-| Gather Information (Cha) | A high-level bard |
-| Jump (Str) | A 20th-level ranger wearing light armor or a mid-level<br>barbarian wearing light armor (who really only needs<br>a 22 because his speed is higher) |
-| Disable Device (Int) | A high-level rogue (but not anyone of another class) |
-| Search (Int) | A high-level rogue |
-| — (Str) | A fire giant |
-| Wild empathy (Cha) | A high-level druid (and only a druid or ranger) |
-| Climb (Str) | A high-level barbarian |
-| Decipher Script (Int) | A high-level wizard |
-| Open Lock (Dex) | A high-level rogue |
-| Survival (Wis)<br>opposed but sometimes<br>roll. The ability that modifies the roll is in parentheses. A “—” in this<br>ability column means<br>base save bonuses, or base attack bonuses apply. | A 20th-level ranger who has maxed out his Survival<br>skill and has been fighting goblinoids as his<br>favored enemy since 1st level<br>a saving throw, an ability check, or even an attack<br>that the check is an ability check and no skill ranks, |
 
 Who Could Do It: An example of a character that would have about a 50% chance to succeed. When this entry names a character by class, it assumes that the character has the skill in question. (Other check, characters might have a better or worse chance to succeed.)
 
@@ -1824,73 +1803,56 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 
 ### Table 2–6: Experience Point Awards (Single Monster)
 
-| Character |  |  | —–————————————————————— |  | Challenge | Rating |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | CR 1 | CR 2 | CR 3 | CR 4 | CR 5 | CR 6 |
-| 1st–3rd | 300 | 600 | 900 | 1,350 | 1,800 | 2,700 |
-| 4th | 300 | 600 | 800 | 1,200 | 1,600 | 2,400 |
-| 5th | 300 | 500 | 750 | 1,000 | 1,500 | 2,250 |
-| 6th | 300 | 450 | 600 | 900 | 1,200 | 1,800 |
-| 7th | 263 | 350 | 525 | 700 | 1,050 | 1,400 |
-| 8th | 200 | 300 | 400 | 600 | 800 | 1,200 |
-| 9th | * | 225 | 338 | 450 | 675 | 900 |
-| 10th | * | * | 250 | 375 | 500 | 750 |
-| 11th | * | * | * | 275 | 413 | 550 |
-| 12th | * | * | * | * | 300 | 450 |
-| 13th | * | * | * | * | * | 325 |
-| 14th | * | * | * | * | * | * |
-| 15th | * | * | * | * | * | * |
-| 16th | * | * | * | * | * | * |
-| 17th | * | * | * | * | * | * |
-| 18th | * | * | * | * | * | * |
-| 19th | * | * | * | * | * | * |
-| 20th | * | * | * | * | * | * |
+| Character |  |  | —–————————————————————— |  | Challenge | Rating |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | CR 1 | CR 2 | CR 3 | CR 4 | CR 5 | CR 6 | CR 7 | CR 8 | CR 9 | CR 10 |
+| 1st–3rd | 300 | 600 | 900 | 1,350 | 1,800 | 2,700 | 3,600 | 5,400 | 7,200 | 10,800 |
+| 4th | 300 | 600 | 800 | 1,200 | 1,600 | 2,400 | 3,200 | 4,800 | 6,400 | 9,600 |
+| 5th | 300 | 500 | 750 | 1,000 | 1,500 | 2,250 | 3,000 | 4,500 | 6,000 | 9,000 |
+| 6th | 300 | 450 | 600 | 900 | 1,200 | 1,800 | 2,700 | 3,600 | 5,400 | 7,200 |
+| 7th | 263 | 350 | 525 | 700 | 1,050 | 1,400 | 2,100 | 3,150 | 4,200 | 6,300 |
+| 8th | 200 | 300 | 400 | 600 | 800 | 1,200 | 1,600 | 2,400 | 3,600 | 4,800 |
+| 9th | * | 225 | 338 | 450 | 675 | 900 | 1,350 | 1,800 | 2,700 | 4,050 |
+| 10th | * | * | 250 | 375 | 500 | 750 | 1,000 | 1,500 | 2,000 | 3,000 |
+| 11th | * | * | * | 275 | 413 | 550 | 825 | 1,100 | 1,650 | 2,200 |
+| 12th | * | * | * | * | 300 | 450 | 600 | 900 | 1,200 | 1,800 |
+| 13th | * | * | * | * | * | 325 | 488 | 650 | 975 | 1,300 |
+| 14th | * | * | * | * | * | * | 350 | 525 | 700 | 1,050 |
+| 15th | * | * | * | * | * | * | * | 375 | 563 | 750 |
+| 16th | * | * | * | * | * | * | * | * | 400 | 600 |
+| 17th | * | * | * | * | * | * | * | * | * | 425 |
+| 18th | * | * | * | * | * | * | * | * | * | * |
+| 19th | * | * | * | * | * | * | * | * | * | * |
+| 20th | * | * | * | * | * | * | * | * | * | * |
 
 —–———————––——————————————
 
-| Character |  |  | —–————————————————————— |  | Challenge | Rating |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | CR 11 | CR 12 | CR 13 | CR 14 | CR 15 | CR 16 |
-| 1st–3rd | ** | ** | ** | ** | ** | ** |
-| 4th | 12,800 | ** | ** | ** | ** | ** |
-| 5th | 12,000 | 18,000 | ** | ** | ** | ** |
-| 6th | 10,800 | 14,400 | 21,600 | ** | ** | ** |
-| 7th | 8,400 | 12,600 | 16,800 | 25,200 | ** | ** |
-| 8th | 7,200 | 9,600 | 14,400 | 19,200 | 28,800 | ** |
-| 9th | 5,400 | 8,100 | 10,800 | 16,200 | 21,600 | 32,400 |
-| 10th | 4,500 | 6,000 | 9,000 | 12,000 | 18,000 | 24,000 |
-| 11th | 3,300 | 4,950 | 6,600 | 9,900 | 13,200 | 19,800 |
-| 12th | 2,400 | 3,600 | 5,400 | 7,200 | 10,800 | 14,400 |
-| 13th | 1,950 | 2,600 | 3,900 | 5,850 | 7,800 | 11,700 |
-| 14th | 1,400 | 2,100 | 2,800 | 4,200 | 6,300 | 8,400 |
-| 15th | 1,125 | 1,500 | 2,250 | 3,000 | 4,500 | 6,750 |
-| 16th | 800 | 1,200 | 1,600 | 2,400 | 3,200 | 4,800 |
-| 17th | 638 | 850 | 1,275 | 1,700 | 2,550 | 3,400 |
-| 18th | 450 | 675 | 900 | 1,350 | 1,800 | 2,700 |
-| 19th | * | 475 | 713 | 950 | 1,425 | 1,900 |
-| 20th | * | * | 500 | 750 | 1,000 | 1,500 |
-| For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the |
+* * * *
 
-| CR 7 | CR 8 | CR 9 | CR 10 |
-| --- | --- | --- | --- |
-| 3,600 | 5,400 | 7,200 | 10,800 |
-| 3,200 | 4,800 | 6,400 | 9,600 |
-| 3,000 | 4,500 | 6,000 | 9,000 |
-| 2,700 | 3,600 | 5,400 | 7,200 |
-| 2,100 | 3,150 | 4,200 | 6,300 |
-| 1,600 | 2,400 | 3,600 | 4,800 |
-| 1,350 | 1,800 | 2,700 | 4,050 |
-| 1,000 | 1,500 | 2,000 | 3,000 |
-| 825 | 1,100 | 1,650 | 2,200 |
-| 600 | 900 | 1,200 | 1,800 |
-| 488 | 650 | 975 | 1,300 |
-| 350 | 525 | 700 | 1,050 |
-| * | 375 | 563 | 750 |
-| * | * | 400 | 600 |
-| * | * | * | 425 |
-| * | * | * | * |
-| * | * | * | * |
-| * | * | * | * |
+* * * *
+
+| Character |  |  | —–————————————————————— |  | Challenge | Rating |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | CR 11 | CR 12 | CR 13 | CR 14 | CR 15 | CR 16 | CR 17 | CR 18 | CR 19 | CR 20 |
+| 1st–3rd | ** | ** | ** | ** | ** | ** | ** | ** | ** | ** |
+| 4th | 12,800 | ** | ** | ** | ** | ** | ** | ** | ** | ** |
+| 5th | 12,000 | 18,000 | ** | ** | ** | ** | ** | ** | ** | ** |
+| 6th | 10,800 | 14,400 | 21,600 | ** | ** | ** | ** | ** | ** | ** |
+| 7th | 8,400 | 12,600 | 16,800 | 25,200 | ** | ** | ** | ** | ** | ** |
+| 8th | 7,200 | 9,600 | 14,400 | 19,200 | 28,800 | ** | ** | ** | ** | ** |
+| 9th | 5,400 | 8,100 | 10,800 | 16,200 | 21,600 | 32,400 | ** | ** | ** | ** |
+| 10th | 4,500 | 6,000 | 9,000 | 12,000 | 18,000 | 24,000 | 36,000 | ** | ** | ** |
+| 11th | 3,300 | 4,950 | 6,600 | 9,900 | 13,200 | 19,800 | 26,400 | 39,600 | ** | ** |
+| 12th | 2,400 | 3,600 | 5,400 | 7,200 | 10,800 | 14,400 | 21,600 | 28,800 | 43,200 | ** |
+| 13th | 1,950 | 2,600 | 3,900 | 5,850 | 7,800 | 11,700 | 15,600 | 23,400 | 31,200 | 46,800 |
+| 14th | 1,400 | 2,100 | 2,800 | 4,200 | 6,300 | 8,400 | 12,600 | 16,800 | 25,200 | 33,600 |
+| 15th | 1,125 | 1,500 | 2,250 | 3,000 | 4,500 | 6,750 | 9,000 | 13,500 | 18,000 | 27,000 |
+| 16th | 800 | 1,200 | 1,600 | 2,400 | 3,200 | 4,800 | 7,200 | 9,600 | 14,400 | 19,200 |
+| 17th | 638 | 850 | 1,275 | 1,700 | 2,550 | 3,400 | 5,100 | 7,650 | 10,200 | 15,300 |
+| 18th | 450 | 675 | 900 | 1,350 | 1,800 | 2,700 | 3,600 | 5,400 | 8,100 | 10,800 |
+| 19th | * | 475 | 713 | 950 | 1,425 | 1,900 | 2,850 | 3,800 | 5,700 | 8,550 |
+| 20th | * | * | 500 | 750 | 1,000 | 1,500 | 2,000 | 3,000 | 4,000 | 6,000 |
+| For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the desired | CR. Thus, a<br>provide.<br>than the character’s level, since an encounter with<br>the character’s level. If the party is taking on<br>carefully about the awards rather than just taking | CR 21 reward equals | double | the CR 19 |
 
 —–———————––——————————————
 
@@ -1899,28 +1861,6 @@ Bold numbers indicate the amount of XP that a standard encounter for a party of 
 - The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards, page 39. ** The table doesn’t support awards for encounters eight or more Challenge Ratings higher than challenges that far above their level, something strange is going on, and the DM needs to think them off a table. See Assigning Ad Hoc XP Awards, page 39.
 
 base CR to its total class levels to get its overall CR. For example, a centaur is CR 1, so a centaur who’s also a 7th-level Creature ranger is CR 8. Dwarf warrior Since NPC classes (see Chapter 5: Campaigns) are weaker than Dwarf fighter PC classes, levels in an NPC class contribute less to a creature’s CR Orc warrior than levels in a PC class. For an NPC with an NPC class, determine Orc fighter her Challenge Rating as if she had a PC class with one less level. Drow warrior For a creature with monster levels in addition to NPC class levels, Drow fighter add the NPC levels –1 to the creature’s base CR (always adding at Ogre warrior 1 least 1). Ogre fighter 1 For example, when adding class levels to some sample charac- 1 The ogre with ters, the resulting CRs would be as given in the following table. retain their original Remember that warrior is an NPC class, and fighter is a PC class. monster levels.
-
-| CR 17 | CR 18 | CR 19 | CR 20 |
-| --- | --- | --- | --- |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| ** | ** | ** | ** |
-| 36,000 | ** | ** | ** |
-| 26,400 | 39,600 | ** | ** |
-| 21,600 | 28,800 | 43,200 | ** |
-| 15,600 | 23,400 | 31,200 | 46,800 |
-| 12,600 | 16,800 | 25,200 | 33,600 |
-| 9,000 | 13,500 | 18,000 | 27,000 |
-| 7,200 | 9,600 | 14,400 | 19,200 |
-| 5,100 | 7,650 | 10,200 | 15,300 |
-| 3,600 | 5,400 | 8,100 | 10,800 |
-| 2,850 | 3,800 | 5,700 | 8,550 |
-| 2,000 | 3,000 | 4,000 | 6,000 |
-| Thus, a<br>provide.<br>than the character’s level, since an encounter with<br>the character’s level. If the party is taking on<br>carefully about the awards rather than just taking | CR 21 reward equals | double | the CR 19 |
 
 —————— Class Levels ——————
 
@@ -2868,61 +2808,64 @@ Table 3–4: Average Treasure Results
 
 ### Table 3–5: Treasure
 
-| Level | d% | –— Coins –— | d% |
-| --- | --- | --- | --- |
-| 1st | 01–14 | — | 01–90 |
-|  | 15–29 | 1d6×1,000 cp | 91–95 |
-|  | 30–52 | 1d8×100 sp | 96–100 |
-|  | 53–95 | 2d8×10 gp |  |
-|  | 96–100 | 1d4×10 pp |  |
-| 2nd | 01–13 | — | 01–81 |
-|  | 14–23 | 1d10×1,000 cp | 82–95 |
-|  | 24–43 | 2d10×100 sp | 96–100 |
-|  | 44–95 | 4d10×10 gp |  |
-|  | 96–100 | 2d8×10 pp |  |
-| 3rd | 01–11 | — | 01–77 |
-|  | 12–21 | 2d10×1,000 cp | 78–95 |
-|  | 22–41 | 4d8×100 sp | 96–100 |
-|  | 42–95 | 1d4×100 gp |  |
-|  | 96–100 | 1d10×10 pp |  |
-| 4th | 01–11 | — | 01–70 |
-|  | 12–21 | 3d10×1,000 cp | 71–95 |
-|  | 22–41 | 4d12×1,000 sp | 96–100 |
-|  | 42–95 | 1d6×100 gp |  |
-|  | 96–100 | 1d8×10 pp |  |
-| 5th | 01–10 | — | 01–60 |
-|  | 11–19 | 1d4×10,000 cp | 61–95 |
-|  | 20–38 | 1d6×1,000 sp | 96–100 |
-|  | 39–95 | 1d8×100 gp |  |
-|  | 96–100 | 1d10×10 pp |  |
-| 6th | 01–10 | — | 01–56 |
-|  | 11–18 | 1d6×10,000 cp | 57–92 |
-|  | 19–37 | 1d8×1,000 sp | 93–100 |
-|  | 38–95 | 1d10×100 gp |  |
-|  | 96–100 | 1d12×10 pp |  |
-| 7th | 01–11 | — | 01–48 |
-|  | 12–18 | 1d10×10,000 cp | 49–88 |
-|  | 19–35 | 1d12×1,000 sp | 89–100 |
-|  | 36–93 | 2d6×100 gp |  |
-|  | 94–100 | 3d4×10 pp |  |
-| 8th | 01–10 | — | 01–45 |
-|  | 11–15 | 1d12×10,000 cp | 46–85 |
-|  | 16–29 | 2d6×1,000 sp | 86–100 |
-|  | 30–87 | 2d8×100 gp |  |
-|  | 88–100 | 3d6×10 pp |  |
-| 9th | 01–10 | — | 01–40 |
-|  | 11–15 | 2d6×10,000 cp | 41–80 |
-|  | 16–29 | 2d8×1,000 sp | 81–100 |
-|  | 30–85 | 5d4×100 gp |  |
-|  | 86–100 | 2d12×10 pp |  |
-| 10th | 01–10 | — | 01–35 |
-|  | 11–24 | 2d10×1,000 sp | 36–79 |
-|  | 25–79 | 6d4×100 gp | 80–100 |
-|  | 80–100 | 5d6×10 pp |  |
-| 11th | 01–08 | — | 01–24 |
-|  | 09–14 | 3d10×1,000 sp | 25–74 |
-|  | 15–75 | 4d8×100 gp | 75–100 |
-|  | 76–100 | 4d10×10 pp |  |
+1d4 art 92–100 1 medium
+
+| Level | d% | –— Coins –— | d% |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1st | 01–14 | — | 01–90 |  |  |  |
+|  | 15–29 | 1d6×1,000 cp | 91–95 |  |  |  |
+|  | 30–52 | 1d8×100 sp | 96–100 |  |  |  |
+|  | 53–95 | 2d8×10 gp |  |  |  |  |
+|  | 96–100 | 1d4×10 pp |  |  |  |  |
+| 2nd | 01–13 | — | 01–81 |  |  |  |
+|  | 14–23 | 1d10×1,000 cp | 82–95 |  |  |  |
+|  | 24–43 | 2d10×100 sp | 96–100 |  |  |  |
+|  | 44–95 | 4d10×10 gp |  |  |  |  |
+|  | 96–100 | 2d8×10 pp |  |  |  |  |
+| 3rd | 01–11 | — | 01–77 |  |  |  |
+|  | 12–21 | 2d10×1,000 cp | 78–95 |  |  |  |
+|  | 22–41 | 4d8×100 sp | 96–100 |  |  |  |
+|  | 42–95 | 1d4×100 gp |  |  |  |  |
+|  | 96–100 | 1d10×10 pp |  |  |  |  |
+| 4th | 01–11 | — | 01–70 |  |  |  |
+|  | 12–21 | 3d10×1,000 cp | 71–95 |  |  |  |
+|  | 22–41 | 4d12×1,000 sp | 96–100 |  |  |  |
+|  | 42–95 | 1d6×100 gp |  |  |  |  |
+|  | 96–100 | 1d8×10 pp |  |  |  |  |
+| 5th | 01–10 | — | 01–60 |  |  |  |
+|  | 11–19 | 1d4×10,000 cp | 61–95 |  |  |  |
+|  | 20–38 | 1d6×1,000 sp | 96–100 |  |  |  |
+|  | 39–95 | 1d8×100 gp |  |  |  |  |
+|  | 96–100 | 1d10×10 pp |  |  |  |  |
+| 6th | 01–10 | — | 01–56 |  |  |  |
+|  | 11–18 | 1d6×10,000 cp | 57–92 |  |  |  |
+|  | 19–37 | 1d8×1,000 sp | 93–100 |  |  |  |
+|  | 38–95 | 1d10×100 gp |  |  |  |  |
+|  | 96–100 | 1d12×10 pp |  |  |  |  |
+| 7th | 01–11 | — | 01–48 |  |  |  |
+|  | 12–18 | 1d10×10,000 cp | 49–88 |  |  |  |
+|  | 19–35 | 1d12×1,000 sp | 89–100 |  |  |  |
+|  | 36–93 | 2d6×100 gp |  |  |  |  |
+|  | 94–100 | 3d4×10 pp |  |  |  |  |
+| 8th | 01–10 | — | 01–45 |  |  |  |
+|  | 11–15 | 1d12×10,000 cp | 46–85 |  |  |  |
+|  | 16–29 | 2d6×1,000 sp | 86–100 |  |  |  |
+|  | 30–87 | 2d8×100 gp |  |  |  |  |
+|  | 88–100 | 3d6×10 pp |  |  |  |  |
+| 9th | 01–10 | — | 01–40 |  |  |  |
+|  | 11–15 | 2d6×10,000 cp | 41–80 |  |  |  |
+|  | 16–29 | 2d8×1,000 sp | 81–100 |  |  |  |
+|  | 30–85 | 5d4×100 gp |  |  |  |  |
+|  | 86–100 | 2d12×10 pp |  |  |  |  |
+| 10th | 01–10 | — | 01–35 |  |  |  |
+|  |  |  |  | — | 01–40 | — |
+|  | 11–24 | 2d10×1,000 sp | 36–79 | 1d8 gems | 41–88 | 1d4 minor |
+|  | 25–79 | 6d4×100 gp | 80–100 | 1d6 art | 89–99 | 1 medium |
+|  | 80–100 | 5d6×10 pp |  |  | 100 | 1 major |
+| 11th | 01–08 | — | 01–24 | — | 01–31 | — |
+|  | 09–14 | 3d10×1,000 sp | 25–74 | 1d10 gems | 32–84 | 1d4 minor |
+|  | 15–75 | 4d8×100 gp | 75–100 | 1d6 art | 85–98 | 1 medium |
+|  | 76–100 | 4d10×10 pp |  |  | 99–100 | 1 major |
 
 | Goods | d% | Items |
 | --- | --- | --- |
@@ -2971,27 +2914,42 @@ Table 3–4: Average Treasure Results
 | 1d8 gems | 44–91 | 1d4 minor |
 | 1d4 art | 92–100 | 1 medium |
 
-| — | 01–40 | — |
-| --- | --- | --- |
-| 1d8 gems | 41–88 | 1d4 minor |
-| 1d6 art | 89–99 | 1 medium |
-|  | 100 | 1 major |
-| — | 01–31 | — |
-| 1d10 gems | 32–84 | 1d4 minor |
-| 1d6 art | 85–98 | 1 medium |
-|  | 99–100 | 1 major |
-
 Table 3–5: Treasure (cont.)
 
-| Level | d% | –— Coins –— |
-| --- | --- | --- |
-| 12th | 01–08 | — |
-|  | 09–14 | 3d12×1,000 sp |
-|  | 15–75 | 1d4×1,000 gp |
-|  | 76–100 | 1d4×100 pp |
-| 13th | 01–08 | — |
-|  | 09–75 | 1d4×1,000 gp |
-|  | 76–100 | 1d10×100 pp |
+| Level | d% | –— Coins –— | d% | Goods | d% | Items |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12th | 01–08 | — | 01–17 | — | 01–27 | — |
+|  | 09–14 | 3d12×1,000 sp | 18–70 | 1d10 gems | 28–82 | 1d6 minor |
+|  | 15–75 | 1d4×1,000 gp | 71–100 | 1d8 art | 83–97 | 1 medium |
+|  | 76–100 | 1d4×100 pp |  |  | 98–100 | 1 major |
+| 13th | 01–08 | — | 01–11 | — | 01–19 | — |
+|  | 09–75 | 1d4×1,000 gp | 12–66 | 1d12 gems | 20–73 | 1d6 minor |
+|  | 76–100 | 1d10×100 pp | 67–100 | 1d10 art | 74–95 | 1 medium |
+|  |  |  |  |  | 96–100 | 1 major |
+|  |  |  | 01–11 | — | 01–19 | — |
+|  |  |  | 12–66 | 2d8 gems | 20–58 | 1d6 minor |
+|  |  |  | 67–100 | 2d6 art | 59–92 | 1 medium |
+|  |  |  |  |  | 93–100 | 1 major |
+|  |  |  | 01–09 | — | 01–11 | — |
+|  |  |  | 10–65 | 2d10 gems | 12–46 | 1d10 minor |
+|  |  |  | 66–100 | 2d8 art | 47–90 | 1 medium |
+|  |  |  |  |  | 91–100 | 1 major |
+|  |  |  | 01–07 | — | 01–40 | — |
+|  |  |  | 08–64 | 4d6 gems | 41–46 | 1d10 minor |
+|  |  |  | 65–100 | 2d10 art | 47–90 | 1d3 medium |
+|  |  |  |  |  | 91–100 | 1 major |
+|  |  |  | 01–04 | — | 01–33 | — |
+|  |  |  | 05–63 | 4d8 gems | 34–83 | 1d3 medium |
+|  |  |  | 64–100 | 3d8 art | 84–100 | 1 major |
+|  |  |  | 01–04 | — | 01–24 | — |
+|  |  |  | 05–54 | 3d12 gems | 25–80 | 1d4 medium |
+|  |  |  | 55–100 | 3d10 art | 81–100 | 1 major |
+|  |  |  | 01–03 | — | 01–04 | — |
+|  |  |  | 04–50 | 6d6 gems | 05–70 | 1d4 medium |
+|  |  |  | 51–100 | 6d6 art | 71–100 | 1 major |
+|  |  |  | 01–02 | — | 01–25 | — |
+|  |  |  | 03–38 | 4d10 gems | 26–65 | 1d4 medium |
+|  |  |  | 39–100 | 7d6 art | 66–100 | 1d3 major |
 
 14th 01–08 —
 
@@ -3011,25 +2969,28 @@ Table 3–5: Treasure (cont.)
 
 75–100 3d4×100 pp
 
-| 17th | 01–03 | — |
-| --- | --- | --- |
-|  | 04–68 | 3d4×1,000 gp |
-|  | 69–100 | 2d10×100 pp |
-| 18th | 01–02 | — |
-|  | 03–65 | 3d6×1,000 gp |
-|  | 66–100 | 5d4×100 pp |
-| 19th | 01–02 | — |
-|  | 03–65 | 3d8×1,000 gp |
-|  | 66–100 | 3d10×100 pp |
-| 20th | 01–02 | — |
-|  | 03–65 | 4d8×1,000 gp |
-|  | 66–100 | 4d10×100 pp |
-| above | 20th level, use the | 20th-level row and then add |
-| Level | Magic Items |  |
-| 21st | +1 |  |
-| 22nd | +2 |  |
-| 23rd | +4 |  |
-| 24th | +6 |  |
+39–100 7d6 art 66–100 1d3 major
+
+| 17th | 01–03 | — |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 04–68 | 3d4×1,000 gp |  |  |  |  |
+|  | 69–100 | 2d10×100 pp |  |  |  |  |
+| 18th | 01–02 | — |  |  |  |  |
+|  | 03–65 | 3d6×1,000 gp |  |  |  |  |
+|  | 66–100 | 5d4×100 pp |  |  |  |  |
+| 19th | 01–02 | — |  |  |  |  |
+|  | 03–65 | 3d8×1,000 gp |  |  |  |  |
+|  | 66–100 | 3d10×100 pp |  |  |  |  |
+| 20th | 01–02 | — |  |  |  |  |
+|  | 03–65 | 4d8×1,000 gp |  |  |  |  |
+|  | 66–100 | 4d10×100 pp |  |  |  |  |
+| For treasures above | 20th level, use the | 20th-level row and then add |  |  |  |  |
+| Level | Magic Items |  |  |  |  |  |
+|  |  |  | Level | Magic Items | Level | Magic Items |
+| 21st | +1 |  | 25th | +9 | 28th | +23 |
+| 22nd | +2 |  | 26th | +12 | 29th | +31 |
+| 23rd | +4 |  | 27th | +17 | 30th | +42 |
+| 24th | +6 |  |  |  |  |  |
 
 ## BUILDING A TREASURE
 
@@ -3037,48 +2998,7 @@ You can use any of several methods for determining what ures to include in your 
 
 Random Treasures An easy approach is to determine treasure randomly using the treasure information given in the Monster Manual for each kind of creature. Some creatures have more than average treasure and some less. If you use this system, the kind of creatures in an adventure determines how rich the treasures are. An adventure with lots of intelligent creatures has higher than average treasure, and one with mostly oozes, vermin, and dire animals has poor treasure. Balance the treasure by balancing the kinds of creatures or simply by adjusting the treasures toward the average.
 
-| d% | Goods | d% | Items |
-| --- | --- | --- | --- |
-| 01–17 | — | 01–27 | — |
-| 18–70 | 1d10 gems | 28–82 | 1d6 minor |
-| 71–100 | 1d8 art | 83–97 | 1 medium |
-|  |  | 98–100 | 1 major |
-| 01–11 | — | 01–19 | — |
-| 12–66 | 1d12 gems | 20–73 | 1d6 minor |
-| 67–100 | 1d10 art | 74–95 | 1 medium |
-|  |  | 96–100 | 1 major |
-| 01–11 | — | 01–19 | — |
-| 12–66 | 2d8 gems | 20–58 | 1d6 minor |
-| 67–100 | 2d6 art | 59–92 | 1 medium |
-|  |  | 93–100 | 1 major |
-| 01–09 | — | 01–11 | — |
-| 10–65 | 2d10 gems | 12–46 | 1d10 minor |
-| 66–100 | 2d8 art | 47–90 | 1 medium |
-|  |  | 91–100 | 1 major |
-| 01–07 | — | 01–40 | — |
-| 08–64 | 4d6 gems | 41–46 | 1d10 minor |
-| 65–100 | 2d10 art | 47–90 | 1d3 medium |
-|  |  | 91–100 | 1 major |
-| 01–04 | — | 01–33 | — |
-| 05–63 | 4d8 gems | 34–83 | 1d3 medium |
-| 64–100 | 3d8 art | 84–100 | 1 major |
-| 01–04 | — | 01–24 | — |
-| 05–54 | 3d12 gems | 25–80 | 1d4 medium |
-| 55–100 | 3d10 art | 81–100 | 1 major |
-| 01–03 | — | 01–04 | — |
-| 04–50 | 6d6 gems | 05–70 | 1d4 medium |
-| 51–100 | 6d6 art | 71–100 | 1 major |
-| 01–02 | — | 01–25 | — |
-| 03–38 | 4d10 gems | 26–65 | 1d4 medium |
-| 39–100 | 7d6 art | 66–100 | 1d3 major |
-
 a number of random major items.
-
-| Level | Magic Items | Level | Magic Items |
-| --- | --- | --- | --- |
-| 25th | +9 | 28th | +23 |
-| 26th | +12 | 29th | +31 |
-| 27th | +17 | 30th | +42 |
 
 treasrefer in
 
@@ -5133,7 +5053,7 @@ Forest Terrain Features
 | Massive trees | — | 10% | 20% |
 | Light undergrowth | 50% | 70% | 50% |
 | Heavy undergrowth | — | 20% | 50% |
-| Trees: The most<br>obviously. Place a dot in the center of each square that you decide<br>has a tree in it, and don’t worry about the tree’s exact location within<br>the square. A creature standing in the same square as a tree gains a | important terrain | element in a forest | is the |
+| Trees: The most<br>obviously. Place a dot in the center of each square that you decide<br>has a tree in it, and don’t worry about the tree’s exact location within<br>the square. A creature standing in the same square as a tree gains a | important terrain | element in a forest | is the trees, |
 
 +2 bonus to Armor Class and a +1 bonus on Reflex saves (these bonuses don’t stack with cover bonuses from other sources). The presence of a tree doesn’t otherwise affect a creature’s fighting space, because it’s assumed that the creature is using the tree to its advantage when it can. The trunk of a typical tree has AC 4, hardness 5, and 150 hp. A DC 15 Climb check is sufficient to climb a tree.
 
@@ -5208,7 +5128,7 @@ Marsh Terrain Features
 | Deep bog | 5% | 20% |
 | Light undergrowth | 30% | 20% |
 | Heavy undergrowth | 10% | 20% |
-| Bogs: If a square is<br>standing water of about 1 foot in depth. It costs 2 squares of move-<br>ment to move into a square with a shallow bog, and the DC of | part of a | shallow bog, |
+| Bogs: If a square is<br>standing water of about 1 foot in depth. It costs 2 squares of move-<br>ment to move into a square with a shallow bog, and the DC of | part of a | shallow bog, it has deep mud or |
 
 Tumble checks in such a square increases by 2.
 
@@ -5280,7 +5200,7 @@ Hills Terrain Features
 | Steep slope | 20% | 50% |
 | Cliff | 5% | 10% |
 | Light undergrowth | 15% | 15% |
-| To draw hills terrain<br>tops and valleys to be, then surround them with rings of gradual<br>slope and steep slope squares. If you use cliffs, put them next to or<br>within steep slope squares. Finally, draw arrows pointing downhill. | quickly, | decide where |
+| To draw hills terrain<br>tops and valleys to be, then surround them with rings of gradual<br>slope and steep slope squares. If you use cliffs, put them next to or<br>within steep slope squares. Finally, draw arrows pointing downhill. | quickly, | decide where you want your hill- |
 
 Gradual Slope: This incline isn’t steep enough to affect movement, but characters gain a +1 bonus on melee attacks against foes downhill from them.
 
@@ -5427,7 +5347,7 @@ Desert Terrain Features
 | Light rubble | 5% | 30% | 10% |
 | Dense rubble | — | 30% | 5% |
 | Sand dunes | — | — | 50% |
-| Sample Warm Desert<br>d% Encounter | Encounter | Table (EL | 7)<br>Average |
+| Sample Warm Desert<br>d% Encounter | Encounter | Table (EL | 7)<br>Average EL |
 | 01–07 1 androsphinx |  |  | 9 |
 | 08–15 1 gynosphinx |  |  | 8 |
 | 16–23 1d3 lamias |  |  | 8 |
@@ -5495,7 +5415,7 @@ berm on the map by drawing two adjacent rows of steep slope Aquatic terrain does
 
 Fences: Wooden fences are generally used to contain livestock or impede oncoming soldiers. It costs an extra square of movement to cross a wooden fence. A stone fence provides a measure of
 
-| cover as<br>cross a fence<br>DC 15<br>but the rider | well, functioning as low walls. Mounted characters<br>without slowing their movement if they succeed<br>Ride check. If the check fails, the steed crosses the<br>falls out of the saddle. | can<br>on<br>fence, | Sample<br>d%<br>01–04<br>05–08 | Temperate Aquatic Encounter Table (EL<br>Encounter Average<br>1 juvenile bronze dragon<br>1 dragon turtle | 8)<br>9<br>9 |
+| cover as<br>cross a fence<br>a DC 15<br>but the rider | well, functioning as low walls. Mounted characters<br>without slowing their movement if they succeed<br>Ride check. If the check fails, the steed crosses the<br>falls out of the saddle. | can<br>on<br>fence, | Sample<br>d%<br>01–04<br>05–08 | Temperate Aquatic Encounter Table (EL<br>Encounter Average<br>1 juvenile bronze dragon<br>1 dragon turtle | 8)<br>EL<br>9<br>9 |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | 09–17 | 1 giant squid (animal) | 9 |
 | Sample<br>d% | Temperate Plains Encounter Table (EL 4)<br>Encounter Average | EL | 18–28<br>29–39 | 1 giant octopus (animal)<br>1d4+2 sea cats | 8<br>8 |
@@ -5505,12 +5425,12 @@ Fences: Wooden fences are generally used to contain livestock or impede oncoming
 | 14–19 | 1d3 locust swarms | 5 | 84–94 | 1 water naga | 7 |
 | 20–26 | 5th-level human paladin NPC | 5 | 95–100 | 1d4 merrow (ogre) | 6 |
 | 27–35 | 1d3 blink dogs | 4 |  |  |  |
-| 36–44 | 1d3 giant soldier ants | 4 | Flowing | Water: Large, placid rivers move at only a few |  |
-| 45–57 | 1d4+4 goblins | 4 | per hour, | so they function as still water for most purposes. |  |
-| 58–69 | 1d3 wererats (lycanthrope) | 4 | some rivers | and streams are swifter; anything floating in |  |
-| 70–78 | 1 vampire spawn | 4 | moves | downstream at a speed of 10 to 40 feet per round. |  |
-| 79–86 | 1 allip | 3 | fastest rapids | send swimmers bobbing downstream at 60 to | 90 |
-| 87–94<br>95–100 | 1 ankheg<br>1d3 gnolls | 3<br>3 | per round.<br>15), and | Fast rivers are always at least rough water (Swim<br>whitewater rapids are stormy water (Swim DC 20). |  |
+| 36–44 | 1d3 giant soldier ants | 4 | Flowing | Water: Large, placid rivers move at only a few | miles |
+| 45–57 | 1d4+4 goblins | 4 | per hour, | so they function as still water for most purposes. | But |
+| 58–69 | 1d3 wererats (lycanthrope) | 4 | some rivers | and streams are swifter; anything floating in | them |
+| 70–78 | 1 vampire spawn | 4 | moves | downstream at a speed of 10 to 40 feet per round. | The |
+| 79–86 | 1 allip | 3 | fastest rapids | send swimmers bobbing downstream at 60 to | 90 feet |
+| 87–94<br>95–100 | 1 ankheg<br>1d3 gnolls | 3<br>3 | per round.<br>15), and | Fast rivers are always at least rough water (Swim<br>whitewater rapids are stormy water (Swim DC 20). | DC |
 
 Other Plains Terrain Features: Occasional trees dot the landscape in many plains, although on battlefields they’re often felled to provide raw material for siege engines (described in Urban Features, page 99). Hedgerows (described in Marsh Terrain, page 88) are found in plains as well. Streams, generally 5 to 20 feet wide and 5 to 10 feet deep, are commonplace.
 
@@ -5652,13 +5572,29 @@ Fog Whether in the form of a low-lying cloud or a mist rising from the ground, f
 
 Table 3–24: Wind Effects
 
-| Wind | Wind | Ranged Attacks |
-| --- | --- | --- |
-| Force | Speed | Normal/Siege Weapons1 |
-| Light | 0–10 mph | —/— |
-| Moderate | 11–20 mph | —/— |
-| Strong | 21–30 mph | –2/— |
-| Severe | 31–50 mph | –4/— |
+| Wind | Wind | Ranged Attacks |  | Wind Effect | Fort Save |
+| --- | --- | --- | --- | --- | --- |
+| Force | Speed | Normal/Siege Weapons1 | Creature Size2 | on Creatures | DC |
+| Light | 0–10 mph | —/— | Any | None | — |
+| Moderate | 11–20 mph | —/— | Any | None | — |
+| Strong | 21–30 mph | –2/— | Tiny or smaller | Knocked down | 10 |
+|  |  |  | Small or larger | None |  |
+| Severe | 31–50 mph | –4/— |  |  |  |
+|  |  |  | Tiny | Blown away | 15 |
+|  |  |  | Small | Knocked down |  |
+|  |  |  | Medium | Checked |  |
+|  |  |  | Large or larger | None |  |
+|  |  |  | Small or smaller | Blown away | 18 |
+|  |  |  | Medium | Knocked down |  |
+|  |  |  | Large or Huge | Checked |  |
+|  |  |  | Gargantuan or Colossal | None |  |
+|  |  |  | Medium or smaller | Blown away | 20 |
+|  |  |  | Large | Knocked down |  |
+|  |  |  | Huge | Checked |  |
+|  |  |  | Gargantuan or Colossal | None |  |
+|  |  |  | Large or smaller | Blown away | 30 |
+|  |  |  | Huge | Knocked down |  |
+|  |  |  | Gargantuan or Colossal<br>as boulders tossed by giants. | Checked |  |
 
 Windstorm
 
@@ -5667,29 +5603,6 @@ Hurricane
 Tornado
 
 1 The siege weapon category includes ballista and catapult attacks as well
-
-|  | Wind Effect | Fort Save |
-| --- | --- | --- |
-| Creature Size2 | on Creatures | DC |
-| Any | None | — |
-| Any | None | — |
-| Tiny or smaller | Knocked down | 10 |
-| Small or larger | None |  |
-| Tiny | Blown away | 15 |
-| Small | Knocked down |  |
-| Medium | Checked |  |
-| Large or larger | None |  |
-| Small or smaller | Blown away | 18 |
-| Medium | Knocked down |  |
-| Large or Huge | Checked |  |
-| Gargantuan or Colossal | None |  |
-| Medium or smaller | Blown away | 20 |
-| Large | Knocked down |  |
-| Huge | Checked |  |
-| Gargantuan or Colossal | None |  |
-| Large or smaller | Blown away | 30 |
-| Huge | Knocked down |  |
-| Gargantuan or Colossal<br>as boulders tossed by giants. | Checked |  |
 
 51–74 mph Impossible/–4
 
@@ -5994,13 +5907,13 @@ Ram: This heavy pole is sometimes suspended from a movable scaffold that allows 
 
 Table 3–26: Siege Engines
 
-| Item | Cost | Damage |
-| --- | --- | --- |
-| Catapult, heavy | 800 gp | 6d6 |
-| Catapult, light | 550 gp | 4d6 |
-| Ballista | 500 gp | 3d8 |
-| Ram | 1,000 gp | 3d6* |
-| Siege tower | 2,000 gp | — |
+| Item | Cost | Damage | Critical | Range Increment | Typical Crew |
+| --- | --- | --- | --- | --- | --- |
+| Catapult, heavy | 800 gp | 6d6 | — | 200 ft. (100 ft. minimum) | 4 |
+| Catapult, light | 550 gp | 4d6 | — | 150 ft. (100 ft. minimum) | 2 |
+| Ballista | 500 gp | 3d8 | 19–20 | 120 ft. | 1 |
+| Ram | 1,000 gp | 3d6* | — | — | 10 |
+| Siege tower | 2,000 gp | — | — | — | 20 |
 
 Catapult Attack Modifiers Condition No line of sight to target square Successive shots (crew can see where most recent misses landed) Successive shots (crew can’t see where most recent misses landed, but observer is providing feedback) ing the ram stand in two adjacent columns of equal length, with the ram between them.
 
@@ -6017,14 +5930,6 @@ Crowds: Urban streets are often full of people going about their daily lives. In
 It takes 2 squares of movement to enter a square with crowds. The crowds provide cover for anyone who does so, enabling a Hide check and providing a bonus to Armor Class and on Reflex saves. Directing Crowds: It takes a DC 15 Diplomacy check or DC 20 Intimidate check to convince a crowd to move in a particular direction, and the crowd must be able to hear or see the character making the attempt. It takes a full-round action to make the Diplomacy check, but only a free action to make the Intimidate check. If two or more characters are trying to direct a crowd in different directions, they make opposed Diplomacy or Intimidate checks to determine whom the crowd listens to. The crowd ignores everyone if none of the characters’ check results beat the DCs given above.
 
 Above and beneath the Streets Adventurers often chase shadowy figures through the cityscape, and many PCs spend time on the run from the city watch. When a chase leads upward or downward from the city streets, here are some tips to keep things exciting.
-
-| Critical | Range Increment | Typical Crew |
-| --- | --- | --- |
-| — | 200 ft. (100 ft. minimum) | 4 |
-| — | 150 ft. (100 ft. minimum) | 2 |
-| 19–20 | 120 ft. | 1 |
-| — | — | 10 |
-| — | — | 20 |
 
 Modifier
 
@@ -6068,7 +5973,7 @@ Table 3–27: Buildings
 | Castle | 500,000 gp |
 | Huge castle | 1,000,000 gp |
 | Moat with bridge | 50,000 gp |
-| Simple House: This one- to three-room<br>has a thatched roof. | house is |
+| Simple House: This one- to three-room<br>has a thatched roof. | house is made of wood and |
 
 Grand House: This four- to ten-room house is made of wood and has a thatched roof. Mansion: This ten- to twenty-room residence has two or three stories and is made of wood and brick. It has a slate roof. Tower: This round or square, three-level tower is made of stone. Keep: This fortified stone building has fifteen to twenty-five rooms. Castle: A castle is a keep surrounded by a 15-foot stone wall with four towers. The wall is 10 feet thick. Huge Castle: A huge castle is a particularly large keep with numerous associated buildings (stables, forge, granaries, and so on) and an elaborate 20-foot-high wall that creates bailey and courtyard areas.
 
@@ -6399,7 +6304,7 @@ Charisma modifiers, this table allows for very low Leadership scores, but the ch
 | Failure | –1 |
 | Aloofness | –1 |
 | Cruelty | –2 |
-| Other modifiers may apply when the character tries<br>cohort: | to attract |
+| Other modifiers may apply when the character tries<br>cohort: | to attract a |
 | The Leader . . . | Modifier |
 | Has a familiar, special mount, or<br>animal companion | –2 |
 | Recruits a cohort of a different alignment | –1 |
@@ -6465,7 +6370,7 @@ Class Skills The adept’s class skills (and the key ability for each skill) are
 
 | 0 | 1st | 2nd | 3rd | 4th | 5th |
 | --- | --- | --- | --- | --- | --- |
-| 3<br>3 | 1<br>1 | —<br>— | —<br>— | —<br>— | —<br>— |
+| 3<br>familiar 3 | 1<br>1 | —<br>— | —<br>— | —<br>— | —<br>— |
 | 3 | 2 | — | — | — | — |
 | 3 | 2 | 0 | — | — | — |
 | 3 | 2 | 1 | — | — | — |
@@ -6827,47 +6732,47 @@ Increased Ability Scores: Some of the NPC’s ability scores increase at higher 
 | — | — | 98 | — | 98 | — | — | 98 | 98 | 98 | Doppelganger | –3 |
 | 99 | 99 | 99 | 99 | 99 | — | 99 | 99 | 99 | 99 | Wereboar (lycanthrope)1 | –1 |
 |  |  |  |  |  | — |  |  |  |  | Weretiger (lycanthrope)1 | –1 |
-| Reroll to | determine | the NPC’s | base race or | kind. (On | the reroll, | ignore rolls | marked | with a 1.) |  |  |  |
-| If the | creature is | exceptionally | powerful, reduce | its | class level to | balance. If | its class | level is 0 or | lower, reroll. |  |  |
+| 1 Reroll to | determine | the NPC’s | base race or | kind. (On | the reroll, | ignore rolls | marked | with a 1.) |  |  |  |
+| 2 If the | creature is | exceptionally | powerful, reduce | its | class level to | balance. If | its class | level is 0 or | lower, reroll. |  |  |
 
 Spells: The number of spells of each level a spellcaster has is given in order of level, from lowest to highest. Thus, “6/7/4” for a 4th-level sorcerer means six 0-level spells, seven 1st-level spells, and four 2nd-level spells.
 
 Table 4–11: Evil NPC Race or Kind
 
-| Bbn | Brd | Clr | Drd | Ftr | Mnk | Rgr |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | 01–02 | — | 01–02 | — | — |
-| — | — | 03 | — | 03–04 | — | — |
-| — | 01 | 04 | — | 05 | — | 01 |
-| 01 | — | 05 | — | — | — | — |
-| 02–03 | 02 | 06–08 | 01–02 | 06–07 | — | 02–11 |
-| 04 | 03–17 | 09–18 | 03 | 08–12 | 01–10 | 12–28 |
-| 05 | 18 | 19–20 | — | 13 | — | 29 |
-| 06 | 19 | 21 | — | 14 | — | — |
-| — | 20 | 22 | 04 | — | — | 30 |
-| 07–29 | 21–22 | 23–25 | 05–06 | 15–23 | 11–20 | 31–39 |
-| 30–39 | 23–97 | 26–56 | 07–56 | 24–53 | 21–90 | 40–69 |
-| 40–44 | — | 57–63 | 57–71 | 54 | — | 70–71 |
-| 45 | 98 | 64 | 72 | 55 | — | — |
-| 46 | — | 65 | 73 | 56–80 | 91–93 | 72 |
-| 47 | — | 66 | 74 | 81 | — | — |
-| 48–77 | — | 67 | 75 | 82–86 | — | — |
-| 78 | 99 | 68 | — | — | 94 | — |
-| — | — | 69–71 | — | 87 | — | — |
-| — | — | — | — | 88 | — | — |
-| — | — | 72 | — | 89 | — | — |
-| — | — | — | — | 90 | — | — |
-| 79–83 | — | 73–74 | 76–100 | 91 | — | 73–92 |
-| 84 | — | 75–89 | — | 92 | — | 93 |
-| 85–86 | — | 90–91 | — | 93 | — | 94 |
-| 87–90 | — | 92 | — | 94 | — | 95 |
-| 91–94 | — | 93 | — | — | — | — |
-| — | — | 94 | — | 95 | — | — |
-| — | — | 95 | — | 96 | 95–96 | — |
-| — | — | 96 | — | 97 | 97–98 | 96 |
-| 95–96 | 100 | 97 | — | 98 | — | 97–98 |
-| 97–98 | — | 98–99 | — | 99 | 99 | 99 |
-| 99–100 | — | 100 | — | 100 | 100 | 100 |
+| Bbn | Brd | Clr | Drd | Ftr | Mnk | Rgr | Rog | Sor | Wiz | Race/Kind | Level[^p112-2] |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | 01–02 | — | 01–02 | — | — | 01 | — | — | Dwarf, deep | Normal |
+| — | — | 03 | — | 03–04 | — | — | — | — | — | Dwarf, hill | Normal |
+| — | 01 | 04 | — | 05 | — | 01 | 02 | — | 01–10 | Elf, high | Normal |
+| 01 | — | 05 | — | — | — | — | — | 01 | — | Elf, wild | Normal |
+| 02–03 | 02 | 06–08 | 01–02 | 06–07 | — | 02–11 | 03 | — | 11 | Elf, wood | Normal |
+| 04 | 03–17 | 09–18 | 03 | 08–12 | 01–10 | 12–28 | 04–18 | 02–16 | 12–26 | Half-elf | Normal |
+| 05 | 18 | 19–20 | — | 13 | — | 29 | 19–38 | 17–21 | 27 | Halfling, lightfoot | Normal |
+| 06 | 19 | 21 | — | 14 | — | — | 39 | 22 | — | Halfling, deep | Normal |
+| — | 20 | 22 | 04 | — | — | 30 | 40 | 23 | 28 | Halfling, tallfellow | Normal |
+| 07–29 | 21–22 | 23–25 | 05–06 | 15–23 | 11–20 | 31–39 | 41–50 | 24–28 | — | Half-orc | Normal |
+| 30–39 | 23–97 | 26–56 | 07–56 | 24–53 | 21–90 | 40–69 | 51–70 | 29–68 | 29–78 | Human | Normal |
+| 40–44 | — | 57–63 | 57–71 | 54 | — | 70–71 | — | 69 | — | Lizardfolk | Normal |
+| 45 | 98 | 64 | 72 | 55 | — | — | 71–85 | 70 | — | Goblin | Normal |
+| 46 | — | 65 | 73 | 56–80 | 91–93 | 72 | 86 | 71 | 79–80 | Hobgoblin | Normal |
+| 47 | — | 66 | 74 | 81 | — | — | 87 | 72–86 | — | Kobold | Normal |
+| 48–77 | — | 67 | 75 | 82–86 | — | — | — | — | — | Orc | Normal |
+| 78 | 99 | 68 | — | — | 94 | — | 88–89 | — | 81 | Tiefling (planetouched) | Normal |
+| — | — | 69–71 | — | 87 | — | — | — | — | — | Drow (elf) [female] | –1 |
+| — | — | — | — | 88 | — | — | — | — | 82–91 | Drow (elf) [male] | –1 |
+| — | — | 72 | — | 89 | — | — | — | — | — | Dwarf, duergar | –1 |
+| — | — | — | — | 90 | — | — | — | — | — | Derro | –1 |
+| 79–83 | — | 73–74 | 76–100 | 91 | — | 73–92 | — | 87 | 92 | Gnoll | –1 |
+| 84 | — | 75–89 | — | 92 | — | 93 | — | 88–90 | — | Troglodyte | –1 |
+| 85–86 | — | 90–91 | — | 93 | — | 94 | 90–93 | 91 | 93 | Bugbear | –2 |
+| 87–90 | — | 92 | — | 94 | — | 95 | — | 92 | — | Ogre | –2 |
+| 91–94 | — | 93 | — | — | — | — | — | 93 | — | Minotaur | –4 |
+| — | — | 94 | — | 95 | — | — | 94 | 94 | 94 | Mind flayer | –8 |
+| — | — | 95 | — | 96 | 95–96 | — | — | 95 | 95–96 | Ogre mage | –8 |
+| — | — | 96 | — | 97 | 97–98 | 96 | 95–96 | 96 | 97 | Wererat (lycanthrope)[^p112-1] | –1 |
+| 95–96 | 100 | 97 | — | 98 | — | 97–98 | 97 | 97 | 98 | Werewolf (lycanthrope)[^p112-1] | –1 |
+| 97–98 | — | 98–99 | — | 99 | 99 | 99 | 98–99 | 98 | 99 | Half-fiend[^p112-1] | –2 |
+| 99–100 | — | 100 | — | 100 | 100 | 100 | 100<br>rolls marked with a 1.) | 99–100 | 100 | Half-dragon[^p112-1] | –2 |
 
 bow, that bow does not have a high strength rating (see Composite Longbow, page 119 of the Player’s Handbook). For brevity in this column, “mwk” is an abbreviation for “masterwork,” and the terms “melee” and “ranged” should be read as “melee weapon” and “ranged weapon.” Also, the name of a specific magic item is shortened to a single word in all references after the first one; for instance, ring of protection becomes ring.
 
@@ -6882,41 +6787,6 @@ Starting Ability Scores: Str 15, Dex 14, Con 13, Int 10, Wis 12, Cha 8.
 Increased Ability Scores: 4th, Str 16; 8th, Con 14; 12th, Str 17; 16th, Str 18; 17th, Str 18 (20); 19th, Str 18 (24), Dex 14 (16); 20th, Str 19 (25).
 
 Sample 5th-Level NPC Barbarian: Half-orc Bbn 5; CR 5; Medium humanoid (orc); HD 5d12+5; hp 43; Init +2; Spd 30 ft.; AC 18, touch 12, flat-footed 18; Base Atk +5; Grp +9; Atk +11 melee (1d12+6/×3, masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); Full Atk +11 melee (1d12+6/×3, If its class level is 0 or lower, reroll.
-
-| Rog | Sor | Wiz | Race/Kind | Level[^p112-2] |
-| --- | --- | --- | --- | --- |
-| 01 | — | — | Dwarf, deep | Normal |
-| — | — | — | Dwarf, hill | Normal |
-| 02 | — | 01–10 | Elf, high | Normal |
-| — | 01 | — | Elf, wild | Normal |
-| 03 | — | 11 | Elf, wood | Normal |
-| 04–18 | 02–16 | 12–26 | Half-elf | Normal |
-| 19–38 | 17–21 | 27 | Halfling, lightfoot | Normal |
-| 39 | 22 | — | Halfling, deep | Normal |
-| 40 | 23 | 28 | Halfling, tallfellow | Normal |
-| 41–50 | 24–28 | — | Half-orc | Normal |
-| 51–70 | 29–68 | 29–78 | Human | Normal |
-| — | 69 | — | Lizardfolk | Normal |
-| 71–85 | 70 | — | Goblin | Normal |
-| 86 | 71 | 79–80 | Hobgoblin | Normal |
-| 87 | 72–86 | — | Kobold | Normal |
-| — | — | — | Orc | Normal |
-| 88–89 | — | 81 | Tiefling (planetouched) | Normal |
-| — | — | — | Drow (elf) [female] | –1 |
-| — | — | 82–91 | Drow (elf) [male] | –1 |
-| — | — | — | Dwarf, duergar | –1 |
-| — | — | — | Derro | –1 |
-| — | 87 | 92 | Gnoll | –1 |
-| — | 88–90 | — | Troglodyte | –1 |
-| 90–93 | 91 | 93 | Bugbear | –2 |
-| — | 92 | — | Ogre | –2 |
-| — | 93 | — | Minotaur | –4 |
-| 94 | 94 | 94 | Mind flayer | –8 |
-| — | 95 | 95–96 | Ogre mage | –8 |
-| 95–96 | 96 | 97 | Wererat (lycanthrope)[^p112-1] | –1 |
-| 97 | 97 | 98 | Werewolf (lycanthrope)[^p112-1] | –1 |
-| 98–99 | 98 | 99 | Half-fiend[^p112-1] | –2 |
-| 100<br>rolls marked with a 1.) | 99–100 | 100 | Half-dragon[^p112-1] | –2 |
 
 masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); SA —; SQ darkvision 60 ft., improved uncanny dodge, rage 2/day, trap sense +1, uncanny dodge; AL CE; SV Fort +5, Ref +3, Will +2; Str 18, Dex 14, Con 13, Int 8, Wis 12, Cha 6.
 
@@ -7047,14 +6917,14 @@ Skill Pts./
 
 Spells Known per Level
 
-| Level | Spells | Level | Spells |
-| --- | --- | --- | --- |
-| 1st | 4 | 2nd | 5/2 |
-| 5th | 6/4/3 | 6th | 6/4/3 |
-| 9th | 6/4/4/3 | 10th | 6/4/4/4/2 |
-| 13th | 6/4/4/4/4/2 | 14th | 6/4/4/4/4/3 |
-| 17th | 6/5/5/4/4/4/3 | 18th | 6/5/5/5/4/4/3 |
-| Song<br>tion, this bard can create a break enchantment effect as the spell<br>from a 15th-level caster, on a single target within 30 feet. The bard<br>cannot use this ability on himself. | of Freedom (Sp): By | singing for 1 | minute without interrup- |
+| Level | Spells | Level | Spells | Level | Spells | Level | Spells |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | 4 | 2nd | 5/2 | 3rd | 6/3 | 4th | 6/3/2 |
+| 5th | 6/4/3 | 6th | 6/4/3 | 7th | 6/4/4/2 | 8th | 6/4/4/3 |
+| 9th | 6/4/4/3 | 10th | 6/4/4/4/2 | 11th | 6/4/4/4/3 | 12th | 6/4/4/4/3 |
+| 13th | 6/4/4/4/4/2 | 14th | 6/4/4/4/4/3 | 15th | 6/4/4/4/4/3 | 16th | 6/5/4/4/4/4 |
+| 17th | 6/5/5/4/4/4/3 | 18th | 6/5/5/5/4/4/3 | 19th | 6/5/5/5/5/4/4 | 20th | 6/5/5/5/5/5/4 |
+| Song<br>tion, this bard can create a break enchantment effect as the spell<br>from a 15th-level caster, on a single target within 30 feet. The bard<br>cannot use this ability on himself. | of Freedom (Sp): By | singing for 1 | minute without interrup- |  |  |  |  |
 
 Suggestion (Sp): This bard can make a suggestion (as the spell) to a creature he has already fascinated. A DC 22 Will save negates the effect.
 
@@ -7090,14 +6960,6 @@ Spells
 | 4/6/6/6/5/4/3 | amulet +4, bracers +5, ring +3, +2 melee, mwk<br>ranged, cloak +6, 22,000 gp |
 | 4/6/6/6/5/5/4 | As 18th level, except 62,000 gp |
 | 4/6/6/6/6/5/5 | As 18th level, except 112,000 gp |
-
-| Level | Spells | Level | Spells |
-| --- | --- | --- | --- |
-| 3rd | 6/3 | 4th | 6/3/2 |
-| 7th | 6/4/4/2 | 8th | 6/4/4/3 |
-| 11th | 6/4/4/4/3 | 12th | 6/4/4/4/3 |
-| 15th | 6/4/4/4/4/3 | 16th | 6/5/4/4/4/4 |
-| 19th | 6/5/5/5/5/4/4 | 20th | 6/5/5/5/5/5/4 |
 
 Increased Ability Scores: 4th, Wis 16; 8th, Wis 17; 10th, Wis 17 (19); 12th, Wis 18 (20); 13th, Dex 8 (10); 14th, Wis 18 (22); 16th, Wis 19 (23); 17th, Wis 19 (25); 20th, Wis 20 (26).
 
@@ -7135,6 +6997,37 @@ Skill Pts./
 | 8th | 55 | 21 | +8/3 | +5/0 | +8/+1/+9 | 22/3 |
 | 9th | 62 | 22 | +8/3 | +5/0 | +8/+2/+9 | 24/4 |
 
+Spells
+
+|  |  |  |  |  |  |  | per Day* | Gear |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | 3/3 | Splint mail, heavy steel shield, mwk melee,<br>mundane ranged, 300 gp |
+|  |  |  |  |  |  |  | 4/4 | Half-plate, heavy steel shield, mwk melee,<br>mundane ranged, 1,000 gp |
+|  |  |  |  |  |  |  | 4/4/3 | Full plate, heavy steel shield, mwk melee,<br>mundane ranged, 600 gp |
+|  |  |  |  |  |  |  | 5/5/4 | As 3rd level, except 1,400 gp |
+|  |  |  |  |  |  |  | 5/5/4/3 | As 3rd level, except 2,500 gp |
+|  |  |  |  |  |  |  | 5/5/5/4 | +1 full plate, heavy steel shield, mwk melee,<br>mundane ranged, 3,600 gp |
+|  |  |  |  |  |  |  | 6/6/5/4/2 | As 6th level, except 4,200 gp |
+|  |  |  |  |  |  |  | 6/6/5/5/3 | +1 full plate, +1 heavy steel shield, mwk<br>melee, mundane ranged, 6,200 gp |
+|  |  |  |  |  |  |  | 6/6/6/5/3/2 | +1 full plate, +1 heavy steel shield, ring of<br>protection +1, mwk melee, mundane ranged, |
+|  |  |  |  |  |  |  |  | 7,000 gp |
+|  |  |  |  |  |  |  | 6/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, ring +1,<br>mwk melee, mundane ranged, periapt of |
+|  |  |  |  |  |  |  |  | Wisdom +2, 11,500 gp |
+|  |  |  |  |  |  |  | 6/7/6/6/5/3/2 | As 10th level, except 20,000 gp |
+|  |  |  |  |  |  |  | 6/8/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, amulet of<br>natural armor +1, ring +1, +1 melee, mundane<br>ranged, periapt +2, 14,000 gp |
+|  |  |  |  |  |  |  | 6/8/7/6/6/5/3/2 | +1 full plate, +1 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves of |
+|  |  |  |  |  |  |  |  | Dexterity +2, periapt +2, 18,000 gp |
+|  |  |  |  |  |  |  | 6/8/8/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, amulet +1,<br>ring o+1, +1 melee, mundane ranged, gloves |
+|  |  |  |  |  |  |  |  | +2, periapt +4, 16,000 gp |
+|  |  |  |  |  |  |  | 6/8/8/7/6/6/5/3/2 | As 14th level, except 30,000 gp |
+|  |  |  |  |  |  |  | 6/8/8/7/6/6/5/4/3 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
+|  |  |  |  |  |  |  |  | +2, periapt +4, 41,000 gp |
+|  |  |  |  |  |  |  | 6/8/8/8/7/6/6/5/3/2 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
+|  |  |  |  |  |  |  |  | +2, periapt +6, 44,000 gp |
+| 18th | 120 | 26 | +15/10/5 | +13/8/3 | +13/+6/+18 | 42/7 | 6/8/8/8/7/6/6/5/4/3 | As 17th level, except 74,000 gp |
+| 19th | 127 | 26 | +16/11/6 | +14/9/4 | +13/+6/+18 | 44/7 | 6/8/8/8/7/7/6/6/4/4 | As 17th level, except 114,000 gp |
+| 20th | 133 | 26 | +17/12/7 | +15/10/5 | +14/+6/+20 | 46/7 | 6/8/8/8/8/7/6/6/6/5<br>the appropriate domains. | As 17th level, except 164,000 gp |
+
 10th 68 22 +9/4 +6/1 +9/+2/+11 26/4
 
 | 11th | 75 | 22 | +10/5 | +7/2 | +9/+2/+11 | 28/4 |
@@ -7151,11 +7044,6 @@ Skill Pts./
 
 17th 114 26 +14/9/4 +12/7/2 +12/+5/+17 40/6
 
-| 18th | 120 | 26 | +15/10/5 | +13/8/3 | +13/+6/+18 | 42/7 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 19th | 127 | 26 | +16/11/6 | +14/9/4 | +13/+6/+18 | 44/7 |
-| 20th | 133 | 26 | +17/12/7 | +15/10/5 | +14/+6/+20 | 46/7 |
-
 10 bolts, 2 scrolls of cure light wounds, wooden holy symbol, 6 torches.
 
 ## NPC DRUID
@@ -7168,51 +7056,53 @@ Sample 5th-Level NPC Druid: Lizardfolk Drd 5; CR 6; Medium humanoid (reptilian);
 
 Skills and Feats: Balance +6, Concentration +6, Handle Animal
 
-Spells
-
-| per Day* | Gear |
-| --- | --- |
-| 3/3 | Splint mail, heavy steel shield, mwk melee,<br>mundane ranged, 300 gp |
-| 4/4 | Half-plate, heavy steel shield, mwk melee,<br>mundane ranged, 1,000 gp |
-| 4/4/3 | Full plate, heavy steel shield, mwk melee,<br>mundane ranged, 600 gp |
-| 5/5/4 | As 3rd level, except 1,400 gp |
-| 5/5/4/3 | As 3rd level, except 2,500 gp |
-| 5/5/5/4 | +1 full plate, heavy steel shield, mwk melee,<br>mundane ranged, 3,600 gp |
-| 6/6/5/4/2 | As 6th level, except 4,200 gp |
-| 6/6/5/5/3 | +1 full plate, +1 heavy steel shield, mwk<br>melee, mundane ranged, 6,200 gp |
-| 6/6/6/5/3/2 | +1 full plate, +1 heavy steel shield, ring of<br>protection +1, mwk melee, mundane ranged, |
-|  | 7,000 gp |
-| 6/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, ring +1,<br>mwk melee, mundane ranged, periapt of |
-|  | Wisdom +2, 11,500 gp |
-| 6/7/6/6/5/3/2 | As 10th level, except 20,000 gp |
-| 6/8/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, amulet of<br>natural armor +1, ring +1, +1 melee, mundane<br>ranged, periapt +2, 14,000 gp |
-| 6/8/7/6/6/5/3/2 | +1 full plate, +1 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves of |
-|  | Dexterity +2, periapt +2, 18,000 gp |
-| 6/8/8/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, amulet +1,<br>ring o+1, +1 melee, mundane ranged, gloves |
-|  | +2, periapt +4, 16,000 gp |
-| 6/8/8/7/6/6/5/3/2 | As 14th level, except 30,000 gp |
-| 6/8/8/7/6/6/5/4/3 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
-|  | +2, periapt +4, 41,000 gp |
-| 6/8/8/8/7/6/6/5/3/2 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
-|  | +2, periapt +6, 44,000 gp |
-| 6/8/8/8/7/6/6/5/4/3 | As 17th level, except 74,000 gp |
-| 6/8/8/8/7/7/6/6/4/4 | As 17th level, except 114,000 gp |
-| 6/8/8/8/8/7/6/6/6/5<br>the appropriate domains. | As 17th level, except 164,000 gp |
-
 ### Table 4–15: NPC Druid
 
 Skill Pts./
 
-| Level | hp | AC | Melee | Ranged | F/R/W | Feats |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | 9 | 17 | +1 | +3 | +3/+2/+4 | 20/1 |
-| 2nd | 14 | 17 | +2 | +4 | +4/+2/+5 | 25/1 |
-| 3rd | 20 | 17 | +3 | +5 | +4/+3/+5 | 30/2 |
-| 4th | 25 | 17 | +4 | +6 | +5/+3/+7 | 35/2 |
-| 5th | 31 | 17 | +4 | +6 | +5/+3/+7 | 40/2 |
-| 6th | 36 | 18 | +5 | +7 | +6/+4/+8 | 45/3 |
-| 7th | 42 | 18 | +6 | +8 | +6/+4/+8 | 50/3 |
-| 8th | 47 | 19 | +7/2 | +9/4 | +7/+4/+9 | 55/3 |
+Spells
+
+| Level | hp | AC | Melee | Ranged | F/R/W | Feats | per Day | Gear |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | 9 | 17 | +1 | +3 | +3/+2/+4 | 20/1 | 3/2 | Hide armor, heavy wooden shield, mwk<br>melee, mwk ranged, 250 gp |
+| 2nd | 14 | 17 | +2 | +4 | +4/+2/+5 | 25/1 |  |  |
+|  |  |  |  |  |  |  | 4/3 | As 1st level, except 1,350 gp |
+| 3rd | 20 | 17 | +3 | +5 | +4/+3/+5 | 30/2 | 4/3/2 | As 1st level, except 1,800 gp |
+| 4th | 25 | 17 | +4 | +6 | +5/+3/+7 | 35/2 | 5/4/3 | As 1st level, except 2,600 gp |
+| 5th | 31 | 17 | +4 | +6 | +5/+3/+7 | 40/2 | 5/4/3/2 | As 1st level, except 3,000 gp |
+| 6th | 36 | 18 | +5 | +7 | +6/+4/+8 | 45/3 | 5/4/4/3 | +1 hide armor, heavy wooden shield, mwk<br>melee, mwk ranged, 3,400 gp |
+| 7th | 42 | 18 | +6 | +8 | +6/+4/+8 | 50/3 |  |  |
+|  |  |  |  |  |  |  | 6/5/4/3/1 | As 6th level, except 5,000 gp |
+| 8th | 47 | 19 | +7/2 | +9/4 | +7/+4/+9 | 55/3 | 6/5/4/4/2 | +1 hide armor, +1 heavy wooden shield, ring of<br>protection +1, mwk melee, mwk ranged, |
+|  |  |  |  |  |  |  |  | 3,400 gp |
+|  |  |  |  |  |  |  | 6/5/5/4/2/1 | As 8th level, except 6,000 gp |
+|  |  |  |  |  |  |  | 6/5/5/4/3/2 | +1 hide armor, +1 heavy wooden shield, amulet<br>of natural armor +1, ring +1, mwk melee,<br>mwk ranged, 8,000 gp |
+|  |  |  |  |  |  |  | 6/6/5/5/4/2/1 | +1 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +1, ring +1, mwk melee, mwk ranged, periapt<br>of Wisdom +2, 9,000 gp |
+|  |  |  |  |  |  |  | 6/7/5/5/4/4/2 | +1 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +1, ring +1, +1 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +2, 6,500 gp |
+|  |  |  |  |  |  |  | 6/7/6/5/5/4/2/1 | +2 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +1, ring +1, +1 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +2, 19,500 gp |
+|  |  |  |  |  |  |  | 6/7/7/5/5/4/4/2 | +2 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +1, ring +1, +1 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +4, 17,500 gp |
+|  |  |  |  |  |  |  | 6/7/7/6/5/5/4/2/1 | +2 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +2, ring +1, +1 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +4, 29,500 gp |
+|  |  |  |  |  |  |  | 6/7/7/6/5/5/4/3/2 | +2 hide armor, +1 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +2, ring +2, +2 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +4, 31,000 gp |
+|  |  |  |  |  |  |  | 6/7/7/7/6/5/5/4/2/1 | +2 hide armor, +2 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +2, ring +2, +2 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +6, 41,000 gp |
+|  |  |  |  |  |  |  | 6/7/7/7/6/5/5/4/3/2 | +3 hide armor, +4 heavy wooden shield, amulet |
+|  |  |  |  |  |  |  |  | +2, ring +2, +2 melee, mwk ranged, periapt |
+|  |  |  |  |  |  |  |  | +6, 54,000 gp |
+|  |  |  |  |  |  |  | 6/7/7/7/6/6/5/5/3/3 | As 18th level, except 94,000 gp |
+|  |  |  |  |  |  |  | 6/7/7/7/7/6/5/5/5/4 | As 18th level, except 144,000 gp |
+|  |  |  |  |  |  |  | Bonus Trick: This<br>ing one trick in addition to any that the druid might<br>choose to teach it (see the Handle Animal skill, page 74 of<br>the Player’s Handbook). This bonus trick doesn’t require any<br>training time or Handle Animal checks, and it doesn’t<br>count against the normal limit of tricks known by the<br>creature. The druid selects this bonus trick, and once<br>selected, it can’t be changed. | animal companion is capable of learn- |
 
 | 9th | 53 | 20 | +7/2 | +9/4 | +7/+5/+9 | 60/4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7250,48 +7140,6 @@ ical beast; HD 3d8+9; hp 22; Init +1, Spd 20 ft., swim 30 ft.; AC 15, touch 11, 
 Skills and Feats: Hide +7, Listen +4, Spot +4, Swim +12; Alertness, Skill Focus (Hide).
 
 Improved Grab (Ex): To use this ability, a crocodile must hit with its bite attack. If it wins the grapple check, the crocodile grabs the opponent with its mouth and drags it into deep water, attempting to pin it to the bottom.
-
-Spells
-
-| per Day | Gear |
-| --- | --- |
-| 3/2 | Hide armor, heavy wooden shield, mwk<br>melee, mwk ranged, 250 gp |
-| 4/3 | As 1st level, except 1,350 gp |
-| 4/3/2 | As 1st level, except 1,800 gp |
-| 5/4/3 | As 1st level, except 2,600 gp |
-| 5/4/3/2 | As 1st level, except 3,000 gp |
-| 5/4/4/3 | +1 hide armor, heavy wooden shield, mwk<br>melee, mwk ranged, 3,400 gp |
-| 6/5/4/3/1 | As 6th level, except 5,000 gp |
-| 6/5/4/4/2 | +1 hide armor, +1 heavy wooden shield, ring of<br>protection +1, mwk melee, mwk ranged, |
-|  | 3,400 gp |
-| 6/5/5/4/2/1 | As 8th level, except 6,000 gp |
-| 6/5/5/4/3/2 | +1 hide armor, +1 heavy wooden shield, amulet<br>of natural armor +1, ring +1, mwk melee,<br>mwk ranged, 8,000 gp |
-| 6/6/5/5/4/2/1 | +1 hide armor, +1 heavy wooden shield, amulet |
-|  | +1, ring +1, mwk melee, mwk ranged, periapt<br>of Wisdom +2, 9,000 gp |
-| 6/7/5/5/4/4/2 | +1 hide armor, +1 heavy wooden shield, amulet |
-|  | +1, ring +1, +1 melee, mwk ranged, periapt |
-|  | +2, 6,500 gp |
-| 6/7/6/5/5/4/2/1 | +2 hide armor, +1 heavy wooden shield, amulet |
-|  | +1, ring +1, +1 melee, mwk ranged, periapt |
-|  | +2, 19,500 gp |
-| 6/7/7/5/5/4/4/2 | +2 hide armor, +1 heavy wooden shield, amulet |
-|  | +1, ring +1, +1 melee, mwk ranged, periapt |
-|  | +4, 17,500 gp |
-| 6/7/7/6/5/5/4/2/1 | +2 hide armor, +1 heavy wooden shield, amulet |
-|  | +2, ring +1, +1 melee, mwk ranged, periapt |
-|  | +4, 29,500 gp |
-| 6/7/7/6/5/5/4/3/2 | +2 hide armor, +1 heavy wooden shield, amulet |
-|  | +2, ring +2, +2 melee, mwk ranged, periapt |
-|  | +4, 31,000 gp |
-| 6/7/7/7/6/5/5/4/2/1 | +2 hide armor, +2 heavy wooden shield, amulet |
-|  | +2, ring +2, +2 melee, mwk ranged, periapt |
-|  | +6, 41,000 gp |
-| 6/7/7/7/6/5/5/4/3/2 | +3 hide armor, +4 heavy wooden shield, amulet |
-|  | +2, ring +2, +2 melee, mwk ranged, periapt |
-|  | +6, 54,000 gp |
-| 6/7/7/7/6/6/5/5/3/3 | As 18th level, except 94,000 gp |
-| 6/7/7/7/7/6/5/5/5/4 | As 18th level, except 144,000 gp |
-| Bonus Trick: This<br>ing one trick in addition to any that the druid might<br>choose to teach it (see the Handle Animal skill, page 74 of<br>the Player’s Handbook). This bonus trick doesn’t require any<br>training time or Handle Animal checks, and it doesn’t<br>count against the normal limit of tricks known by the<br>creature. The druid selects this bonus trick, and once<br>selected, it can’t be changed. | animal companion is capable of learn- |
 
 Hold Breath (Ex): This creature can hold its breath for 68 rounds before it risks drowning.
 
@@ -7951,35 +7799,45 @@ Table 4–21: NPC Sorcerer
 
 Skill Pts./
 
-| Level | hp | AC | Melee | Ranged | F/R/W | Feats |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | 5 | 12 | –1 | +3 | +1/+2/+3 | 8/1 |
-| 2nd | 8 | 12 | +0 | +4 | +1/+2/+4 | 10/1 |
-| 3rd | 12 | 12 | +0 | +4 | +2/+3/+4 | 12/2 |
-| 4th | 15 | 13 | +1 | +5 | +2/+3/+5 | 14/2 |
-| 5th | 19 | 13 | +1 | +5 | +2/+3/+5 | 16/2 |
-| 6th | 23 | 13 | +2 | +6 | +3/+4/+6 | 18/3 |
-| 7th | 26 | 14 | +2 | +6 | +3/+4/+6 | 20/3 |
-| 8th | 30 | 14 | +3 | +7 | +3/+4/+7 | 22/3 |
-| 9th | 33 | 15 | +3 | +7 | +4/+5/+7 | 24/4 |
-| 10th | 37 | 15 | +4 | +8 | +4/+5/+8 | 26/4 |
-| 11th | 40 | 16 | +4 | +8 | +4/+5/+8 | 28/4 |
-| 12th | 44 | 17 | +5/0 | +9/4 | +5/+6/+9 | 30/5 |
-| 13th | 47 | 18 | +6 /1 | +9/4 | +5/+6/+9 | 32/5 |
-| 14th | 51 | 19 | +7/2 | +11/6 | +5/+7/+10 | 34/5 |
-| 15th | 54 | 19 | +7/2 | +11/6 | +6/+8/+10 | 36/6 |
-| 16th | 58 | 19 | +8/3 | +12/7 | +6/+8/+11 | 38/6 |
-| 17th | 61 | 21 | +8/3 | +12/7 | +6/+8/+11 | 40/6 |
-| 18th | 65 | 22 | +9/4 | +13/8 | +7/+9/+12 | 42/7 |
-| 19th | 68 | 22 | +9/4 | +13/8 | +7/+9/+12 | 44/7 |
-| 20th | 72 | 22 | +10/5 | +14/9 | +7/+9/+13 | 46/7 |
-| Spells | Known | per | Level |  |  |  |
-| Level |  | Spells |  | Level | Spells |  |
-| 1st |  | 4/2 |  | 2nd 5/2 |  |  |
-| 5th |  | 6/4/2 |  | 6th | 7/4/2/1 |  |
-| 9th |  | 8/5/4/3/2 |  | 10th | 9/5/4/3/2/1 |  |
-| 13th |  | 9/5/5/4/4/3/2 |  | 14th | 9/5/5/4/4/3/2/1 |  |
-| 17th<br>ster, teleport; 6th—acid fog, disintegrate, greater dispel magic; 7th—<br>ethereal jaunt, prismatic spray. |  | 9/5/5/4/4/4/3/3/2 |  | 18th | 9/5/5/4/4/4/3/3/2/1 |  |
+Spells
+
+| Level | hp | AC | Melee | Ranged | F/R/W | Feats | per Day | Gear |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | 5 | 12 | –1 | +3 | +1/+2/+3 | 8/1 | 5/4 | Mundane melee, mwk ranged, 550 gp |
+| 2nd | 8 | 12 | +0 | +4 | +1/+2/+4 | 10/1 | 6/5 | As 1st level, except 1,650 gp |
+| 3rd | 12 | 12 | +0 | +4 | +2/+3/+4 | 12/2 | 6/6 | As 1st level, except 2,150 gp |
+| 4th | 15 | 13 | +1 | +5 | +2/+3/+5 | 14/2 | 6/7/4 | Bracers of armor +1, mundane melee, mwk<br>ranged, 950 gp |
+| 5th | 19 | 13 | +1 | +5 | +2/+3/+5 | 16/2 |  |  |
+|  |  |  |  |  |  |  | 6/7/5 | As 4th level, except 2,000 gp |
+| 6th | 23 | 13 | +2 | +6 | +3/+4/+6 | 18/3 | 6/7/6/4 | As 4th level, except 4,300 gp |
+| 7th | 26 | 14 | +2 | +6 | +3/+4/+6 | 20/3 | 6/7/7/5 | Bracers +1, ring of protection +1, mundane melee,<br>mwk ranged, 3,900 gp |
+| 8th | 30 | 14 | +3 | +7 | +3/+4/+7 | 22/3 |  |  |
+|  |  |  |  |  |  |  | 6/7/7/6/3 | As 7th level, except 6,100 gp |
+| 9th | 33 | 15 | +3 | +7 | +4/+5/+7 | 24/4 | 6/7/7/7/4 | Bracers +2, ring +1, mundane melee, mwk<br>ranged, 5,700 gp |
+| 10th | 37 | 15 | +4 | +8 | +4/+5/+8 | 26/4 |  |  |
+|  |  |  |  |  |  |  | 6/7/7/7/5/3 | As 9th level, except 9,700 gp |
+| 11th | 40 | 16 | +4 | +8 | +4/+5/+8 | 28/4 | 6/7/7/7/6/4 | Amulet of natural armor +1, bracers +2, ring +1,<br>mundane melee, mwk ranged, 12,700 gp |
+| 12th | 44 | 17 | +5/0 | +9/4 | +5/+6/+9 | 30/5 |  |  |
+|  |  |  |  |  |  |  | 6/8/7/7/7/6/3 | Amulet +1, bracers +2, ring +2, mundane melee,<br>mwk ranged, cloak of Charisma +2, 9,700 gp |
+| 13th | 47 | 18 | +6 /1 | +9/4 | +5/+6/+9 | 32/5 |  |  |
+|  |  |  |  |  |  |  | 6/8/7/7/7/7/4 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, cloak +2, 9,300 gp |
+| 14th | 51 | 19 | +7/2 | +11/6 | +5/+7/+10 | 34/5 |  |  |
+|  |  |  |  |  |  |  | 6/8/7/7/7/7/5/3 | As 13th level, except 19,000 gp |
+| 15th | 54 | 19 | +7/2 | +11/6 | +6/+8/+10 | 36/6 | 6/8/8/7/7/7/7/4 | As 13th level, except cloak +4 and 21,000 gp |
+| 16th | 58 | 19 | +8/3 | +12/7 | +6/+8/+11 | 38/6 | 6/8/8/7/7/7/7/5/3 | As 13th level, except cloak +4 and 39,000 gp |
+| 17th | 61 | 21 | +8/3 | +12/7 | +6/+8/+11 | 40/6 | 6/8/8/7/7/7/7/6/4 | Amulet +2, bracers +4, ring +2, +1 melee, mwk<br>ranged, cloak +4, 49,000 gp |
+| 18th | 65 | 22 | +9/4 | +13/8 | +7/+9/+12 | 42/7 |  |  |
+|  |  |  |  |  |  |  | 6/8/8/8/7/7/7/7/5/3 | Amulet +2, bracers +5, ring +2, +1 melee, mwk<br>ranged, cloak +6, 50,000 gp |
+| 19th | 68 | 22 | +9/4 | +13/8 | +7/+9/+12 | 44/7 |  |  |
+|  |  |  |  |  |  |  | 6/8/8/8/7/7/7/7/6/4 | As 18th level, except 90,000 gp |
+| 20th | 72 | 22 | +10/5 | +14/9 | +7/+9/+13 | 46/7 | 6/8/8/8/8/7/7/7/7/6 | As 18th level, except 140,000 gp |
+| Spells | Known | per | Level |  |  |  |  |  |
+| Level |  | Spells |  | Level | Spells |  |  |  |
+| 1st |  | 4/2 |  | 2nd 5/2 |  |  |  |  |
+| 5th |  | 6/4/2 |  | 6th | 7/4/2/1 |  |  |  |
+| 9th |  | 8/5/4/3/2 |  | 10th | 9/5/4/3/2/1 |  |  |  |
+| 13th |  | 9/5/5/4/4/3/2 |  | 14th | 9/5/5/4/4/3/2/1 |  |  |  |
+| 17th<br>ster, teleport; 6th—acid fog, disintegrate, greater dispel magic; 7th—<br>ethereal jaunt, prismatic spray. |  | 9/5/5/4/4/4/3/3/2 |  | 18th | 9/5/5/4/4/4/3/3/2/1 |  |  |  |
 
 Possessions: Amulet of natural armor +1, bracers of armor +3, ring of protection +2, +1 halfspear, masterwork light crossbow, 10 bolts, cloak of Charisma +4, potion of blur, potion of haste, 2 scrolls of dominate person, wand of magic missile (9th-level caster, maximized), dagger.
 
@@ -7994,31 +7852,6 @@ Sample 5th-Level NPC Wizard: Drow Wiz 5; CR 6; Medium humanoid (elf); HD 5d4+3; 
 Skills and Feats: Concentration +8, Craft (alchemy) +9, Knowledge (arcana) +12, Knowledge (dungeoneering) +12, Knowledge (history) +9, Listen +3, Search +6, Spellcraft +14, Spot +3; Brew Potion, Combat Casting, Scribe Scroll, Toughness.
 
 Drow Traits: Immune to magic sleep spells and effects; +2 racial
-
-Spells
-
-| per Day | Gear |
-| --- | --- |
-| 5/4 | Mundane melee, mwk ranged, 550 gp |
-| 6/5 | As 1st level, except 1,650 gp |
-| 6/6 | As 1st level, except 2,150 gp |
-| 6/7/4 | Bracers of armor +1, mundane melee, mwk<br>ranged, 950 gp |
-| 6/7/5 | As 4th level, except 2,000 gp |
-| 6/7/6/4 | As 4th level, except 4,300 gp |
-| 6/7/7/5 | Bracers +1, ring of protection +1, mundane melee,<br>mwk ranged, 3,900 gp |
-| 6/7/7/6/3 | As 7th level, except 6,100 gp |
-| 6/7/7/7/4 | Bracers +2, ring +1, mundane melee, mwk<br>ranged, 5,700 gp |
-| 6/7/7/7/5/3 | As 9th level, except 9,700 gp |
-| 6/7/7/7/6/4 | Amulet of natural armor +1, bracers +2, ring +1,<br>mundane melee, mwk ranged, 12,700 gp |
-| 6/8/7/7/7/6/3 | Amulet +1, bracers +2, ring +2, mundane melee,<br>mwk ranged, cloak of Charisma +2, 9,700 gp |
-| 6/8/7/7/7/7/4 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, cloak +2, 9,300 gp |
-| 6/8/7/7/7/7/5/3 | As 13th level, except 19,000 gp |
-| 6/8/8/7/7/7/7/4 | As 13th level, except cloak +4 and 21,000 gp |
-| 6/8/8/7/7/7/7/5/3 | As 13th level, except cloak +4 and 39,000 gp |
-| 6/8/8/7/7/7/7/6/4 | Amulet +2, bracers +4, ring +2, +1 melee, mwk<br>ranged, cloak +4, 49,000 gp |
-| 6/8/8/8/7/7/7/7/5/3 | Amulet +2, bracers +5, ring +2, +1 melee, mwk<br>ranged, cloak +6, 50,000 gp |
-| 6/8/8/8/7/7/7/7/6/4 | As 18th level, except 90,000 gp |
-| 6/8/8/8/8/7/7/7/7/6 | As 18th level, except 140,000 gp |
 
 | Level | Spells | Level | Spells |
 | --- | --- | --- | --- |
@@ -8060,13 +7893,33 @@ Skill Pts./
 | 13th | 47 | 18 | +7/2 | +9/4 | +5/+6/+9 | 112/7 |
 | 14th | 51 | 19 | +8/3 | +11/6 | +5/+7/+10 | 119/7 |
 
-| 15th | 54 | 20 | +8/3 | +11/6 | +6/+8/+10 144/9 |
-| --- | --- | --- | --- | --- | --- |
-| 16th | 58 | 20 | +9/4 | +12/7 | +6/+8/+11 152/9 |
-| 17th | 61 | 22 | +9/4 | +12/7 | +6/+8/+11 160/9 |
-| 18th | 65 | 23 | +10/5 | +13/8 | +7/+9/+12 189/10 |
-| 19th | 68 | 23 | +10/5 | +13/8 | +7/+9/+12 198/10 |
-| 20th<br>(1d6+1/18–20, masterwork rapier) or +9 ranged (1d4/19–20, mas-<br>terwork hand crossbow); Full Atk +6 melee (1d6+1/18–20, master-<br>work rapier) or +9 ranged (1d4/19–20, masterwork hand cross-<br>bow); SA —; SQ drow traits; AL NE; SV Fort +4, Ref +7, Will +9; | 72 | 23 | +11/6 | +14/9 | +7/+9/+13 230/11 |
+Spells
+
+|  |  |  |  |  |  | per Day | Gear |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | 3/2 | Mundane melee, mundane ranged, 800 gp |
+|  |  |  |  |  |  | 4/3 | Mundane melee, mwk ranged, 1,650 gp |
+|  |  |  |  |  |  | 4/3/2 | As 2nd level, except 2,150 gp |
+|  |  |  |  |  |  | 4/4/3 | Bracers of armor +1, mundane melee, mwk<br>ranged, 950 gp |
+|  |  |  |  |  |  | 4/4/3/2 | As 4th level, except 2,000 gp |
+|  |  |  |  |  |  | 4/4/4/3 | As 4th level, except 4,300 gp |
+|  |  |  |  |  |  | 4/5/4/3/1 | Bracers +1, ring of protection +1, mundane melee,<br>mwk ranged, 3,900 gp |
+|  |  |  |  |  |  | 4/5/4/4/2 | As 7th level, except 6,100 gp |
+|  |  |  |  |  |  | 4/5/5/4/2/1 | Bracers +2, ring +1, mundane melee, mwk<br>ranged, 5,700 gp |
+|  |  |  |  |  |  | 4/5/5/4/3/2 | As 9th level, except 9,700 gp |
+|  |  |  |  |  |  | 4/5/5/5/3/2/1 | Amulet of natural armor +1, bracers +2, ring +1,<br>mundane melee, mwk ranged, 12,700 gp |
+|  |  |  |  |  |  | 4/6/5/5/4/4/2 | Amulet +1, bracers +3, ring +1, mundane melee,<br>mwk ranged, headband of intellect +2, 9,700 gp |
+|  |  |  |  |  |  | 4/6/5/5/5/4/2/1 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, headband +2, 9,300 gp |
+|  |  |  |  |  |  | 4/6/5/5/5/4/3/2 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, gloves of Dexterity +2, headband +2, |
+|  |  |  |  |  |  |  | 15,000 gp |
+| 15th | 54 | 20 | +8/3 | +11/6 | +6/+8/+10 144/9 | 4/6/6/5/5/5/4/2/1 | Amulet +2, bracers +3, ring +2, +1 melee, mwk<br>ranged, gloves +2, headband +4, 11,000 gp |
+| 16th | 58 | 20 | +9/4 | +12/7 | +6/+8/+11 152/9 |  |  |
+|  |  |  |  |  |  | 4/6/6/5/5/5/4/3/2 | As 15th level, except 29,000 gp |
+| 17th | 61 | 22 | +9/4 | +12/7 | +6/+8/+11 160/9 | 4/6/6/5/5/5/5/3/2/1 | Amulet +2, bracers +5, ring +2, +1 melee, mwk<br>ranged, gloves +2, headband +6, 26,000 gp |
+| 18th | 65 | 23 | +10/5 | +13/8 | +7/+9/+12 189/10 |  |  |
+|  |  |  |  |  |  | 4/6/6/4/5/5/5/4/3/2 | As 17th level, except bracers +6 and 45,000 gp |
+| 19th | 68 | 23 | +10/5 | +13/8 | +7/+9/+12 198/10 | 4/6/6/6/5/5/5/5/3/3 | As 17th level, except bracers +6 and 85,000 gp |
+| 20th<br>(1d6+1/18–20, masterwork rapier) or +9 ranged (1d4/19–20, mas-<br>terwork hand crossbow); Full Atk +6 melee (1d6+1/18–20, master-<br>work rapier) or +9 ranged (1d4/19–20, masterwork hand cross-<br>bow); SA —; SQ drow traits; AL NE; SV Fort +4, Ref +7, Will +9; | 72 | 23 | +11/6 | +14/9 | +7/+9/+13 230/11 | 4/6/6/6/6/5/5/5/5/4<br>charm monster, confusion, dimension door, enervation, ice storm, | As 17th level, except bracers +6 and 135,000 gp |
 
 Str 10, Dex 16, Con 11, Int 19, Wis 12, Cha 10.
 
@@ -8077,32 +7930,6 @@ Drow Traits: Immune to magic sleep spells and effects; +2 racial bonus on saves 
 Wizard Spells Prepared (4/5/5/4/4/2; save DC 14 + spell level): 0—daze, detect magic, ghost sound, ray of frost; 1st—magic missile (3), shield, true strike; 2nd—blur, flaming sphere, glitterdust, Melf ’s acid arrow, web; 3rd—dispel magic, fireball, haste, lightning bolt; 4th—enervation, ice storm (2), shout; 5th—cone of cold, teleport.
 
 Spellbook: 0—daze, detect magic, detect poison, flare, ghost sound, ray of frost, read magic; 1st—charm person, identify, mage armor, magic missile, magic weapon, protection from good, shield, true strike; 2nd—bear’s endurance, blur, bulls’s strength, cat’s grace, glitterdust, invisibility, Melf’s acid arrow, resist energy, scorching ray, web; 3rd—dispel magic, fireball, fly, haste, hold person, invisibility sphere, lightning bolt, suggestion; 4th—
-
-Spells
-
-| per Day | Gear |
-| --- | --- |
-| 3/2 | Mundane melee, mundane ranged, 800 gp |
-| 4/3 | Mundane melee, mwk ranged, 1,650 gp |
-| 4/3/2 | As 2nd level, except 2,150 gp |
-| 4/4/3 | Bracers of armor +1, mundane melee, mwk<br>ranged, 950 gp |
-| 4/4/3/2 | As 4th level, except 2,000 gp |
-| 4/4/4/3 | As 4th level, except 4,300 gp |
-| 4/5/4/3/1 | Bracers +1, ring of protection +1, mundane melee,<br>mwk ranged, 3,900 gp |
-| 4/5/4/4/2 | As 7th level, except 6,100 gp |
-| 4/5/5/4/2/1 | Bracers +2, ring +1, mundane melee, mwk<br>ranged, 5,700 gp |
-| 4/5/5/4/3/2 | As 9th level, except 9,700 gp |
-| 4/5/5/5/3/2/1 | Amulet of natural armor +1, bracers +2, ring +1,<br>mundane melee, mwk ranged, 12,700 gp |
-| 4/6/5/5/4/4/2 | Amulet +1, bracers +3, ring +1, mundane melee,<br>mwk ranged, headband of intellect +2, 9,700 gp |
-| 4/6/5/5/5/4/2/1 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, headband +2, 9,300 gp |
-| 4/6/5/5/5/4/3/2 | Amulet +1, bracers +3, ring +2, +1 melee, mwk<br>ranged, gloves of Dexterity +2, headband +2, |
-|  | 15,000 gp |
-| 4/6/6/5/5/5/4/2/1 | Amulet +2, bracers +3, ring +2, +1 melee, mwk<br>ranged, gloves +2, headband +4, 11,000 gp |
-| 4/6/6/5/5/5/4/3/2 | As 15th level, except 29,000 gp |
-| 4/6/6/5/5/5/5/3/2/1 | Amulet +2, bracers +5, ring +2, +1 melee, mwk<br>ranged, gloves +2, headband +6, 26,000 gp |
-| 4/6/6/4/5/5/5/4/3/2 | As 17th level, except bracers +6 and 45,000 gp |
-| 4/6/6/6/5/5/5/5/3/3 | As 17th level, except bracers +6 and 85,000 gp |
-| 4/6/6/6/6/5/5/5/5/4<br>charm monster, confusion, dimension door, enervation, ice storm, | As 17th level, except bracers +6 and 135,000 gp |
 
 Otiluke’s resilient sphere, scrying, shout, stoneskin; 5th—cone of cold, dominate person, telekinesis, teleport, wall of force.
 
@@ -8864,8 +8691,8 @@ Racial Mix of Communities
 |  | 2% gnome | 7% gnome |
 |  | 1% half-elf | 5% half-elf |
 |  | 1% half-orc | 3% half-orc |
-| If the area’s dominant<br>in the top spot, put humans in the #2 rank, and push each other<br>race down one rank. For example, in a dwarven town, the popula-<br>tion is 96% dwarf, 2% human, 1% halfling, and 1% other races. (All<br>dwarven communities are isolated.) You may also change the<br>figures slightly to reflect various racial preferences. For example, a<br>mixed elven village is 79% elf, 9% human, 5% halfling, 3% dwarf, | race is other than | human, place that |
-| 2% gnome and 2% half-elf<br>switch the percentages of gnomes and dwarves for an elven<br>community. | (with no half-orcs). | You might |
+| If the area’s dominant<br>in the top spot, put humans in the #2 rank, and push each other<br>race down one rank. For example, in a dwarven town, the popula-<br>tion is 96% dwarf, 2% human, 1% halfling, and 1% other races. (All<br>dwarven communities are isolated.) You may also change the<br>figures slightly to reflect various racial preferences. For example, a<br>mixed elven village is 79% elf, 9% human, 5% halfling, 3% dwarf, | race is other than | human, place that race |
+| 2% gnome and 2% half-elf<br>switch the percentages of gnomes and dwarves for an elven<br>community. | (with no half-orcs). | You might decide to |
 
 ## ECONOMICS
 
@@ -9100,15 +8927,17 @@ Wakizashi[^p145-2] 300 gp 1d4 1d6 Exotic Weapons Light Melee Weapons
 
 Table 5–4: Renaissance Weapons
 
-| Exotic Weapons (Firearms) | Cost | Dmg (S) Dmg (M) |
-| --- | --- | --- |
-| One-Handed Ranged Weapons |  |  |
-| Pistol | 250 gp | 1d8 1d10 |
-| Two-Handed Ranged Weapons |  |  |
-| Musket | 500 gp | 1d10 1d12 |
-| Explosive Weapons[^p145-1-2] | Cost | Damage Blast |
-| Bomb | 150 gp | 2d6 |
-| Smoke bomb | 70 gp | Smoke |
+| Exotic Weapons (Firearms) | Cost | Dmg (S) Dmg (M) | Critical | Range Increment | Weight | Damage Type |
+| --- | --- | --- | --- | --- | --- | --- |
+| One-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×3 | 50 ft. | 3 lb. | Piercing |
+| Pistol | 250 gp | 1d8 1d10 |  |  |  |  |
+| Two-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×3 | 150 ft. | 10 lb. | Piercing |
+| Musket | 500 gp | 1d10 1d12 |  |  |  |  |
+| Explosive Weapons[^p145-1-2] | Cost | Damage Blast | Radius | Range Increment | Weight | Damage Type |
+| Bomb | 150 gp | 2d6 | 5 ft. | 10 ft. | 1 lb. | Fire |
+| Smoke bomb | 70 gp | Smoke | 2 | 10 ft. | 1 lb. | — |
 
 Gunpowder: While gunpowder burns (1 ounce consumes itself in 1 round and illuminates like a sunrod) or even explodes in the right conditions, it is chiefly used to propel a bullet out of the barrel of a pistol or a rifle, or it is formed into a bomb (see below). An ounce of gunpowder is needed to propel a bullet. Gunpowder is sold in small kegs (15-pound capacity, 20 pounds total weight, 250 gp each) and in water-resistant powder horns (2-pound capacity and total weight, 35 gp for a full powder horn). If gunpowder gets wet, it cannot be used to fire a bullet.
 
@@ -9137,14 +8966,6 @@ Smoke Bomb: This cylindrical bomb must be lit before it is thrown. Lighting it i
 | --- | --- | --- | --- |
 | 19–20/×2 | — | 6 lb. | Slashing |
 
-| Critical | Range Increment | Weight | Damage Type |
-| --- | --- | --- | --- |
-| ×3 | 50 ft. | 3 lb. | Piercing |
-| ×3 | 150 ft. | 10 lb. | Piercing |
-| Radius | Range Increment | Weight | Damage Type |
-| 5 ft. | 10 ft. | 1 lb. | Fire |
-| 2 | 10 ft. | 1 lb. | — |
-
 2 See description.
 
 Modern and Future Technology You could create a setting with high technology. Perhaps a starship from a much more highly advanced civilization landed or crashed in the campaign world. The crash might have happened long ago, so that now the starship is a mysterious, specialized dungeon setting in its own right, with a special sort of magic (advanced technology) and monsters (aliens and robots that survived the crash). Or perhaps the advanced civilization was native to the campaign world but is now long gone, leaving behind remnants of its ancient cities filled with strange secrets, which now form sites for adventures. In such a campaign, you could decide that many of the strange creatures found in the world result from ancient genetic engineering. Finally, perhaps members of some advanced civilization have come to the campaign world with their advanced science and now serve as patrons or overlords. They dole out their technology in small doses to those who serve them well.
@@ -9155,46 +8976,41 @@ These weapon statistics also show how to rate something in your game that you mi
 
 Table 5–5: Modern Era Weapons
 
-| Exotic Weapons (Firearms) | Dmg (S) | Dmg (M) |
-| --- | --- | --- |
-| One-Handed Ranged Weapons |  |  |
-| Pistol, automatic | 2d4 | 2d6 |
-| Revolver | 2d6 | 2d8 |
-| Two-Handed Ranged Weapons |  |  |
-| Rifle, hunting | 2d8 | 2d10 |
-| Rifle, automatic | 2d6 | 2d8 |
-| Shotgun | 2d6 | 2d8 |
-| Grenade launcher | 1 | 1 |
-
-| Critical | Range Increment | Weight | Damage Type |
-| --- | --- | --- | --- |
-| ×2 | 40 ft. | 3 lb. | Piercing |
-| ×2 | 30 ft. | 3 lb. | Piercing |
-| ×2 | 80 ft. | 8 lb. | Piercing |
-| ×2 | 80 ft. | 8 lb. | Piercing |
-| ×2 | 30 ft. | 7 lb. | Piercing |
-| — | 70 ft. | 7 lb. | — |
+| Exotic Weapons (Firearms) | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight | Damage Type |
+| --- | --- | --- | --- | --- | --- | --- |
+| One-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×2 | 40 ft. | 3 lb. | Piercing |
+| Pistol, automatic | 2d4 | 2d6 |  |  |  |  |
+| Revolver | 2d6 | 2d8 | ×2 | 30 ft. | 3 lb. | Piercing |
+| Two-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×2 | 80 ft. | 8 lb. | Piercing |
+| Rifle, hunting | 2d8 | 2d10 |  |  |  |  |
+| Rifle, automatic | 2d6 | 2d8 | ×2 | 80 ft. | 8 lb. | Piercing |
+| Shotgun | 2d6 | 2d8 | ×2 | 30 ft. | 7 lb. | Piercing |
+| Grenade launcher | 1 | 1 | — | 70 ft. | 7 lb. | — |
 
 Weapons
 
 1 Fires fragmentation grenades or smoke grenades; see the Explosive
 
-| Explosive Weapons[^p146-1] | Damage | Blast Radius |
-| --- | --- | --- |
-| Dynamite | 3d6[^p146-2] | 5 ft.[^p146-2] |
-| Grenade, fragmentation | 4d6 | 20 ft. |
-| Grenade, smoke | Smoke | 20 ft. |
+| Explosive Weapons[^p146-1] | Damage | Blast Radius | Range Increment | Weight | Damage Type |
+| --- | --- | --- | --- | --- | --- |
+| Dynamite | 3d6[^p146-2] | 5 ft.[^p146-2] | 10 ft. | 1 lb. | Bludgeoning |
+| Grenade, fragmentation | 4d6 | 20 ft. | 10 ft. | 1 lb. | Slashing |
+| Grenade, smoke | Smoke | 20 ft. | 10 ft. | 2 lb. | — |
 
 Table 5–6: Futuristic Weapons
 
-| Exotic Weapons (Firearms) | Dmg (S) | Dmg (M) |
-| --- | --- | --- |
-| One-Handed Ranged Weapons |  |  |
-| Laser pistol | 3d4 | 3d6 |
-| Two-Handed Ranged Weapons |  |  |
-| Antimatter rifle | 6d6 | 6d8 |
-| Flamer | 3d4[^p146-1-2] | 3d6[^p146-1-2] |
-| Laser rifle | 3d6 | 3d8 |
+| Exotic Weapons (Firearms) | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight | Damage Type |
+| --- | --- | --- | --- | --- | --- | --- |
+| One-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×2 | 40 ft. | 2 lb. | — |
+| Laser pistol | 3d4 | 3d6 |  |  |  |  |
+| Two-Handed Ranged Weapons |  |  |  |  |  |  |
+|  |  |  | ×2 | 120 ft. | 10 lb. | — |
+| Antimatter rifle | 6d6 | 6d8 |  |  |  |  |
+| Flamer | 3d4[^p146-1-2] | 3d6[^p146-1-2] | — | 20 ft. | 8 lb. | Fire |
+| Laser rifle | 3d6 | 3d8 | ×2 | 100 ft. | 7 lb. | — |
 
 The d20 MODERN® Roleplaying Game, a D&D-compatible roleplaying game for present-day adventures, contains a much more extensive treatment of firearms and other high-tech gear.
 
@@ -9213,19 +9029,6 @@ Rifle, Automatic: An automatic rifle can fire thirty times before it needs reloa
 Grenade Launcher: A grenade launcher can fire fragmentation or smoke grenades using its range increment, but must be reloaded each time it fires, requiring a standard action. A grenade launcher is a tube set on a metal tripod and equipped with a sighting mech-
 
 table, below.
-
-| Range Increment | Weight | Damage Type |
-| --- | --- | --- |
-| 10 ft. | 1 lb. | Bludgeoning |
-| 10 ft. | 1 lb. | Slashing |
-| 10 ft. | 2 lb. | — |
-
-| Critical | Range Increment | Weight | Damage Type |
-| --- | --- | --- | --- |
-| ×2 | 40 ft. | 2 lb. | — |
-| ×2 | 120 ft. | 10 lb. | — |
-| — | 20 ft. | 8 lb. | Fire |
-| ×2 | 100 ft. | 7 lb. | — |
 
 anism. A single smoke grenade or fragmentation grenade easily slips into the tube.
 
@@ -9978,7 +9781,6 @@ Hades has the following traits.
 
 - Divinely morphic. Entities of at least lesser deity status can alter Hades, though few deities care to reign in Hades. The Gray Waste has the alterable morphic trait for less powerful creatures; Hades responds normally to spells and physical effort.
 - Strongly evil-aligned.
-
 - Entrapping. This is a special trait unique to Hades (although Elysium has a similar entrapping trait). A nonoutsider in Hades experiences increasing apathy and despair while there. Colors become grayer and less vivid, sounds duller, and even the demeanor of companions seems to be more hateful. At the conclusion of every week spent in Hades, any nonoutsider must succeed on a Will saving throw (DC 10 + the number of consecutive weeks in Hades). Failure indicates that the individual has fallen entirely under the control of the plane, becoming a petitioner of Hades.
 
 Travelers entrapped by the inherent evil of Hades cannot leave the plane of their own volition and have no desire to do so. Memories of any previous life fade into nothingness, and it takes a wish or miracle spell to return such characters to normal.
@@ -10390,7 +10192,7 @@ Ability Score Point Costs
 | 11 | 3 | 16 | 10 |
 | 12 | 4 | 17 | 13 |
 | 13 | 5 | 18 | 16 |
-| 2.<br>method, except that the player has fewer or more points for<br>buying scores, as shown on the table below. | Nonstandard Point Buy: | Use the standard | point |
+| 2.<br>method, except that the player has fewer or more points for<br>buying scores, as shown on the table below. | Nonstandard Point Buy: | Use the standard | point buy |
 
 Type of Campaign Points Allowed Low-powered campaign 15 points Challenging campaign 22 points Tougher campaign 28 points High-powered campaign 32 points
 
@@ -11154,17 +10956,17 @@ Table 6–6: The Blackguard
 | 8th | +8 | +6 | +2 | +2 |  | 2 | 1 | 1 | 1 |
 | 9th | +9 | +6 | +3 | +3 |  | 2 | 2 | 1 | 1 |
 | 10th | +10 | +7 | +3 | +3 | Sneak attack +3d6, smite good 3/day | 2 | 2 | 2 | 1 |
-| Class | Features |  |  |  | He adds his Charisma modifier | (if | positive) to | his attack | roll |
-| All of<br>class. | the following are | class | features of | the blackguard | prestige deals 1 extra point of damage<br>9th-level blackguard armed | per<br>with a | class level.<br>longsword | For example,<br>would deal | 1d8+9 |
-| with all<br>with | Weapon and Armor<br>simple and martial<br>shields. |  | Proficiency:<br>weapons, with | Blackguards<br>all types | are proficient points<br>of armor, and bonuses<br>effects that | of<br>from<br>normally | damage,<br>high<br>apply. If | plus any<br>Strength or<br>a blackguard | additional<br>magical |
-| Aura<br>guard’s<br>spell)<br>level<br>level, if | of Evil (Ex): The<br>aura of evil (see<br>is equal to his<br>plus his cleric<br>any. | power<br>the<br>class | of a black-<br>detect evil |  | dentally smites a<br>no effect but it is still used up<br>At 5th level, and again at<br>good one additional<br>Aura of Despair | creature<br>for that<br>10th<br>time per<br>(Su): | that is not<br>day.<br>level, a<br>day.<br>Beginning | good, the smite<br>blackguard may<br>at 3rd level, | smite |
-| Detect<br>blackguard<br>spell-like<br>of the | Good (Sp): At<br>can use<br>ability, duplicating<br>detect good spell. | will, a<br>detect<br>the | good as a<br>effect |  | blackguard<br>mies within<br>on all saving<br>A blackguard Command | radiates a<br>10 feet<br>throws. | malign aura<br>of him to<br>Undead (Su): | that causes<br>take a –2<br>When a | penalty<br>black- |
-| Poison<br>skilled<br>risk<br>when | Use:<br>in the use of poison<br>accidentally poisoning<br>applying poison | Blackguards<br>and<br>to a blade. | are<br>never<br>themselves |  | guard<br>natural<br>undead | reaches<br>ability<br>(see<br>159). He | 3rd level, he<br>to<br>the Player’s<br>commands | gains the<br>command and<br>Handbook,<br>undead as | super-<br>rebuke<br>would |
+| Class | Features |  |  |  | He adds his Charisma modifier | (if | positive) to | his attack | roll and |
+| All of<br>class. | the following are | class | features of | the blackguard | prestige deals 1 extra point of damage<br>9th-level blackguard armed | per<br>with a | class level.<br>longsword | For example,<br>would deal | a<br>1d8+9 |
+| with all<br>with | Weapon and Armor<br>simple and martial<br>shields. |  | Proficiency:<br>weapons, with | Blackguards<br>all types | are proficient points<br>of armor, and bonuses<br>effects that | of<br>from<br>normally | damage,<br>high<br>apply. If | plus any<br>Strength or<br>a blackguard | additional<br>magical<br>acci- |
+| Aura<br>guard’s<br>spell)<br>level<br>level, if | of Evil (Ex): The<br>aura of evil (see<br>is equal to his<br>plus his cleric<br>any. | power<br>the<br>class | of a black-<br>detect evil |  | dentally smites a<br>no effect but it is still used up<br>At 5th level, and again at<br>good one additional<br>Aura of Despair | creature<br>for that<br>10th<br>time per<br>(Su): | that is not<br>day.<br>level, a<br>day.<br>Beginning | good, the smite<br>blackguard may<br>at 3rd level, | has<br>smite<br>the |
+| Detect<br>blackguard<br>spell-like<br>of the | Good (Sp): At<br>can use<br>ability, duplicating<br>detect good spell. | will, a<br>detect<br>the | good as a<br>effect |  | blackguard<br>mies within<br>on all saving<br>A blackguard Command | radiates a<br>10 feet<br>throws. | malign aura<br>of him to<br>Undead (Su): | that causes<br>take a –2<br>When a | ene-<br>penalty<br>black- |
+| Poison<br>skilled<br>risk<br>when | Use:<br>in the use of poison<br>accidentally poisoning<br>applying poison | Blackguards<br>and<br>to a blade. | are<br>never<br>themselves |  | guard<br>natural<br>undead | reaches<br>ability<br>(see<br>159). He | 3rd level, he<br>to<br>the Player’s<br>commands | gains the<br>command and<br>Handbook,<br>undead as | super-<br>rebuke<br>page<br>would |
 | Dark<br>applies<br>tive) as | Blessing (Su):<br>his Charisma<br>a bonus on all | A<br>modifier<br>saving | blackguard<br>(if posi-<br>throws. |  |  | a cleric<br>gained | of two<br>Sneak Attack:<br>at 4th level, | levels lower.<br>This<br>is like the | ability,<br>rogue |
-| Spells:<br>ability<br>divine<br>guard<br>have a<br>10 + the<br>guard with a Wisdom of 10 or<br>lower | A blackguard<br>to cast a small<br>spells. To cast<br>spell, a blackguard<br>Wisdom score of<br>spell’s level, so<br>cannot cast these | has<br>number<br>a black-<br>must<br>at least<br>a black-<br>spells. | the<br>of |  | damage<br>level | ability of<br>beyond<br>blackguard<br>from<br>levels),<br>Blackguard | the same<br>increases by<br>4th<br>gets a<br>another source<br>the bonuses<br>Spell | name. The<br>+1d6 every<br>(7th and 10th).<br>sneak attack<br>(such as<br>on damage<br>List | extra<br>third<br>If<br>bonus<br>rogue<br>stack. |
-| Blackguard<br>based<br>throws<br>have a<br>spell<br>blackguard’s<br>dom<br>the | bonus<br>on Wisdom, and<br>against these<br>DC of 10 +<br>level + the<br>Wis-<br>modifier. When<br>blackguard gets | spells are<br>saving<br>spells |  |  |  | from<br>ster | Blackguards<br>the following<br>1st Level:<br>weapon,<br>doom, inflict<br>magic weapon,<br>I*.<br>2nd Level: | choose their<br>list:<br>cause fear,<br>cure light<br>light<br>summon<br>bull’s strength, | spells<br>corrupt<br>wounds,<br>wounds,<br>mon- |
-| 0 spells<br>given<br>instance,<br>for a<br>guard),<br>bonus<br>titled<br>that<br>list<br>access<br>pare,<br>a cleric does (though a blackguard cannot spontaneously cast cure<br>or inflict | per day of a<br>spell level (for<br>1st-level spells<br>1st-level black-<br>he gains only<br>spells he would<br>to based on his<br>spell level. The<br>appears below. A<br>to any spell on the<br>just as a cleric. A<br>spells). | the<br>be en-<br>Wisdom<br>blackguard’s<br>blackguard<br>list<br>blackguard | score for<br>spell<br>has<br>and can freely<br>prepares | choose<br>and casts | 4th<br>which to pre- movement, inflict critical wounds,<br>spells just as * Evil creatures only.<br>Corrupt Weapon | moderate<br>knell,<br>wounds,<br>II*.<br>3rd<br>wounds,<br>wounds,<br>summon<br>Level:<br>poison, | wounds,<br>eagle’s splendor,<br>shatter,<br>Level:<br>deeper<br>protection<br>monster<br>cure critical<br>summon | darkness,<br>inflict<br>summon<br>contagion, cure<br>darkness, inflict<br>from<br>III*.<br>wounds,<br>monster IV*. | death<br>moderate<br>monster<br>serious<br>serious<br>elements,<br>freedom |
-| Smite<br>higher | Good (Su):<br>may attempt to | Once a<br>smite | day, a<br>good with | blackguard of<br>one normal | 2nd level or Blackguards have access to a<br>melee attack. the opposing counterpart of | special<br>the | spell, corrupt<br>paladin spell | weapon,<br>bless weapon | which |
+| Spells:<br>ability<br>divine<br>guard<br>have a<br>10 + the<br>guard with a Wisdom of 10 or<br>lower | A blackguard<br>to cast a small<br>spells. To cast<br>spell, a blackguard<br>Wisdom score of<br>spell’s level, so<br>cannot cast these | has<br>number<br>a black-<br>must<br>at least<br>a black-<br>spells. | the<br>of |  | damage<br>level | ability of<br>beyond<br>blackguard<br>from<br>levels),<br>Blackguard | the same<br>increases by<br>4th<br>gets a<br>another source<br>the bonuses<br>Spell | name. The<br>+1d6 every<br>(7th and 10th).<br>sneak attack<br>(such as<br>on damage<br>List | extra<br>third<br>If a<br>bonus<br>rogue<br>stack. |
+| Blackguard<br>based<br>throws<br>have a<br>spell<br>blackguard’s<br>dom<br>the | bonus<br>on Wisdom, and<br>against these<br>DC of 10 +<br>level + the<br>Wis-<br>modifier. When<br>blackguard gets | spells are<br>saving<br>spells |  |  |  | from<br>ster | Blackguards<br>the following<br>1st Level:<br>weapon,<br>doom, inflict<br>magic weapon,<br>I*.<br>2nd Level: | choose their<br>list:<br>cause fear,<br>cure light<br>light<br>summon<br>bull’s strength, | spells<br>corrupt<br>wounds,<br>wounds,<br>mon-<br>cure |
+| 0 spells<br>given<br>instance,<br>for a<br>guard),<br>bonus<br>titled<br>that<br>list<br>access<br>pare,<br>a cleric does (though a blackguard cannot spontaneously cast cure<br>or inflict | per day of a<br>spell level (for<br>1st-level spells<br>1st-level black-<br>he gains only<br>spells he would<br>to based on his<br>spell level. The<br>appears below. A<br>to any spell on the<br>just as a cleric. A<br>spells). | the<br>be en-<br>Wisdom<br>blackguard’s<br>blackguard<br>list<br>blackguard | score for<br>spell<br>has<br>and can freely<br>prepares | choose<br>and casts | 4th<br>which to pre- movement, inflict critical wounds,<br>spells just as * Evil creatures only.<br>Corrupt Weapon | moderate<br>knell,<br>wounds,<br>II*.<br>3rd<br>wounds,<br>wounds,<br>summon<br>Level:<br>poison, | wounds,<br>eagle’s splendor,<br>shatter,<br>Level:<br>deeper<br>protection<br>monster<br>cure critical<br>summon | darkness,<br>inflict<br>summon<br>contagion, cure<br>darkness, inflict<br>from<br>III*.<br>wounds,<br>monster IV*. | death<br>moderate<br>monster<br>serious<br>serious<br>elements,<br>freedom of |
+| Smite<br>higher | Good (Su):<br>may attempt to | Once a<br>smite | day, a<br>good with | blackguard of<br>one normal | 2nd level or Blackguards have access to a<br>melee attack. the opposing counterpart of | special<br>the | spell, corrupt<br>paladin spell | weapon,<br>bless weapon | which is<br>(see |
 
 page 205 of the Player’s Handbook). Instead of improving a weapon’s effectiveness against evil foes (as the paladin spell does), corrupt weapon makes a weapon more effective against good foes.
 
@@ -11252,19 +11054,19 @@ Proficiency: Dragon disciples gain no proficiency with any weapon or armor.
 
 Table 6–7: The Dragon Disciple
 
-|  | Base | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
-| 1st | +0 | +2 | +0 | +2 |
-| 2nd | +1 | +3 | +0 | +3 |
-| 3rd | +2 | +3 | +1 | +3 |
-| 4th | +3 | +4 | +1 | +4 |
-| 5th | +3 | +4 | +1 | +4 |
-| 6th | +4 | +5 | +2 | +5 |
-| 7th | +5 | +5 | +2 | +5 |
-| 8th | +6 | +6 | +2 | +6 |
-| 9th | +6 | +6 | +3 | +6 |
-| 10th | +7 | +7 | +3 | +7 |
+|  | Base | Fort | Ref | Will |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special | Bonus Spells |
+| 1st | +0 | +2 | +0 | +2 | Natural armor increase (+1) | 1 |
+| 2nd | +1 | +3 | +0 | +3 | Ability boost (Str +2), claws and bite | 1 |
+| 3rd | +2 | +3 | +1 | +3 | Breath weapon (2d8) | 0 |
+| 4th | +3 | +4 | +1 | +4 | Ability boost (Str +2), natural armor increase (+2) | 1 |
+| 5th | +3 | +4 | +1 | +4 | Blindsense 30 ft. | 1 |
+| 6th | +4 | +5 | +2 | +5 | Ability boost (Con +2) | 1 |
+| 7th | +5 | +5 | +2 | +5 | Breath weapon (4d8), natural armor increase (+3) | 0 |
+| 8th | +6 | +6 | +2 | +6 |  |  |
+| 9th | +6 | +6 | +3 | +6 |  |  |
+| 10th | +7 | +7 | +3 | +7 |  |  |
 
 Bonus Spells: Dragon disciples gain bonus spells as they gain levels in this prestige class, as if from having a high ability score, as given on Table 6–7. A bonus spell can be added to any level of spells the disciple already has the ability to cast.
 
@@ -11286,16 +11088,6 @@ have them. Use the values above or the disciple’s base claw and bite damage va
 Multiattack feat (see page 304 of the Monster Manual) reduces this penalty to only –2.
 
 Ability Boost (Ex): As a dragon disciple gains levels in this prestige class, his ability scores increase as noted on Table 6–7. These increases stack and are gained as if through level advancement.
-
-| Special | Bonus Spells |
-| --- | --- |
-| Natural armor increase (+1) | 1 |
-| Ability boost (Str +2), claws and bite | 1 |
-| Breath weapon (2d8) | 0 |
-| Ability boost (Str +2), natural armor increase (+2) | 1 |
-| Blindsense 30 ft. | 1 |
-| Ability boost (Con +2) | 1 |
-| Breath weapon (4d8), natural armor increase (+3) | 0 |
 
 Ability boost (Int +2) Wings Blindsense 60 ft., dragon apotheosis
 
@@ -12537,7 +12329,7 @@ The expressions in the left-hand column of the table refer to the current level 
 | Level + 3 to Level +5 | +4 | +6 | +2 | 7 |
 | Level + 6 to Level + 9 | +6 | +8 | +3 | 8 |
 | Level + 10 or higher | +8 | +10 | +4 | 9 |
-| Another example: A<br>lizard mount. On the table of mounts for Small riders, you find<br>that the giant lizard becomes available at 6th level, so, for the pur-<br>pose of the table above, the paladin is at level + 9. Checking that<br>line on the table, you find that a 15th-level paladin’s giant lizard<br>mount has the following attributes: +6 HD, +8 natural armor, +2 | 15th-level | halfling | paladin | has a |
+| Another example: A<br>lizard mount. On the table of mounts for Small riders, you find<br>that the giant lizard becomes available at 6th level, so, for the pur-<br>pose of the table above, the paladin is at level + 9. Checking that<br>line on the table, you find that a 15th-level paladin’s giant lizard<br>mount has the following attributes: +6 HD, +8 natural armor, +2 | 15th-level | halfling | paladin | has a giant |
 
 Strength adjustment, and Int 8.
 
@@ -15062,117 +14854,73 @@ Price 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 50 gp 50 gp 25 gp 25 gp 25
 
 25 gp 25 gp 50 gp 25 gp 25 gp 25 gp 25 gp
 
-| 31–32 Evard’s black tentacles | 700 gp | 54–57 overland flight 1,125 gp |
-| --- | --- | --- |
-| 33–34 fear | 700 gp | 58–60 passwall 1,125 gp |
-| 35–37 fire shield | 700 gp | 61 permanency 10,125 gp1 |
-| 38–39 fire trap | 725 gp | 62–63 persistent image 1,125 gp |
-| 40–42 freedom of movement | 1,000 gp | 64–65 planar binding, lesser 1,125 gp |
-| 43 geas, lesser | 700 gp | 66–67 prying eyes 1,125 gp |
-| 44–46 globe of invulnerability,<br>lesser | 700 gp | 68–69 Rary’s telepathic bond 1,125 gp<br>70–71 seeming 1,125 gp |
-| 47–48 hallucinatory terrain | 700 gp | 72–74 sending 1,125 gp |
-| 49–50 ice storm | 700 gp | 75–76 shadow evocation 1,125 gp |
-| 51–52 illusory wall | 700 gp | 77 song of discord 1,625 gp |
-| 53–55 invisibility, greater | 700 gp | 78–79 summon monster V 1,125 gp |
-| 56–57 Leomund’s secure shelter | 700 gp | 80 symbol of pain 2,125 gp |
-| 58 locate creature | 700 gp | 81 symbol of sleep 2,125 gp |
-| 59–60 minor creation | 700 gp | 82–83 telekinesis 1,125 gp |
-| 61 modify memory | 1,000 gp | 84–88 teleport 1,125 gp |
-| 62 neutralize poison | 1,000 gp | 89–90 transmute mud to rock 1,125 gp |
-| 63–64 Otiluke’s resilient sphere | 700 gp | 91–92 transmute rock to mud 1,125 gp |
-| 65–66 phantasmal killer | 700 gp | 93–95 wall of force 1,125 gp |
-| 67–68 polymorph | 700 gp | 96–98 wall of stone 1,125 gp |
-| 69–70 rainbow pattern | 700 gp | 99–100 waves of fatigue 1,125 gp |
-| 71 Rary’s mnemonic enhancer | 700 gp | 1 Includes experience point cost up to 2,000 |
-| 72–73 reduce person, mass | 700 gp | XP. |
-| 74–76 remove curse | 700 gp |  |
-| 77 repel vermin | 1,000 gp | 6th-Level Arcane Spells |
-| 78–79 scrying | 700 gp | d% Spell Market Price |
-| 80–81 shadow conjuration | 700 gp | 01–02 acid fog 1,650 gp |
-| 82–83 shout | 700 gp | 03–05 analyze dweomer 1,650 gp |
-| 84–85 solid fog | 700 gp | 06 animate objects 2,400 gp |
-| 86 speak with plants | 1,000 gp | 07–09 antimagic field 1,650 gp |
-| 87–88 stone shape | 700 gp | 10–12 bear’s endurance, mass 1,650 gp |
-| 89–91 stoneskin | 950 gp | 13–14 Bigby’s forceful hand 1,650 gp |
-| 92–93 summon monster IV | 700 gp | 15–17 bull’s strength, mass 1,650 gp |
-| 94–96 wall of fire | 700 gp | 18–20 cat’s grace, mass 1,650 gp |
-| 97–99 wall of ice | 700 gp | 21–23 chain lightning 1,650 gp |
-| 100 zone of silence | 1,000 gp | 24–25 circle of death 2,150 gp |
-|  |  | 26 contingency 1,650 gp |
-| 5th-Level Arcane Spells<br>d% Spell Market | Price | 27–28 control water 1,650 gp<br>29 create undead 2,350 gp |
-| 01–02 animal growth | 1,125 gp | 30 cure moderate wounds, 2,400 gp |
-| 03–05 baleful polymorph | 1,125 gp | mass |
-| 06–07 Bigby’s interposing hand | 1,125 gp | 31–33 disintegrate 1,650 gp |
-| 08–09 blight | 1,125 gp | 34–37 dispel magic, greater 1,650 gp |
-| 10–12 break enchantment | 1,125 gp | 38–40 eagle’s splendor, mass 1,650 gp |
-| 13–14 cloudkill | 1,125 gp | 41–42 eyebite 1,650 gp |
-| 15–17 cone of cold | 1,125 gp | 43 find the path 2,400 gp |
-| 18–19 contact other plane | 1,125 gp | 44–45 flesh to stone 1,650 gp |
-| 20 cure light wounds, mass | 1,625 gp | 46–48 fox’s cunning, mass 1,650 gp |
-| 21–23 dismissal | 1,125 gp | 49 geas/quest 1,650 gp |
-| 24–26 dispel magic, greater | 1,625 gp | 50–52 globe of invulnerability 1,650 gp |
-| 27–28 dominate person | 1,125 gp | 53 guards and wards 1,650 gp |
-| 29 dream | 1,125 gp | 54 heroes’ feast 2,400 gp |
-| 30–31 fabricate | 1,125 gp | 55–56 heroism, greater 1,650 gp |
-| 32–33 false vision | 1,375 gp | 57 legend lore 1,900 gp |
-| 34–35 feeblemind | 1,125 gp | 58–59 mislead 1,650 gp |
-| 36–39 hold monster | 1,125 gp | 60 Mordenkainen’s 1,650 gp |
-| 40 Leomund’s secret chest | 1,125 gp | lucubration |
-| 41 magic jar | 1,125 gp | 61–62 move earth 1,650 gp |
-| 42–43 major creation | 1,125 gp | 63–64 Otiluke’s freezing sphere 1,650 gp |
-| 44–45 mind fog | 1,125 gp | 65–67 owl’s wisdom, mass 1,650 gp |
-| 46–47 mirage arcana | 1,125 gp | 68–69 permanent image 1,650 gp |
-| 48–49 Mordenkainen’s faithful<br>hound | 1,125 gp | 70–71 planar binding 1,650 gp<br>72–73 programmed image 1,675 gp |
-| 50–51 Mordenkainen’s private<br>sanctum | 1,125 gp | 74–75 repulsion 1,650 gp<br>76–78 shadow walk 1,650 gp |
-| 52–53 nightmare | 1,125 gp | 79–81 stone to flesh 1,650 gp |
-|  |  | 82–83 suggestion, mass 1,650 gp |
-
-| 84–85 | summon monster VI | 1,650 gp |
-| --- | --- | --- |
-| 86 | symbol of fear | 2,650 gp |
-| 87 | symbol of persuasion | 6,650 gp |
-| 88 | sympathetic vibration | 2,400 gp |
-| 89–90 | Tenser’s transformation | 1,950 gp |
-| 91–93 | true seeing | 1,900 gp |
-| 94–95 | undeath to death | 2,150 gp |
-| 96–97 | veil | 1,650 gp |
-| 98–100 | wall of iron | 1,700 gp |
-| 7th-Level<br>d% | Arcane Spells<br>Spell | Market Price |
-| 01–03 | arcane sight, greater | 2,275 gp |
-| 04–07 | banishment | 2,275 gp |
-| 08–10 | Bigby’s grasping hand | 2,275 gp |
-| 11–13 | control undead | 2,275 gp |
-| 14–16 | control weather | 2,275 gp |
-| 17–19 | delayed blast fireball | 2,275 gp |
-| 20–21 | Drawmij’s instant<br>summons | 3,275 gp |
-| 22–25 | ethereal jaunt | 2,275 gp |
-| 26–28 | finger of death | 2,275 gp |
-| 29–31 | forcecage | 23775 gp |
-| 32–35 | hold person, mass | 2,275 gp |
-| 36–38 | insanity | 2,275 gp |
-| 39–42 | invisibility, mass | 2,275 gp |
-| 43 | limited wish | 3,775 gp1 |
-| 44–45 | Mordenkainen’s<br>magnificent mansion | 2,275 gp |
-| 46–48 | Mordenkainen’s sword | 2,275 gp |
-| 49–51 | phase door | 2,275 gp |
-| 52–54 | plane shift | 2,275 gp |
-| 55–57 | power word blind | 2,275 gp |
-| 58–61 | prismatic spray | 2,275 gp |
-| 62–64 | project image | 2,280 gp |
-| 65–67 | reverse gravity | 2,275 gp |
-| 68–70 | scrying, greater | 2,275 gp |
-| 71–73 | sequester | 2,275 gp |
-| 74–76 | shadow conjuration,<br>greater | 2,275 gp |
-| 77 | simulacrum | 7,275 gp2 |
-| 78–80 | spell turning | 2,275 gp |
-| 81–82 | statue | 2,275 gp |
-| 83–85 | summon monster VII | 2,275 gp |
-| 86 | symbol of stunning | 7,275 gp |
-| 87 | symbol of weakness | 7,275 gp |
-| 88–90 | teleport object | 2,275 gp |
-| 91–95 | teleport, greater | 2,275 gp |
-| 96–97 | vision | 2,775 gp |
-| 98–100 | waves of exhaustion | 2,275 gp |
+| 31–32 Evard’s black tentacles | 700 gp | 54–57 overland flight 1,125 gp | 84–85 | summon monster VI | 1,650 gp |
+| --- | --- | --- | --- | --- | --- |
+| 33–34 fear | 700 gp | 58–60 passwall 1,125 gp | 86 | symbol of fear | 2,650 gp |
+| 35–37 fire shield | 700 gp | 61 permanency 10,125 gp1 | 87 | symbol of persuasion | 6,650 gp |
+| 38–39 fire trap | 725 gp | 62–63 persistent image 1,125 gp | 88 | sympathetic vibration | 2,400 gp |
+| 40–42 freedom of movement | 1,000 gp | 64–65 planar binding, lesser 1,125 gp | 89–90 | Tenser’s transformation | 1,950 gp |
+| 43 geas, lesser | 700 gp | 66–67 prying eyes 1,125 gp | 91–93 | true seeing | 1,900 gp |
+| 44–46 globe of invulnerability,<br>lesser | 700 gp | 68–69 Rary’s telepathic bond 1,125 gp<br>70–71 seeming 1,125 gp | 94–95 | undeath to death | 2,150 gp |
+|  |  |  | 96–97 | veil | 1,650 gp |
+| 47–48 hallucinatory terrain | 700 gp | 72–74 sending 1,125 gp | 98–100 | wall of iron | 1,700 gp |
+| 49–50 ice storm | 700 gp | 75–76 shadow evocation 1,125 gp |  |  |  |
+|  |  |  | 7th-Level<br>d% | Arcane Spells<br>Spell | Market Price |
+| 51–52 illusory wall | 700 gp | 77 song of discord 1,625 gp |  |  |  |
+| 53–55 invisibility, greater | 700 gp | 78–79 summon monster V 1,125 gp |  |  |  |
+| 56–57 Leomund’s secure shelter | 700 gp | 80 symbol of pain 2,125 gp | 01–03 | arcane sight, greater | 2,275 gp |
+| 58 locate creature | 700 gp | 81 symbol of sleep 2,125 gp | 04–07 | banishment | 2,275 gp |
+| 59–60 minor creation | 700 gp | 82–83 telekinesis 1,125 gp | 08–10 | Bigby’s grasping hand | 2,275 gp |
+| 61 modify memory | 1,000 gp | 84–88 teleport 1,125 gp | 11–13 | control undead | 2,275 gp |
+| 62 neutralize poison | 1,000 gp | 89–90 transmute mud to rock 1,125 gp | 14–16 | control weather | 2,275 gp |
+| 63–64 Otiluke’s resilient sphere | 700 gp | 91–92 transmute rock to mud 1,125 gp | 17–19 | delayed blast fireball | 2,275 gp |
+| 65–66 phantasmal killer | 700 gp | 93–95 wall of force 1,125 gp | 20–21 | Drawmij’s instant<br>summons | 3,275 gp |
+| 67–68 polymorph | 700 gp | 96–98 wall of stone 1,125 gp |  |  |  |
+| 69–70 rainbow pattern | 700 gp | 99–100 waves of fatigue 1,125 gp | 22–25 | ethereal jaunt | 2,275 gp |
+| 71 Rary’s mnemonic enhancer | 700 gp | 1 Includes experience point cost up to 2,000 | 26–28 | finger of death | 2,275 gp |
+| 72–73 reduce person, mass | 700 gp | XP. | 29–31 | forcecage | 23775 gp |
+| 74–76 remove curse | 700 gp |  | 32–35 | hold person, mass | 2,275 gp |
+| 77 repel vermin | 1,000 gp | 6th-Level Arcane Spells | 36–38 | insanity | 2,275 gp |
+| 78–79 scrying | 700 gp | d% Spell Market Price | 39–42 | invisibility, mass | 2,275 gp |
+| 80–81 shadow conjuration | 700 gp | 01–02 acid fog 1,650 gp | 43 | limited wish | 3,775 gp1 |
+| 82–83 shout | 700 gp | 03–05 analyze dweomer 1,650 gp | 44–45 | Mordenkainen’s<br>magnificent mansion | 2,275 gp |
+| 84–85 solid fog | 700 gp | 06 animate objects 2,400 gp |  |  |  |
+| 86 speak with plants | 1,000 gp | 07–09 antimagic field 1,650 gp | 46–48 | Mordenkainen’s sword | 2,275 gp |
+| 87–88 stone shape | 700 gp | 10–12 bear’s endurance, mass 1,650 gp | 49–51 | phase door | 2,275 gp |
+| 89–91 stoneskin | 950 gp | 13–14 Bigby’s forceful hand 1,650 gp | 52–54 | plane shift | 2,275 gp |
+| 92–93 summon monster IV | 700 gp | 15–17 bull’s strength, mass 1,650 gp | 55–57 | power word blind | 2,275 gp |
+| 94–96 wall of fire | 700 gp | 18–20 cat’s grace, mass 1,650 gp | 58–61 | prismatic spray | 2,275 gp |
+| 97–99 wall of ice | 700 gp | 21–23 chain lightning 1,650 gp | 62–64 | project image | 2,280 gp |
+| 100 zone of silence | 1,000 gp | 24–25 circle of death 2,150 gp | 65–67 | reverse gravity | 2,275 gp |
+|  |  | 26 contingency 1,650 gp | 68–70 | scrying, greater | 2,275 gp |
+| 5th-Level Arcane Spells<br>d% Spell Market | Price | 27–28 control water 1,650 gp<br>29 create undead 2,350 gp | 71–73 | sequester | 2,275 gp |
+|  |  |  | 74–76 | shadow conjuration,<br>greater | 2,275 gp |
+| 01–02 animal growth | 1,125 gp | 30 cure moderate wounds, 2,400 gp |  |  |  |
+| 03–05 baleful polymorph | 1,125 gp | mass | 77 | simulacrum | 7,275 gp2 |
+| 06–07 Bigby’s interposing hand | 1,125 gp | 31–33 disintegrate 1,650 gp | 78–80 | spell turning | 2,275 gp |
+| 08–09 blight | 1,125 gp | 34–37 dispel magic, greater 1,650 gp | 81–82 | statue | 2,275 gp |
+| 10–12 break enchantment | 1,125 gp | 38–40 eagle’s splendor, mass 1,650 gp | 83–85 | summon monster VII | 2,275 gp |
+| 13–14 cloudkill | 1,125 gp | 41–42 eyebite 1,650 gp | 86 | symbol of stunning | 7,275 gp |
+| 15–17 cone of cold | 1,125 gp | 43 find the path 2,400 gp | 87 | symbol of weakness | 7,275 gp |
+| 18–19 contact other plane | 1,125 gp | 44–45 flesh to stone 1,650 gp | 88–90 | teleport object | 2,275 gp |
+| 20 cure light wounds, mass | 1,625 gp | 46–48 fox’s cunning, mass 1,650 gp | 91–95 | teleport, greater | 2,275 gp |
+| 21–23 dismissal | 1,125 gp | 49 geas/quest 1,650 gp | 96–97 | vision | 2,775 gp |
+| 24–26 dispel magic, greater | 1,625 gp | 50–52 globe of invulnerability 1,650 gp | 98–100 | waves of exhaustion | 2,275 gp |
+| 27–28 dominate person | 1,125 gp | 53 guards and wards 1,650 gp |  |  |  |
+| 29 dream | 1,125 gp | 54 heroes’ feast 2,400 gp |  |  |  |
+| 30–31 fabricate | 1,125 gp | 55–56 heroism, greater 1,650 gp |  |  |  |
+| 32–33 false vision | 1,375 gp | 57 legend lore 1,900 gp |  |  |  |
+| 34–35 feeblemind | 1,125 gp | 58–59 mislead 1,650 gp |  |  |  |
+| 36–39 hold monster | 1,125 gp | 60 Mordenkainen’s 1,650 gp |  |  |  |
+| 40 Leomund’s secret chest | 1,125 gp | lucubration |  |  |  |
+| 41 magic jar | 1,125 gp | 61–62 move earth 1,650 gp |  |  |  |
+| 42–43 major creation | 1,125 gp | 63–64 Otiluke’s freezing sphere 1,650 gp |  |  |  |
+| 44–45 mind fog | 1,125 gp | 65–67 owl’s wisdom, mass 1,650 gp |  |  |  |
+| 46–47 mirage arcana | 1,125 gp | 68–69 permanent image 1,650 gp |  |  |  |
+| 48–49 Mordenkainen’s faithful<br>hound | 1,125 gp | 70–71 planar binding 1,650 gp<br>72–73 programmed image 1,675 gp |  |  |  |
+| 50–51 Mordenkainen’s private<br>sanctum | 1,125 gp | 74–75 repulsion 1,650 gp<br>76–78 shadow walk 1,650 gp |  |  |  |
+| 52–53 nightmare | 1,125 gp | 79–81 stone to flesh 1,650 gp |  |  |  |
+|  |  | 82–83 suggestion, mass 1,650 gp |  |  |  |
 
 1 Assumes no material component in excess of 1,000 gp and no XP cost in excess of 300 XP. 2 Assumes no XP cost in excess of 1,000 gp.
 
@@ -15190,54 +14938,33 @@ Price 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 50 gp 50 gp 25 gp 25 gp 25
 | 20–22 dimensional lock | 3,000 gp |
 | 23–26 discern location | 3,000 gp |
 
-| 27–29 horrid wilting | 3,000 gp |
-| --- | --- |
-| 30–32 incendiary cloud | 3,000 gp |
-| 33–35 iron body | 3,000 gp |
-| 36–38 maze | 3,000 gp |
-| 39–41 mind blank | 3,000 gp |
-| 42–44 moment of prescience | 3,000 gp |
-| 45–48 Otiluke’s telekinetic<br>sphere | 3,000 gp |
-| 49–51 Otto’s irresistible dance | 3,000 gp |
-| 52–54 planar binding, greater | 3,000 gp |
-| 55–57 polar ray | 3,000 gp |
-| 58–60 polymorph any object | 3,000 gp |
-| 61–63 power word stun | 3,000 gp |
-| 64–66 prismatic wall | 3,000 gp |
-| 67–70 protection from spells | 3,500 gp |
-| 71–73 prying eyes, greater | 3,000 gp |
-| 74–76 scintillating pattern | 3,000 gp |
-| 77–78 screen | 3,000 gp |
-| 79–81 shadow evocation, greater | 3,000 gp |
-| 82–84 shout, greater | 3,000 gp |
-| 85–87 summon monster VIII<br>determine its level and then on the appropriate | 3,000 gp |
+| 27–29 horrid wilting | 3,000 gp | 88–90 sunburst | 3,000 gp | 50–53 Mordenkainen’s | 3,825 gp |
+| --- | --- | --- | --- | --- | --- |
+| 30–32 incendiary cloud | 3,000 gp | 91 symbol of death | 8,000 gp | disjunction |  |
+| 33–35 iron body | 3,000 gp | 92 symbol of insanity | 8,000 gp | 54–58 power word kill | 3,825 gp |
+| 36–38 maze | 3,000 gp | 93–94 sympathy | 4,500 gp | 59–62 prismatic sphere | 3,825 gp |
+| 39–41 mind blank | 3,000 gp | 95–98 temporal stasis | 3,500 gp | 63–66 refuge | 3,825 gp |
+| 42–44 moment of prescience | 3,000 gp | 99–100 trap the soul | 13,000 gp1 | 67–70 shades | 3,825 gp |
+| 45–48 Otiluke’s telekinetic<br>sphere | 3,000 gp | 1 Assumes a creature of 10 HD or | less. | 71–76 shapechange | 3,825 gp |
+|  |  |  |  | 77–79 soul bind | 3,825 gp |
+| 49–51 Otto’s irresistible dance | 3,000 gp | 9th-Level Arcane Spells<br>d% Spell | Market Price | 80–83 summon monster IX<br>84–86 teleportation circle | 3,825 gp<br>4,825 gp |
+| 52–54 planar binding, greater | 3,000 gp |  |  |  |  |
+| 55–57 polar ray | 3,000 gp | 01–03 astral projection | 4,870 gp | 87–91 time stop | 3,825 gp |
+| 58–60 polymorph any object | 3,000 gp | 04–07 Bigby’s crushing hand | 3,825 gp | 92–95 wail of the banshee | 3,825 gp |
+| 61–63 power word stun | 3,000 gp | 08–12 dominate monster | 3,825 gp | 96–99 weird | 3,825 gp |
+| 64–66 prismatic wall | 3,000 gp | 13–16 energy drain | 3,825 gp | 100 wish | 28,825 gp1 |
+| 67–70 protection from spells | 3,500 gp | 17–21 etherealness | 3,825 gp | 1 Assumes no material component | cost in |
+| 71–73 prying eyes, greater | 3,000 gp | 22–25 foresight | 3,825 gp | excess of 10,000 gp and no XP | cost in |
+| 74–76 scintillating pattern | 3,000 gp | 26–31 freedom | 3,825 gp | excess of 5,000 XP. |  |
+| 77–78 screen | 3,000 gp | 32–36 gate | 8,825 gp |  |  |
+| 79–81 shadow evocation, greater | 3,000 gp | 37–40 hold monster, mass | 3,825 gp |  |  |
+| 82–84 shout, greater | 3,000 gp | 41–44 imprisonment | 3,825 gp |  |  |
+| 85–87 summon monster VIII<br>determine its level and then on the appropriate | 3,000 gp | 45–49 meteor swarm<br>subtable of Table ered | 3,825 gp<br>the default | because bards typically don’t involve | them- |
+|  |  | Divine Spell Scrolls to selves<br>suggestion.<br>are represented | in scribing<br>Likewise, some | scrolls). Examples: Tasha’s hideous<br>divine spells are different in level for | laughter,<br>clerics and |
 
 7–23: Arcane Spell Scrolls or Table 7–24: determine the specific spell.
 
 All the spells described in the Player’s
-
-| 88–90 sunburst | 3,000 gp | 50–53 Mordenkainen’s | 3,825 gp |
-| --- | --- | --- | --- |
-| 91 symbol of death | 8,000 gp | disjunction |  |
-| 92 symbol of insanity | 8,000 gp | 54–58 power word kill | 3,825 gp |
-| 93–94 sympathy | 4,500 gp | 59–62 prismatic sphere | 3,825 gp |
-| 95–98 temporal stasis | 3,500 gp | 63–66 refuge | 3,825 gp |
-| 99–100 trap the soul | 13,000 gp1 | 67–70 shades | 3,825 gp |
-| 1 Assumes a creature of 10 HD or | less. | 71–76 shapechange | 3,825 gp |
-|  |  | 77–79 soul bind | 3,825 gp |
-| 9th-Level Arcane Spells<br>d% Spell | Market Price | 80–83 summon monster IX<br>84–86 teleportation circle | 3,825 gp<br>4,825 gp |
-| 01–03 astral projection | 4,870 gp | 87–91 time stop | 3,825 gp |
-| 04–07 Bigby’s crushing hand | 3,825 gp | 92–95 wail of the banshee | 3,825 gp |
-| 08–12 dominate monster | 3,825 gp | 96–99 weird | 3,825 gp |
-| 13–16 energy drain | 3,825 gp | 100 wish | 28,825 gp1 |
-| 17–21 etherealness | 3,825 gp | 1 Assumes no material component | cost in |
-| 22–25 foresight | 3,825 gp | excess of 10,000 gp and no XP | cost in |
-| 26–31 freedom | 3,825 gp | excess of 5,000 XP. |  |
-| 32–36 gate | 8,825 gp |  |  |
-| 37–40 hold monster, mass | 3,825 gp |  |  |
-| 41–44 imprisonment | 3,825 gp |  |  |
-| 45–49 meteor swarm<br>subtable of Table ered | 3,825 gp<br>the default | because bards typically don’t involve | them- |
-| Divine Spell Scrolls to selves<br>suggestion.<br>are represented | in scribing<br>Likewise, some | scrolls). Examples: Tasha’s hideous<br>divine spells are different in level for | laughter,<br>clerics and |
 
 Handbook
 
@@ -15247,141 +14974,115 @@ Several arcane spells are different in level for sorcerers and wizards than they
 
 ### Table 7–24: Divine Spell Scrolls
 
+|  |  |  | 36–37 detect snares and pits | 25 gp | 05–06 barkskin | 150 gp |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 38–39 detect undead | 25 gp | 07–09 bear’s endurance | 150 gp |
+| d% | Spell | Market Price | 40–41 divine favor | 25 gp | 10–12 bull’s strength | 150 gp |
+| 01–07 | create water | 12 gp 5 sp | 42–43 doom | 25 gp | 13–14 calm emotions | 150 gp |
+| 08–14 | cure minor wounds | 12 gp 5 sp | 44–48 endure elements | 25 gp | 15–17 cat’s grace | 150 gp |
+| 15–22 | detect magic | 12 gp 5 sp | 49–50 entangle | 25 gp | 18 chill metal | 150 gp |
+| 23–29 | detect poison | 12 gp 5 sp | 51–52 entropic shield | 25 gp | 19–20 consecrate | 200 gp |
+| 30–36 | flare | 12 gp 5 sp | 53–54 faerie fire | 25 gp | 21–24 cure moderate wounds | 150 gp |
+| 37–43 | guidance | 12 gp 5 sp | 55–56 goodberry | 25 gp | 25–26 darkness | 150 gp |
+| 44–50 | inflict minor wounds | 12 gp 5 sp | 57–58 hide from animals | 25 gp | 27 death knell | 150 gp |
+| 51–57 | know direction | 12 gp 5 sp | 59–60 hide from undead | 25 gp | 28–30 delay poison | 150 gp |
+| 58–65 | light | 12 gp 5 sp | 61–62 inflict light wounds | 25 gp | 31–32 desecrate | 200 gp |
+| 66–72 | mending | 12 gp 5 sp | 63–64 jump | 25 gp | 33–35 eagle’s splendor | 150 gp |
+| 73–79 | purify food and drink | 12 gp 5 sp | 65–66 longstrider | 25 gp | 36–37 enthrall | 150 gp |
+| 80–86 | read magic | 12 gp 5 sp | 67–68 magic fang | 25 gp | 38–39 find traps | 150 gp |
+| 87–93 | resistance | 12 gp 5 sp | 69–72 magic stone | 25 gp | 40 fire trap | 175 gp |
+| 94–100 | virtue | 12 gp 5 sp | 73–74 magic weapon | 25 gp | 41–42 flame blade | 150 gp |
+|  |  |  | 75–78 obscuring mist | 25 gp | 43–44 flaming sphere | 150 gp |
+| 1st-Level<br>d% | Divine Spells<br>Spell | Market Price |  |  |  |  |
+|  |  |  | 79–80 pass without trace | 25 gp | 45–46 fog cloud | 150 gp |
+|  |  |  | 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
+| 01 | alarm | 100 gp | 83–86 protection from chaos/<br>evil/good/law | 25 gp | 48 gust of wind<br>49 heat metal | 150 gp |
+| 02–03 | bane | 25 gp |  |  |  | 150 gp |
+| 04–06 | bless | 25 gp | 87–88 remove fear | 25 gp | 50–51 hold animal | 150 gp |
+| 07–09 | bless water | 50 gp | 89–90 sanctuary | 25 gp | 52–54 hold person | 150 gp |
+| 10 | bless weapon | 100 gp | 91–92 shield of faith | 25 gp | 55–56 inflict moderate wounds | 150 gp |
+| 11–12 | calm animals | 25 gp | 93–94 shillelagh | 25 gp | 57–58 make whole | 150 gp |
+| 13–14 | cause fear | 25 gp | 95–96 speak with animals | 25 gp | 59–61 owl’s wisdom | 150 gp |
+| 15–16 | charm animal | 25 gp | 97–98 summon monster I | 25 gp | 62 reduce animal | 150 gp |
+| 17–19 | command | 25 gp | 99–100 summon nature’s ally I | 25 gp | 63–64 remove paralysis | 150 gp |
+| 20–21 | comprehend languages | 25 gp |  |  | 65–67 resist energy | 150 gp |
+| 22–26 | cure light wounds | 25 gp | 2nd-Level Divine Spells<br>d% Spell | Market Price | 68–70 restoration, lesser<br>71–72 shatter | 150 gp |
+| 27–28 | curse water | 50 gp |  |  |  | 150 gp |
+| 29–30 | deathwatch | 25 gp | 01 animal messenger | 150 gp | 73–74 shield other | 150 gp |
+| 31–32 | detect animals or plants | 25 gp | 02 animal trance | 150 gp | 75–76 silence | 150 gp |
+| 33–35 | detect chaos/evil/good/law | 25 gp | 03–04 augury | 175 gp |  |  |
+
 0-Level Divine Spells druids than they are for paladins and rangers. Such spells appear on Table 7–24 at the level appropriate to a cleric or druid (considered the default because paladins and rangers typically don’t involve themselves in scribing scrolls). Examples: read magic, lesser restoration, reduce animal.
 
-| d% | Spell | Market Price |
-| --- | --- | --- |
-| 01–07 | create water | 12 gp 5 sp |
-| 08–14 | cure minor wounds | 12 gp 5 sp |
-| 15–22 | detect magic | 12 gp 5 sp |
-| 23–29 | detect poison | 12 gp 5 sp |
-| 30–36 | flare | 12 gp 5 sp |
-| 37–43 | guidance | 12 gp 5 sp |
-| 44–50 | inflict minor wounds | 12 gp 5 sp |
-| 51–57 | know direction | 12 gp 5 sp |
-| 58–65 | light | 12 gp 5 sp |
-| 66–72 | mending | 12 gp 5 sp |
-| 73–79 | purify food and drink | 12 gp 5 sp |
-| 80–86 | read magic | 12 gp 5 sp |
-| 87–93 | resistance | 12 gp 5 sp |
-| 94–100 | virtue | 12 gp 5 sp |
-| 1st-Level<br>d% | Divine Spells<br>Spell | Market Price |
-| 01 | alarm | 100 gp |
-| 02–03 | bane | 25 gp |
-| 04–06 | bless | 25 gp |
-| 07–09 | bless water | 50 gp |
-| 10 | bless weapon | 100 gp |
-| 11–12 | calm animals | 25 gp |
-| 13–14 | cause fear | 25 gp |
-| 15–16 | charm animal | 25 gp |
-| 17–19 | command | 25 gp |
-| 20–21 | comprehend languages | 25 gp |
-| 22–26 | cure light wounds | 25 gp |
-| 27–28 | curse water | 50 gp |
-| 29–30 | deathwatch | 25 gp |
-| 31–32 | detect animals or plants | 25 gp |
-| 33–35 | detect chaos/evil/good/law | 25 gp |
+6th-Level Divine Spells
 
-| 36–37 detect snares and pits | 25 gp | 05–06 barkskin | 150 gp |
-| --- | --- | --- | --- |
-| 38–39 detect undead | 25 gp | 07–09 bear’s endurance | 150 gp |
-| 40–41 divine favor | 25 gp | 10–12 bull’s strength | 150 gp |
-| 42–43 doom | 25 gp | 13–14 calm emotions | 150 gp |
-| 44–48 endure elements | 25 gp | 15–17 cat’s grace | 150 gp |
-| 49–50 entangle | 25 gp | 18 chill metal | 150 gp |
-| 51–52 entropic shield | 25 gp | 19–20 consecrate | 200 gp |
-| 53–54 faerie fire | 25 gp | 21–24 cure moderate wounds | 150 gp |
-| 55–56 goodberry | 25 gp | 25–26 darkness | 150 gp |
-| 57–58 hide from animals | 25 gp | 27 death knell | 150 gp |
-| 59–60 hide from undead | 25 gp | 28–30 delay poison | 150 gp |
-| 61–62 inflict light wounds | 25 gp | 31–32 desecrate | 200 gp |
-| 63–64 jump | 25 gp | 33–35 eagle’s splendor | 150 gp |
-| 65–66 longstrider | 25 gp | 36–37 enthrall | 150 gp |
-| 67–68 magic fang | 25 gp | 38–39 find traps | 150 gp |
-| 69–72 magic stone | 25 gp | 40 fire trap | 175 gp |
-| 73–74 magic weapon | 25 gp | 41–42 flame blade | 150 gp |
-| 75–78 obscuring mist | 25 gp | 43–44 flaming sphere | 150 gp |
-| 79–80 pass without trace | 25 gp | 45–46 fog cloud | 150 gp |
-| 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
-| 83–86 protection from chaos/<br>evil/good/law | 25 gp | 48 gust of wind<br>49 heat metal | 150 gp<br>150 gp |
-| 87–88 remove fear | 25 gp | 50–51 hold animal | 150 gp |
-| 89–90 sanctuary | 25 gp | 52–54 hold person | 150 gp |
-| 91–92 shield of faith | 25 gp | 55–56 inflict moderate wounds | 150 gp |
-| 93–94 shillelagh | 25 gp | 57–58 make whole | 150 gp |
-| 95–96 speak with animals | 25 gp | 59–61 owl’s wisdom | 150 gp |
-| 97–98 summon monster I | 25 gp | 62 reduce animal | 150 gp |
-| 99–100 summon nature’s ally I | 25 gp | 63–64 remove paralysis | 150 gp |
-|  |  | 65–67 resist energy | 150 gp |
-| 2nd-Level Divine Spells<br>d% Spell | Market Price | 68–70 restoration, lesser<br>71–72 shatter | 150 gp<br>150 gp |
-| 01 animal messenger | 150 gp | 73–74 shield other | 150 gp |
-| 02 animal trance | 150 gp | 75–76 silence | 150 gp |
-| 03–04 augury | 175 gp |  |  |
-
-| 77 snare | 150 gp | 4th-Level Divine Spells |
-| --- | --- | --- |
-| 78 soften earth and stone | 150 gp | d% Spell Market Price |
-| 79–80 sound burst | 150 gp | 01–05 air walk 700 gp |
-| 81 speak with plants | 150 gp | 06–07 antiplant shell 700 gp |
-| 82–83 spider climb | 150 gp | 08–09 blight 700 gp |
-| 84–85 spiritual weapon | 150 gp | 10–11 break enchantment 700 gp |
-| 86 status | 150 gp | 12–13 command plants 700 gp |
-| 87–88 summon monster II | 150 gp | 14–15 control water 700 gp |
-| 89–90 summon nature’s ally II | 150 gp | 16–21 cure critical wounds 700 gp |
-| 91–92 summon swarm | 150 gp | 22–26 death ward 700 gp |
-| 93 tree shape | 150 gp | 27–31 dimensional anchor 700 gp |
-| 94–95 undetectable alignment | 150 gp | 32–34 discern lies 700 gp |
-| 96–97 warp wood | 150 gp | 35–37 dismissal 700 gp |
-| 98 wood shape | 150 gp | 38–39 divination 725 gp |
-| 99–100 zone of truth | 150 gp | 40–42 divine power 700 gp |
-|  |  | 43–47 freedom of movement 700 gp |
-| 3rd-Level Divine Spells<br>d% Spell Market | Price | 48–49 giant vermin 700 gp<br>50–51 holy sword 700 gp |
-| 01–02 animate dead | 625 gp | 52–54 imbue with spell ability 700 gp |
-| 03–04 bestow curse | 375 gp | 55–57 inflict critical wounds 700 gp |
-| 05–06 blindness/deafness | 375 gp | 58–60 magic weapon, greater 700 gp |
-| 07–08 call lightning | 375 gp | 61–62 nondetection 750 gp |
-| 09–10 contagion | 375 gp | 63–64 planar ally, lesser 1,200 gp |
-| 11–12 continual flame | 425 gp | 65–67 poison 700 gp |
-| 13–14 create food and water | 375 gp | 68–69 reincarnate 700 gp |
-| 15–18 cure serious wounds | 375 gp | 70–71 repel vermin 700 gp |
-| 19 darkvision | 375 gp | 72–76 restoration 800 gp |
-| 20–21 daylight | 375 gp | 77–78 rusting grasp 700 gp |
-| 22–23 deeper darkness | 375 gp | 79–81 sending 700 gp |
-| 24–25 diminish plants | 375 gp | 82–85 spell immunity 700 gp |
-| 26–27 dispel magic | 375 gp | 86–87 spike stones 700 gp |
-| 28–29 dominate animal | 375 gp | 88–90 summon monster IV 700 gp |
-| 30–31 glyph of warding | 575 gp | 91–93 summon nature’s ally IV 700 gp |
-| 32 heal mount | 375 gp | 94–98 tongues 700 gp |
-| 33–34 helping hand | 375 gp | 99–100 tree stride 700 gp |
-| 35–36 inflict serious wounds | 375 gp |  |
-| 37–38 invisibility purge | 375 gp | 5th-Level Divine Spells |
-| 39-40 locate object | 375 gp | d% Spell Market Price |
-| 41–46 magic circle against chaos/<br>evil/good/law | 375 gp | 01–03 animal growth 1,125 gp<br>04–05 atonement 3,625 gp |
-| 47–48 magic fang, greater | 375 gp | 06 awaken 2,375 gp |
-| 49–50 magic vestment | 375 gp | 07–09 baleful polymorph 1,125 gp |
-| 51–52 meld into stone | 375 gp | 10–13 break enchantment 1,125 gp |
-| 53–55 neutralize poison | 375 gp | 14–16 call lightning storm 1,125 gp |
-| 56–57 obscure object | 375 gp | 17–20 command, greater 1,125 gp |
-| 58–59 plant growth | 375 gp | 21 commune 1,625 gp |
-| 60–62 prayer | 375 gp | 22 commune with nature 1,125 gp |
-| 63–64 protection from energy | 375 gp | 23–24 control winds 1,125 gp |
-| 65–66 quench | 375 gp | 25–30 cure light wounds, mass 1,125 gp |
-| 67–69 remove blindness/deafness | 375 gp | 31–34 dispel chaos/evil/ |
-| 70–71 remove curse | 375 gp | good/law 1,125 gp |
-| 72–73 remove disease | 375 gp | 35–38 disrupting weapon 1,125 gp |
-| 74–76 searing light | 375 gp | 39–41 flame strike 1,125 gp |
-| 77–78 sleet storm | 375 gp | 42–43 hallow 6,125 gp1 |
-| 79–80 snare | 375 gp | 44–46 ice storm 1,125 gp |
-| 81–83 speak with dead | 375 gp | 47–49 inflict light wounds, mass 1,125 gp |
-| 84–85 speak with plants | 375 gp | 50–52 insect plague 1,125 gp |
-| 86–87 spike growth | 375 gp | 53 mark of justice 1,125 gp |
-| 88–89 stone shape | 375 gp | 54–56 plane shift 1,125 gp |
-| 90–91 summon monster III | 375 gp | 57–58 raise dead 6,125 gp |
-| 92–93 summon nature’s ally III | 375 gp | 59–61 righteous might 1,125 gp |
-| 94–96 water breathing | 375 gp | 62–63 scrying 1,125 gp |
-| 97–98 water walk | 375 gp | 64–66 slay living 1,125 gp |
-| 99–100 wind wall | 375 gp | 67–69 spell resistance 1,125 gp |
-|  |  | 70–71 stoneskin 1,375 gp |
-|  |  | 72–74 summon monster V 1,125 gp |
+| 77 snare | 150 gp | 4th-Level Divine Spells |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 78 soften earth and stone | 150 gp | d% Spell Market Price |  |  |  |
+| 79–80 sound burst | 150 gp | 01–05 air walk 700 gp |  |  |  |
+| 81 speak with plants | 150 gp | 06–07 antiplant shell 700 gp |  |  |  |
+| 82–83 spider climb | 150 gp | 08–09 blight 700 gp |  |  |  |
+| 84–85 spiritual weapon | 150 gp | 10–11 break enchantment 700 gp |  |  |  |
+| 86 status | 150 gp | 12–13 command plants 700 gp |  |  |  |
+| 87–88 summon monster II | 150 gp | 14–15 control water 700 gp |  |  |  |
+| 89–90 summon nature’s ally II | 150 gp | 16–21 cure critical wounds 700 gp |  |  |  |
+| 91–92 summon swarm | 150 gp | 22–26 death ward 700 gp |  |  |  |
+| 93 tree shape | 150 gp | 27–31 dimensional anchor 700 gp |  |  |  |
+| 94–95 undetectable alignment | 150 gp | 32–34 discern lies 700 gp |  |  |  |
+| 96–97 warp wood | 150 gp | 35–37 dismissal 700 gp |  |  |  |
+| 98 wood shape | 150 gp | 38–39 divination 725 gp |  |  |  |
+| 99–100 zone of truth | 150 gp | 40–42 divine power 700 gp | d% | Spell | Market Price |
+|  |  | 43–47 freedom of movement 700 gp | 01–03 | animate objects | 1,650 gp |
+| 3rd-Level Divine Spells<br>d% Spell Market | Price | 48–49 giant vermin 700 gp<br>50–51 holy sword 700 gp | 04–06 | antilife shell | 1,650 gp |
+|  |  |  | 07–09 | banishment | 1,650 gp |
+| 01–02 animate dead | 625 gp | 52–54 imbue with spell ability 700 gp | 10–13 | bear’s endurance, mass | 1,650 gp |
+| 03–04 bestow curse | 375 gp | 55–57 inflict critical wounds 700 gp | 14–16 | blade barrier | 1,650 gp |
+| 05–06 blindness/deafness | 375 gp | 58–60 magic weapon, greater 700 gp | 17–20 | bull’s strength, mass | 1,650 gp |
+| 07–08 call lightning | 375 gp | 61–62 nondetection 750 gp | 21–24 | cat’s grace, mass | 1,650 gp |
+| 09–10 contagion | 375 gp | 63–64 planar ally, lesser 1,200 gp | 25 | create undead | 1,650 gp |
+| 11–12 continual flame | 425 gp | 65–67 poison 700 gp | 26–29 | cure moderate wounds,<br>mass | 1,650 gp |
+| 13–14 create food and water | 375 gp | 68–69 reincarnate 700 gp |  |  |  |
+| 15–18 cure serious wounds | 375 gp | 70–71 repel vermin 700 gp | 30–33 | dispel magic, greater | 1,650 gp |
+| 19 darkvision | 375 gp | 72–76 restoration 800 gp | 34–37 | eagle’s splendor, mass | 1,650 gp |
+| 20–21 daylight | 375 gp | 77–78 rusting grasp 700 gp | 38–40 | find the path | 1,650 gp |
+| 22–23 deeper darkness | 375 gp | 79–81 sending 700 gp | 41–43 | fire seeds | 1,650 gp |
+| 24–25 diminish plants | 375 gp | 82–85 spell immunity 700 gp | 44 | forbiddance | 4,650 gp1 |
+| 26–27 dispel magic | 375 gp | 86–87 spike stones 700 gp | 45 | geas/quest | 1,650 gp |
+| 28–29 dominate animal | 375 gp | 88–90 summon monster IV 700 gp | 46 | glyph of warding, greater | 1,650 gp |
+| 30–31 glyph of warding | 575 gp | 91–93 summon nature’s ally IV 700 gp | 47–49 | harm | 1,650 gp |
+| 32 heal mount | 375 gp | 94–98 tongues 700 gp | 50–52 | heal | 1,650 gp |
+| 33–34 helping hand | 375 gp | 99–100 tree stride 700 gp | 53–55 | heroes’ feast | 1,650 gp |
+| 35–36 inflict serious wounds | 375 gp |  | 56–58 | inflict moderate wounds,<br>mass | 1,650 gp |
+| 37–38 invisibility purge | 375 gp | 5th-Level Divine Spells |  |  |  |
+| 39-40 locate object | 375 gp | d% Spell Market Price | 59–61 | ironwood | 1,650 gp |
+| 41–46 magic circle against chaos/<br>evil/good/law | 375 gp | 01–03 animal growth 1,125 gp<br>04–05 atonement 3,625 gp | 62 | liveoak | 1,650 gp |
+|  |  |  | 63–65 | move earth | 1,650 gp |
+| 47–48 magic fang, greater | 375 gp | 06 awaken 2,375 gp | 66–69 | owl’s wisdom, mass | 1,650 gp |
+| 49–50 magic vestment | 375 gp | 07–09 baleful polymorph 1,125 gp | 70–71 | planar ally | 2,400 gp |
+| 51–52 meld into stone | 375 gp | 10–13 break enchantment 1,125 gp | 72–74 | repel wood | 1,650 gp |
+| 53–55 neutralize poison | 375 gp | 14–16 call lightning storm 1,125 gp | 75–77 | spellstaff | 1,650 gp |
+| 56–57 obscure object | 375 gp | 17–20 command, greater 1,125 gp | 78–80 | stone tell | 1,650 gp |
+| 58–59 plant growth | 375 gp | 21 commune 1,625 gp | 81–83 | summon monster VI | 1,650 gp |
+| 60–62 prayer | 375 gp | 22 commune with nature 1,125 gp | 84–86 | summon nature’s ally | VI 1,650 gp |
+| 63–64 protection from energy | 375 gp | 23–24 control winds 1,125 gp | 87 | symbol of fear | 2,650 gp |
+| 65–66 quench | 375 gp | 25–30 cure light wounds, mass 1,125 gp | 88 | symbol of persuasion | 6,650 gp |
+| 67–69 remove blindness/deafness | 375 gp | 31–34 dispel chaos/evil/ | 89–91 | transport via plants | 1,650 gp |
+| 70–71 remove curse | 375 gp | good/law 1,125 gp | 92–94 | undeath to death | 2,150 gp |
+| 72–73 remove disease | 375 gp | 35–38 disrupting weapon 1,125 gp | 95–97 | wind walk | 1,650 gp |
+| 74–76 searing light | 375 gp | 39–41 flame strike 1,125 gp | 98–100 | word of recall | 1,650 gp |
+| 77–78 sleet storm | 375 gp | 42–43 hallow 6,125 gp1 |  |  |  |
+| 79–80 snare | 375 gp | 44–46 ice storm 1,125 gp |  |  |  |
+| 81–83 speak with dead | 375 gp | 47–49 inflict light wounds, mass 1,125 gp |  |  |  |
+| 84–85 speak with plants | 375 gp | 50–52 insect plague 1,125 gp |  |  |  |
+| 86–87 spike growth | 375 gp | 53 mark of justice 1,125 gp |  |  |  |
+| 88–89 stone shape | 375 gp | 54–56 plane shift 1,125 gp |  |  |  |
+| 90–91 summon monster III | 375 gp | 57–58 raise dead 6,125 gp |  |  |  |
+| 92–93 summon nature’s ally III | 375 gp | 59–61 righteous might 1,125 gp |  |  |  |
+| 94–96 water breathing | 375 gp | 62–63 scrying 1,125 gp |  |  |  |
+| 97–98 water walk | 375 gp | 64–66 slay living 1,125 gp |  |  |  |
+| 99–100 wind wall | 375 gp | 67–69 spell resistance 1,125 gp |  |  |  |
+|  |  | 70–71 stoneskin 1,375 gp |  |  |  |
+|  |  | 72–74 summon monster V 1,125 gp |  |  |  |
 
 75–77 summon nature’s ally V 1,125 gp
 
@@ -15397,47 +15098,6 @@ Several arcane spells are different in level for sorcerers and wizards than they
 | 98–100 wall of thorns | 1,125 gp |
 
 1 Allows for a spell of up to 4th level to be tied to the hallowed or unhallowed area.
-
-6th-Level Divine Spells
-
-| d% | Spell | Market Price |
-| --- | --- | --- |
-| 01–03 | animate objects | 1,650 gp |
-| 04–06 | antilife shell | 1,650 gp |
-| 07–09 | banishment | 1,650 gp |
-| 10–13 | bear’s endurance, mass | 1,650 gp |
-| 14–16 | blade barrier | 1,650 gp |
-| 17–20 | bull’s strength, mass | 1,650 gp |
-| 21–24 | cat’s grace, mass | 1,650 gp |
-| 25 | create undead | 1,650 gp |
-| 26–29 | cure moderate wounds,<br>mass | 1,650 gp |
-| 30–33 | dispel magic, greater | 1,650 gp |
-| 34–37 | eagle’s splendor, mass | 1,650 gp |
-| 38–40 | find the path | 1,650 gp |
-| 41–43 | fire seeds | 1,650 gp |
-| 44 | forbiddance | 4,650 gp1 |
-| 45 | geas/quest | 1,650 gp |
-| 46 | glyph of warding, greater | 1,650 gp |
-| 47–49 | harm | 1,650 gp |
-| 50–52 | heal | 1,650 gp |
-| 53–55 | heroes’ feast | 1,650 gp |
-| 56–58 | inflict moderate wounds,<br>mass | 1,650 gp |
-| 59–61 | ironwood | 1,650 gp |
-| 62 | liveoak | 1,650 gp |
-| 63–65 | move earth | 1,650 gp |
-| 66–69 | owl’s wisdom, mass | 1,650 gp |
-| 70–71 | planar ally | 2,400 gp |
-| 72–74 | repel wood | 1,650 gp |
-| 75–77 | spellstaff | 1,650 gp |
-| 78–80 | stone tell | 1,650 gp |
-| 81–83 | summon monster VI | 1,650 gp |
-| 84–86 | summon nature’s ally | VI 1,650 gp |
-| 87 | symbol of fear | 2,650 gp |
-| 88 | symbol of persuasion | 6,650 gp |
-| 89–91 | transport via plants | 1,650 gp |
-| 92–94 | undeath to death | 2,150 gp |
-| 95–97 | wind walk | 1,650 gp |
-| 98–100 | word of recall | 1,650 gp |
 
 1 Assumes an area equivalent to one 60- foot cube.
 
@@ -17168,7 +16828,6 @@ Robe of Stars: This garment is typically black or dark blue and embroidered with
 
 - It enables its wearer to travel physically to the Astral Plane, along with all that she is wearing or carrying.
 - It gives its wearer a +1 luck bonus on all saving throws.
-
 - Its wearer can use up to six of the embroidered stars on the chest portion of the robe as +5 shuriken. The robe grants its wearer proficiency with such weapons. Each shuriken disappears after it is used.
 
 Strong varied; CL 15th; Craft Wondrous Item, magic missile, astral projection or plane shift; Price 58,000 gp; Weight 1 lb.
@@ -18392,7 +18051,7 @@ Item Creation Feat Required: Brew Potion.
 
 Potion Base Prices (By Brewer’s Class)
 
-| Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
+| Spell Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
 | --- | --- | --- | --- | --- |
 | 0 | 25 gp | 25 gp | 25 gp | — |
 | 1st | 50 gp | 50 gp | 100 gp | 100 gp |
@@ -18403,7 +18062,7 @@ Potion Base Prices (By Brewer’s Class)
 
 Base Cost to Brew a Potion (By Brewer’s Class)
 
-| Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
+| Spell Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
 | --- | --- | --- | --- | --- |
 | 0 | 12 gp 5 sp 12 | gp 5 sp | 12 gp 5 sp | — |
 |  | +1 XP | +1 XP | +1 XP |  |
@@ -18450,7 +18109,7 @@ Item Creation Feat Required: Scribe Scroll.
 
 Scroll Base Prices (By Scriber’s Class)
 
-| Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
+| Spell Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
 | --- | --- | --- | --- | --- |
 | 0 | 12 gp 5 sp | 12 gp 5 sp | 12 gp 5 sp | — |
 | 1st | 25 gp | 25 gp | 50 gp | 50 gp |
@@ -18508,7 +18167,7 @@ To create a magic wand, a character needs a small supply of materials, the most 
 
 Wand Base Prices (By Crafter’s Class)
 
-| Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
+| Spell Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
 | --- | --- | --- | --- | --- |
 | 0 | 375 gp | 375 gp | 375 gp | — |
 | 1st | 750 gp | 750 gp | 1,500 gp | 1,500 gp |
@@ -18518,7 +18177,7 @@ Wand Base Prices (By Crafter’s Class)
 
 Base Magic Supplies and XP Cost to Craft a Wand (By Crafter’s Class)
 
-| Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
+| Spell Level | Clr, Drd, Wiz | Sor | Brd | Pal, Rgr* |
 | --- | --- | --- | --- | --- |
 | 0 | 187 gp 5 sp | 187 gp 5 sp | 187 gp 5 sp | — |
 |  | +15 XP | +15 XP | +15 XP |  |
@@ -19067,38 +18726,38 @@ Perils of Using Poison A character has a 5% chance of exposing himself to a pois
 
 Table 8–3: Poisons
 
-| Poison | Type |
-| --- | --- |
-| Carrion crawler brain juice | Contact DC 13 |
-| Nitharit | Contact DC 13 |
-| Sassone leaf residue | Contact DC 16 |
-| Malyss root paste | Contact DC 16 |
-| Terinav root | Contact DC 16 |
-| Black lotus extract | Contact DC 20 |
-| Dragon bile | Contact DC 26 |
-| Striped toadstool | Ingested DC 11 |
-| Arsenic | Ingested DC 13 |
-| Id moss | Ingested DC 14 |
-| Oil of taggit | Ingested DC 15 |
-| Lich dust | Ingested DC 17 |
-| Dark reaver powder | Ingested DC 18 |
-| Ungol dust | Inhaled DC 15 |
-| Insanity mist | Inhaled DC 15 |
-| Burnt othur fumes | Inhaled DC 18 |
-| Black adder venom | Injury DC 11 |
-| Small centipede poison | Injury DC 11 |
-| Bloodroot | Injury DC 12 |
-| Drow poison | Injury DC 13 |
-| Greenblood oil | Injury DC 13 |
-| Blue whinnis | Injury DC 14 |
-| Medium spider venom | Injury DC 14 |
-| Shadow essence | Injury DC 17 |
-| Wyvern poison | Injury DC 17 |
-| Large scorpion venom | Injury DC 18 |
-| Giant wasp poison | Injury DC 18 |
-| Deathblade | Injury DC 20 |
-| Purple worm poison | Injury DC 24 |
-| *Permanent drain, not temporary<br>poisoned weapon must make a DC 15 Reflex save or<br>poison himself with the weapon. | damage. |
+| Poison | Type | Initial Damage | Secondary Damage | Price |
+| --- | --- | --- | --- | --- |
+| Carrion crawler brain juice | Contact DC 13 | Paralysis | 0 | 200 gp |
+| Nitharit | Contact DC 13 | 0 | 3d6 Con | 650 gp |
+| Sassone leaf residue | Contact DC 16 | 2d12 hp | 1d6 Con | 300 gp |
+| Malyss root paste | Contact DC 16 | 1 Dex | 2d4 Dex | 500 gp |
+| Terinav root | Contact DC 16 | 1d6 Dex | 2d6 Dex | 750 gp |
+| Black lotus extract | Contact DC 20 | 3d6 Con | 3d6 Con | 4,500 gp |
+| Dragon bile | Contact DC 26 | 3d6 Str | 0 | 1,500 gp |
+| Striped toadstool | Ingested DC 11 | 1 Wis | 2d6 Wis + 1d4 Int | 180 gp |
+| Arsenic | Ingested DC 13 | 1 Con | 1d8 Con | 120 gp |
+| Id moss | Ingested DC 14 | 1d4 Int | 2d6 Int | 125 gp |
+| Oil of taggit | Ingested DC 15 | 0 | Unconsciousness | 90 gp |
+| Lich dust | Ingested DC 17 | 2d6 Str | 1d6 Str | 250 gp |
+| Dark reaver powder | Ingested DC 18 | 2d6 Con | 1d6 Con + 1d6 Str | 300 gp |
+| Ungol dust | Inhaled DC 15 | 1 Cha | 1d6 Cha + 1 Cha* | 1,000 gp |
+| Insanity mist | Inhaled DC 15 | 1d4 Wis | 2d6 Wis | 1,500 gp |
+| Burnt othur fumes | Inhaled DC 18 | 1 Con* | 3d6 Con | 2,100 gp |
+| Black adder venom | Injury DC 11 | 1d6 Con | 1d6 Con | 120 gp |
+| Small centipede poison | Injury DC 11 | 1d2 Dex | 1d2 Dex | 90 gp |
+| Bloodroot | Injury DC 12 | 0 | 1d4 Con + 1d3 Wis | 100 gp |
+| Drow poison | Injury DC 13 | Unconsciousness | Unconsciousness for 2d4 hours | 75gp |
+| Greenblood oil | Injury DC 13 | 1 Con | 1d2 Con | 100 gp |
+| Blue whinnis | Injury DC 14 | 1 Con | Unconsciousness | 120 gp |
+| Medium spider venom | Injury DC 14 | 1d4 Str | 1d4 Str | 150 gp |
+| Shadow essence | Injury DC 17 | 1 Str* | 2d6 Str | 250 gp |
+| Wyvern poison | Injury DC 17 | 2d6 Con | 2d6 Con | 3,000 gp |
+| Large scorpion venom | Injury DC 18 | 1d6 Str | 1d6 Str | 200 gp |
+| Giant wasp poison | Injury DC 18 | 1d6 Dex | 1d6 Dex | 210 gp |
+| Deathblade | Injury DC 20 | 1d6 Con | 2d6 Con | 1,800 gp |
+| Purple worm poison | Injury DC 24 | 1d6 Str | 2d6 Str | 700 gp |
+| *Permanent drain, not temporary<br>poisoned weapon must make a DC 15 Reflex save or<br>poison himself with the weapon. | damage. |  |  |  |
 
 Poison Immunities Wyverns, medusas, and other creatures with natural poison attacks are immune to their own poison. Nonliving creatures (constructs and undead) and creatures without metabolisms (such as elementals) are always immune to poison. Oozes, plants, and certain kinds of outsiders (such as tanar’ri) are also immune to poison, although conceivably special poisons could be concocted specifically to harm them.
 
@@ -19109,38 +18768,6 @@ Lidda thought that the captain of the guard was acting strangely, but she put it
 The polymorph spell (see page 263 of the Player’s Handbook) defines the general polymorph effect.
 
 Creatures that polymorph themselves with an ability (not a spell) do not suffer disorientation (as described in polymorph).
-
-| Initial Damage | Secondary Damage | Price |
-| --- | --- | --- |
-| Paralysis | 0 | 200 gp |
-| 0 | 3d6 Con | 650 gp |
-| 2d12 hp | 1d6 Con | 300 gp |
-| 1 Dex | 2d4 Dex | 500 gp |
-| 1d6 Dex | 2d6 Dex | 750 gp |
-| 3d6 Con | 3d6 Con | 4,500 gp |
-| 3d6 Str | 0 | 1,500 gp |
-| 1 Wis | 2d6 Wis + 1d4 Int | 180 gp |
-| 1 Con | 1d8 Con | 120 gp |
-| 1d4 Int | 2d6 Int | 125 gp |
-| 0 | Unconsciousness | 90 gp |
-| 2d6 Str | 1d6 Str | 250 gp |
-| 2d6 Con | 1d6 Con + 1d6 Str | 300 gp |
-| 1 Cha | 1d6 Cha + 1 Cha* | 1,000 gp |
-| 1d4 Wis | 2d6 Wis | 1,500 gp |
-| 1 Con* | 3d6 Con | 2,100 gp |
-| 1d6 Con | 1d6 Con | 120 gp |
-| 1d2 Dex | 1d2 Dex | 90 gp |
-| 0 | 1d4 Con + 1d3 Wis | 100 gp |
-| Unconsciousness | Unconsciousness for 2d4 hours | 75gp |
-| 1 Con | 1d2 Con | 100 gp |
-| 1 Con | Unconsciousness | 120 gp |
-| 1d4 Str | 1d4 Str | 150 gp |
-| 1 Str* | 2d6 Str | 250 gp |
-| 2d6 Con | 2d6 Con | 3,000 gp |
-| 1d6 Str | 1d6 Str | 200 gp |
-| 1d6 Dex | 1d6 Dex | 210 gp |
-| 1d6 Con | 2d6 Con | 1,800 gp |
-| 1d6 Str | 2d6 Str | 700 gp |
 
 accidentally Since creatures do not change types, a slaying or bane weapon designed to kill or harm creatures of a specific type affects those creatures even if they are polymorphed. Likewise, a creature polymorphed into the form of a creature of a different type is not subject to slaying and bane effects directed at that type of creature. A ranger’s favored enemy bonus is based on knowing what the foe is, so if a creature that is a ranger’s favored enemy polymorphs into another form, the ranger is denied his bonus.
 

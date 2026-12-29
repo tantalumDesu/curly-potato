@@ -2391,12 +2391,12 @@ FLAME’S BLESSING
 | You focus the pain from a wound you<br>have just suffered into a fiery manifesta-<br>tion of revenge. | Desert Wind (Stance)<br>Level: Swordsage<br>Initiation Action: | [Fire]<br>1<br>1 swift action |
 | --- | --- | --- |
 |  | Range: Personal |  |
-| When a creature successfully strikes<br>you with a melee or natural weapon, you<br>can use this maneuver to give yourself<br>the ability to make an immediate melee<br>touch attack. If your attack hits, your<br>target takes 4d6 points of fire damage. | Target: You<br>Duration: Stance<br>Fire is not your<br>harm you. | enemy, and it does |
-| This maneuver is a supernatural<br>ability. | You gain some<br>as you remain in this<br>of resistance is | resistance to fire as<br>stance. The<br>determined by |
-| FIRESNAKE | ranks in Tumble. If | you have 19 or |
-| Desert Wind (Strike) [Fire] | ranks in Tumble, | you gain immunity |
+| When a creature successfully strikes<br>you with a melee or natural weapon, you<br>can use this maneuver to give yourself<br>the ability to make an immediate melee<br>touch attack. If your attack hits, your<br>target takes 4d6 points of fire damage. | Target: You<br>Duration: Stance<br>Fire is not your<br>harm you. | enemy, and it does not |
+| This maneuver is a supernatural<br>ability. | You gain some<br>as you remain in this<br>of resistance is | resistance to fire as long<br>stance. The amount<br>determined by your |
+| FIRESNAKE | ranks in Tumble. If | you have 19 or more |
+| Desert Wind (Strike) [Fire] | ranks in Tumble, | you gain immunity to |
 | Level: Swordsage 4 | fire while you are | in this stance. |
-| Prerequisite: Two Desert Wind<br>maneuvers | This stance is a | supernatural |
+| Prerequisite: Two Desert Wind<br>maneuvers | This stance is a | supernatural ability. |
 | Initiation Action: 1 standard action | Tumble Ranks | Fire Resistance |
 | Range: 60 ft. | 4–8 | 5 |
 |  | 9–13 | 10 |
@@ -2533,7 +2533,7 @@ LINGERING INFERNO
 | Desert Wind (Strike) [Fire] | RISING PHOENIX |
 | --- | --- |
 | Level: Swordsage 5 | Desert Wind 8 (Stance) [Fire] |
-| Prerequisite: Two Desert Wind<br>maneuvers | Level: Swordsage 8<br>Prerequisite: Three Desert |
+| Prerequisite: Two Desert Wind<br>maneuvers | Level: Swordsage 8<br>Prerequisite: Three Desert Wind |
 | Initiation Action: 1 standard action | maneuvers |
 | Range: Melee attack | Initiation Action: 1 swift action |
 | Target: One creature | Range: Personal |
@@ -7244,7 +7244,7 @@ Male human swordsage 7/master of nine 3 NG Medium humanoid
 | Init | +9; Senses Spot +3, Listen +3 |
 | --- | --- |
 |  | Languages Common |
-| AC | 22, touch 16, flat-footed 19<br>(+3 Dex, +3 Wis, +5 armor, +1 |
+| AC | 22, touch 16, flat-footed 19<br>(+3 Dex, +3 Wis, +5 armor, +1 deflection) |
 
 hp 58 (10 HD) Fort +4, Ref +9, Will +11 Speed 30 ft. (6 squares) Melee +2 greatsword +12/+7 melee (2d6+5/19–20) or Melee improved unarmed strike +9/+4 melee (1d6+2) Base Atk +7; Grp +9 Atk Options insightful strike (+3 on damage rolls with
 
@@ -7322,32 +7322,20 @@ Base
 
 Attack Fort Ref Will Man. Man. Stances Level Bonus Save Save Save Known Readied Known
 
-| 1st | +1 | +0 | +0 | +2 | 0 | 0 | 1 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +0 | +0 | +3 | 1 | 0 | 0 |
-| 3rd | +3 | +1 | +1 | +3 | 0 | 0 | 0 |
-| 4th | +4 | +1 | +1 | +4 | 1 | 0 | 0 |
-| 5th | +5 | +1 | +1 | +4 | 0 | 1 | 0 |
-| 6th | +6 | +2 | +2 | +5 | 1 | 0 | 1 |
-| 7th | +7 | +2 | +2 | +5 | 0 | 0 | 0 |
-| 8th | +8 | +2 | +2 | +6 | 1 | 0 | 0 |
-| 9th | +9 | +3 | +3 | +6 | 0 | 1 | 0 |
-| 10th | +10 | +3 | +3 | +7 | 1 | 0 | 0 |
+|  |  |  |  |  |  |  |  | Special | Spellcasting |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +0 | +0 | +2 | 0 | 0 | 1 | — | — |
+| 2nd | +2 | +0 | +0 | +3 | 1 | 0 | 0 | Divine recovery | +1 level divine spellcasting class |
+| 3rd | +3 | +1 | +1 | +3 | 0 | 0 | 0 | — | +1 level divine spellcasting class |
+| 4th | +4 | +1 | +1 | +4 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
+| 5th | +5 | +1 | +1 | +4 | 0 | 1 | 0 | Armored stealth | +1 level divine spellcasting class |
+| 6th | +6 | +2 | +2 | +5 | 1 | 0 | 1 | — | — |
+| 7th | +7 | +2 | +2 | +5 | 0 | 0 | 0 | Divine impetus | +1 level divine spellcasting class |
+| 8th | +8 | +2 | +2 | +6 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
+| 9th | +9 | +3 | +3 | +6 | 0 | 1 | 0 | Divine fury | +1 level divine spellcasting class |
+| 10th | +10 | +3 | +3 | +7 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
 
 Class Skills (4 + Int modifier per level): Balance, Concentration, Craft, Diplomacy, Heal, Hide, Intimidate, Jump, Knowledge
-
-| Special | Spellcasting |
-| --- | --- |
-| — | — |
-| Divine recovery | +1 level divine spellcasting class |
-| — | +1 level divine spellcasting class |
-| — | +1 level divine spellcasting class |
-| Armored stealth | +1 level divine spellcasting class |
-| — | — |
-| Divine impetus | +1 level divine spellcasting class |
-| — | +1 level divine spellcasting class |
-| Divine fury | +1 level divine spellcasting class |
-| — | +1 level divine spellcasting class |
 
 Lore*,
 

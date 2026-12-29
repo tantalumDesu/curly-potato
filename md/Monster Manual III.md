@@ -5855,7 +5855,7 @@ Furthermore, a nonevil extraplanar creature struck or engulfed must succeed on a
 | 9–12 | Weakened |
 | 4–8 | Paralyzed |
 | 3 or less | Killed |
-| Dazed: The creature<br>though it defends itself normally. | can |
+| Dazed: The creature<br>though it defends itself normally. | can take no actions for 1 round, |
 
 Weakened: The creature’s Strength score decreases by 2d6 points for 2d4 rounds.
 
@@ -12853,7 +12853,7 @@ Damage: Woodlings have slam attacks. If the base creature does not have this att
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Spell-Like Abilities: A<br>of 8 or higher gains spell-like abilities depending on its Hit | woodling |
+| Spell-Like Abilities: A<br>of 8 or higher gains spell-like abilities depending on its Hit | woodling with a Wisdom score |
 
 Dice, as indicated on the table below. The abilities are cumulative; for instance, a woodling chimera (9 HD) can use entangle once per day, summon nature’s ally II once per day, speak with plants three times per day, and summon nature’s ally IV once per day. Caster level equals the creature’s HD, and the save DC is Charisma-based.
 
@@ -14122,17 +14122,18 @@ Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for
 
 Creature Sizes
 
-| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* |  |
-| --- | --- | --- | --- | --- | --- |
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |
+| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0) | (in squares)<br>— |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |  |  | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |  |  |  |  |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 | – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 | – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 | – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
 - Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
 
@@ -14147,16 +14148,6 @@ For creatures with spell-like abilities, a designated caster level defines how d
 The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
 
 Some spell-like abilities duplicate spells that may work differently or be of a different level when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
-
-|  | Space | Reach (Tall) | Reach (Long) |
-| --- | --- | --- | --- |
-| Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0)<br>0 ft. (0) | (in squares)<br>—<br>— |
-| – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 
 Spell Resistance (Ex): A creature with spell resistance can avoid the effects of spells and spell-like abilities that directly affect it.To determine if a spell or spell-like ability works against a creature with spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
 
@@ -14195,7 +14186,7 @@ Swarm Attack: Creatures with the swarm subtype don’t make standard melee attac
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and | are nonmagical, unless the swarm’s |
+| A swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and | are nonmagical, unless the swarm’s |
 
 other special abilities usually give a creature immunity (or at least resistance) to damage from a swarm. Some swarms also have acid, poison, blood drain, or other special attacks in addition to normal damage.
 
@@ -14321,33 +14312,74 @@ Traits: A yugoloth possesses the following traits (unless otherwise noted in a c
 
 # MONSTERS
 
-| Changeling .......................... 1/2 | Glitterfire (living spell)...........6 |
-| --- | --- |
-| Forestkith (goblin).............. 1/2 | Mezzoloth (yugoloth) ............6 |
-| Kenku .................................. 1/2 | Needletooth swarm ...............6 |
-| Shifter ................................. 1/2 | Phoelarch ...............................6 |
-| Warforged .......................... 1/2 | Rot reaver ................................6 |
-| Warforged scout ................. 1/2 | Sea tiger .................................6 |
-|  | Splinterwaif knave ..................6 |
-| Forestkith barbarian (goblin) ..1 | Zezir ........................................6 |
-| Kenku sneak............................1 |  |
-| Mindshredder larva ................1 | Armand warden ......................7 |
-| Petal ........................................1 | Battlebriar, lesser....................7 |
-| Lizardfolk, poison dusk ..........1 | Bearhound ..............................7 |
-| Swindlespitter (dinosaur) ......1 | Conflagration ooze.................7 |
-|  | Demon, arrow.........................7 |
-| Elemental, storm, Small.........2 | Dracotaur rager ......................7 |
-| Fleshraker (dinosaur).............2 | Dust wight ..............................7 |
-| Flind (gnoll) ............................2 | Golem, gloom ........................7 |
-| Goatfolk...................................2 | Golem, web.............................7 |
-| Lumi .......................................2 | Nycter defender |
-| Lurking strangler ...................2 | of the cave ...........................7 |
-| Nycter .....................................2 | Redcap, elder ..........................7 |
-| Redcap, young ........................2 | Seryulin ...................................7 |
-| Sickening sleep<br>(living spell) ........................2 | Spellwarped ettin ...................7<br>Stonesinger ............................7 |
-| Splinterwaif ...........................2 | Susurrus .................................7 |
-| Vasuthant ................................2 | Topiary guardian, lion.............7 |
-| Voidmind grimlock .................2 | Troll, crystalline ......................7 |
+BY CHALLENGE RATINGS
+
+| Changeling .......................... 1/2 | Glitterfire (living spell)...........6 | Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forestkith (goblin).............. 1/2 | Mezzoloth (yugoloth) ............6 | Brood keeper larva |  | swarm | ....12 | Rakshasa, ak’chazar |  | ............15 |  |
+| Kenku .................................. 1/2 | Needletooth swarm ...............6 | Cadaver collector |  | ..................12 |  | Slaughterstone | behemoth |  | ....15 |
+| Shifter ................................. 1/2 | Phoelarch ...............................6 | Elemental, storm, | elder |  | ........12 |  |  |  |  |
+| Warforged .......................... 1/2 | Rot reaver ................................6 | Necrothane (rot | reaver) |  | .......12 | Battletitan (dinosaur) |  | ...........16 |  |
+| Warforged scout ................. 1/2 | Sea tiger .................................6 | Night twist | ............................12 |  |  | Brood keeper |  | .........................16 |  |
+|  | Splinterwaif knave ..................6 | Protean scourge |  | ...................12 |  | Giant, death |  | ..........................16 |  |
+| Forestkith barbarian (goblin) ..1 | Zezir ........................................6 | Slaughterstone<br>eviscerator | .........................12 |  |  | Mivilorn, elite<br>warmount | demon | ..........................16 |  |
+| Kenku sneak............................1 |  |  |  |  |  |  |  |  |  |
+| Mindshredder larva ................1 | Armand warden ......................7 | Troll, war | ...............................12 |  |  | Protean scourge | arcanist |  | .....16 |
+| Petal ........................................1 | Battlebriar, lesser....................7 |  |  |  |  |  |  |  |  |
+|  |  | Charnel hound |  | ......................13 |  | Cadaver collector, |  | greater | ....17 |
+| Lizardfolk, poison dusk ..........1 | Bearhound ..............................7 |  |  |  |  |  |  |  |  |
+| Swindlespitter (dinosaur) ......1 | Conflagration ooze.................7 | Cinder swarm |  | ........................13 |  | Demon, sorrowsworn |  |  | ..........17 |
+|  | Demon, arrow.........................7 | Conflagration ooze,<br>infernal | ..............................13 |  |  | Nycaloth commander<br>(yugoloth) |  | ..........................17 |  |
+| Elemental, storm, Small.........2 | Dracotaur rager ......................7 |  |  |  |  |  |  |  |  |
+| Fleshraker (dinosaur).............2 | Dust wight ..............................7 | Golem, hangman |  | .................13 |  | Plague brush |  | ........................17 |  |
+| Flind (gnoll) ............................2 | Golem, gloom ........................7 | Justicator | ..............................13 |  |  | Vasuthant, horrific |  | ...............17 |  |
+| Goatfolk...................................2 | Golem, web.............................7 | Living blasphemy<br>(living spell) ......................13 |  |  |  | Vermin lord |  | ..........................17 |  |
+| Lumi .......................................2 | Nycter defender |  |  |  |  |  |  |  |  |
+| Lurking strangler ...................2 | of the cave ...........................7 | Rage drake, fiendish |  | .............13 |  | Golem, prismatic |  | ..................18 |  |
+| Nycter .....................................2 | Redcap, elder ..........................7 | Shrieking terror,<br>ten-headed |  | ........................13 |  | Odopi, elder<br>Siege crab, greater |  | .........................18<br>................18 |  |
+| Redcap, young ........................2 | Seryulin ...................................7 |  |  |  |  |  |  |  |  |
+| Sickening sleep<br>(living spell) ........................2 | Spellwarped ettin ...................7<br>Stonesinger ............................7 | Topiary guardian,<br>triceratops | .........................13 |  |  | Deathshrieker, | advanced |  | ......19 |
+| Splinterwaif ...........................2 | Susurrus .................................7 | Ultroloth (yugoloth) |  | .............13 |  | Geriviar | ..................................19 |  |  |
+| Vasuthant ................................2 | Topiary guardian, lion.............7 |  |  |  |  |  |  |  |  |
+|  |  | Golem, greater | shadesteel |  | ....14 | Giant, eldritch |  |  |  |
+| Voidmind grimlock .................2 | Troll, crystalline ......................7 |  |  |  |  |  |  |  |  |
+|  |  | Necronaut | ............................14 |  |  | confessor | ...........................20 |  |  |
+|  |  | Odopi | ....................................14 |  |  | Night twist, ancient |  | .............20 |  |
+|  |  | Ragewalker | ...........................14 |  |  | Ssvaklor, greater |  | ..................20 |  |
+|  |  | Siege crab | ..............................14 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Living spell |  |  |  |
+|  |  | Battlebriar | .............................15 |  |  | (template) |  | ...................varies |  |
+|  |  | Deathshrieker |  | .......................15 |  | Spellwarped |  |  |  |
+|  |  | Giant, eldritch |  | ......................15 |  | (template) | ........+0, | +1, | or +2 |
+|  |  | Giant, sand champion |  | ..........15 |  | Voidmind (template) |  | ............+1 |  |
+|  |  | Grisgol | ..................................15 |  |  | Woodling (template) |  | ............+2 |  |
+|  |  | LIST OF |  | MONSTERS |  | BY ECL |  |  |  |
+|  |  | Monster | HD | LA | ECL | Monster | HD | LA | ECL |
+|  |  | Armand | 5 | 3 | 8 | Petal | 1 | 2 | 3C |
+|  |  | Astral stalker | 12 | 6 | 18 | Phoelarch | 7 | 5 | 12 |
+|  |  | Bearhound | 10 | 4 | 14C | Quaraphon | 9 | 5 | 14 |
+|  |  | Changeling | 1 | 0 | 1* | Rakshasa, | 17 | 5 | 22 |
+|  |  | Canoloth<br>(yugoloth) | 6 | 5 | 11 | ak’chazar<br>Rakshasa, | 11 | 5 | 16 |
+|  |  | Demon, arrow | 10 | 8 | 18 | naztharune |  |  |  |
+|  |  | Dracotaur | 3 | 5 | 8 | Redcap | 4 | 4 | 8 |
+|  |  | Flind (gnoll) | 2 | 2 | 4 | Rejkar | 5 | 6 | 11 |
+|  |  | Forestkith<br>(goblin) | 1 | 1 | 2* | Seryulin<br>Shifter | 10<br>1 | 4<br>0 | 14C<br>1* |
+|  |  | Giant, sand | 15 | 4 | 19 | Splinterwaif | 2 | 4 | 6 |
+|  |  | Glaistig | 6 | 4 | 10 | Thorn | 6 | 2 | 8C |
+|  |  | Goatfolk | 3 | 1 | 4 | Troll, cave | 9 | 6 | 15 |
+|  |  | Grimweird | 12 | 3 | 15 | Troll, crystalline | 10 | 5 | 15 |
+|  |  | Gulgar | 10 | 5 | 15 | Troll, forest | 5 | 5 | 10 |
+|  |  | Harssaf | 6 | 4 | 10 | Troll, mountain | 15 | 5 | 20 |
+|  |  | Kenku | 1 | 0 | 1* | Troll, war | 12 | 6 | 18 |
+|  |  | Lhosk | 8 | 3 | 11 | Ultroloth | 18 | 5 | 23 |
+|  |  | Lizardfolk,<br>blackscale | 4 | 3 | 7 | (yugoloth)<br>Warforged | 1 | 0 | 1* |
+|  |  | Lizardfolk,<br>poison dusk | 1 | 1 | 2* | Warforged<br>charger | 4 | 4 | 8 |
+|  |  | Lumi | 2 | 2 | 4 | Warforged scout | 1 | 0 | 1* |
+|  |  | Mezzoloth<br>(yugoloth) | 10 | 5 | 15 | Witchknife<br>Wood woad | 9<br>8 | 3 | 12<br>11 |
+|  |  | Mummy, salt | 12 | 6 | 18 | * This race has no | racial | HD; |  |
+|  |  | Nycaloth<br>(yugoloth) | 14 | 5 | 19 | the ECL assumes<br>has one class level. | the | creature |  |
+|  |  | Nycter | 3 | 2 | 5 | C Creature appropriate |  | as |  |
+|  |  | Ogre,<br>skullcrusher | 8 | 3 | 11 | cohort only. |  | 3 |  |
 
 Witchknife captain..................7 Armand....................................3
 
@@ -14395,67 +14427,6 @@ Witchknife captain..................7 Armand....................................
 | Dread blossom swarm ...........6 | Rakshasa, naztharune .........11 |
 | Elemental, storm, Large.........6 | Skindancer ...........................11 |
 | Glaistig ....................................6 | Woodling druid .....................11 |
-
-# BY CHALLENGE RATINGS
-
-| Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Brood keeper larva |  | swarm | ....12 | Rakshasa, ak’chazar |  | ............15 |  |
-| Cadaver collector |  | ..................12 |  | Slaughterstone | behemoth |  | ....15 |
-| Elemental, storm, | elder |  | ........12 |  |  |  |  |
-| Necrothane (rot | reaver) |  | .......12 | Battletitan (dinosaur) |  | ...........16 |  |
-| Night twist | ............................12 |  |  | Brood keeper |  | .........................16 |  |
-| Protean scourge |  | ...................12 |  | Giant, death |  | ..........................16 |  |
-| Slaughterstone<br>eviscerator | .........................12 |  |  | Mivilorn, elite<br>warmount | demon | ..........................16 |  |
-| Troll, war | ...............................12 |  |  | Protean scourge | arcanist |  | .....16 |
-| Charnel hound |  | ......................13 |  | Cadaver collector, |  | greater | ....17 |
-| Cinder swarm |  | ........................13 |  | Demon, sorrowsworn |  |  | ..........17 |
-| Conflagration ooze,<br>infernal | ..............................13 |  |  | Nycaloth commander<br>(yugoloth) |  | ..........................17 |  |
-| Golem, hangman |  | .................13 |  | Plague brush |  | ........................17 |  |
-| Justicator | ..............................13 |  |  | Vasuthant, horrific |  | ...............17 |  |
-| Living blasphemy<br>(living spell) ......................13 |  |  |  | Vermin lord |  | ..........................17 |  |
-| Rage drake, fiendish |  | .............13 |  | Golem, prismatic |  | ..................18 |  |
-| Shrieking terror,<br>ten-headed |  | ........................13 |  | Odopi, elder<br>Siege crab, greater |  | .........................18<br>................18 |  |
-| Topiary guardian,<br>triceratops | .........................13 |  |  | Deathshrieker, | advanced |  | ......19 |
-| Ultroloth (yugoloth) |  | .............13 |  | Geriviar | ..................................19 |  |  |
-| Golem, greater | shadesteel |  | ....14 | Giant, eldritch |  |  |  |
-| Necronaut | ............................14 |  |  | confessor | ...........................20 |  |  |
-| Odopi | ....................................14 |  |  | Night twist, ancient |  | .............20 |  |
-| Ragewalker | ...........................14 |  |  | Ssvaklor, greater |  | ..................20 |  |
-| Siege crab | ..............................14 |  |  |  |  |  |  |
-|  |  |  |  | Living spell |  |  |  |
-| Battlebriar | .............................15 |  |  | (template) |  | ...................varies |  |
-| Deathshrieker |  | .......................15 |  | Spellwarped |  |  |  |
-| Giant, eldritch |  | ......................15 |  | (template) | ........+0, | +1, | or +2 |
-| Giant, sand champion |  | ..........15 |  | Voidmind (template) |  | ............+1 |  |
-| Grisgol | ..................................15 |  |  | Woodling (template) |  | ............+2 |  |
-| LIST OF |  | MONSTERS |  | BY ECL |  |  |  |
-| Monster | HD | LA | ECL | Monster | HD | LA | ECL |
-| Armand | 5 | 3 | 8 | Petal | 1 | 2 | 3C |
-| Astral stalker | 12 | 6 | 18 | Phoelarch | 7 | 5 | 12 |
-| Bearhound | 10 | 4 | 14C | Quaraphon | 9 | 5 | 14 |
-| Changeling | 1 | 0 | 1* | Rakshasa, | 17 | 5 | 22 |
-| Canoloth<br>(yugoloth) | 6 | 5 | 11 | ak’chazar<br>Rakshasa, | 11 | 5 | 16 |
-| Demon, arrow | 10 | 8 | 18 | naztharune |  |  |  |
-| Dracotaur | 3 | 5 | 8 | Redcap | 4 | 4 | 8 |
-| Flind (gnoll) | 2 | 2 | 4 | Rejkar | 5 | 6 | 11 |
-| Forestkith<br>(goblin) | 1 | 1 | 2* | Seryulin<br>Shifter | 10<br>1 | 4<br>0 | 14C<br>1* |
-| Giant, sand | 15 | 4 | 19 | Splinterwaif | 2 | 4 | 6 |
-| Glaistig | 6 | 4 | 10 | Thorn | 6 | 2 | 8C |
-| Goatfolk | 3 | 1 | 4 | Troll, cave | 9 | 6 | 15 |
-| Grimweird | 12 | 3 | 15 | Troll, crystalline | 10 | 5 | 15 |
-| Gulgar | 10 | 5 | 15 | Troll, forest | 5 | 5 | 10 |
-| Harssaf | 6 | 4 | 10 | Troll, mountain | 15 | 5 | 20 |
-| Kenku | 1 | 0 | 1* | Troll, war | 12 | 6 | 18 |
-| Lhosk | 8 | 3 | 11 | Ultroloth | 18 | 5 | 23 |
-| Lizardfolk,<br>blackscale | 4 | 3 | 7 | (yugoloth)<br>Warforged | 1 | 0 | 1* |
-| Lizardfolk,<br>poison dusk | 1 | 1 | 2* | Warforged<br>charger | 4 | 4 | 8 |
-| Lumi | 2 | 2 | 4 | Warforged scout | 1 | 0 | 1* |
-| Mezzoloth<br>(yugoloth) | 10 | 5 | 15 | Witchknife<br>Wood woad | 9<br>8 | 3<br>3 | 12<br>11 |
-| Mummy, salt | 12 | 6 | 18 | * This race has no | racial | HD; |  |
-| Nycaloth<br>(yugoloth) | 14 | 5 | 19 | the ECL assumes<br>has one class level. | the | creature |  |
-| Nycter | 3 | 2 | 5 | C Creature appropriate |  | as |  |
-| Ogre,<br>skullcrusher | 8 | 3 | 11 | cohort only. |  |  |  |
 
 # Manual
 

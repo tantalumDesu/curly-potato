@@ -136,30 +136,32 @@ Table 1–1: The Ninja
 
 Base
 
-|  | Attack | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +2 | +0 |
-| 2nd | +1 | +0 | +3 | +0 |
-| 3rd | +2 | +1 | +3 | +1 |
-| 4th | +3 | +1 | +4 | +1 |
-| 5th | +3 | +1 | +4 | +1 |
-| 6th | +4 | +2 | +5 | +2 |
-| 7th | +5 | +2 | +5 | +2 |
-| 8th | +6/+1 | +2 | +6 | +2 |
-| 9th | +6/+1 | +3 | +6 | +3 |
-| 10th | +7/+2 | +3 | +7 | +3 |
-| 11th | +8/+3 | +3 | +7 | +3 |
-| 12th | +9/+4 | +4 | +8 | +4 |
-| 13th | +9/+4 | +4 | +8 | +4 |
-| 14th | +10/+5 | +4 | +9 | +4 |
-| 15th | +11/+6/+1 | +5 | +9 | +5 |
-| 16th | +12/+7/+2 | +5 | +10 | +5 |
-| 17th | +12/+7/+2 | +5 | +10 | +5 |
-| 18th | +13/+8/+3 | +6 | +11 | +6 |
-| 19th | +14/+9/+4 | +6 | +11 | +6 |
-| 20th | +15/+10/+5 | +6 | +12 | +6 |
-| See<br>by the ki dodge ability, but true seeing negates the miss<br>chance. This concealment does not stack with that caused<br>by other effects that grant concealment or by spells such<br>as blink or displacement. | invisibility has no | effect on | concealment | granted |
+AC
+
+|  | Attack | Fort | Ref | Will |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Bonus | Special |
+| 1st | +0 | +0 | +2 | +0 | +0 | Ki power, sudden strike +1d6, trapfinding |
+| 2nd | +1 | +0 | +3 | +0 | +0 | Ghost step (invisible) |
+| 3rd | +2 | +1 | +3 | +1 | +0 | Sudden strike +2d6, poison use |
+| 4th | +3 | +1 | +4 | +1 | +0 | Great leap |
+| 5th | +3 | +1 | +4 | +1 | +1 | Sudden strike +3d6 |
+| 6th | +4 | +2 | +5 | +2 | +1 | Acrobatics +2, ki dodge |
+| 7th | +5 | +2 | +5 | +2 | +1 | Sudden strike +4d6, speed climb |
+| 8th | +6/+1 | +2 | +6 | +2 | +1 | Ghost strike |
+| 9th | +6/+1 | +3 | +6 | +3 | +1 | Sudden strike +5d6, improved poison use |
+| 10th | +7/+2 | +3 | +7 | +3 | +2 | Ghost step (ethereal) |
+| 11th | +8/+3 | +3 | +7 | +3 | +2 | Sudden strike +6d6 |
+| 12th | +9/+4 | +4 | +8 | +4 | +2 | Acrobatics +4, evasion |
+| 13th | +9/+4 | +4 | +8 | +4 | +2 | Sudden strike +7d6 |
+| 14th | +10/+5 | +4 | +9 | +4 | +2 | Ghost mind |
+| 15th | +11/+6/+1 | +5 | +9 | +5 | +3 | Sudden strike +8d6 |
+| 16th | +12/+7/+2 | +5 | +10 | +5 | +3 | Ghost sight |
+| 17th | +12/+7/+2 | +5 | +10 | +5 | +3 | Sudden strike +9d6 |
+| 18th | +13/+8/+3 | +6 | +11 | +6 | +3 | Acrobatics +6, greater ki dodge |
+| 19th | +14/+9/+4 | +6 | +11 | +6 | +3 | Sudden strike +10d6 |
+| 20th | +15/+10/+5 | +6 | +12 | +6 | +4 | Ghost walk |
+| See<br>by the ki dodge ability, but true seeing negates the miss<br>chance. This concealment does not stack with that caused<br>by other effects that grant concealment or by spells such<br>as blink or displacement. | invisibility has no | effect on | concealment | granted | Evasion<br>damage from certain attacks with a successful Reflex save.<br>(See the monk class feature, page 41 of the Player’s Handbook.) | (Ex): Beginning at 12th level, a ninja can avoid |
 
 Speed Climb (Ex): A ninja of 7th level or higher can scramble up or down walls and slopes with great speed. She can climb at her speed as a move action with no penalty; however, she must begin and end the round on a horizontal surface (such as the ground or a rooftop). If she does not end her movement on a horizontal surface, she falls, taking falling damage as appropriate for her distance above the ground.
 
@@ -170,32 +172,6 @@ Ghost Strike (Su): At 8th level and higher, a ninja can spend one daily use of h
 Activating the ghost strike ability is a move action that does not provoke attacks of opportunity. It affects the next attack made by the ninja, as long as that attack is made before the end of her next turn.
 
 Improved Poison Use (Ex): Starting at 9th level, a ninja can apply poison to a weapon as a move action. (Normally, applying a poison is a standard action, like applying an oil.)
-
-AC
-
-| Bonus | Special |
-| --- | --- |
-| +0 | Ki power, sudden strike +1d6, trapfinding |
-| +0 | Ghost step (invisible) |
-| +0 | Sudden strike +2d6, poison use |
-| +0 | Great leap |
-| +1 | Sudden strike +3d6 |
-| +1 | Acrobatics +2, ki dodge |
-| +1 | Sudden strike +4d6, speed climb |
-| +1 | Ghost strike |
-| +1 | Sudden strike +5d6, improved poison use |
-| +2 | Ghost step (ethereal) |
-| +2 | Sudden strike +6d6 |
-| +2 | Acrobatics +4, evasion |
-| +2 | Sudden strike +7d6 |
-| +2 | Ghost mind |
-| +3 | Sudden strike +8d6 |
-| +3 | Ghost sight |
-| +3 | Sudden strike +9d6 |
-| +3 | Acrobatics +6, greater ki dodge |
-| +3 | Sudden strike +10d6 |
-| +4 | Ghost walk |
-| Evasion<br>damage from certain attacks with a successful Reflex save.<br>(See the monk class feature, page 41 of the Player’s Handbook.) | (Ex): Beginning at 12th level, a ninja can avoid |
 
 A ninja’s use of evasion differs slightly from a monk’s use in that a ninja can use evasion only if she is wearing no armor and is carrying no more than a light load.
 
@@ -2952,19 +2928,21 @@ Base
 
 Attack Fort Ref Will
 
-| Level | Bonus | Save | Save | Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred |
-| 2nd | +1 | +0 | +3 | +3 | Discover subterfuge |
-| 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |
-| 4th | +3 | +1 | +4 | +4 | Sacred defense |
-| 5th | +3 | +1 | +4 | +4 | Discover subterfuge |
-| 6th | +4 | +2 | +5 | +5 | Sneak attack +2d6 |
-| 7th | +5 | +2 | +5 | +5 | Sacred stealth +8 |
-| 8th | +6 | +2 | +6 | +6 | Discover subterfuge |
-| 9th | +6 | +3 | +6 | +6 | Sneak attack +3d6 |
-| 10th | +7 | +3 | +7 | +7 | Sacred strike |
-| Sneak<br>bane stalker deals an extra 1d6 points of damage when<br>flanking an opponent or any time the target would be<br>denied its Dexterity bonus. This extra damage applies<br>to ranged attacks only if the target is within 30 feet. It<br>increases to 2d6 points at 6th level and 3d6 points at 9th<br>level. See the rogue class feature, page 50 of the Player’s | Attack | (Ex): |  | Beginning at | 3rd level, a shadow- |
+Spells per Day/Spells Known
+
+| Level | Bonus | Save | Save | Save | Special |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred | stealth +4 | +1 level of existing divine spellcasting class |
+| 2nd | +1 | +0 | +3 | +3 | Discover subterfuge | +2 | +1 level of existing divine spellcasting class |
+| 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |  | +1 level of existing divine spellcasting class |
+| 4th | +3 | +1 | +4 | +4 | Sacred defense |  | — |
+| 5th | +3 | +1 | +4 | +4 | Discover subterfuge | +4 | +1 level of existing divine spellcasting class |
+| 6th | +4 | +2 | +5 | +5 | Sneak attack +2d6 |  | +1 level of existing divine spellcasting class |
+| 7th | +5 | +2 | +5 | +5 | Sacred stealth +8 |  | +1 level of existing divine spellcasting class |
+| 8th | +6 | +2 | +6 | +6 | Discover subterfuge | +6 | +1 level of existing divine spellcasting class |
+| 9th | +6 | +3 | +6 | +6 | Sneak attack +3d6 |  |  |
+| 10th | +7 | +3 | +7 | +7 | Sacred strike |  |  |
+| Sneak<br>bane stalker deals an extra 1d6 points of damage when<br>flanking an opponent or any time the target would be<br>denied its Dexterity bonus. This extra damage applies<br>to ranged attacks only if the target is within 30 feet. It<br>increases to 2d6 points at 6th level and 3d6 points at 9th<br>level. See the rogue class feature, page 50 of the Player’s | Attack | (Ex): |  | Beginning at | 3rd level, a shadow- |  |  |
 
 Handbook. If a shadowbane stalker gets a sneak attack bonus from another source (such as levels of rogue), the bonuses on damage stack.
 
@@ -2981,18 +2959,6 @@ Using this ability is a swift action that does not provoke attacks of opportunit
 ### SAMPLE SHADOWBANE STALKER
 
 Farsi: Female human rogue 3/cleric 2/shadowbane stalker 3; CR 8; Medium humanoid; HD 3d6+3 plus
-
-Spells per Day/Spells Known
-
-| stealth +4 | +1 level of existing divine spellcasting class |
-| --- | --- |
-| +2 | +1 level of existing divine spellcasting class |
-|  | +1 level of existing divine spellcasting class |
-|  | — |
-| +4 | +1 level of existing divine spellcasting class |
-|  | +1 level of existing divine spellcasting class |
-|  | +1 level of existing divine spellcasting class |
-| +6 | +1 level of existing divine spellcasting class |
 
 —
 
@@ -3586,38 +3552,25 @@ Table 2–25: The Vigilante
 
 Base of armor or can attempt to smite someone whom he has personally witnessed committing a crime in his home city. He can evil at will. use this ability once per day. He adds his Charisma bonus (if any) to his melee attack roll and deals an extra 1 point of damage per vigilante level.
 
-|  | Attack | Fort | Ref | Will |
-| --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +2 | +2 |
-| 2nd | +1 | +0 | +3 | +3 |
-| 3rd | +2 | +1 | +3 | +3 |
-| 4th | +3 | +1 | +4 | +4 |
-| 5th | +3 | +1 | +4 | +4 |
-| 6th | +4 | +2 | +5 | +5 |
-| 7th | +5 | +2 | +5 | +5 |
-| 8th | +6 | +2 | +6 | +6 |
-| 9th | +6 | +3 | +6 | +6 |
-| 10th | +7 | +3 | +7 | +7 |
+——— Spells per Day ———
+
+|  | Attack | Fort | Ref | Will |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
+| 1st | +0 | +0 | +2 | +2 | Detect evil, streetwise +2 | 0 | — | — | — |
+| 2nd | +1 | +0 | +3 | +3 | Smite the guilty 1/day | 1 | — | — | — |
+| 3rd | +2 | +1 | +3 | +3 | Quick search | 2 | 0 | — | — |
+| 4th | +3 | +1 | +4 | +4 | Speak with dead | 3 | 1 | — | — |
+| 5th | +3 | +1 | +4 | +4 | Quick hide | 3 | 2 | 0— |  |
+| 6th | +4 | +2 | +5 | +5 | Smite the guilty 2/day | 3 | 3 | 1— |  |
+| 7th | +5 | +2 | +5 | +5 | Streetwise +4 | 3 | 3 | 20 |  |
+| 8th | +6 | +2 | +6 | +6 | Dimensional anchor | 3 | 3 | 31 |  |
+| 9th | +6 | +3 | +6 | +6 | Mettle | 3 | 3 | 32 |  |
+| 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day |  |  | 33 |  |
 
 The smite attack must occur within three days of the crime; otherwise, the benefits of this ability no longer apply. A vigilante can use this ability multiple times against the same miscreant and in response to the same incident, so long as all such uses occur within the time limit. Should a vigilante mistakenly try to punish someone who is not guilty of the crime witnessed, the benefits do not apply, but the attempt still counts against the number allowed per day.
 
 A vigilante can use this ability twice per day at 6th level and three times per day at 10th level.
-
-——— Spells per Day ———
-
-| Special | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-| Detect evil, streetwise +2 | 0 | — | — | — |
-| Smite the guilty 1/day | 1 | — | — | — |
-| Quick search | 2 | 0 | — | — |
-| Speak with dead | 3 | 1 | — | — |
-| Quick hide | 3 | 2 | 0— |  |
-| Smite the guilty 2/day | 3 | 3 | 1— |  |
-| Streetwise +4 | 3 | 3 | 20 |  |
-| Dimensional anchor | 3 | 3 | 31 |  |
-| Mettle | 3 | 3 | 32 |  |
-| Smite the guilty 3/day |  |  | 33 |  |
 
 Beasley “the Nightstalker” Bigums, a vigilante
 
@@ -3757,7 +3710,7 @@ performance
 
 virtuoso (persuasive song) 2nd +1 +0 +0 +3 —
 
-| 3rd | +1 | +1 | +1 | +3 | Virtuoso<br>(sustaining |
+| 3rd | +1 | +1 | +1 | +3 | Virtuoso<br>(sustaining song) |
 | --- | --- | --- | --- | --- | --- |
 | 4th | +2 | +1 | +1 | +4 | — |
 
@@ -3765,7 +3718,7 @@ virtuoso (persuasive song) 2nd +1 +0 +0 +3 —
 
 performance
 
-| 5th | +2 | +1 | +1 | +4 | Virtuoso<br>(jarring |
+| 5th | +2 | +1 | +1 | +4 | Virtuoso<br>(jarring song) |
 | --- | --- | --- | --- | --- | --- |
 | 6th | +3 | +2 | +2 | +5 | — |
 
@@ -3775,7 +3728,7 @@ performance
 
 performance
 
-| 7th | +3 | +2 | +2 | +5 | Virtuoso<br>(song of |
+| 7th | +3 | +2 | +2 | +5 | Virtuoso<br>(song of fury) |
 | --- | --- | --- | --- | --- | --- |
 | 8th | +4 | +2 | +2 | +6 | — |
 
@@ -4055,79 +4008,47 @@ Price: The cost of raw materials varies widely depending on whether the characte
 
 Table 3–1: Craft (Poisonmaking) DCs
 
-DC to
+|  |  |  |  | DC to | Initial | Secondary |
+| --- | --- | --- | --- | --- | --- | --- |
+| Poison | Create | Price | Type | Resist | Damage | Damage |
+| Arsenic | 15 | 120 gp | Ingested | 13 | 1 Con | 1d8 Con |
+| Black adder venom | 15 | 120 gp | Injury | 12 | 1d6 Con | 1d6 Con |
+| Black lotus extract | 35 | 4,500 gp | Contact | 20 | 3d6 Con | 3d6 Con |
+| Bloodroot | 15 | 100 gp | Injury | 12 | 0 | 1d4 Con + 1d3 Wis |
+| Blue whinnis | 15 | 120 gp | Injury | 14 | 1 Con | Unconsciousness |
+| Burnt othur fumes | 25 | 2,100 gp | Inhaled | 18 | 1 Con* | 3d6 Con |
+| Carrion crawler brain juice | 15 | 200 gp | Contact | 13 | Paralysis | 0 |
+| Dark reaver powder | 25 | 300 gp | Ingested | 18 | 2d6 Con | 1d6 Con +1d6 Str |
+| Deathblade | 25 | 1,800 gp | Injury | 20 | 1d6 Con | 2d6 Con |
+| Dragon bile | 30 | 1,500 gp | Contact | 26 | 3d6 Str | 0 |
+| Drow poison | 15 | 75 gp | Injury | 13 | Unconsciousness | Unconsciousness 2d4 hr. |
+| Giant wasp poison | 20 | 210 gp | Injury | 14 | 1d6 Dex | 1d6 Dex |
+| Greenblood oil | 15 | 100 gp | Injury | 13 | 1 Con | 1d2 Con |
+| Id moss | 15 | 125 gp | Ingested | 14 | 1d4 Int | 2d6 Int |
+| Insanity mist | 20 | 1,500 gp | Inhaled | 15 | 1d4 Wis | 2d6 Wis |
+| Large scorpion venom | 20 | 200 gp | Injury | 14 | 1d4 Con | 1d4 Con |
+| Lich dust | 20 | 250 gp | Ingested | 17 | 2d6 Str | 1d6 Str |
+| Malyss root paste | 20 | 500 gp | Contact | 16 | 1 Dex | 2d4 Dex |
+| Medium spider venom | 15 | 150 gp | Injury | 12 | 1d4 Str | 1d4 Str |
+| Nitharit | 20 | 650 gp | Contact | 13 | 0 | 3d6 Con |
+| Oil of taggit | 15 | 90 gp | Ingested | 15 | 0 | Unconsciousness |
+| Purple worm poison | 20 | 700 gp | Injury | 25 | 1d6 Str | 2d6 Str |
+| Sassone leaf residue | 20 | 300 gp | Contact | 16 | 2d12 hp | 1d6 Con |
+| Shadow essence | 20 | 250 gp | Injury | 17 | 1 Str* | 2d6 Str |
+| Small centipede poison | 15 | 90 gp | Injury | 10 | 1d2 Dex | 1d2 Dex |
+| Striped toadstool | 15 | 180 gp | Ingested | 11 | 1 Wis | 2d6 Wis + 1d4 Int |
+| Terinav root | 25 | 750 gp | Contact | 16 | 1d6 Dex | 2d6 Dex |
+| Ungol dust | 20 | 1,000 gp | Inhaled | 15 | 1 Cha | 1d6 Cha, +1 Cha* |
+| Wyvern poison | 25 | 3,000 gp | Injury | 17 | 2d6 Con | 2d6 Con |
+| *Ability drain, not ability<br>one-third. Otherwise, the raw materials cost at least<br>three-quarters of the market price—assuming the<br>substance in question is for sale at all. | damage. |  |  |  |  |  |
 
-| Poison | Create | Price | Type |
-| --- | --- | --- | --- |
-| Arsenic | 15 | 120 gp | Ingested |
-| Black adder venom | 15 | 120 gp | Injury |
-| Black lotus extract | 35 | 4,500 gp | Contact |
-| Bloodroot | 15 | 100 gp | Injury |
-| Blue whinnis | 15 | 120 gp | Injury |
-| Burnt othur fumes | 25 | 2,100 gp | Inhaled |
-| Carrion crawler brain juice | 15 | 200 gp | Contact |
-| Dark reaver powder | 25 | 300 gp | Ingested |
-| Deathblade | 25 | 1,800 gp | Injury |
-| Dragon bile | 30 | 1,500 gp | Contact |
-| Drow poison | 15 | 75 gp | Injury |
-| Giant wasp poison | 20 | 210 gp | Injury |
-| Greenblood oil | 15 | 100 gp | Injury |
-| Id moss | 15 | 125 gp | Ingested |
-| Insanity mist | 20 | 1,500 gp | Inhaled |
-| Large scorpion venom | 20 | 200 gp | Injury |
-| Lich dust | 20 | 250 gp | Ingested |
-| Malyss root paste | 20 | 500 gp | Contact |
-| Medium spider venom | 15 | 150 gp | Injury |
-| Nitharit | 20 | 650 gp | Contact |
-| Oil of taggit | 15 | 90 gp | Ingested |
-| Purple worm poison | 20 | 700 gp | Injury |
-| Sassone leaf residue | 20 | 300 gp | Contact |
-| Shadow essence | 20 | 250 gp | Injury |
-| Small centipede poison | 15 | 90 gp | Injury |
-| Striped toadstool | 15 | 180 gp | Ingested |
-| Terinav root | 25 | 750 gp | Contact |
-| Ungol dust | 20 | 1,000 gp | Inhaled |
-| Wyvern poison | 25 | 3,000 gp | Injury |
-| *Ability drain, not ability<br>one-third. Otherwise, the raw materials cost at least<br>three-quarters of the market price—assuming the<br>substance in question is for sale at all. | damage. |  |  |
+DC to
 
 Amount: To figure out how much poison you are able to create in a week, make a Craft (poisonmaking) check at the end of the week. If the check is successful, multiply the check result by the DC for the check. That result is how many gp worth of poison you created that week. When your total gp created equals or exceeds the market price of one dose of the poison, that dose is finished. (You may sometimes be able to create more than one dose in a week, depending on your check result and the market price of the poison.) If you fail the check by 4 or less, you make no progress that week. If you fail the check by 5 or more, you ruin half the raw materials and have to buy them again.
 
 ### DECIPHER SCRIPT (INT)
 
 You can use the Decipher Script skill to create a private cipher. This code system allows you (or anyone with the proper key) to record information without the risk of others reading it. Any document you create using your private cipher can be read only by you or someone who has the proper decoding information. Other characters with ranks in the Decipher Script skill can attempt to decipher the code. The DC for such a decoding attempt is 10 + your total skill modifier at the time that you create the cipher. (In effect, you “take 10” on a skill check to create the cipher, and those attempting to decode it make a Decipher Script check opposed by your take 10 result.)
-
-| DC to | Initial | Secondary |
-| --- | --- | --- |
-| Resist | Damage | Damage |
-| 13 | 1 Con | 1d8 Con |
-| 12 | 1d6 Con | 1d6 Con |
-| 20 | 3d6 Con | 3d6 Con |
-| 12 | 0 | 1d4 Con + 1d3 Wis |
-| 14 | 1 Con | Unconsciousness |
-| 18 | 1 Con* | 3d6 Con |
-| 13 | Paralysis | 0 |
-| 18 | 2d6 Con | 1d6 Con +1d6 Str |
-| 20 | 1d6 Con | 2d6 Con |
-| 26 | 3d6 Str | 0 |
-| 13 | Unconsciousness | Unconsciousness 2d4 hr. |
-| 14 | 1d6 Dex | 1d6 Dex |
-| 13 | 1 Con | 1d2 Con |
-| 14 | 1d4 Int | 2d6 Int |
-| 15 | 1d4 Wis | 2d6 Wis |
-| 14 | 1d4 Con | 1d4 Con |
-| 17 | 2d6 Str | 1d6 Str |
-| 16 | 1 Dex | 2d4 Dex |
-| 12 | 1d4 Str | 1d4 Str |
-| 13 | 0 | 3d6 Con |
-| 15 | 0 | Unconsciousness |
-| 25 | 1d6 Str | 2d6 Str |
-| 16 | 2d12 hp | 1d6 Con |
-| 17 | 1 Str* | 2d6 Str |
-| 10 | 1d2 Dex | 1d2 Dex |
-| 11 | 1 Wis | 2d6 Wis + 1d4 Int |
-| 16 | 1d6 Dex | 2d6 Dex |
-| 15 | 1 Cha | 1d6 Cha, +1 Cha* |
-| 17 | 2d6 Con | 2d6 Con |
 
 Action: Creating a cipher takes a week of uninterrupted work. The first attempt to decipher a code system created by the Decipher Script skill requires a day of uninterrupted work, and subsequent retries each take a week’s time.
 
@@ -4214,7 +4135,7 @@ HEAL (WIS) You can use the Heal skill to determine what killed a dead creature. 
 | Spell with visible effects | 10 |
 | Poison | 15 |
 | Spell with no visible effects | 20 |
-| Each day that passes between the time of the<br>death and the time the examination is made increases<br>the DC of the Heal check to determine the cause of<br>death by 5. |  |
+| Each day that passes between the time of the<br>death and the time the examination is made increases<br>the DC of the Heal check to determine the cause of<br>death by 5. | creature’s |
 
 Action: Making a Heal check to determine the cause of a creature’s death takes 10 minutes.
 
@@ -5121,7 +5042,7 @@ Alchemy’s answer to the adventurer’s need is a simple device that allows the
 
 Alchemical capsules affect only living creatures with a discernible anatomy. Constructs, elementals, oozes, undead, and other creatures that don’t meet this requirement gain no benefit from the use of an alchemical capsule.
 
-|  | Weight Duration Craft (Alchemy) |
+|  | Weight Duration Craft (Alchemy) DC |
 | --- | --- |
 | 1 | lb. 1 hour 20 |
 | 1 | lb. 1 hour 25<br>— 10 minutes 20<br>— 1 minute 20<br>— 1 round + 1 round 25<br>— 1 hour 20<br>— 2 minutes/10 minutes 25<br>— 1 minute 20<br>— 1 minute 20<br>— 1 minute 20<br>— 12 hours 25 |
@@ -5163,7 +5084,7 @@ Table 4–3: Alchemical Capsules
 
 Craft
 
-| Item | Cost | Duration (Alchemy) |  |
+| Item | Cost | Duration (Alchemy) | DC |
 | --- | --- | --- | --- |
 | Capsule retainer | 100 gp | n/a | n/a |
 | Alchemical tooth | 300 gp | n/a | n/a |
@@ -5202,7 +5123,7 @@ Table 4–4: Alchemical Weapon Capsules
 
 Craft
 
-| Item Cost Duration (Alchemy) |  |
+| Item Cost Duration (Alchemy) | DC |
 | --- | --- |
 | Weapon capsule retainer 100 gp n/a | n/a |
 | Triple weapon 450 gp n/a<br>capsule retainer | n/a |
@@ -5484,107 +5405,75 @@ Lockpicking ring
 
 Table 4–8: Arcane Spell Scrolls
 
-| 1st-Level Arcane Spells | Market Price |
-| --- | --- |
-| Accelerated movement | 25 gp |
-| Arrow mind | 25 gp |
-| Critical strike | 25 gp |
-| Distort speech | 50 gp |
-| Distract assailant | 25 gp |
-| Expeditious retreat, swift | 25 gp |
-| Focusing chant | 50 gp |
-| Golem strike | 25 gp |
-| Guided shot | 25 gp |
-| Healthful rest | 50 gp |
-| Herald’s call | 50 gp |
-| Insightful feint | 25 gp |
-| Inspirational boost | 50 gp |
-| Instant locksmith | 25 gp |
-| Instant search | 25 gp |
-| Joyful noise | 50 gp |
-| Master’s touch | 25 gp |
-| Sniper’s shot | 25 gp |
-| 2nd-Level Arcane Spells | Market Price |
-| Balancing lorecall | 150 gp |
-| Bladeweave | 150 gp |
-| Daggerspell stance | 150 gp |
-| Fly, swift | 150 gp |
-| Insidious rhythm | 200 gp |
-| Invisibility, swift | 150 gp |
-| Iron silence | 200 gp |
-| Listening lorecall | 150 gp |
-| Mindless rage | 150 gp |
-| Sonic weapon | 150 gp |
-| Tactical precision | 200 gp |
-| Wracking touch | 150 gp |
-| Wraithstrike | 150 gp |
-| 3rd-Level Arcane Spells | Market Price |
-| Absorb weapon | 375 gp |
-| Allegro | 525 gp |
-| Dirge of discord | 525 gp |
-| Dissonant chord | 525 gp |
-| Harmonic chorus | 525 gp |
-| Hymn of praise | 525 gp |
-| Infernal threnody | 525 gp |
-| Spectral weapon | 375 gp |
-| Speechlink | 525 gp |
-| 4th-Level Arcane Spells | Market Price |
-| Entangling staff | 700 gp |
-| Listening coin | 1,000 gp |
-| Sniper’s eye | 700 gp |
-| War cry | 1,000 gp |
-| 5th-Level Arcane Spells | Market Price |
-| Improvisation | 1,625 gp |
-| Nightstalker’s transformation | 1,125 gp |
-| Shadow form | 1,125 gp |
-| Wail of doom | 1,625 gp |
-| 6th-Level Arcane Spells | Market Price |
-| Cloak of the sea | 1,650 gp |
-| Protégé | 2,400 gp |
-| 7th-Level Arcane Spell | Market Price |
-| Cacophonic shield | 2,275 gp |
-
-| 9th-Level Arcane Spell | Market Price |
-| --- | --- |
-| Hindsight | 3,825 gp |
-| Table 4–9: Divine Spell Scrolls |  |
-| 1st-Level Divine Spells | Market Price |
-| Accelerated movement | 50 gp |
-| Arrow mind | 50 gp |
-| Bloodhound | 50 gp |
-| Exacting shot | 50 gp |
-| Grave strike | 25 gp |
-| Guided shot | 50 gp |
-| Hawkeye | 25 gp |
-| Healthful rest | 25 gp |
-| Instant search | 50 gp |
-| Sniper’s shot | 50 gp |
-| Vine strike | 25 gp |
-| 2nd-Level Divine Spells | Market Price |
-| Balancing lorecall | 150 gp |
-| Branch to branch | 150 gp |
-| Daggerspell stance | 150 gp |
-| Divine insight | 150 gp |
-| Easy climb | 200 gp |
-| Easy trail | 150 gp |
-| Embrace the wild | 150 gp |
-| Haste, swift | 200 gp |
-| Healing lorecall | 150 gp |
-| Iron silence | 150 gp |
-| Listening lorecall | 150 gp |
-| Nature’s favor | 150 gp |
-| Train animal | 150 gp |
-| Wracking touch | 150 gp |
-| 3rd-Level Divine Spells | Market Price |
-| Blade storm | 375 gp |
-| Entangling staff | 375 gp |
-| Fly, swift | 375 gp |
-| 4th-Level Divine Spells | Market Price |
-| Arrow storm | 700 gp |
-| Foebane | 700 gp |
-| Forestfold | 700 gp |
-| 5th-Level Divine Spell | Market Price |
-| Cloak of the sea | 1,125 gp |
+|  |  | 9th-Level Arcane Spell | Market Price |
+| --- | --- | --- | --- |
+| 1st-Level Arcane Spells | Market Price |  |  |
+|  |  | Hindsight | 3,825 gp |
+| Accelerated movement | 25 gp |  |  |
+| Arrow mind | 25 gp | Table 4–9: Divine Spell Scrolls |  |
+| Critical strike | 25 gp |  |  |
+| Distort speech | 50 gp | 1st-Level Divine Spells | Market Price |
+| Distract assailant | 25 gp | Accelerated movement | 50 gp |
+| Expeditious retreat, swift | 25 gp | Arrow mind | 50 gp |
+| Focusing chant | 50 gp | Bloodhound | 50 gp |
+| Golem strike | 25 gp | Exacting shot | 50 gp |
+| Guided shot | 25 gp | Grave strike | 25 gp |
+| Healthful rest | 50 gp | Guided shot | 50 gp |
+| Herald’s call | 50 gp | Hawkeye | 25 gp |
+| Insightful feint | 25 gp | Healthful rest | 25 gp |
+| Inspirational boost | 50 gp | Instant search | 50 gp |
+| Instant locksmith | 25 gp | Sniper’s shot | 50 gp |
+| Instant search | 25 gp | Vine strike | 25 gp |
+| Joyful noise | 50 gp |  |  |
+|  |  | 2nd-Level Divine Spells | Market Price |
+| Master’s touch | 25 gp |  |  |
+| Sniper’s shot | 25 gp | Balancing lorecall | 150 gp |
+|  |  | Branch to branch | 150 gp |
+| 2nd-Level Arcane Spells | Market Price |  |  |
+|  |  | Daggerspell stance | 150 gp |
+| Balancing lorecall | 150 gp | Divine insight | 150 gp |
+| Bladeweave | 150 gp | Easy climb | 200 gp |
+| Daggerspell stance | 150 gp | Easy trail | 150 gp |
+| Fly, swift | 150 gp | Embrace the wild | 150 gp |
+| Insidious rhythm | 200 gp | Haste, swift | 200 gp |
+| Invisibility, swift | 150 gp | Healing lorecall | 150 gp |
+| Iron silence | 200 gp | Iron silence | 150 gp |
+| Listening lorecall | 150 gp | Listening lorecall | 150 gp |
+| Mindless rage | 150 gp | Nature’s favor | 150 gp |
+| Sonic weapon | 150 gp | Train animal | 150 gp |
+| Tactical precision | 200 gp | Wracking touch | 150 gp |
+| Wracking touch | 150 gp |  |  |
+|  |  | 3rd-Level Divine Spells | Market Price |
+| Wraithstrike | 150 gp |  |  |
+|  |  | Blade storm | 375 gp |
+| 3rd-Level Arcane Spells | Market Price |  |  |
+|  |  | Entangling staff | 375 gp |
+| Absorb weapon | 375 gp | Fly, swift | 375 gp |
+| Allegro | 525 gp |  |  |
+|  |  | 4th-Level Divine Spells | Market Price |
+| Dirge of discord | 525 gp |  |  |
+| Dissonant chord | 525 gp | Arrow storm | 700 gp |
+| Harmonic chorus | 525 gp | Foebane | 700 gp |
+| Hymn of praise | 525 gp | Forestfold | 700 gp |
+| Infernal threnody | 525 gp |  |  |
+|  |  | 5th-Level Divine Spell | Market Price |
+| Spectral weapon | 375 gp |  |  |
+| Speechlink | 525 gp | Cloak of the sea | 1,125 gp |
+| 4th-Level Arcane Spells | Market Price |  |  |
+| Entangling staff | 700 gp |  |  |
+| Listening coin | 1,000 gp |  |  |
+| Sniper’s eye | 700 gp |  |  |
+| War cry | 1,000 gp |  |  |
+| 5th-Level Arcane Spells | Market Price |  |  |
+| Improvisation | 1,625 gp |  |  |
+| Nightstalker’s transformation | 1,125 gp |  |  |
+| Shadow form | 1,125 gp |  |  |
+| Wail of doom | 1,625 gp |  |  |
+| 6th-Level Arcane Spells | Market Price |  |  |
+| Cloak of the sea | 1,650 gp |  |  |
+| Protégé | 2,400 gp |  |  |
+| 7th-Level Arcane Spell | Market Price |  |  |
+| Cacophonic shield | 2,275 gp |  |  |
 
 ### WANDS
 
@@ -8410,17 +8299,21 @@ Neutral Good: These organizations seek to help those in need with little regard 
 
 Table 6–4: Membership by Community Size
 
-| Community | Community | Organization |
-| --- | --- | --- |
-| Size | Population | Minor |
-| Thorp | 20–80 | n/a |
-| Hamlet | 81–400 | n/a |
-| Village | 401–900 | 1–2 |
-| Small town | 901–2,000 | 3–5 |
-| Large town | 2,001–5,000 | 6–10 |
-| Small city | 5,001–12,000 | 11–25 |
-| Large city | 12,001–25,000 | 26–60 |
-| Metropolis | 25,001+ | 61–125 |
+| Community | Community | Organization | Membership[^p186-1] | GP |  |
+| --- | --- | --- | --- | --- | --- |
+| Size | Population | Minor | Medium<br>n/a | Major<br>1–2 | Limit[^p186-2]<br>20 gp |
+| Thorp | 20–80 | n/a |  |  |  |
+| Hamlet | 81–400 | n/a | 1–2 | 3–5 | 50 gp |
+| Village | 401–900 | 1–2 | 3–5 | 6–10 | 100 gp |
+| Small town | 901–2,000 | 3–5 | 6–10 | 11–25 | 400 gp |
+| Large town | 2,001–5,000 | 6–10 | 11–25 | 26–60 | 1,500 gp |
+| Small city | 5,001–12,000 | 11–25 | 26–60 | 61–125 | 7,500 gp |
+| Large city | 12,001–25,000 | 26–60 | 61–125 | 126–250 | 20,000 gp |
+| Metropolis | 25,001+ | 61–125 | 126–250<br>exist in a given community; they need not represent the total<br>it for major organizations. | 251+ | 50,000 gp |
+
+1 These numbers can be used to represent how many members number of members in the organization.
+
+2 Halve the indicated value for minor organizations, and double
 
 Chaotic Good: An organization of this alignment works tirelessly to protect people from tyranny. Chaotic good organizations are always trying to do the right thing, but a lack of communication and forethought often causes plans to fail or members of the group to work at cross-purposes. Such a group might serve any function from peaceful protesters to freedom fighters.
 
@@ -8436,17 +8329,6 @@ Neutral Evil: A neutral evil organization looks out for the needs of its members
 
 Chaotic Evil: Such an organization exists solely to help its individual members spread hatred, destruction, and mayhem. A murder cult is one example of a chaotic evil organization.
 
-| Membership[^p186-1] | GP |  |
-| --- | --- | --- |
-| Medium<br>n/a | Major<br>1–2 | Limit[^p186-2]<br>20 gp |
-| 1–2 | 3–5 | 50 gp |
-| 3–5 | 6–10 | 100 gp |
-| 6–10 | 11–25 | 400 gp |
-| 11–25 | 26–60 | 1,500 gp |
-| 26–60 | 61–125 | 7,500 gp |
-| 61–125 | 126–250 | 20,000 gp |
-| 126–250<br>exist in a given community; they need not represent the total<br>it for major organizations. | 251+ | 50,000 gp |
-
 ### STEP 3: SIZE
 
 Determine how large the organization is and where it is based. If you haven’t already chosen a size based on your campaign needs, roll on Table 6–3: Organization Size. The size (minor, medium, or major) will help you determine the organization’s member population.
@@ -8455,8 +8337,8 @@ Table 6–3: Organization Size
 
 | d% | Organization Size |
 | --- | --- |
-| 01–40 | Minor[^p186-1-2] |
-| 41–90 | Medium[^p186-2-2] |
+| 01–40 | Minor[^p186-1] |
+| 41–90 | Medium[^p186-2] |
 | 91–100 | Major |
 
 ### STEP 4: POPULATION AND RESOURCES
@@ -8497,7 +8379,7 @@ Table 6–5: Class Mix Exclusive
 | Tertiary class | 7% |
 | Tertiary class | 5% |
 | Other classes | 3% |
-| You should decide on<br>type, alignment, and location of your organization. For<br>instance, most trade-based organizations count experts<br>as their primary class, while religious organizations<br>have adepts, clerics, and other divine spellcasters in the<br>majority. Most thieves guilds are mixed, with a majority<br>of rogues but a fair number of experts, warriors, fighters,<br>bards, and other characters. A typical wizard academy<br>might be exclusive (limiting its membership almost<br>entirely to pure wizards) or mixed (with sorcerers and<br>other arcane casters joining the assemblage). An adventur-<br>ers guild is likely to be highly integrated, with members<br>of all walks of life. Don’t forget to include one or more | a |
+| You should decide on<br>type, alignment, and location of your organization. For<br>instance, most trade-based organizations count experts<br>as their primary class, while religious organizations<br>have adepts, clerics, and other divine spellcasters in the<br>majority. Most thieves guilds are mixed, with a majority<br>of rogues but a fair number of experts, warriors, fighters,<br>bards, and other characters. A typical wizard academy<br>might be exclusive (limiting its membership almost<br>entirely to pure wizards) or mixed (with sorcerers and<br>other arcane casters joining the assemblage). An adventur-<br>ers guild is likely to be highly integrated, with members<br>of all walks of life. Don’t forget to include one or more | a primary class based on the |
 
 NPC classes in your demographics, particularly warriors and experts.
 
@@ -9215,10 +9097,8 @@ Skip Williams keeps busy with freelance projects for several different game comp
 [^p19-1]: Provided that the spellthief has sufficient Charisma to have a bonus spell of this level.
 [^p185-star]: See Alignment, below, and Table 6–2 for more details and options.
 [^p185-star-2]: If the community’s primary power center is neutral, roll again.
-[^p186-1]: These numbers can be used to represent how many members number of members in the organization.
-[^p186-2]: Halve the indicated value for minor organizations, and double
-[^p186-1-2]: Minor organizations don’t exist in thorps or hamlets.
-[^p186-2-2]: Medium organizations don’t exist in thorps.
+[^p186-1]: Minor organizations don’t exist in thorps or hamlets.
+[^p186-2]: Medium organizations don’t exist in thorps.
 [^3]: Use the racial mix one step toward integrated. If the community already uses the integrated racial mix, treat as integrated.
 [^p189-1]: See the Racial Mix of Communities table, page 139 of the Dungeon Master’s Guide.
 [^p189-2]: Use the racial mix one step toward isolated. If the community already uses the isolated racial mix, treat as isolated.

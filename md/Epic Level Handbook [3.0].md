@@ -891,7 +891,7 @@ Epic Loremaster Bonus Feat list: Augmented Alchemy, Automatic Quicken Spell, Aut
 | nation, | Polyglot, Scribe | Epic |
 | --- | --- | --- |
 | Scroll, | Spell Knowledge, | Spell |
-| Stowaway,<br>cious Magic. | Spell Opportunity, | Spontaneous |
+| Stowaway,<br>cious Magic. | Spell Opportunity, | Spontaneous Spell, Tena- |
 
 In addition to the feats on this list, the loremaster can select a loremaster secret instead of a bonus feat.
 
@@ -1478,7 +1478,7 @@ Type of Listener Effect
 <table>
 <tr>
 <td>Followers of the same deity</td>
-<td>Automatic if 10 or fewer HD,<br>otherwise Will save (DC 20 +<br>1/2 high proselytizer&#x27;s class<br>level + Wis modifier)</td>
+<td>Automatic if 10 or fewer HD,<br>otherwise Will save (DC 20 +<br>1/2 high proselytizer's class<br>level + Wis modifier)</td>
 </tr>
 </table>
 
@@ -1745,58 +1745,37 @@ spell as a spell-like ability once per day,
 
 TABLE 1–33: EPIC LEADERSHIP
 
-| Leadership | Cohort |  | –––––––––––––––––––––––––––––––––– |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Score | Level | 1st | 2nd | 3rd | 4th |
-| 25 | 17th | 135 | 13 | 7 | 4 |
-| 26 | 18th | 160 | 16 | 8 | 4 |
-| 27 | 18th | 190 | 19 | 10 | 5 |
-| 28 | 19th | 220 | 22 | 11 | 6 |
-| 29 | 19th | 260 | 26 | 13 | 7 |
-| 30 | 20th | 300 | 30 | 15 | 8 |
-| 31 | 20th | 350 | 35 | 18 | 9 |
-| 32 | 21st | 400 | 40 | 20 | 10 |
-| 33 | 21st | 460 | 46 | 23 | 12 |
-| 34 | 22nd | 520 | 52 | 26 | 13 |
-| 35 | 22nd | 590 | 59 | 30 | 15 |
-| 36 | 23rd | 660 | 66 | 33 | 17 |
-| 37 | 23rd | 740 | 74 | 37 | 19 |
-| 38 | 24th | 820 | 82 | 41 | 21 |
-| 39 | 24th | 910 | 91 | 46 | 23 |
-| 40<br>per +1 | 25th<br>+1/2* | 1,000<br>+100** | 100<br>† | 50<br>† | 25<br>† |
-| Leadership<br>ter's Leadership score, as detailed in Table 2–26: Leadership Modifiers in the | score: A | character’s Leadership |  | score equals | his level |
-
-Cohort Level: The character can attract a cohort of up to this level. a cohort of his level or higher. Number of Followers by Level: The character can lead up to the ter with a Leadership score of 31 can lead up to 350 1st-level followers, 35 *Your maximum cohort level increases by 1 for every 2 points of Leadership **Your number of 1st-level followers increases by 100 for every point of †You can command one-tenth as many 2nd-level followers as followers as 2nd-level followers, one-half as many 4th-level followers
-
 Number of Followers by Level –––––––––––––––––––––––––––––––––––––
 
-| 5th | 6th | 7th | 8th | 9th | 10th |
-| --- | --- | --- | --- | --- | --- |
-| 2 | 2 | 1 | — | — | — |
-| 2 | 2 | 1 | — | — | — |
-| 3 | 2 | 1 | — | — | — |
-| 3 | 2 | 1 | — | — | — |
-| 4 | 2 | 1 | — | — | — |
-| 4 | 2 | 1 | — | — | — |
-| 5 | 3 | 2 | 1 | — | — |
-| 5 | 3 | 2 | 1 | — | — |
-| 6 | 3 | 2 | 1 | — | — |
-| 6 | 3 | 2 | 1 | — | — |
-| 8 | 4 | 2 | 1 | — | — |
-| 9 | 5 | 3 | 2 | 1 | — |
-| 10 | 5 | 3 | 2 | 1 | — |
-| 11 | 6 | 3 | 2 | 1 | — |
-| 12 | 6 | 3 | 2 | 1 | — |
-| 13 | 7 | 4 | 2 | 1 | — |
-| †<br>plus any Charisma modifier. Outside factors can affect a charac- | † | † | † | † | † |
+| Leadership | Cohort |  | –––––––––––––––––––––––––––––––––– |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Score | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |
+| 25 | 17th | 135 | 13 | 7 | 4 | 2 | 2 | 1 | — | — | — |
+| 26 | 18th | 160 | 16 | 8 | 4 | 2 | 2 | 1 | — | — | — |
+| 27 | 18th | 190 | 19 | 10 | 5 | 3 | 2 | 1 | — | — | — |
+| 28 | 19th | 220 | 22 | 11 | 6 | 3 | 2 | 1 | — | — | — |
+| 29 | 19th | 260 | 26 | 13 | 7 | 4 | 2 | 1 | — | — | — |
+| 30 | 20th | 300 | 30 | 15 | 8 | 4 | 2 | 1 | — | — | — |
+| 31 | 20th | 350 | 35 | 18 | 9 | 5 | 3 | 2 | 1 | — | — |
+| 32 | 21st | 400 | 40 | 20 | 10 | 5 | 3 | 2 | 1 | — | — |
+| 33 | 21st | 460 | 46 | 23 | 12 | 6 | 3 | 2 | 1 | — | — |
+| 34 | 22nd | 520 | 52 | 26 | 13 | 6 | 3 | 2 | 1 | — | — |
+| 35 | 22nd | 590 | 59 | 30 | 15 | 8 | 4 | 2 | 1 | — | — |
+| 36 | 23rd | 660 | 66 | 33 | 17 | 9 | 5 | 3 | 2 | 1 | — |
+| 37 | 23rd | 740 | 74 | 37 | 19 | 10 | 5 | 3 | 2 | 1 | — |
+| 38 | 24th | 820 | 82 | 41 | 21 | 11 | 6 | 3 | 2 | 1 | — |
+| 39 | 24th | 910 | 91 | 46 | 23 | 12 | 6 | 3 | 2 | 1 | — |
+| 40<br>per +1 | 25th<br>+1/2* | 1,000<br>+100** | 100<br>† | 50<br>† | 25<br>† | 13 | 7 | 4 | 2 | 1 | — |
+|  |  |  |  |  |  | †<br>plus any Charisma modifier. Outside factors can affect a charac- | † | † | † | † | † |
+| Leadership<br>ter's Leadership score, as detailed in Table 2–26: Leadership Modifiers in the | score: A | character’s Leadership |  | score equals | his level |  |  |  |  |  |  |
+
+Cohort Level: The character can attract a cohort of up to this level. a cohort of his level or higher. Number of Followers by Level: The character can lead up to the ter with a Leadership score of 31 can lead up to 350 1st-level followers, 35 *Your maximum cohort level increases by 1 for every 2 points of Leadership **Your number of 1st-level followers increases by 100 for every point of †You can command one-tenth as many 2nd-level followers as followers as 2nd-level followers, one-half as many 4th-level followers
 
 DUNGEON MASTER's Guide.
 
 Regardless of the character's Leadership score, he can't recruit
 
-indicated number of characters of each level. For example, a charac- 2nd-level followers, and so on. above 40. Leadership above 40.
-
-1st-level followers. You can command one-half as many 3rd-level as 3rd-level followers, and so on (round fractions up, except any
+indicated number of characters of each level. For example, a charac- 2nd-level followers, and so on. above 40. Leadership above 40. 1st-level followers. You can command one-half as many 3rd-level as 3rd-level followers, and so on (round fractions up, except any
 
 higher
 
@@ -1917,7 +1896,7 @@ Treat the fanatic attitude as a mind-affecting enchantment effect for purposes o
 
 | Attitude | Means | Possible Actions |
 | --- | --- | --- |
-| Fanatic | Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw<br>in front of onrushing dragon |
+| Fanatic | Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw self<br>in front of onrushing dragon |
 
 Appraise You can sense magical auras in objects.
 
@@ -1934,7 +1913,7 @@ Detect Magic: You can sense if an item has a magical aura. You can then use Spel
 | Hair-thin | 60 |
 | Liquid* | 90 |
 | Cloud | 120 |
-| *Includes any other<br>weight, such as a fragile branch. | surface |
+| *Includes any other<br>weight, such as a fragile branch. | surface that couldn’t support your |
 
 Bluff You can implant a nonmagical suggestion in a target, display a false alignment, or disguise your surface thoughts.
 
@@ -1945,11 +1924,13 @@ Sense Motive
 | Instill suggestion in target | +50 |
 | “I’ll bet you could use a cooling swim. A dip in that<br>pool of acid would be refreshing.” |  |
 
-| Task | DC |
-| --- | --- |
-| Display false alignment | 70 |
-| Disguise surface thoughts | 100 |
-| Instill Suggestion in Target: This is identical<br>the suggestion spell, except that it is nonmagical and lasts<br>for only 10 minutes. It can be sensed as if it were an<br>enchantment effect (Sense Motive DC 25). | to |
+Task DC
+
+Display false alignment 70
+
+Disguise surface thoughts 100
+
+Instill Suggestion in Target: This is identical to the effect of the suggestion spell, except that it is nonmagical and lasts for only 10 minutes. It can be sensed as if it were an enchantment effect (Sense Motive DC 25).
 
 Display False Alignment: You can fool alignment-sensing effects by displaying a false alignment of your choice. Once set, a false alignment remains as long as you remain conscious and awake. Setting or changing a false alignment requires a full-round action.
 
@@ -2018,9 +1999,9 @@ Fanatic: In addition to the attitudes listed in the DUNGEON MASTER's Guide, the 
 
 Treat the fanatic attitude as a mind-affecting enchantment effect for purposes of immunity, save bonuses, or being detected by the Sense Motive skill. Because it is nonmagical, it can't be dispelled; however, any effect that suppresses or counters mind-affecting effects (such as calm emotions) will affect it normally. A fanatic's attitude can't be further adjusted by the use of skills (that is, you can't use Diplomacy to change a person's attitude from fanatic to something else).
 
-| Attitude Means | Possible Actions |
-| --- | --- |
-| Fanatic Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw<br>in front of onrushing dragon |
+| Attitude | Means | Possible Actions |
+| --- | --- | --- |
+| Fanatic | Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw self<br>in front of onrushing dragon |
 
 Disable Device You can rush your Disable Device attempt, reducing the amount of time it takes to perform the attempt.
 
@@ -2225,7 +2206,7 @@ Treat the fanatic attitude as a mind-affecting enchantment effect for purposes o
 
 | Attitude | Means | Possible Actions |
 | --- | --- | --- |
-| Fanatic | Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw<br>in front of onrushing dragon |
+| Fanatic | Will give life<br>to serve you | Fight to the death against<br>overwhelming odds, throw self<br>in front of onrushing dragon |
 
 Pick Pocket You can lift another's weapon and perform major feats of legerdemain.
 
@@ -2430,7 +2411,7 @@ Use Rope You can splice ropes together quickly, tie unique knots, and even anima
 | Task | DC |
 | --- | --- |
 | Tie unique knot | 60 |
-| Quick Splicing: You<br>move-equivalent action. | can |
+| Quick Splicing: You<br>move-equivalent action. | can splice two ropes together as a |
 
 <table>
 <tr>
@@ -5623,7 +5604,7 @@ TABLE 2–4: ADDITIONAL PARTICIPANTS IN RITUALS
 | 3rd | –5 | 8th | –15 |
 | 4th | –7 | 9th | –17 |
 | 5th | –9 | Epic slot | –19 |
-| Special: A<br>to cast requires all extra participants to stand as if casting<br>for the same amount of time. If an extra participant is<br>attacked while contributing a spell slot, the participant<br>must make a Concentration check as if casting a spell of<br>the same level as the slot contributed. If the attack dis-<br>rupts the participant in the ritual, the epic spell is not<br>necessarily ruined. However, the Spellcraft DC reduction<br>that would have been provided by that additional partici-<br>pant cannot be applied to the final Spellcraft DC of the<br>epic spell. Thus the ritual epic spell will be harder for the<br>primary spellcaster to cast. | ritual epic spell that | takes longer | than 1 |
+| Special: A<br>to cast requires all extra participants to stand as if casting<br>for the same amount of time. If an extra participant is<br>attacked while contributing a spell slot, the participant<br>must make a Concentration check as if casting a spell of<br>the same level as the slot contributed. If the attack dis-<br>rupts the participant in the ritual, the epic spell is not<br>necessarily ruined. However, the Spellcraft DC reduction<br>that would have been provided by that additional partici-<br>pant cannot be applied to the final Spellcraft DC of the<br>epic spell. Thus the ritual epic spell will be harder for the<br>primary spellcaster to cast. | ritual epic spell that | takes longer | than 1 action |
 
 # SEED DESCRIPTIONS
 
@@ -6563,7 +6544,7 @@ TABLE 3–4: AVERAGE DAMAGE DICE
 | 18 | 45 | 63 | 81 | 99 |
 | 19 | 47 | 66 | 85 | 104 |
 | 20 | 50 | 70 | 90 | 110 |
-| For numbers of<br>two lines on the table and combine them. Always use the<br>figure in the 20 dice column (perhaps multiplying it for large<br>numbers of dice) and add the figure from a line for less than | dice | greater than | 20, take the | figures |
+| For numbers of<br>two lines on the table and combine them. Always use the<br>figure in the 20 dice column (perhaps multiplying it for large<br>numbers of dice) and add the figure from a line for less than | dice | greater than | 20, take the | figures from |
 
 20 dice to get the total.
 
@@ -7314,7 +7295,7 @@ TABLE 3–8: EPIC ENCOUNTER NUMBERS
 | 30th | 29, 30, 31 | 28 | 27 | 26 |
 | 40th | 39, 40, 41 | 38 | 37 | 36 |
 | Any | EL–1, EL, EL+1 | EL–2 | EL–3 | EL–4 |
-| Rating.<br>quickly determine an appropriate mix of creatures for<br>your party. | Table 3–8: Epic | Encounter | Numbers | allows you |
+| Rating.<br>quickly determine an appropriate mix of creatures for<br>your party. | Table 3–8: Epic | Encounter | Numbers | allows you to |
 
 Just as the Challenge Rating system isn’t always perfect at lower levels, in an epic game you must closely monitor the characters’ capabilities to match encounters to their power level. Because it becomes increasingly more difficult to estimate an average party’s capabilities at these levels, even the best-designed system can only serve as a guide to the DM.
 
@@ -7500,7 +7481,7 @@ Ranged Weapons:
 | 26–35 | The weapon is both intelligent and sheds light |
 | 36–75 | Something (a design, inscription, or the like)<br>provides a clue to the weapon’s function. |
 | 76–100 | The weapon has no special qualities. |
-| If the item<br>mine how many charges or uses it has (as described<br>in Charges, Doses, and Multiple Charges and Uses in | has charges or uses, roll randomly to deter- |
+| 4. If the item<br>mine how many charges or uses it has (as described<br>in Charges, Doses, and Multiple Charges and Uses in | has charges or uses, roll randomly to deter- |
 
 Chapter 8 of the DUNGEON MASTER’s Guide.
 
@@ -7642,27 +7623,31 @@ TABLE 4–5: RANDOM SHIELD TYPE
 
 TABLE 4–6: ARMOR SPECIAL ABILITIES
 
-| d% | Special Ability | Market Price Modifier 1 |
-| --- | --- | --- |
-| 01–06 | Great invulnerability (10/+2) | +4 bonus |
-| 07–11 | Great invulnerability (15/+3) | +5 bonus |
-| 12–19 | Negating | +5 bonus |
-| 20–26 | Acid warding | +6 bonus |
-| 27–33 | Cold warding | +6 bonus |
-| 34–40 | Fire warding | +6 bonus |
-| 41–44 | Great invulnerability (20/+4) | +6 bonus |
-| 45–50 | Great spell resistance (SR 21) | +6 bonus |
-| 51–57 | Lightning warding | +6 bonus |
-| 58–64 | Sonic warding | +6 bonus |
-| 65–67 | Great invulnerability (25/+5) | +7 bonus |
-| 68–72 | Great spell resistance (SR 23) | +7 bonus |
-| 73–76 | Great spell resistance (SR 25) | +8 bonus |
-| 77–79 | Great spell resistance (SR 27) | +9 bonus |
-| 80–87 | Roll on Table 8–6 in the DUNGEON |  |
-|  | MASTER’s Guide, then roll again on this | table |
-| 88–95 | Roll twice on Table 8–6 in the |  |
-|  | DUNGEON MASTER’s Guide |  |
-| 96–100 | Roll twice again 2 |  |
+| d% | Special Ability | Market Price Modifier 1 | d% | Shield Special Ability | Market Price Modifier 1 |
+| --- | --- | --- | --- | --- | --- |
+| 01–06 | Great invulnerability (10/+2) | +4 bonus | 01–06 | Great invulnerability (10/+2) | +4 bonus |
+| 07–11 | Great invulnerability (15/+3) | +5 bonus | 07–12 | Great invulnerability (15/+3) | +5 bonus |
+| 12–19 | Negating | +5 bonus | 13–19 | Acid warding | +6 bonus |
+| 20–26 | Acid warding | +6 bonus | 20–26 | Cold warding | +6 bonus |
+| 27–33 | Cold warding | +6 bonus | 27–33 | Fire warding | +6 bonus |
+| 34–40 | Fire warding | +6 bonus | 34–37 | Great invulnerability (20/+4) | +6 bonus |
+| 41–44 | Great invulnerability (20/+4) | +6 bonus | 38–43 | Great spell resistance (SR 21) | +6 bonus |
+| 45–50 | Great spell resistance (SR 21) | +6 bonus | 44–46 | Infinite arrow deflection | +6 bonus |
+| 51–57 | Lightning warding | +6 bonus | 47–53 | Lightning warding | +6 bonus |
+| 58–64 | Sonic warding | +6 bonus | 54–60 | Sonic warding | +6 bonus |
+| 65–67 | Great invulnerability (25/+5) | +7 bonus | 61–63 | Great invulnerability (25/+5) | +7 bonus |
+| 68–72 | Great spell resistance (SR 23) | +7 bonus | 64–68 | Great spell resistance (SR 23) | +7 bonus |
+| 73–76 | Great spell resistance (SR 25) | +8 bonus | 69–71 | Exceptional arrow deflection | +8 bonus |
+| 77–79 | Great spell resistance (SR 27) | +9 bonus | 72–75 | Great spell resistance (SR 25) | +8 bonus |
+| 80–87 | Roll on Table 8–6 in the DUNGEON |  | 76–78 | Great spell resistance (SR 27) | +9 bonus |
+|  | MASTER’s Guide, then roll again on this | table | 79 | Great reflection | +10 bonus |
+| 88–95 | Roll twice on Table 8–6 in the |  | 80–87 | Roll on Table 8–6 in the DUNGEON |  |
+|  | DUNGEON MASTER’s Guide |  |  | MASTER’s Guide, then roll again on this | table |
+| 96–100 | Roll twice again 2 |  | 88–95 | Roll twice on Table 8–6 in the |  |
+|  |  |  |  | DUNGEON MASTER’s Guide |  |
+|  |  |  | 96–100 | Roll twice again 2 |  |
+
+1 Add to enhancement bonus on Table 4–2: Epic Armor and Shields to determine total market price.
 
 Guide), except that it can deflect any type of ranged attack (including spells that require a ranged touch attack) as if it were an arrow. Any time the bearer would normally be struck by a ranged attack, he can make a Reflex saving throw (DC 20). If the ranged attack has an enhancement bonus (or a spell level), the DC increases by that amount. If he succeeds, the shield deflects the attack. The bearer must be aware of the attack and not flat-footed. Attempting to deflect a ranged attack doesn’t count as an action.
 
@@ -7678,29 +7663,9 @@ Caster Level: 19th (10/+2), 20th (15/+3), 21st(20/+4), 22nd (25/+5); Prerequisit
 
 TABLE 4–7: SHIELD SPECIAL ABILITIES
 
-| d% | Shield Special Ability | Market Price Modifier 1 |
-| --- | --- | --- |
-| 01–06 | Great invulnerability (10/+2) | +4 bonus |
-| 07–12 | Great invulnerability (15/+3) | +5 bonus |
-| 13–19 | Acid warding | +6 bonus |
-| 20–26 | Cold warding | +6 bonus |
-| 27–33 | Fire warding | +6 bonus |
-| 34–37 | Great invulnerability (20/+4) | +6 bonus |
-| 38–43 | Great spell resistance (SR 21) | +6 bonus |
-| 44–46 | Infinite arrow deflection | +6 bonus |
-| 47–53 | Lightning warding | +6 bonus |
-| 54–60 | Sonic warding | +6 bonus |
-| 61–63 | Great invulnerability (25/+5) | +7 bonus |
-| 64–68 | Great spell resistance (SR 23) | +7 bonus |
-| 69–71 | Exceptional arrow deflection | +8 bonus |
-| 72–75 | Great spell resistance (SR 25) | +8 bonus |
-| 76–78 | Great spell resistance (SR 27) | +9 bonus |
-| 79 | Great reflection | +10 bonus |
-| 80–87 | Roll on Table 8–6 in the DUNGEON |  |
-|  | MASTER’s Guide, then roll again on this | table |
-| 88–95 | Roll twice on Table 8–6 in the |  |
-|  | DUNGEON MASTER’s Guide |  |
-| 96–100 | Roll twice again 2 |  |
+1 Add to enhancement bonus on Table 4–2: Epic Armor and Shields to determine total market price.
+
+2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better.
 
 Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, stoneskin, wish, or miracle; Market Price: +4 bonus (10/+2), +5 bonus (15/+3), +6 bonus (20/+4), +7 bonus (25/+5).
 
@@ -7708,7 +7673,9 @@ Great Reflection: This mirrorlike shield is completely reflective. Any time its 
 
 Caster Level: 25th; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell turning; Market Price: +10 bonus.
 
-Great Spell Resistance: This suit of armor or shield grants the wearer spell resistance. The spell resistance can be 21, 23, 25, or 27, depending on the armor. Caster Level: 21st (SR 21), 22nd (SR 23), 23rd (SR 25), 24th (SR 27); Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell resistance; Market Price: +6 bonus (SR 21), +7 bonus (SR 23), +8 bonus (SR 25), +9 bonus (SR 27).
+Great Spell Resistance: This suit of armor or shield grants the wearer spell resistance. The spell resistance can be 21, 23, 25, or 27, depending on the armor.
+
+Caster Level: 21st (SR 21), 22nd (SR 23), 23rd (SR 25), 24th (SR 27); Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, spell resistance; Market Price: +6 bonus (SR 21), +7 bonus (SR 23), +8 bonus (SR 25), +9 bonus (SR 27).
 
 Infinite Arrow Deflection: This shield functions like a shield of arrow deflection (see the DUNGEON MASTER’s Guide), though it can deflect any number of projectiles or thrown weapons each round. Any time the bearer would normally be struck by a ranged weapon, he can make a Reflex saving
 
@@ -7805,7 +7772,7 @@ Dragonskin Armor: This +5 full plate armor is crafted from the hide of a great w
 | 71–80 | Red | Fire |
 | 81–90 | Silver | Cold |
 | 91–100 | White | Cold |
-| wearer<br>on Diplomacy checks with dragons, but gains a +4 cir-<br>cumstance bonus on Intimidate checks against dragons. | of the armor | takes a –4 circumstance penalty |
+| The wearer<br>on Diplomacy checks with dragons, but gains a +4 cir-<br>cumstance bonus on Intimidate checks against dragons. | of the armor | takes a –4 circumstance penalty |
 
 Caster Level: 24th; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, protection from elements, shapechange; Market Price: 564,550 gp; Cost to Create: 283,250 gp + 15,629 XP.
 
@@ -7831,22 +7798,41 @@ Acidic Blast: On command, an acidic blast weapon drips a potent acid (though thi
 
 TABLE 4–9: WEAPONS
 
-| d% | Enhancement Bonus | Market Price 1 |
-| --- | --- | --- |
-| 01–03 | +1 | +2,000 gp |
-| 04–07 | +2 | +8,000 gp |
-| 08–13 | +3 | +18,000 gp |
-| 14–20 | +4 | +32,000 gp |
-| 21–28 | +5 | +50,000 gp |
-| 29–36 | +6 | +720,000 gp |
-| 37–43 | +7 | +980,000 gp |
-| 44–49 | +8 | +1,280,000 gp |
-| 50–53 | +9 | +1,620,000 gp |
-| 54–56 | +10 | +2,000,000 gp |
-| 57–61 | Specific weapon 2 |  |
-| 62–80 | Melee weapon with special ability and roll | again 3 |
-| 81–99 | Ranged weapon with special ability and roll | again 3 |
-| 100 | Roll on Table 4–10 |  |
+| d% | Enhancement Bonus | Market Price 1 | d% Weapon Type |  |
+| --- | --- | --- | --- | --- |
+| 01–03 | +1 | +2,000 gp | 01–70 Common melee weapon (roll on Table 4–12) |  |
+| 04–07 | +2 | +8,000 gp | 71–80 Uncommon melee weapon (roll on Table 4–13) |  |
+| 08–13 | +3 | +18,000 gp | 81–100 Ranged weapon (roll on Table 4–14) |  |
+| 14–20 | +4 | +32,000 gp |  |  |
+|  |  |  | TABLE 4–12: COMMON MELEE WEAPONS<br>d% Weapon 1 Weapon | Cost 2 |
+| 21–28 | +5 | +50,000 gp |  |  |
+| 29–36 | +6 | +720,000 gp |  |  |
+| 37–43 | +7 | +980,000 gp | 01–04 Dagger | +302 gp |
+| 44–49 | +8 | +1,280,000 gp | 05–14 Creataxe | +320 gp |
+| 50–53 | +9 | +1,620,000 gp | 15–24 Creatsword | +350 gp |
+| 54–56 | +10 | +2,000,000 gp | 25–28 Kama | +302 gp |
+| 57–61 | Specific weapon 2 |  | 29–41 Longsword | +315 gp |
+| 62–80 | Melee weapon with special ability and roll | again 3 | 42–45 Mace, light | +305 gp |
+| 81–99 | Ranged weapon with special ability and roll | again 3 | 46–50 Mace, heavy | +312 gp |
+| 100 | Roll on Table 4–10 |  | 51–54 Nunchaku | +302 gp |
+|  |  |  | 55–57 Quarterstaff 3 | +600 gp |
+|  |  |  | 58–61 Rapier | +320 gp |
+|  |  |  | 62–66 Scimitar | +315 gp |
+|  |  |  | 67–70 Shortspear | +302 gp |
+|  |  |  | 71–74 Siangham | +303 gp |
+|  |  |  | 75–84 Sword, bastard | +335 gp |
+|  |  |  | 85–89 Sword, short | +310 gp |
+|  |  |  | 90–100 Waraxe, dwarven | +330 gp |
+|  |  |  | All magic weapons are masterwork weapons. |  |
+|  |  |  | 1 For weapons normally made of steel, roll d% to determine<br>material: 01–85 steel; 86–99 adamantine; 100 other or DM<br>choice. Adjust price accordingly. |  |
+|  |  |  | 2 Add to enhancement bonus on Table 4–9: Weapons to deter-<br>mine total market price. |  |
+|  |  |  | 3 Masterwork double weapons incur double the masterwork<br>cost to account for each head (–300 gp masterwork cost per<br>head for a total of +600 gp). Double weapons have separate<br>bonuses for their different heads. If randomly determined, the<br>second head of a double weapon has the same enhancement<br>bonus as the main head (01–50 on d%), doubling the cost of<br>the bonus, or its enhancement bonus is one less (51–100 on<br>d%) and it has no special abilities. |  |
+
+1 This price is for 50 arrows, crossbow bolts, or sling bullets.
+
+2 See Table 4–17: Specific Weapons.
+
+3 See Table 4–15: Melee Weapon Special Abilities for melee weapons or Table 4–16: Ranged Weapon Special Abilities for ransed weapons. TABLE 4–10: EPIC WEAPONS
 
 | d% Enhancement Bonus | Market Price |
 | --- | --- |
@@ -7869,33 +7855,6 @@ Caster Level: 21st; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic 
 Chaotic Power: A weapon of chaotic power is chaotically aligned and infused with the power of chaos. When it strikes a lawful target, this power erupts forth and deals +3d6 points of bonus chaotic damage to the target, and the target gains one negative level (Fortitude DC 23 to remove 24 hours later). On a successful critical hit it instead deals +6d6 points of chaotic damage and bestows two negative levels (or +9d6 and three negative levels if the critical multiplier is ×3, or +12d6 and four negative levels if the critical multiplier is ×4).
 
 The weapon bestows three negative levels on any lawful creature attempting to wield it. These negative levels remain as long as the weapon is in hand and disappear when the weapon is no longer wielded. These negative levels never result in actual level loss, but they cannot be overcome in any way (including restoration spells) while the weapon is wielded. Bows, crossbows, TABLE 4–11: WEAPON TYPE DETERMINATION
-
-| d% Weapon Type |  |
-| --- | --- |
-| 01–70 Common melee weapon (roll on Table 4–12) |  |
-| 71–80 Uncommon melee weapon (roll on Table 4–13) |  |
-| 81–100 Ranged weapon (roll on Table 4–14) |  |
-| TABLE 4–12: COMMON MELEE WEAPONS<br>d% Weapon 1 Weapon | Cost 2 |
-| 01–04 Dagger | +302 gp |
-| 05–14 Creataxe | +320 gp |
-| 15–24 Creatsword | +350 gp |
-| 25–28 Kama | +302 gp |
-| 29–41 Longsword | +315 gp |
-| 42–45 Mace, light | +305 gp |
-| 46–50 Mace, heavy | +312 gp |
-| 51–54 Nunchaku | +302 gp |
-| 55–57 Quarterstaff 3 | +600 gp |
-| 58–61 Rapier | +320 gp |
-| 62–66 Scimitar | +315 gp |
-| 67–70 Shortspear | +302 gp |
-| 71–74 Siangham | +303 gp |
-| 75–84 Sword, bastard | +335 gp |
-| 85–89 Sword, short | +310 gp |
-| 90–100 Waraxe, dwarven | +330 gp |
-| All magic weapons are masterwork weapons. |  |
-| 1 For weapons normally made of steel, roll d% to determine<br>material: 01–85 steel; 86–99 adamantine; 100 other or DM<br>choice. Adjust price accordingly. |  |
-| 2 Add to enhancement bonus on Table 4–9: Weapons to deter-<br>mine total market price. |  |
-| 3 Masterwork double weapons incur double the masterwork<br>cost to account for each head (–300 gp masterwork cost per<br>head for a total of +600 gp). Double weapons have separate<br>bonuses for their different heads. If randomly determined, the<br>second head of a double weapon has the same enhancement<br>bonus as the main head (01–50 on d%), doubling the cost of<br>the bonus, or its enhancement bonus is one less (51–100 on<br>d%) and it has no special abilities. |  |
 
 and slings with this special ability bestow the chaotic power upon their ammunition.
 
@@ -8081,26 +8040,27 @@ Caster Level: 21st; Prerequisites: Craft Magic Arms and
 
 TABLE 4–16: RANGED WEAPONS SPECIAL ABILITIES
 
-| d% | Special Ability | Market Price Modifier 1 |
-| --- | --- | --- |
-| 01–07 | Acidic blast | +6 bonus |
-| 08–14 | Distant shot | +6 bonus |
-| 15–21 | Fiery blast | +6 bonus |
-| 22–28 | Icy blast | +6 bonus |
-| 29–35 | Lightning blast | +6 bonus |
-| 36–41 | Sonic blast | +6 bonus |
-| 42–48 | Triple-throw | +6 bonus |
-| 49–53 | Unerring accuracy | +6 bonus |
-| 54–60 | Dread | +7 bonus |
-| 61–65 | Chaotic power | +8 bonus |
-| 66–70 | Holy power | +8 bonus |
-| 71–75 | Lawful power | +8 bonus |
-| 76–80 | Unholy power | +8 bonus |
-| 81–88 | Roll on Table 8–16 in DUNGEON |  |
-|  | MASTER’S Guide, then roll again on this | table |
-| 89–96 | Roll twice on Table 8–16 in the |  |
-|  | DUNGEON MASTER’S Guide |  |
-| 97–100 | Roll twice again 2 |  |
+| d% | Special Ability | Market Price Modifier 1 | d% Specific Weapon | Market Price |
+| --- | --- | --- | --- | --- |
+| 01–07 | Acidic blast | +6 bonus | 01–18 Stormbrand | 235, 350 gp |
+| 08–14 | Distant shot | +6 bonus | 19–33 Quarterstaff of alacrity | 462,600 gp |
+| 15–21 | Fiery blast | +6 bonus | 34–48 Souldrinker | 478,335 gp |
+| 22–28 | Icy blast | +6 bonus | 49–60 Backstabber | 770,310 gp |
+| 29–35 | Lightning blast | +6 bonus | 61–68 Mace of ruin | 1,000,312 gp |
+| 36–41 | Sonic blast | +6 bonus | 69–72 Gripsoul | 1,856,500 gp |
+| 42–48 | Triple-throw | +6 bonus | 73–78 Elven greatbow | 2,900,400 gp |
+| 49–53 | Unerring accuracy | +6 bonus | 79–64 Finaldeath | 3,580,308 gp |
+| 54–60 | Dread | +7 bonus | 85–90 Chaosbringer | 4,025,350 gp |
+| 61–65 | Chaotic power | +8 bonus | 91–94 Holy devastator | 4,620,315 gp |
+| 66–70 | Holy power | +8 bonus | 95–98 Unholy despoiler | 4,620,315 gp |
+| 71–75 | Lawful power | +8 bonus | 99–100 Everwhirling chain | 5,220,325 gp |
+| 76–80 | Unholy power | +8 bonus |  |  |
+|  |  |  | Unerring Accuracy: A weapon of unerring<br>negates any cover or concealment bonuses (short of total<br>cover or total concealment) of its target. | accuracy |
+| 81–88 | Roll on Table 8–16 in DUNGEON |  |  |  |
+|  | MASTER’S Guide, then roll again on this | table |  |  |
+| 89–96 | Roll twice on Table 8–16 in the |  |  |  |
+|  | DUNGEON MASTER’S Guide |  |  |  |
+| 97–100 | Roll twice again 2 |  |  |  |
 
 Armor, Craft Epic Magic Arms and Armor, true resurrection; Market Price: +6 bonus.
 
@@ -8115,22 +8075,6 @@ Any bonuses on damage due to accuracy or precision including those from sneak at
 Caster Level: 21st; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, shades; Market Price: +6 bonus.
 
 TABLE 4–17: SPECIFIC WEAPONS
-
-| d% Specific Weapon | Market Price |
-| --- | --- |
-| 01–18 Stormbrand | 235, 350 gp |
-| 19–33 Quarterstaff of alacrity | 462,600 gp |
-| 34–48 Souldrinker | 478,335 gp |
-| 49–60 Backstabber | 770,310 gp |
-| 61–68 Mace of ruin | 1,000,312 gp |
-| 69–72 Gripsoul | 1,856,500 gp |
-| 73–78 Elven greatbow | 2,900,400 gp |
-| 79–64 Finaldeath | 3,580,308 gp |
-| 85–90 Chaosbringer | 4,025,350 gp |
-| 91–94 Holy devastator | 4,620,315 gp |
-| 95–98 Unholy despoiler | 4,620,315 gp |
-| 99–100 Everwhirling chain | 5,220,325 gp |
-| Unerring Accuracy: A weapon of unerring<br>negates any cover or concealment bonuses (short of total<br>cover or total concealment) of its target. | accuracy |
 
 Caster Level: 21st; Prerequisites: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, true seeing; Market Price: +6 bonus.
 
@@ -8529,42 +8473,49 @@ TABLE 4–21: EPIC SCROLL SPELL LEVELS
 
 ### 13th-Level Spell
 
-| d% | Spell Level and Metamagic Level Adjustment |
-| --- | --- |
-| 01–08 | 3rd-level spell plus metamagic (10) |
-| 09–18 | 4th-level spell plus metamagic (9) |
-| 19–30 | 5th-level spell plus metamagic (8) |
-| 31–44 | 6th-level spell plus metamagic (7) |
-| 45–60 | 7th-level spell plus metamagic (6) |
-| 61–78 | 8th-level spell plus metamagic (5) |
-| 79–99 | 9th-level spell plus metamagic (4) |
-| 100 | DM’s choice |
-| 14th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
-| 01–11 | 4th-level spell plus metamagic (10) |
-| 12–24 | 5th-level spell plus metamagic (9) |
-| 25–39 | 6th-level spell plus metamagic (8) |
-| 40–56 | 7th-level spell plus metamagic (7) |
-| 57–75 | 8th-level spell plus metamagic (6) |
-| 76–99 | 9th-level spell plus metamagic (5) |
-| 100 | DM’s choice |
-| 15th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
-| 01–15 | 5th-level spell plus metamagic (10) |
-| 16–33 | 6th-level spell plus metamagic (9) |
-| 34–53 | 7th-level spell plus metamagic (8) |
-| 44–75 | 8th-level spell plus metamagic (7) |
-| 76–99 | 9th-level spell plus metamagic (6) |
-| 00 | DM’s choice |
-| 16th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
-| 01–18 | 6th-level spell plus metamagic (10) |
-| 19–41 | 7th-level spell plus metamagic (9) |
-| 42–68 | 8th-level spell plus metamagic (8) |
-| 69–99 | 9th-level spell plus metamagic (7) |
-| 100 | DM’s choice |
-| 17th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
-| 01–25 | 7th-level spell plus metamagic (10) |
-| 26–60 | 8th-level spell plus metamagic (9) |
-| 61–99 | 9th-level spell plus metamagic (8) |
-| 100 | DM’s choice |
+Metamagic (2)
+
+| d% | Spell Level and Metamagic Level Adjustment | d% | Metamagic Effects |
+| --- | --- | --- | --- |
+| 01–08 | 3rd-level spell plus metamagic (10) | 01–25 | Empower Spell |
+| 09–18 | 4th-level spell plus metamagic (9) | 26–50 | Heighten Spell (+2 levels) |
+| 19–30 | 5th-level spell plus metamagic (8) | 51–55 | Roll on Metamagic (1) and add Enlarge Spell |
+| 31–44 | 6th-level spell plus metamagic (7) | 56–65 | Roll on Metamagic (1) and add Extend Spell |
+| 45–60 | 7th-level spell plus metamagic (6) | 66–90 | Roll on Metamagic (1) and add Heighten Spell (+1 level) |
+| 61–78 | 8th-level spell plus metamagic (5) | 91–100 | Roll on Metamagic (1) and add Silent Spell |
+| 79–99 | 9th-level spell plus metamagic (4) |  |  |
+|  |  | Metamagic<br>d% | (3)<br>Metamagic Effects |
+| 100 | DM’s choice |  |  |
+| 14th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
+|  |  | 01–25 | Heighten Spell (+3 levels) |
+| 01–11 | 4th-level spell plus metamagic (10) | 26–50 | Maximize Spell |
+| 12–24 | 5th-level spell plus metamagic (9) | 51–65 | Roll on Metamagic (1) and add Empower Spell |
+| 25–39 | 6th-level spell plus metamagic (8) | 66–70 | Roll on Metamagic (2) and add Enlarge Spell |
+| 40–56 | 7th-level spell plus metamagic (7) | 71–75 | Roll on Metamagic (2) and add Extend Spell |
+| 57–75 | 8th-level spell plus metamagic (6) | 76–95 | Roll on Metamagic (2) and add Heighten Spell (+1 level) |
+| 76–99 | 9th-level spell plus metamagic (5) | 96–100 | Roll on Metamagic (2) and add Silent Spell |
+| 100 | DM’s choice |  |  |
+|  |  | Metamagic<br>d% | (4)<br>Metamagic Effects |
+| 15th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
+|  |  | 01–15 | Enhance Spell |
+| 01–15 | 5th-level spell plus metamagic (10) | 16–40 | Heighten Spell (+4 levels) |
+| 16–33 | 6th-level spell plus metamagic (9) | 41–55 | Quicken Spell |
+| 34–53 | 7th-level spell plus metamagic (8) | 56–65 | Roll on Metamagic (1) and add Maximize Spell |
+| 44–75 | 8th-level spell plus metamagic (7) | 66–75 | Roll on Metamagic (2) and add Empower Spell |
+| 76–99 | 9th-level spell plus metamagic (6) | 76–80 | Roll on Metamagic (3) and add Enlarge Spell |
+| 00 | DM’s choice | 81–85 | Roll on Metamagic (3) and add Extend Spell |
+|  |  | 86–95 | Roll on Metamagic (3) and add Heighten Spell (+1 level) |
+| 16th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment | 96–100 | Roll on Metamagic (3) and add Silent Spell |
+| 01–18 | 6th-level spell plus metamagic (10) |  |  |
+| 19–41 | 7th-level spell plus metamagic (9) |  |  |
+| 42–68 | 8th-level spell plus metamagic (8) |  |  |
+| 69–99 | 9th-level spell plus metamagic (7) |  |  |
+| 100 | DM’s choice |  |  |
+| 17th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
+| 01–25 | 7th-level spell plus metamagic (10) |  |  |
+| 26–60 | 8th-level spell plus metamagic (9) |  |  |
+| 61–99 | 9th-level spell plus metamagic (8) |  |  |
+| 100 | DM’s choice |  |  |
 
 ### 18th-Level Spell
 
@@ -8587,35 +8538,6 @@ TABLE 4–23: METAMAGIC LEVEL ADJUSTMENT TO SPELLS
 | 21–40 | Extend Spell |
 | 41–80 | Heighten Spell (+1 level) |
 | 81–100 | Silent Spell |
-
-### Metamagic (2)
-
-| d% | Metamagic Effects |
-| --- | --- |
-| 01–25 | Empower Spell |
-| 26–50 | Heighten Spell (+2 levels) |
-| 51–55 | Roll on Metamagic (1) and add Enlarge Spell |
-| 56–65 | Roll on Metamagic (1) and add Extend Spell |
-| 66–90 | Roll on Metamagic (1) and add Heighten Spell (+1 level) |
-| 91–100 | Roll on Metamagic (1) and add Silent Spell |
-| Metamagic<br>d% | (3)<br>Metamagic Effects |
-| 01–25 | Heighten Spell (+3 levels) |
-| 26–50 | Maximize Spell |
-| 51–65 | Roll on Metamagic (1) and add Empower Spell |
-| 66–70 | Roll on Metamagic (2) and add Enlarge Spell |
-| 71–75 | Roll on Metamagic (2) and add Extend Spell |
-| 76–95 | Roll on Metamagic (2) and add Heighten Spell (+1 level) |
-| 96–100 | Roll on Metamagic (2) and add Silent Spell |
-| Metamagic<br>d% | (4)<br>Metamagic Effects |
-| 01–15 | Enhance Spell |
-| 16–40 | Heighten Spell (+4 levels) |
-| 41–55 | Quicken Spell |
-| 56–65 | Roll on Metamagic (1) and add Maximize Spell |
-| 66–75 | Roll on Metamagic (2) and add Empower Spell |
-| 76–80 | Roll on Metamagic (3) and add Enlarge Spell |
-| 81–85 | Roll on Metamagic (3) and add Extend Spell |
-| 86–95 | Roll on Metamagic (3) and add Heighten Spell (+1 level) |
-| 96–100 | Roll on Metamagic (3) and add Silent Spell |
 
 ### Metamagic (5)
 
@@ -8647,18 +8569,21 @@ TABLE 4–23: METAMAGIC LEVEL ADJUSTMENT TO SPELLS
 
 ### Metamagic (7)
 
-| d% | Metamagic Effects |
-| --- | --- |
-| 01–25 | Heighten Spell (+7 levels) |
-| 26–45 | Intensify Spell |
-| 46–55 | Roll on Metamagic (3) and add Enhance Spell |
-| 56–65 | Roll on Metamagic (3) and add Quicken Spell |
-| 66–75 | Roll on Metamagic (4) and add Maximize Spell |
-| 76–80 | Roll on Metamagic (5) and add Empower Spell |
-| 81–85 | Roll on Metamagic (6) and add Enlarge Spell |
-| 86–90 | Roll on Metamagic (6) and add Extend Spell |
-| 91–95 | Roll on Metamagic (6) and add Heighten Spell (+1 level) |
-| 96–100 | Roll on Metamagic (6) and add Silent Spell |
+| d% | Metamagic Effects | d% | Staff | Market Price |
+| --- | --- | --- | --- | --- |
+| 01–25 | Heighten Spell (+7 levels) | 01–09 | Spheres | 228,375 gp |
+| 26–45 | Intensify Spell | 10–18 | Mighty force | 265,000 gp |
+| 46–55 | Roll on Metamagic (3) and add Enhance Spell | 19–27 | Walls | 275,625 gp |
+| 56–65 | Roll on Metamagic (3) and add Quicken Spell | 28–36 | Winter | 292,500 gp |
+| 66–75 | Roll on Metamagic (4) and add Maximize Spell | 37–45 | Prism | 326,812 gp |
+| 76–80 | Roll on Metamagic (5) and add Empower Spell | 46–54 | Rapid barrage | 417,750 gp |
+| 81–85 | Roll on Metamagic (6) and add Enlarge Spell | 55–63 | Planar might | 460,000 gp |
+| 86–90 | Roll on Metamagic (6) and add Extend Spell | 64–71 | Domination | 464,400 gp |
+| 91–95 | Roll on Metamagic (6) and add Heighten Spell (+1 level) | 72–79 | Fiery power | 500,000 gp |
+| 96–100 | Roll on Metamagic (6) and add Silent Spell | 80–87 | Nature’s fury | 500,000 gp |
+|  |  | 88–95 | Hierophants | 501,187 gp |
+|  |  | 96–98 | Cosmos | 683,487 gp |
+|  |  | 99–100<br>wavering star field with the occasional<br>comet, nebula, or solar flare visible. It<br>allows use of the following spells. | Necromancy | 1,505,312 gp |
 
 ### Metamagic (8)
 
@@ -8712,22 +8637,6 @@ TABLE 4–23: METAMAGIC LEVEL ADJUSTMENT TO SPELLS
 ### Epic Staff Descriptions Standard epic staffs are described below. Cosmos: This smooth staff is crafted from a jet-black stone. Staring into its surface reveals a shimmering,
 
 TABLE 4–24: EPIC STAFFS
-
-| d% | Staff | Market Price |
-| --- | --- | --- |
-| 01–09 | Spheres | 228,375 gp |
-| 10–18 | Mighty force | 265,000 gp |
-| 19–27 | Walls | 275,625 gp |
-| 28–36 | Winter | 292,500 gp |
-| 37–45 | Prism | 326,812 gp |
-| 46–54 | Rapid barrage | 417,750 gp |
-| 55–63 | Planar might | 460,000 gp |
-| 64–71 | Domination | 464,400 gp |
-| 72–79 | Fiery power | 500,000 gp |
-| 80–87 | Nature’s fury | 500,000 gp |
-| 88–95 | Hierophants | 501,187 gp |
-| 96–98 | Cosmos | 683,487 gp |
-| 99–100<br>wavering star field with the occasional<br>comet, nebula, or solar flare visible. It<br>allows use of the following spells. | Necromancy | 1,505,312 gp |
 
 ### • Chain lightning (intensified, 1 charge, DC 29) • Meteor swarm (intensified, 1 charge, DC 34) • Sunburst (intensified, 1 charge, DC 32)
 
@@ -9019,7 +8928,7 @@ TABLE 4–26: MENTAL ABILITY SCORES FOR INTELLIGENT ITEMS
 | --- | --- | --- | --- |
 | 2 | Intelligence | Wisdom | Charisma |
 | 4 | Charisma | Intelligence | Wisdom |
-| As with<br>design unusual epic magic items along special themes<br>and for specific campaign purposes, using the tables as<br>guidelines and for inspiration. Just because you roll a | any intelligent | magic item, you | should try |
+| As with<br>design unusual epic magic items along special themes<br>and for specific campaign purposes, using the tables as<br>guidelines and for inspiration. Just because you roll a | any intelligent | magic item, you | should try to |
 
 <table>
 <tr>
@@ -11231,18 +11140,20 @@ PRISMATIC DRAGON ABILITIES BY AGE
 | --- | --- |
 | Wyrmling | 60 ft., fly 250 ft. (poor) |
 
-| Very young | 60 ft., fly 250 ft. (poor) |
-| --- | --- |
-| Young | 60 ft., fly 300 ft. (clumsy) |
-| Juvenile | 60 ft., fly 300 ft. (clumsy) |
-| Young adult | 60 ft., fly 300 ft. (clumsy) |
-| Adult | 60 ft., fly 300 ft. (clumsy) |
-| Mature adult | 60 ft., fly 300 ft. (clumsy) |
-| Old | 60 ft., fly 300 ft. (clumsy) |
-| Very old | 60 ft., fly 300 ft. (clumsy) |
-| Ancient | 60 ft., fly 350 ft. (clumsy) |
-| Wyrm | 60 ft., fly 350 ft. (clumsy) |
-| Great wyrm | 60 ft., fly 350 ft. (clumsy) |
+|  |  | Str Dex | Con | Int | Wis | Cha | Special Abilities | Caster Level |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 29 10 | 23 | 20 | 21 | 20 | Damage reduction 15/+3, deflecting<br>force, hypnotic pattern, immune to<br>light and blindness | 5th |
+| Very young | 60 ft., fly 250 ft. (poor) | 33 10 | 25 | 24 | 25 | 24 |  | 8th |
+| Young | 60 ft., fly 300 ft. (clumsy) | 37 10 | 29 | 28 | 29 | 28 | Damage reduction 20/+5 | 11th |
+| Juvenile | 60 ft., fly 300 ft. (clumsy) | 41 10 | 33 | 32 | 33 | 32 | Rainbow pattern | 13th |
+| Young adult | 60 ft., fly 300 ft. (clumsy) | 45 10 | 37 | 36 | 37 | 36 | Damage reduction 30/+7 | 17th |
+| Adult | 60 ft., fly 300 ft. (clumsy) | 49 10 | 41 | 40 | 41 | 40 | Sunbeam | 20th |
+| Mature adult | 60 ft., fly 300 ft. (clumsy) | 53 10 | 45 | 44 | 45 | 44 | Damage reduction 40/+10 | 23rd |
+| Old | 60 ft., fly 300 ft. (clumsy) | 57 10 | 49 | 48 | 49 | 48 | Sunburst | 26th |
+| Very old | 60 ft., fly 300 ft. (clumsy) | 61 10 | 53 | 52 | 53 | 52 | Damage reduction 50/+12 | 29th |
+| Ancient | 60 ft., fly 350 ft. (clumsy) | 65 10 | 57 | 56 | 57 | 56 | Prismatic wall | 32nd |
+| Wyrm | 60 ft., fly 350 ft. (clumsy) | 69 10 | 61 | 60 | 61 | 60 | Damage reduction 60/+15 | 35th |
+| Great wyrm | 60 ft., fly 350 ft. (clumsy) | 73 10 | 65 | 64 | 65 | 64 | Prismatic sphere | 38th |
 
 wyrm are very small and fine, making its skin appear as smooth as a snake’s, though the brilliant scales are virtually invulnerable. Like force dragons, prismatic dragons are completely odorless.
 
@@ -11277,21 +11188,6 @@ Combat A prismatic dragon fights only if it is
 | 106 (–8 size, | + 101 | +68 | +41 | +68 76 | 76 | 86 |
 
 +27 deflection, +77 natural)
-
-| Str Dex | Con | Int | Wis | Cha | Special Abilities | Caster Level |
-| --- | --- | --- | --- | --- | --- | --- |
-| 29 10 | 23 | 20 | 21 | 20 | Damage reduction 15/+3, deflecting<br>force, hypnotic pattern, immune to<br>light and blindness | 5th |
-| 33 10 | 25 | 24 | 25 | 24 |  | 8th |
-| 37 10 | 29 | 28 | 29 | 28 | Damage reduction 20/+5 | 11th |
-| 41 10 | 33 | 32 | 33 | 32 | Rainbow pattern | 13th |
-| 45 10 | 37 | 36 | 37 | 36 | Damage reduction 30/+7 | 17th |
-| 49 10 | 41 | 40 | 41 | 40 | Sunbeam | 20th |
-| 53 10 | 45 | 44 | 45 | 44 | Damage reduction 40/+10 | 23rd |
-| 57 10 | 49 | 48 | 49 | 48 | Sunburst | 26th |
-| 61 10 | 53 | 52 | 53 | 52 | Damage reduction 50/+12 | 29th |
-| 65 10 | 57 | 56 | 57 | 56 | Prismatic wall | 32nd |
-| 69 10 | 61 | 60 | 61 | 60 | Damage reduction 60/+15 | 35th |
-| 73 10 | 65 | 64 | 65 | 64 | Prismatic sphere | 38th |
 
 When one does fight, it uses its breath weapon, melee attacks, and spell-like abilities in dreadful concert, carefully selecting the right attack for the right opponent.
 
@@ -12821,7 +12717,7 @@ Special Qualities: A pseudonatural creature retains all the special qualities of
 
 Electricity and Acid Damage Extra Tentacle
 
-| Hit Dice | Resistance | Reduction Rake |  |
+| Hit Dice | Resistance | Reduction Rake | Attacks |
 | --- | --- | --- | --- |
 | 1–3 | 15 | 20/+5 | 1 |
 | 4–7 | 20 | 25/+6 | 2 |
@@ -12829,7 +12725,7 @@ Electricity and Acid Damage Extra Tentacle
 | 12–15 | 30 | 35/+8 | 4 |
 | 16–19 | 35 | 40/+9 | 5 |
 | 21–24<br>each 4 more HD | 40<br>+5 | 45/+10<br>+5/+1 | 6<br>+1 |
-| the creature<br>qualities, use the better value. | already has one | or more of these |  |
+| If the creature<br>qualities, use the better value. | already has one | or more of these | special |
 
 Alternate Form (Su): At will, a pseudonatural creature can take the form of a grotesque, tentacled mass (or another appropriately gruesome form determined by the DM), but all its abilities remain unchanged despite the alien appearance. Changing shape is a standard action. Other creatures receive a –1 morale penalty on their attack rolls against pseudonatural creatures in this alternate form.
 
@@ -16677,19 +16573,19 @@ ance, caster level must be three times that of the Ioun stone’s bonus; Market 
 
 ### TABLE A3–7: NPC PALADIN
 
-| Level hp AC Init | Spd Longsword (1d8) |
-| --- | --- |
-| 21st 157 32 –1 | 20 ft. +29/24/19/14 (+7) |
-| 22nd 165 32 –1 | 20 ft. +29/24/19/14 (+7) |
-| 23rd 172 35 –1 | 20 ft. +30/25/20/15 (+7) |
-| 24th 200 35 –1 | 20 ft. +30/25/20/15 (+7) |
-| 25th 207 35 –1 | 20 ft. +32/27/21/16 (+8 +2d6 holy) |
-| 26th 215 35 –1 | 20 ft. +32/27/21/16 (+8 +2d6 holy) |
-| 27th 222 38 –1 | 20 ft. +33/29/23/18 (+8 +2d6 holy) |
-| 28th 230 41 –1 | 20 ft. +34/30/24/19 (+9 +2d6 holy) |
-| 29th 237 41 –1 | 20 ft. +35/31/25/29 (+9 +2d6 holy, bane) |
-| 30th 265 41 –1 | 20 ft. +35/31/25/29 (+9 +2d6 holy, bane) |
-| 24th, unarmored speed | 110 ft. (70 ft.); 25th, AC bonus |
+| Level hp AC Init | Spd Longsword (1d8) | Composite Longbow (1d8) | F/R/W Heal Ride | Con |
+| --- | --- | --- | --- | --- |
+| 21st 157 32 –1 | 20 ft. +29/24/19/14 (+7) | +23/18/13/8 (+5) | +21/+15/+15 +19 +16 | +13 |
+| 22nd 165 32 –1 | 20 ft. +29/24/19/14 (+7) | +23/18/13/8 (+5) | +25/+19/+19 +19 +18 | +13 |
+| 23rd 172 35 –1 | 20 ft. +30/25/20/15 (+7) | +24/19/14/9 (+5) | +25/+19/+19 +19 +20 | +13 |
+| 24th 200 35 –1 | 20 ft. +30/25/20/15 (+7) | +24/19/14/9 (+5) | +25/+20/+20 +19 +22 | +13 |
+| 25th 207 35 –1 | 20 ft. +32/27/21/16 (+8 +2d6 holy) | +25/20/15/10 (+5) | +25/+20/+20 +19 +24 | +13 |
+| 26th 215 35 –1 | 20 ft. +32/27/21/16 (+8 +2d6 holy) | +25/20/15/10 (+5) | +26/+21/+21 +19 +26 | +13 |
+| 27th 222 38 –1 | 20 ft. +33/29/23/18 (+8 +2d6 holy) | +27/23/17/12 (+5) | +26/+21/+21 +19 +28 | +13 |
+| 28th 230 41 –1 | 20 ft. +34/30/24/19 (+9 +2d6 holy) | +27/23/17/12 (+5) | +27/+24/+22 +19 +30 | +13 |
+| 29th 237 41 –1 | 20 ft. +35/31/25/29 (+9 +2d6 holy, bane) | +28/24/18/13 (+5) | +27/+24/+22 +19 +32 | +13 |
+| 30th 265 41 –1 | 20 ft. +35/31/25/29 (+9 +2d6 holy, bane) | +28/24/18/13 (+5) | +28/+25/+23 +19 +34 | +13 |
+| 24th, unarmored speed | 110 ft. (70 ft.); 25th, AC bonus |  |  |  |
 
 +5; 27th, unarmored speed 120 ft. (75 ft.).
 
@@ -16730,19 +16626,6 @@ Longsword (Melee): +5 (21st–25th); +5 holy longsword (26th–28th); +5 holy ba
 Composite Longbow (Ranged): +2 mighty (+2 Str bonus).
 
 Arrows: 25 +1 arrows.
-
-| Composite Longbow (1d8) | F/R/W Heal Ride | Con |
-| --- | --- | --- |
-| +23/18/13/8 (+5) | +21/+15/+15 +19 +16 | +13 |
-| +23/18/13/8 (+5) | +25/+19/+19 +19 +18 | +13 |
-| +24/19/14/9 (+5) | +25/+19/+19 +19 +20 | +13 |
-| +24/19/14/9 (+5) | +25/+20/+20 +19 +22 | +13 |
-| +25/20/15/10 (+5) | +25/+20/+20 +19 +24 | +13 |
-| +25/20/15/10 (+5) | +26/+21/+21 +19 +26 | +13 |
-| +27/23/17/12 (+5) | +26/+21/+21 +19 +28 | +13 |
-| +27/23/17/12 (+5) | +27/+24/+22 +19 +30 | +13 |
-| +28/24/18/13 (+5) | +27/+24/+22 +19 +32 | +13 |
-| +28/24/18/13 (+5) | +28/+25/+23 +19 +34 | +13 |
 
 Potions: 2 cure serious wounds, flying, tongues, wisdom.
 
@@ -16945,20 +16828,22 @@ Other Magic Gear: Bead of force, wand of lightning bolt (10th-level caster), clo
 
 ### TABLE A3–11: NPC WIZARD
 
-|  | Quarterstaff | Crossbow |
-| --- | --- | --- |
-| Level hp AC Init | Spd (1d6) | (1d8) |
-| 21st 97 25 +7 | 30 ft. +12/7 (+1) | +16/11 (+2) |
-| 22nd 102 27 +8 | 30 ft. +12/7 (+1) | +16/11 (+2) |
-| 23rd 106 27 +8 | 30 ft. +13/8 (+1) | +17/12 (+2) |
-| 24th 111 27 +8 | 30 ft. +13/8 (+1) | +17/12 (+2) |
-| 25th 115 27 +8 | 30 ft. +14/9 (+1) | +18/13 (+2) |
-| 26th 120 29 +8 | 30 ft. +14/9 (+1) | +18/13 (+2) |
-| 27th 124 29 +8 | 30 ft. +15/10 (+1) | +19/14 (+2) |
-| 28th 129 29 +8 | 30 ft. +15/10 (+1) | +19/14 (+2) |
-| 29th 133 32 +8 | 30 ft. +16/11 (+1) | +20/15 (+2) |
-| 30th 138 32 +8 | 30 ft. +16/11 (+1) | +20/15 (+2) |
-| Scrolls: Fireball<br>error, acid fog, incendiary cloud, shapechange, wail of the ban-<br>shee, Bigby’s clenched fist, horrid wilting, maze, summon<br>monster IX. | (10th-level caster), | teleport without |
+Knowledge
+
+|  | Quarterstaff | Crossbow |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level hp AC Init | Spd (1d6) | (1d8) | F/R/W | Spllc | (Any 2) | (Any 4) | Con | Alch | Scry |
+| 21st 97 25 +7 | 30 ft. +12/7 (+1) | +16/11 (+2) | +10/+12/+16 | +32 | +32 | +9 | +25 | +32 | +21 |
+| 22nd 102 27 +8 | 30 ft. +12/7 (+1) | +16/11 (+2) | +11/+14/+17 | +33 | +33 | +10 | +26 | +33 | +22 |
+| 23rd 106 27 +8 | 30 ft. +13/8 (+1) | +17/12 (+2) | +11/+14/+17 | +34 | +34 | +11 | +27 | +34 | +23 |
+| 24th 111 27 +8 | 30 ft. +13/8 (+1) | +17/12 (+2) | +12/+15/+18 | +35 | +35 | +12 | +28 | +35 | +24 |
+| 25th 115 27 +8 | 30 ft. +14/9 (+1) | +18/13 (+2) | +12/+15/+18 | +36 | +36 | +13 | +29 | +36 | +25 |
+| 26th 120 29 +8 | 30 ft. +14/9 (+1) | +18/13 (+2) | +13/+16/+19 | +37 | +37 | +14 | +29 | +37 | +26 |
+| 27th 124 29 +8 | 30 ft. +15/10 (+1) | +19/14 (+2) | +13/+16/+19 | +38 | +38 | +15 | +30 | +38 | +27 |
+| 28th 129 29 +8 | 30 ft. +15/10 (+1) | +19/14 (+2) | +14/+17/+20 | +40 | +40 | +17 | +31 | +40 | +29 |
+| 29th 133 32 +8 | 30 ft. +16/11 (+1) | +20/15 (+2) | +14/+17/+20 | +41 | +41 | +18 | +32 | +41 | +31 |
+| 30th 138 32 +8 | 30 ft. +16/11 (+1) | +20/15 (+2) | +15/+18/+21 | +42 | +42 | +19 | +33 | +42 | +33 |
+| Scrolls: Fireball<br>error, acid fog, incendiary cloud, shapechange, wail of the ban-<br>shee, Bigby’s clenched fist, horrid wilting, maze, summon<br>monster IX. | (10th-level caster), | teleport without |  |  |  |  |  |  |  |
 
 Potions: Cure serious wounds, alter self, haste, fly.
 
@@ -16979,21 +16864,6 @@ SPELLS PER DAY Level
 | 28th (spell levels 0–12th) | 4/7/6/12/6/6/5/5/5/5/1*/1/1 |
 | 29th (spell levels 0–13th) | 4/7/6/12/6/6/5/5/5/5/1*/1/1/1 |
 | 30th (spell levels 0–13th) | 4/7/6/12/6/6/5/5/5/5/1*/1/1/1 |
-
-Knowledge
-
-| F/R/W | Spllc | (Any 2) | (Any 4) | Con | Alch | Scry |
-| --- | --- | --- | --- | --- | --- | --- |
-| +10/+12/+16 | +32 | +32 | +9 | +25 | +32 | +21 |
-| +11/+14/+17 | +33 | +33 | +10 | +26 | +33 | +22 |
-| +11/+14/+17 | +34 | +34 | +11 | +27 | +34 | +23 |
-| +12/+15/+18 | +35 | +35 | +12 | +28 | +35 | +24 |
-| +12/+15/+18 | +36 | +36 | +13 | +29 | +36 | +25 |
-| +13/+16/+19 | +37 | +37 | +14 | +29 | +37 | +26 |
-| +13/+16/+19 | +38 | +38 | +15 | +30 | +38 | +27 |
-| +14/+17/+20 | +40 | +40 | +17 | +31 | +40 | +29 |
-| +14/+17/+20 | +41 | +41 | +18 | +32 | +41 | +31 |
-| +15/+18/+21 | +42 | +42 | +19 | +33 | +42 | +33 |
 
 EPIC NPCS AND EQUIPMENT Table A3–12, below, gives the gold piece value of the gear an NPC should have at a given level. If you’re creating an NPC from scratch, select equipment whose total value is this amount or less and let the balance simply be cash (gold or gems). The NPC tables in this appendix use these figures for total equipment value as well. The value of an NPC’s gear increases more slowly at epic levels, just as epic treasure and epic PC equipment does—and for the same reasons.
 
@@ -17029,15 +16899,9 @@ divine hand (divine emissary) 28 experience point cost (of magic item)
 [^p113-star]: Adult population. Depending on the dominant race of the community, the number of nonadults will range from 10% to 40% of this figure.
 [^p114-1]: A thorp or a hamlet has a 5% chance (d% roll of 96–100) to add +10 to the modifier of a ranger or druid level.
 [^p114-2]: Cities this large can have more than one high-level NPC per class, each of whom generates lower-level characters of the same class, as described in the DUNGEON MASTER’s Guide.
-[^p127-1]: Add to enhancement bonus on Table 4–2: Epic Armor and Shields to determine total market price.
 [^p127-2]: If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better.
-[^p127-1-2]: Add to enhancement bonus on Table 4–2: Epic Armor and Shields to determine total market price.
-[^p127-2-2]: If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better.
-[^p130-1]: This price is for 50 arrows, crossbow bolts, or sling bullets.
-[^p130-2]: See Table 4–17: Specific Weapons.
-[^p130-3]: See Table 4–15: Melee Weapon Special Abilities for melee weapons or Table 4–16: Ranged Weapon Special Abilities for ransed weapons. TABLE 4–10: EPIC WEAPONS
-[^p130-1-2]: This is cumulative if rolled multiple times.
-[^p130-2-2]: For enhancement bonuses higher than +20, the market price modifier is equal to the square of the bonus × 20,000 gp.
+[^p130-1]: This is cumulative if rolled multiple times.
+[^p130-2]: For enhancement bonuses higher than +20, the market price modifier is equal to the square of the bonus × 20,000 gp.
 [^p131-1]: For weapons normally made of steel, roll d% to determine material: 01–85 steel; 86–99 adamantine; 100 other or DM choice. Adjust price accordingly.
 [^p131-2]: Add to enhancement bonus on Table 4–9: Weapons to determine total market price.
 [^p131-3]: Masterwork double weapons incur double the masterwork cost to account for each head (+300 gp masterwork cost per head for a total of +600 gp). Double weapons have separate bonuses for their different heads. If randomly determined, the second head of a double weapon has the same enhancement bonus as the main head (01–50 on d%), doubling the cost of the bonus, or its enhancement bonus is one less (51–100) and it has no special abilities.

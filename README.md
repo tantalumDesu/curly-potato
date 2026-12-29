@@ -97,6 +97,20 @@ bulletins and academic papers.
   page's words, average a column's worth of ink, and are not themselves
   segmented, so a contents page's leader strip or a wide table's aligned cells
   cannot be taken for columns.
+- **Tables wider than the page's column:** a table set across the full text width
+  of a two-column page is cut in half by the column split, and the two halves are
+  emitted wherever each column falls — one after the caption, one in the middle of a
+  bullet list. Halves that share row baselines, that overlap vertically, and that
+  carry ink inside the band the columns keep clear are stitched back into one table,
+  with the merged cells that overran the cut spread back over their rows and their
+  stranded header bands printed above the table with them. Two tables genuinely set
+  side by side keep their distance from that band and stay two tables.
+- **Words at a borderless table's edge:** a table read from its text alignment has
+  no borders to say where it ends, so its grid can stop short of the words a row
+  carries past the last column the header revealed, and those words are dropped. They
+  belong to a row the table already claimed, so they are kept now - Table 1-1's merged
+  cell reads "Can't cast spells tied to this ability" rather than "cast spells tied to
+  this ability". A ruled grid has borders, and a word outside them is not in the table.
 - **Floated sidebars and column breaks:** prose that wraps beside a sidebar
   box is read as its own stream after the main text, not interleaved with it
   line by line, and a paragraph that runs from the bottom of one column to

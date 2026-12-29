@@ -6,9 +6,10 @@ tracks `pyproject.toml`.
 
 ## Unreleased
 
-A page-layout fix rather than a table fix: the malformed tables that were left in
-the sample-book conversions, and a corpus-wide class of interleaved prose, share
-one cause — a page whose two columns were never recognised. No breaking API or
+Page-layout fixes rather than table fixes: the malformed tables that were left in
+the sample-book conversions share one cause — a page whose two columns were never
+recognised — and the tables that were cut in half share its opposite, a page whose
+columns *were* recognised and a table that ignores them. No breaking API or
 CLI changes: every `Options` field and command-line flag of 0.2.1 keeps its
 meaning. `md/` is regenerated.
 
@@ -134,6 +135,53 @@ its meaning, and the new readers are gated by the same existing
   folds the grid into one column, a trailing tight row is not dropped from its
   table, and an offset header no longer stretches a neighbouring column's left
   edge over the column beside it.
+- **A table wider than one column is stitched back into one table.** A page is
+  read column by column, so a table set across the full text width is *found* as
+  two fragments, one per column: the Player's Handbook's TABLE 1–1 (twelve columns
+  on a two-column page) printed the left half's six columns as one table and the
+  right half's six as another, and because the halves sit in different columns they
+  were emitted where each happened to fall — the right half between two bullet
+  lines, cutting "(Exceptions: Off-hand attacks receive only one" away from its own
+  sentence. `stitch_straddle_halves` reunites two fragments that sit in different
+  columns, overlap vertically and share row baselines, and where at least one
+  carries ink inside the band that supposedly separates the columns: the boundary
+  between the halves is a table column gap, not a gutter. Two tables set side by
+  side keep their distance from the band and are left alone: the first false pair the
+  guards accepted were two Complete Mage tables that were never halves, so the
+  intrusion test demands ink *inside* the band, not merely close to it. The same
+  malformation runs through the spell-relation booklets, whose twelve-column sheets
+  printed one table per page column, so `Spell Sheet Wizard` listed each spell with
+  nothing but its short description: the School, Components, Casting Time, Range,
+  Target, Duration, Save, SR and page columns now sit in the row they were printed
+  on (24 tables -> 12 in that book). Merged cells are undone as they are found: a
+  cell that repeats one line over several rows held a merged cell whose rows the cut
+  swallowed, so the copies are spread back down into the empty rows.
+- **A header band stranded by that cut follows its table.** Table 1–1 prints
+  "Bonus Spells (by Spell Level)" above its right-hand columns; read as prose in the
+  right column, it was emitted at the head of that column — between the bullet and
+  the sentence it had just cut. A stitched table now carries the short,
+  unpunctuated lines above its right half with it, printed above the table.
+- **Words that overrun a borderless grid are no longer dropped.** A text-detected
+  table's grid ends where the ink the header row revealed says it does, and `_build`
+  threw away any word whose centre fell outside that box - even a word on a row the
+  table had already claimed. Table 1-1 is the case in miniature: its merged cell reads
+  "Can't cast spells tied to this ability", but "Can't" sits at 317-334 pt, past the
+  left half's last column edge, so the shipped corpus printed "cast spells tied to
+  this ability" and dropped the only word that makes the sentence say anything. A word
+  is kept only when its own line was claimed as a table row, so prose beside a table
+  stays prose, and a ruled grid - which has drawn borders to fall outside of - still
+  rejects it.
+
+- **A table with blank positions stays a pipe table.** Recovered halves leave holes:
+  the rows a merged cell spans have no value in the columns that cell covers. The
+  renderer read any hole as a span-shaped table and fell back to HTML, which turns a
+  readable twelve-column pipe table into a wall of `<td>` tags and shortens every row
+  it skips (`html tables` 236 -> 471 before this, and the stitched rows rendered with
+  fewer cells than their header). A grid whose cells never span is plain whatever
+  holes it has, so an empty position now prints as an empty cell; HTML output also
+  stopped escaping apostrophes inside cells, which had turned "Bear's Endurance" into
+  `Bear&#x27;s Endurance`.
+
 - CI: the lint job covers `tools/` as well as `pdf2md` and `tests`; the pytest
   job reports coverage and fails below 90%.
 

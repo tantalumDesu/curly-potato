@@ -14,109 +14,73 @@ Summonable Creatures
 
 Items
 
-| MONSTERS BY CR |  | Monster | CR |
-| --- | --- | --- | --- |
-| Monster | CR | Skull lord | 7 |
-| Tirbana eyewing | 1/2 | Vinespawn | 7 |
-| Fetid fungus | 1 | Banshrae | 8 |
-| Jaebrin | 1 | Blackwing | 8 |
-| Ushemoi, lashemoi | 1 | Burrow root | 8 |
-|  |  | Deadborn vulture | 8 |
-| Gem scarab | 2 | Demon, solamith | 8 |
-| Shaedling | 2 | Elemental magi, ken-kuni | 8 |
-| Tirbana drowser | 2 | God-blooded, Nozgûg | 8 |
-|  |  | Hobgoblin warsoul | 8 |
-| Demon, gadacro | 3 | Mind Flayer of Thoon, |  |
-| Hobgoblin duskblade | 3 | shadow flayer | 8 |
-| Kuo-toa, crazed | 3 | Mind Flayer of Thoon, |  |
-| Mind Flayer of Thoon, |  | Thoon soldier | 8 |
-| Thoon thrall | 3 | Troll, bladerager | 8 |
-| Rylkar madclaw | 3 | Tusk terror | 8 |
-| Skull lord, bonespur | 3 | Ushemoi, turlemoi | 8 |
-| Demon, carnage | 4 | Devil, stitched | 9 |
-| Golem, force | 4 | Mockery bug, mockery drone | 9 |
-| Golem, magmacore | 4 | Rylkar harridan | 9 |
-| Graveyard sludge | 4 |  |  |
-| Haunt, taunting | 4 | Demon, adaru | 10 |
-| Hobgoblin warcaster | 4 | Demon, draudnu | 10 |
-| Kuo-toa harpooner | 4 | Elemental magi, ken-li | 10 |
-| Rylkspawn swarm | 4 | Haunt, forest | 10 |
-| Skull lord, serpentir | 4 | Mind Flayer of Thoon, |  |
-| Tirbana slayer | 4 | madcrafter of Thoon | 10 |
-| Ushemoi, arkamoi | 4 | Mind Flayer of Thoon, |  |
-| Vivisector | 4 | Thoon disciple | 10 |
-|  |  | Ruin elemental | 10 |
-| Demonthorn mandrake | 5 | Spawn of Juiblex, greater | 10 |
-| Greenspawn zealot | 5 | Thrym hound | 10 |
-| Hobgoblin spellscourge | 5 |  |  |
-| Mind Flayer of Thoon, |  | Dragons of the great game, |  |
-| Thoon infiltrator | 5 | Morlicantha | 13 |
-| Mind Flayer of Thoon,<br>stormcloud of Thoon | 5 | Elemental magi, ken-sun<br>Ember guard | 13<br>13 |
-| Sanguineous drinker | 5 | Guulvorg | 13 |
-| Shardsoul slayer | 5 | Mind Flayer of Thoon, |  |
-| Tirbana spawner | 5 | Thoon hulk | 13 |
-| Ushemoi, hadrimoi | 5 |  |  |
-| Verdant reaver | 5 | Dragons of the great game, |  |
-|  |  | Singh the Immense | 14 |
-| Arcadian avenger | 6 | Mockery bug, |  |
-| Deadborn vulture zombie | 6 | mockery monarch | 14 |
-| Devil, gulthir | 6 | Ruin chanter | 14 |
-| Kuo-toa monitor | 6 | Spawn of Juiblex, elder | 14 |
-| Mind Flayer of Thoon,<br>scyther of Thoon | 6 | Steelwing | 14 |
-| Rylkar tormentor | 6 | Devil, remmanon | 15 |
-| Skull lord, spectral rider | 6 | Illurien | 15 |
-| Spawn of Juiblex, lesser | 6 | Mind Flayer of Thoon, |  |
-|  |  | Thoon elder brain | 15 |
-| Haunt, bridge | 7 |  |  |
-| Kugan, phantom ghast ninja | 7 | Ethereal defiler | 16 |
-| Kuo-toa exalted whip | 7 | Frostwind virago | 16 |
-
-| Monster |  |  | CR |
-| --- | --- | --- | --- |
-| Malastor |  |  | 16 |
-| Siege beetle |  |  | 16 |
-| Dalmosh |  |  | 17 |
-| Merchurion |  |  | 17 |
-| Vampire, Red Widow |  |  | 17 |
-| Dragons of the great | game, |  |  |
-| Chorranathau |  |  | 18 |
-| Scouring construct,<br>scouring slinger |  |  | 18 |
-| Scouring construct,<br>scouring stanchion |  |  | 18 |
-| Spirrax |  |  | 18 |
-| Wild hunt,<br>hound of the hunt |  |  | 18 |
-| Vampire, Black Duke |  |  | 19 |
-| Garngrath |  |  | 20 |
-| Wild Hunt,<br>master of the hunt |  |  | 22 |
-| MONSTERS BY |  | ECL |  |
-| Monster | HD | LA | ECL |
-| Arcadian avenger | 8 | 2 | 10 |
-| Banshrae | 15 | 4 | 19 |
-| Elemental magi: |  |  |  |
-| Ken-kuni | 8 | 5 | 13 |
-| Ken-li | 12 | 5 | 17 |
-| Ken-sun | 17 | 5 | 22 |
-| Ethereal defiler | 22 | 4 | 26 |
-| Greenspawn zealot | 6 | 2 | 8 |
-| Hobgoblin: |  |  |  |
-| Duskblade | 3 | 1 | 4 |
-| Spellscourge | 5 | 2 | 7 |
-| Warcaster | 4 | 3 | 7 |
-| Warsoul | 10 | 4 | 14 |
-| Jaebrin | 1 | 1 | 2 |
-| Kuo-toa: |  |  |  |
-| Crazed | 4 | 3 | 7 |
-| Exalted whip | 10 | 4 | 14 |
-| Harpooner | 4 | 3 | 7 |
-| Monitor | 6 | 3 | 9 |
-| Nozgûg | 7 | 1 | 8 |
-| Shaedling | 4 | 3 | 7 |
-| Singh the Immense | 13 | 2 | 15 |
-| Troll, bladerager | 6 | 5 | 11 |
-| Ushemoi: |  |  |  |
-| Arkamoi | 4 | 4 | 8 |
-| Hadrimoi | 9 | 4 | 13 |
-| Lashemoi | 2 | 2 | 4 |
-| Turlemoi | 12 | 4 | 16 |
+| MONSTERS BY CR |  | Monster | CR |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Monster |  |  | CR |
+| Monster | CR | Skull lord | 7 | Malastor |  |  | 16 |
+| Tirbana eyewing | 1/2 | Vinespawn | 7 | Siege beetle |  |  | 16 |
+| Fetid fungus | 1 | Banshrae | 8 | Dalmosh |  |  | 17 |
+| Jaebrin | 1 | Blackwing | 8 | Merchurion |  |  | 17 |
+| Ushemoi, lashemoi | 1 | Burrow root | 8 | Vampire, Red Widow |  |  | 17 |
+|  |  | Deadborn vulture | 8 |  |  |  |  |
+|  |  |  |  | Dragons of the great | game, |  |  |
+| Gem scarab | 2 | Demon, solamith | 8 |  |  |  |  |
+| Shaedling | 2 | Elemental magi, ken-kuni | 8 | Chorranathau |  |  | 18 |
+| Tirbana drowser | 2 | God-blooded, Nozgûg | 8 | Scouring construct,<br>scouring slinger |  |  | 18 |
+|  |  | Hobgoblin warsoul | 8 |  |  |  |  |
+| Demon, gadacro | 3 | Mind Flayer of Thoon, |  | Scouring construct,<br>scouring stanchion |  |  | 18 |
+| Hobgoblin duskblade | 3 | shadow flayer | 8 |  |  |  |  |
+| Kuo-toa, crazed | 3 | Mind Flayer of Thoon, |  | Spirrax |  |  | 18 |
+| Mind Flayer of Thoon, |  | Thoon soldier | 8 | Wild hunt,<br>hound of the hunt |  |  | 18 |
+| Thoon thrall | 3 | Troll, bladerager | 8 |  |  |  |  |
+| Rylkar madclaw | 3 | Tusk terror | 8 |  |  |  |  |
+|  |  |  |  | Vampire, Black Duke |  |  | 19 |
+| Skull lord, bonespur | 3 | Ushemoi, turlemoi | 8 |  |  |  |  |
+| Demon, carnage | 4 | Devil, stitched | 9 | Garngrath |  |  | 20 |
+| Golem, force | 4 | Mockery bug, mockery drone | 9 |  |  |  |  |
+|  |  |  |  | Wild Hunt,<br>master of the hunt |  |  | 22 |
+| Golem, magmacore | 4 | Rylkar harridan | 9 |  |  |  |  |
+| Graveyard sludge | 4 |  |  |  |  |  |  |
+| Haunt, taunting | 4 | Demon, adaru | 10 |  |  |  |  |
+|  |  |  |  | MONSTERS BY |  | ECL |  |
+| Hobgoblin warcaster | 4 | Demon, draudnu | 10 |  |  |  |  |
+| Kuo-toa harpooner | 4 | Elemental magi, ken-li | 10 |  |  |  |  |
+|  |  |  |  | Monster | HD | LA | ECL |
+| Rylkspawn swarm | 4 | Haunt, forest | 10 | Arcadian avenger | 8 | 2 | 10 |
+| Skull lord, serpentir | 4 | Mind Flayer of Thoon, |  | Banshrae | 15 | 4 | 19 |
+| Tirbana slayer | 4 | madcrafter of Thoon | 10 | Elemental magi: |  |  |  |
+| Ushemoi, arkamoi | 4 | Mind Flayer of Thoon, |  | Ken-kuni | 8 | 5 | 13 |
+| Vivisector | 4 | Thoon disciple | 10 | Ken-li | 12 | 5 | 17 |
+|  |  | Ruin elemental | 10 | Ken-sun | 17 | 5 | 22 |
+| Demonthorn mandrake | 5 | Spawn of Juiblex, greater | 10 | Ethereal defiler | 22 | 4 | 26 |
+| Greenspawn zealot | 5 | Thrym hound | 10 | Greenspawn zealot | 6 | 2 | 8 |
+| Hobgoblin spellscourge | 5 |  |  | Hobgoblin: |  |  |  |
+| Mind Flayer of Thoon, |  | Dragons of the great game, |  |  |  |  |  |
+|  |  |  |  | Duskblade | 3 | 1 | 4 |
+| Thoon infiltrator | 5 | Morlicantha | 13 | Spellscourge | 5 | 2 | 7 |
+| Mind Flayer of Thoon,<br>stormcloud of Thoon | 5 | Elemental magi, ken-sun<br>Ember guard | 13<br>13 | Warcaster | 4 | 3 | 7 |
+|  |  |  |  | Warsoul | 10 | 4 | 14 |
+| Sanguineous drinker | 5 | Guulvorg | 13 | Jaebrin | 1 | 1 | 2 |
+| Shardsoul slayer | 5 | Mind Flayer of Thoon, |  | Kuo-toa: |  |  |  |
+| Tirbana spawner | 5 | Thoon hulk | 13 | Crazed | 4 | 3 | 7 |
+| Ushemoi, hadrimoi | 5 |  |  | Exalted whip | 10 | 4 | 14 |
+| Verdant reaver | 5 | Dragons of the great game, |  |  |  |  |  |
+|  |  |  |  | Harpooner | 4 | 3 | 7 |
+|  |  | Singh the Immense | 14 | Monitor | 6 | 3 | 9 |
+| Arcadian avenger | 6 | Mockery bug, |  | Nozgûg | 7 | 1 | 8 |
+| Deadborn vulture zombie | 6 | mockery monarch | 14 | Shaedling | 4 | 3 | 7 |
+| Devil, gulthir | 6 | Ruin chanter | 14 | Singh the Immense | 13 | 2 | 15 |
+| Kuo-toa monitor | 6 | Spawn of Juiblex, elder | 14 | Troll, bladerager | 6 | 5 | 11 |
+| Mind Flayer of Thoon,<br>scyther of Thoon | 6 | Steelwing | 14 | Ushemoi: |  |  |  |
+|  |  |  |  | Arkamoi | 4 | 4 | 8 |
+| Rylkar tormentor | 6 | Devil, remmanon | 15 |  |  |  |  |
+|  |  |  |  | Hadrimoi | 9 | 4 | 13 |
+| Skull lord, spectral rider | 6 | Illurien | 15 | Lashemoi | 2 | 2 | 4 |
+| Spawn of Juiblex, lesser | 6 | Mind Flayer of Thoon, |  | Turlemoi | 12 | 4 | 16 |
+|  |  | Thoon elder brain | 15 |  |  |  |  |
+| Haunt, bridge | 7 |  |  |  |  |  |  |
+| Kugan, phantom ghast ninja | 7 | Ethereal defiler | 16 |  |  |  |  |
+| Kuo-toa exalted whip | 7 | Frostwind virago | 16 |  |  |  |  |
 
 # Introduction
 
@@ -8903,18 +8867,20 @@ Spell-Like (Sp) Abilities: Spell-like abilities are magical and work like spells
 
 ### Creature Sizes
 
-Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
+|  |  |  |  |  |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0) | (in squares)<br>— |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |  |  | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |  |  |  |  |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 | – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 | – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 | – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone weighs considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |
-| --- | --- | --- | --- | --- | --- |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |
+Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
 
 - Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature weighs much less. verbal, somatic, material, focus, or XP components. They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
 
@@ -8927,16 +8893,6 @@ The saving throw (if any) against a spell-like ability is 10 + the level of the 
 Some spell-like abilities duplicate spells that work differently when cast by characters of different classes—for example, true seeing. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
 
 Spell Resistance (Ex): A creature that has spell resistance can avoid the effects of spells and spell-like abilities that directly affect it. To determine if a spell or spell-like ability works against a creature that has spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
-
-|  | Space | Reach (Tall) | Reach |
-| --- | --- | --- | --- |
-| Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0)<br>0 ft. (0) | (in squares)<br>—<br>— |
-| – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone weighs considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 
 Spells: Sometimes a creature can cast arcane or divine spells just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are subject to the same spellcasting rules that characters are, except as follows.
 

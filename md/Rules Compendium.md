@@ -4315,7 +4315,7 @@ Hardness and Hit Points table.
 
 | Substance | Hardness | hp1 |
 | --- | --- | --- |
-| Paper or cloth<br>Rope | 0<br>0 | 2<br>2 |
+| Paper or cloth<br>the Rope | 0<br>0 | 2<br>2 |
 | Glass | 1 | 1 |
 | Ice | 0 | 3 |
 | Leather or hide | 2 | 5 |
@@ -6306,7 +6306,7 @@ In the discussions that follow in this section, protection level refers to how w
 | 141˚ F to 180˚ F | Extreme heat |
 | 181˚ F to 210˚ F | Unearthly heat |
 | 211˚ F or higher | Burning heat |
-| Temperatures outside the moderate<br>damage. Those who take any damage from temperature expo-<br>sure become fatigued, becoming exhausted if they take more<br>damage from exposure (or if they gain the fatigued condition<br>from any other source). A creature rendered unconscious<br>by temperature takes all damage (lethal or nonlethal) in the<br>form of lethal damage. Exposure to heat can also result in<br>dehydration—see Thirst, page 140. | and warm bands |
+| Temperatures outside the moderate<br>damage. Those who take any damage from temperature expo-<br>sure become fatigued, becoming exhausted if they take more<br>damage from exposure (or if they gain the fatigued condition<br>from any other source). A creature rendered unconscious<br>by temperature takes all damage (lethal or nonlethal) in the<br>form of lethal damage. Exposure to heat can also result in<br>dehydration—see Thirst, page 140. | and warm bands can deal |
 
 Those wearing heavy clothing or any kind of armor take a –4 penalty on saves against heat-related damage. A wet creature takes a –10 penalty on saves against cold-related damage.
 
@@ -6463,12 +6463,14 @@ All flames are extinguished. All ranged weapon attacks are impossible (even with
 
 ### Wind Effects
 
-| Wind Force | Wind Speed | (Normal/Siege Weapons[^p157-1]) |
-| --- | --- | --- |
-| Light | 0–10 mph | —/— |
-| Moderate | 11–20 mph | —/— |
-| Strong | 21–30 mph | –2/— |
-| Severe | 31–50 mph | –4/— |
+| Wind Force | Wind Speed | (Normal/Siege Weapons[^p157-1]) | Effect on Creatures[^p157-2] | Fort Save DC |
+| --- | --- | --- | --- | --- |
+| Light | 0–10 mph | —/— | None | — |
+| Moderate | 11–20 mph | —/— | None | — |
+| Strong | 21–30 mph | –2/— | Tiny or smaller: Knocked down | 10 |
+|  |  |  | Small or larger: None |  |
+| Severe | 31–50 mph | –4/— |  |  |
+|  |  |  | Tiny: Blown away | 15 |
 
 Windstorm
 
@@ -6479,14 +6481,6 @@ Tornado uproots trees, destroys buildings, and causes other similar forms of maj
 # PRECIPITATION
 
 Roll d% to determine whether the precipitation is fog (01–30), rain/snow (31–90), or sleet/hail (91–00). Snow and sleet occur only when the temperature is 30˚ Fahrenheit or lower. Most precipitation lasts for 2d4 hours. Precipitation of any kind can produce ice if followed by a cold snap in which the temperature dips to freezing or below.
-
-| Effect on Creatures[^p157-2] | Fort Save DC |
-| --- | --- |
-| None | — |
-| None | — |
-| Tiny or smaller: Knocked down | 10 |
-| Small or larger: None |  |
-| Tiny: Blown away | 15 |
 
 Small: Knocked down Medium: Checked Large or larger: None Small or smaller: Blown away 18 Medium: Knocked down Large or Huge: Checked Gargantuan or Colossal: None Medium or smaller: Blown away 20 Large: Knocked down Huge: Checked Gargantuan or Colossal: None Large or smaller: Blown away 30 Huge: Knocked down Gargantuan or Colossal: Checked
 

@@ -87,6 +87,41 @@ evidence". Those were reviewed page by page and are audit conservatism, not
 damage: overhanging lines raise the crossing count at the midpoint of a real
 gutter, which is the very failure the fallback exists to survive.
 
+## The straddle scan
+
+`audit_columns.py` asks whether a page's columns were found at all. A page can
+have a perfect gutter and still be cut wrong, because a table set across the
+full text width ignores it: `detect_gutter` is right that no *body* row crosses
+the band, and the table's rows cross it anyway, so the table is detected as two
+fragments and the prose wrapped around them is cut up.
+
+`scan_straddles.py` asks the geometry question the stitch cannot answer about
+itself: given the band a page elected, how many text rows carry ink *inside* it?
+Rows that do not respect the band are one block wider than a column, and a run of
+three or more is a table the split tore.
+
+```sh
+.venv/bin/python tools/scan_straddles.py . --out build/straddle.tsv   # ~1 h for 41 books at 2 workers
+```
+
+The scan measures word ink while the stitch compares table grid boxes, which the
+column builder grows two points past the ink, so a page can be joined by the
+converter and never appear in the TSV. That is not a false join: Magic Item
+Compendium page 266 has no word inside its band, and its table is real - one
+caption (Table A-1: Treasure) over one header row that prints `CR d% Coins Goods
+Items` twice on a single baseline.
+
+Over the shipped corpus the joins take rows of nine columns or more from 1,916 to
+4,380, spread over 24 books; Spell Sheet Cleric alone goes from 0 such rows to 246.
+
+Columns: book, PDF page, longest run of in-band rows, rows on the page, band
+left edge, band right edge. A page in the TSV whose book's output still shows two
+tables at that place is a stitch the guards refused: check it by eye. The
+control case is the *Dungeon Master's Guide* page 272, two tables printed side by
+side, one per column - 46 of its rows reach both columns, and *none* enters the
+band, which is exactly the difference the stitch keys on. The Player's Handbook
+page 8 is the opposite: 12 rows inside the band, and Table 1-1 torn in half.
+
 ## Baseline for the shipped `md/` corpus
 
 These are the numbers the committed corpus reports, so a detection change can
@@ -96,10 +131,10 @@ a fall is worth a page diff to confirm it is a fix and not a loss.
 | Scan | Reported | was in 0.2.1 |
 | --- | --- | --- |
 | `scan_bogus_headers.py md` | 3 (`Dungeon Master's Guide`, `Epic Level Handbook`, `Monster Manual`) | 4 |
-| `scan_gfm_tables.py md` | 0 invalid rows; 82 rows read as wrapped prose | 0; 118 |
-| `scan_gfm_tables.py md` | 3437 GFM tables / 39231 data rows / 11888 columns; 236 HTML tables, 46 with `<th>` | 3366 / 39115 / 11666; 232 |
+| `scan_gfm_tables.py md` | 0 invalid rows; 89 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
+| `scan_gfm_tables.py md` | 3085 GFM tables / 34107 data rows / 11876 columns; 236 HTML tables, 46 with `<th>`; 4,380 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
 | `scan_junk.py md` | no leader-dot contents lines, index headings or running headers left; 25 bare-number lines remain in 6 books (ELH 3, Monster Manual 3, Monster Manual III 1, Player's Handbook 2, Player's Handbook II 9, Savage Species 7) - table value columns printed as prose lists, unchanged | 25 in the same 6 books |
-| `audit_word_loss.py OLD NEW` | 63 pages of 6,156 flagged, 352 tokens; none is a loss - the tokens are hyphen fragments (`effec-`, `tive`) now assembled into whole words, and old column-glue artifacts (`deniedge`, `creait`, `StartingTraitsAbility`) that no longer exist | - |
+| `audit_word_loss.py build/new41 build/new43` | 0 pages of 6,253 flagged (0.2.1 -> 0.2.2 comparison: 63 pages, 352 tokens; none is a loss - the tokens are hyphen fragments (`effec-`, `tive`) now assembled into whole words, and old column-glue artifacts (`deniedge`, `creait`, `StartingTraitsAbility`) that no longer exist | - |
 
 The three remaining header flags are a caption printed inside the grid rather
 than above it, and two tables whose rows are interleaved with a neighbouring

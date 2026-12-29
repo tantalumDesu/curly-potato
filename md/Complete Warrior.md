@@ -60,10 +60,10 @@ Other Classes: Hexblades tend to get along best with other classes whose members
 
 Role: Though a capable melee combatant, the hexblade relies on opportunistic use of his spells and special abilities to augment this role in the group. A hexblade with the proper skill selection can make a fine leader for a group comfortable cial powers, including his spellcasting. Strength is important for him because of its role in combat. Dexterity and Constitution both contribute to the hexblade’s long-term survival.
 
-| with | his style. |  |  |  | be visible to the hexblade<br>a hexblade’s curse takes a | and<br>–2 | within<br>penalty on | 60 feet. | attacks, |
+| with | his style. |  |  |  | be visible to the hexblade<br>a hexblade’s curse takes a | and<br>–2 | within<br>penalty on | 60 feet. | The target of<br>attacks, saves, abil- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GAME | RULE | INFORMATION |  |  | ity checks, skill checks, and |  | weapon | damage | rolls |
-| Hexblades | have the following<br>Abilities: Charisma controls | game | statistics.<br>many of | the | thereafter. A successful Will<br>hexblade’s spe- class level + hexblade’s Cha | modifi | save (DC<br>er) | 10<br>negates | + 1/2<br>the |
+| GAME | RULE | INFORMATION |  |  | ity checks, skill checks, and |  | weapon | damage | rolls for 1 hour |
+| Hexblades | have the following<br>Abilities: Charisma controls | game | statistics.<br>many of | the | thereafter. A successful Will<br>hexblade’s spe- class level + hexblade’s Cha | modifi | save (DC<br>er) | 10<br>negates | + 1/2 hexblade’s<br>the effect. |
 | Table 1–1: | The Hexblade |  |  |  |  |  |  |  |  |
 |  | Base | Fort | Ref | Will |  | — | Spells per | Day | — |
 | Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
@@ -1990,18 +1990,21 @@ Init +0; Spd 20 ft.; AC 22, touch 10, flat-footed 22; Base Atk +13; Grp +18; Atk
 
 Table 2–15: The Hunter of the Dead
 
-| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +0 | Detect undead |
-| 2nd | +2 | +3 | +0 | +0 | Smite undead |
-| 3rd | +3 | +3 | +1 | +1 | Spurn death’s |
-| 4th | +4 | +4 | +1 | +1 | — |
-| 5th | +5 | +4 | +1 | +1 | True death |
-| 6th | +6 | +5 | +2 | +2 | Extra Turning, |
-| 7th | +7 | +5 | +2 | +2 | — |
-| 8th | +8 | +6 | +2 | +2 | Positive energy |
-| 9th | +9 | +6 | +3 | +3 | — |
-| 10th | +10 | +7 | +3 | +3 | Sealed life, |
+— Spells per Day —
+
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | 1st | 2nd | 3rd | 4th |
+| 1st | +1 | +2 | +0 | +0 | Detect undead |  | 0 | — | — | — |
+| 2nd | +2 | +3 | +0 | +0 | Smite undead | 1/day<br>touch | 1 | —<br>0 | — | — |
+| 3rd | +3 | +3 | +1 | +1 | Spurn death’s |  | 1 |  | — | — |
+| 4th | +4 | +4 | +1 | +1 | — |  | 1 | 1 | — | — |
+| 5th | +5 | +4 | +1 | +1 | True death |  | 1 | 1 | 0 | — |
+| 6th | +6 | +5 | +2 | +2 | Extra Turning, | Smite undead 2/day | 1 | 1 | 1 | — |
+| 7th | +7 | +5 | +2 | +2 | — | burst | 2 | 1 | 1 | 0<br>1 |
+| 8th | +8 | +6 | +2 | +2 | Positive energy |  | 2 | 1 | 1 |  |
+| 9th | +9 | +6 | +3 | +3 | — |  | 2 | 2 | 1 | 1 |
+| 10th | +10 | +7 | +3 | +3 | Sealed life, | Smite undead 3/day<br>share spells and saving throws with it. She can call her mount<br>once per day for up to 10 hours as a full-round action. | 2 | 2 | 2 | 1 |
 
 +9/+4 ranged (1d8+5/×3, masterwork composite longbow [+5 Str bonus]); SA positive energy burst, smite evil 2/day, smite undead 1/day, turn undead 9/day; SQ aura of courage, aura of good, detect evil, detect undead, divine grace, divine health, lay on hands, special mount, spurn death’s touch, true death; AL LG; SV Fort +14, Ref +7, Will +9; Str 20, Dex 10, Con 14, Int 8, Wis 15, Cha 14.
 
@@ -2032,19 +2035,6 @@ Divine Health (Ex): Torga is immune to all diseases, including magical diseases 
 Lay on Hands (Su): Torga can cure 10 hit points of wounds per day.
 
 Special Mount (Sp): Torga’s special mount is a heavy warhorse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Torga has an empathic link with the mount and can
-
-- Spells per Day —
-
-|  | 1st | 2nd | 3rd | 4th |
-| --- | --- | --- | --- | --- |
-|  | 0 | — | — | — |
-| 1/day<br>touch | 1<br>1 | —<br>0 | —<br>— | —<br>— |
-|  | 1 | 1 | — | — |
-|  | 1 | 1 | 0 | — |
-| Smite undead 2/day | 1 | 1 | 1 | — |
-| burst | 2<br>2 | 1<br>1 | 1<br>1 | 0<br>1 |
-|  | 2 | 2 | 1 | 1 |
-| Smite undead 3/day<br>share spells and saving throws with it. She can call her mount<br>once per day for up to 10 hours as a full-round action. | 2 | 2 | 2 | 1 |
 
 Spurn Death’s Touch (Ex): Torga gains a +2 bonus on saves against spells and effects from undead.
 
@@ -2492,10 +2482,20 @@ Table 2–19: The Knight of the Chalice evil outsiders. At 5th level and higher,
 | 3rd | +3 | +3 | +1 | +1 | Fiendslaying |
 | 4th | +4 | +4 | +1 | +1 | Consecrated |
 
-| 5th | +5 | +4 | +1 | +1 | Courage of |
-| --- | --- | --- | --- | --- | --- |
-| 6th | +6 | +5 | +2 | +2 | Fiendslaying |
-| 7th | +7 | +5 | +2 | +2 | — |
+1st 2nd 3rd 4th
+
++1/+1d6 0 — — —
+
+courage of heaven (fear) 1 — — —
+
++2/+2d6 1 0 — —
+
+casting 1 1 — —
+
+| 5th | +5 | +4 | +1 | +1 | Courage of | (enchantment) | 1 | 1 | 0 | — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6th | +6 | +5 | +2 | +2 | Fiendslaying | +3/+3d6 | 1 | 1 | 1 | — |
+| 7th | +7 | +5 | +2 | +2 | — |  | 2 | 1 | 1 | 0 |
 
 Consecrated Casting (Ex): When a knight reaches 4th level, spells cast by the character on evil outsiders become more difficult to resist. When the knight casts a spell that targets an evil outsider, add +2 to the knight’s caster level check to overcome the target’s spell resistance and +2 to the DC of any saving throw the spell allows.
 
@@ -2523,11 +2523,6 @@ Estrella Montenegro: Elf ranger 5/cleric 4/knight of the Chalice 6; CR 15; Mediu
 | --- | --- | --- | --- | --- |
 | +1/+1d6<br>courage of heaven | 0<br>(fear) 1 | —<br>— | —<br>— | —<br>— |
 | +2/+2d6<br>casting | 1<br>1 | 0<br>1 | —<br>— | —<br>— |
-
-| (enchantment) | 1 | 1 | 0 | — |
-| --- | --- | --- | --- | --- |
-| +3/+3d6 | 1 | 1 | 1 | — |
-|  | 2 | 1 | 1 | 0 |
 
 heaven
 
@@ -3801,18 +3796,20 @@ Spells per Day: At every odd-numbered level, a spellsword gains new spells per d
 
 Table 2–32: The Spellsword
 
-| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
-| --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +2 | Ignore spell |
-| 2nd | +2 | +3 | +0 | +3 | Bonus feat |
-| 3rd | +3 | +3 | +1 | +3 | Ignore spell |
-| 4th | +4 | +4 | +1 | +4 | Channel spell |
-| 5th | +5 | +4 | +1 | +4 | Ignore spell |
-| 6th | +6 | +5 | +2 | +5 | Channel spell |
-| 7th | +7 | +5 | +2 | +5 | Ignore spell |
-| 8th | +8 | +6 | +2 | +6 | Channel spell |
-| 9th | +9 | +6 | +3 | +6 | Ignore spell |
-| 10th<br>class before becoming a spellsword, he must decide to which<br>class he adds the new level for purposes of determining spells<br>per day. | +10 | +7 | +3 | +7 | Multiple channel |
+Spells per Day
+
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +2 | Ignore spell | failure 10% | +1 level of existing arcane spellcasting class |
+| 2nd | +2 | +3 | +0 | +3 | Bonus feat | failure 15% | —<br>+1 level of existing arcane spellcasting class |
+| 3rd | +3 | +3 | +1 | +3 | Ignore spell |  |  |
+| 4th | +4 | +4 | +1 | +4 | Channel spell | 3/day<br>failure 20% | —<br>+1 level of existing arcane spellcasting class |
+| 5th | +5 | +4 | +1 | +4 | Ignore spell |  |  |
+| 6th | +6 | +5 | +2 | +5 | Channel spell | 4/day<br>failure 25% | —<br>+1 level of existing arcane spellcasting class |
+| 7th | +7 | +5 | +2 | +5 | Ignore spell |  |  |
+| 8th | +8 | +6 | +2 | +6 | Channel spell | 5/day<br>failure 30%<br>spell | —<br>+1 level of existing arcane spellcasting class |
+| 9th | +9 | +6 | +3 | +6 | Ignore spell |  | — |
+| 10th<br>class before becoming a spellsword, he must decide to which<br>class he adds the new level for purposes of determining spells<br>per day. | +10 | +7 | +3 | +7 | Multiple channel |  |  |
 
 Ignore Spell Failure (Ex): Beginning at 1st level, a spellsword’s hard work and practice at merging spellcraft with weaponplay starts to pay off. As an extraordinary ability, he ignores a portion of the arcane spell failure chance associated with using armor. This reduction starts at 10% and gradually increases to 30%, as shown on the class table. A spellsword subtracts the given percentage value from his total spell failure chance, if any. For instance, a character wearing scale mail and carrying a small shield normally has a spell failure chance of 30%, but this drops to only 20% for a 1st-level spellsword.
 
@@ -3821,15 +3818,6 @@ Bonus Feat: At 2nd level, a spellsword advances his art, gaining a bonus feat. T
 Channel Spell (Sp): At 4th level, a spellsword can channel any spell he can cast into his melee weapon. Using this ability requires a move action, and the spellsword uses up the prepared spell or spell slot just as if he had cast the spell. The channeled spell affects the next target that the spellsword successfully attacks with his weapon (saving throws and spell resistance still apply). Even if the spell normally affects an area or is a ray, it affects only the target. The spell is discharged from the weapon, which can then hold another spell. A spellsword can channel his spells into only one weapon at a time. Spells channeled into a weapon are lost if not used in 8 hours.
 
 Multiple Channel Spell (Sp): A 10th-level spellsword can channel two spells into his melee weapon, using a move action to channel each one. Both channeled spells affect the next target the spellsword successfully attacks with his weapon, in the order the spells were placed into the weapon. As with the channel spell class feature, saving throws and spell resistance apply normally. Each time a spellsword uses multiple channel spell, two of his five channel spell uses per day are expended.
-
-Spells per Day
-
-| failure 10% | +1 level of existing arcane spellcasting class |
-| --- | --- |
-| failure 15% | —<br>+1 level of existing arcane spellcasting class |
-| 3/day<br>failure 20% | —<br>+1 level of existing arcane spellcasting class |
-| 4/day<br>failure 25% | —<br>+1 level of existing arcane spellcasting class |
-| 5/day<br>failure 30%<br>spell | —<br>+1 level of existing arcane spellcasting class<br>— |
 
 Sample Spellsword
 
@@ -4818,31 +4806,31 @@ Prerequisites: Improved Unarmed Strike, Stunning Fist, base attack bonus +2.
 
 Benefit: Declare that you are using this feat before you make your attack roll (thus, a missed attack roll ruins the attempt). You deal an extra 1d6 points of damage when you make a successful unarmed attack. Each attempt counts as
 
-| one of your uses of the Stunning | Fist feat for the | day. | target must attempt a Fortitude saving<br>your character level + your Wis modifier). | throw<br>If |
+| one of your uses of the Stunning | Fist feat for the | day. | target must attempt a Fortitude saving<br>your character level + your Wis modifier). | throw (DC 10 + 1/2<br>If the target fails |
 | --- | --- | --- | --- | --- |
-| FLEET OF FOOT | [GENERAL] |  | this saving throw, it is paralyzed for | 1d4+1 |
-| You run nimbly, able to turn<br>tum. | corners without | losing momen- | attempt to paralyze an opponent counts as<br>of the Stunning Fist feat for the day. | Creatures |
+| FLEET OF FOOT | [GENERAL] |  | this saving throw, it is paralyzed for | 1d4+1 rounds. Each |
+| You run nimbly, able to turn<br>tum. | corners without | losing momen- | attempt to paralyze an opponent counts as<br>of the Stunning Fist feat for the day. | one of your uses<br>Creatures immune to |
 | Prerequisites: Dex 15, Run. |  |  | stunning cannot be paralyzed in this | manner. |
-| Benefit: When running or<br>single direction change of 90<br>this feat in medium or heavy armor, or if you’re carrying a<br>medium or heavier load. If you are charging, you must move GREATER KIAI SHOUT [GENERAL]<br>in a straight line for 10 feet (2<br>tain the charge. | charging, you<br>degrees or less.<br>squares) after the | can make a<br>You can’t use<br>turn to main- | Special: A fighter may select Freezing the<br>of his fighter bonus feats.<br>Your kiai shout can panic your opponents.<br>Prerequisites: Cha 13, Kiai Shout, base |  |
-| Normal: Without this feat you<br>straight line. | can run or charge | only in a | Benefit: When you make a kiai shout,<br>panicked for 2d6 rounds unless they succeed<br>(DC 10 + 1/2 your character level + your | your<br>Cha |
-| FLICK OF THE WRIST | [GENERAL] |  | kiai shout affects only opponents with | fewer |
+| Benefit: When running or<br>single direction change of 90<br>this feat in medium or heavy armor, or if you’re carrying a<br>medium or heavier load. If you are charging, you must move GREATER KIAI SHOUT [GENERAL]<br>in a straight line for 10 feet (2<br>tain the charge. | charging, you<br>degrees or less.<br>squares) after the | can make a<br>You can’t use<br>turn to main- | Special: A fighter may select Freezing the<br>of his fighter bonus feats.<br>Your kiai shout can panic your opponents.<br>Prerequisites: Cha 13, Kiai Shout, base | Lifeblood as one<br>attack bonus +9. |
+| Normal: Without this feat you<br>straight line. | can run or charge | only in a | Benefit: When you make a kiai shout,<br>panicked for 2d6 rounds unless they succeed<br>(DC 10 + 1/2 your character level + your | your opponents are<br>on Will saves<br>Cha modifier). The |
+| FLICK OF THE WRIST | [GENERAL] |  | kiai shout affects only opponents with | fewer Hit Dice or |
 | With a single motion, you can<br>a devastating attack. | draw a light weapon | and make | levels than you have. |  |
 | Prerequisites: Dex 17, Sleight | of Hand 5 ranks, | Quick Draw. | GREATER RESILIENCY | [GENERAL] |
-| Benefit: If you draw a light<br>attack with it in the same round,<br>flat-footed (for the purpose of<br>this feat only once per round and<br>any single combat encounter. | weapon and<br>you catch your<br>this attack only).<br>once per | make a melee<br>opponent<br>You may use<br>opponent during | Your extraordinary resilience to damage<br>Prerequisites: Damage reduction as<br>innate ability.<br>Benefit: Your damage reduction increases<br>normally rise thereafter with level, it does<br>rate, adding the +1 normally. For example, a | a |
-| FLYING KICK [GENERAL] |  |  | ian has damage reduction 3/–. By taking | this |
-| You literally leap into battle, | dealing devastating | damage. | it to 4/–. When he reaches 16th level, his |  |
-| Prerequisites: Str 13, Jump | 4 ranks, Improved | Unarmed | becomes 5/– and at 19th level, it becomes |  |
-| Strike, Power Attack. |  |  | take this feat more than once. This feat has |  |
-| Benefit: When fighting<br>action, you deal an extra 1d12<br>unarmed attack. | unarmed and using<br>points of damage | the charge<br>with your | type of weapon or damage that overcomes<br>reduction. If you have more than one form<br>tion, choose which to increase when you | of<br>take |
+| Benefit: If you draw a light<br>attack with it in the same round,<br>flat-footed (for the purpose of<br>this feat only once per round and<br>any single combat encounter. | weapon and<br>you catch your<br>this attack only).<br>once per | make a melee<br>opponent<br>You may use<br>opponent during | Your extraordinary resilience to damage<br>Prerequisites: Damage reduction as<br>innate ability.<br>Benefit: Your damage reduction increases<br>normally rise thereafter with level, it does<br>rate, adding the +1 normally. For example, a | increases.<br>a class feature or<br>by 1. If it would<br>so at its previous<br>13th-level barbar- |
+| FLYING KICK [GENERAL] |  |  | ian has damage reduction 3/–. By taking | this feat, he raises |
+| You literally leap into battle, | dealing devastating | damage. | it to 4/–. When he reaches 16th level, his | damage reduction |
+| Prerequisites: Str 13, Jump | 4 ranks, Improved | Unarmed | becomes 5/– and at 19th level, it becomes | 6/–. You may not |
+| Strike, Power Attack. |  |  | take this feat more than once. This feat has | no effect on the |
+| Benefit: When fighting<br>action, you deal an extra 1d12<br>unarmed attack. | unarmed and using<br>points of damage | the charge<br>with your | type of weapon or damage that overcomes<br>reduction. If you have more than one form<br>tion, choose which to increase when you | your damage<br>of damage reduc-<br>take this feat. |
 | Hit Points Recovered per Character | Level per | Day |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term |
-| With Faster | Healing | from a Successful | Heal Check Normal from a Successful |  |
+|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+| With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 1 | 2 | 0 | 0 |
 | Light activity | 1.5 | 3 | 1 | 2 |
 | Complete bed rest | 2 | 4 | 1.5 | 3 |
 | Ability Score Points Recovered | per Day |  |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term |
-| With Faster | Healing | from a Successful | Heal Check Normal from a Successful |  |
+|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+| With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 2 | 3 | 0 | 0 |
 | Light activity | 2 | 3 | 1 | 2 |
 
@@ -4927,7 +4915,7 @@ Arcane Spellcaster Base Attack
 | Hippogriff | Neutral | 7th | +7 |
 | Howler | Chaotic evil | 7th | +7 |
 | Winter wolf | Neutral evil | 7th | +7 |
-| Improved<br>pages 52 and 53 of the Player’s Handbook. | familiars otherwise use | the rules | presented |
+| Improved<br>pages 52 and 53 of the Player’s Handbook. | familiars otherwise use | the rules | presented on |
 
 Granted Abilities: In addition to their own special qualities, all familiars grant their masters the Alertness feat, the benefit of an empathic link, and the ability to share spells with the familiar.
 
@@ -6448,28 +6436,30 @@ PCs Fail to Reach HQ but Disrupt Enemy Rear: The enemy army wins the day, taking
 
 Table 4–1: Missions
 
-| d% | Orders |
-| --- | --- |
-| 01–05 | Seize and hold a terrain feature (such as a hill,<br>ford, or mountain pass). |
-| 06–10 | Drive off enemies holding a terrain feature. |
-| 11–15 | Reconnoiter a terrain feature. |
-| 16–20 | Defend a terrain feature. |
-| 21–25 | Seize and hold a defensive structure (such as a<br>wall, trench, or stronghold). |
-| 26–30 | Destroy a defensive structure. |
-| 31–35 | Reconnoiter a defensive structure. |
-| 36–40 | Defend a defensive structure. |
-| 41–45 | Disrupt enemy supply system (such as caravans<br>or armories). |
-| 46–50 | Guard friendly supply system. |
-| 51–55 | Deliver supplies to friendly unit. |
-| 56–60 | Attack enemy command structure (such as HQs,<br>officers, or communications). |
-| 61–65 | Guard friendly command structure. |
-| 66–70 | Deliver orders to friendly unit. |
-| 71–75 | Patrol specific area. |
-| 76–80 | Attack specific enemy unit. |
-| 81–85 | Rescue friendly unit in trouble. |
-| 86–90 | Provide distraction for another mission. |
-| 91–95 | Perform noncombat duty (train, recruit, provide<br>honor guard, and so on.). |
-| 96–100 | Redeploy to different part of the front. |
+| d% | Orders | d% | Complication |
+| --- | --- | --- | --- |
+| 01–05 | Seize and hold a terrain feature (such as a hill,<br>ford, or mountain pass). | 01–05 | Objective has moved to new location. |
+|  |  | 06–10 | Objective is hidden, possibly with magic. |
+| 06–10 | Drive off enemies holding a terrain feature. | 11–15 | Objective is heavily guarded. |
+| 11–15 | Reconnoiter a terrain feature. | 16–20 | It’s a trap! Enemy lies in wait around false<br>objective. |
+| 16–20 | Defend a terrain feature. |  |  |
+| 21–25 | Seize and hold a defensive structure (such as a<br>wall, trench, or stronghold). | 21–25 | Intelligence failure (map is wrong, objective<br>doesn’t exist, and so on). |
+| 26–30 | Destroy a defensive structure. | 26–30 | In mid-mission, friendly unit requests aid. |
+| 31–35 | Reconnoiter a defensive structure. | 31–35 | In mid-mission, commander issues new orders. |
+| 36–40 | Defend a defensive structure. | 36–40 | Tempting enemy target presents itself elsewhere. |
+| 41–45 | Disrupt enemy supply system (such as caravans<br>or armories). | 41–45 | Weather turns foul (see Table 3–23, page 94 of the<br>Dungeon Master’s Guide). |
+| 46–50 | Guard friendly supply system. | 46–50 | Friendly units engage in unrelated mission nearby. |
+| 51–55 | Deliver supplies to friendly unit. | 51–55 | Enemy units engage in unrelated mission nearby. |
+| 56–60 | Attack enemy command structure (such as HQs,<br>officers, or communications). | 56–60 | PCs caught in crossfire between friendly and<br>enemy units. |
+| 61–65 | Guard friendly command structure. | 61–65 | Objective overrun by main force of enemy army. |
+| 66–70 | Deliver orders to friendly unit. | 66–70 | Timetable of mission changed. |
+| 71–75 | Patrol specific area. | 71–75 | PCs’ support or relief never shows up. |
+| 76–80 | Attack specific enemy unit. | 76–80 | PCs receive conflicting or garbled orders. |
+| 81–85 | Rescue friendly unit in trouble. | 81–85 | Friendly army retreats, leaving PCs exposed. |
+| 86–90 | Provide distraction for another mission. | 86–90 | PCs face unusual enemy unit (such as monsters<br>or high-level NPCs). |
+| 91–95 | Perform noncombat duty (train, recruit, provide<br>honor guard, and so on.). |  |  |
+|  |  | 91–95 | Friendly unit mistakenly attacks PCs. |
+| 96–100 | Redeploy to different part of the front. | 96–100<br>even let players ask for specific items through the army’s req-<br>uisition system (which, depending on the army, could be any-<br>thing from an entire bureaucracy to Grizzlehook the dwarf<br>smith back at headquarters). They won’t always get exactly<br>what they want, of course, but the DM can ensure that they<br>get the gear they have earned on the battlefield. | Enemy forces counterattack PCs’ position. |
 
 PCs Fail to Reach Enemy Rear: The PCs’ army retreats by noon, and the enemy army captures or surrounds some units. The PCs might get orders to attempt a rescue.
 
@@ -6482,29 +6472,6 @@ Treasure or Gear: In a traditional dungeon-based campaign, characters get treasu
 The DM can make up for this deficiency by having the army issue the characters more and better gear as they attain higher levels. Superior equipment can also be supplied for particularly dangerous missions. In most cases, the DM can
 
 Table 4–2: Complications
-
-| d% | Complication |
-| --- | --- |
-| 01–05 | Objective has moved to new location. |
-| 06–10 | Objective is hidden, possibly with magic. |
-| 11–15 | Objective is heavily guarded. |
-| 16–20 | It’s a trap! Enemy lies in wait around false<br>objective. |
-| 21–25 | Intelligence failure (map is wrong, objective<br>doesn’t exist, and so on). |
-| 26–30 | In mid-mission, friendly unit requests aid. |
-| 31–35 | In mid-mission, commander issues new orders. |
-| 36–40 | Tempting enemy target presents itself elsewhere. |
-| 41–45 | Weather turns foul (see Table 3–23, page 94 of the<br>Dungeon Master’s Guide). |
-| 46–50 | Friendly units engage in unrelated mission nearby. |
-| 51–55 | Enemy units engage in unrelated mission nearby. |
-| 56–60 | PCs caught in crossfire between friendly and<br>enemy units. |
-| 61–65 | Objective overrun by main force of enemy army. |
-| 66–70 | Timetable of mission changed. |
-| 71–75 | PCs’ support or relief never shows up. |
-| 76–80 | PCs receive conflicting or garbled orders. |
-| 81–85 | Friendly army retreats, leaving PCs exposed. |
-| 86–90 | PCs face unusual enemy unit (such as monsters<br>or high-level NPCs). |
-| 91–95 | Friendly unit mistakenly attacks PCs. |
-| 96–100<br>even let players ask for specific items through the army’s req-<br>uisition system (which, depending on the army, could be any-<br>thing from an entire bureaucracy to Grizzlehook the dwarf<br>smith back at headquarters). They won’t always get exactly<br>what they want, of course, but the DM can ensure that they<br>get the gear they have earned on the battlefield. | Enemy forces counterattack PCs’ position. |
 
 Table 4–3: Support
 
@@ -7136,44 +7103,32 @@ Vecna (NE), like Boccob, has far more worshipers among magic-wielding characters
 
 Table 4–5: The Warrior Pantheon
 
-| Name | Alignment Domains |
-| --- | --- |
-| Altua (F) | Lawful good Good, Law, Nobility*, War |
-| Syreth (M) | Neutral good Good, Healing, Protection |
-| Valkar (M) | Chaotic good Chaos, Courage*, Good, Strength |
-| Halmyr (M) | Lawful neutral Law, Planning*, War |
-| Lyris (F) | Neutral Fate*, Luck, War |
-| Konkresh (M) | Chaotic neutral Chaos, Destruction, Strength |
-| Typhos (M) | Lawful evil Evil, Law, Tyranny*, War |
-| Sulerain (F) | Neutral evil Death, Destruction, Evil |
-| Nadirech (M) | Chaotic evil Chaos, Evil, Luck, Trickery |
-| *New domain | described in Chapter 3 of this book. |
-| Deities by Race | Deities by Class |
-| Race | Deities Class |
-| Human | By class and alignment Barbarian |
-| Dwarf | Altua or by class and Bard<br>alignment |
-| Elf | Valkar or by class and Cleric<br>alignment Druid |
-| Gnome | Halmyr, Syreth, or by class<br>and alignment Fighter |
-| Goblin | Nadirech or by class and Monk<br>alignment Paladin |
-| Half-elf | Valkar or by class and Ranger<br>alignment Rogue |
-| Halfling | Syreth, Valkar or by class and Sorcerer<br>alignment Wizard (any) |
-| Hobgoblin | Typhos or by class and Abjurer<br>alignment Diviner |
-| Kobold | Nadirech or by class and Enchanter<br>alignment Illusionist |
-| Orc or half-orc<br>ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | Konkresh or by class and Necromancer<br>alignment |
+| Name | Alignment Domains | Weapon | Portfolio |
+| --- | --- | --- | --- |
+| Altua (F) | Lawful good Good, Law, Nobility*, War | Longsword | Honor, nobility |
+| Syreth (M) | Neutral good Good, Healing, Protection | Heavy mace | Protection, community |
+| Valkar (M) | Chaotic good Chaos, Courage*, Good, Strength | Battle axe | Courage |
+| Halmyr (M) | Lawful neutral Law, Planning*, War | Rapier | Strategy, skill |
+| Lyris (F) | Neutral Fate*, Luck, War | Warhammer | Victory, fate |
+| Konkresh (M) | Chaotic neutral Chaos, Destruction, Strength | Greatclub | Brute force |
+| Typhos (M) | Lawful evil Evil, Law, Tyranny*, War | Greatsword | Tyranny |
+| Sulerain (F) | Neutral evil Death, Destruction, Evil | Greataxe | Slaughter |
+| Nadirech (M) | Chaotic evil Chaos, Evil, Luck, Trickery | Short sword | Cowardice, trickery |
+| *New domain | described in Chapter 3 of this book. |  |  |
+| Deities by Race | Deities by Class |  |  |
+| Race | Deities Class |  |  |
+| Human | By class and alignment Barbarian |  |  |
+| Dwarf | Altua or by class and Bard<br>alignment |  |  |
+| Elf | Valkar or by class and Cleric<br>alignment Druid |  |  |
+| Gnome | Halmyr, Syreth, or by class<br>and alignment Fighter |  |  |
+| Goblin | Nadirech or by class and Monk<br>alignment Paladin |  |  |
+| Half-elf | Valkar or by class and Ranger<br>alignment Rogue |  |  |
+| Halfling | Syreth, Valkar or by class and Sorcerer<br>alignment Wizard (any) |  |  |
+| Hobgoblin | Typhos or by class and Abjurer<br>alignment Diviner |  |  |
+| Kobold | Nadirech or by class and Enchanter<br>alignment Illusionist |  |  |
+| Orc or half-orc<br>ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | Konkresh or by class and Necromancer<br>alignment |  |  |
 
 Wee Jas (LN), another deity who oversees magic, doesn’t attract many fighters to her worship. Those few who select her as a patron are often strict taskmasters, typically belonging to a disciplined, hierarchical organization (such as a military force). They are obedient to superiors and demand similar attitudes of those beneath them. They often have high Charisma scores. Consider adding discipline to the portfolio of Wee Jas and the Planning or Tyranny domains (see Chapter 3) to the list of domains she grants access to to make her more appropriate for a fighter-oriented campaign. Gruumsh Race-Specific Deities orcs and Corellon Larethian (CG) is the patron deity of most elf fighters and rangers, but typically is revered by only a small number of nonelves. However, in a more racially integrated campaign, Corellon could easily become a common choice of rangers and fighters of many races, particularly those who favor the sword or the bow. Fighters who worship Corellon tend to be self-reliant, and often have high Dexterity scores. Consider adding swordplay and archery to Corellon’s port-
-
-| Weapon | Portfolio |
-| --- | --- |
-| Longsword | Honor, nobility |
-| Heavy mace | Protection, community |
-| Battle axe | Courage |
-| Rapier | Strategy, skill |
-| Warhammer | Victory, fate |
-| Greatclub | Brute force |
-| Greatsword | Tyranny |
-| Greataxe | Slaughter |
-| Short sword | Cowardice, trickery |
 
 Deities (Alignment)
 
@@ -7439,60 +7394,42 @@ Go with Your Heart: Some fighters with a bigger threat range (such as a longswor
 
 Table 4–6: New Exotic Weapons
 
-| Exotic Weapon | Cost |
-| --- | --- |
-| Light Melee Weapons |  |
-| Buckler-axe, dwarven | 20 gp |
-| Lightblade, elven | 50 gp |
-| Tortoise blade, gnome | 10 gp |
-| One-Handed Melee Weapons |  |
-| Maul | 15 gp |
-| Pick, dire | 30 gp |
-| Scourge | 20 gp |
-| Thinblade, elven | 100 gp |
-| Warmace | 25 gp |
-| Two-Handed Melee Weapons |  |
-| Greatspear[^p154-4] | 25 gp |
-| Hammer, double[^5] | 70 gp |
-| Lajatang[^5] | 90 gp |
-| Mancatcher[^p154-4] | 20 gp |
-| Poleaxe, heavy[^p154-4] | 20 gp |
-| Ranged Weapons |  |
-| Blowgun, greater | 15 gp |
-| Darts (10) | 1 gp |
-| Bolas, barbed | 10 gp |
-| Boomerang | 10 gp |
-| Greatbow | 150 gp |
-| Greatbow, composite | 200 gp |
+| Exotic Weapon | Cost | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight[^p154-1] | Type |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Light Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d4 | 1d6 | ×3 | — | 4 lb. | Slashing |
+| Buckler-axe, dwarven | 20 gp |  |  |  |  |  |  |
+| Lightblade, elven | 50 gp | 1d4 | 1d6 | 18–20/×2 | — | 1 lb. | Piercing |
+| Tortoise blade, gnome | 10 gp | 1d4 | 1d6 | 19–20/×2 | — | 3 lb. | Piercing |
+| One-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d8 | 1d10 | ×3 | — | 20 lb. | Bludgeoning |
+| Maul | 15 gp |  |  |  |  |  |  |
+| Pick, dire | 30 gp | 1d6 | 1d8 | ×4 | — | 12 lb. | Piercing |
+| Scourge | 20 gp | 1d6 | 1d8 | ×2 | — | 2 lb. | Slashing |
+| Thinblade, elven | 100 gp | 1d6 | 1d8 | 18–20/×2 | — | 3 lb. | Piercing |
+| Warmace | 25 gp | 1d10 | 1d12 | ×2 | — | 10 lb. | Bludgeoning |
+| Two-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d10 | 2d6 | ×3 | 10 ft. | 9 lb. | Piercing |
+| Greatspear[^p154-4] | 25 gp |  |  |  |  |  |  |
+| Hammer, double[^5] | 70 gp | 1d6/1d6 | 1d8/1d8 | ×3 | — | 18 lb. | Bludgeoning |
+| Lajatang[^5] | 90 gp | 1d6/1d6 | 1d8/1d8 | ×2 | — | 7 lb. | Slashing |
+| Mancatcher[^p154-4] | 20 gp | 1d3[^p154-3] | 1d4[^p154-3] | ×2 | — | 8 lb. | Bludgeoning |
+| Poleaxe, heavy[^p154-4] | 20 gp | 1d10 | 2d6 | ×3 | — | 15 lb. | Piercing or<br>slashing[^p154-2] |
+| Ranged Weapons |  |  |  |  |  |  |  |
+|  |  | 1d2 | 1d3 | ×2 | 10 ft. | 2 lb. | Piercing |
+| Blowgun, greater | 15 gp |  |  |  |  |  |  |
+| Darts (10) | 1 gp | — | — | — | — | 1/2 lb. | — |
+| Bolas, barbed | 10 gp | 1d3 | 1d4 | ×2 | 10 ft. | 3 lb. | Piercing |
+| Boomerang | 10 gp | 1d3[^p154-3] | 1d4[^p154-3] | ×2 | 20 ft. | 2 lb. | Bludgeoning |
+| Greatbow | 150 gp | 1d8 | 1d10 | ×3 | 120 ft. | 6 lb. | Piercing |
+| Greatbow, composite | 200 gp | 1d8 | 1d10 | ×3 | 130 ft. | 6 lb. | Piercing |
+|  |  | A Small<br>or slashing damage (player’s choice at time of attack). | weapon weighs | half as much, | and a Large weapon | weighs | twice as much. |
 
 As stated above, a fighter’s choice of weapon says a great deal about his tactics and combat style. Those who use exotic weapons—whether a whip, dire flail, or one of the weapons described below—consciously differentiate themselves from the rank-and-file sword- and axe-swingers. The fighter swinging a spiked chain or lajatang says to his opponents, “I am different from others you have fought, and your previous experience did not prepare you for what I am capable of doing to you.” Sometimes, that’s all the edge you need.
 
 insist that a weapon Weapon Familiarity Some races are associated with specific exotic weapons, such as dwarves and the dwarven waraxe. The Player’s Handbook grants weapon familiarity to these races, allowing them to treat certain exotic weapons as martial weapons. With the limited number of race-specific exotic weapons in the Player’s Handbook, this doesn’t give any one race an unfair advantage. However, if you introduce more race-specific exotic weapons, such as the ones included in this book, the advantage increases in significance.
 
 To compensate, consider limiting the number of exotic weapons that a given character of that race can treat as familiar to no more than the number of weapons associated with the race in the Player’s Handbook (or in the Monster Manual for orcs). Thus, a given dwarf fighter might be able to treat
-
-| Dmg (S) | Dmg (M) | Critical | Range Increment | Weight[^p154-1] | Type |
-| --- | --- | --- | --- | --- | --- |
-| 1d4 | 1d6 | ×3 | — | 4 lb. | Slashing |
-| 1d4 | 1d6 | 18–20/×2 | — | 1 lb. | Piercing |
-| 1d4 | 1d6 | 19–20/×2 | — | 3 lb. | Piercing |
-| 1d8 | 1d10 | ×3 | — | 20 lb. | Bludgeoning |
-| 1d6 | 1d8 | ×4 | — | 12 lb. | Piercing |
-| 1d6 | 1d8 | ×2 | — | 2 lb. | Slashing |
-| 1d6 | 1d8 | 18–20/×2 | — | 3 lb. | Piercing |
-| 1d10 | 1d12 | ×2 | — | 10 lb. | Bludgeoning |
-| 1d10 | 2d6 | ×3 | 10 ft. | 9 lb. | Piercing |
-| 1d6/1d6 | 1d8/1d8 | ×3 | — | 18 lb. | Bludgeoning |
-| 1d6/1d6 | 1d8/1d8 | ×2 | — | 7 lb. | Slashing |
-| 1d3[^p154-3] | 1d4[^p154-3] | ×2 | — | 8 lb. | Bludgeoning |
-| 1d10 | 2d6 | ×3 | — | 15 lb. | Piercing or<br>slashing[^p154-2] |
-| 1d2 | 1d3 | ×2 | 10 ft. | 2 lb. | Piercing |
-| — | — | — | — | 1/2 lb. | — |
-| 1d3 | 1d4 | ×2 | 10 ft. | 3 lb. | Piercing |
-| 1d3[^p154-3] | 1d4[^p154-3] | ×2 | 20 ft. | 2 lb. | Bludgeoning |
-| 1d8 | 1d10 | ×3 | 120 ft. | 6 lb. | Piercing |
-| 1d8 | 1d10 | ×3 | 130 ft. | 6 lb. | Piercing |
-| Small<br>or slashing damage (player’s choice at time of attack). | weapon weighs | half as much, | and a Large weapon | weighs | twice as much. |
 
 rather
 
