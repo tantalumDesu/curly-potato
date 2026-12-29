@@ -441,9 +441,8 @@ LEVEL-DEPENDENT BENEFITS At this point in building your monster character, treat
 
 Table 2–5: Experience and Level-Dependent Benefits
 
-| Hit Dice or |  | Class | Cross-Class |  |  |
+| Hit Dice or<br>Character |  | Class<br>Skill Max | Cross-Class<br>Skill Max |  | Ability |
 | --- | --- | --- | --- | --- | --- |
-| Character |  | Skill Max | Skill Max |  | Ability |
 | Level | XP | Ranks | Ranks | Feats | Increases |
 | 1 | 0 | 4 | 2 | feat | — |
 | 2 | 1,000 | 5 | 2 1/2 | — | — |
@@ -4278,9 +4277,8 @@ Recall Class Features (Ex): At 2nd level, an emancipated spawn remembers more of
 
 Rediscovery (Ex): At 3rd level, the emancipated spawn comes fully into her heritage. She recalls all her former class features and abilities, regains her former base attack bonus, base saving throw bonuses gained from class levels, hit points, and all other class benefits, and can now advance again in any of her former classes. This applies even if a former character class does not normally allow free multiclassing, provided the character did not leave the path prior to her transformation into an undead spawn. Thus, a former paladin could continue to gain levels as a paladin (effectively multiclassing as a monster/paladin), but if she had left the Table 7–1: The Emancipated Spawn path of paladinhood before her transformation, she is still ineligible to return to that class.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +2 | +1 | +1 | +3 |
@@ -4373,9 +4371,8 @@ Sugglir Wissenka: Male mind flayer Shd 3/Illithid Savant 3; CR 15; Medium-size a
 
 Table 7–2: The Illithid Savant
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +1 | +1 | +1 | +3 |
@@ -4469,9 +4466,8 @@ Weapon and Armor Proficiency: A master of flies neither gains nor loses proficie
 
 Table 7–3: The Master of Flies
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +2 | +1 | +1 | +3 |
@@ -4587,9 +4583,8 @@ Weapon and Armor Proficiency: Scaled horrors are
 
 Table 7–4: The Scaled Horror proficient with all simple and martial weapons, shields, and light armor. Otherwise they neither gain nor lose weapon, armor, or shield proficiency by taking levels in this class.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +2 | +0 | +0 |
 | 2nd | +1 | +3 | +0 | +0 |
 | 3rd | +2 | +3 | +1 | +1 |
@@ -4682,9 +4677,8 @@ Song of Despair (Su): At 2nd level, a siren begins to enhance her already formid
 
 Table 7–5: The Siren al effects. Once per day, she can overlay a despair effect on her sonic attack identical to that of an emotion spell. Those affected by the sonic attack make their saving throws for that attack before resolving the despair effect. The Will save DC to resist this effect is 12 + the siren’s level + the siren’s Cha modifier. The despair effect lasts 1 round per siren class level.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +2 | +1 | +1 | +3 |
@@ -4778,9 +4772,8 @@ Deep Implant (Ex): At 3rd level, a slaad brooder can implant his pellet more dee
 
 Table 7–6: The Slaad Brooder instead of the usual 1d4 points, as the healer must cut more deeply into the host’s body.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +1 | +2 | +0 | +2 |
 | 2nd | +2 | +3 | +0 | +3 |
 | 3rd | +3 | +3 | +1 | +3 |
@@ -4842,9 +4835,8 @@ Summon Slaad (Sp): Once per day Frode can attempt to summon another red slaad wi
 
 During their adventuring career, heroes—especially monster heroes—may find themselves the victims of mental domination, spells, and special attacks. Monster characters may prove especially vulnerable to magical attacks, given that their saving throws often lag significantly behind those of standard-race characters. For this reason, more than a few heroes set up training programs and academies where a character willingly undergoes a program of pain and torture. The students are subjected to frequent assaults to their bodies with cunning traps that challenge agility, psionic torment through mind-affecting spells and hired nonhumanoids, frequent draining attacks by controlled undead, and steady doses of weak poisons. Those who survive the program emerge a few weeks later—tougher, faster, and less vulnerable to attacks. Table 7–7: The Survivor
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +2 | +2 | +2 |
 | 2nd | +0 | +3 | +3 | +3 |
 | 3rd | +0 | +3 | +3 | +3 |
@@ -4946,9 +4938,8 @@ focus hours in complete solitude, she gains two additional effects of her insigh
 
 Table 7–8: The Sybil prophecy and can see more clearly as she increases in experience. However, the truths she sees are couched in mystery. are always accurate and carry no cost in points or material components, but demand a paid—answer the sybil’s riddle. A correct answer questioner the benefit of the specified divination no chance of failure. An incorrect answer, howa penalty, which is more severe the more diffiriddle becomes.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +1 | +1 | +1 | +3 |
@@ -5054,9 +5045,8 @@ Waveriders are often merfolk or tritons who enter military service to defend the
 
 Table 7–9: The Waverider
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +1 | +2 | +0 | +2 |
 | 2nd | +2 | +3 | +0 | +3 |
 | 3rd | +3 | +3 | +1 | +3 |
@@ -5244,9 +5234,8 @@ A yuan-ti cultist can enter the service of Merrshaulk, the yuan-ti’s chief dei
 
 Table 7–10: The Yuan-Ti Cultist foul visions steep his dreams. Sacrificial rituals and bloody ceremonies line the road to the ultimate goal, becoming an immortal emissary of Merrshaulk.
 
-|  |  | Fort | Ref | Will |
+| Class Level Base | Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Class Level Base | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +2 | +0 | +2 |
 | 2nd | +1 | +3 | +0 | +3 |
 | 3rd | +2 | +3 | +1 | +3 |
@@ -9604,9 +9593,8 @@ Lesser Ghaele Powers (Sp): Beginning at 2nd level, a ghaele can use the followin
 
 Table A–21: The Ghaele each skill) Ghaele Powers (Sp): Beginning at 6th level, a ghaele can (Dex), level) (Wis),
 
-|  | Hit | Base Attack | Fort | Ref | Will |
+| Level | Hit<br>Dice | Base Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save |
 | 1st<br>2nd | 1d8<br>2d8 | +1<br>+2 | +2<br>+3 | +2<br>+3 | +2 (8<br>+3 |
 | 3rd | 3d8 | +3 | +3 | +3 | +3 |
 | 4th | 4d8 | +4 | +4 | +4 | +4 |
@@ -10946,33 +10934,33 @@ RAKSHASA
 | Feats: A pixie receives one feat at 1st level. It gains as a bonus feat at 2nd level. After 5th level it gains normally according to its character level, as shown on 2–5: Experience and Level-Dependent Benefits. | magical ability and the ability to ignore most of the spells of enemy casters. While its ability score increases are significant, a rak- shasa’s gifts stem from magic. Its sorcerer abilities progress |
 | Lesser Pixie Powers (Sp): A pixie can use the follow- spell-like abilities once per day: dancing lights, detect | about half as fast as those of a true sorcerer, but its superior base attack bonus, saving throws, and damage reduction |
 
-All of the following are class features of the class.
+All of the following are class features of the pixie monster class.
 
 with composite
 
 Dodge feats Table
 
-ing chaos, detect good, detect evil, detect law, entangle, Table A–41: The Rakshasa
+ing chaos, detect good, detect evil, detect law, entangle, and invisibil- Table A–41: The Rakshasa
 
-|  | Hit | Base Attack Fort Ref |
+|  | Hit | Base Attack Fort Ref Will Skill |
 | --- | --- | --- |
-| Level | Dice | Bonus Save Save Save |
-| 1st | 1d8 | +1 +2 +2 |
+| Level | Dice | Bonus Save Save Save Points |
+| 1st | 1d8 | +1 +2 +2 +2 (8 + Int mod) |
 
-| 2nd | 1d8 | +1 | +2 | +2 |
-| --- | --- | --- | --- | --- |
-| 3rd | 2d8 | +2 | +3 | +3 |
-| 4th | 2d8 | +2 | +3 | +3 |
-| 5th | 3d8 | +3 | +3 | +3 |
-| 6th | 3d8 | +3 | +3 | +3 |
-| 7th | 4d8 | +4 | +4 | +4 |
-| 8th | 4d8 | +4 | +4 | +4 |
-| 9th | 5d8 | +5 | +4 | +4 |
-| 10th | 5d8 | +5 | +4 | +4 |
-| 11th | 6d8 | +6/+1 | +5 | +5 |
-| 12th | 6d8 | +6/+1 | +5 | +5 |
-| 13th | 7d8 | +7/+2 | +5 | +5 |
-| 14th | 7d8 | +7/+2 | +5 | +5 |
+| 2nd | 1d8 | +1 | +2 | +2 | +2 | — |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3rd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |
+| 4th | 2d8 | +2 | +3 | +3 | +3 | — |
+| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod |
+| 6th | 3d8 | +3 | +3 | +3 | +3 | — |
+| 7th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod |
+| 8th | 4d8 | +4 | +4 | +4 | +4 | — |
+| 9th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod |
+| 10th | 5d8 | +5 | +4 | +4 | +4 | — |
+| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod |
+| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — |
+| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod |
+| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — |
 
 Said to be the very embodiment of evil, rakshasas are malevolent and manipulative. They are the masterminds of
 
@@ -10994,30 +10982,6 @@ make up for that. The class’s most significant ability is its
 | 8 | +2 Con, spell immunity (6th) |
 | 8 | +2 Cha, spell immunity (7th) |
 | 9 | DR 15/+3, spell immunity (8th) |
-
-pixie monster
-
-and invisibil-
-
-| Will | Skill |
-| --- | --- |
-|  | Points |
-| +2 | (8 + Int mod) |
-
-| +2 | — |
-| --- | --- |
-| +3 | 8 + Int mod |
-| +3 | — |
-| +3 | 8 + Int mod |
-| +3 | — |
-| +4 | 8 + Int mod |
-| +4 | — |
-| +4 | 8 + Int mod |
-| +4 | — |
-| +5 | 8 + Int mod |
-| +5 | — |
-| +5 | 8 + Int mod |
-| +5 | — |
 
 immunity to most spells, which starts out at very low power but climbs rapidly in the highest levels of the class.
 
@@ -11310,53 +11274,32 @@ on attack rolls, the DC increases by that amount.) The giant must be ready for a
 
 succubi are still powerful creatures with many abilities at their disposal. They make good characters for players who
 
-want to play spellcasters still have a few tricks undead appear.
+want to play spellcasters that rely on enchantment effects and still have a few tricks when unseduceable creatures such as undead appear.
 
-Succubi are powerful energy resistances, ability score modifiers, language and sometimes resistance starts at
-
-Table A–46: The Succubus Hit
-
-| Level | Dice |
-| --- | --- |
-| 1st | 1d8 |
-
-| 2nd | 2d8 |
-| --- | --- |
-| 3rd | 2d8 |
-| 4th | 3d8 |
-| 5th | 3d8 |
-| 6th | 4d8 |
-| 7th | 4d8 |
-| 8th | 5d8 |
-| 9th | 5d8 |
-| 10th | 6d8 |
-| 11th | 6d8 |
-| 12th | 6d8 |
-
-The spell-like abilities are awarded at approximately the levels where a sorcerer might acquire their spell equivalents. The ability scores increase over most of the class levels, but the powerful summon balor ability doesn’t appear until the succubus has fully matured.
-
-that rely on enchantment effects and when unseduceable creatures such as
-
-creatures, with spell resistance, nearly a dozen spell-like abilities, good and the ability to converse in any summon a balor. The energy Racial Traits a low value and scales up over ten levels. • Starting Ability Score Adjustments: +2 Dex, +6 Cha. Succubi are lithe and very charming.
+Succubi are powerful creatures, with spell resistance, energy resistances, nearly a dozen spell-like abilities, good ability score modifiers, and the ability to converse in any language and sometimes summon a balor. The energy Racial Traits resistance starts at a low value and scales up over ten levels. • Starting Ability Score Adjustments: +2 Dex, +6 Cha. Succubi are lithe and very charming.
 
 - Speed: Succubus land speed is 30 feet.
 
-| Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- |
-| Bonus | Save | Save | Save | Points | CR Special |
-| +1 | +2 | +2 | +2 | (8 + Int mod) × | 4 1 Feat, 2 claws 1d3, alternate form (1), +1 natural armor,<br>resistances (acid 5, cold 5, electricity 5, fire 5),<br>tongues, subtypes (chaotic, evil) |
-| +2 | +3 | +3 | +3 | 8 + Int mod | 2 +2 Int, lesser succubus powers 1/day, telepathy 100 ft. |
-| +2 | +3 | +3 | +3 | — | 2 +2 Cha, fly 50 ft. (average), alternate form (3), |
-|  |  |  |  |  | +3 natural armor |
-| +3 | +3 | +3 | +3 | 8 + Int mod | 3 Feat, +2 Con, lesser succubus powers 3/day |
-| +3 | +3 | +3 | +3 | — | 3 +2 Int, alternate form (any humanoid), +5 natural<br>armor |
-| +4 | +4 | +4 | +4 | 8 + Int mod | 4 +2 Cha, lesser succubus powers at will |
-| +4 | +4 | +4 | +4 | — | 4 +2 Wis, energy drain 1/day, +7 natural armor,<br>resistances (acid 10, cold 10, electricity 10, fire 10) |
-| +5 | +4 | +4 | +4 | 8 + Int mod | 5 +2 Int, succubus powers 1/day |
-| +5 | +4 | +4 | +4 | — | 6 +2 Cha, spell resistance, +9 natural armor |
-| +6/+1 | +5 | +5 | +5 | 8 + Int mod | 6 Feat, +2 Wis, succubus powers 1/day or 3/day,<br>electricity immunity |
-| +6/+1 | +5 | +5 | +5 | — | 7 +2 Str, energy drain at will, DR 10/+2 |
-| +6/+1 | +5 | +5 | +5 | — | 7 Succubus powers 1/day or at will, +4 Cha,<br>summon balor (10%) |
+Table A–46: The Succubus
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
+| 1st | 1d8 | +1 | +2 | +2 | +2 | (8 + Int mod) × | 4 1 Feat, 2 claws 1d3, alternate form (1), +1 natural armor,<br>resistances (acid 5, cold 5, electricity 5, fire 5),<br>tongues, subtypes (chaotic, evil) |
+| 2nd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod | 2 +2 Int, lesser succubus powers 1/day, telepathy 100 ft. |
+| 3rd | 2d8 | +2 | +3 | +3 | +3 | — | 2 +2 Cha, fly 50 ft. (average), alternate form (3), |
+|  |  |  |  |  |  |  | +3 natural armor |
+| 4th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod | 3 Feat, +2 Con, lesser succubus powers 3/day |
+| 5th | 3d8 | +3 | +3 | +3 | +3 | — | 3 +2 Int, alternate form (any humanoid), +5 natural<br>armor |
+| 6th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod | 4 +2 Cha, lesser succubus powers at will |
+| 7th | 4d8 | +4 | +4 | +4 | +4 | — | 4 +2 Wis, energy drain 1/day, +7 natural armor,<br>resistances (acid 10, cold 10, electricity 10, fire 10) |
+| 8th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod | 5 +2 Int, succubus powers 1/day |
+| 9th | 5d8 | +5 | +4 | +4 | +4 | — | 6 +2 Cha, spell resistance, +9 natural armor |
+| 10th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod | 6 Feat, +2 Wis, succubus powers 1/day or 3/day,<br>electricity immunity |
+| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 7 +2 Str, energy drain at will, DR 10/+2 |
+| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 7 Succubus powers 1/day or at will, +4 Cha,<br>summon balor (10%) |
+
+The spell-like abilities are awarded at approximately the levels where a sorcerer might acquire their spell equivalents. The ability scores increase over most of the class levels, but the powerful summon balor ability doesn’t appear until the succubus has fully matured.
 
 - Darkvision: Succubi can see in the dark up to 60 feet.
 - Poison Immunity: Succubi are native to a plane where poison is omnipresent.
@@ -12048,117 +11991,97 @@ Template HD Type: If a template changes the Hit Die type of the base creature, t
 
 Template Creature Type: If a template changes the base creature’s type, this column shows the new creature type.
 
-Table A–54: Monsters Compiled by Name Level Starting
+Table A–54: Monsters Compiled by Name
 
-| Name | Type | HD | Adj. | ECL | Str |
-| --- | --- | --- | --- | --- | --- |
-| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 |
-| Athach | Aberration | 14d8 | +5 | 19 | +16 |
-| Azer | Outsider | 2d8 | +4 | 6 | +2 |
-| Barghest | Outsider | 6d8 | +6 | 12 | +6 |
-| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 |
-| Belker | Elemental | 7d8 | +5 | 12 | +4 |
-| Bugbear | Humanoid | 3d8 | +1 | 4 | +4 |
-| Celestial |  |  |  |  |  |
-| Astral deva | Outsider | 12d8 | +8 | 20 | +10 |
-| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 |
-| Ghaele (eladrin) | Outsider | 10d8 | +10 | 20 | +14 |
-| Hound archon | Outsider | 6d8 | +5 | 11 | +4 |
-| Trumpet archon | Outsider | 12d8 | +8 | 20 | +10 |
-| Centaur | Monst. hum. | 4d8 | +2 | 6 | +8 |
-| Demon |  |  |  |  |  |
-| Dretch | Outsider | 2d8 | +3 | 5 | +0 |
-| Quasit | Outsider | 3d8 | +5 | 8 | –2 |
-| Succubus | Outsider | 6d8 | +6 | 12 | +2 |
-| Vrock | Outsider | 8d8 | +8 | 16 | +8 |
-| Devil |  |  |  |  |  |
-| Barbazu | Outsider | 6d8 | +6 | 12 | +4 |
-| Erinyes | Outsider | 6d8 | +7 | 13 | +4 |
-| Hamatula | Outsider | 9d8 | +5 | 14 | +6 |
-| Imp | Outsider | 3d8 | +4 | 7 | +0 |
-| Kyton | Outsider | 8d8 | +6 | 14 | +2 |
-| Osyluth | Outsider | 5d8 | +7 | 12 | +10 |
-| Doppelganger | Monst. hum. | 4d8 | +4 | 8 | +2 |
-| Drider | Aberration | 6d8 | +4 | 10 | +4 |
-| Elemental, air |  |  |  |  |  |
-| Large | Elemental | 8d8 | +6 | 14 | +4 |
-| Medium | Elemental | 4d8 | +4 | 8 | +2 |
-| Small | Elemental | 2d8 | +4 | 6 | +0 |
-| Elemental, earth |  |  |  |  |  |
-| Large | Elemental | 8d8 | +5 | 13 | +14 |
-| Medium | Elemental | 4d8 | +4 | 8 | +10 |
-| Small | Elemental | 2d8 | +4 | 6 | +6 |
-| Elemental, fire |  |  |  |  |  |
-| Large | Elemental | 8d8 | +6 | 14 | +4 |
-| Medium | Elemental | 4d8 | +4 | 8 | +2 |
-| Small | Elemental | 2d8 | +4 | 6 | +0 |
-| Elemental, water |  |  |  |  |  |
-| Large | Elemental | 8d8 | +5 | 13 | +10 |
-| Medium | Elemental | 4d8 | +4 | 8 | +6 |
-| Small | Elemental | 2d8 | +4 | 6 | +4 |
-
-BAB Fort
-
-| +2 | +3 |
-| --- | --- |
-| +8 | +4 |
-| +2 | +3 |
-| +6 | +5 |
-| +8 | +6 |
-| +4 | +2 |
-| +2 | +1 |
-| +12 | +8 |
-| +7 | +5 |
-| +10 | +7 |
-| +6 | +5 |
-| +12 | +8 |
-| +3 | +1 |
-| +3 | +3 |
-| +5 | +3 |
-| +6 | +5 |
-| +8 | +6 |
-| +6 | +5 |
-| +6 | +5 |
-| +9 | +6 |
-| +5 | +3 |
-| +8 | +6 |
-| +4 | +4 |
-| +3 | +4 |
-| +3 | +2 |
-| +5 | +2 |
-| +3 | +1 |
-| +2 | +0 |
-| +5 | +6 |
-| +3 | +4 |
-| +2 | +3 |
-| +5 | +2 |
-| +3 | +1 |
-| +2 | +0 |
-| +5 | +6 |
-| +3 | +4 |
-| +2 | +3 |
+|  |  |  | Level | Starting |  |  |  |  |  |  | Good |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha | Save |
+| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 | +4 | +4 | +4 | +2 | +4 | Fort, Ref |
+| Athach | Aberration | 14d8 | +5 | 19 | +16 | +2 | +10 | –4 | +2 | –4 | Will |
+| Azer | Outsider | 2d8 | +4 | 6 | +2 | +2 | +2 | +2 | +2 | –2 | All |
+| Barghest | Outsider | 6d8 | +6 | 12 | +6 | +4 | +2 | +4 | +4 | +4 | All |
+| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 | +4 | +4 | +8 | +8 | +8 | All |
+| Belker | Elemental | 7d8 | +5 | 12 | +4 | +10 | +2 | –4 | +0 | +0 | Ref |
+| Bugbear | Humanoid | 3d8 | +1 | 4 | +4 | +2 | +2 | +0 | +0 | –2 | Ref |
+| Celestial |  |  |  |  |  |  |  |  |  |  |  |
+| Astral deva | Outsider | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 | +8 | +10 | All |
+| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 | +6 | +2 | +4 | +6 | +6 | All |
+| Ghaele (eladrin) | Outsider | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 | +6 | +6 | All |
+| Hound archon | Outsider | 6d8 | +5 | 11 | +4 | +0 | +0 | +0 | +2 | +2 | All |
+| Trumpet archon | Outsider | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 | +6 | +6 | All |
+| Centaur | Monst. hum. | 4d8 | +2 | 6 | +8 | +4 | +4 | –2 | +2 | +0 | Ref, Will |
+| Demon |  |  |  |  |  |  |  |  |  |  |  |
+| Dretch | Outsider | 2d8 | +3 | 5 | +0 | +0 | +0 | –6 | +0 | +0 | All |
+| Quasit | Outsider | 3d8 | +5 | 8 | –2 | +6 | +0 | +0 | +2 | +0 | All |
+| Succubus | Outsider | 6d8 | +6 | 12 | +2 | +2 | +2 | +6 | +4 | +10 | All |
+| Vrock | Outsider | 8d8 | +8 | 16 | +8 | +4 | +6 | +4 | +4 | +2 | All |
+| Devil |  |  |  |  |  |  |  |  |  |  |  |
+| Barbazu | Outsider | 6d8 | +6 | 12 | +4 | +0 | +2 | –4 | +0 | +0 | All |
+| Erinyes | Outsider | 6d8 | +7 | 13 | +4 | +2 | +2 | +4 | +4 | +10 | All |
+| Hamatula | Outsider | 9d8 | +5 | 14 | +6 | +0 | +2 | +2 | +4 | +0 | All |
+| Imp | Outsider | 3d8 | +4 | 7 | +0 | +6 | +0 | +0 | +2 | +0 | All |
+| Kyton | Outsider | 8d8 | +6 | 14 | +2 | +0 | +2 | –4 | +0 | +2 | All |
+| Osyluth | Outsider | 5d8 | +7 | 12 | +10 | +0 | +4 | +4 | +4 | +4 | All |
+| Doppelganger | Monst. hum. | 4d8 | +4 | 8 | +2 | +2 | +2 | +2 | +4 | +2 | All |
+| Drider | Aberration | 6d8 | +4 | 10 | +4 | +4 | +6 | +4 | +6 | +6 | Will |
+| Elemental, air |  |  |  |  |  |  |  |  |  |  |  |
+| Large | Elemental | 8d8 | +6 | 14 | +4 | +14 | +6 | –4 | +0 | +0 | Ref |
+| Medium | Elemental | 4d8 | +4 | 8 | +2 | +10 | +4 | –6 | +0 | +0 | Ref |
+| Small | Elemental | 2d8 | +4 | 6 | +0 | +6 | +0 | –6 | +0 | +0 | Ref |
+| Elemental, earth |  |  |  |  |  |  |  |  |  |  |  |
+| Large | Elemental | 8d8 | +5 | 13 | +14 | –2 | +8 | –4 | +0 | +0 | Fort |
+| Medium | Elemental | 4d8 | +4 | 8 | +10 | –2 | +6 | –6 | +0 | +0 | Fort |
+| Small | Elemental | 2d8 | +4 | 6 | +6 | –2 | +2 | –6 | +0 | +0 | Fort |
+| Elemental, fire |  |  |  |  |  |  |  |  |  |  |  |
+| Large | Elemental | 8d8 | +6 | 14 | +4 | +10 | +6 | –4 | +0 | +0 | Ref |
+| Medium | Elemental | 4d8 | +4 | 8 | +2 | +6 | +4 | –6 | +0 | +0 | Ref |
+| Small | Elemental | 2d8 | +4 | 6 | +0 | +2 | +0 | –6 | +0 | +0 | Ref |
+| Elemental, water |  |  |  |  |  |  |  |  |  |  |  |
+| Large | Elemental | 8d8 | +5 | 13 | +10 | +4 | +8 | –4 | +0 | +0 | Fort |
+| Medium | Elemental | 4d8 | +4 | 8 | +6 | +2 | +6 | –6 | +0 | +0 | Fort |
+| Small | Elemental | 2d8 | +4 | 6 | +4 | +0 | +2 | –6 | +0 | +0 | Fort |
 
 ## APPENDIX 2
 
-Good
-
-Nat. Skill Dex Con Int Wis Cha Save Ref Will Armor Points Feats Source +3 +3 +1 (2 + Int mod) × 6 2 Advanced +4 +4 +4 +2 +4 Fort, Ref
-
-+4 +9 +8 (2 + Int mod) × 17 5 Advanced +2 +10 –4 +2 –4 Will +3 +3 +6 (8 + Int mod) × 5 1 Intermediate +2 +2 +2 +2 –2 All +5 +5 +6 (8 + Int mod) × 9 3 Advanced +4 +2 +4 +4 +4 All +6 +6 +9 (8 + Int mod) × 12 4 Advanced +4 +4 +8 +8 +8 All +5 +2 +8 (2 + Int mod) × 10 3 Advanced +10 +2 –4 +0 +0 Ref +3 +1 +3 (2 + Int mod) × 6 2 Introductory +2 +2 +0 +0 –2 Ref
-
-+8 +8 +15 (8 + Int mod) × 15 4 Advanced +8 +8 +8 +8 +10 All +5 +5 +8 (8 + Int mod) × 10 5 Advanced +6 +2 +4 +6 +6 All +7 +7 +8 (8 + Int mod) × 13 4 Advanced +2 +4 +6 +6 +6 All +5 +5 +9 (8 + Int mod) × 9 3 Advanced +0 +0 +0 +2 +2 All +8 +8 +14 (8 + Int mod) × 15 5 Advanced +6 +2 +6 +6 +6 All +4 +4 +2 (2 + Int mod) × 7 2 Introductory +4 +4 –2 +2 +0 Ref, Will
-
-+3 +3 +5 (8 + Int mod) × 5 1 Advanced +0 +0 –6 +0 +0 All +3 +3 +3 (8 + Int mod) × 6 2 Advanced +6 +0 +0 +2 +0 All +5 +5 +9 (8 + Int mod) × 9 3 Advanced +2 +2 +6 +4 +10 All +6 +6 +14 (8 + Int mod) × 11 3 Advanced +4 +6 +4 +4 +2 All
-
-+5 +5 +7 (8 + Int mod) × 9 3 Advanced +0 +2 –4 +0 +0 All +5 +5 +9 (8 + Int mod) × 9 3 Advanced +2 +2 +4 +4 +10 All +6 +6 +12 (8 + Int mod) × 12 4 Advanced +0 +2 +2 +4 +0 All +3 +3 +3 (8 + Int mod) × 6 2 Advanced +6 +0 +0 +2 +0 All +6 +6 +8 (8 + Int mod) × 11 3 Advanced +0 +2 –4 +0 +2 All +4 +4 +8 (8 + Int mod) × 8 2 Advanced +0 +4 +4 +4 +4 All +4 +4 +4 (2 + Int mod) × 7 2 Advanced +2 +2 +2 +4 +2 All +2 +5 +6 (2 + Int mod) × 9 3 Advanced +4 +6 +4 +6 +6 Will
-
-+6 +2 +4 (2 + Int mod) × 11 3 Advanced +14 +6 –4 +0 +0 Ref +4 +1 +3 (2 + Int mod) × 7 2 Advanced +10 +4 –6 +0 +0 Ref +3 +0 +3 (2 + Int mod) × 5 1 Advanced +6 +0 –6 +0 +0 Ref
-
-+2 +2 +10 (2 + Int mod) × 11 3 Advanced –2 +8 –4 +0 +0 Fort +1 +1 +9 (2 + Int mod) × 7 2 Advanced –2 +6 –6 +0 +0 Fort +0 +0 +7 (2 + Int mod) × 5 1 Advanced –2 +2 –6 +0 +0 Fort
-
-+6 +2 +4 (2 + Int mod) × 11 3 Advanced +10 +6 –4 +0 +0 Ref +4 +1 +3 (2 + Int mod) × 7 2 Advanced +6 +4 –6 +0 +0 Ref +3 +0 +3 (2 + Int mod) × 5 1 Advanced +2 +0 –6 +0 +0 Ref
-
-+2 +2 +9 (2 + Int mod) × 11 3 Advanced +4 +8 –4 +0 +0 Fort +1 +1 +8 (2 + Int mod) × 7 2 Advanced +2 +6 –6 +0 +0 Fort +0 +0 +6 (2 + Int mod) × 5 1 Advanced +0 +2 –6 +0 +0 Fort
+| BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- |
+| +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
+| +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
+| +2 | +3 | +3 | +3 | +6 (8 + Int mod) × 5 | 1 Intermediate |
+| +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
+| +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
+| +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
+| +2 | +1 | +3 | +1 | +3 (2 + Int mod) × 6 | 2 Introductory |
+| +12 | +8 | +8 | +8 | +15 (8 + Int mod) × 15 | 4 Advanced |
+| +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 5 Advanced |
+| +10 | +7 | +7 | +7 | +8 (8 + Int mod) × 13 | 4 Advanced |
+| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +12 | +8 | +8 | +8 | +14 (8 + Int mod) × 15 | 5 Advanced |
+| +3 | +1 | +4 | +4 | +2 (2 + Int mod) × 7 | 2 Introductory |
+| +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 5 | 1 Advanced |
+| +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
+| +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
+| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
+| +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
+| +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
+| +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
+| +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
+| +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
+| +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +3 | +0 | +0 | +7 (2 + Int mod) × 5 | 1 Advanced |
+| +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
+| +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
 
 Table A–54: Monsters Compiled by Name (cont.) Level Starting
 
@@ -12211,62 +12134,51 @@ Table A–54: Monsters Compiled by Name (cont.) Level Starting
 | Locathah | Humanoid | 2d8 | +1 | 3 | +0 | +2 |
 | Magmin | Elemental | 2d8 | +4 | 6 | –2 | +2 |
 
-Good Con Int Wis Cha Save BAB Fort Ref Will Armor
-
-+0 –2 +0 +0 Fort +0 +2 +0 +0 –2 +2 +0 –2 Fort +0 +2 +0 +0 –2 +2 +0 +0 Fort +0 +2 +0 +0 –2 +0 +0 +0 Fort +0 +2 +0 +0 +0 –2 +0 +0 Fort +0 +2 +0 +0 –2 –2 +0 –2 Fort +0 +2 +0 +0 +2 –4 +4 –2 Will +3 +1 +4 +1 +4 –4 +0 +0 Fort +6 +7 +3 +3 +8 –4 +0 –4 Fort, Ref +4 +4 +4 +1 +4 +4 +4 +4 All +6 +5 +5 +5 +4 +4 +4 +4 All +9 +7 +7 +7 +4 +2 +4 +4 All +9 +7 +7 +7 +2 +4 +4 +2 All +6 +5 +5 +5
-
-- +2 +4 +6 Will +2 +1 +1 +4
-- +2 +4 +6 Will +1 +0 +0 +3 +10 +0 +0 +0 Fort +10 +9 +5 +5 +10 +0 +0 +0 Fort +9 +9 +4 +4 +8 –4 +0 –4 Fort +8 +8 +4 +4 +8 +0 +0 +0 Fort +9 +9 +4 +4 +8 +0 +0 +4 Fort +9 +9 +4 +4 +2 –2 +0 –2 Fort +1 +3 +0 +0 +0 +0 +0 –2 Fort +1 +2 +0 +0
-- (R) +0 1* None +7 +3 +3 +3 (R) (R) +0 1* None +7 (R) +3 +3
-- (R) +0 1* None +5 +3 +3 +3 (R) (R) +0 1* None +5 (R) +3 +3
-- (R) +0 1* None +9 +4 +4 +4 (R) (R) +0 1* None +9 (R) +4 +4 +14 –8 +2 –2 Fort, Ref +10 +7 +7 +3 +6 –6 +2 –2 Fort, Ref +10 +8 +7 +3 +2 +0 –2 –4 Ref, Will +2 +0 +3 +3 +4 +2 +2 +0 Ref, Will +6 +2 +5 +5 +2 2 +2 +0 Ref, Will +9 +3 +6 +6 +2 +0 +2 +0 Ref, Will +2 +1 +3 +3 +0 –4 +0 +4 Ref, Will +7 +2 +5 +5 +2 +0 +0 +0 Fort +0 +2 +0 +0
-- +0 +2 –4 None +3 +0 +0 +0 (R) +0 +2 –4 None +3 (R) +2 +1 +0 +0 +0 +0 Will +1 +0 +0 +2 +2 +2 +4 –2 Ref, Will +2 +0 +3 +3 +2 +2 +4 +2 Fort, Ref +9 +6 +6 +3 +4 +4 +6 +8 All +6 +5 +5 +5 +2 –2 +0 +0 Ref +1 +0 +3 +0 +0 +2 +2 +0 Fort +1 +3 +0 +0 +0 –2 +0 +0 Ref +2 +0 +3 +0
+| Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat.<br>Armor | Skill<br>Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| –2 | +2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| –2 | +2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| –2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | (As class | 1 Introductory |
+| +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| –2 | –2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 | + Int mod) × 8 | 2 Advanced |
+| +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 | + Int mod) × 13 | 4 Intermediate |
+| +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 | + Int mod) × 7 | 2 Intermediate |
+| +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 | + Int mod) × 10 | 3 Advanced |
+| +4 | +4 | +4 | +4 | All | +9 | +7 | +7 | +7 | +3 (8 | + Int mod) × 13 | 4 Advanced |
+| +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 | + Int mod) × 13 | 4 Advanced |
+| +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 | + Int mod) × 9 | 3 Advanced |
+| — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 | + Int mod) × 7 | 2 Advanced |
+| — | +2 | +4 | +6 | Will | +1 | +0 | +0 | +3 | +2 (4 | + Int mod) × 5 | 1 Advanced |
+| +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 | + Int mod) × 18 | 6 Advanced |
+| +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 | + Int mod) × 17 | 5 Advanced |
+| +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 | + Int mod) ×15 | 5 Intermediate |
+| +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
+| +8 | +0 | +0 | +4 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
+| +2 | –2 | +0 | –2 | Fort | +1 | +3 | +0 | +0 | +1 (2 | + Int mod) × 5 | 1 Introductory |
+| +0 | +0 | +0 | –2 | Fort | +1 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +7<br>+7 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +14 (2<br>+14 (2 | + Int mod) × 14<br>+ Int mod) × 14 | 4 Advanced<br>4 Advanced |
+| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +5<br>+5 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +10 (2<br>+10 (2 | + Int mod) × 12<br>+ Int mod) × 12 | 4 Advanced<br>4 Advanced |
+| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +9<br>+9 | +4<br>(R) | +4<br>+4 | +4<br>+4 | +18 (2<br>+18 (2 | + Int mod) × 17<br>+ Int mod) × 17 | 5 Advanced<br>5 Advanced |
+| +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 | + Int mod) × 13 | 4 Advanced |
+| +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 | + Int mod) × 14 | 3 Advanced |
+| +2 | +0 | –2 | –4 | Ref, Will | +2 | +0 | +3 | +3 | +4 (2 | + Int mod) × 5 | 1 Introductory |
+| +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 | + Int mod) × 10 | 3 Advanced |
+| +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 | + Int mod) × 12 | 4 Advanced |
+| +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 | + Int mod) × 6 | 2 Intermediate |
+| +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 | + Int mod) × 10 | 3 Advanced |
+| +2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| —<br>(R) | +0<br>+0 | +2<br>+2 | –4<br>–4 | None<br>None | +3<br>+3 | +0<br>(R) | +0<br>+2 | +0<br>+1 | +0 (2<br>+0 (2 | + Int mod) × 5<br>+ Int mod) × 5 | 1 Advanced<br>1 Advanced |
+| +0 | +0 | +0 | +0 | Will | +1 | +0 | +0 | +2 | +1 | As class | 1 Introductory |
+| +2 | +2 | +4 | –2 | Ref, Will | +2 | +0 | +3 | +3 | +6 (2 | + Int mod) × 5 | 1 Introductory |
+| +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 | + Int mod) × 12 | 4 Intermediate |
+| +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 | + Int mod) × 10 | 3 Advanced |
+| +2 | –2 | +0 | +0 | Ref | +1 | +0 | +3 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| +0 | +2 | +2 | +0 | Fort | +1 | +3 | +0 | +0 | +3 (2 | + Int mod) × 5 | 1 Introductory |
+| +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 | + Int mod) × 5 | 1 Advanced |
 
 ## 2 XIDNEPPA
-
-| Nat. | Skill |  |
-| --- | --- | --- |
-|  | Points | Feats Source |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | (As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +1 (2 | + Int mod) × 8 | 2 Advanced |
-| +7 (2 | + Int mod) × 13 | 4 Intermediate |
-| +4 (2 | + Int mod) × 7 | 2 Intermediate |
-
-+3 (8 + Int mod) × 10 3 Advanced +3 (8 + Int mod) × 13 4 Advanced +6 (8 + Int mod) × 13 4 Advanced
-
-| +1 (8 + Int mod) × 9 | 3 Advanced |
-| --- | --- |
-| +4 (4 + Int mod) × 7 | 2 Advanced |
-| +2 (4 + Int mod) × 5 | 1 Advanced |
-
-+8 (2 + Int mod) × 18 6 Advanced +9 (2 + Int mod) × 17 5 Advanced +9 (2 + Int mod) ×15 5 Intermediate +11 (2 + Int mod) × 17 5 Advanced +11 (2 + Int mod) × 17 5 Advanced
-
-| +1 (2 + Int mod) × 5 | 1 Introductory |
-| --- | --- |
-| +0 As class | 1 Introductory |
-
-+14 (2 + Int mod) × 14 4 Advanced +14 (2 + Int mod) × 14 4 Advanced +10 (2 + Int mod) × 12 4 Advanced +10 (2 + Int mod) × 12 4 Advanced +18 (2 + Int mod) × 17 5 Advanced +18 (2 + Int mod) × 17 5 Advanced +10 (2 + Int mod) × 13 4 Advanced +6 (2 + Int mod) × 14 3 Advanced +4 (2 + Int mod) × 5 1 Introductory +10 (2 + Int mod) × 10 3 Advanced +11 (2 + Int mod) × 12 4 Advanced
-
-| +3 (2 + Int mod) × 6 | 2 Intermediate |
-| --- | --- |
-| +1 (2 + Int mod) × 10 | 3 Advanced |
-| +0 As class | 1 Introductory |
-| +0 (2 + Int mod) × 5 | 1 Advanced |
-| +0 (2 + Int mod) × 5 | 1 Advanced |
-| +1 As class | 1 Introductory |
-| +6 (2 + Int mod) × 5 | 1 Introductory |
-
-+5 (2 + Int mod) × 12 4 Intermediate +5 (8 + Int mod) × 10 3 Advanced
-
-| +5 (2 + Int mod) × 5 | 1 Introductory |
-| --- | --- |
-| +3 (2 + Int mod) × 5 | 1 Introductory |
-| +2 (2 + Int mod) × 5 | 1 Advanced |
 
 Table A–54: Monsters Compiled by Name (cont.)
 
@@ -12322,101 +12234,53 @@ Planetouched
 | Troglodyte | Humanoid | 2d8 | +2 | 4 | +0 | –2 | +4 | –2 | +0 | +0 | Fort |
 | Troll | Giant | 6d8 | +5 | 11 | +12 | +4 | +12 | –4 | –2 | –4 | Fort |
 
-BAB Fort
-
-| +4 | +2 |
-| --- | --- |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +3 | +3 |
-| +0 | +2 |
-| +6 | +2 |
-| +5 | +2 |
-| +3 | +2 |
-| +2 | +4 |
-| +2 | +4 |
-| +2 | +4 |
-| +0 | +2 |
-| +3 | +4 |
-
-| +1 | +2 |
-| --- | --- |
-| +1 | +2 |
-| +7 | +5 |
-| +1 | +3 |
-| +1 | +3 |
-| +4 | +3 |
-| +2 | +1 |
-| +1 | +1 |
-| +5 | +6 |
-| +1 | +0 |
-| +7 | +6 |
-| +10 | +7 |
-| +8 | +6 |
-| +6 | +5 |
-| +2 | +0 |
-| +1 | +0 |
-| +1 | +0 |
-| +3 | +5 |
-| +3 | +3 |
-| +1 | +3 |
-| +3 | +5 |
-
 ## APPENDIX 2
 
-|  |  | Nat. | Skill |  |
-| --- | --- | --- | --- | --- |
-| Ref | Will | Armor | Points | Feats Source |
-| +5 | +5 | +3 (2 | + Int mod) × 9 | 3 Intermediate |
-| +3 | +3 | +3 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +6 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +4 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +4 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +4 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +5 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +6 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +4 (2 | + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +5 (2 | + Int mod) × 6 | 2 Intermediate |
-| +0 | +0 | +0 | As class | 1 Introductory |
-| +2 | +6 | +3 (2 | + Int mod) × 11 | 3 Advanced |
-| +5 | +5 | +5 (2 | + Int mod) × 9 | 3 Introductory |
-| +2 | +5 | +8 (4 | + Int mod) × 11 | 3 Advanced |
-| +1 | +1 | +5 (2 | + Int mod) × 7 | 2 Introductory |
-| +1 | +1 | +5 (2 | + Int mod) × 8 | 2 Intermediate |
-| +1 | +1 | +5 (2 | + Int mod) × 7 | 2 Introductory |
-| +0 | +0 | +0 | As class | 1 Introductory |
-| +4 | +4 | +5 (2 | + Int mod) × 8 | 2 Advanced |
+| BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- |
+| +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
+| +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
+| +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
+| +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
+| +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
+| +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
+| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
+| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
+| +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
 
-| +2 | +2 | +0 | As class | 1 Introductory |
-| --- | --- | --- | --- | --- |
-| +2 | +2 | +0 | As class | 1 Introductory |
-| +5 | +5 | +9 (8 | + Int mod) × 10 | 3 Advanced |
-| +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +3 | +3 | +7 (8 | + Int mod) × 6 | 2 Intermediate |
-| +4 | +4 | +4 (6 | + Int mod) × 8 | 2 Intermediate |
-| +1 | +3 | +0 (4 | + Int mod) × 6 | 2 Advanced |
-| +2 | +2 | +11 (2 | + Int mod) × 11 | 3 Advanced |
-| +0 | +3 | +2 (2 | + Int mod) × 5 | 1 Introductory |
-| +6 | +6 | +7 (8 | + Int mod) × 11 | 3 Intermediate |
-| +7 | +7 | +11 (8 | + Int mod) × 13 | 4 Intermediate |
-| +6 | +6 | +10 (8 | + Int mod) × 12 | 4 Intermediate |
-| +5 | +5 | +6 (8 | + Int mod) × 10 | 3 Intermediate |
-| +2 | +2 | +2 | As class | 1 Intermediate |
-| +2 | +2 | +0 | As class | 1 Intermediate |
-| +2 | +2 | +1 | As class | 1 Intermediate |
-| +2 | +2 | +13 (2 | + Int mod) × 10 | 3 Advanced |
-| +3 | +3 | +6 (8 | + Int mod) × 6 | 2 Intermediate |
-| +0 | +0 | +6 (2 | + Int mod) × 5 | 1 Introductory |
-| +2 | +2 | +7 (2 | + Int mod) × 9 | 3 Intermediate |
+| +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
+| --- | --- | --- | --- | --- | --- | --- |
+| +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
+| +7 | +5 | +5 | +5 | +9 (8 | + Int mod) × 10 | 3 Advanced |
+| +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| +4 | +3 | +3 | +3 | +7 (8 | + Int mod) × 6 | 2 Intermediate |
+| +2 | +1 | +4 | +4 | +4 (6 | + Int mod) × 8 | 2 Intermediate |
+| +1 | +1 | +1 | +3 | +0 (4 | + Int mod) × 6 | 2 Advanced |
+| +5 | +6 | +2 | +2 | +11 (2 | + Int mod) × 11 | 3 Advanced |
+| +1 | +0 | +0 | +3 | +2 (2 | + Int mod) × 5 | 1 Introductory |
+| +7 | +6 | +6 | +6 | +7 (8 | + Int mod) × 11 | 3 Intermediate |
+| +10 | +7 | +7 | +7 | +11 (8 | + Int mod) × 13 | 4 Intermediate |
+| +8 | +6 | +6 | +6 | +10 (8 | + Int mod) × 12 | 4 Intermediate |
+| +6 | +5 | +5 | +5 | +6 (8 | + Int mod) × 10 | 3 Intermediate |
+| +2 | +0 | +2 | +2 | +2 | As class | 1 Intermediate |
+| +1 | +0 | +2 | +2 | +0 | As class | 1 Intermediate |
+| +1 | +0 | +2 | +2 | +1 | As class | 1 Intermediate |
+| +3 | +5 | +2 | +2 | +13 (2 | + Int mod) × 10 | 3 Advanced |
+| +3 | +3 | +3 | +3 | +6 (8 | + Int mod) × 6 | 2 Intermediate |
+| +1 | +3 | +0 | +0 | +6 (2 | + Int mod) × 5 | 1 Introductory |
+| +3 | +5 | +2 | +2 | +7 (2 | + Int mod) × 9 | 3 Intermediate |
 
 Table A–54: Monsters Compiled by Name (cont.)
 
@@ -12474,63 +12338,20 @@ Level Starting
 | Air | Elemental | 2d8 | +4 | 6 | +0 |
 | Earth | Elemental | 2d8 | +4 | 6 | +6 |
 
-Good Dex Con Int Wis Cha Save BAB Fort Ref Will Armor +4 +12 –4 –2 –4 Fort +3 +5 +2 +2 +2 +9 –2 +0 +2 Will +5 +2 +2 +6
+|  |  | Good |  | Nat. Skill |
+| --- | --- | --- | --- | --- |
+| Dex Con | Int | Wis Cha Save BAB Fort Ref | Will | Armor Points Feats Source |
+| +4 +12 | –4 | –2 –4 Fort +3 +5 +2 | +2 | +7 (2 + Int mod) × 9 3 Intermediate |
+| +2 +9 | –2 | +0 +2 Will +5 +2 +2 | +6 | +7 (2 + Int mod) × 11 3 Advanced |
+| +2 +6 | +8 | +8 +6 Ref, Will +8 +3 +6 | +6 | +10 (2 + Int mod) × 12 4 Advanced |
+| +2 +2 | +8 | +8 +6 Ref, Will +7 +2 +5 | +5 | +1 (2 + Int mod) × 10 3 Advanced |
+| +2 +0 | +8 | +8 +6 Ref, Will +6 +2 +5 | +5 | +1 (2 + Int mod) × 9 3 Advanced |
 
-+2 +6 +8 +8 +6 Ref, Will +8 +3 +6 +6 +2 +2 +8 +8 +6 Ref, Will +7 +2 +5 +5 +2 +0 +8 +8 +6 Ref, Will +6 +2 +5 +5
+Good Nat. Skill Dex Con Int Wis Cha Save BAB Fort Ref Will Armor Points Feats Source +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 +2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 +0 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 –2 +0 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +0 +0 +0 –2 Fort +1 +2 +0 +0 +0 As class 1 Introductory +2 +0 +0 +0 +0 Will +1 +0 +0 +2 +1 As class 1 Introductory +0 +0 –2 –2 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +2 +0 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +2 +0 +0 +2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +0 +0 +0 +2 +2 All +1 +2 +2 +2 +0 As class 1 Introductory +2 +0 +2 +0 –2 All +1 +2 +2 +2 +0 As class 1 Introductory +2 –2 +2 +0 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +0 +2 –2 +0 –2 Fort +1 +3 +0 +0 +1 (2 + Int mod) × 5 1 Introductory +0 +2 –2 +0 +0 Ref +1 +0 +3 +0 +5 (2 + Int mod) × 5 1 Introductory +2 +0 +2 +2 +0 Fort +1 +3 +0 +0 +3 (2 + Int mod) × 5 1 Introductory +2 +2 +0 +0 –2 Ref +2 +1 +3 +1 +3 (2 + Int mod) × 6 2 Introductory +2 +2 +0 –2 –4 Ref, Will +2 +0 +3 +3 +4 (2 + Int mod) × 5 1 Introductory +0 +2 +2 +4 –2 Ref, Will +2 +0 +3 +3 +6 (2 + Int mod) × 5 2 Introductory +8 +2 +0 +2 +4 Ref, Will +2 +0 +2 +2 +2 As class 1 Intermediate +6 +0 +2 +2 +8 Ref, Will +1 +0 +2 +2 +0 As class 1 Intermediate –2 +4 –2 +0 +0 Fort +1 +3 +0 +0 +6 (2 + Int mod) × 5 1 Introductory +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +5 (2 + Int mod) × 5 1 Introductory +0 +0 –6 +0 +0 All +3 +3 +3 +3 +5 (8 + Int mod) × 5 1 Advanced +4 — +2 +4 +6 Will +1 +0 +0 +3 +2 (4 + Int mod) × 5 1 Advanced +4 — +0 +2 –4 None +3 +0 +0 +0 +0 (2 + Int mod) × 5 1 Advanced +4 (R) +0 +2 –4 None +3 (R) +2 +1 +0 (2 + Int mod) × 5 1 Advanced +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +5 (2 + Int mod) × 5 1 Introductory +2 +2 +0 +0 –4 Will +1 +0 +0 +3 +2 (2 + Int mod) × 5 1 Introductory +8 +0 +6 +4 +6 Ref, Will +1 +0 +2 +2 +1 As class 1 Intermediate +0 +2 +2 +2 +0 All +3 +3 +3 +3 +6 (8 + Int mod) × 6 2 Intermediate +2 +2 +2 +2 –2 All +2 +3 +3 +3 +6 (8 + Int mod) × 5 1 Intermediate +4 +4 –2 +2 +0 Ref, Will +3 +1 +4 +4 +2 (2 + Int mod) × 7 2 Introductory
 
-Good Dex Con Int Wis Cha Save BAB Fort Ref Will Armor +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +2 –2 +2 +0 +0 Fort +0 +2 +0 +0 +2 –2 +0 +0 +0 Fort +0 +2 +0 +0 +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +2 –2 –2 +0 –2 Fort +0 +2 +0 +0 +2 +0 +0 +0 –2 Fort +1 +2 +0 +0 +2 +0 +0 +0 +0 Will +1 +0 +0 +2 +0 +0 –2 –2 –2 Fort +0 +2 +0 +0 +2 +2 +0 +0 +0 Fort +0 +2 +0 +0 +2 +2 +0 +0 +2 Fort +0 +2 +0 +0 +0 +0 +0 +2 +2 All +1 +2 +2 +2 +2 +0 +2 +0 –2 All +1 +2 +2 +2 +2 –2 +2 +0 –2 Fort +0 +2 +0 +0 +0 +2 –2 +0 –2 Fort +1 +3 +0 +0 +0 +2 –2 +0 +0 Ref +1 +0 +3 +0 +2 +0 +2 +2 +0 Fort +1 +3 +0 +0 +2 +2 +0 +0 –2 Ref +2 +1 +3 +1 +2 +2 +0 –2 –4 Ref, Will +2 +0 +3 +3 +0 +2 +2 +4 –2 Ref, Will +2 +0 +3 +3 +8 +2 +0 +2 +4 Ref, Will +2 +0 +2 +2 +6 +0 +2 +2 +8 Ref, Will +1 +0 +2 +2 –2 +4 –2 +0 +0 Fort +1 +3 +0 +0 +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +0 +0 –6 +0 +0 All +3 +3 +3 +3 +4 — +2 +4 +6 Will +1 +0 +0 +3 +4 — +0 +2 –4 None +3 +0 +0 +0 +4 (R) +0 +2 –4 None +3 (R) +2 +1 +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +2 +2 +0 +0 –4 Will +1 +0 +0 +3 +8 +0 +6 +4 +6 Ref, Will +1 +0 +2 +2 +0 +2 +2 +2 +0 All +3 +3 +3 +3 +2 +2 +2 +2 –2 All +2 +3 +3 +3 +4 +4 –2 +2 +0 Ref, Will +3 +1 +4 +4
-
-+6 +0 –6 +0 +0 Ref +2 +0 +3 +0 –2 +2 –6 +0 +0 Fort +2 +3 +0 +0
++6 +0 –6 +0 +0 Ref +2 +0 +3 +0 +3 (2 + Int mod) × 5 1 Advanced –2 +2 –6 +0 +0 Fort +2 +3 +0 +0 +7 (2 + Int mod) × 5 1 Advanced
 
 ## 2 XIDNEPPA
-
-| Nat. Skill |  |
-| --- | --- |
-| Points | Feats Source |
-| +7 (2 + Int mod) × 9 | 3 Intermediate |
-
-+7 (2 + Int mod) × 11 3 Advanced
-
-+10 (2 + Int mod) × 12 4 Advanced +1 (2 + Int mod) × 10 3 Advanced +1 (2 + Int mod) × 9 3 Advanced
-
-| Nat. | Skill |  |
-| --- | --- | --- |
-|  | Points | Feats Source |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +1 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +0 | As class | 1 Introductory |
-| +1 (2 | + Int mod) × 5 | 1 Introductory |
-| +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +3 (2 | + Int mod) × 5 | 1 Introductory |
-| +3 (2 | + Int mod) × 6 | 2 Introductory |
-| +4 (2 | + Int mod) × 5 | 1 Introductory |
-| +6 (2 | + Int mod) × 5 | 2 Introductory |
-| +2 | As class | 1 Intermediate |
-| +0 | As class | 1 Intermediate |
-| +6 (2 | + Int mod) × 5 | 1 Introductory |
-| +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +5 (8 | + Int mod) × 5 | 1 Advanced |
-| +2 (4 | + Int mod) × 5 | 1 Advanced |
-| +0 (2 | + Int mod) × 5 | 1 Advanced |
-| +0 (2 | + Int mod) × 5 | 1 Advanced |
-| +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +2 (2 | + Int mod) × 5 | 1 Introductory |
-| +1 | As class | 1 Intermediate |
-| +6 (8 | + Int mod) × 6 | 2 Intermediate |
-| +6 (8 | + Int mod) × 5 | 1 Intermediate |
-| +2 (2 | + Int mod) × 7 | 2 Introductory |
-| +3 (2 | + Int mod) × 5 | 1 Advanced |
-| +7 (2 | + Int mod) × 5 | 1 Advanced |
 
 Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
@@ -12582,103 +12403,54 @@ Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 | Demon, succubus | Outsider | 6d8 | +6 | 12 | +2 |
 | Devil, barbazu | Outsider | 6d8 | +6 | 12 | +4 |
 
-Dex Con
-
-| +2 | +0 |
-| --- | --- |
-| +0 | +2 |
-| +2 | +0 |
-| +6 | +0 |
-| +6 | +0 |
-| –2 | +2 |
-| +2 | +0 |
-| +6 | +0 |
-| +2 | +0 |
-| +0 | +2 |
-| –2 | +2 |
-| +2 | +0 |
-| +0 | +2 |
-| –2 | +4 |
-| –2 | +4 |
-| +4 | +4 |
-| +6 | +0 |
-| +4 | — |
-| +2 | +2 |
-| +2 | +2 |
-| +6 | +0 |
-| +2 | +2 |
-| +10 | +4 |
-| –2 | +6 |
-| +6 | +4 |
-| +2 | +6 |
-| +2 | +2 |
-| +0 | +4 |
-| +6 | +2 |
-| +4 | +8 |
-| +4 | +6 |
-| +4 | +6 |
-| +4 | +0 |
-| +4 | +2 |
-| +4 | — |
-| +0 | +0 |
-| +4 | +2 |
-| +4 | +12 |
-| +4 | +12 |
-| +2 | +0 |
-| +4 | +2 |
-| +10 | +2 |
-| +2 | +2 |
-| +0 | +2 |
-
 ## APPENDIX 2
 
-|  |  |  | Good |  |  |  |  | Nat. Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Int | Wis | Cha | Save | BAB | Fort | Ref | Will | Armor Points | Feats Source |
-| –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
-| –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
-| –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 + Int mod) × 5 | 1 Advanced |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
-| –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| +4 | +2 | +4 | Fort, Rer | +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
-| +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 + Int mod) × 7 | 2 Advanced |
-| +4 | +4 | +2 | All | +4 | +3 | +3 | +3 | +7 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +2 | +2 | Ref, Will | +2 | +1 | +4 | +4 | +4 (6 + Int mod) × 8 | 2 Intermediate |
-| +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +2 | +4 | +2 | All | +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
-| –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
-| –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
-| +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
-| –4 | +0 | –2 | Ref, Will | +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
-| –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 + Int mod) × 8 | 2 Advanced |
-| –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 + Int mod) × 7 | 2 Intermediate |
-| +4 | +6 | +6 | Will | +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
-| –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 + Int mod) × 14 | 3 Advanced |
-| –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
-| +2 | +2 | +4 | Ref, Will | +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
-| –4 | +2 | +2 | Will | +1 | +1 | +1 | +3 | +0 (4 + Int mod) × 7 | 2 Advanced |
-| +0 | +2 | +2 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 + Int mod) × 9 | 3 Advanced |
-| –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
-| –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
-| +8 | +8 | +6 | Ref, Will | +6 | +2 | +5 | +5 | +1 (2 + Int mod) × 9 | 3 Advanced |
-| +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
-| –4 | +0 | +0 | Ref | +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
-| +6 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| –4 | +0 | +0 | All | +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
+| Dex | Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +2 | +0 | –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| +0 | +2 | –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
+| +2 | +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 + Int mod) × 5 | 1 Advanced |
+| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
+| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
+| –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
+| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
+| –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
+| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
+| –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| +4 | +4 | +4 | +2 | +4 | Fort, Rer | +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
+| +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| +4 | — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 + Int mod) × 7 | 2 Advanced |
+| +2 | +2 | +4 | +4 | +2 | All | +4 | +3 | +3 | +3 | +7 (8 + Int mod) × 6 | 2 Intermediate |
+| +2 | +2 | +2 | +2 | +2 | Ref, Will | +2 | +1 | +4 | +4 | +4 (6 + Int mod) × 8 | 2 Intermediate |
+| +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| +2 | +2 | +2 | +4 | +2 | All | +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
+| +10 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| –2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
+| +6 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
+| +2 | +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| +0 | +4 | –4 | +0 | –2 | Ref, Will | +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
+| +6 | +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 + Int mod) × 8 | 2 Advanced |
+| +4 | +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 + Int mod) × 7 | 2 Intermediate |
+| +4 | +6 | +4 | +6 | +6 | Will | +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
+| +4 | +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 + Int mod) × 14 | 3 Advanced |
+| +4 | +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
+| +4 | +2 | +2 | +2 | +4 | Ref, Will | +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
+| +4 | — | –4 | +2 | +2 | Will | +1 | +1 | +1 | +3 | +0 (4 + Int mod) × 7 | 2 Advanced |
+| +0 | +0 | +0 | +2 | +2 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +4 | +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 + Int mod) × 9 | 3 Advanced |
+| +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
+| +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
+| +2 | +0 | +8 | +8 | +6 | Ref, Will | +6 | +2 | +5 | +5 | +1 (2 + Int mod) × 9 | 3 Advanced |
+| +4 | +2 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
+| +10 | +2 | –4 | +0 | +0 | Ref | +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
+| +2 | +2 | +6 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +0 | +2 | –4 | +0 | +0 | All | +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
 
 Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
@@ -12730,169 +12502,141 @@ Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 | Golem, clay (a) | Construct | 11d10 | +8 | 19 | +14 | –2 |
 | Golem, clay (i) | Giant | 11d10 | +8 | 19 | +14 | –2 |
 
-Good Con Int Wis Cha Save BAB Fort Ref Will Armor +4 +4 +4 +4 All +4 +4 +4 +4 +4 +2 +2 +0 Ref, Will +6 +2 +5 +5 +6 +4 +4 +6 Fort +2 +4 +1 +1 +4 +6 +4 +4 All +3 +4 +4 +4
-
-+10 +2 +4 +2 Fort +3 +5 +2 +2 +2 +8 +8 +6 Ref, Will +7 +2 +5 +5 +2 +4 +4 +10 All +6 +5 +5 +5
-
-+8 –4 +0 +0 Fort +5 +6 +2 +2 +8 –4 +0 +0 Fort +5 +6 +2 +2 +4 +4 +4 +4 All +6 +5 +5 +5 +2 +2 +4 +2 Fort, Ref +9 +6 +6 +3 +4 +4 +6 +8 All +6 +5 +5 +5
-
-- –4 +4 +4 Will +3 +2 +2 +5 +6 –4 –4 –2 All +6 +5 +5 +5 +2 +4 +6 +6 All +7 +5 +5 +5 +2 +2 +4 +0 All +9 +6 +6 +6 +2 –4 +0 +2 All +8 +6 +6 +6
-
-+6 –4 +0 +0 Ref +5 +2 +6 +2 +6 –4 +0 +0 Ref +5 +2 +6 +2 +2 2 +2 +0 Ref, Will +9 +3 +6 +6 +6 +2 +2 +6 All +7 +5 +5 +5 +6 –4 +0 –2 Fort +5 +6 +2 +2 +6 –4 –4 +0 All +7 +6 +6 +6 +9 –2 +0 +2 Will +5 +2 +2 +6 +4 –4 +0 +0 Fort +6 +7 +3 +3
-
-- (R) +0 1* None +5 +3 +3 +3 (R) (R) +0 1* None +5 (R) +3 +3 +14 –8 +2 –2 Fort, Ref +10 +7 +7 +3 +2 +8 +6 +6 Will +6 +2 +2 +6 +4 +8 +8 +8 All +8 +6 +6 +6 +6 +4 +4 +2 All +8 +6 +6 +6 +8 –4 +0 –4 Fort +8 +8 +4 +4 +6 +4 +4 +4 All +10 +7 +7 +7 +6 +0 +0 +0 All +8 +6 +6 +6
-
-+6 +8 +8 +6 Ref, Will +8 +3 +6 +6 +10 +0 +0 +0 Fort +9 +9 +4 +4 +8 +0 +0 +0 Fort +9 +9 +4 +4 +10 –4 +2 –4 Will +8 +4 +4 +9 +4 +2 +4 +4 All +9 +7 +7 +7 +10 +0 +0 +0 Fort +10 +9 +5 +5
-
-- (R) +0 1* None +7 +3 +3 +3 (R) (R) +0 1* None +7 (R) +3 +3
+| Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +4 | +4 | +4 | +4 | All | +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
+| +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 + Int mod) × 10 | 3 Advanced |
+| +6 | +4 | +4 | +6 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
+| +4 | +6 | +4 | +4 | All | +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
+| +10 | +2 | +4 | +2 | Fort | +3 | +5 | +2 | +2 | +13 (2 + Int mod) × 10 | 3 Advanced |
+| +2 | +8 | +8 | +6 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
+| +2 | +4 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
+| +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
+| +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 + Int mod) × 10 | 3 Advanced |
+| +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 + Int mod) × 12 | 4 Intermediate |
+| +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 + Int mod) × 10 | 3 Advanced |
+| — | –4 | +4 | +4 | Will | +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
+| +6 | –4 | –4 | –2 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 10 | 3 Intermediate |
+| +2 | +4 | +6 | +6 | All | +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 3 Advanced |
+| +2 | +2 | +4 | +0 | All | +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
+| +2 | –4 | +0 | +2 | All | +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
+| +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 + Int mod) × 12 | 4 Advanced |
+| +6 | +2 | +2 | +6 | All | +7 | +5 | +5 | +5 | +9 (8 + Int mod) × 10 | 3 Advanced |
+| +6 | –4 | +0 | –2 | Fort | +5 | +6 | +2 | +2 | +11 (2 + Int mod) × 11 | 3 Advanced |
+| +6 | –4 | –4 | +0 | All | +7 | +6 | +6 | +6 | +7 (8 + Int mod) × 11 | 3 Intermediate |
+| +9 | –2 | +0 | +2 | Will | +5 | +2 | +2 | +6 | +7 (2 + Int mod) × 11 | 3 Advanced |
+| +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 + Int mod) × 13 | 4 Intermediate |
+| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +5<br>+5 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +10 (2 + Int mod) × 12<br>+10 (2 + Int mod) × 12 | 4 Advanced<br>4 Advanced |
+| +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 + Int mod) × 13 | 4 Advanced |
+| +2 | +8 | +6 | +6 | Will | +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
+| +4 | +8 | +8 | +8 | All | +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
+| +6 | +4 | +4 | +2 | All | +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
+| +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 + Int mod) × 15 | 5 Intermediate |
+| +6 | +4 | +4 | +4 | All | +10 | +7 | +7 | +7 | +11 (8 + Int mod) × 13 | 4 Intermediate |
+| +6 | +0 | +0 | +0 | All | +8 | +6 | +6 | +6 | +10 (8 + Int mod) × 12 | 4 Intermediate |
+| +6 | +8 | +8 | +6 | Ref, Will | +8 | +3 | +6 | +6 | +10 (2 + Int mod) × 12 | 4 Advanced |
+| +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 + Int mod) × 17 | 5 Advanced |
+| +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 + Int mod) × 17 | 5 Advanced |
+| +10 | –4 | +2 | –4 | Will | +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
+| +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 + Int mod) × 13 | 4 Advanced |
+| +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 + Int mod) × 18 | 6 Advanced |
+| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +7<br>+7 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +14 (2 + Int mod) × 14<br>+14 (2 + Int mod) × 14 | 4 Advanced<br>4 Advanced |
 
 ## 2 XIDNEPPA
 
-| Nat. Skill |  |
-| --- | --- |
-| Points | Feats Source |
-| +8 (8 + Int mod) × 8 | 2 Advanced |
-| +10 (2 + Int mod) × 10 | 3 Advanced |
-| +5 (2 + Int mod) × 8 | 2 Intermediate |
-| +5 (2 + Int mod) × 8 | 2 Advanced |
+Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
-+13 (2 + Int mod) × 10 3 Advanced +1 (2 + Int mod) × 10 3 Advanced +9 (8 + Int mod) × 9 3 Advanced
-
-+10 (2 + Int mod) × 11 3 Advanced +9 (2 + Int mod) × 11 3 Advanced +3 (8 + Int mod) × 10 3 Advanced +5 (2 + Int mod) × 12 4 Intermediate +5 (8 + Int mod) × 10 3 Advanced +8 (4 + Int mod) × 11 3 Advanced +6 (8 + Int mod) × 10 3 Intermediate +8 (8 + Int mod) × 10 3 Advanced +12 (8 + Int mod) × 12 4 Advanced +8 (8 + Int mod) × 11 3 Advanced
-
-+4 (2 + Int mod) × 11 3 Advanced +4 (2 + Int mod) × 11 3 Advanced +11 (2 + Int mod) × 12 4 Advanced +9 (8 + Int mod) × 10 3 Advanced +11 (2 + Int mod) × 11 3 Advanced +7 (8 + Int mod) × 11 3 Intermediate +7 (2 + Int mod) × 11 3 Advanced +7 (2 + Int mod) × 13 4 Intermediate +10 (2 + Int mod) × 12 4 Advanced +10 (2 + Int mod) × 12 4 Advanced +10 (2 + Int mod) × 13 4 Advanced +3 (2 + Int mod) × 11 3 Advanced +9 (8 + Int mod) × 12 4 Advanced +14 (8 + Int mod) × 11 3 Advanced +9 (2 + Int mod) × 15 5 Intermediate +11 (8 + Int mod) × 13 4 Intermediate +10 (8 + Int mod) × 12 4 Intermediate
-
-+10 (2 + Int mod) × 12 4 Advanced +9 (2 + Int mod) × 17 5 Advanced +11 (2 + Int mod) × 17 5 Advanced +8 (2 + Int mod) × 17 5 Advanced +6 (8 + Int mod) × 13 4 Advanced +8 (2 + Int mod) × 18 6 Advanced +14 (2 + Int mod) × 14 4 Advanced +14 (2 + Int mod) × 14 4 Advanced
-
-Table A–55: Monsters Compiled
-
-| Name | Type |
-| --- | --- |
-| Celestial |  |
-| Astral deva | Outsider |
-| Ghaele (eladrin) | Outsider |
-| Trumpet archon | Outsider |
-
-Genie, djinni, noble Outsider
-
-Giant, stone (elder) Giant
-
-| Golem, stone | (a) | Construct |
-| --- | --- | --- |
-| Golem, stone | (i) | Giant |
-| Table A–56: | Dragons |  |
-|  |  | Hit Level |
-| Color | Size | Dice |
-| Black |  |  |
-| Wyrmling | T | 4d12 |
-| Very young | S | 7d12 |
-| Young | M | 10d12 |
-| Juvenile | M | 13d12 |
-| Blue |  |  |
-| Wyrmling | S | 6d12 |
-| Very young | M | 9d12 |
-| Young | M | 12d12 |
-| Green |  |  |
-| Wyrmling | S | 5d12 |
-| Very young | M | 8d12 |
-| Young | M | 11d12 |
-| Juvenile | L | 14d12 |
-| Red |  |  |
-| Wyrmling | M | 7d12 |
-| Very young | L | 10d12 |
-| Young | L | 13d12 |
-| White |  |  |
-| Wyrmling | T | 3d12 |
-| Very young | S | 6d12 |
-| Young | M | 9d12 |
-| Juvenile | M | 12d12 |
-| Brass |  |  |
-| Wyrmling | T | 4d12 |
-| Very young | S | 7d12 |
-| Young | M | 10d12 |
-| Juvenile | M | 13d12 |
-| Bronze |  |  |
-| Wyrmling | S | 6d12 |
-| Very young | M | 9d12 |
-| Young | M | 12d12 |
-| Copper |  |  |
-| Wyrmling | T | 5d12 |
-
-Good Wis Cha Save
-
-| +8 | +10 |
-| --- | --- |
-| +6 | +6 |
-| +6 | +6 |
-| +4 | +4 |
-| +0 | +4 |
-| +0 | 1* None |
-| +0 | 1* None |
-
-BAB Fort
-
-| +4 | +4 |
-| --- | --- |
-| +7 | +5 |
-| +10 | +7 |
-| +13 | +8 |
-| +6 | +5 |
-| +9 | +6 |
-| +12 | +8 |
-| +5 | +4 |
-| +8 | +6 |
-| +11 | +7 |
-| +14 | +9 |
-| +7 | +5 |
-| +10 | +7 |
-| +13 | +8 |
-| +3 | +3 |
-| +6 | +5 |
-| +9 | +6 |
-| +12 | +8 |
-| +4 | +4 |
-| +7 | +5 |
-| +10 | +7 |
-| +13 | +8 |
-| +6 | +5 |
-| +9 | +6 |
-| +12 | +8 |
-| +5 | +4 |
+| Name |  | Type |  | HD | Adj. | ECL | Str | Dex | Con | Int |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Celestial |  |  |  |  |  |  |  |  |  |  |
+| Astral deva |  | Outsider |  | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 |
+| Ghaele (eladrin) |  | Outsider |  | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 |
+| Trumpet archon |  | Outsider |  | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 |
+| Genie, djinni, | noble | Outsider |  | 10d8 | +10 | 20 | +8 | +8 | +4 | +4 |
+| Giant, stone | (elder) | Giant |  | 14d8 | +6 | 20 | +16 | +4 | +8 | +0 |
+| Golem, stone | (a) | Construct |  | 14d10 | +6 | 20 | +18 | –2 | — | (R) |
+| Golem, stone | (i) | Giant |  | 14d10 | +6 | 20 | +18 | –2 | (R) | (R) |
+| Table A–56: | Dragons |  |  |  |  |  |  |  |  |  |
+|  |  | Hit | Level | Starting |  |  |  |  |  |  |
+| Color | Size | Dice | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha |
+| Black |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 4d12 | +3 | 7 | +0 | +0 | +2 | –2 | +0 | –2 |
+| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | –2 | +0 | –2 |
+| Young | M | 10d12 | +3 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
+| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +0 | +0 | +0 |
+| Blue |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
+| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
+| Young | M | 12d12 | +5 | 17 | +6 | +0 | +4 | +2 | +2 | +2 |
+| Green |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | S | 5d12 | +5 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
+| Very young | M | 8d12 | +5 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
+| Young | M | 11d12 | +5 | 16 | +6 | +0 | +4 | +2 | +2 | +2 |
+| Juvenile | L | 14d12 | +6 | 20 | +8 | +0 | +6 | +4 | +4 | +4 |
+| Red |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | M | 7d12 | +4 | 11 | +6 | +0 | +4 | +0 | +0 | +0 |
+| Very young | L | 10d12 | +5 | 15 | +10 | +0 | +6 | +2 | +2 | +2 |
+| Young | L | 13d12 | +6 | 19 | +14 | +0 | +6 | +2 | +2 | +2 |
+| White |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 3d12 | +2 | 5 | +0 | +0 | +2 | –4 | +0 | –4 |
+| Very young | S | 6d12 | +3 | 9 | +2 | +0 | +2 | –4 | +0 | –4 |
+| Young | M | 9d12 | +3 | 12 | +4 | +0 | +4 | –4 | +0 | –4 |
+| Juvenile | M | 12d12 | +5 | 17 | +6 | +0 | +4 | –2 | +0 | –2 |
+| Brass |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 4d12 | +2 | 6 | +0 | +0 | +2 | +0 | +0 | +0 |
+| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
+| Young | M | 10d12 | +4 | 14 | +4 | +0 | +4 | +2 | +2 | +2 |
+| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +2 | +2 | +2 |
+| Bronze |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +4 | +4 | +4 |
+| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +4 | +4 | +4 |
+| Young | M | 12d12 | +6 | 18 | +6 | +0 | +4 | +6 | +6 | +6 |
+| Copper |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | T | 5d12 | +2 | 7 | +0 | +0 | +2 | +2 | +2 | +2 |
 
 ## APPENDIX 2
 
-by Starting ECL (cont.) Level Starting
+| Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| +8 | +10 | All | +12 | +8 | +8 | +8 | +15 (8 + Int mod) × 15 5 Advanced |
+| +6 | +6 | All | +10 | +7 | +7 | +7 | +8 (8 + Int mod) × 13 4 Advanced |
+| +6 | +6 | All | +12 | +8 | +8 | +8 | +14 (8 + Int mod) × 15 5 Advanced |
+| +4 | +4 | All | +9 | +7 | +7 | +7 | +3 (8 + Int mod) × 13 4 Advanced |
+| +0 | +4 | Fort | +9 | +9 | +4 | +4 | +11 (2 + Int mod) × 17 5 Advanced |
+| +0 | 1* | None | +9 | +4 | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
+| +0 | 1* | None | +9 | (R) | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
 
-|  |  |  |  |  |  |  |  |  |  |  | Nat. Skill |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HD | Adj. | ECL Str | Dex | Con | Int |  | BAB | Fort | Ref | Will | Armor Points Feats Source |
-| 12d8 | +8 | 20 +10 | +8 | +8 | +8 | All | +12 | +8 | +8 | +8 | +15 (8 + Int mod) × 15 5 Advanced |
-| 10d8 | +10 | 20 +14 | +2 | +4 | +6 | All | +10 | +7 | +7 | +7 | +8 (8 + Int mod) × 13 4 Advanced |
-| 12d8 | +8 | 20 +10 | +6 | +2 | +6 | All | +12 | +8 | +8 | +8 | +14 (8 + Int mod) × 15 5 Advanced |
-| 10d8 | +10 | 20 +8 | +8 | +4 | +4 | All | +9 | +7 | +7 | +7 | +3 (8 + Int mod) × 13 4 Advanced |
-| 14d8 | +6 | 20 +16 | +4 | +8 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 + Int mod) × 17 5 Advanced |
-| 14d10 | +6 | 20 +18 | –2 | — | (R) |  | +9 | +4 | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
-| 14d10 | +6 | 20 +18 | –2 | (R) | (R) |  | +9 | (R) | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
-
-Starting
-
-Nat. Skill Breath Damage Adj. ECL Str Dex Con Int Wis Cha Ref Will Armor Points Feats Weapon (DC)
-
-+4 +4 +3 (6 + Int mod) × 7 2 Line, acid 2d4(13) +3 7 +0 +0 +2 –2 +0 –2 +5 +5 +6 (6 + Int mod) × 10 3 4d4(14) +3 10 +2 +0 +2 –2 +0 –2 +7 +7 +9 (6 + Int mod) × 13 4 6d4(17) +3 13 +4 +0 +4 +0 +0 +0 +8 +8 +12 (6 + Int mod) × 16 5 8d8(18) +4 17 +6 +0 +4 +0 +0 +0
-
-+5 +5 +5 (6 + Int mod) × 9 3 Line, lightning 2d8(14) +4 10 +2 +0 +2 +0 +0 +0 +6 +6 +8 (6 + Int mod) × 12 4 4d8(16) +4 13 +4 +0 +4 +0 +0 +0 +8 +8 +11 (6 + Int mod) × 15 5 6d8(18) +5 17 +6 +0 +4 +2 +2 +2
-
-+4 +4 +4 (6 + Int mod) × 8 2 Cone, acid 2d6(13) +5 10 +2 +0 +2 +0 +0 +0 +6 +6 +7 (6 + Int mod) × 11 3 4d6(16) +5 13 +4 +0 +4 +0 +0 +0 +7 +7 +10 (6 + Int mod) × 14 4 6d6(17) +5 16 +6 +0 +4 +2 +2 +2 +9 +9 +13 (6 + Int mod) × 17 5 8d6(20) +6 20 +8 +0 +6 +4 +4 +4
-
-+5 +5 +6 (6 + Int mod) × 10 3 Cone, fire 2d10(15) +4 11 +6 +0 +4 +0 +0 +0 +7 +7 +9 (6 + Int mod) × 13 4 4d10(18) +5 15 +10 +0 +6 +2 +2 +2 +8 +8 +12 (6 + Int mod) × 16 5 6d10(19) +6 19 +14 +0 +6 +2 +2 +2
-
-+3 +3 +2 (6 + Int mod) × 5 2 Cone, cold 1d6(12) +2 5 +0 +0 +2 –4 +0 –4 +5 +5 +5 (6 + Int mod) × 9 3 2d6(14) +3 9 +2 +0 +2 –4 +0 –4 +6 +6 +8 (6 + Int mod) × 12 4 3d6(16) +3 12 +4 +0 +4 –4 +0 –4 +8 +8 +11 (6 + Int mod) × 15 5 4d6(18) +5 17 +6 +0 +4 –2 +0 –2
-
-+4 +4 +3 (6 + Int mod) × 7 2 Line, fire; 1d6(13) +2 6 +0 +0 +2 +0 +0 +0 +5 +5 +6 (6 + Int mod) × 10 3 cone, sleep 2d6(14) +3 10 +2 +0 +2 +0 +0 +0 +7 +7 +9 (6 + Int mod) × 13 4 3d6(17) +4 14 +4 +0 +4 +2 +2 +2 +8 +8 +12 (6 + Int mod) × 16 5 4d6(18) +4 17 +6 +0 +4 +2 +2 +2
-
-+5 +5 +5 (6 + Int mod) × 9 3 Line, lightning; 2d6(14) +4 10 +2 +0 +2 +4 +4 +4 +6 +6 +8 (6 + Int mod) × 12 4 cone, repulsion 4d6(16) +4 13 +4 +0 +4 +4 +4 +4 +8 +8 +11 (6 + Int mod) × 15 5 6d6(18) +6 18 +6 +0 +4 +6 +6 +6
-
-+4 +4 +4 (6 + Int mod) × 8 2 Line, acid; 2d4(13) +2 7 +0 +0 +2 +2 +2 +2
+| BAB | Fort | Ref | Will | Armor | Nat.<br>Points | Skill<br>Feats | Breath<br>Weapon | Damage<br>(DC) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, acid | 2d4(13) |
+| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 |  | 4d4(14) |
+| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 6d4(17) |
+| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 8d8(18) |
+| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning | 2d8(14) |
+| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 4d8(16) |
+| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d8(18) |
+| +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Cone, acid | 2d6(13) |
+| +8 | +6 | +6 | +6 | +7 | (6 + Int mod) × 11 | 3 |  | 4d6(16) |
+| +11 | +7 | +7 | +7 | +10 | (6 + Int mod) × 14 | 4 |  | 6d6(17) |
+| +14 | +9 | +9 | +9 | +13 | (6 + Int mod) × 17 | 5 |  | 8d6(20) |
+| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | Cone, fire | 2d10(15) |
+| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 4d10(18) |
+| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 6d10(19) |
+| +3 | +3 | +3 | +3 | +2 | (6 + Int mod) × 5 | 2 | Cone, cold | 1d6(12) |
+| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 |  | 2d6(14) |
+| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 3d6(16) |
+| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 4d6(18) |
+| +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, fire; | 1d6(13) |
+| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | cone, sleep | 2d6(14) |
+| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 3d6(17) |
+| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 4d6(18) |
+| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning; | 2d6(14) |
+| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 | cone, repulsion | 4d6(16) |
+| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d6(18) |
+| +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Line, acid; | 2d4(13) |
 
 Table A–56: Dragons (cont.)
 
@@ -12945,72 +12689,40 @@ Table A–56: Dragons (cont.)
 |  |  | Varies |  | Up to Med. | As |
 |  |  | Varies |  | Large | As |
 
-| Con | Int | Wis | Cha | BAB | Fort | Ref | Will |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| +2 | +2 | +2 | +2 | +8 | +6 | +6 | +6 |
-| +4 | +4 | +4 | +4 | +11 | +7 | +7 | +7 |
-| +4 | +4 | +4 | +4 | +14 | +9 | +9 | +9 |
-| +4 | +4 | +4 | +4 | +8 | +6 | +6 | +6 |
-| +6 | +6 | +6 | +6 | +11 | +7 | +7 | +7 |
-| +6 | +6 | +6 | +6 | +14 | +9 | +9 | +9 |
-| +2 | +4 | +4 | +4 | +7 | +5 | +5 | +5 |
-| +4 | +4 | +4 | +4 | +10 | +7 | +7 | +7 |
-| +4 | +6 | +6 | +6 | +13 | +8 | +8 | +8 |
+| Con | Int | Wis | Cha | BAB | Fort | Ref | Will | Armor | Nat. Skill<br>Points Feats | Breath<br>Weapon | Damage<br>(DC) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +2 | +2 | +2 | +2 | +8 | +6 | +6 | +6 | +7 | (6 + Int mod) × 11 3 | cone, slow | 4d4(15) |
+| +4 | +4 | +4 | +4 | +11 | +7 | +7 | +7 | +10 | (6 + Int mod) × 14 4 |  | 6d4(17) |
+| +4 | +4 | +4 | +4 | +14 | +9 | +9 | +9 | +13 | (6 + Int mod) × 17 5 |  | 8d4(19) |
+| +4 | +4 | +4 | +4 | +8 | +6 | +6 | +6 | +7 | (6 + Int mod) × 11 3 | Cone, fire; | 2d10(16) |
+| +6 | +6 | +6 | +6 | +11 | +7 | +7 | +7 | +10 | (6 + Int mod) × 14 4 | cone, weakening | 4d10(18) |
+| +6 | +6 | +6 | +6 | +14 | +9 | +9 | +9 | +13 | (6 + Int mod) × 17 5 | gas | 6d10(20) |
+| +2 | +4 | +4 | +4 | +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 3 | Cone, cold; | 2d8(14) |
+| +4 | +4 | +4 | +4 | +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 4 | cone, paralysis | 4d8(17) |
+| +4 | +6 | +6 | +6 | +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 5 |  | 6d8(18) |
 
-Template Template Level Starting HD Type Creature Type Adj. As base Aquatic +2 As base As base +2 d10 Monst. humanoid +1 As base As base +2 d10 Aberration None d12 Undead +5 d12 Undead +5 As base As base +4 Incr. by one type Dragon +2
-
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1
-- — +1 As base As base +4
-
-d8 Humanoid –2 d8 Giant –2 As base Aberration +2 d12 Undead +4 As base Humanoid (shapechanger) +3 As base Magical beast +2
-
-base +2 HD/head Magical beast +2 base +2 HD/head Magical beast +3
-
-|  | Nat. Skill Breath | Damage |
-| --- | --- | --- |
-| Armor | Points Feats Weapon | (DC) |
-| +7 | (6 + Int mod) × 11 3 cone, slow | 4d4(15) |
-| +10 | (6 + Int mod) × 14 4 | 6d4(17) |
-| +13 | (6 + Int mod) × 17 5 | 8d4(19) |
-| +7 | (6 + Int mod) × 11 3 Cone, fire; | 2d10(16) |
-| +10 | (6 + Int mod) × 14 4 cone, weakening | 4d10(18) |
-| +13 | (6 + Int mod) × 17 5 gas | 6d10(20) |
-| +6 | (6 + Int mod) × 10 3 Cone, cold; | 2d8(14) |
-| +9 | (6 + Int mod) × 13 4 cone, paralysis | 4d8(17) |
-| +12 | (6 + Int mod) × 16 5 | 6d8(18) |
-
-Skill
-
-| ECL | Points | Feats | Source |
-| --- | --- | --- | --- |
-| Varies | As base | As base | New |
-| Varies | As base | As base | Intermediate |
-| Varies | As base | As base | New |
-| Varies | As base | As base | Intermediate |
-| None | Same | Same | New |
-| Varies | As base | As base | Advanced |
-| Varies | As base | As base | New |
-| Varies | As base | As base | Intermediate |
-| Varies | (6 + Int mod) × HD + 3) | As base | Intermediate |
-
-| Varies | As base | As base | Intermediate |
-| --- | --- | --- | --- |
-| Varies | As base | As base | New |
-| Varies | As base | As base | New |
-| Varies | As base | As base | New |
-| Varies | As base | As base | Advanced |
-| Varies | As base | As base | Advanced |
-| Varies | As base | As base | New |
-| Varies | As base | As base | New |
-| Varies | As base | As base | New |
+| Template | Template | Level | Starting | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| HD Type | Creature Type | Adj. | ECL | Points | Feats | Source |
+| As base | Aquatic | +2 | Varies | As base | As base | New |
+| As base<br>d10 | As base<br>Monst. humanoid | +2<br>+1 | Varies<br>Varies | As base<br>As base | As base<br>As base | Intermediate<br>New |
+| As base<br>d10<br>d12<br>d12 | As base<br>Aberration<br>Undead<br>Undead | +2<br>None<br>+5<br>+5 | Varies<br>None<br>Varies<br>Varies | As base<br>Same<br>As base<br>As base | As base<br>Same<br>As base<br>As base | Intermediate<br>New<br>Advanced<br>New |
+| As base | As base | +4 | Varies | As base | As base | Intermediate |
+| Incr. by one type | Dragon | +2 | Varies | (6 + Int mod) × HD + 3) | As base | Intermediate |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| — | — | +1 |  |  |  |  |
+| As base<br>d8<br>d8 | As base<br>Humanoid<br>Giant | +4<br>–2<br>–2 | Varies<br>Varies<br>Varies | As base<br>As base<br>As base | As base<br>As base<br>As base | Intermediate<br>New<br>New |
+| As base<br>d12 | Aberration<br>Undead | +2<br>+4 | Varies<br>Varies | As base<br>As base | As base<br>As base | New<br>Advanced |
+| As base | Humanoid (shapechanger) | +3 | Varies | As base | As base | Advanced |
+| As base<br>base +2 HD/head<br>base +2 HD/head | Magical beast<br>Magical beast<br>Magical beast | +2<br>+2<br>+3 | Varies<br>Varies<br>Varies | As base<br>As base<br>As base | As base<br>As base<br>As base | New<br>New<br>New |
 
 ## 2 XIDNEPPA
 
@@ -13122,160 +12834,107 @@ ANTHROPOMORPHIC CHARACTERS Anthropomorphic characters seldom become sorcerers, s
 
 Anthropomorphic
 
-Table A–58: Adjustments for Template
+Table A–58: Adjustments for Template Level Starting
 
-| Base Animal | Size |
-| --- | --- |
-| Ape | Med |
-| Baboon | Med |
-| Badger | Small |
-| Bat | Small |
-| Bear, black | Med |
-| Bear, brown | Med |
-| Bear, polar | Med |
-| Bison | Med |
-| Boar | Med |
-| Camel, bactrian | Med |
-| Camel, dromedary | Med |
-| Cat | Small |
-| Cheetah | Med |
-| Crocodile | Med |
-| Crocodile, giant | Large |
-| Dog | Med |
-| Dog, riding 7 | Med |
-| Donkey | Med |
-| Eagle | Med |
-| Elephant, African | Large |
-| Elephant, Indian | Large |
-| Hawk | Small |
-| Horse, heavy | Med |
-| Horse, heavy war | Med |
-| Horse, light | Med |
-| Horse, light war | Med |
-| Leopard | Med |
-| Lion | Med |
-| Lizard | Small |
-| Lizard, giant | Med |
-| Monkey | Small |
-| Mule | Med |
-| Octopus 2 | Med |
-| Octopus, giant 2 | Med |
-| Owl | Small |
-| Pony | Med |
-| Pony, war | Med |
-| Porpoise 3 | Med |
-| Rat | Small |
-| Raven | Small |
-| Rhinoceros | Med |
-| Shark, Med. 4 | Med |
-| Shark, Large 4 | Med |
-| Shark, Huge 4 | Large |
-
-Snake, constrictor 5 Med Snake, giant const. 5 Large
+| Base Animal | Size | HD | Adj. | ECL |
+| --- | --- | --- | --- | --- |
+| Ape | Med | 2d8 | +0 | 2 |
+| Baboon | Med | 2d8 | +1 | 3 |
+| Badger | Small | 1d8 | +3 | 4 |
+| Bat | Small | 1d8 | +0 | 1 |
+| Bear, black | Med | 2d8 | +2 | 4 |
+| Bear, brown | Med | 2d8 | +3 | 5 |
+| Bear, polar | Med | 2d8 | +3 | 5 |
+| Bison | Med | 2d8 | +2 | 4 |
+| Boar | Med | 2d8 | +2 | 4 |
+| Camel, bactrian | Med | 2d8 | +1 | 3 |
+| Camel, dromedary | Med | 2d8 | +0 | 2 |
+| Cat | Small | 1d8 | +1 | 2 |
+| Cheetah | Med | 2d8 | +2 | 4 |
+| Crocodile | Med | 2d8 | +1 | 3 |
+| Crocodile, giant | Large | 3d8 | +2 | 5 |
+| Dog | Med | 2d8 | +2 | 4 |
+| Dog, riding 7 | Med | 2d8 | +2 | 4 |
+| Donkey | Med | 2d8 | +1 | 3 |
+| Eagle | Med | 2d8 | +1 | 3 |
+| Elephant, African | Large | 3d8 | +2 | 5 |
+| Elephant, Indian | Large | 3d8 | +2 | 5 |
+| Hawk | Small | 1d8 | +2 | 3 |
+| Horse, heavy | Med | 2d8 | +0 | 2 |
+| Horse, heavy war | Med | 2d8 | +1 | 3 |
+| Horse, light | Med | 2d8 | +0 | 2 |
+| Horse, light war | Med | 2d8 | +1 | 3 |
+| Leopard | Med | 2d8 | +2 | 4 |
+| Lion | Med | 2d8 | +1 | 3 |
+| Lizard | Small | 1d8 | +0 | 1 |
+| Lizard, giant | Med | 2d8 | +2 | 4 |
+| Monkey | Small | 1d8 | +0 | 1 |
+| Mule | Med | 2d8 | +0 | 2 |
+| Octopus 2 | Med | 2d8 | +1 | 3 |
+| Octopus, giant 2 | Med | 2d8 | +0 | 2 |
+| Owl | Small | 1d8 | +1 | 2 |
+| Pony | Med | 2d8 | +1 | 3 |
+| Pony, war | Med | 2d8 | +2 | 4 |
+| Porpoise 3 | Med | 2d8 | +2 | 4 |
+| Rat | Small | 1d8 | +0 | 1 |
+| Raven | Small | 1d8 | +0 | 1 |
+| Rhinoceros | Med | 2d8 | +2 | 4 |
+| Shark, Med. 4 | Med | 2d8 | +1 | 3 |
+| Shark, Large 4 | Med | 2d8 | +0 | 2 |
+| Shark, Huge 4 | Large | 3d8 | +1 | 3 |
+| Snake, constrictor 5 | Med | 2d8 | +1 | 3 |
+| Snake, giant const. 5 | Large | 3d8 | +1 | 4 |
 
 Animals
 
-|  |  |  |  |  |  | Natural | Size |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Str | Dex | Con | Int | Wis | Cha Skill Points | Armor | Modifier1 |
-| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 |
-| +4 | +4 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +1 | +0 |
-| +2 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 4 | +0 | +1 |
-| –4 | +0 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +0 | +1 |
-| +8 | +2 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 |
-| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 |
-| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 |
-| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +4 | +0 |
-| +4 | +0 | +6 | +0 | +4 | –2 (2 + Int mod) × 5 | +6 | +0 |
-| +0 | +4 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 |
-| +0 | +4 | +0 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 |
-| –4 | +2 | +0 | +0 | +2 | +0 (2 + Int mod) × 4 | +0 | +1 |
-| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 |
-| +8 | +2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 |
-| +8 | +4 | +4 | +0 | +4 | –4 (2 + Int mod) × 6 | +7 | –1 |
-| +6 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 |
-| +4 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 |
-| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +2 | +0 |
-| +2 | +2 | +2 | +0 | +6 | +0 (2 + Int mod) × 5 | +1 | +0 |
-| +12 | +2 | +6 | +0 | +4 | +0 (2 + Int mod) × 6 | +7 | –1 |
-| +10 | +2 | +6 | +0 | +6 | +0 (2 + Int mod) × 6 | +7 | –1 |
-| +0 | +4 | +0 | +0 | +6 | +0 (2 + Int mod) × 4 | +2 | +1 |
-| –4 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 |
-| +0 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 |
-| –6 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 |
-| –2 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 |
-| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 |
-| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 |
-| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 |
-| +6 | +4 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 |
-| –4 | +2 | +0 | +0 | +4 | –2 (2 + Int mod) × 4 | +0 | +1 |
-| –2 | +4 | +2 | +0 | +2 | +0 (2 + Int mod) × 5 | +3 | +0 |
-| +6 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 |
-| +2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 |
-| +0 | +4 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +2 | +1 |
-| +2 | +2 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 |
-| +4 | +2 | +4 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 |
-| +0 | +6 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 |
-| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 |
-| –6 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 |
-| +8 | –2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +7 | +0 |
-| +2 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 |
-| –2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 |
-| +2 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 6 | +5 | –1 |
-| +6 | +6 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 |
-| +6 | +8 | –2 | +0 | +4 | –4 (2 + Int mod) × 6 | +4 | –1 |
-
-|  |  |  | Preferred | —— | Speed —— |
-| --- | --- | --- | --- | --- | --- |
-| HD | Adj. | ECL | Class | Land | Fly |
-| 2d8 | +0 | 2 | Druid | 30 | — |
-| 2d8 | +1 | 3 | Ranger | 30 | — |
-| 1d8 | +3 | 4 | Barbarian | 30 | — |
-| 1d8 | +0 | 1 | Druid | 5 | 20 (average) |
-| 2d8 | +2 | 4 | Barbarian | 30 | — |
-| 2d8 | +3 | 5 | Ranger | 30 | — |
-| 2d8 | +3 | 5 | Ranger | 30 | — |
-| 2d8 | +2 | 4 | Druid | 30 | — |
-| 2d8 | +2 | 4 | Barbarian | 30 | — |
-| 2d8 | +1 | 3 | Ranger | 30 | — |
-| 2d8 | +0 | 2 | Druid | 40 | — |
-| 1d8 | +1 | 2 | Rogue | 30 | — |
-| 2d8 | +2 | 4 | Ranger | 40 | — |
-| 2d8 | +1 | 3 | Barbarian | 20 | — |
-| 3d8 | +2 | 5 | Ranger | 20 | — |
-| 2d8 | +2 | 4 | Ranger | 30 | — |
-| 2d8 | +2 | 4 | Ranger | 30 | — |
-| 2d8 | +1 | 3 | Druid | 30 | — |
-| 2d8 | +1 | 3 | Cleric | 10 | 40 (poor) |
-| 3d8 | +2 | 5 | Barbarian | 30 | — |
-| 3d8 | +2 | 5 | Barbarian | 30 | — |
-| 1d8 | +2 | 3 | Cleric | 10 | 30 (poor) |
-| 2d8 | +0 | 2 | Druid | 40 | — |
-| 2d8 | +1 | 3 | Ranger | 40 | — |
-| 2d8 | +0 | 2 | Druid | 50 | — |
-| 2d8 | +1 | 3 | Ranger | 50 | — |
-| 2d8 | +2 | 4 | Ranger | 30 | — |
-| 2d8 | +1 | 3 | Ranger | 30 | — |
-| 1d8 | +0 | 1 | Druid | 20 | — |
-| 2d8 | +2 | 4 | Barbarian | 30 | — |
-| 1d8 | +0 | 1 | Druid | 30 | — |
-| 2d8 | +0 | 2 | Druid | 30 | — |
-| 2d8 | +1 | 3 | Barbarian | 20 | — |
-| 2d8 | +0 | 2 | Barbarian | 20 | — |
-| 1d8 | +1 | 2 | Ranger | 10 | 20 (poor) |
-| 2d8 | +1 | 3 | Druid | 30 | — |
-| 2d8 | +2 | 4 | Ranger | 30 | — |
-| 2d8 | +2 | 4 | Ranger | 30 | — |
-| 1d8 | +0 | 1 | Rogue | 15 | — |
-| 1d8 | +0 | 1 | Rogue | 10 | 30 (poor) |
-| 2d8 | +2 | 4 | Barbarian | 30 | — |
-| 2d8 | +1 | 3 | Ranger | 30 | — |
-| 2d8 | +0 | 2 | Rogue | 30 | — |
-| 3d8 | +1 | 3 | Ranger | 30 | — |
-| 2d8 | +1 | 3 | Barbarian | 20 | — |
-| 3d8 | +1 | 4 | Ranger | 20 | — |
-
-Level Starting
+| Str | Dex | Con | Int | Wis | Cha Skill Points | Natural<br>Armor | Size<br>Modifier1 | Preferred<br>Class | ——<br>Land | Speed ——<br>Fly |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
+| +4 | +4 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| +2 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 4 | +0 | +1 | Barbarian | 30 | — |
+| –4 | +0 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 5 | 20 (average) |
+| +8 | +2 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 30 | — |
+| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
+| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
+| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +4 | +0 | Druid | 30 | — |
+| +4 | +0 | +6 | +0 | +4 | –2 (2 + Int mod) × 5 | +6 | +0 | Barbarian | 30 | — |
+| +0 | +4 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| +0 | +4 | +0 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Druid | 40 | — |
+| –4 | +2 | +0 | +0 | +2 | +0 (2 + Int mod) × 4 | +0 | +1 | Rogue | 30 | — |
+| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 40 | — |
+| +8 | +2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Barbarian | 20 | — |
+| +8 | +4 | +4 | +0 | +4 | –4 (2 + Int mod) × 6 | +7 | –1 | Ranger | 20 | — |
+| +6 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| +4 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
+| +2 | +2 | +2 | +0 | +6 | +0 (2 + Int mod) × 5 | +1 | +0 | Cleric | 10 | 40 (poor) |
+| +12 | +2 | +6 | +0 | +4 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
+| +10 | +2 | +6 | +0 | +6 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
+| +0 | +4 | +0 | +0 | +6 | +0 (2 + Int mod) × 4 | +2 | +1 | Cleric | 10 | 30 (poor) |
+| –4 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 40 | — |
+| +0 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 40 | — |
+| –6 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 50 | — |
+| –2 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 50 | — |
+| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
+| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Druid | 20 | — |
+| +6 | +4 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Barbarian | 30 | — |
+| –4 | +2 | +0 | +0 | +4 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 30 | — |
+| –2 | +4 | +2 | +0 | +2 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
+| +6 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| +2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| +0 | +4 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +2 | +1 | Ranger | 10 | 20 (poor) |
+| +2 | +2 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
+| +4 | +2 | +4 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
+| +0 | +6 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
+| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 15 | — |
+| –6 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 10 | 30 (poor) |
+| +8 | –2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +7 | +0 | Barbarian | 30 | — |
+| +2 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
+| –2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Rogue | 30 | — |
+| +2 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 6 | +5 | –1 | Ranger | 30 | — |
+| +6 | +6 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| +6 | +8 | –2 | +0 | +4 | –4 (2 + Int mod) × 6 | +4 | –1 | Ranger | 20 | — |
 
 Table A–58: Adjustments for Anthropomorphic Animals (cont.) Template Level Starting
 
@@ -13301,9 +12960,8 @@ Table A–58: Adjustments for Anthropomorphic Animals (cont.) Template Level Sta
 
 Table A–59: New Creatures
 
-|  |  |  | Level | Starting |  |  |  |
+| Name | Type | HD | Level<br>Adj. | Starting<br>ECL | Str | Dex | Con |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Name | Type | HD | Adj. | ECL | Str | Dex | Con |
 | Desmodu | Monst. hum. | 12d8 | +2 | 14 | +10 | +6 | +8 |
 | Half-ogre | Giant | By class | +1 | Min. 2 | +6 | –2 | +2 |
 | Loxo | Monst. hum. | 5d8 | +2 | 7 | +8 | +2 | +2 |
@@ -13328,9 +12986,8 @@ Table A–59: New Creatures
 | +2 | +0 | Ranger | 40 | — |
 | +2<br>breath out of the water twice as long as humans can hold their<br>human.<br>unless they are submerged in that water. Sharks can hold their<br>their size or smaller. They keep all their movement abilities.<br>bite and poison attacks. They lose their swim speed. | +0 | Barbarian | 30 | — |
 
-|  |  |  | Nat. | Skill |  |  |
+| Fort | Ref | Will | Nat.<br>Armor | Skill<br>Points | Feats | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Fort | Ref | Will | Armor | Points | Feats | Source |
 | +4<br>class | +8 | +8<br>————— | +5<br>+4 | (2 + Int mod × 15<br>By class | 5<br>By class | New<br>New |
 | +1 | +4 | +4 | +4 | (2 + Int mod × 8 | 2 | New |
 | +0 | +3 | +3 | +3 | (2 + Int mod × 5 | 1 | New |

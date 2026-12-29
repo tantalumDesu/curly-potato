@@ -1,8 +1,25 @@
-| All Dungeons and Dragons Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>All Dungeons and Dragons Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Acid Fog | Fog deals 2d6/rnd acid damage |
 | --- | --- |

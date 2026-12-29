@@ -1,5 +1,9 @@
-| Ranger Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Ranger Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 

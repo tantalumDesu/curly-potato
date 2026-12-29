@@ -1,11 +1,41 @@
-| Wizard Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Wizard Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 
@@ -159,11 +189,37 @@ LEVEL 1
 | Conj | V,S,M | 1 a | Close | Invisible servant | 1 hr/lvl | - | - | 297 |
 | Illus | V,F | 1 a | Close | Usually speech | 1 min/lvl (D) | Will dsblf | - | 298 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Arcane Lock | Magically locks a portal or chest |
 | --- | --- |
@@ -322,8 +378,21 @@ LEVEL 3
 | Evoc V,S,M | 1 a | 120-ft | 120-ft line | Instantaneous | Ref half | Yes | 248 |
 | Abjur V,S,M/DF | 1 a | Touch | 10-ft radius | 10 min/lvl | Will negs | - | 249 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Magic Circle against Evil | Non-good creatures cannot enter |
 | --- | --- |
@@ -465,11 +534,37 @@ LEVEL 4
 | Evoc | V,S,M/DF | 1 a | Medium | 20-ft/lvl or 5-ft/2 lvls | Conc + 1 rnd/lvl | - | Yes | 298 |
 | Evoc | V,S,M | 1 a | Medium | 10-ft sq/lvl or 3+1/lvl | 1 min/lvl | Ref negs | Yes | 299 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Animal Growth | Animal/2 lvls increases size category |
 | --- | --- |
@@ -625,8 +720,21 @@ LEVEL 6
 | Trans V,S,M | Special Long | 750-ft sq, 10-ft deep | Instantaneous - - | 257 |
 | Evoc V,S,F | 1 a Long | Special | Special Ref half Yes | 258 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Owl's Wisdom, Mass | +4 Wis to 1 creature/lvl |
 | --- | --- |
@@ -744,11 +852,37 @@ LEVEL 7
 | Div V,S,M,F | 1 a | Self Caster | Special | - | - 298 |
 | Necro V,S | 1 a | 60-ft Cone | Instantaneous | - | Yes 301 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Antipathy | Item or location repels creatures |
 | --- | --- |

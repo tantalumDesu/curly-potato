@@ -1391,3 +1391,111 @@ def build_tight_roll_fixture(path) -> None:
         text(330, 90 + i * 12, s)
     c.showPage()
     c.save()
+
+def build_label_block_fixture(path) -> None:
+    """A headerless label:value block (a single creature's stat block).
+
+    Every row opens with a bold colon-ended label, so the first column is a
+    label column and no row is a header. GFM would print "Hit Dice:" as the
+    table's header; the reader must render it headerless instead.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "GLAISTIG", 12, "Helvetica-Bold")
+    text(72, 94, "Medium Fey")
+    text(72, 112, "The glaistig is a fey creature of the river banks, cruel and curious.")
+    rows = [
+        ("Hit Dice:", "6d6+12 (33 hp)"),
+        ("Initiative:", "+1"),
+        ("Speed:", "30 ft. (6 squares), swim 50 ft."),
+        ("Armor Class:", "15 (+1 Dex, +4 natural), touch 11, flat-footed 14"),
+        ("Base Attack/Grapple:", "+3/+4"),
+        ("Attack:", "Claw +4 melee (1d6+1)"),
+        ("Full Attack:", "2 claws +4 melee (1d6+1)"),
+        ("Special Attacks:", "Blood drain"),
+        ("Special Qualities:", "Darkvision 60 ft., water symbiosis"),
+        ("Saves:", "Fort +5, Ref +5, Will +7"),
+        ("Resistance:", "cold 10"),
+        ("Skills:", "Hide +9, Listen +10, Move Silently +9, Swim +12"),
+        ("Abilities:", "Str 13, Dex 12, Con 14, Int 14, Wis 13, Cha 16"),
+        ("Challenge Rating:", "5"),
+        ("Treasure:", "standard"),
+        ("Alignment:", "Always neutral evil"),
+    ]
+    for i, (label, value) in enumerate(rows):
+        top = 140 + i * 13
+        text(72, top, label, 9.5, "Helvetica-Bold")
+        text(190, top, value)
+    tail = 140 + len(rows) * 13
+    text(72, tail + 24, "Below the block, ordinary prose continues as a paragraph")
+    text(72, tail + 38, "of its own, well clear of the table's last row.")
+    c.showPage()
+    c.save()
+
+def build_class_grid_fixture(path) -> None:
+    """A wide class table with a caption and a two-line bold header (ToB-style).
+
+    The header's column names wrap over two bold lines, and the table's tail
+    columns leave a word-free band down the page: without the corridor's grid
+    guard that band cuts one table into two, and without the header fold the
+    column names read as a header row plus a body row.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.0, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 70, "Crusaders train until the flash of divine inspiration becomes habit, and", 9.5)
+    text(72, 82, "the order keeps its records in a ledger running the width of the page,", 9.5)
+    text(72, 94, "so the page carries no clean column gutter for the layout to trust below.", 9.5)
+    # Caption, printed bold like the book's.
+    text(72, 100, "Table 1-1: The Crusader", 9, "Helvetica-Bold")
+    text(330, 100, "Hit Die: d10", 9, "Helvetica-Bold")
+    cols = {
+        "level": 72, "bab": 120, "fort": 180, "ref": 210, "will": 240,
+        "special": 280, "known": 380, "readied": 430, "stances": 480,
+    }
+    text(cols["bab"], 113, "Base", 9, "Helvetica-Bold")
+    text(cols["fort"], 113, "Fort", 9, "Helvetica-Bold")
+    text(cols["ref"], 113, "Ref", 9, "Helvetica-Bold")
+    text(cols["will"], 113, "Will", 9, "Helvetica-Bold")
+    text(cols["known"], 113, "Maneuvers", 9, "Helvetica-Bold")
+    text(cols["readied"], 113, "Maneuvers", 9, "Helvetica-Bold")
+    text(cols["stances"], 113, "Stances", 9, "Helvetica-Bold")
+    for key, word in (
+        ("level", "Level"), ("bab", "Attack"), ("fort", "Save"), ("ref", "Save"),
+        ("will", "Save"), ("special", "Special"), ("known", "Known"),
+        ("readied", "Readied"), ("stances", "Known"),
+    ):
+        text(cols[key], 123, word, 9, "Helvetica-Bold")
+    text(cols["bab"] + 30, 123, "Bonus", 9, "Helvetica-Bold")
+    data = [
+        ("1st", "+1", "+2", "+0", "+0", "Furious counterstrike", "5", "5 (2)", "1"),
+        ("2nd", "+2", "+3", "+0", "+0", "Indomitable soul", "5", "5 (2)", "2"),
+        ("3rd", "+3", "+3", "+1", "+1", "Zealous surge", "6", "5 (2)", "2"),
+        ("4th", "+4", "+4", "+1", "+1", "Steely resolve 10", "6", "5 (2)", "2"),
+        ("5th", "+5", "+4", "+1", "+1", "-", "7", "5 (2)", "2"),
+        ("6th", "+6/+1", "+5", "+2", "+2", "Smite 1/day", "7", "5 (2)", "2"),
+        ("7th", "+7/+2", "+5", "+2", "+2", "-", "8", "5 (2)", "2"),
+        ("8th", "+8/+3", "+6", "+2", "+2", "Steely resolve 15", "8", "6 (3)", "3"),
+    ]
+    for i, row in enumerate(data):
+        top = 136 + i * 12
+        for key, value in zip(
+            ("level", "bab", "fort", "ref", "will", "special", "known", "readied", "stances"), row
+        ):
+            text(cols[key], top, value, 9)
+    tail = 136 + len(data) * 12 + 20
+    text(72, tail, "After the table, the section continues in prose across the whole width of")
+    text(72, tail + 12, "the page, which must stay out of the table above it entirely.")
+    c.showPage()
+    c.save()

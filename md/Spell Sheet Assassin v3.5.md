@@ -1,5 +1,9 @@
-| Assassin Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Assassin Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 

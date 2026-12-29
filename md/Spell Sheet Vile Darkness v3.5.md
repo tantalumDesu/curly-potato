@@ -1,5 +1,9 @@
-| Cleric Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Cleric Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 | Spell | Description Schl Comp | Time Range |
 | --- | --- | --- |
@@ -169,8 +173,12 @@ LEVEL 9
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells March 10, 2004
 
-| Cleric Domain Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Cleric Domain Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 | Spell | Description | Schl Comp Time Range | Target, Effect, Area | Duration | Save SR Pge |
 | --- | --- | --- | --- | --- | --- |
@@ -234,11 +242,37 @@ Demonic Domain
 
 Diabolic Domain
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>Pge</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>Pge</td>
+</tr>
+</table>
 
 Greed Domain
 
@@ -290,8 +324,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 
 March 10, 2004
 
-| Corrupt Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Corrupt Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -410,8 +448,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 
 March 10, 2004
 
-| Assassin Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Assassin Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -471,8 +513,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 
 March 10, 2004
 
-| Bard Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Bard Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -556,8 +602,12 @@ Target, Effect, Area Duration Save SR Pge
 
 March 10, 2004
 
-| Blackguard Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Blackguard Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -619,8 +669,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 
 March 10, 2004
 
-| Wizard Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Wizard Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 LEVEL 0
 
@@ -818,8 +872,12 @@ LEVEL 9
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells March 10, 2004
 
-| Druid Spells | Vile Darkness 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Druid Spells</td>
+<td>Vile Darkness 3.5</td>
+</tr>
+</table>
 
 | Spell | Description |
 | --- | --- |

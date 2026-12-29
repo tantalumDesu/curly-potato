@@ -2444,9 +2444,8 @@ Use the following table to determine the effectiveness of checks (usually Diplom
 
 ### Influencing NPC Attitudes
 
-| Initial | —— | New Attitude | (DC to | achieve) —— |  |
+| Initial<br>Attitude | ——<br>Hostile | New Attitude<br>Unfriendly | (DC to<br>Indifferent | achieve) ——<br>Friendly | Helpful |
 | --- | --- | --- | --- | --- | --- |
-| Attitude | Hostile | Unfriendly | Indifferent | Friendly | Helpful |
 | Hostile | < 20 | 20 | 25 | 35 | 50 |
 | Unfriendly | < 5 | 5 | 15 | 25 | 40 |
 | Indifferent | — | < 1 | 1 | 15 | 30 |

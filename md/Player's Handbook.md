@@ -987,11 +987,8 @@ Base Attack Bonus: On an attack roll, apply the bonus from the appropriate colum
 
 Table 3–1: Base Save and Base Attack Bonuses
 
-|  | Base | Base | Base | Base | Base |
+| Class<br>Level | Base<br>Save<br>Bonus<br>(Good) | Base<br>Save<br>Bonus<br>(Poor) | Base<br>Attack<br>Bonus<br>(Good) | Base<br>Attack<br>Bonus<br>(Average) | Base<br>Attack<br>Bonus<br>(Poor) |
 | --- | --- | --- | --- | --- | --- |
-|  | Save | Save | Attack | Attack | Attack |
-| Class | Bonus | Bonus | Bonus | Bonus | Bonus |
-| Level | (Good) | (Poor) | (Good) | (Average) | (Poor) |
 | 1st | +2 | +0 | +1 | +0 | +0 |
 | 2nd | +3 | +0 | +2 | +1 | +1 |
 | 3rd | +3 | +1 | +3 | +2 | +1 |
@@ -1029,9 +1026,8 @@ Ability Increases: Upon attaining any level divisible by four (4th, 8th, 12th, 1
 
 Table 3–2: Experience and Level-Dependent Benefits
 
-|  |  | Class | Cross-Class |  |  |
+| Character |  | Class<br>Skill Max | Cross-Class<br>Skill Max |  | Ability Score |
 | --- | --- | --- | --- | --- | --- |
-| Character |  | Skill Max | Skill Max |  | Ability Score |
 | Level | XP | Ranks | Ranks | Feats | Increases |
 | 1st | 0 | 4 | 2 | 1st | — |
 | 2nd | 1,000 | 5 | 2-1/2 | — | — |
@@ -1304,9 +1300,8 @@ Races: Bards are commonly human, gnome, elf, or half-elf. Humans take well to th
 
 Table 3–4: The Bard though few Bards are exceedingly rare among the savage humanoids, except on the road among centaurs. Centaur bards sometimes train the children of devoted to humans or other humanoids.
 
-|  | Base | Fort | Ref | Will |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +2 | +2 |
 | 2nd | +1 | +0 | +3 | +3 |
 | 3rd | +2 | +1 | +3 | +3 |
@@ -1840,9 +1835,8 @@ A druid’s animal companion is different from a normal animal of its kind in ma
 
 It is superior to a normal animal of its kind and has special powers, as described below.
 
-| Class | Bonus | Natural | Str/Dex | Bonus |  |
+| Class<br>Level | Bonus<br>HD | Natural<br>Armor Adj. | Str/Dex<br>Adj. | Bonus<br>Tricks | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | HD | Armor Adj. | Adj. | Tricks | Special |
 | 1st–2nd | +0 | +0 | +0 | 1 | Link, share spells |
 | 3rd–5th | +2 | +2 | +1 | 2 | Evasion |
 | 6th–8th | +4 | +4 | +2 | 3 | Devotion |
@@ -2053,9 +2047,8 @@ Skill Selection: Pick a number of skills equal to 2 + Int modifier.
 
 Table 3–9: The Fighter
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Bonus feat |
 | 2nd | +2 | +3 | +0 | +0 | Bonus feat |
 | 3rd | +3 | +3 | +1 | +1 |  |
@@ -2918,15 +2911,15 @@ Adventures: The typical sorcerer adventures in order to improve his abilities. O
 
 Some good sorcerers are driven by the need to prove themselves. Marked as different by their power, they seek to win a place in society and to prove themselves to others. Evil sorcerers, however, also feel themselves set apart from others—apart and above. They adventure to gain power over those they look down upon.
 
-### Table
+### Table 3–16: The Sorcerer
 
-Level
+Base Fort Ref Will Level Attack Bonus Save Save Save Special 1st +0 +0 +0 +2 Summon familiar 2nd +1 +0 +0 +3 3rd +1 +1 +1 +3 4th +2 +1 +1 +4 5th +2 +1 +1 +4 6th +3 +2 +2 +5 7th +3 +2 +2 +5 8th +4 +2 +2 +6 9th +4 +3 +3 +6 10th +5 +3 +3 +7 11th +5 +3 +3 +7 12th +6/+1 +4 +4 +8 13th +6/+1 +4 +4 +8 14th +7/+2 +4 +4 +9 15th +7/+2 +5 +5 +9 16th +8/+3 +5 +5 +10 17th +8/+3 +5 +5 +10 18th +9/+4 +6 +6 +11 19th +9/+4 +6 +6 +11 20th +10/+5 +6 +6 +12
 
-2nd +1 +0 +0 +3
+Characteristics: Sorcerers cast spells through innate power rather than through careful training and study. Their magic is intuitive rather than logical. Sorcerers know fewer spells than wizards do and acquire powerful spells more slowly than wizards,
 
-10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th
+## FAMILIARS
 
-rather than through careful training and study. Their magic is intuitive rather than logical. Sorcerers know fewer spells than wizards do and acquire powerful spells more slowly than wizards,
+Familiars are magically linked to their masters. In some sense, the familiar and the master are practically one being. That’s why, for example, the master can cast a personal range spell on a familiar even though he can normally cast such a spell only on himself. A familiar is a normal animal that gains new powers and becomes a magical beast when summoned to service by a sorcerer or wizard. It retains the appearance, Hit Dice, base attack bonus, base save bonuses, skills, and feats of the normal animal it once was, but it is treated as a magical beast instead of an animal for the purpose of any effect that depends on its type. Only a normal, unmodified animal may become a familiar. Thus, a druid/sorcerer can’t use her animal companion as a familiar. A familiar also grants special abilities to its master (a sorcerer or wizard), as given on the table below. These special abilities apply only when the master and familiar are within 1 mile of each other. Levels of different classes that are entitled to familiars (such as sorcerer and wizard) stack for the purpose of determining any familiar abilities that depend on the master’s level.
 
 | Familiar | Special |
 | --- | --- |
@@ -2940,6 +2933,8 @@ rather than through careful training and study. Their magic is intuitive rather 
 | Snake2 | Master gains a +3 bonus on Bluff checks |
 | Toad | Master gains +3 hit points |
 | Weasel | Master gains a +2 bonus on Reflex saves |
+
+1 A raven familiar can speak one language of its master’s choice as a supernatural ability. 2 Tiny viper.
 
 ——––————————— Spells per Day ———————————
 
@@ -2979,48 +2974,6 @@ Skills: For each skill in which either the master or the familiar has ranks, use
 Familiar Ability Descriptions: All familiars have special abilities (or impart abilities to their masters) depending on the master’s combined level in classes that grant familiars, as shown on the table below. The abilities given on the table are cumulative.
 
 Natural Armor Adj.: The number noted here is an improvement to the familiar’s existing natural armor bonus. It represents the preternatural toughness of a spellcaster’s familiar.
-
-### 3–16: The Sorcerer
-
-Base Fort Ref Will
-
-Attack Bonus Save Save Save Special 1st +0 +0 +0 +2 Summon familiar
-
-3rd +1 +1 +1 +3 4th +2 +1 +1 +4 5th +2 +1 +1 +4 6th +3 +2 +2 +5 7th +3 +2 +2 +5 8th +4 +2 +2 +6 9th +4 +3 +3 +6
-
-+5 +3 +3 +7
-
-+5 +3 +3 +7
-
-+6/+1 +4 +4 +8
-
-+6/+1 +4 +4 +8
-
-+7/+2 +4 +4 +9
-
-+7/+2 +5 +5 +9
-
-+8/+3 +5 +5 +10
-
-+8/+3 +5 +5 +10
-
-+9/+4 +6 +6 +11
-
-+9/+4 +6 +6 +11
-
-+10/+5 +6 +6 +12
-
-Characteristics: Sorcerers cast spells through innate power
-
-## FAMILIARS
-
-Familiars are magically linked to their masters. In some sense, the familiar and the master are practically one being. That’s why, for example, the master can cast a personal range spell on a familiar even though he can normally cast such a spell only on himself. A familiar is a normal animal that gains new powers and becomes a magical beast when summoned to service by a sorcerer or wizard. It retains the appearance, Hit Dice, base attack bonus, base save bonuses, skills, and feats of the normal animal it once was, but it is treated as a magical beast instead of an animal for the purpose of any effect that depends on its type. Only a normal, unmodified animal may become a familiar. Thus, a druid/sorcerer can’t use her animal companion as a familiar.
-
-A familiar also grants special abilities to its master (a sorcerer or wizard), as given on the table below. These special abilities apply only when the master and familiar are within 1 mile of each other.
-
-Levels of different classes that are entitled to familiars (such as sorcerer and wizard) stack for the purpose of determining any familiar abilities that depend on the master’s level.
-
-1 A raven familiar can speak one language of its master’s choice as a supernatural ability. 2 Tiny viper.
 
 Since sorcerers gain their powers without undergoing the years of they gain little by sharing their knowledge and have no strong rigorous study that wizards go through, they don’t have the incentive to work together. background of arcane knowledge than most wizards have. However, Races: Most sorcerers are humans or half-elves, but the innate they do have more time to learn fighting skills, and they are talent for sorcery is unpredictable, and it can show up in any of the proficient with simple weapons. common races.
 
@@ -4207,9 +4160,8 @@ INFLUENCING NPC ATTITUDES
 
 Use the table below to determine the effectiveness of Diplomacy checks (or Charisma checks) made to influence the attitude of a nonplayer character, or wild empathy checks made to influence the attitude of an animal or magical beast. The Dungeon Master’s Guide has more information on NPC attitudes.
 
-| Initial | ————— New Attitude (DC to | achieve)————— |  |
+| Initial<br>Attitude | ————— New Attitude (DC to<br>Hostile Unfriendly Indifferent | achieve)—————<br>Friendly | Helpful |
 | --- | --- | --- | --- |
-| Attitude | Hostile Unfriendly Indifferent | Friendly | Helpful |
 | Hostile | Less than 20 20 25 | 35 | 50 |
 | Unfriendly | Less than 5 5 15 | 25 | 40 |
 | Indifferent | — Less than 1 1 | 15 | 30 |
@@ -6751,10 +6703,8 @@ Alternatively, refer to Table 6–4: Random Starting Ages and roll dice to deter
 
 Table 6–4: Random Starting Ages
 
-|  |  |  | Bard | Cleric |
+|  |  | Barbarian<br>Rogue | Bard<br>Fighter<br>Paladin | Cleric<br>Druid<br>Monk |
 | --- | --- | --- | --- | --- |
-|  |  | Barbarian | Fighter | Druid |
-|  |  | Rogue | Paladin | Monk |
 | Race | Adulthood | Sorcerer | Ranger | Wizard |
 | Human | 15 years | +1d4 | +1d6 | +2d6 |
 | Dwarf | 40 years | +3d6 | +5d6 | +7d6 |
@@ -7237,53 +7187,53 @@ Two-Handed Melee Weapons
 
 | Falchion | 75 gp | 1d6 | 2d4 | 18–20/×2 |
 | --- | --- | --- | --- | --- |
-| Glaive[^4] | 8 gp | 1d8 | 1d10 |  |
-| Greataxe | 20 gp | 1d10 | 1d12 |  |
-| Greatclub | 5 gp | 1d8 | 1d10 |  |
+| Glaive[^4] | 8 gp | 1d8 | 1d10 | ×3 |
+| Greataxe | 20 gp | 1d10 | 1d12 | ×3 |
+| Greatclub | 5 gp | 1d8 | 1d10 | ×2 |
 | Flail, heavy | 15 gp | 1d8 | 1d10 | 19–20/×2 |
 | Greatsword | 50 gp | 1d10 | 2d6 | 19–20/×2 |
-| Guisarme[^4] | 9 gp | 1d6 | 2d4 |  |
-| Halberd | 10 gp | 1d8 | 1d10 |  |
-| Lance[^4] | 10 gp | 1d6 | 1d8 |  |
-| Ranseur[^4] | 10 gp | 1d6 | 2d4 |  |
-| Scythe | 18 gp | 1d6 | 2d4 |  |
+| Guisarme[^4] | 9 gp | 1d6 | 2d4 | ×3 |
+| Halberd | 10 gp | 1d8 | 1d10 | ×3 |
+| Lance[^4] | 10 gp | 1d6 | 1d8 | ×3 |
+| Ranseur[^4] | 10 gp | 1d6 | 2d4 | ×3 |
+| Scythe | 18 gp | 1d6 | 2d4 | ×4 |
 | Ranged Weapons |  |  |  |  |
-| Longbow | 75 gp | 1d6 | 1d8 |  |
-| Arrows (20) | 1 gp | — | — |  |
-| Longbow, composite | 100 gp | 1d6 | 1d8 |  |
-| Arrows (20) | 1 gp | — | — |  |
-| Shortbow | 30 gp | 1d4 | 1d6 |  |
-| Arrows (20) | 1 gp | — | — |  |
-| Shortbow, composite | 75 gp | 1d4 | 1d6 |  |
-| Arrows (20) | 1 gp | — | — |  |
+| Longbow | 75 gp | 1d6 | 1d8 | ×3 |
+| Arrows (20) | 1 gp | — | — | — |
+| Longbow, composite | 100 gp | 1d6 | 1d8 | ×3 |
+| Arrows (20) | 1 gp | — | — | — |
+| Shortbow | 30 gp | 1d4 | 1d6 | ×3 |
+| Arrows (20) | 1 gp | — | — | — |
+| Shortbow, composite | 75 gp | 1d4 | 1d6 | ×3 |
+| Arrows (20) | 1 gp | — | — | — |
 | Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Critical |
 | Light Melee Weapons |  |  |  |  |
-| Kama | 2 gp | 1d4 | 1d6 |  |
-| Nunchaku | 2 gp | 1d4 | 1d6 |  |
-| Sai | 1 gp | 1d3 | 1d4 |  |
-| Siangham | 3 gp | 1d4 | 1d6 |  |
+| Kama | 2 gp | 1d4 | 1d6 | ×2 |
+| Nunchaku | 2 gp | 1d4 | 1d6 | ×2 |
+| Sai | 1 gp | 1d3 | 1d4 | ×2 |
+| Siangham | 3 gp | 1d4 | 1d6 | ×2 |
 | One-Handed Melee Weapons |  |  |  |  |
 | Sword, bastard | 35 gp | 1d8 | 1d10 | 19–20/×2 |
-| Waraxe, dwarven | 30 gp | 1d8 | 1d10 |  |
-| Whip[^4] | 1 gp | 1d23 | 1d33 |  |
+| Waraxe, dwarven | 30 gp | 1d8 | 1d10 | ×3 |
+| Whip[^4] | 1 gp | 1d23 | 1d33 | ×2 |
 | Two-Handed Melee Weapons |  |  |  |  |
-| Axe, orc double5 | 60 gp | 1d6/1d6 | 1d8/1d8 |  |
-| Chain, spiked[^4] | 25 gp | 1d6 | 2d4 |  |
-| Flail, dire5 | 90 gp | 1d6/1d6 | 1d8/1d8 |  |
+| Axe, orc double5 | 60 gp | 1d6/1d6 | 1d8/1d8 | ×3 |
+| Chain, spiked[^4] | 25 gp | 1d6 | 2d4 | ×2 |
+| Flail, dire5 | 90 gp | 1d6/1d6 | 1d8/1d8 | ×2 |
 | Hammer, gnome hooked5 | 20 gp | 1d6/1d4 | 1d8/1d6 | ×3/×4 |
 | Sword, two-bladed5 | 100 gp | 1d6/1d6 | 1d8/1d8 | 19–20/×2 |
-| Urgrosh, dwarven5 | 50 gp | 1d6/1d4 | 1d8/1d6 |  |
+| Urgrosh, dwarven5 | 50 gp | 1d6/1d4 | 1d8/1d6 | ×3 |
 | Ranged Weapons |  |  |  |  |
-| Bolas | 5 gp | 1d33 | 1d43 |  |
+| Bolas | 5 gp | 1d33 | 1d43 | ×2 |
 | Crossbow, hand | 100 gp | 1d3 | 1d4 | 19–20/×2 |
-| Bolts (10) | 1 gp | — | — |  |
+| Bolts (10) | 1 gp | — | — | — |
 | Crossbow, repeating heavy | 400 gp | 1d8 | 1d10 | 19–20/×2 |
-| Bolts (5) | 1 gp | — | — |  |
+| Bolts (5) | 1 gp | — | — | — |
 | Crossbow, repeating light | 250 gp | 1d6 | 1d8 | 19–20/×2 |
-| Bolts (5) | 1 gp | — | — |  |
-| Net | 20 gp | — | — |  |
+| Bolts (5) | 1 gp | — | — | — |
+| Net | 20 gp | — | — | — |
 
-|  | Shuriken (5) 1 gp 1 1d2 |
+|  | Shuriken (5) 1 gp 1 1d2 ×2 |
 | --- | --- |
 | 1 | Weight figures are for Medium weapons. A Small weapon weighs half as much, |
 | 2 | When two types are given, the weapon is both types if the entry specifies “and,”<br>“or.” |
@@ -7301,49 +7251,49 @@ You can also use this weapon to make trip attacks. If you are tripped during you
 
 Gauntlet: This metal glove protects your hands and lets you deal
 
-|  | — | 8 lb. | Slashing |
-| --- | --- | --- | --- |
-| ×3 | — | 10 lb. | Slashing |
-| ×3 | — | 12 lb. | Slashing |
-| ×2 | — | 8 lb. | Bludgeoning |
-|  | — | 10 lb. | Bludgeoning |
-|  | — | 8 lb. | Slashing |
-| ×3 | — | 12 lb. | Slashing |
-| ×3 | — | 12 lb. | Piercing or slashing |
-| ×3 | — | 10 lb. | Piercing |
-| ×3 | — | 12 lb. | Piercing |
-| ×4 | — | 10 lb. | Piercing or slashing |
-| ×3 | 100 ft. | 3 lb. | Piercing |
-| — | — | 3 lb. | — |
-| ×3 | 110 ft. | 3 lb. | Piercing |
-| — | — | 3 lb. | — |
-| ×3 | 60 ft. | 2 lb. | Piercing |
-| — | — | 3 lb. | — |
-| ×3 | 70 ft. | 2 lb. | Piercing |
-| — | — | 3 lb. | — |
-|  | Range Increment | Weight1 | Type2 |
-| ×2 | — | 2 lb. | Slashing |
-| ×2 | — | 2 lb. | Bludgeoning |
-| ×2 | 10 ft. | 1 lb. | Bludgeoning |
-| ×2 | — | 1 lb. | Piercing |
-|  | — | 6 lb. | Slashing |
-| ×3 | — | 8 lb. | Slashing |
-| ×2 |  | 2 lb. | Slashing |
-| ×3 | — | 15 lb. | Slashing |
-| ×2 | — | 10 lb. | Piercing |
-| ×2 | — | 10 lb. | Bludgeoning |
-|  | — | 6 lb. | Bludgeoning and piercing |
-|  | — | 10 lb. | Slashing |
-| ×3 | — | 12 lb. | Slashing or piercing |
-| ×2 | 10 ft. | 2 lb. | Bludgeoning |
-|  | 30 ft. | 2 lb. | Piercing |
-| — | — | 1 lb. | — |
-|  | 120 ft. | 12 lb. | Piercing |
-| — | — | 1 lb. | — |
-|  | 80 ft. | 6 lb. | Piercing |
-| — | — | 1 lb. | — |
-| — | 10 ft. | 6 lb. | — |
-| ×2<br>and a Large weapon weighs twice as much.<br>or either type (player’s choice at time of attack) if the entry specifies | 10 ft. | 1/2 lb. | Piercing |
+| — | 8 lb. | Slashing |
+| --- | --- | --- |
+| — | 10 lb. | Slashing |
+| — | 12 lb. | Slashing |
+| — | 8 lb. | Bludgeoning |
+| — | 10 lb. | Bludgeoning |
+| — | 8 lb. | Slashing |
+| — | 12 lb. | Slashing |
+| — | 12 lb. | Piercing or slashing |
+| — | 10 lb. | Piercing |
+| — | 12 lb. | Piercing |
+| — | 10 lb. | Piercing or slashing |
+| 100 ft. | 3 lb. | Piercing |
+| — | 3 lb. | — |
+| 110 ft. | 3 lb. | Piercing |
+| — | 3 lb. | — |
+| 60 ft. | 2 lb. | Piercing |
+| — | 3 lb. | — |
+| 70 ft. | 2 lb. | Piercing |
+| — | 3 lb. | — |
+| Range Increment | Weight1 | Type2 |
+| — | 2 lb. | Slashing |
+| — | 2 lb. | Bludgeoning |
+| 10 ft. | 1 lb. | Bludgeoning |
+| — | 1 lb. | Piercing |
+| — | 6 lb. | Slashing |
+| — | 8 lb. | Slashing |
+|  | 2 lb. | Slashing |
+| — | 15 lb. | Slashing |
+| — | 10 lb. | Piercing |
+| — | 10 lb. | Bludgeoning |
+| — | 6 lb. | Bludgeoning and piercing |
+| — | 10 lb. | Slashing |
+| — | 12 lb. | Slashing or piercing |
+| 10 ft. | 2 lb. | Bludgeoning |
+| 30 ft. | 2 lb. | Piercing |
+| — | 1 lb. | — |
+| 120 ft. | 12 lb. | Piercing |
+| — | 1 lb. | — |
+| 80 ft. | 6 lb. | Piercing |
+| — | 1 lb. | — |
+| 10 ft. | 6 lb. | — |
+| 10 ft.<br>and a Large weapon weighs twice as much.<br>or either type (player’s choice at time of attack) if the entry specifies | 1/2 lb. | Piercing |
 
 lethal damage rather than nonlethal damage with unarmed strikes. A strike with a gauntlet is otherwise considered an unarmed attack. The cost and weight given are for a single gauntlet. Medium and heavy armors (except breastplate) come with gauntlets.
 
@@ -7597,41 +7547,30 @@ Weight: This column gives the weight of the armor sized for a Medium wearer. Arm
 
 1 Weight figures are for armor sized to fit Medium characters. Armor fitted characters weighs twice as much.
 
-| Armor | Arcane Spell | —–— Speed | ——– |
-| --- | --- | --- | --- |
-| Check Penalty<br>0 | Failure Chance<br>5% | (30 ft.)<br>30 ft. | (20<br>20 |
-| 0 | 10% | 30 ft. | 20 |
-| –1 | 15% | 30 ft. | 20 |
-| –2 | 20% | 30 ft. | 20 |
-| –3 | 20% | 20 ft. | 15 |
-| –4 | 25% | 20 ft. | 15 |
-| –5 | 30% | 20 ft. | 15 |
-| –4 | 25% | 20 ft. | 15 |
-| –7 | 40% | 20 ft.2 | 15 |
-| –6 | 35% | 20 ft.2 | 15 |
-| –7 | 40% | 20 ft.2 | 15 |
-| –6 | 35% | 20 ft.2 | 15 |
-| –1 | 5% | — |  |
-| –1 | 5% | — |  |
-| –1 | 5% | — |  |
-| –2 | 15% | — |  |
-| –2 | 15% | — |  |
-| –10 | 50% | — |  |
-| — | — | — |  |
-| Special | 4 | — |  |
-| —<br>for Small characters weighs half as much, and armor fitted | — | — |  |
-
-| ft.)<br>ft.<br>ft.<br>ft.<br>ft.<br>ft.<br>ft.<br>ft.<br>ft.<br>ft.2<br>ft.2<br>ft.2<br>ft.2 | Weight1<br>10 lb.<br>15 lb.<br>20 lb.<br>25 lb.<br>25 lb.<br>30 lb.<br>40 lb.<br>30 lb.<br>45 lb.<br>35 lb.<br>50 lb.<br>50 lb. |
-| --- | --- |
-| — | 5 lb. |
-| — | 5 lb. |
-| — | 6 lb. |
-| — | 10 lb. |
-| — | 15 lb. |
-| — | 45 lb. |
-| — | +10 lb. |
-| — | +5 lb. |
-| —<br>for Large | +5 lb. |
+| Armor | Arcane Spell | —–— Speed | ——– |  |
+| --- | --- | --- | --- | --- |
+| Check Penalty | Failure Chance | (30 ft.) | (20 ft.) | Weight1 |
+| 0 | 5% | 30 ft. | 20 ft. | 10 lb. |
+| 0 | 10% | 30 ft. | 20 ft. | 15 lb. |
+| –1 | 15% | 30 ft. | 20 ft. | 20 lb. |
+| –2 | 20% | 30 ft. | 20 ft. | 25 lb. |
+| –3 | 20% | 20 ft. | 15 ft. | 25 lb. |
+| –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
+| –5 | 30% | 20 ft. | 15 ft. | 40 lb. |
+| –4 | 25% | 20 ft. | 15 ft. | 30 lb. |
+| –7 | 40% | 20 ft.2 | 15 ft.2 | 45 lb. |
+| –6 | 35% | 20 ft.2 | 15 ft.2 | 35 lb. |
+| –7 | 40% | 20 ft.2 | 15 ft.2 | 50 lb. |
+| –6 | 35% | 20 ft.2 | 15 ft.2 | 50 lb. |
+| –1 | 5% | — | — | 5 lb. |
+| –1 | 5% | — | — | 5 lb. |
+| –1 | 5% | — | — | 6 lb. |
+| –2 | 15% | — | — | 10 lb. |
+| –2 | 15% | — | — | 15 lb. |
+| –10 | 50% | — | — | 45 lb. |
+| — | — | — | — | +10 lb. |
+| Special | 4 | — | — | +5 lb. |
+| —<br>for Small characters weighs half as much, and armor fitted for Large | — | — | — | +5 lb. |
 
 quadruple.
 
@@ -9098,9 +9037,8 @@ Unlike when someone uses a reach weapon, a creature with greater than normal nat
 
 Table 8–4: Creature Size and Scale
 
-| Creature | Example |  |  |
+| Creature<br>Size | Example<br>Creature | Space[^p149-1] Natural |  |
 | --- | --- | --- | --- |
-| Size | Creature | Space[^p149-1] Natural |  |
 | Fine | Fly | 1/2 ft. | 0 |
 | Diminutive | Toad | 1 ft. | 0 |
 | Tiny | Cat | 2-1/2 ft. | 0 |

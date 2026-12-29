@@ -146,9 +146,8 @@ Inescapable Craving: Some undead have no “bodily” requirement to feed, and c
 
 Table 1–1: Undead Diet
 
-| Undead | Not | Inescapable | Diet |
+| Undead<br>Variety | Not<br>Required | Inescapable<br>Craving | Diet<br>Dependent |
 | --- | --- | --- | --- |
-| Variety | Required | Craving | Dependent |
 | Abyssal ghoulFF | Wis1 | — | — |
 | Angel of decayLM | — | — | — |
 | Atropal scionLM | — | — | — |
@@ -217,9 +216,8 @@ Undead Variety Mummified creatureLM, T Mummy MurkLM NecromentalLM, T NecronautM3
 
 M2 From Monster Manual M3 From Monster Manual FF From Fiend Folio. LM New monster or template T Template.
 
-| Not | Inescapable | Diet |
+| Not<br>Required | Inescapable<br>Craving | Diet<br>Dependent |
 | --- | --- | --- |
-| Required | Craving | Dependent |
 | — | — | — |
 | — | — | — |
 | — | Wis1 | — |
@@ -811,10 +809,8 @@ Even fewer resources exist for eliminating negative levels than for healing abil
 
 Table 1–8: Restoring Negative Levels and Lost Levels
 
-|  |  | Negative | Lost |  |
+| Spell | Level | Negative<br>Levels<br>Dispelled | Lost<br>Levels<br>Regained | Casting<br>Time Cost |
 | --- | --- | --- | --- | --- |
-|  |  | Levels | Levels | Casting |
-| Spell | Level | Dispelled | Regained | Time Cost |
 | Restoration | Cleric 4,<br>paladin 4 | All | 1 | 3 rds. 100 gp |
 | Greater<br>restoration | Cleric 7 | All | all | 10 min. 500 XP |
 | Mass<br>restoration† | Cleric 8 | All | 1 | 1 rd. 100 gp |
@@ -1606,9 +1602,8 @@ The undead monster classes described in this section use the monster class rules
 
 Table 2–3: The Ghoul/Ghast
 
-|  | Hit Base | Attack | Fort | Ref | Will | Skill |
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Skill<br>Points |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
 | 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) |
 | 2nd | 1d12 | +0 | +0 | +0 | +2 | — |
 | 3rd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
@@ -1710,9 +1705,8 @@ Bite: A ghoul has a bite attack that is a natural weapon dealing the indicated d
 
 Table 2–4: The Mohrg
 
-|  | Hit Base | Attack | Fort | Ref | Will |
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save |
 | 1st | 1d12 | +0 | +0 | +0 | +2 |
 | 2nd | 2d12 | +1 | +0 | +0 | +3 |
 | 3rd | 2d12 | +1 | +0 | +0 | +3 |
@@ -1856,9 +1850,8 @@ Weapon and Armor Proficiency: Mummies are proficient with all simple weapons, bu
 
 Table 2–5: The Mummy
 
-|  | Hit Base | Attack | Fort | Ref | Will | Skill |
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Skill<br>Points |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
 | 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) |
 | 2nd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
 | 3rd | 2d12 | +1 | +0 | +0 | +3 | — |
@@ -1925,9 +1918,8 @@ Mummy rot at will, +2 Wis
 
 Table 2–6: The Vampire Spawn
 
-|  | Hit Base | Attack | Fort | Ref | Will | Skill |
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Skill<br>Points |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
 | 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int |
 | 2nd | 1d12 | +0 | +0 | +0 | +2 | — |
 | 3rd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
@@ -2035,9 +2027,8 @@ Races: Wights are most often former humans or members of evil humanoid races (su
 
 Table 2–7: The Wight
 
-|  | Hit Base | Attack | Fort | Ref | Will | Skill |
+| Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Skill<br>Points |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
 | 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) |
 | 2nd | 1d12 | +0 | +0 | +0 | +2 | — |
 | 3rd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
@@ -2171,9 +2162,8 @@ Table 3–1: The Death’s Chosen
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Shield of the master,<br>vigor of the chosen |
 | 2nd | +2 | +3 | +0 | +0 | Will of the chosen |
 | 3rd | +3 | +3 | +1 | +1 | Bravery of the<br>chosen, unnatural<br>aura |
@@ -2242,9 +2232,8 @@ Table 3–2: The Dirgesinger
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Song of sorrow |
 | 2nd | +1 | +0 | +0 | +3 | Song of bolstering |
 | 3rd | +2 | +1 | +1 | +3 | Song of grief |
@@ -2320,9 +2309,8 @@ Table 3–3: The Master of Radiance
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Radiant aura 1/day, |
 | 2nd | +1 | +3 | +0 | +3 | Searing light |
 | 3rd | +2 | +3 | +1 | +3 | Radiant aura 2/day |
@@ -2456,9 +2444,8 @@ Hit Die: d4. Table 3–4: The Master of Shrouds
 
 Base silence (DC 16); 3rd—animate deadDE, dispel magic, energy, summon undead IIIE†; 4th—divine power, IVE†, unholy blightDE (DC 18).
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Extra rebuking, rebuke undead |
 | 2nd | +1 | +0 | +0 | +3 | Summon undead (shadow) |
 | 3rd | +2 | +1 | +1 | +3 |  |
@@ -2546,9 +2533,8 @@ Table 3–5: The Pale Master
 
 Base er. control using his animate dead ability.
 
-|  | Attack | Fort | Ref | Will |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +1 | +1 | +1 | +3 |
@@ -2667,9 +2653,8 @@ Table 3–6: The Sacred Purifier
 
 Base from the Sun domain), he can use it one additional time per day. ll Turn Undead (Su): Sacred purifier class levels stack with levels of all other classes that grant the ability to turn undead for the purpose of determining the character’s effective cleric level for turning. See Turn or Rebuke Undead, page 159 of the Player’s Handbook. For example, a 7th-level cleric/5th-level sacred purifier turns undead as a 12th-level cleric.
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Greater turning, |
 | 2nd | +1 | +3 | +0 | +3 | — |
 | 3rd | +2 | +3 | +1 | +3 | Sacred strike |
@@ -2716,9 +2701,8 @@ Table 3–7: The True Necromancer
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day |
 | 1st | +0 | +0 | +0 | +2 | Rebuke undead | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Create undead 1/day | +1 level of existing divine spellcasting class |
 | 3rd | +1 | +1 | +1 | +3 | Necromantic prowess (+1) | +1 level of existing arcane spellcasting class/ |
@@ -2861,9 +2845,8 @@ Table 3–8: The Ephemeral Exemplar
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Improved<br>deflection,<br>turn resistance |
 | 2nd | +1 | +0 | +0 | +3 | Enhanced spawn |
 | 3rd | +1 | +1 | +1 | +3 | Ghostly Grasp |
@@ -3060,9 +3043,8 @@ Table 3–10: The Master Vampire
 
 Base vision, master’s chosen, resistance to cold 10 and electricity 10, spider climb, +4 turn resistance (+1 for each spawn within 60 feet), undead traits, vampire weaknesses; AL LE; SV Fort +9, Ref +8, Will +14 (+16 against enchantments); Str 20, Dex 16, Con —, Int 10, Wis 20, Cha 17.
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | More spawn, turn |
 | 2nd | +1 | +3 | +0 | +3 | Enhanced spawn |
 | 3rd | +1 | +3 | +1 | +3 | Master’s chosen |
@@ -3171,9 +3153,8 @@ Table 3–11: The Tomb Warden
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Turn immunity |
 | 2nd | +2 | +3 | +0 | +0 | Tomb sense |
 | 3rd | +3 | +3 | +1 | +1 | Power of the dead |

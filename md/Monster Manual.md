@@ -3221,11 +3221,16 @@ Round 1: Fire storm or implosion and quickened telekinesis, or summon additional
 
 Round 2: Insanity or power word stun.
 
-DEMONS A quick overview CR 2 CR 2 CR 6 CR 7 CR 9
+DEMONS BY CHALLENGE A quick overview of the demons
 
-CR 10
-
-CR 11
+| CR 2 | Dretch |
+| --- | --- |
+| CR 2 | Quasit |
+| CR 6 | Babau |
+| CR 7 | Succubus |
+| CR 9 | Vrock |
+| CR 10 | Bebilith |
+| CR 11 | Hezrou |
 
 | CR 11 | Retriever | Demonic spiderlike construct with deadly<br>eye rays. |
 | --- | --- | --- |
@@ -3234,16 +3239,7 @@ CR 11
 | CR 17 | Marilith | Six-armed serpent demon queen, general of<br>abyssal battalions. |
 | CR 20 | Balor | Mighty fire-demon lord with a vorpal sword<br>and terrifying spell-like abilities. |
 
-BY CHALLENGE RATING of the demons that follow over the next few pages:
-
-| Dretch | Petty demon that attacks in mobs. |
-| --- | --- |
-| Quasit | Clever imp that aids evil mortals. |
-| Babau | Tall, gaunt assassin with teeth. |
-| Succubus | Seductive temptress that can take many forms. |
-| Vrock | Savage, vulturelike warrior that delights in<br>battle. |
-| Bebilith | Hulking spiderlike horror that hunts demons<br>and mortals both. |
-| Hezrou | Froglike demon with incapacitating stench<br>and the goal of tempting mortals to ruin. |
+RATING that follow over the next few pages: Petty demon that attacks in mobs. Clever imp that aids evil mortals. Tall, gaunt assassin with teeth. Seductive temptress that can take many forms. Savage, vulturelike warrior that delights in battle. Hulking spiderlike horror that hunts demons and mortals both. Froglike demon with incapacitating stench and the goal of tempting mortals to ruin.
 
 Round 3: Full melee attack with weapons, including entangle with whip.
 
@@ -4190,23 +4186,13 @@ DEVILS BY CHALLENGE RATING A quick overview of the devils that follow over the n
 | CR 6 | Chain devil | Kyton. Murderous torturer with an infernal<br>command of chains. |
 | CR 7 | Hellcat | Bezekira. Infernal, invisible catlike devil the<br>size of a tiger. |
 
-CR 8
-
-CR 9
-
-CR 11
-
-CR 13
-
-CR 16
-
-CR 20
-
-| Erinyes | A fallen angel that delivers death from her<br>fiery bow. |
-| --- | --- |
-| Bone devil | Osyluth. Hateful fiend with a dangerous<br>sting. |
-
-Barbed devil Hamatula. Elite infernal warrior with impaling spikes. Ice devil Gelugon. Insectlike horror promising a cold death. Horned devil Cornugon. Gargoylelike fiend armed with a spiked chain. Pit fiend Lord of devils, with great strength and deadly power.
+| CR 8 | Erinyes | A fallen angel that delivers death from her<br>fiery bow. |
+| --- | --- | --- |
+| CR 9 | Bone devil | Osyluth. Hateful fiend with a dangerous<br>sting. |
+| CR 11 | Barbed devil | Hamatula. Elite infernal warrior with impal-<br>ing spikes. |
+| CR 13 | Ice devil | Gelugon. Insectlike horror promising a cold<br>death. |
+| CR 16 | Horned devil | Cornugon. Gargoylelike fiend armed with a<br>spiked chain. |
+| CR 20 | Pit fiend | Lord of devils, with great strength and deadly<br>power. |
 
 —See in Darkness (Su): All baatezu can see perfectly in darkness of any kind, even that created by a deeper darkness spell. —Summon (Sp): Baatezu share the ability to summon others of their kind (the success chance and type of baatezu summoned are noted in each monster description). —Telepathy.
 
@@ -6526,10 +6512,8 @@ Black dragons are evil-tempered, cunning, and malevolent, characteristics that a
 
 Black dragon are sometimes known as skull dragons because of their skeletal faces. Adding to the skeletal impression is the gradual deterioration of the hide around the base of the horn and the cheekbones. This deterioration increases with age and does not harm the dragon. On hatching, a black dragon’s scales
 
-|  |  |  |  |  |  | Breath | Frightful |
+| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Base Attack/ |  | Fort | Ref | Will | Weapon | Presence |
-| Cha | Grapple | Attack | Save | Save | Save | (DC) | DC |
 | 8 | +4/–4 | +6 | +5 | +4 | +4 | 2d4 (13) | — |
 | 8 | +7/+4 | +9 | +6 | +5 | +5 | 4d4 (14) | — |
 | 10 | +10/+12 | +12 | +9 | +7 | +7 | 6d4 (17) | — |
@@ -6721,27 +6705,7 @@ Red Dragons by Age
 | Wyrm | G | 37d12+370 (610) | 41 10 31 24 25 |
 | Great wyrm | C | 40d12+400 (660) | 45 10 31 26 27 |
 
-(nature)
-
-indefinitely abilities
-
-## RED
-
-Dragon
-
-Environment:
-
-Organization:
-
-Challenge
-
-Treasure:
-
-Alignment:
-
-Base Cha 10 12 12 14 14 16 18 20 22 24 24 26
-
-+18, Listen +25, Move Silently +20, Search +23, Sense Motive +11, Spellcraft +25, Spot +25, Swim +16; Alertness, Cleave, Flyby Attack, Hover, Improved Natural Attack (bite), Power Attack, Wingover.
+(nature) +18, Listen +25, Move Silently +20, Search +23, Sense Motive +11, Spellcraft +25, Spot +25, Swim +16; Alertness, Cleave, Flyby Attack, Hover, Improved Natural Attack (bite), Power Attack, Wingover.
 
 Breath Weapon (Su): 50-ft. cone, damage 12d6 acid, Reflex DC 25 half.
 
@@ -6755,38 +6719,36 @@ Spells: As 5th-level sorcerer.
 
 Typical Sorcerer Spells Known (6/7/5; save DC 13 + spell level): 0—arcane mark, dancing lights, detect magic, ghost sound, read magic, resistance; 1st—expeditious retreat, Nystul’s unde- Green dragon tectable aura, shield, true strike; 2nd—blur, detect thoughts.
 
-Water Breathing (Ex): This dragon can breathe underwater and can freely use its breath weapon, spells, and other while submerged.
+Water Breathing (Ex): This dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged.
 
-## DRAGON
+## RED DRAGON
 
-(Fire)
+Dragon (Fire)
 
-Warm mountains
+Environment: Warm mountains
 
-Wyrmling, very young, young, juvenile, and young adult: solitary or clutch (2–5); adult, mature adult, old, very old, ancient, wyrm, or great wyrm: solitary, pair, or family (1–2 and 2–5 offspring)
+Organization: Wyrmling, very young, young, juvenile, and young adult: solitary or clutch (2–5); adult, mature adult, old, very old, ancient, wyrm, or great wyrm: solitary, pair, or family (1–2 and 2–5 offspring)
 
-Ratings: Wyrmling 4; very young 5; young 7; juvenile 10; young adult 13; adult 15; mature adult 18; old 20; very old 21; ancient 23; wyrm 24; great wyrm 26
+Challenge Ratings: Wyrmling 4; very young 5; young 7; juvenile 10; young adult 13; adult 15; mature adult 18; old 20; very old 21; ancient 23; wyrm 24; great wyrm 26
 
-Triple standard
+Treasure: Triple standard
 
-Always chaotic evil
+Alignment: Always chaotic evil
 
-|  |  |  |  |  | Breath | Frightful |
-| --- | --- | --- | --- | --- | --- | --- |
-| Attack/ |  | Fort | Ref | Will | Weapon | Presence |
-| Grapple | Attack | Save | Save | Save | (DC) | DC |
-| +7/+10 | +10 | +7 | +5 | +5 | 2d10 (15) | — |
-| +10/+19 | +14 | +10 | +7 | +8 | 4d10 (18) | — |
-| +13/+24 | +19 | +11 | +8 | +9 | 6d10 (19) | — |
-| +16/+29 | +24 | +14 | +10 | +12 | 8d10 (22) | — |
-| +19/+37 | +27 | +16 | +11 | +13 | 10d10 (24) | 21 |
-| +22/+41 | +31 | +18 | +13 | +17 | 12d10 (26) | 24 |
-| +25/+44 | +34 | +20 | +14 | +18 | 14d10 (28) | 26 |
-| +28/+52 | +36 | +23 | +16 | +21 | 16d10 (31) | 29 |
-| +31/+56 | +40 | +25 | +17 | +23 | 18d10 (33) | 31 |
-| +34/+60 | +44 | +28 | +19 | +26 | 20d10 (36) | 34 |
-| +37/+64 | +48 | +30 | +20 | +27 | 22d10 (38) | 35 |
-| +40/+73 | +49 | +32 | +22 | +30 | 24d10 (40) | 38 |
+| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | +7/+10 | +10 | +7 | +5 | +5 | 2d10 (15) | — |
+| 12 | +10/+19 | +14 | +10 | +7 | +8 | 4d10 (18) | — |
+| 12 | +13/+24 | +19 | +11 | +8 | +9 | 6d10 (19) | — |
+| 14 | +16/+29 | +24 | +14 | +10 | +12 | 8d10 (22) | — |
+| 14 | +19/+37 | +27 | +16 | +11 | +13 | 10d10 (24) | 21 |
+| 16 | +22/+41 | +31 | +18 | +13 | +17 | 12d10 (26) | 24 |
+| 18 | +25/+44 | +34 | +20 | +14 | +18 | 14d10 (28) | 26 |
+| 20 | +28/+52 | +36 | +23 | +16 | +21 | 16d10 (31) | 29 |
+| 22 | +31/+56 | +40 | +25 | +17 | +23 | 18d10 (33) | 31 |
+| 24 | +34/+60 | +44 | +28 | +19 | +26 | 20d10 (36) | 34 |
+| 24 | +37/+64 | +48 | +30 | +20 | +27 | 22d10 (38) | 35 |
+| 26 | +40/+73 | +49 | +32 | +22 | +30 | 24d10 (40) | 38 |
 
 Red Dragon Abilities by Age
 
@@ -6981,10 +6943,8 @@ Combat
 
 Brass dragons would rather talk than fight. If an intelligent creature tries to leave without engaging in conversation, the dragon might force compliance in a fit of pique, using suggestion or a dose of sleep gas. A creature put to sleep may wake to find itself pinned or buried to the neck in the sand until the dragon’s thirst for small talk is slaked. When faced with real danger, younger brass dragons fly out of sight, then
 
-|  |  |  |  |  |  | Breath | Frightful |
+| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Base Attack/ |  | Fort | Ref | Will | Weapon | Presence |
-| Cha | Grapple | Attack | Save | Save | Save | (DC) | DC |
 | 10 | +4/–4 | +6 | +5 | +4 | +4 | 1d6 (13) | — |
 | 10 | +7/+4 | +9 | +6 | +5 | +5 | 2d6 (14) | — |
 | 12 | +10/+12 | +12 | +9 | +7 | +8 | 3d6 (17) | — |
@@ -7116,10 +7076,8 @@ An angry copper dragon prefers to mire foes using transmute rock to mud. The dra
 
 Copper Dragons by Age climb ability and maneuver them into colliding with the walls.
 
-|  |  |  |  |  |  |  |  |  | Breath | Frightful |
+| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | Base Attack/ |  | Fort | Ref | Will | Weapon | Presence |
-| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis Cha | Grapple | Attack | Save | Save | Save | (DC) | DC |
 | Wyrmling | T | 5d12+5 (37) | 11 10 13 12 13 12 | +5/–3 | +7 | +5 | +4 | +5 | 2d4 (13) | — |
 | Very young | S | 8d12+8 (60) | 13 10 13 12 13 12 | +8/+5 | +10 | +7 | +6 | +7 | 4d4 (15) | — |
 | Young | M | 11d12+22 (93) | 15 10 15 14 15 14 | +11/+13 | +13 | +9 | +7 | +9 | 6d4 (17) | — |
@@ -7212,10 +7170,8 @@ Gold dragons are graceful, sinuous, and wise. They hate injustice and foul play,
 
 On hatching, a gold dragon’s scales are dark yellow with golden metallic flecks. The flecks get larger as the dragon matures until, at the
 
-|  |  |  |  |  |  | Breath | Frightful |
+| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Base Attack/ |  | Fort | Ref | Will | Weapon | Presence |
-| Cha | Grapple | Attack | Save | Save | Save | (DC) | DC |
 | 14 | +8/+11 | +11 | +8 | +6 | +8 | 2d10 (16) | — |
 | 16 | +11/+20 | +15 | +10 | +7 | +10 | 4d10 (18) | — |
 | 16 | +14/+25 | +20 | +12 | +9 | +12 | 6d10 (20) | — |
@@ -7327,84 +7283,52 @@ Combat Silver dragons are not violent and avoid combat except when faced with hi
 
 Silver Dragons by Age
 
-|  |  |  |  | Base Attack/ |  | Fort | Ref | Will |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis Cha | Grapple | Attack | Save | Save | Save |
-| Wyrmling | S | 7d12+7 (52) | 13 10 13 14 15 14 | +7/+4 | +9 | +6 | +5 | +7 |
-| Very young | M | 10d12+20 (85) | 15 10 15 14 15 14 | +10/+12 | +12 | +9 | +7 | +9 |
-| Young | M | 13d12+26 (110) | 17 10 15 16 17 16 | +13/+16 | +16 | +10 | +8 | +11 |
-| Juvenile | L | 16d12+48 (152) | 19 10 17 18 19 18 | +16/+24 | +19 | +13 | +10 | +14 |
-| Young adult | L | 19d12+76 (199) | 23 10 19 18 19 18 | +19/+29 | +24 | +15 | +11 | +15 |
-| Adult | H | 22d12+110 (253) | 27 10 21 20 21 20 | +22/+38 | +28 | +18 | +13 | +18 |
-| Mature adult | H | 25d12+125 (287) | 29 10 21 20 21 20 | +25/+42 | +32 | +19 | +14 | +19 |
-| Old | H | 28d12+168 (350) | 31 10 23 22 23 22 | +28/+46 | +36 | +22 | +16 | +22 |
-| Very old | H | 31d12+186 (387) | 33 10 23 24 25 24 | +31/+50 | +40 | +23 | +17 | +24 |
-| Ancient | G | 34d12+238 (459) | 35 10 25 26 27 26 | +34/+58 | +42 | +26 | +19 | +27 |
-| Wyrm | G | 37d12+333 (573) | 39 10 29 28 29 28 | +37/+63 | +47 | +29 | +20 | +29 |
-| Great wyrm | C | 40d12+400 (660) | 43 10 31 30 31 30 | +40/+72 | +48 | +32 | +22 | +32 |
-| Silver Dragon | Abilities | by Age |  |  |  |  |  |  |
-| Age | Speed |  | Initiative AC |  | Special | Abilities |  |  |
-| Wyrmling | 40 ft., | fly 100 ft. (average) | +0 17 (+1 size, +6<br>touch 11, flat-footed | natural),<br>17 acid | Alternate<br>and<br>vulnerability | form,<br>cold,<br>to fire | immunity<br>cloudwalking, | to |
-| Very young | 40 ft., | fly 150 ft. (poor) | +0 19 (+9 natural),<br>touch 10, flat-footed | 19 |  |  |  |  |
-| Young | 40 ft., | fly 150 ft. (poor) | +0 22 (+12 natural),<br>touch 10, flat-footed | 22 |  |  |  |  |
-| Juvenile | 40 ft., | fly 150 ft. (poor) | +0 24 (–1 size, +15<br>touch 9, flat-footed | natural),<br>24 | Feather fall |  |  |  |
-| Young adult | 40 ft., | fly 150 ft. (poor) | +0 27 (–1 size, +18<br>touch 9, flat-footed | natural), DR<br>27 | 5/magic |  |  |  |
-| Adult | 40 ft., | fly 150 ft. (poor) | +0 29 (–2 size, +21<br>touch 8, flat-footed | natural), Fog<br>29 | cloud |  |  |  |
-| Mature adult | 40 ft., | fly 150 ft. (poor) | +0 32 (–2 size, +24<br>touch 8, flat-footed | natural), DR<br>32 | 10/magic |  |  |  |
-| Old | 40 ft., | fly 150 ft. (poor) | +0 35 (–2 size, +27<br>touch 8, flat-footed | natural),<br>35 | Control | winds |  |  |
-| Very old | 40 ft., | fly 150 ft. (poor) | +0 38 (–2 size, +30<br>touch 8, flat-footed | natural), DR<br>38 | 15/magic |  |  |  |
-| Ancient | 40 ft., | fly 200 ft. (clumsy) | +0 39 (–4 size, +33<br>touch 6, flat-footed | natural),<br>39 | Control | weather |  |  |
-| Wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 42 (–4 size, +36<br>touch 6, flat-footed | natural), DR<br>42 | 20/magic |  |  |  |
-| Great wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 41 (–8 size, +39<br>touch 2, flat-footed | natural),<br>41 | Reverse | gravity |  |  |
+| Age | Size | Hit Dice (hp) | Str Dex Con Int Wis Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Wyrmling | S | 7d12+7 (52) | 13 10 13 14 15 14 | +7/+4 | +9 | +6 | +5 | +7 | 2d8 (14) | — |
+| Very young | M | 10d12+20 (85) | 15 10 15 14 15 14 | +10/+12 | +12 | +9 | +7 | +9 | 4d8 (17) | — |
+| Young | M | 13d12+26 (110) | 17 10 15 16 17 16 | +13/+16 | +16 | +10 | +8 | +11 | 6d8 (18) | — |
+| Juvenile | L | 16d12+48 (152) | 19 10 17 18 19 18 | +16/+24 | +19 | +13 | +10 | +14 | 8d8 (21) | — |
+| Young adult | L | 19d12+76 (199) | 23 10 19 18 19 18 | +19/+29 | +24 | +15 | +11 | +15 | 10d8 (23) | 23 |
+| Adult | H | 22d12+110 (253) | 27 10 21 20 21 20 | +22/+38 | +28 | +18 | +13 | +18 | 12d8 (26) | 26 |
+| Mature adult | H | 25d12+125 (287) | 29 10 21 20 21 20 | +25/+42 | +32 | +19 | +14 | +19 | 14d8 (27) | 27 |
+| Old | H | 28d12+168 (350) | 31 10 23 22 23 22 | +28/+46 | +36 | +22 | +16 | +22 | 16d8 (30) | 30 |
+| Very old | H | 31d12+186 (387) | 33 10 23 24 25 24 | +31/+50 | +40 | +23 | +17 | +24 | 18d8 (31) | 32 |
+| Ancient | G | 34d12+238 (459) | 35 10 25 26 27 26 | +34/+58 | +42 | +26 | +19 | +27 | 20d8 (34) | 35 |
+| Wyrm | G | 37d12+333 (573) | 39 10 29 28 29 28 | +37/+63 | +47 | +29 | +20 | +29 | 22d8 (37) | 37 |
+| Great wyrm | C | 40d12+400 (660) | 43 10 31 30 31 30 | +40/+72 | +48 | +32 | +22 | +32 | 24d8 (40) | 40 |
+| Silver Dragon | Abilities | by Age |  |  |  |  |  |  |  |  |
+| Age | Speed |  | Initiative AC |  | Special | Abilities |  |  | Caster | Level SR |
+| Wyrmling | 40 ft., | fly 100 ft. (average) | +0 17 (+1 size, +6<br>touch 11, flat-footed | natural),<br>17 acid | Alternate<br>and<br>vulnerability | form,<br>cold,<br>to fire | immunity<br>cloudwalking, | to | — | — |
+| Very young | 40 ft., | fly 150 ft. (poor) | +0 19 (+9 natural),<br>touch 10, flat-footed | 19 |  |  |  |  | — | — |
+| Young | 40 ft., | fly 150 ft. (poor) | +0 22 (+12 natural),<br>touch 10, flat-footed | 22 |  |  |  |  | 1st | — |
+| Juvenile | 40 ft., | fly 150 ft. (poor) | +0 24 (–1 size, +15<br>touch 9, flat-footed | natural),<br>24 | Feather fall |  |  |  | 3rd | — |
+| Young adult | 40 ft., | fly 150 ft. (poor) | +0 27 (–1 size, +18<br>touch 9, flat-footed | natural), DR<br>27 | 5/magic |  |  |  | 5th | 20 |
+| Adult | 40 ft., | fly 150 ft. (poor) | +0 29 (–2 size, +21<br>touch 8, flat-footed | natural), Fog<br>29 | cloud |  |  |  | 7th | 22 |
+| Mature adult | 40 ft., | fly 150 ft. (poor) | +0 32 (–2 size, +24<br>touch 8, flat-footed | natural), DR<br>32 | 10/magic |  |  |  | 9th | 24 |
+| Old | 40 ft., | fly 150 ft. (poor) | +0 35 (–2 size, +27<br>touch 8, flat-footed | natural),<br>35 | Control | winds |  |  | 11th | 26 |
+| Very old | 40 ft., | fly 150 ft. (poor) | +0 38 (–2 size, +30<br>touch 8, flat-footed | natural), DR<br>38 | 15/magic |  |  |  | 13th | 27 |
+| Ancient | 40 ft., | fly 200 ft. (clumsy) | +0 39 (–4 size, +33<br>touch 6, flat-footed | natural),<br>39 | Control | weather |  |  | 15th | 29 |
+| Wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 42 (–4 size, +36<br>touch 6, flat-footed | natural), DR<br>42 | 20/magic |  |  |  | 17th | 30 |
+| Great wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 41 (–8 size, +39<br>touch 2, flat-footed | natural),<br>41 | Reverse | gravity |  |  | 19th | 32 |
 
-attacking. When angry, they use reverse gravity to fling enemies Spell-Like Abilities: 3/day—fog cloud (adult helplessly into the air, where they can be snatched. Against flying winds (old or older); 2/day—feather fall (juvenile opponents, a silver dragon hides in clouds (creating some with control weather (ancient or older), reverse gravity control weather on clear days), then jumps to the attack when it has Skills: Bluff, Disguise, and Jump are considered the advantage. silver dragons.
+attacking. When angry, they use reverse gravity to fling enemies Spell-Like Abilities: 3/day—fog cloud (adult or older), control helplessly into the air, where they can be snatched. Against flying opponents, a silver dragon hides in clouds (creating some with control weather on clear days), then jumps to the attack when it has Skills: Bluff, Disguise, and Jump are considered class skills for the advantage.
 
 Breath Weapon (Su): A silver dragon has two types of breath weapon, a cone of cold and a cone of paralyzing gas. Creatures within a cone of paralyzing gas must succeed on a Fortitude save or be paralyzed for 1d6 rounds plus 1 round per age category of the dragon.
 
 Alternate Form (Su): A silver dragon can assume any animal or humanoid form of Medium size or smaller as a standard action three times per day. This ability functions as a polymorph spell cast on itself at its caster level, except that the dragon does not regain hit points for changing form and can only assume the form of an anirmal or humanoid. The dragon can remain in its animal or humanoid form until it chooses to assume a new one or return to its natural form.
 
-Cloudwalking (Su): A silver dragon can tread on clouds or fog as though on solid ground. The ability functions continuously but can be negated or resumed at will. Search +24, Sense Motive +24, Spellcraft +26,
+Cloudwalking (Su): A silver dragon can tread on clouds or fog as though on solid ground. The ability functions continuously but can be negated or resumed at will.
 
 Young Adult Silver Dragon: CR 13; Large dragon (air); HD 19d12+79, hp 202; Init +0; Spd 40 ft., fly 150 ft. (poor); AC 28, touch 9, flat-footed 28; Base Atk +19; Grp +29; Atk +24 melee (2d6+6, bite); Full Atk +24 melee (2d6+6, bite), +19 melee (1d8+3, 2 claws), +19 melee (1d6+3, 2 wings), +19 melee (1d8+9, tail slap); Space/Reach 10 ft./5 ft. (bite 10 ft.); SA breath weapon, frightful presence, spell-like abilities, spells; SQ alternate form, cloudwalking, damage reduction 5/magic, darkvision 120 ft., immunity to acid, cold, sleep, and paralysis, low-light vision, spell resistance 20; AL LG; SV Fort +15, Ref +11, Will +15; Str 23, Dex 10, Con 19, Int 18, Wis 19, Cha 18.
 
 Skills and Feats: Balance +7, Bluff +16, Concentration +18, Diplomacy +18, Disguise +23; Heal +15, Hide –4, Intimidate +8, Jump +29, Knowledge (arcana) +14, Knowledge (nature) +14, Listen +24,
 
-| Breath | Frightful |
-| --- | --- |
-| Weapon<br>(DC) | Presence<br>DC |
-| 2d8 (14) | — |
-| 4d8 (17) | — |
-| 6d8 (18) | — |
-| 8d8 (21) | — |
-| 10d8 (23) | 23 |
-| 12d8 (26) | 26 |
-| 14d8 (27) | 27 |
-| 16d8 (30) | 30 |
-| 18d8 (31) | 32 |
-| 20d8 (34) | 35 |
-| 22d8 (37) | 37 |
-| 24d8 (40) | 40 |
+winds (old or older); 2/day—feather fall (juvenile or older); 1/day— control weather (ancient or older), reverse gravity (great wyrm).
 
-| Caster Level | SR |
-| --- | --- |
-| — | — |
+silver dragons.
 
-| — | — |
-| --- | --- |
-| 1st | — |
-| 3rd | — |
-| 5th | 20 |
-| 7th | 22 |
-| 9th | 24 |
-| 11th | 26 |
-| 13th | 27 |
-| 15th | 29 |
-| 17th | 30 |
-| 19th | 32 |
-
-or older), control or older); 1/day— (great wyrm). class skills for
-
-Spot +24, Tumble +9;
+Search +24, Sense Motive +24, Spellcraft +26, Spot +24, Tumble +9;
 
 Acrobatic, Combat Casting, Flyby Attack, Improved Natural Armor, Persuasive, Toughness, Wingover.
 
@@ -14582,9 +14506,8 @@ Finally, a natural lycanthrope (or an afflicted lycanthrope that has become awar
 
 This hulking humanoid is covered in shaggy brown fur and has long claws and a bearlike face. It carries a greataxe in one paw.
 
-|  | Werebear, Human Form | Werebear, Bear Form | Werebear, Hybrid Form |
+|  | Werebear, Human Form<br>Medium Humanoid<br>(Human, Shapechanger) | Werebear, Bear Form<br>Large Humanoid<br>(Human, Shapechanger) | Werebear, Hybrid Form<br>Large Humanoid<br>(Human, Shapechanger) |
 | --- | --- | --- | --- |
-|  | Medium Humanoid<br>(Human, Shapechanger) | Large Humanoid<br>(Human, Shapechanger) | Large Humanoid<br>(Human, Shapechanger) |
 | Hit Dice: | 1d8+1 plus 6d8+30 (62 hp) | 1d8+1 plus 6d8+30 (62 hp) | 1d8+1 plus 6d8+30 (62 hp) |
 |  | Initiative: | +0 | +1 +1 |
 | Speed: | 30 ft. (6 squares) | 40 ft. (8 squares) | 30 ft. (6 squares) |

@@ -622,6 +622,57 @@ def _continues(ln: Line) -> bool:
     return bool(text) and (text[0].islower() or text[0] in ")(")
 
 
+CAPTION_ROW_RE = re.compile(
+    r"^(?:table|figure|chart)\s+[0-9IVX][0-9A-Za-z.\u2013-]*\s*:", re.IGNORECASE
+)
+
+
+def _is_label_cell(cell) -> bool:
+    """A cell opening with a colon-ended row label, not a column name.
+
+    Only the cell's first line is tested: a stat-block row can absorb the
+    paragraph that follows it on the page ("Level Adjustment:" and then prose),
+    and its column is a label column all the same.
+    """
+    if cell is None:
+        return False
+    text = ""
+    for ln in cell.lines:
+        if ln.words:
+            text = render_line(ln).strip()
+            break
+    return bool(text) and text.endswith(":") and len(text.split()) <= 3
+
+
+def _label_column_cell(cell) -> bool:
+    """A cell of a label column: a row label, or empty beside a wrapped value.
+
+    "Abilities: | Str 12, Dex 13, Con 14," continues on the next grid row with
+    an empty cell under the label column, which is still not a header row.
+    """
+    return cell is not None and (cell.empty or _is_label_cell(cell))
+
+
+def _is_caption(lines: list[Line], members: list[int]) -> bool:
+    """A numbered caption line ("Table 1-1: The Crusader ...").
+
+    It opens a table's block and repeats the caption the page prints above
+    the grid; it is prose, not a header row, and is left out of the table.
+    """
+    text = " ".join(render_line(lines[i]) for i in members).strip()
+    return bool(CAPTION_ROW_RE.match(text))
+
+
+def _bold_row(lines: list[Line], members: list[int]) -> bool:
+    """A row whose words are predominantly bold: a header line, not data.
+
+    Column names are set bold in these tables; a cell holding "(Good)" or a
+    stray non-bold glyph still leaves the line's bold share above 0.7.
+    """
+    ws = [w for i in members for w in lines[i].words if not w.hidden]
+    return bool(ws) and sum(1 for w in ws if w.bold) >= 0.7 * len(ws)
+
+
 def _opens_with_label(ln: Line) -> bool:
     """True when a line opens with a bold run ending in a colon ("Attacks:")."""
     run: list[str] = []
@@ -739,6 +790,34 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
                 cols[k][0] = min(cols[k][0], x0)
             cols[k][1] = max(cols[k][1], min(x1, right_limit))
 
+    # Multi-line headers: a wide table's column names are often set over two
+    # or three bold lines ("Base" / "Attack Bonus", "Maneuvers" / "Known"),
+    # which would otherwise read as one header row plus body rows carrying
+    # half a column name each. Fold the bold run above the first data row
+    # into a single header band (its lines render as one cell per column,
+    # joined with <br>), and leave a numbered caption line above that run out
+    # of the table: "Table 1-1: The Crusader" repeats the caption the page
+    # prints above the grid and is prose, whatever weight it is set in.
+    first_data = min(data) if data else len(rows)
+    dropped_caption = False
+    header_rows = first_data
+    if first_data >= 1:
+        # Leading caption lines ("Table 1-1: The Crusader") sit above the
+        # header and are prose; the header itself is the run of rows between
+        # them and the first data row.
+        lead = 0
+        while lead < first_data and _is_caption(lines, rows[lead]):
+            lead += 1
+        if lead:
+            caption_idx = {i for r in rows[:lead] for i in r}
+            block = [i for i in block if i not in caption_idx]
+            rows = rows[lead:]
+            dropped_caption = True
+        header_rows = first_data - lead
+        if header_rows >= 2 and all(_bold_row(lines, r) for r in rows[:header_rows]):
+            merged = [i for r in rows[:header_rows] for i in r]
+            rows = [merged, *rows[header_rows:]]
+
     # Row extents include their continuation lines.
     row_ext = []
     for members in rows:
@@ -776,6 +855,10 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
     tb = _build(cells_bbox, words, body, "text", forced)
     if tb is None or tb.nrows < 2 or tb.ncols < 2 or tb.fill_ratio() < 0.5:
         return None
+    if dropped_caption and header_rows == 0:
+        # A caption was the only line above the grid, so the table prints no
+        # header row at all: every row is data (GFM cannot say so).
+        tb.has_header = False
     # Real table cells are short. Long cells mean running text that happens to line up.
     filled = [c for c in tb.origins() if not c.empty]
     if filled and sum(len(_plain(c).split()) for c in filled) / len(filled) > MAX_CELL_WORDS:
@@ -901,7 +984,15 @@ def _build(
         for r in span_rows:
             for c in span_cols:
                 grid[r][c] = cell
-    return TableBlock(bbox=table_bbox, detector=detector, grid=grid)
+    tb = TableBlock(bbox=table_bbox, detector=detector, grid=grid)
+    if len(grid) >= 2 and all(row and _label_column_cell(row[0]) for row in grid):
+        # Every row opens with a colon-ended label ("Hit Dice:", "Speed:"): the
+        # first column is a label column, so no row is a header. GFM would
+        # print the first stat line as the header and HTML would tag it <th>.
+        # A wrapped value leaves an empty cell beside it, which is still the
+        # label column: "Abilities: | Str 12, Dex 13, Con 14," / " | Int 13…".
+        tb.has_header = False
+    return tb
 
 
 # ------------------------------------------------------------------- rendering
@@ -914,6 +1005,12 @@ def _cell_markdown(cell: Cell, resolve: Callable[[str], Optional[str]]) -> str:
 
 def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str:
     """Render as a GFM pipe table when the grid is plain, else as HTML."""
+    # A lone row has no body beneath it, so it is data whatever the detector
+    # read: in GFM it would print as a bare header line with no rows (the
+    # feat-swap lists in Cityscape emit one row per pair), and in HTML it
+    # would promote a data row to <th>.
+    if tb.nrows < 2:
+        tb.has_header = False
     # GFM's first row is always the header, so a headerless table (e.g. an
     # indexed run with no caption line above it) must fall through to HTML,
     # where every row can stay a data row.

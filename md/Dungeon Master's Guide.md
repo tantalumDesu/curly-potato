@@ -1178,9 +1178,8 @@ A creature may move through an occupied square if it is three size categories or
 
 Table 2–4: Creature Sizes
 
-|  | Max. | Max. |  | Natural | Reach |
+| Size | Max.<br>Height[^p29-1] | Max.<br>Weight[^p29-2] | Space | Natural<br>(Tall) | Reach<br>(Long) |
 | --- | --- | --- | --- | --- | --- |
-| Size | Height[^p29-1] | Weight[^p29-2] | Space | (Tall) | (Long) |
 | Fine | 6 in.<br>or less | 1/8 lb.<br>or less | 1/2 ft. | 0 ft. | 0 ft. |
 | Diminutive | 1 ft. | 1 lb. | 1 ft. | 0 ft. | 0 ft. |
 | Tiny | 2 ft. | 8 lb. | 2-1/2 ft. | 0 ft. | 0 ft. |
@@ -1804,19 +1803,29 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 
 ### Table 2–6: Experience Point Awards (Single Monster)
 
-| Character | —–————————————————————— |
-| --- | --- |
-| Level | CR |
-| 1st–3rd | 300 |
-| 4th | 300 |
-| 5th | 300 |
-| 6th | 300 |
-| 7th | 263 |
-| 8th | 200 |
+| Character |  |  | —–————————————————————— |  | Challenge | Rating |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | CR 1 | CR 2 | CR 3 | CR 4 | CR 5 | CR 6 |
+| 1st–3rd | 300 | 600 | 900 | 1,350 | 1,800 | 2,700 |
+| 4th | 300 | 600 | 800 | 1,200 | 1,600 | 2,400 |
+| 5th | 300 | 500 | 750 | 1,000 | 1,500 | 2,250 |
+| 6th | 300 | 450 | 600 | 900 | 1,200 | 1,800 |
+| 7th | 263 | 350 | 525 | 700 | 1,050 | 1,400 |
+| 8th | 200 | 300 | 400 | 600 | 800 | 1,200 |
+| 9th | * | 225 | 338 | 450 | 675 | 900 |
+| 10th | * | * | 250 | 375 | 500 | 750 |
+| 11th | * | * | * | 275 | 413 | 550 |
+| 12th | * | * | * | * | 300 | 450 |
+| 13th | * | * | * | * | * | 325 |
+| 14th | * | * | * | * | * | * |
+| 15th | * | * | * | * | * | * |
+| 16th | * | * | * | * | * | * |
+| 17th | * | * | * | * | * | * |
+| 18th | * | * | * | * | * | * |
+| 19th | * | * | * | * | * | * |
+| 20th | * | * | * | * | * | * |
 
 —–———————––——————————————
-
-9th 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th
 
 | Character |  |  | —–————————————————————— |  | Challenge | Rating |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,61 +1850,26 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 | 20th | * | * | 500 | 750 | 1,000 | 1,500 |
 | For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the |
 
-CR 7 3,600 3,200 3,000 2,700 2,100 1,600 1,350 1,000 825 600 488 350 * * * * * *
-
-Challenge Rating
-
-1 CR 2 CR 3 CR 4 CR 5 CR 6
-
-CR 8 CR 9 CR 10 600 900 1,350 1,800 2,700
-
-5,400 7,200 10,800 600 800 1,200 1,600 2,400
-
-4,800 6,400 9,600 500 750 1,000 1,500 2,250
-
-4,500 6,000 9,000 450 600 900 1,200 1,800
-
-3,600 5,400 7,200 350 525 700 1,050 1,400
-
-3,150 4,200 6,300 2,400 3,600 4,800 300 400 600 800 1,200
-
-1,800 2,700 4,050
-
-- 225 338 450 675 900
-
-1,500 2,000 3,000
-
-- * 250 375 500 750
-- * * 275 413 550
-
-1,100 1,650 2,200
-
-- * * * 300 450
-
-900 1,200 1,800
-
-- * * * * 325
-
-650 975 1,300
-
-- * * * * *
-
-525 700 1,050
-
-- * * * * *
-
-375 563 750
-
-- * * * * *
-- 400 600
-- * * * * *
-- * 425
-- * * * * *
-- * *
-- * * * * *
-- * *
-- * * * * *
-- * *
+| CR 7 | CR 8 | CR 9 | CR 10 |
+| --- | --- | --- | --- |
+| 3,600 | 5,400 | 7,200 | 10,800 |
+| 3,200 | 4,800 | 6,400 | 9,600 |
+| 3,000 | 4,500 | 6,000 | 9,000 |
+| 2,700 | 3,600 | 5,400 | 7,200 |
+| 2,100 | 3,150 | 4,200 | 6,300 |
+| 1,600 | 2,400 | 3,600 | 4,800 |
+| 1,350 | 1,800 | 2,700 | 4,050 |
+| 1,000 | 1,500 | 2,000 | 3,000 |
+| 825 | 1,100 | 1,650 | 2,200 |
+| 600 | 900 | 1,200 | 1,800 |
+| 488 | 650 | 975 | 1,300 |
+| 350 | 525 | 700 | 1,050 |
+| * | 375 | 563 | 750 |
+| * | * | 400 | 600 |
+| * | * | * | 425 |
+| * | * | * | * |
+| * | * | * | * |
+| * | * | * | * |
 
 —–———————––——————————————
 
@@ -2874,27 +2848,61 @@ Table 3–4: Average Treasure Results
 
 ### Table 3–5: Treasure
 
-Level 1st
-
-2nd
-
-3rd
-
-4th
-
-5th
-
-6th
-
-7th
-
-8th
-
-9th
-
-10th
-
-11th
+| Level | d% | –— Coins –— | d% |
+| --- | --- | --- | --- |
+| 1st | 01–14 | — | 01–90 |
+|  | 15–29 | 1d6×1,000 cp | 91–95 |
+|  | 30–52 | 1d8×100 sp | 96–100 |
+|  | 53–95 | 2d8×10 gp |  |
+|  | 96–100 | 1d4×10 pp |  |
+| 2nd | 01–13 | — | 01–81 |
+|  | 14–23 | 1d10×1,000 cp | 82–95 |
+|  | 24–43 | 2d10×100 sp | 96–100 |
+|  | 44–95 | 4d10×10 gp |  |
+|  | 96–100 | 2d8×10 pp |  |
+| 3rd | 01–11 | — | 01–77 |
+|  | 12–21 | 2d10×1,000 cp | 78–95 |
+|  | 22–41 | 4d8×100 sp | 96–100 |
+|  | 42–95 | 1d4×100 gp |  |
+|  | 96–100 | 1d10×10 pp |  |
+| 4th | 01–11 | — | 01–70 |
+|  | 12–21 | 3d10×1,000 cp | 71–95 |
+|  | 22–41 | 4d12×1,000 sp | 96–100 |
+|  | 42–95 | 1d6×100 gp |  |
+|  | 96–100 | 1d8×10 pp |  |
+| 5th | 01–10 | — | 01–60 |
+|  | 11–19 | 1d4×10,000 cp | 61–95 |
+|  | 20–38 | 1d6×1,000 sp | 96–100 |
+|  | 39–95 | 1d8×100 gp |  |
+|  | 96–100 | 1d10×10 pp |  |
+| 6th | 01–10 | — | 01–56 |
+|  | 11–18 | 1d6×10,000 cp | 57–92 |
+|  | 19–37 | 1d8×1,000 sp | 93–100 |
+|  | 38–95 | 1d10×100 gp |  |
+|  | 96–100 | 1d12×10 pp |  |
+| 7th | 01–11 | — | 01–48 |
+|  | 12–18 | 1d10×10,000 cp | 49–88 |
+|  | 19–35 | 1d12×1,000 sp | 89–100 |
+|  | 36–93 | 2d6×100 gp |  |
+|  | 94–100 | 3d4×10 pp |  |
+| 8th | 01–10 | — | 01–45 |
+|  | 11–15 | 1d12×10,000 cp | 46–85 |
+|  | 16–29 | 2d6×1,000 sp | 86–100 |
+|  | 30–87 | 2d8×100 gp |  |
+|  | 88–100 | 3d6×10 pp |  |
+| 9th | 01–10 | — | 01–40 |
+|  | 11–15 | 2d6×10,000 cp | 41–80 |
+|  | 16–29 | 2d8×1,000 sp | 81–100 |
+|  | 30–85 | 5d4×100 gp |  |
+|  | 86–100 | 2d12×10 pp |  |
+| 10th | 01–10 | — | 01–35 |
+|  | 11–24 | 2d10×1,000 sp | 36–79 |
+|  | 25–79 | 6d4×100 gp | 80–100 |
+|  | 80–100 | 5d6×10 pp |  |
+| 11th | 01–08 | — | 01–24 |
+|  | 09–14 | 3d10×1,000 sp | 25–74 |
+|  | 15–75 | 4d8×100 gp | 75–100 |
+|  | 76–100 | 4d10×10 pp |  |
 
 | Goods | d% | Items |
 | --- | --- | --- |
@@ -2952,62 +2960,6 @@ Level 1st
 | 1d10 gems | 32–84 | 1d4 minor |
 | 1d6 art | 85–98 | 1 medium |
 |  | 99–100 | 1 major |
-
-| d% | –— Coins –— | d% |
-| --- | --- | --- |
-| 01–14 | — | 01–90 |
-| 15–29 | 1d6×1,000 cp | 91–95 |
-| 30–52 | 1d8×100 sp | 96–100 |
-| 53–95 | 2d8×10 gp |  |
-| 96–100 | 1d4×10 pp |  |
-| 01–13 | — | 01–81 |
-| 14–23 | 1d10×1,000 cp | 82–95 |
-| 24–43 | 2d10×100 sp | 96–100 |
-| 44–95 | 4d10×10 gp |  |
-| 96–100 | 2d8×10 pp |  |
-| 01–11 | — | 01–77 |
-| 12–21 | 2d10×1,000 cp | 78–95 |
-| 22–41 | 4d8×100 sp | 96–100 |
-| 42–95 | 1d4×100 gp |  |
-| 96–100 | 1d10×10 pp |  |
-| 01–11 | — | 01–70 |
-| 12–21 | 3d10×1,000 cp | 71–95 |
-| 22–41 | 4d12×1,000 sp | 96–100 |
-| 42–95 | 1d6×100 gp |  |
-| 96–100 | 1d8×10 pp |  |
-| 01–10 | — | 01–60 |
-| 11–19 | 1d4×10,000 cp | 61–95 |
-| 20–38 | 1d6×1,000 sp | 96–100 |
-| 39–95 | 1d8×100 gp |  |
-| 96–100 | 1d10×10 pp |  |
-| 01–10 | — | 01–56 |
-| 11–18 | 1d6×10,000 cp | 57–92 |
-| 19–37 | 1d8×1,000 sp | 93–100 |
-| 38–95 | 1d10×100 gp |  |
-| 96–100 | 1d12×10 pp |  |
-| 01–11 | — | 01–48 |
-| 12–18 | 1d10×10,000 cp | 49–88 |
-| 19–35 | 1d12×1,000 sp | 89–100 |
-| 36–93 | 2d6×100 gp |  |
-| 94–100 | 3d4×10 pp |  |
-| 01–10 | — | 01–45 |
-| 11–15 | 1d12×10,000 cp | 46–85 |
-| 16–29 | 2d6×1,000 sp | 86–100 |
-| 30–87 | 2d8×100 gp |  |
-| 88–100 | 3d6×10 pp |  |
-| 01–10 | — | 01–40 |
-| 11–15 | 2d6×10,000 cp | 41–80 |
-| 16–29 | 2d8×1,000 sp | 81–100 |
-| 30–85 | 5d4×100 gp |  |
-| 86–100 | 2d12×10 pp |  |
-| 01–10 | — | 01–35 |
-| 11–24 | 2d10×1,000 sp | 36–79 |
-| 25–79 | 6d4×100 gp | 80–100 |
-| 80–100 | 5d6×10 pp |  |
-| 01–08 | — | 01–24 |
-| 09–14 | 3d10×1,000 sp | 25–74 |
-| 15–75 | 4d8×100 gp | 75–100 |
-| 76–100 | 4d10×10 pp |  |
 
 Table 3–5: Treasure (cont.)
 
@@ -3414,9 +3366,8 @@ Walls with Arrow Slits: Walls with arrow slits can be made of any durable materi
 
 Table 3–9: Walls
 
-|  | Typical | Break |  | Hit | Climb |
+| Wall Type | Typical<br>Thickness | Break<br>DC | Hardness | Hit<br>Points[^p60-1] | Climb<br>DC |
 | --- | --- | --- | --- | --- | --- |
-| Wall Type | Thickness | DC | Hardness | Points[^p60-1] | DC |
 | Masonry | 1 ft. | 35 | 8 | 90 hp | 15 |
 | Superior masonry | 1 ft. | 35 | 8 | 90 hp | 20 |
 | Reinforced masonry | 1 ft. | 45 | 8 | 180 hp | 15 |
@@ -3501,9 +3452,8 @@ For specific examples in applying these guidelines, see Table 3–17: Random Doo
 
 Stone door Locks: Dungeon doors are often locked, and thus the Open Lock skill comes in very handy. Locks are usually built into the door, either on the edge opposite the hinges or right in the middle of the door. Built- Table 3–10: Doors
 
-|  | Typical |  | Hit | Break | DC |
+| Door Type | Typical<br>Thickness | Hardness | Hit<br>Points | Break<br>Stuck | DC<br>Locked |
 | --- | --- | --- | --- | --- | --- |
-| Door Type | Thickness | Hardness | Points | Stuck | Locked |
 | Simple wooden | 1 in. | 5 | 10 hp | 13 | 15 |
 | Good wooden | 1-1/2 in. | 5 | 15 hp | 16 | 18 |
 | Strong wooden | 2 in. | 5 | 20 hp | 23 | 25 |
@@ -6804,105 +6754,55 @@ All PCs and all the NPCs described in this section are “elite,” a cut above 
 
 ### Table 4–9: Good NPC Race or Kind
 
-| Bbn | Brd | Clr | Drd | Ftr | Mnk | Pal | Rgr | Rog |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | 01 | 01 | — | 0 | 01–02 | 01–10 | — | — |
-| — | — | 02 | — | 01–03 | — | — | — | — |
-| 01–02 | 02–06 | 03–22 | — | 04–33 | 03 | 11–20 | 01–05 | 01–05 |
-| — | — | 23–24 | — | 34–41 | — | 21 | — | 06 |
-| — | 07–11 | 25 | 01 | 42 | — | — | — | — |
-| — | 12–36 | 26–35 | 02–11 | 43–47 | 04–13 | — | 06–20 | 07–19 |
-| 03–32 | 37 | 36–40 | 12–21 | — | — | — | 21 | — |
-| 33–34 | 38 | 41 | 22–31 | — | — | — | 22–36 | — |
-| — | 39 | 42 | 32–36 | — | — | — | 37–41 | 20 |
-| — | 40–44 | 43–51 | 37 | 48 | — | 22 | 42 | 21–25 |
-| 35 | 45–53 | 52–56 | 38–46 | 49–50 | 14–18 | 23–27 | 43–57 | 26–35 |
-| 36 | 54 | 57–66 | 47 | 51 | 19 | 28 | 58 | 36–60 |
-| — | 55 | 67 | — | 52 | 20 | 29 | — | 61–66 |
-| — | 56 | 68–69 | 48 | — | — | — | 59 | 67–72 |
-| 37–61 | 57 | 70 | 49 | 53–57 | 21–25 | 30 | 60–64 | 73–77 |
-| 62–98 | 58–97 | 71–95 | 50–99 | 58–97 | 26–97 | 31–97 | 65–97 | 78–96 |
-| — | 98 | 96 | — | — | — | — | — | 97 |
-| 99 | 99 | 97–98 | 100 | 98 | 98 | 98 | 98 | 98 |
-| 100 | 100 | 99 | — | 99 | 99 | 99 | 99 | 99 |
-| — | — | 100 | — | 100 | 100 | 100 | 100 | 100 |
+Bbn Brd Clr Drd Ftr Mnk Pal Rgr Rog Sor Wiz Race/Kind Level2
 
-1 Reroll to determine the NPC’s base race or kind. (On the reroll, ignore rolls marked 2 If the creature is exceptionally powerful, reduce its class level to balance. If its
+- 01 01 — 0 01–02 01–10 — — 01–02 01 Aasimar (planetouched) Normal
+- — 02 — 01–03 — — — — 03 — Dwarf, deep Normal 01–02 02–06 03–22 — 04–33 03 11–20 01–05 01–05 04–05 02 Dwarf, hill Normal
+- — 23–24 — 34–41 — 21 — 06 06 — Dwarf, mountain Normal
+- 07–11 25 01 42 — — — — 07–08 03–07 Elf, gray Normal
+- 12–36 26–35 02–11 43–47 04–13 — 06–20 07–19 09–11 08–41 Elf, high Normal 03–32 37 36–40 12–21 — — — 21 — 12–36 — Elf, wild Normal 33–34 38 41 22–31 — — — 22–36 — 37 42 Elf, wood Normal
+- 39 42 32–36 — — — 37–41 20 38 43 Gnome, forest Normal
+- 40–44 43–51 37 48 — 22 42 21–25 39–40 44–48 Gnome, rock Normal 35 45–53 52–56 38–46 49–50 14–18 23–27 43–57 26–35 41–45 49–58 Half-elf Normal 36 54 57–66 47 51 19 28 58 36–60 46–54 59–63 Halfling, lightfoot Normal
+- 55 67 — 52 20 29 — 61–66 55 64 Halfling, deep Normal
+- 56 68–69 48 — — — 59 67–72 56 65–67 Halfling, tallfellow Normal 37–61 57 70 49 53–57 21–25 30 60–64 73–77 57–58 68 Half-orc Normal 62–98 58–97 71–95 50–99 58–97 26–97 31–97 65–97 78–96 59–95 69–96 Human Normal
+- 98 96 — — — — — 97 96 97 Gnome, svirfneblin –1 99 99 97–98 100 98 98 98 98 98 97 98 Half-celestial1 –1 100 100 99 — 99 99 99 99 99 98–99 99 Half-dragon1 –2
+- — 100 — 100 100 100 100 100 100 100 Werebear (lycanthrope)1 –2 1 Reroll to determine the NPC’s base race or kind. (On the reroll, ignore rolls marked with a 1.) 2 If the creature is exceptionally powerful, reduce its class level to balance. If its class level is 0 or lower, reroll.
 
-## READING THE NPC DESCRIPTIONS attack
+READING THE NPC DESCRIPTIONS attack bonuses due to class and level. The Ranged figure does not The NPC descriptions that follow summarize a lot of information include any bonus from ammunition that might also apply. about the NPCs they describe. Below are details about each cate- F/R/W: The class’s level-based bonuses on Fortitude, Reflex, gory of information. and Will saves.
 
-The NPC descriptions that follow summarize a lot of information include about the NPCs they describe. Below are details about each category of information. and
+Starting Ability Scores: All these NPCs have starting ability Skill Pts./Feats: The numbers of skill points and feats an NPC scores that were determined by using the elite array (15, 14, 13, 12, 10, 8) and arranging the numbers to the character’s best advantage. (See page 169 for more about the elite array and other alternative methods of determining ability scores.)
 
-Starting Ability Scores: All these NPCs have starting ability scores that were determined by using the elite array (15, 14, 13, 12, 10, 8) and arranging the numbers to the character’s best advantage. (See page 169 for more about the elite array and other alternative methods of determining ability scores.)
+Increased Ability Scores: Some of the NPC’s ability scores increase at higher levels, either because the character attains a level where an ability score increase is gained or because the charhas are calculated assuming a nonhuman character; for a human, add skill points and bonus feats as appropriate. The number of total feats includes any bonus feats granted by the class.
 
-Increased Ability Scores: Some of the NPC’s ability scores increase at higher levels, either because the character attains a level where an ability score increase is gained or because the character gains possession of a magic item that improves a score. Magically enhanced ability scores are in parentheses. ranged Melee and Ranged: Each NPC is equipped with a melee common weapon and a ranged weapon (the monk has an unarmed attack any listing as well). These columns on the table provide the NPC’s total exotic
-
-### Table 4–10: Neutral NPC Race or Kind
-
-Bbn Brd Clr Drd Ftr Mnk Rgr 01 01 01–15 — 01–10 — — 02 02–03 16–25 — 11–29 — 01
-
-- — 26 — 30–34 — —
-- 04–05 — 01 — — —
-- 06–15 27 02–06 35 01–02 02–06 03–13 16 28 07–11 — — 07 14 17–21 29–38 12–31 36–41 03 08–36
-- — — 32 — — 37
-- 22–23 39 — — — 38 15–16 24–33 40–48 33–37 42–46 04–13 39–55 17–18 34–36 49–58 38 47 14 56 19 37 59 — 48 15 —
-- 38 60 39 — — 57 20–58 39–40 61–62 40 49–58 16–25 58–67 59–87 41–98 63–90 41–88 59–96 26–100 68–96 88–98 — 91–97 89–98 97 — 97–98
-- — — — — — —
-- — 98 — 98 — — 99 99 99 99 99 — 99 — 1 Reroll to determine the NPC’s base race or kind. (On the reroll, ignore rolls marked 2 If the creature is exceptionally powerful, reduce its class level to balance. If its has are calculated assuming a nonhuman character; for a human, add skill points and bonus feats as appropriate. The number of total feats includes any bonus feats granted by the class.
+| acter gains<br>ically | possession<br>enhanced ability | of a magic<br>scores | item that<br>are in parentheses. | improves | a score. Mag- |  | Gear:<br>ranged | This column<br>weapons | lists the<br>(mundane, | basic armor, generic<br>masterwork, or magical), | melee and<br>and |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Melee<br>weapon<br>listing as | and<br>and a ranged<br>well). These | Ranged: Each<br>weapon<br>columns | NPC is<br>(the monk<br>on the table | equipped<br>has an<br>provide | with a melee<br>unarmed attack<br>the NPC’s | total | common<br>any simple<br>exotic | types of<br>or martial<br>weapon). If | magic<br>weapon<br>the ranged | equipment each NPC has. You<br>of an appropriate kind (but<br>weapon you choose is a | can pick<br>not an<br>composite |
+| Table 4–10: | Neutral | NPC | Race or | Kind |  |  |  |  |  |  |  |
+| Bbn | Brd | Clr | Drd | Ftr | Mnk | Rgr | Rog | Sor | Wiz | Race/Kind | Level2 |
+| 01 | 01 | 01–15 | — | 01–10 | — | — | 01 | — | — | Dwarf, deep | Normal |
+| 02 | 02–03 | 16–25 | — | 11–29 | — | 01 | 02–04 | 01 | — | Dwarf, hill | Normal |
+| — | — | 26 | — | 30–34 | — | — | — | — | — | Dwarf, mountain | Normal |
+| — | 04–05 | — | 01 | — | — | — | — | — | 01 | Elf, gray | Normal |
+| — | 06–15 | 27 | 02–06 | 35 | 01–02 | 02–06 | 05–08 | 02 | 02–26 | Elf, high | Normal |
+| 03–13 | 16 | 28 | 07–11 | — | — | 07 | — | 03–12 | — | Elf, wild | Normal |
+| 14 | 17–21 | 29–38 | 12–31 | 36–41 | 03 | 08–36 | 09 | 13–15 | 27–28 | Elf, wood | Normal |
+| — | — | — | 32 | — | — | 37 | — | — | — | Gnome, forest | Normal |
+| — | 22–23 | 39 | — | — | — | 38 | 10 | 16 | 29 | Gnome, rock | Normal |
+| 15–16 | 24–33 | 40–48 | 33–37 | 42–46 | 04–13 | 39–55 | 11–25 | 17–31 | 30–44 | Half-elf | Normal |
+| 17–18 | 34–36 | 49–58 | 38 | 47 | 14 | 56 | 26–53 | 32–41 | 45–47 | Halfling, lightfoot | Normal |
+| 19 | 37 | 59 | — | 48 | 15 | — | 54–58 | 42 | — | Halfling, deep | Normal |
+| — | 38 | 60 | 39 | — | — | 57 | 59–63 | 43 | 48–49 | Halfling, tallfellow | Normal |
+| 20–58 | 39–40 | 61–62 | 40 | 49–58 | 16–25 | 58–67 | 64–73 | 44–48 | 50 | Half-orc | Normal |
+| 59–87 | 41–98 | 63–90 | 41–88 | 59–96 | 26–100 | 68–96 | 74–97 | 49–95 | 51–97 | Human | Normal |
+| 88–98 | — | 91–97 | 89–98 | 97 | — | 97–98 | — | 96–97 | — | Lizardfolk | Normal |
+| — | — | — | — | — | — | — | — | — | — | Gnome, svirfneblin | –1 |
+| — | — | 98 | — | 98 | — | — | 98 | 98 | 98 | Doppelganger | –3 |
+| 99 | 99 | 99 | 99 | 99 | — | 99 | 99 | 99 | 99 | Wereboar (lycanthrope)1 | –1 |
+|  |  |  |  |  | — |  |  |  |  | Weretiger (lycanthrope)1 | –1 |
+| Reroll to | determine | the NPC’s | base race or | kind. (On | the reroll, | ignore rolls | marked | with a 1.) |  |  |  |
+| If the | creature is | exceptionally | powerful, reduce | its | class level to | balance. If | its class | level is 0 or | lower, reroll. |  |  |
 
 Spells: The number of spells of each level a spellcaster has is given in order of level, from lowest to highest. Thus, “6/7/4” for a 4th-level sorcerer means six 0-level spells, seven 1st-level spells, and four 2nd-level spells.
-
-| Sor | Wiz | Race/Kind | Level2 |
-| --- | --- | --- | --- |
-| 01–02 | 01 | Aasimar (planetouched) | Normal |
-| 03 | — | Dwarf, deep | Normal |
-| 04–05 | 02 | Dwarf, hill | Normal |
-| 06 | — | Dwarf, mountain | Normal |
-| 07–08 | 03–07 | Elf, gray | Normal |
-| 09–11 | 08–41 | Elf, high | Normal |
-| 12–36 | — | Elf, wild | Normal |
-| 37 | 42 | Elf, wood | Normal |
-| 38 | 43 | Gnome, forest | Normal |
-| 39–40 | 44–48 | Gnome, rock | Normal |
-| 41–45 | 49–58 | Half-elf | Normal |
-| 46–54 | 59–63 | Halfling, lightfoot | Normal |
-| 55 | 64 | Halfling, deep | Normal |
-| 56 | 65–67 | Halfling, tallfellow | Normal |
-| 57–58 | 68 | Half-orc | Normal |
-| 59–95 | 69–96 | Human | Normal |
-| 96 | 97 | Gnome, svirfneblin | –1 |
-| 97 | 98 | Half-celestial1 | –1 |
-| 98–99 | 99 | Half-dragon1 | –2 |
-| 100<br>with a 1.)<br>class level is 0 or lower, reroll.<br>bonuses due to class and level. The Ranged figure does not<br>any bonus from ammunition that might also apply. | 100 | Werebear (lycanthrope)1 | –2 |
-
-F/R/W: The class’s level-based bonuses on Fortitude, Reflex, Will saves.
-
-Skill Pts./Feats: The numbers of skill points and feats an NPC
-
-Gear: This column lists the basic armor, generic melee and weapons (mundane, masterwork, or magical), and types of magic equipment each NPC has. You can pick simple or martial weapon of an appropriate kind (but not an weapon). If the ranged weapon you choose is a composite
-
-| Rog | Sor | Wiz | Race/Kind | Level2 |
-| --- | --- | --- | --- | --- |
-| 01 | — | — | Dwarf, deep | Normal |
-| 02–04 | 01 | — | Dwarf, hill | Normal |
-| — | — | — | Dwarf, mountain | Normal |
-| — | — | 01 | Elf, gray | Normal |
-| 05–08 | 02 | 02–26 | Elf, high | Normal |
-| — | 03–12 | — | Elf, wild | Normal |
-| 09 | 13–15 | 27–28 | Elf, wood | Normal |
-| — | — | — | Gnome, forest | Normal |
-| 10 | 16 | 29 | Gnome, rock | Normal |
-| 11–25 | 17–31 | 30–44 | Half-elf | Normal |
-| 26–53 | 32–41 | 45–47 | Halfling, lightfoot | Normal |
-| 54–58 | 42 | — | Halfling, deep | Normal |
-| 59–63 | 43 | 48–49 | Halfling, tallfellow | Normal |
-| 64–73 | 44–48 | 50 | Half-orc | Normal |
-| 74–97 | 49–95 | 51–97 | Human | Normal |
-| — | 96–97 | — | Lizardfolk | Normal |
-| — | — | — | Gnome, svirfneblin | –1 |
-| 98 | 98 | 98 | Doppelganger | –3 |
-| 99 | 99 | 99 | Wereboar (lycanthrope)1 | –1 |
-| with a 1.)<br>class level is 0 or lower, reroll. |  |  | Weretiger (lycanthrope)1 | –1 |
 
 Table 4–11: Evil NPC Race or Kind
 
@@ -7546,33 +7446,32 @@ Aura of Courage (Su): This paladin is immune to fear, magical or
 
 Table 4–17: NPC Monk
 
-Unarmed
+|  |  |  | Unarmed | Flurry of Blows |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | hp | AC | Strike | (Unarmed) | Melee | Ranged |
+| 1st | 9 | 13 | +2 | +0/0 | +3 | +1 |
+| 2nd | 14 | 13 | +3 | +1/1 | +4 | +3 |
+| 3rd | 20 | 13 | +4 | +2/2 | +6 | +4 |
+| 4th | 25 | 14 | +5 | +3/3 | +6 | +6 |
+| 5th | 31 | 16 | +5 | +4/4 | +6 | +6 |
+| 6th | 36 | 16 | +6 | +5/5 | +7 | +7 |
+| 7th | 42 | 17 | +7 | +6/6 | +8 | +8 |
+| 8th | 47 | 19 | +8/3 | +7/7 | +9/4 | +9/4 |
 
-| Level | hp | AC | Strike |
-| --- | --- | --- | --- |
-| 1st | 9 | 13 | +2 |
-| 2nd | 14 | 13 | +3 |
-| 3rd | 20 | 13 | +4 |
-| 4th | 25 | 14 | +5 |
-| 5th | 31 | 16 | +5 |
-| 6th | 36 | 16 | +6 |
-| 7th | 42 | 17 | +7 |
-| 8th | 47 | 19 | +8/3 |
+| 9th | 53 | 19 | +8/3 | +7/7 | +9/4 | +9/4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10th | 58 | 20 | +9/4 | +9/9/9 | +11/6 | +10/5 |
+| 11th | 64 | 21 | +10/5 | +10/10/5 | +12/7 | +11/6 |
+| 12th | 69 | 21 | +11/6 | +11/11/11/6 | +13/8 | +13/8 |
+| 13th | 75 | 21 | +11/6 | +11/11/11/6 | +13/8 | +13/8 |
+| 14th | 80 | 21 | +12/7 | +12/12/12/7 | +15/10 | +14/9 |
+| 15th | 86 | 25 | +13/8/3 | +13/13/13/8/3 | +16/11/6 | +16/11/6 |
 
-| 9th | 53 | 19 | +8/3 |
-| --- | --- | --- | --- |
-| 10th | 58 | 20 | +9/4 |
-| 11th | 64 | 21 | +10/5 |
-| 12th | 69 | 21 | +11/6 |
-| 13th | 75 | 21 | +11/6 |
-| 14th | 80 | 21 | +12/7 |
-| 15th | 86 | 25 | +13/8/3 |
+| 16th | 91 | 26 | +14/9/4 | +14/14/14/9/4 | +17/12/7 | +18/13/8 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17th | 97 | 27 | +14/9/4 | +14/14/14/9/4 | +18/13/8 | +18/13/8 |
 
-| 16th | 91 | 26 | +14/9/4 |
-| --- | --- | --- | --- |
-| 17th | 97 | 27 | +14/9/4 |
-
-18th 102 28 +15/10/5
+18th 102 28 +15/10/5 +15/15/15/10/5 +20/15/10 +19/14/9
 
 Skill Pts./
 
@@ -7604,7 +7503,7 @@ Skill Pts./
 
 +12/+15/+15 84/11
 
-Flurry of Blows (Unarmed) Melee Ranged Gear +0/0 +3 +1 Mwk melee, mundane ranged, 550 gp +1/1 +4 +3 As 1st level, except 1,650 gp +1 melee, mwk ranged +2/2 +6 +4 +3/3 +6 +6 As 3rd level, plus 650 gp +4/4 +6 +6 As 3rd level, plus 1,650 gp Bracers of armor +1, +1 melee, mwk +5/5 +7 +7 ranged, 2,000 gp Bracers +1, ring of protection +1, +6/6 +8 +8 +1 melee, mwk ranged, 1,500 gp Amulet of natural armor +1, bracers +7/7 +9/4 +9/4 +1, ring +1, +1 melee, mwk ranged, 1,750 gp As 8th level, except +1 ranged and +7/7 +9/4 +9/4 2,300 gp Amulet +1, bracers +1, ring +1, +9/9/9 +11/6 +10/5 +2 melee, +1 ranged, 350 gp As 10th level, except bracers +2 and +10/10/5 +12/7 +11/6 2,300 gp As 10th level, except bracers +2, +11/11/11/6 +13/8 +13/8 +2 ranged, and 2,300 gp As 10th level, except bracers +2, +11/11/11/6 +13/8 +13/8 +2 ranged, and 10,000 gp Amulet +1, bracers +2, ring +1, +12/12/12/7 +15/10 +14/9 +3 melee, +2 ranged, 10,000 gp Amulet +1, bracers +3, ring +1, +3 +13/13/13/8/3 +16/11/6 +16/11/6 melee, +2 ranged, gloves of Dexterity +2, periapt of Wisdom +2, 11,000 gp +14/14/14/9/4 +17/12/7 +18/13/8 As 15th level, except 29,000 gp Amulet +1, bracers +3, ring +2, +14/14/14/9/4 +18/13/8 +18/13/8 +4 melee, +2 ranged, gloves +2, periapt +2, 9,000 gp As 17th level, except amulet +2, +15/15/15/10/5 +20/15/10 +19/14/9 +5 melee, and 38,000 gp Amulet +2, bracers +3, ring +2,
+Gear Mwk melee, mundane ranged, 550 gp As 1st level, except 1,650 gp +1 melee, mwk ranged As 3rd level, plus 650 gp As 3rd level, plus 1,650 gp Bracers of armor +1, +1 melee, mwk ranged, 2,000 gp Bracers +1, ring of protection +1, +1 melee, mwk ranged, 1,500 gp Amulet of natural armor +1, bracers +1, ring +1, +1 melee, mwk ranged, 1,750 gp As 8th level, except +1 ranged and 2,300 gp Amulet +1, bracers +1, ring +1, +2 melee, +1 ranged, 350 gp As 10th level, except bracers +2 and 2,300 gp As 10th level, except bracers +2, +2 ranged, and 2,300 gp As 10th level, except bracers +2, +2 ranged, and 10,000 gp Amulet +1, bracers +2, ring +1, +3 melee, +2 ranged, 10,000 gp Amulet +1, bracers +3, ring +1, +3 melee, +2 ranged, gloves of Dexterity +2, periapt of Wisdom +2, 11,000 gp As 15th level, except 29,000 gp Amulet +1, bracers +3, ring +2, +4 melee, +2 ranged, gloves +2, periapt +2, 9,000 gp As 17th level, except amulet +2, +5 melee, and 38,000 gp Amulet +2, bracers +3, ring +2,
 
 +21/16/11
 
@@ -7683,9 +7582,8 @@ Heavy Warhorse: Large magical beast; HD 12d8+12; hp 66; Init +1; Spd 60 ft.; AC 
 
 Base Atk +3; Grp +13; Atk +8 melee (1d6+4, hoof); Full Atk
 
-| Skill Pts./ | Spells |  |
+| Skill Pts./<br>Feats | Spells<br>per Day | Gear |
 | --- | --- | --- |
-| Feats | per Day | Gear |
 | 8/1 | — | Splint mail, heavy steel shield, mwk melee,<br>mundane ranged, 350 gp |
 | 10/1 | — | Half-plate, heavy steel shield, mwk melee,<br>mwk ranged, 650 gp |
 | 12/2 | — | Mwk half-plate, heavy steel shield, mwk<br>melee, mwk ranged, 1,100 gp |
@@ -11220,9 +11118,8 @@ Skill Points at Each Level: 2 + Int modifier.
 
 Table 6–6: The Blackguard
 
-|  | Base | Fort | Ref | Will |  |  | —— Spells | per Day —— |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | —— Spells<br>2nd | per Day ——<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +1 | +2 | 0 | 0 | Aura of evil, detect good, poison use | 0 | — | — | — |
 | 2nd | +2 | +3 | 0 | 0 | Dark blessing, smite good 1/day | 1 | — | — | — |
 | 3rd | +3 | +3 | +1 | +1 | Command undead, aura of despair | 1 | 0 | — | — |
@@ -11269,9 +11166,8 @@ A blackguard may have only one fiendish servant at a time. Should the blackguard
 
 Empathic Link (Su): The blackguard has an empathic link with his servant out to a distance of up to 1 mile. The blackguard cannot see through the servant’s eyes, but they can communicate empathically. Because of the limited nature of the link, only general emotional content (such as fear, hunger, happiness, curiosity) can be communicated. Note that the low Intelligence of a lowlevel blackguard’s fiendish servant limits what the creature is able to communicate or understand, and even intelligent servants see the world differently from humans, so misunderstandings are always possible.
 
-| Character | Bonus | Natural | Str |  |
+| Character<br>Level | Bonus<br>HD | Natural<br>Armor Adj. | Str<br>Adj. | Int Special |
 | --- | --- | --- | --- | --- |
-| Level | HD | Armor Adj. | Adj. | Int Special |
 | 12th or<br>lower | +2 | +1 | +1 | 6 Empathic link, improved<br>evasion, share saving<br>throws, share spells |
 | 13th–15th | +4 | +3 | +2 | 7 Speak with blackguard |
 | 16th–18th | +6 | +5 | +3 | 8 Blood bond |
@@ -11437,9 +11333,8 @@ Table 6–8: The Duelist
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +0 | +2 | +0 | Canny defense |
 | 2nd | +2 | +0 | +3 | +0 | Improved reaction +2 |
 | 3rd | +3 | +1 | +3 | +1 | Enhanced mobility |
@@ -11722,9 +11617,8 @@ Table 6–12: The Horizon Walker
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Terrain mastery |
 | 2nd | +2 | +3 | +0 | +0 | Terrain mastery |
 | 3rd | +3 | +3 | +1 | +1 | Terrain mastery |
@@ -11874,9 +11768,8 @@ Spells per Day: When a new mystic theurge level is gained, the character gains n
 
 Table 6–14: The Mystic Theurge
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Spells per Day |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Spells per Day |
 | 1st | +0 | +0 | +0 | +2 | +1 level of existing arcane |
 | 2nd | +1 | +0 | +0 | +3 | +1 level of existing arcane |
 | 3rd | +1 | +1 | +1 | +3 | +1 level of existing arcane |
@@ -11907,9 +11800,8 @@ Alignment: Any nongood.
 
 Table 6–15: The Red Wizard
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Enhanced specialization, specialist |
 | 2nd | +1 | +0 | +0 | +3 | Spell power +1 |
 | 3rd | +1 | +1 | +1 | +3 | Specialist defense +2 |
@@ -12030,9 +11922,8 @@ Table 6–16: The Shadowdancer
 
 Base damage with a successful saving throw. The evasion ability can only be used if the shadowdancer is wearing light armor or no armor.
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +0 | Hide in plain sight |
 | 2nd | +1 | +0 | +3 | +0 | Evasion, darkvision,<br>uncanny dodge |
 | 3rd | +2 | +1 | +3 | +1 | Shadow illusion, summon<br>shadow |
@@ -12206,10 +12097,8 @@ If you dislike the idea of all this formalized training getting in the way of th
 
 Instead of rolling for hit points when she gains a level, a player may (if you use this variant) take the average roll for the class (see the table below). Constitution modifiers still apply. Below-average hit points hurt a PC more than above-average hit points help, so this variant makes characters slightly more powerful.
 
-|  |  |  | Cleric | Fighter |  |
+|  | Sorcerer<br>Wizard | Bard<br>Rogue | Cleric<br>Druid<br>Monk | Fighter<br>Paladin<br>Ranger | Barbarian |
 | --- | --- | --- | --- | --- | --- |
-|  | Sorcerer | Bard | Druid | Paladin |  |
-|  | Wizard | Rogue | Monk | Ranger | Barbarian |
 | Hit Die | d4 | d6 | d8 | d10 | d12 |
 | Hit points at even<br>level (2nd, 4th, etc.) | 2 | 3 | 4 | 5 | 6 |
 
@@ -12718,9 +12607,8 @@ Table 6–18: Epic Save and Epic Attack Bonuses
 
 Table 6–19: Epic Experience and Level-Dependent Benefits
 
-|  |  | Class | Cross-Class |  |  |
+| Character |  | Class<br>Skill Max | Cross-Class<br>Skill Max |  | Ability Score |
 | --- | --- | --- | --- | --- | --- |
-| Character |  | Skill Max | Skill Max |  | Ability Score |
 | Level | XP | Ranks | Ranks | Feats | Increases |
 | 21st | 210,000 | 24 | 12 | 8th | — |
 | 22nd | 231,000 | 25 | 12-1/2 | — | — |
@@ -16074,9 +15962,8 @@ Strong evocation and transmutation; CL 19th; Craft Wondrous Item, animate object
 
 Bag of Holding: This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into a nondimensional space: Its inside is larger than its outside dimensions. Regardless of what is put into the bag, it weighs a fixed amount. This weight, and the limits in weight and volume of the bag’s contents, depend on the bag’s type, as shown on the table below.
 
-|  |  | Contents | Contents |  |
+|  | Bag | Contents<br>Weight | Contents<br>Volume | Market |
 | --- | --- | --- | --- | --- |
-|  | Bag | Weight | Volume | Market |
 | Bag | Weight | Limit | Limit | Price |
 | Type I | 15 lb. | 250 lb. | 30 cu. ft. | 2,500 gp |
 | Type II | 25 lb. | 500 lb. | 70 cu. ft. | 5,000 gp |
@@ -19798,131 +19685,72 @@ Special
 
 District Type Remnant neighborhood Immigrant enclave Necropolis Boat town Coliseum/Arena 2 Prison district
 
-Pal Rgr Rog Sor Wiz
+| Pal | Rgr | Rog | Sor | Wiz | Adp | Ari | Com | Exp | War |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | — | 8 | 2 | 3 | 2 | 10 | 232 | 30 | 48 |
+| — | — | 8 | 2 | 4 | 4 | 4 | 249 | 25 | 40 |
+| — | 2 | 7 | 1 | 4 | 2 | 4 | 241 | 30 | 45 |
+| 1 | 1 | 9 | 2 | 4 | 2 | 50 | 230 | 14 | 20 |
+| 1 | — | 10 | 2 | 3 | — | 10 | 249 | 50 | 15 |
+| — | — | 12 | 4 | 6 | 3 | 6 | 243 | 50 | 20 |
+| — | — |  | — | — | — | 20 | 197 | 30 | 75 |
+| — | — | 8 | — | — | — | 4 | 257 | 25 | 40 |
+| — | — | 7 | 6 | 8 | 8 | 6 | 208 | 35 | 55 |
+| 3 | — | 5 | — | — | — | 40 | 207 | 30 | 45 |
+| 1 | 2 | 7 | 1 | 3 | 4 | 5 | 258 | 25 | 30 |
+| 1 | — | 6 | 3 | 6 | 5 | 10 | 239 | 30 | 30 |
+| 1 | — | 7 | 2 | 4 | 2 | 15 | 226 | 30 | 50 |
 
-| 1 | — | 8 | 2 |
-| --- | --- | --- | --- |
-| — | — | 8 | 2 |
-| — | 2 | 7 | 1 |
-| 1 | 1 | 9 | 2 |
-| 1 | — | 10 | 2 |
-| — | — | 12 | 4 |
-| — | — |  | — |
-| — | — | 8 | — |
-| — | — | 7 | 6 |
-| 3 | — | 5 | — |
-| 1 | 2 | 7 | 1 |
-| 1 | — | 6 | 3 |
-| 1 | — | 7 | 2 |
+| Pal | Rgr | Rog | Sor | Wiz | Adp | Ari | Com | Exp | War |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 9 | 2 | 4 | 4 | 4 | 341 | 25 | 40 |
+| 1 | — | 7 | 1 | 1 | 2 | 4 | 318 | 30 | 60 |
+| 2 | 1 | 6 | 2 | 3 | 1 | 8 | 230 | 25 | 150 |
+| — | 1 | 10 | 2 | 6 | 4 | 2 | 344 | 25 | 40 |
+| — | — | 12 | 2 | 3 | — | 5 | 329 | 50 | 40 |
+| — | — | 12 | 2 | 3 | — | 2 | 324 | 50 | 40 |
+| — | 1 | 16 | 2 | 1 | 4 | 2 | 340 | 25 | 40 |
+| 1 | 1 | 12 | 1 | 3 | 6 | — | 338 | 30 | 40 |
+| 1 | — | 11 | 3 | 7 | 5 | 6 | 323 | 50 | 30 |
+| — | — | 11 | 2 | 4 | 5 | — | 359 | 35 | 15 |
+| 3 | 2 | 5 | 3 | 5 | 10 | 5 | 290 | 35 | 55 |
 
-Pal Rgr Rog Sor Wiz
+| Pal | Rgr | Rog | Sor | Wiz | Adp | Ari | Com | Exp | War |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | 3 | 25 | 4 | 8 | 10 | 2 | 338 | 40 | 60 |
+| — | — | 8 | — | — | 6 | — | 490 | 16 | 20 |
+| 1 | 1 | 13 | 2 | 5 | 5 | — | 446 | 20 | 35 |
+| — | 2 | 15 | 3 | 5 | 4 | 4 | 405 | 25 | 60 |
+| — | — | 8 | — | — | 4 | — | 425 | 15 | 80 |
+| 1 | 2 | 16 | 2 | 6 | 5 | 5 | 439 | 30 | 20 |
+| — | — | 16 | 2 | 3 | 5 | — | 426 | 25 | 50 |
+| — | — | 4 | — | — | 2 | — | 542 | — | 2 |
+| — | — | 8 | — | — | — | — | 483 | 25 | 20 |
+| — | — | 12 | 1 | — | 8 | — | 480 | 5 | 32 |
+| — | — | 15 | 2 | 1 | 6 | — | 455 | 25 | 30 |
+| — | 1 | 16 | 2 | 3 | 4 | — | 437 | 25 | 40 |
+| — | 1 | 16 | 2 | 3 | 5 | — | 471 | 10 | 20 |
+| — | — | 15 | — | — | 4 | — | 442 | 30 | 40 |
+| — | 1 | 24 | 3 | 6 | 8 | 2 | 403 | 25 | 50 |
+| — | — | 24 | — | — | 5 | — | 437 | 20 | 50 |
+| 1 | — | 16 | 1 | 2 | 5 | — | 436 | 25 | 40 |
 
-| 1 | 1 | 9 | 2 |
-| --- | --- | --- | --- |
-| 1 | — | 7 | 1 |
-| 2 | 1 | 6 | 2 |
-| — | 1 | 10 | 2 |
-| — | — | 12 | 2 |
-| — | — | 12 | 2 |
-| — | 1 | 16 | 2 |
-| 1 | 1 | 12 | 1 |
-| 1 | — | 11 | 3 |
-| — | — | 11 | 2 |
-| 3 | 2 | 5 | 3 |
+| Pal | Rgr | Rog | Sor | Wiz | Adp | Ari | Com | Exp | War |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | 4 | — | 1 | — | — | 15 | 4 | 15 |
+| — | 1 | 2 | — | 20 | — | — | 15 | 4 | 15 |
+| — | — | 5 | 1 | 2 | 2 | — | 66 | 8 | 5 |
+| — | — | 8 | — | — | 4 | — | 314 | 8 | 6 |
+| — | 2 | 8 | 2 | 1 | 4 | — | 208 | 10 | 80 |
+| — | — | 12 | — | — | 4 | — | 216 | 15 | 80 |
 
-Pal Rgr Rog Sor Wiz
+Total Pop. Bbn Brd Clr Drd Ftr Mnk 350 — 3 3 — 8 — 350 — 2 4 — 8 — 350 — 2 2 2 8 — 350 — 3 4 — 9 1 350 — 2 3 — 5 — 350 — — — 6 — 350 — 3 5 — 20 — 350 — 3 3 — 10 — 350 — 4 5 2 6 — 350 — 3 — — 17 — 350 — 2 3 2 6 1 350 — 5 6 1 6 2 350 — 2 3 — 8 —
 
-| 2 | 3 | 25 | 4 |
-| --- | --- | --- | --- |
-| — | — | 8 | — |
-| 1 | 1 | 13 | 2 |
-| — | 2 | 15 | 3 |
-| — | — | 8 | — |
-| 1 | 2 | 16 | 2 |
-| — | — | 16 | 2 |
-| — | — | 4 | — |
-| — | — | 8 | — |
-| — | — | 12 | 1 |
-| — | — | 15 | 2 |
-| — | 1 | 16 | 2 |
-| — | 1 | 16 | 2 |
-| — | — | 15 | — |
-| — | 1 | 24 | 3 |
-| — | — | 24 | — |
-| 1 | — | 16 | 1 |
+Total Pop. Bbn Brd Clr Drd Ftr Mnk 450 1 3 4 1 9 1 450 3 1 4 — 18 — 450 1 2 4 — 14 1 450 — 2 3 1 10 — 450 — 3 — — 6 — 450 — 5 — — 12 — 450 — 2 4 1 12 — 450 1 4 3 — 9 1 450 — 2 3 1 8 — 450 — 3 5 1 9 1 450 — 3 16 5 9 4
 
-Pal Rgr Rog Sor Wiz
+Total Pop. Bbn Brd Clr Drd Ftr Mnk 550 5 9 12 5 25 2 550 — — 2 — 8 — 550 2 3 4 1 11 1 550 4 5 3 1 12 2 550 5 — 3 — 10 — 550 2 8 3 1 9 1 550 4 8 2 — 9 — 550 — — — — — — 550 2 — — — 12 — 550 2 1 1 — 8 — 550 2 2 1 1 10 — 550 2 8 3 — 9 — 550 3 3 4 1 11 — 550 — 7 — — 12 — 550 4 2 5 — 16 1 550 — 2 — — 12 — 550 2 5 3 1 12 1
 
-| — | — | 4 | — |
-| --- | --- | --- | --- |
-| — | 1 | 2 | — |
-| — | — | 5 | 1 |
-| — | — | 8 | — |
-| — | 2 | 8 | 2 |
-| — | — | 12 | — |
-
-Total Pop. Bbn Brd Clr Drd Ftr Mnk Adp Ari Com Exp War 350 — 3 3 — 8 — 350 — 2 4 — 8 — 350 — 2 2 2 8 — 350 — 3 4 — 9 1 350 — 2 3 — 5 — 350 — — — 6 — 350 — 3 5 — 20 — 350 — 3 3 — 10 — 350 — 4 5 2 6 — 350 — 3 — — 17 — 350 — 2 3 2 6 1 350 — 5 6 1 6 2 350 — 2 3 — 8 —
-
-| 3 | 2 | 10 | 232 | 30 | 48 |
-| --- | --- | --- | --- | --- | --- |
-| 4 | 4 | 4 | 249 | 25 | 40 |
-| 4 | 2 | 4 | 241 | 30 | 45 |
-| 4 | 2 | 50 | 230 | 14 | 20 |
-| 3 | — | 10 | 249 | 50 | 15 |
-| 6 | 3 | 6 | 243 | 50 | 20 |
-| — | — | 20 | 197 | 30 | 75 |
-| — | — | 4 | 257 | 25 | 40 |
-| 8 | 8 | 6 | 208 | 35 | 55 |
-| — | — | 40 | 207 | 30 | 45 |
-| 3 | 4 | 5 | 258 | 25 | 30 |
-| 6 | 5 | 10 | 239 | 30 | 30 |
-| 4 | 2 | 15 | 226 | 30 | 50 |
-
-Total Pop. Bbn Brd Clr Drd Ftr Mnk Adp Ari Com Exp War 450 1 3 4 1 9 1 450 3 1 4 — 18 — 450 1 2 4 — 14 1 450 — 2 3 1 10 — 450 — 3 — — 6 — 450 — 5 — — 12 — 450 — 2 4 1 12 — 450 1 4 3 — 9 1 450 — 2 3 1 8 — 450 — 3 5 1 9 1 450 — 3 16 5 9 4
-
-| 4 | 4 | 4 | 341 | 25 | 40 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 2 | 4 | 318 | 30 | 60 |
-| 3 | 1 | 8 | 230 | 25 | 150 |
-| 6 | 4 | 2 | 344 | 25 | 40 |
-| 3 | — | 5 | 329 | 50 | 40 |
-| 3 | — | 2 | 324 | 50 | 40 |
-| 1 | 4 | 2 | 340 | 25 | 40 |
-| 3 | 6 | — | 338 | 30 | 40 |
-| 7 | 5 | 6 | 323 | 50 | 30 |
-| 4 | 5 | — | 359 | 35 | 15 |
-| 5 | 10 | 5 | 290 | 35 | 55 |
-
-Total Pop. Bbn Brd Clr Drd Ftr Mnk Adp Ari Com Exp War 550 5 9 12 5 25 2 550 — — 2 — 8 — 550 2 3 4 1 11 1 550 4 5 3 1 12 2 550 5 — 3 — 10 — 550 2 8 3 1 9 1 550 4 8 2 — 9 — 550 — — — — — — 550 2 — — — 12 — 550 2 1 1 — 8 — 550 2 2 1 1 10 — 550 2 8 3 — 9 — 550 3 3 4 1 11 — 550 — 7 — — 12 — 550 4 2 5 — 16 1 550 — 2 — — 12 — 550 2 5 3 1 12 1
-
-| 8 | 10 | 2 | 338 | 40 | 60 |
-| --- | --- | --- | --- | --- | --- |
-| — | 6 | — | 490 | 16 | 20 |
-| 5 | 5 | — | 446 | 20 | 35 |
-| 5 | 4 | 4 | 405 | 25 | 60 |
-| — | 4 | — | 425 | 15 | 80 |
-| 6 | 5 | 5 | 439 | 30 | 20 |
-| 3 | 5 | — | 426 | 25 | 50 |
-| — | 2 | — | 542 | — | 2 |
-| — | — | — | 483 | 25 | 20 |
-| — | 8 | — | 480 | 5 | 32 |
-| 1 | 6 | — | 455 | 25 | 30 |
-| 3 | 4 | — | 437 | 25 | 40 |
-| 3 | 5 | — | 471 | 10 | 20 |
-| — | 4 | — | 442 | 30 | 40 |
-| 6 | 8 | 2 | 403 | 25 | 50 |
-| — | 5 | — | 437 | 20 | 50 |
-| 2 | 5 | — | 436 | 25 | 40 |
-
-Total Pop. Bbn Brd Clr Drd Ftr Mnk Adp Ari Com Exp War 45 — — 2 — 4 — 70 — — 7 — 6 — 100 — — 5 — 5 1 350 — — 1 1 8 — 350 4 3 2 — 24 2 350 3 1 1 — 18 —
-
-| 1 | — | — | 15 | 4 | 15 |
-| --- | --- | --- | --- | --- | --- |
-| 20 | — | — | 15 | 4 | 15 |
-| 2 | 2 | — | 66 | 8 | 5 |
-| — | 4 | — | 314 | 8 | 6 |
-| 1 | 4 | — | 208 | 10 | 80 |
-| — | 4 | — | 216 | 15 | 80 |
+Total Pop. Bbn Brd Clr Drd Ftr Mnk 45 — — 2 — 4 — 70 — — 7 — 6 — 100 — — 5 — 5 1 350 — — 1 1 8 — 350 4 3 2 — 24 2 350 3 1 1 — 18 —
 
 District Type: Some districts, such as a waterfront or shop district, represent neighborhoods that have many similar types of buildings. Others, such as a lord’s keep or a garrison, may feature single buildings or complexes that occupy an entire district and house Buildings: Council hall (vacant), bureaucratic large numbers of residents and staff.
 

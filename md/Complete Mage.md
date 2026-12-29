@@ -2306,13 +2306,21 @@ Stormcaster (Stormwrack): If your arcanist has ever wanted to “revel in the fu
 
 NEW PRESTIGE CLASSES Class Description
 
-| Abjurant champion | Warrior who dabbles in<br>abjuration magic |
-| --- | --- |
+<table>
+<tr>
+<td>Abjurant champion</td>
+<td>Warrior who dabbles in<br>abjuration magic</td>
+</tr>
+</table>
 
 Eldritch disciple Multictass warlock/divine spellcaster
 
-| Eldritch theurge | Multiclass warlock/arcane<br>spellcaster |
-| --- | --- |
+<table>
+<tr>
+<td>Eldritch theurge</td>
+<td>Multiclass warlock/arcane<br>spellcaster</td>
+</tr>
+</table>
 
 | Enlightened spirit | Warlock who takes on celestial<br>characteristics |
 | --- | --- |

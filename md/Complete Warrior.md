@@ -262,9 +262,8 @@ Iaijutsu Master (Ex): By 5th level, a samurai has become adept at iaijutsu, a fi
 
 Table 1–3: The Samurai
 
-| Base | Fort | Ref | Will |
+| Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save Special |
 | --- | --- | --- | --- |
-| Level Attack Bonus | Save | Save | Save Special |
 | 1st +1 | +2 | +0 | +0 Daisho proficiency |
 | 2nd +2 | +3 | +0 | +0 Two swords as one |
 | 3rd +3 | +3 | +1 | +1 Kiai smite 1/day |
@@ -384,9 +383,8 @@ Skill Points at Each Additional Level: 4 + Int modifier.
 
 Table 1–4: The Swashbuckler
 
-| Base | Fort | Ref Will |
+| Base<br>Level Attack Bonus | Fort<br>Save | Ref Will<br>Save Save Special |
 | --- | --- | --- |
-| Level Attack Bonus | Save | Save Save Special |
 | 1st +1 | +2 | +0 +0 Weapon Finesse |
 | 2nd +2 | +3 | +0 +0 Grace +1 |
 | 3rd +3 | +3 | +1 +1 Insightful strike |
@@ -669,9 +667,8 @@ Song of Celerity (Ex): Once per day, a bladesinger of 4th level or higher may qu
 
 Table 2–3: The Bladesinger only use this ability when wielding a longsword or rapier in one hand (and nothing in the other). At 8th level and higher, she can quicken a single A bladesinger spell of up to 4th level. Greater Spellsong
 
-|  | Base | Fort | Ref | Will |  |
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +0 | +2 | +2 | Bladesong style |
 | 2nd | +2 | +0 | +3 | +3 | Lesser spellsong |
 | 3rd | +3 | +1 | +3 | +3 | — |
@@ -769,9 +766,8 @@ Vilya may quicken a spell adjustment to the spell’s
 
 Table 2–4: The Cavalier
 
-|  | Base | Fort | Ref | Will |  |
+| Level* | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level* | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +2 | Special mount, mounted<br>courtly knowledge |
 | 2nd | +2 | +3 | +0 | +3 | Deadly charge 1/day. |
 | 3rd | +3 | +3 | +1 | +3 | Burst of speed |
@@ -1975,9 +1971,8 @@ Init +0; Spd 20 ft.; AC 22, touch 10, flat-footed 22; Base Atk +13; Grp +18; Atk
 
 Table 2–15: The Hunter of the Dead
 
-|  | Base | Fort | Ref | Will |  | — | Spells | per Day — |  |
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | —<br>1st | Spells<br>2nd | per Day —<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +1 | +2 | +0 | +0 | Detect undead | 0 | — | — | — |
 | 2nd | +2 | +3 | +0 | +0 | Smite undead 1/day | 1 | — | — | — |
 | 3rd | +3 | +3 | +1 | +1 | Spurn death’s touch | 1 | 0 | — | — |
@@ -2284,9 +2279,8 @@ Table 2–18: The Kensai
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Signature weapon |
 | 2nd | +1 | +0 | +0 | +3 | Power surge |
 | 3rd | +2 | +1 | +1 | +3 | — |
@@ -3151,47 +3145,27 @@ gains prerequisites.
 
 Bluff, using these skills against elementals. He gets the same bonus on weapon damage rolls against elementals. Against evil outsiders, he gains a +2 bonus on these skill checks and on weapon damage rolls.
 
-Bonus Save Save
+Bonus Save Save Save Special
 
-| 1st | +1 | +0 |
-| --- | --- | --- |
-| 2nd | +2 | +0 |
-| 3rd | +3 | +1 |
-| 4th | +4 | +1 |
-| 5th | +5 | +1 |
-| 6th | +6 | +2 |
-| 7th | +7 | +2 |
-| 8th | +8 | +2 |
-| 9th | +9 | +3 |
-|  | +10 | +3 |
+| 1st | +1 | +0 | +2 | +2 | Ranged precision +1d8 |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +2 | +0 | +3 | +3 | Close combat shot |
+| 3rd | +3 | +1 | +3 | +3 | Ranged precision +2d8 |
+| 4th | +4 | +1 | +4 | +4 | Greater Weapon Focus |
+| 5th | +5 | +1 | +4 | +4 | Ranged precision +3d8 |
+| 6th | +6 | +2 | +5 | +5 | Sharp-Shooting |
+| 7th | +7 | +2 | +5 | +5 | Ranged precision +4d8 |
+| 8th | +8 | +2 | +6 | +6 | — |
+| 9th | +9 | +3 | +6 | +6 | Ranged precision +5d8 |
+|  | +10 | +3 | +7 | +7 | Extended precision |
 
-qualify to become an fulfill all the following
+qualify to become an Order of the Bow initiate, a character fulfill all the following criteria:
 
-Base Attack Bonus:
+Base Attack Bonus: +5.
 
-Skills: Craft (bowmaking) 2 ranks.
+Skills: Craft (bowmaking) 5 ranks, Knowledge (religion) 2 ranks.
 
-Feats: Point Blank Shot, Focus (longbow, shortbow, either).
-
-Save Special
-
-| +2 | +2 | Ranged precision +1d8 |
-| --- | --- | --- |
-| +3 | +3 | Close combat shot |
-| +3 | +3 | Ranged precision +2d8 |
-| +4 | +4 | Greater Weapon Focus |
-| +4 | +4 | Ranged precision +3d8 |
-| +5 | +5 | Sharp-Shooting |
-| +5 | +5 | Ranged precision +4d8 |
-| +6 | +6 | — |
-| +6 | +6 | Ranged precision +5d8 |
-| +7 | +7 | Extended precision |
-
-Order of the Bow initiate, a character criteria: +5.
-
-5 ranks, Knowledge (religion)
-
-Precise Shot, Rapid Shot, Weapon or the composite version of
+Feats: Point Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow, shortbow, or the composite version of either).
 
 Class Skills The Order of the Bow initiate’s class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Knowledge (religion) (Int), Ride (Dex), Spot (Wis), and Swim (Str).
 
@@ -3761,9 +3735,8 @@ Table 2–33: The Stonelord
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Earth’s blood |
 | 2nd | +2 | +3 | +0 | +0 | Stone power |
 | 3rd | +3 | +3 | +1 | +1 | Stone shape |
@@ -7604,10 +7577,8 @@ A character that gets multiple attacks in a round applies the +4 bonus only to h
 
 The Ability Score Points Recovered per Day table is incorrect. Here are the correct numbers:
 
-|  | With | With Faster Healing |
+|  | With<br>Faster<br>Healing | With Faster Healing<br>and Long-Term Care<br>from a Successful Heal Check |
 | --- | --- | --- |
-|  | Faster | and Long-Term Care |
-|  | Healing | from a Successful Heal Check |
 | Strenous activity | 2 | 4 |
 | Light activity | 3 | 6 |
 | Complete bed rest | 4 | 8 |

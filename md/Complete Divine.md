@@ -90,9 +90,8 @@ A favored soul
 
 Table 1–1: The Favored Soul by human favored souls in civilized lands is Pelor, god of the sun. Among nonhuman races, favored souls most commonly worship the chief deity of their racial pantheon. Unlike clerics, favored souls are not able to devote themselves to a cause or a source of divine power instead of a deity.
 
-| Class Base | Fort | Ref | Will |  |
+| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- |
-| Level Attack Bonus | Save | Save | Save | Special |
 | 1st +0 | +2 | +2 | +2 | — |
 | 2nd +1 | +3 | +3 | +3 | — |
 | 3rd +2 | +3 | +3 | +3 | Deity’s weapon focus |
@@ -492,9 +491,8 @@ A spirit shaman
 
 Table 1–5: The Spirit Shaman
 
-| Class Base | Fort | Ref | Will |  |
+| Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- |
-| Level Attack Bonus | Save | Save | Save | Special |
 | 1st +0 | +2 | +0 | +2 | Spirit guide, wild |
 | 2nd +1 | +3 | +0 | +3 | Chastise spirits |
 | 3rd +2 | +3 | +1 | +3 | Detect spirits |
@@ -757,10 +755,10 @@ The Order of the Black Flame is the hidden blade of their faith, a secret societ
 
 Clerics and particularly devout rogues or fighters most often become black flame zealots. A small number of the order’s members are high-ranking clerics who keep an eye open for fellow devotees who seem like suitable candidates.
 
-| Table 2–2: The | Black | Flame Zealot |  |  | Seith, a black fl |
+Table 2–2: The Black Flame Zealot Seith, a black fl
+
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Class | Base | Fort | Ref | Will |  |
-| Level Attack | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +2 | Death attack, zealous heart |
 | 2nd | +1 | +0 | +3 | +3 | Poison use |
 | 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |
@@ -1047,9 +1045,8 @@ Adaptation: As written, this prestige class isn’t specific to a deity or organ
 
 Table 2–4: The Church Inquisitor
 
-| Class | Base | Fort | Ref | Will |  |  |
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special | Spells per Day |
 | 1st | +0 | 0 | 0 | +2 | Detect evil, | +1 level of existing divine spellcasting class |
 |  |  |  |  |  | Inquisition domain |  |
 | 2nd | +1 | 0 | 0 | +3 | Immune to charms | +1 level of existing divine spellcasting class |
@@ -1203,9 +1200,8 @@ Dispel Magic (Sp): A 3rd-level consecrated harrier can use dispel magic as a spe
 
 Raina Derrylan, Table 2–5: The Consecrated Harrier spell-like ability. She may use this ability a number of times per day equal to her Wisdom modifier (minimum 1).
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +0 | +0 | +2 | Blessing of scripture |
 | 2nd | +2 | +0 | +0 | +3 | Sanctified sight |
 | 3rd | +3 | +1 | +1 | +3 | Dispel magic |
@@ -1292,9 +1288,8 @@ Hit Die: d6.
 
 Serena Sparklegern Table 2–6: The Contemplative
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | 0 | +2 | Bonus domain, divine |
 | 2nd | +1 | +0 | 0 | +3 | Slippery mind |
 | 3rd | +1 | +1 | +1 | +3 | Divine wholeness |
@@ -1435,31 +1430,24 @@ divine crusader
 
 electricity
 
+| 5th | +3 | +4 | +1 | +4 | Weapon |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +5 | +2 | +5 | Resistance to acid 5 |
+| 7th | +5 | +5 | +2 | +5 | Darkvision |
+| 8th | +6 | +6 | +2 | +6 | — |
+| 9th | +6 | +6 | +3 | +6 | Resistance to acid<br>electricity 10 |
+| 10th | +7 | +7 | +3 | +7 | Perfect self |
+
 5 2 1 0 — — — — — — 2 2 1 0 — — — — —
 
+| 3 | 2 | 2 | 1 | 0 — — — — |
+| --- | --- | --- | --- | --- |
+| 3 | 3 | 2 | 2 | 1 0 — — — |
+| 3 | 3 | 3 | 2 | 2 1 0 — — |
+| 3<br>3 | 3<br>3 | 3<br>3 | 3<br>3 | 2 2 1 0 —<br>3 2 2 1 0 |
+| 3 | 3 | 3 | 3 | 3 3 2 2 1 |
+
 Specialization
-
-5th 6th 7th 8th 9th
-
-10th
-
-3 3 3 3 and 3
-
-3
-
-+3 +4 +1 +4 Weapon
-
-2 2 1 0 — — — — +4 +5 +2 +5 Resistance to acid 5
-
-3 2 2 1 0 — — — +5 +5 +2 +5 Darkvision
-
-3 3 2 2 1 0 — — +6 +6 +2 +6 —
-
-3 3 3 2 2 1 0 — +6 +6 +3 +6 Resistance to acid
-
-3 3 3 3 2 2 1 0 electricity 10 +7 +7 +3 +7 Perfect self
-
-3 3 3 3 3 2 2 1
 
 Aura (Ex): The power of a divine crusader’s alignment aura (see the detect evil spell on page 218 of the Player’s Handbook) is equal to her class level, plus any class levels in other classes that possess such an aura (such as cleric or paladin).
 
@@ -1529,9 +1517,8 @@ Spells: Able to cast at least 2 divination spells.
 
 Templeton, a divine oracle Table 2–8: The Divine Oracle
 
-| Class | Base | Fort | Ref | Will |  |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
 | 1st | +0 | +0 | +0 | +2 | Oracle domain, scry bonus | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Prescient sense, trap sense +1 | +1 level of existing class |
 | 3rd | +1 | +1 | +1 | +3 | Divination enhancement | +1 level of existing class |
@@ -1617,9 +1604,8 @@ ranks.
 
 Table 2–9: The Entropomancer
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Shard of entropy 2/day |
 | 2nd | +1 | +3 | +0 | +3 | — |
 | 3rd | +2 | +3 | +1 | +3 | Entropic field 2/day |
@@ -1827,9 +1813,8 @@ Spell Versatility: At 1st level, the geomancer learns to blend divine and arcane
 
 Table 2–11: The Geomancer
 
-| Class | Base | Fort | Ref | Will |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +2 | +0 | +2 |
 | 2nd | +1 | +3 | +0 | +3 |
 | 3rd | +2 | +3 | +1 | +3 |
@@ -2013,9 +1998,8 @@ Shallas the
 
 Table 2–12: The Holy Liberator a holy liberator
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Aura of good, detect |
 | 2nd | +2 | +3 | +0 | +0 | Remove fatigue |
 | 3rd | +3 | +3 | +1 | +1 | Aura of resolve |
@@ -2165,9 +2149,8 @@ A hospitaler faces a special restriction in multiclassing. A hospitaler who gain
 
 Table 2–13: The Hospitaler abilities. The path of the hospitaler, like that of the paladin, requires a constant heart. Once you have turned off the path, you may never return.
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on |
 | 2nd | +2 | +3 | +0 | +0 | — |
 | 3rd | +3 | +3 | +1 | +1 | Remove disease |
@@ -2232,9 +2215,8 @@ Faithful people of all professions can enter the ranks of the pious templars; cl
 
 Table 2–14: The Pious Templar
 
-| Class | Base | Fort | Ref | Will |  |  | Spells | per Day |  |
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | Spells<br>2nd | per Day<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +1 | +2 | 0 | +2 | Mettle | 0 | — | — | — |
 | 2nd | +2 | +3 | 0 | +3 | Smite 1/day | 1 | — | — | — |
 | 3rd | +3 | +3 | +1 | +3 | Damage reduction 1/—, | 1 | 0 | — | — |
@@ -2336,6 +2318,17 @@ Table 2–15: The Radiant Servant of Pelor
 | Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Extra greater turning,<br>turn undead |
 
+| 2nd | +1 | +3 | +0 | +3 | Divine health, |
+| --- | --- | --- | --- | --- | --- |
+| 3rd | +2 | +3 | +1 | +3 | Aura of warding |
+| 4th | +3 | +4 | +1 | +4 | — |
+| 5th | +3 | +4 | +1 | +4 | Bonus domain |
+| 6th | +4 | +5 | +2 | +5 | Maximize healing |
+| 7th | +5 | +5 | +2 | +5 | — |
+| 8th | +6 | +6 | +2 | +6 | Positive energy burst |
+| 9th | +6 | +6 | +3 | +6 | — |
+| 10th | +7 | +7 | +3 | +7 | Supreme healing |
+
 ## CLASS SKILLS
 
 The radiant servant of Pelor’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Sense Motive (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
@@ -2358,20 +2351,9 @@ If a character had more than one spellcasting class in which he could cast 1st-l
 
 Spells per Day radiance, +1 level of existing divine spellcasting class
 
-| +1 | +3 | +0 | +3 | Divine health, |
-| --- | --- | --- | --- | --- |
-| +2 | +3 | +1 | +3 | Aura of warding |
-| +3 | +4 | +1 | +4 | — |
-| +3 | +4 | +1 | +4 | Bonus domain |
-| +4 | +5 | +2 | +5 | Maximize healing |
-| +5 | +5 | +2 | +5 | — |
-| +6 | +6 | +2 | +6 | Positive energy burst |
-| +6 | +6 | +3 | +6 | — |
-| +7 | +7 | +3 | +7 | Supreme healing |
-
 empower
 
-2nd 3rd 4th 5th 6th 7th 8th 9th 10th healing +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+healing +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 which class to assign each level of radiant servant of Pelor for the purpose of determining spells per day.
 
@@ -2461,9 +2443,8 @@ Weapon and Armor Proficiency: Rainbow servants gain no proficiency in weapons or
 
 Table 2–16: The Rainbow Servant
 
-| Class | Base | Fort | Ref | Will |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Detect evil, extra |
 | 2nd | +1 | +0 | +0 | +3 | — |
 | 3rd | +1 | +1 | +1 | +3 | — |
@@ -2571,9 +2552,8 @@ Special: Adopting this prestige class requires the sanction of a church or order
 
 Table 2–17: The Sacred Exorcist of other classes CLASS SKILLS The sacred exorcist’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
-| Class | Base | Fort | Ref | Will |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save |
 | 1st | +0 | +0 | 0 | +2 |
 | 2nd | +1 | +0 | 0 | +3 |
 | 3rd | +2 | +1 | +1 | +3 |
@@ -2680,9 +2660,8 @@ Adaptation: This prestige class is designed to emphasize a monk who sacrifices h
 
 Hit Die: d8.
 
-| AC | Unarmored |  |
+| AC<br>Bonus | Unarmored<br>Speed Bonus | Spells per Day |
 | --- | --- | --- |
-| Bonus | Speed Bonus | Spells per Day |
 | +1 | +0 ft. | +1 level of existing divine<br>spellcasting class |
 | +1 | +0 ft. | +1 level of existing divine<br>spellcasting class |
 | +1 | +10 ft. | +1 level of existing divine<br>spellcasting class |
@@ -2912,34 +2891,26 @@ a blade ferent 9th-level power).
 
 Heironeous
 
-Table 2–20: The
+of
 
-| Class | Base |
-| --- | --- |
-| Level | Attack |
+Table 2–20: The Shining Blade of Heironeous
 
-1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +2 | Shock blade 2/day |
+| 2nd | +2 | +3 | +0 | +3 | — |
+| 3rd | +3 | +3 | +1 | +3 | Shock blade 3/day |
+| 4th | +4 | +4 | +1 | +4 | — |
+| 5th | +5 | +4 | +1 | +4 | Holy blade 4/day |
+| 6th | +6 | +5 | +2 | +5 | — |
+| 7th | +7 | +5 | +2 | +5 | Holy blade 5/day |
+| 8th | +8 | +6 | +2 | +6 | — |
+| 9th | +9 | +6 | +3 | +6 | Brilliant blade 6/day |
+| 10th | +10 | +7 | +3 | +7 | — |
 
 Hit Die: d10.
 
 Spells per Day — +1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class
-
-of
-
-Shining Blade of Heironeous Fort Ref Will
-
-| Bonus | Save | Save | Save | Special |
-| --- | --- | --- | --- | --- |
-| +1 | +2 | +0 | +2 | Shock blade 2/day |
-| +2 | +3 | +0 | +3 | — |
-| +3 | +3 | +1 | +3 | Shock blade 3/day |
-| +4 | +4 | +1 | +4 | — |
-| +5 | +4 | +1 | +4 | Holy blade 4/day |
-| +6 | +5 | +2 | +5 | — |
-| +7 | +5 | +2 | +5 | Holy blade 5/day |
-| +8 | +6 | +2 | +6 | — |
-| +9 | +6 | +3 | +6 | Brilliant blade 6/day |
-| +10 | +7 | +3 | +7 | — |
 
 ## REQUIREMENTS
 
@@ -3081,9 +3052,8 @@ Storm Ride (Sp) : At 6th level, a stormlord gains the ability to fly during any 
 
 Table 2–21: The Stormlord
 
-| Class | Base | Fort | Ref | Will |  |  |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
 | 1st | +0 | +2 | +0 | +2 | Enhanced javelins +1,<br>resistance to electricity 5 | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Shock weapon | +1 level of existing divine spellcasting class |
 | 3rd | +2 | +3 | +1 | +3 | Storm walk | +1 level of existing divine spellcasting class |
@@ -3138,9 +3108,8 @@ Rogues and bards usually have the skills a temple raider needs, whereas only a f
 
 Table 2–22: The Temple Raider of Olidammara
 
-| Class Base |  | Fort | Ref | Will |  |
+| Class Base<br>Level Attack | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +2 | Trapfinding, trap sense +1 |
 | 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 |
 | 3rd | +2 | +1 | +3 | +3 | Uncanny dodge |
@@ -3538,9 +3507,8 @@ Base Attack Bonus: +5.
 
 Table 2–24: The Warpriest
 
-| Class | Base | Fort | Ref | Will |  |  |
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level Attack | Bonus | Save | Save | Save | Special | Spells per Day |
 | 1st | +1 | +2 | +0 | +0 | Bonus domain, rally,<br>turn or rebuke undead | — |
 | 2nd | +2 | +3 | +0 | +0 | Inflame +2 | +1 level of existing divine spellcasting class |
 | 3rd | +3 | +3 | +1 | +1 | Mass cure light wounds | — |

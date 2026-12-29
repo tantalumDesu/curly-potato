@@ -944,6 +944,65 @@ def _cut_stream(
     return out
 
 
+def _longest_run(ws: list[Word]) -> int:
+    """Words in the longest stretch with no gutter-wide gap between them."""
+    best = run = 1
+    for a, b in zip(ws, ws[1:]):
+        run = 1 if b.x0 - a.x1 >= SIDEBAR_GAP else run + 1
+        best = max(best, run)
+    return best
+
+
+def _separates_text_columns(lines: list[Line], cut_x: float) -> bool:
+    """True when most lines meeting at ``cut_x`` carry running text beside it.
+
+    The same x can be a page's column boundary and a wide table's inner column
+    edge at once - the Vassal of Bahamut page needs the cut for its prose and
+    sidebar, and suffers from it for the class table. When lines on both sides
+    of the corridor hold runs of running words, the cut is a real column split
+    and stays; when nearly everything meeting there is a cell, it is not.
+    """
+    text = total = 0
+    for ln in lines:
+        ws = ln.words
+        if len(ws) < 2:
+            continue
+        left = [w for w in ws if w.x1 <= cut_x]
+        right = [w for w in ws if w.x0 >= cut_x]
+        if not left or not right or right[0].x0 - left[-1].x1 < SIDEBAR_GAP:
+            continue
+        total += 1
+        # Both sides must run: a class table's own "Special" column is a long
+        # stretch of words too, but what lies beside it is single cells.
+        if _longest_run(left) >= 4 and _longest_run(right) >= 4:
+            text += 1
+    return text >= 4 and text * 4 >= total
+
+
+def _is_cell_fragment(ws: list[Word]) -> bool:
+    """True when a word fragment reads as table cells, not running text.
+
+    The fragment is cut into runs at gutter-wide gaps. Two or more runs of a
+    word or two are cells - a table row; running text keeps its words a space
+    apart, so its runs are long whatever the column's width. A lone word is a
+    stranded column, which is what cutting a table's label column produces.
+    """
+    if len(ws) < 2:
+        return True
+    runs = short = 0
+    run_len = 1
+    for a, b in zip(ws, ws[1:]):
+        if b.x0 - a.x1 >= SIDEBAR_GAP:
+            runs += 1
+            short += run_len <= 2
+            run_len = 1
+        else:
+            run_len += 1
+    runs += 1
+    short += run_len <= 2
+    return runs >= 2 and short * 2 >= runs
+
+
 def _virtual_corridor(lines: list[Line]) -> Optional[float]:
     """Find the x of a virtual gutter cutting fused two-stream lines apart.
 
@@ -956,8 +1015,10 @@ def _virtual_corridor(lines: list[Line]) -> Optional[float]:
     be ragged by a few points, but the corridor itself is word-free. The
     guards: every cut must open a gutter-width gap (ordinary word spaces are
     a few points, so prose flowing across the corridor rejects it); enough
-    lines must participate; and the right fragments must be substantial
-    (a table's inner column boundary cuts off only the last column).
+    lines must participate; the right fragments must be substantial (a table's
+    inner column boundary cuts off only the last column); and a cut through a
+    grid of cells is refused unless the same x really divides two columns of
+    running text - see :func:`_separates_text_columns`.
 
     Pure: reads word positions only, so callers can probe a group without
     disturbing the real lines.
@@ -1001,6 +1062,34 @@ def _virtual_corridor(lines: list[Line]) -> Optional[float]:
             continue
         frag = [len(lines[i].words) - k for i, k in cuts]
         if sum(frag) / len(frag) < 3.0:
+            continue
+        # A corridor between two text columns and a corridor down the middle of
+        # a wide table look alike: either way the fragments carry gutter-wide
+        # inner gaps. What separates them is how much text sits between those
+        # gaps. A column of prose is a run of a dozen words; a table row is a
+        # run of one or two cells. Only when both sides of the cut are cells is
+        # the corridor a table's inner column boundary: cutting there makes a
+        # second table of the tail columns ("The Crusader" losing its
+        # Maneuvers/Stances columns). A stranded column alone (a fragment
+        # narrower than a few words) is the same mistake - the label column cut
+        # off its rows. The rejection stands aside when the same x is also a
+        # genuine column boundary - the Vassal of Bahamut page splits its prose
+        # from its sidebar there, and losing that split garbles the whole page.
+        left_cells = right_cells = thin = 0
+        for i, k in cuts:
+            ws = lines[i].words[:k]
+            if ws[-1].x1 - ws[0].x0 < 5.0 * lines[i].size:
+                thin += 1
+            if _is_cell_fragment(ws):
+                left_cells += 1
+            if _is_cell_fragment(lines[i].words[k:]):
+                right_cells += 1
+        cells_left = left_cells * 2 >= len(cuts) or thin * 2 >= len(cuts)
+        if (
+            cells_left
+            and right_cells * 2 >= len(cuts)
+            and not _separates_text_columns(lines, cut_x)
+        ):
             continue
         if best is None or len(cuts) > len(best[0]):
             best = (cuts, cut_x)

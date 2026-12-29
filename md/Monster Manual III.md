@@ -3590,38 +3590,121 @@ Glaistig
 
 Medium Fey
 
-| Hit Dice: | 6d6+12 (33 hp) |
-| --- | --- |
-| Initiative: | +1 |
-| Speed: | 30 ft. (6 squares), swim 50 ft. |
-| Armor Class: | 15 (+1 Dex, +4 natural), touch 11,<br>flat-footed 14 |
+<table>
+<tr>
+<td>Hit Dice:</td>
+<td>6d6+12 (33 hp)</td>
+</tr>
+<tr>
+<td>Initiative:</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>Speed:</td>
+<td>30 ft. (6 squares), swim 50 ft.</td>
+</tr>
+<tr>
+<td>Armor Class:</td>
+<td>15 (+1 Dex, +4 natural), touch 11,<br>flat-footed 14</td>
+</tr>
+</table>
 
 Base Attack/Grapple: +3/+4
 
-| Attack: | Bite +4 melee (1d6+1) or<br>dagger +4 melee (1d4+1/19-20) |
-| --- | --- |
-| Full Attack: | Bite +4 melee (1d6+1) and<br>dagger –1 melee (1d4+1/19-20) |
-| Space/Reach: | 5 ft./5 ft. |
-| Special Attacks: | Beguiling song, blood drain,<br>spell-like abilities |
-| Special Qualities: | Damage reduction 5/cold iron,<br>low-light vision, resistance to cold 10<br>and fire 10, water breathing, water |
-| Saves: | Fort +4, Ref +6, Will +9 |
-| Abilities: | Str 12, Dex 13, Con 14, |
-|  | Int 13, Wis 14, Cha 19 |
-| Skills: | Bluff +14, Diplomacy +12, |
-|  | Disguise +12 (+14 acting), Escape |
-|  | Artist +7, Hide +3, Intimidate +12, |
-|  | Knowledge (nature) +5, Listen +9, |
-|  | Move Silently +7, Sense Motive +11, |
-|  | Spot +8, Swim +18, Use Rope +1<br>(+3 with bindings) |
-| Feats: | Ability Focus (beguiling song), |
-|  | Alertness, Iron Will |
-| Environment: | Temperate forests |
-| Organization: | Solitary |
-| Challenge Rating: | 6 |
-| Treasure: | Standard |
-| Alignment: | Always chaotic neutral |
-| Advancement: | By character class |
-| Level Adjustment:<br>of the Dungeon Master’s Guide). Once a glaistig has moved<br>beyond the boundary of its connection, it cannot breathe<br>normally until it has immersed itself in its body of water. | +4 |
+<table>
+<tr>
+<td>Attack:</td>
+<td>Bite +4 melee (1d6+1) or<br>dagger +4 melee (1d4+1/19-20)</td>
+</tr>
+<tr>
+<td>Full Attack:</td>
+<td>Bite +4 melee (1d6+1) and<br>dagger –1 melee (1d4+1/19-20)</td>
+</tr>
+<tr>
+<td>Space/Reach:</td>
+<td>5 ft./5 ft.</td>
+</tr>
+<tr>
+<td>Special Attacks:</td>
+<td>Beguiling song, blood drain,<br>spell-like abilities</td>
+</tr>
+<tr>
+<td>Special Qualities:</td>
+<td>Damage reduction 5/cold iron,<br>low-light vision, resistance to cold 10<br>and fire 10, water breathing, water</td>
+</tr>
+<tr>
+<td>Saves:</td>
+<td>Fort +4, Ref +6, Will +9</td>
+</tr>
+<tr>
+<td>Abilities:</td>
+<td>Str 12, Dex 13, Con 14,</td>
+</tr>
+<tr>
+<td></td>
+<td>Int 13, Wis 14, Cha 19</td>
+</tr>
+<tr>
+<td>Skills:</td>
+<td>Bluff +14, Diplomacy +12,</td>
+</tr>
+<tr>
+<td></td>
+<td>Disguise +12 (+14 acting), Escape</td>
+</tr>
+<tr>
+<td></td>
+<td>Artist +7, Hide +3, Intimidate +12,</td>
+</tr>
+<tr>
+<td></td>
+<td>Knowledge (nature) +5, Listen +9,</td>
+</tr>
+<tr>
+<td></td>
+<td>Move Silently +7, Sense Motive +11,</td>
+</tr>
+<tr>
+<td></td>
+<td>Spot +8, Swim +18, Use Rope +1<br>(+3 with bindings)</td>
+</tr>
+<tr>
+<td>Feats:</td>
+<td>Ability Focus (beguiling song),</td>
+</tr>
+<tr>
+<td></td>
+<td>Alertness, Iron Will</td>
+</tr>
+<tr>
+<td>Environment:</td>
+<td>Temperate forests</td>
+</tr>
+<tr>
+<td>Organization:</td>
+<td>Solitary</td>
+</tr>
+<tr>
+<td>Challenge Rating:</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Treasure:</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td>Alignment:</td>
+<td>Always chaotic neutral</td>
+</tr>
+<tr>
+<td>Advancement:</td>
+<td>By character class</td>
+</tr>
+<tr>
+<td>Level Adjustment:<br>of the Dungeon Master’s Guide). Once a glaistig has moved<br>beyond the boundary of its connection, it cannot breathe<br>normally until it has immersed itself in its body of water.</td>
+<td>+4</td>
+</tr>
+</table>
 
 Skills: Glaistigs have a +4 racial bonus on Bluff and Sense Motive checks. A glaistig has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
@@ -8272,16 +8355,16 @@ Round 1: Move near the foes most likely to have poor Will saves (heavily armored
 
 erese ruins, regions where the millennia-old Orcgate Wars and Crown Wars once raged, and sites of more recent battles (see Chapter 6: History in the FORGOTTEN REALMS Campaign Setting for suggestions).
 
-A RAGEWALKER’S TROUPE Ragewalkers are often accompanied by one to three living spells. The DM can choose these from those available in his game or roll randomly once, twice, or three times on the table below. (“Eberron CS” refers to the EBERRON Campaign Setting; “MMIII” is this book.) d% 01–05 06–15 16–45 46–75 76–95 96–100
+A RAGEWALKER’S TROUPE Ragewalkers are often accompanied by one to three living spells. The DM can choose these from those available in his game or roll randomly once, twice, or three times on the table below. (“Eberron CS” refers to the EBERRON Campaign Setting; “MMIII” is this book.)
 
-| Living Spell | CR | Source |
-| --- | --- | --- |
-| Living burning hands | 1 | Eberron CS |
-| Sickening sleep | 2 | MMIII |
-| Glitterfire | 6 | MMIII |
-| Living cloudkill | 7 | Eberron CS |
-| Chilling fog | 9 | MMIII |
-| Living blasphemy | 13 | MMIII |
+| d% | Living Spell | CR | Source |
+| --- | --- | --- | --- |
+| 01–05 | Living burning hands | 1 | Eberron CS |
+| 06–15 | Sickening sleep | 2 | MMIII |
+| 16–45 | Glitterfire | 6 | MMIII |
+| 46–75 | Living cloudkill | 7 | Eberron CS |
+| 76–95 | Chilling fog | 9 | MMIII |
+| 96–100 | Living blasphemy | 13 | MMIII |
 
 # RAKSHASA, AK’CHAZAR
 
@@ -13486,9 +13569,8 @@ Traits: A construct possesses the following traits (unless otherwise noted in a 
 
 —Because its body is a mass of unliving matter, a construct is hard to destroy. It gains bonus hit points based on size, as shown on the following table.
 
-|  | Bonus |  | Bonus |
+| Construct Size Hit | Bonus<br>Points | Construct Size Hit | Bonus<br>Points |
 | --- | --- | --- | --- |
-| Construct Size Hit | Points | Construct Size Hit | Points |
 | Fine | — | Large | 30 |
 | Diminutive | — | Huge | 40 |
 | Tiny | — | Gargantuan | 60 |
@@ -14028,9 +14110,8 @@ Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for
 
 Creature Sizes
 
-| Size | AC/Attack | Grapple | Hide |  |  | Space | Reach (Tall) | Reach (Long) |
+| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* | Weight** | Space<br>(in squares) | Reach (Tall)<br>(in squares) | Reach (Long)<br>(in squares) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Category | Modifier | Modifier | Modifier | Dimension* | Weight** | (in squares) | (in squares) | (in squares) |
 | Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
 | Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
 | Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
@@ -14293,119 +14374,66 @@ Witchknife captain..................7 Armand....................................
 | Elemental, storm, Large.........6 | Skindancer ...........................11 |
 | Glaistig ....................................6 | Woodling druid .....................11 |
 
-# BY CHALLENGE
+# BY CHALLENGE RATINGS
 
-Astral stalker .........................12 Brood keeper larva swarm ....12 Cadaver collector..................12 Elemental, storm, elder........12 Necrothane (rot reaver) .......12 Night twist ............................12 Protean scourge ...................12 Slaughterstone eviscerator.........................12 Troll, war ...............................12
-
-Charnel hound ......................13 Cinder swarm........................13 Conflagration ooze, infernal ..............................13 Golem, hangman .................13 Justicator ..............................13 Living blasphemy
-
-(living spell) ......................13 Rage drake, fiendish.............13 Shrieking terror, ten-headed ........................13 Topiary guardian, triceratops.........................13 Ultroloth (yugoloth) .............13
-
-Golem, greater shadesteel....14 Necronaut ............................14 Odopi ....................................14 Ragewalker ...........................14 Siege crab..............................14
-
-Battlebriar .............................15 Deathshrieker .......................15 Giant, eldritch ......................15 Giant, sand champion..........15 Grisgol ..................................15
-
-# LIST OF MONSTERS
-
-| Monster | HD | LA |
-| --- | --- | --- |
-| Armand | 5 | 3 |
-| Astral stalker | 12 | 6 |
-| Bearhound | 10 | 4 |
-| Changeling | 1 | 0 |
-| Canoloth<br>(yugoloth) | 6 | 5 |
-| Demon, arrow | 10 | 8 |
-| Dracotaur | 3 | 5 |
-| Flind (gnoll) | 2 | 2 |
-| Forestkith<br>(goblin) | 1 | 1 |
-| Giant, sand | 15 | 4 |
-| Glaistig | 6 | 4 |
-| Goatfolk | 3 | 1 |
-| Grimweird | 12 | 3 |
-| Gulgar | 10 | 5 |
-| Harssaf | 6 | 4 |
-| Kenku | 1 | 0 |
-| Lhosk | 8 | 3 |
-| Lizardfolk,<br>blackscale | 4 | 3 |
-| Lizardfolk,<br>poison dusk | 1 | 1 |
-| Lumi | 2 | 2 |
-| Mezzoloth<br>(yugoloth) | 10 | 5 |
-| Mummy, salt | 12 | 6 |
-| Nycaloth<br>(yugoloth) | 14 | 5 |
-| Nycter | 3 | 2 |
-| Ogre,<br>skullcrusher | 8 | 3 |
-
-# RATINGS
-
-Omnimental .........................15 Rakshasa, ak’chazar ............15 Slaughterstone behemoth....15
-
-Battletitan (dinosaur)...........16 Brood keeper.........................16 Giant, death ..........................16 Mivilorn, elite demon warmount..........................16 Protean scourge arcanist .....16
-
-Cadaver collector, greater ....17 Demon, sorrowsworn ..........17 Nycaloth commander
-
-(yugoloth) ..........................17 Plague brush ........................17 Vasuthant, horrific ...............17 Vermin lord ..........................17
-
-Golem, prismatic..................18 Odopi, elder .........................18 Siege crab, greater................18
-
-Deathshrieker, advanced......19 Geriviar..................................19
-
-Giant, eldritch confessor...........................20 Night twist, ancient .............20 Ssvaklor, greater ..................20
-
-Living spell
-
-(template) ...................varies Spellwarped
-
-(template) ........+0, +1, or +2 Voidmind (template)............+1 Woodling (template) ............+2
-
-# BY ECL
-
-|  | Monster | HD | LA | ECL |
-| --- | --- | --- | --- | --- |
-| 8 | Petal | 1 | 2 | 3C |
-| 18 | Phoelarch | 7 | 5 | 12 |
-| 14C | Quaraphon | 9 | 5 | 14 |
-| 1* | Rakshasa, | 17 | 5 | 22 |
-| 11 | ak’chazar |  |  |  |
-|  | Rakshasa, | 11 | 5 | 16 |
-| 18 | naztharune |  |  |  |
-| 8 | Redcap | 4 | 4 | 8 |
-| 4 | Rejkar | 5 | 6 | 11 |
-| 2* | Seryulin | 10 | 4 | 14C |
-|  | Shifter | 1 | 0 | 1* |
-| 19 | Splinterwaif | 2 | 4 | 6 |
-| 10 | Thorn | 6 | 2 | 8C |
-| 4 | Troll, cave | 9 | 6 | 15 |
-| 15 | Troll, crystalline | 10 | 5 | 15 |
-| 15 | Troll, forest | 5 | 5 | 10 |
-| 10 | Troll, mountain | 15 | 5 | 20 |
-| 1* | Troll, war | 12 | 6 | 18 |
-| 11 | Ultroloth | 18 | 5 | 23 |
-| 7 | (yugoloth) |  |  |  |
-|  | Warforged | 1 | 0 | 1* |
-| 2* | Warforged<br>charger | 4 | 4 | 8 |
-
-<table>
-<tr>
-<td>4</td>
-<td>Warforged scout 1 0 1*</td>
-</tr>
-<tr>
-<td>15</td>
-<td>Witchknife 9 3 12<br>Wood woad 8 3 11</td>
-</tr>
-<tr>
-<td>18</td>
-<td>* This race has no racial HD;</td>
-</tr>
-<tr>
-<td>19</td>
-<td>the ECL assumes the creature<br>has one class level.</td>
-</tr>
-</table>
-
-| 5 | C Creature appropriate as |
-| --- | --- |
-| 11 | cohort only. |
+| Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Brood keeper larva |  | swarm | ....12 | Rakshasa, ak’chazar |  | ............15 |  |
+| Cadaver collector |  | ..................12 |  | Slaughterstone | behemoth |  | ....15 |
+| Elemental, storm, | elder |  | ........12 |  |  |  |  |
+| Necrothane (rot | reaver) |  | .......12 | Battletitan (dinosaur) |  | ...........16 |  |
+| Night twist | ............................12 |  |  | Brood keeper |  | .........................16 |  |
+| Protean scourge |  | ...................12 |  | Giant, death |  | ..........................16 |  |
+| Slaughterstone<br>eviscerator | .........................12 |  |  | Mivilorn, elite<br>warmount | demon | ..........................16 |  |
+| Troll, war | ...............................12 |  |  | Protean scourge | arcanist |  | .....16 |
+| Charnel hound |  | ......................13 |  | Cadaver collector, |  | greater | ....17 |
+| Cinder swarm |  | ........................13 |  | Demon, sorrowsworn |  |  | ..........17 |
+| Conflagration ooze,<br>infernal | ..............................13 |  |  | Nycaloth commander<br>(yugoloth) |  | ..........................17 |  |
+| Golem, hangman |  | .................13 |  | Plague brush |  | ........................17 |  |
+| Justicator | ..............................13 |  |  | Vasuthant, horrific |  | ...............17 |  |
+| Living blasphemy<br>(living spell) ......................13 |  |  |  | Vermin lord |  | ..........................17 |  |
+| Rage drake, fiendish |  | .............13 |  | Golem, prismatic |  | ..................18 |  |
+| Shrieking terror,<br>ten-headed |  | ........................13 |  | Odopi, elder<br>Siege crab, greater |  | .........................18<br>................18 |  |
+| Topiary guardian,<br>triceratops | .........................13 |  |  | Deathshrieker, | advanced |  | ......19 |
+| Ultroloth (yugoloth) |  | .............13 |  | Geriviar | ..................................19 |  |  |
+| Golem, greater | shadesteel |  | ....14 | Giant, eldritch |  |  |  |
+| Necronaut | ............................14 |  |  | confessor | ...........................20 |  |  |
+| Odopi | ....................................14 |  |  | Night twist, ancient |  | .............20 |  |
+| Ragewalker | ...........................14 |  |  | Ssvaklor, greater |  | ..................20 |  |
+| Siege crab | ..............................14 |  |  |  |  |  |  |
+|  |  |  |  | Living spell |  |  |  |
+| Battlebriar | .............................15 |  |  | (template) |  | ...................varies |  |
+| Deathshrieker |  | .......................15 |  | Spellwarped |  |  |  |
+| Giant, eldritch |  | ......................15 |  | (template) | ........+0, | +1, | or +2 |
+| Giant, sand champion |  | ..........15 |  | Voidmind (template) |  | ............+1 |  |
+| Grisgol | ..................................15 |  |  | Woodling (template) |  | ............+2 |  |
+| LIST OF |  | MONSTERS |  | BY ECL |  |  |  |
+| Monster | HD | LA | ECL | Monster | HD | LA | ECL |
+| Armand | 5 | 3 | 8 | Petal | 1 | 2 | 3C |
+| Astral stalker | 12 | 6 | 18 | Phoelarch | 7 | 5 | 12 |
+| Bearhound | 10 | 4 | 14C | Quaraphon | 9 | 5 | 14 |
+| Changeling | 1 | 0 | 1* | Rakshasa, | 17 | 5 | 22 |
+| Canoloth<br>(yugoloth) | 6 | 5 | 11 | ak’chazar<br>Rakshasa, | 11 | 5 | 16 |
+| Demon, arrow | 10 | 8 | 18 | naztharune |  |  |  |
+| Dracotaur | 3 | 5 | 8 | Redcap | 4 | 4 | 8 |
+| Flind (gnoll) | 2 | 2 | 4 | Rejkar | 5 | 6 | 11 |
+| Forestkith<br>(goblin) | 1 | 1 | 2* | Seryulin<br>Shifter | 10<br>1 | 4<br>0 | 14C<br>1* |
+| Giant, sand | 15 | 4 | 19 | Splinterwaif | 2 | 4 | 6 |
+| Glaistig | 6 | 4 | 10 | Thorn | 6 | 2 | 8C |
+| Goatfolk | 3 | 1 | 4 | Troll, cave | 9 | 6 | 15 |
+| Grimweird | 12 | 3 | 15 | Troll, crystalline | 10 | 5 | 15 |
+| Gulgar | 10 | 5 | 15 | Troll, forest | 5 | 5 | 10 |
+| Harssaf | 6 | 4 | 10 | Troll, mountain | 15 | 5 | 20 |
+| Kenku | 1 | 0 | 1* | Troll, war | 12 | 6 | 18 |
+| Lhosk | 8 | 3 | 11 | Ultroloth | 18 | 5 | 23 |
+| Lizardfolk,<br>blackscale | 4 | 3 | 7 | (yugoloth)<br>Warforged | 1 | 0 | 1* |
+| Lizardfolk,<br>poison dusk | 1 | 1 | 2* | Warforged<br>charger | 4 | 4 | 8 |
+| Lumi | 2 | 2 | 4 | Warforged scout | 1 | 0 | 1* |
+| Mezzoloth<br>(yugoloth) | 10 | 5 | 15 | Witchknife<br>Wood woad | 9<br>8 | 3<br>3 | 12<br>11 |
+| Mummy, salt | 12 | 6 | 18 | * This race has no | racial | HD; |  |
+| Nycaloth<br>(yugoloth) | 14 | 5 | 19 | the ECL assumes<br>has one class level. | the | creature |  |
+| Nycter | 3 | 2 | 5 | C Creature appropriate |  | as |  |
+| Ogre,<br>skullcrusher | 8 | 3 | 11 | cohort only. |  |  |  |
 
 # Manual
 

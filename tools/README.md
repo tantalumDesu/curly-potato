@@ -22,6 +22,14 @@ python tools/scan_junk.py /tmp/new_m
 
 # 4. Digit-run scan: prose paragraphs shaped like a fused roll table.
 python tools/scan_digit_runs.py /tmp/new_m
+
+# 5. Bogus-header scan: GFM tables whose header row is really a stat label
+#    ("| Hit Dice: | 6d6+12 |"), the signature of a split or mis-detected row.
+python tools/scan_bogus_headers.py /tmp/new_m
+
+# 6. Table shape: GFM column counts, missing separators, one-row tables,
+#    and how many HTML tables still carry a <th> header.
+python tools/scan_gfm_tables.py /tmp/new_m
 ```
 
 `convert_list.py` takes a text file with one PDF filename per line (resolved

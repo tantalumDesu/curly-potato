@@ -1,8 +1,25 @@
-| Book of Exhalted Deeds Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Book of Exhalted Deeds Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>Pge</td>
+</tr>
+</table>
 
 | £ Affliction | Target contracts an affliction | Necro | V,S | 1 a | Touch |
 | --- | --- | --- | --- | --- | --- |
@@ -222,118 +239,67 @@ Ench Enchantment Evoc Evocation Necro Necromancy Trans Transmutation
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted
 
-| Long | 80-ft radius, high | 1 rnd/lvl (D) |
-| --- | --- | --- |
-| Medium | 40-ft radius, high | 1 rnd/lvl (D) |
-| Long | 80-ft radius, high | 1 rnd/lvl (D) |
-| Close | One living creature | 1 rnd/lvl |
-| 20-ft | 20-ft radius | Instantaneous |
-| Touch | One creature | Instantaneous |
-| Touch | One living creat/2 lvls | Instantaneous |
-| Touch | One creature | Instantaneous |
-| Close | Disintegrated item | Instantaneous |
-| Self | Caster | 1 rnd/lvl |
-| Medium | 20-ft radius | Instantaneous |
-| Touch | Willing creature/item | 1 day/lvl |
-| Touch | One creature | 1 min/lvl |
-| Close | One evil creature | 1 year |
-| Touch | One creature | 1 hr/lvl |
-| Close | Corpse | 1 day/lvl (D) |
-| Self | Caster | 1 rnd/lvl |
-| Self | 20-ft radius | 1 min/lvl (D) |
-| Touch | One living creature | 1 min/lvl |
-| Touch | One weapon | 1 rnd/lvl |
-| Self | Caster | 10 min/lvl |
-| Touch | Non-magic weapon | 1 rnd/lvl (D) |
-| Long | 10-ft/lvl radius | 1 hr/lvl (D) |
-| Touch | One living creature | 1 min/lvl (D) |
-| Close | One creature/rnd | 1 min/lvl (D) |
-| Touch | One creature/3lvls | 1 hr/lvl |
-| 0-ft | 80-ft radius | Instantaneous |
-| 0-ft | 80-ft radius | Instantaneous |
-| Close | One creature/lvl | 1 min/lvl (D) |
-| Touch | One creature | 1 rnd/lvl |
-| Touch | One living creat/2lvl | 6 hrs/lvl |
-| Close | One evil creature | Instantaneous |
-| Close | 80-ft radius | 1 rnd/lvl (D) |
-| Self | 10-ft radius | 1 rnd/lvl (D) |
-| Touch | Evil extraplanar creat | Concentration |
-| Touch | Weapon | 1 min/lvl |
-| Touch | One non-evil creature | 1 min/lvl |
-| Self | Caster | 1 rnd/lvl |
-| Close | Pegasus or Unicorn | Instantaneous |
-| Touch | Weapon | 1 min/lvl |
-| Close | One good creature | 1 min/lvl |
-| Close | One evil creature | 1 round |
-| Medium | One evil creature/lvl | 1 rnd/lvl |
-| 30-ft | Cone | Instantaneous |
-| Close | Gem/3lvls | 1 hr/lvl |
-| Touch | Special mount | 10 min/lvl |
-| Close | One creature | 1 rnd/lvl |
-| DF | Divine Focus |  |
-| F | Force |  |
-| M | Material |  |
-| S | Semantic |  |
-| Sac | Sacrifice |  |
-| V | Verbal |  |
-| XP | Experience Points |  |
-| Abs | Abstinence |  |
-| Arc | Archon |  |
-| Cel | Celestial |  |
-| Ela | Eladrin |  |
-| Gua | Guardinal |  |
-| Loc | Location |  |
+| Long | 80-ft radius, high | 1 rnd/lvl (D) | Fort neg | Yes | 104 |
+| --- | --- | --- | --- | --- | --- |
+| Medium | 40-ft radius, high | 1 rnd/lvl (D) | Ref half | Yes | 104 |
+| Long | 80-ft radius, high | 1 rnd/lvl (D) | Fort neg | Yes | 105 |
+| Close | One living creature | 1 rnd/lvl | Will neg | Yes | 105 |
+| 20-ft | 20-ft radius | Instantaneous | Will neg | Yes | 105 |
+| Touch | One creature | Instantaneous | Fort neg | Yes | 105 |
+| Touch | One living creat/2 lvls | Instantaneous | Fort neg | Yes | 105 |
+| Touch | One creature | Instantaneous | Will neg | Yes | 105 |
+| Close | Disintegrated item | Instantaneous | - | No | 105 |
+| Self | Caster | 1 rnd/lvl | - | - | 105 |
+| Medium | 20-ft radius | Instantaneous | Will part | Yes | 106 |
+| Touch | Willing creature/item | 1 day/lvl | - | Yes | 106 |
+| Touch | One creature | 1 min/lvl | Will neg | Yes | 106 |
+| Close | One evil creature | 1 year | Will neg | Yes | 106 |
+| Touch | One creature | 1 hr/lvl | Will neg | Yes | 106 |
+| Close | Corpse | 1 day/lvl (D) | - | No | 106 |
+| Self | Caster | 1 rnd/lvl | - | - | 107 |
+| Self | 20-ft radius | 1 min/lvl (D) | - | Yes | 107 |
+| Touch | One living creature | 1 min/lvl | Will neg | Yes | 107 |
+| Touch | One weapon | 1 rnd/lvl | Fort neg | Yes | 107 |
+| Self | Caster | 10 min/lvl | - | - | 107 |
+| Touch | Non-magic weapon | 1 rnd/lvl (D) | Fort neg | Yes | 107 |
+| Long | 10-ft/lvl radius | 1 hr/lvl (D) | - | Yes | 107 |
+| Touch | One living creature | 1 min/lvl (D) | - | Yes | 108 |
+| Close | One creature/rnd | 1 min/lvl (D) | - | Yes | 108 |
+| Touch | One creature/3lvls | 1 hr/lvl | Will neg | Yes | 100 |
+| 0-ft | 80-ft radius | Instantaneous | Fort neg | Yes | 108 |
+|  |  |  | Ref half |  |  |
+| 0-ft | 80-ft radius | Instantaneous | Fort neg | Yes | 108 |
+| Close | One creature/lvl | 1 min/lvl (D) | Ref half | No | 109 |
+| Touch | One creature | 1 rnd/lvl | - | Yes | 109 |
+| Touch | One living creat/2lvl | 6 hrs/lvl | - | Yes | 109 |
+| Close | One evil creature | Instantaneous | Will neg | Yes | 109 |
+| Close | 80-ft radius | 1 rnd/lvl (D) | - | No | 109 |
+| Self | 10-ft radius | 1 rnd/lvl (D) | - | No | 110 |
+| Touch | Evil extraplanar creat | Concentration | Fort part | Yes | 110 |
+| Touch | Weapon | 1 min/lvl | Will neg | Yes | 110 |
+| Touch | One non-evil creature | 1 min/lvl | - | Yes | 110 |
+| Self | Caster | 1 rnd/lvl | - | - | 110 |
+| Close | Pegasus or Unicorn | Instantaneous | - | No | 110 |
+| Touch | Weapon | 1 min/lvl | - | No | 111 |
+| Close | One good creature | 1 min/lvl | Ref half | No | 111 |
+| Close | One evil creature | 1 round | Will neg | Yes | 111 |
+| Medium | One evil creature/lvl | 1 rnd/lvl | Will neg | Yes | 111 |
+| 30-ft | Cone | Instantaneous | Fort neg | Yes | 111 |
+| Close | Gem/3lvls | 1 hr/lvl | - | No | 111 |
+| Touch | Special mount | 10 min/lvl | - | No | 112 |
+| Close | One creature | 1 rnd/lvl | Will neg | No | 112 |
+| DF | Divine Focus |  |  |  |  |
+| F | Force |  |  |  |  |
+| M | Material |  |  |  |  |
+| S | Semantic |  |  |  |  |
+| Sac | Sacrifice |  |  |  |  |
+| V | Verbal |  |  |  |  |
+| XP | Experience Points |  |  |  |  |
+| Abs | Abstinence |  |  |  |  |
+| Arc | Archon |  |  |  |  |
+| Cel | Celestial |  |  |  |  |
+| Ela | Eladrin |  |  |  |  |
+| Gua | Guardinal |  |  |  |  |
+| Loc | Location |  |  |  |  |
 
-Deeds Spells
-
-| Fort neg | Yes | 104 |
-| --- | --- | --- |
-| Ref half | Yes | 104 |
-| Fort neg | Yes | 105 |
-| Will neg | Yes | 105 |
-| Will neg | Yes | 105 |
-| Fort neg | Yes | 105 |
-| Fort neg | Yes | 105 |
-| Will neg | Yes | 105 |
-| - | No | 105 |
-| - | - | 105 |
-| Will part | Yes | 106 |
-| - | Yes | 106 |
-| Will neg | Yes | 106 |
-| Will neg | Yes | 106 |
-| Will neg | Yes | 106 |
-| - | No | 106 |
-| - | - | 107 |
-| - | Yes | 107 |
-| Will neg | Yes | 107 |
-| Fort neg | Yes | 107 |
-| - | - | 107 |
-| Fort neg | Yes | 107 |
-| - | Yes | 107 |
-| - | Yes | 108 |
-| - | Yes | 108 |
-| Will neg | Yes | 100 |
-| Fort neg | Yes | 108 |
-| Ref half |  |  |
-| Fort neg | Yes | 108 |
-| Ref half | No | 109 |
-| - | Yes | 109 |
-| - | Yes | 109 |
-| Will neg | Yes | 109 |
-| - | No | 109 |
-| - | No | 110 |
-| Fort part | Yes | 110 |
-| Will neg | Yes | 110 |
-| - | Yes | 110 |
-| - | - | 110 |
-| - | No | 110 |
-| - | No | 111 |
-| Ref half | No | 111 |
-| Will neg | Yes | 111 |
-| Will neg | Yes | 111 |
-| Fort neg | Yes | 111 |
-| - | No | 111 |
-| - | No | 112 |
-| Will neg | No | 112 |
-
-March 10, 2004
+Deeds Spells March 10, 2004
