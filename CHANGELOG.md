@@ -38,6 +38,43 @@ Fixed
 - `tools/scan_bogus_headers.py` exposes `scan_file()`, so the gate asserts the
   scanner's own count instead of restating its rules.
 
+Added
+
+- `pdf2md/frames.py` reads the structure a page *draws* — horizontal rules, filled
+  row bars and the regions they bound — rather than inferring all of it from word
+  positions. Taken in the extraction worker beside ruled-table detection and
+  carried on the page record as numbers, so no pdfplumber page object outlives
+  extraction (`_extract_serial` is what bounds conversion memory).
+  `Options.table_frames` consults it, off by default; `tools/scan_frames.py`
+  measures, book by book, what it would offer.
+- `tests/test_frames.py` pins the module against the geometry measured from
+  *Dungeon Master's Guide* page 96 — three blocks 151pt wide, rules every 20.8pt,
+  a caption 11pt outside the box it titles — and converts a fixture serially and
+  in parallel, so the record has to survive pickling to reach layout at all.
+
+Measured, and not shipped as a fix
+
+- Wiring `table_frames` as a header veto — drop a leading table row whose ink sits
+  above a box the page starts below it — was tried and rejected. It vetoed genuine
+  header rows (Cityscape's `Weekly Net`, a data row of a snaking DMG table) and
+  still missed the page 96 caption it was written for: by the time `tables.py`
+  holds a *row*, that row's ink spans all three ruled blocks, because fusing them
+  is the defect, so coverage against any one block is 11% and no predicate on
+  fused rows can see past the fusion. The scan says the information is worth
+  having — 132 of 139 DMG captions lie outside every drawn region, and 187 of its
+  regions have rows two text lines tall — but it has to be consulted upstream of
+  row formation, as the column-group partition. See `tools/README.md`. The option
+  stays, off, with this recorded.
+- Two defects in `frames.py` surfaced while measuring it. Regions were judged
+  regular by the spread of their spacing, which discarded two of page 96's three
+  blocks because a printed table omits a rule where a cell spans rows — now a
+  median-relative test, tolerant of the occasional tall band. And a region merely
+  *touching* a line's x-range counted as that line's box, so a header was judged
+  against its neighbour block and read as hanging outside it.
+- `tools/scan_frames.py` opened each book once and was killed by pdfplumber's
+  per-page object retention on the full corpus; it works in page batches now, the
+  way `_extract_serial` does.
+
 ## 0.2.2 - 2026-12-29
 
 Page-layout fixes rather than table fixes: the malformed tables that were left in
