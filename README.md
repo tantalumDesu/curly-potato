@@ -132,6 +132,15 @@ python -m venv .venv
 pip install -e ".[dev]"
 ```
 
+The package is not on PyPI. The wheel and sdist built for the current release
+are committed at the repository root as well, so from a clone either of these
+works:
+
+```bash
+pip install pdf2md-0.2.2-py3-none-any.whl   # or the checkout above
+pip install git+https://github.com/tantalumDesu/curly-potato.git
+```
+
 ## Usage
 
 ```bash
