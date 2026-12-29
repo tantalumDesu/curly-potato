@@ -137,8 +137,11 @@ the words never declare. The scan samples pages and reports, per book:
 | `tall-head` | regions whose first band is taller than its successors: the print marks a header band |
 | `captions out/in` | `Table N-N:` lines lying outside / inside every drawn region |
 
-Measured on the first twelve books, most strikingly the *Dungeon Master's Guide*
-(163 framed pages, 219 regions):
+Across all 41 books: **2,371 of 6,253 pages draw a ruled region** — 3,245
+regions, of which **1,296 have rows two text lines tall** and 379 open with a
+taller band. **607 table captions lie outside every drawn region, 137 inside:
+82% of them are titles the reader is being asked to treat as ink belonging to the
+table.** In the *Dungeon Master's Guide* alone (163 framed pages, 219 regions):
 
 - **187 of its regions have rows two text lines tall.** The wrapped-row problem is
   visible in the file as a rule every 20.8pt over text set every 10.4pt.
