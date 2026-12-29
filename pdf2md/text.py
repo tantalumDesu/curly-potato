@@ -54,6 +54,10 @@ class Word:
 class Line:
     words: list[Word] = field(default_factory=list)
     side: Optional[int] = None  # column assigned when the page is split into columns
+    # True when the line belongs to a group the virtual gutter cuts: its
+    # whole text (or both halves after the cut) takes part in the post-split
+    # table pass. Physically split sidebars never set it.
+    virtual: bool = False
     # Lazily cached geometry. Lines are immutable once group_lines returns
     # (only flag_superscripts touches them later, flipping word flags), so
     # the cached values are exactly what recomputing would give.

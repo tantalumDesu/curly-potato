@@ -39,6 +39,7 @@ from .tables import (
     TableBlock,
     _segments,
     find_aligned_tables,
+    find_indexed_tables,
     find_ruled_tables,
     render_table,
 )
@@ -518,6 +519,63 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
     taken = extra.consumed.get(p.number, set()) if extra else set()
     lines = [ln for ln in pr.lines if id(ln) not in taken]
 
+    # Numbered roll and lore tables (a digit index column beside wrapped
+    # prose cells) are claimed first: their rows must never be read as
+    # footnote definitions, and their recurring digit|prose gap must never
+    # be read as a sidebar margin.
+    indexed_ids: set = set()
+    indexed_blocks: list[_Block] = []
+    if use_text:
+        groups: dict[tuple, list[Line]] = {}
+        for ln in lines:
+            groups.setdefault(order.group_line(ln), []).append(ln)
+        # Numbered note chains below or beside tables already read on the
+        # page (ruled, matrix, strip, aligned) have the same digit-led shape
+        # as an indexed table. Collect those tables' bboxes and the labels
+        # their superscripts reference, so find_indexed_tables can refuse
+        # them.
+        near: list[tuple] = [tb.bbox for tb in ruled]
+        near += [(b[0], b[2], b[1], b[3]) for b, _ in matrix_blocks]
+        near += [(b[0], b[2], b[1], b[3]) for b, _ in strip_blocks]
+        # Lines the virtual gutter will cut are two streams fused end to end:
+        # claimed whole, they would form tables mixing both streams' cells
+        # (a sidebar's prose beside a table's column). Refuse them here and
+        # in the aligned search below; the side-pure fragments get their own
+        # indexed pass after the split. The probe runs on shallow copies so
+        # the real lines keep their sides until the actual split.
+        fused: set[int] = set()
+        for grp in groups.values():
+            copies = [Line(ln.words) for ln in grp]
+            if _split_sidebar_group(copies, order) is not copies:
+                continue  # a physical gap already splits it; claims stay as validated
+            if _virtual_corridor(copies) is None:
+                continue
+            for ln2 in grp:
+                ln2.virtual = True
+            fused.update(id(ln) for ln in grp)
+        note_refs: set = set()
+        for grp in groups.values():
+            for a in find_aligned_tables(
+                [ln for ln in grp if id(ln) not in fused], body
+            ):
+                near.append(a.table.bbox)
+                for cell in a.table.origins():
+                    for ln in cell.lines:
+                        for w in ln.words:
+                            if w.sup:
+                                for part in re.split(r"[,;/]", w.text):
+                                    note_refs.add(normalize_label(part))
+        for g, grp in groups.items():
+            for res in find_indexed_tables(
+                [ln for ln in grp if id(ln) not in fused], body, near, note_refs
+            ):
+                tb = res.table
+                key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])
+                indexed_blocks.append(
+                    _Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key)
+                )
+                indexed_ids |= res.line_ids
+
     # Footnotes are split off first so that their lines are never read as table rows.
     zone = p.height * opts.footnote_zone
     footnotes: list[_Footnote] = []
@@ -556,6 +614,8 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
     ]
     for k, ln in enumerate(lines):
         kept[k] = ln
+        if id(ln) in indexed_ids:
+            continue
         group = order.group_line(ln)
         text = render_line(ln)
         # 0.92 would miss notes set only slightly smaller than the body (the
@@ -670,7 +730,13 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
                 footnotes.remove(fn)
             else:
                 consumed.update(ks)
-    text_lines = [kept[k] for k in sorted(kept) if k not in consumed]
+    # ``consumed`` holds footnote keys, while ``indexed_ids`` holds line
+    # identities: the rebuild must exclude both.
+    text_lines = [
+        kept[k]
+        for k in sorted(kept)
+        if k not in consumed and id(kept[k]) not in indexed_ids
+    ]
 
     # Borderless tables are searched within one band and column at a time, so
     # that text from neighbouring columns is never joined into a row.
@@ -685,7 +751,11 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
                 groups.append([ln])
         for grp in groups:
             g = order.group_line(grp[0])
-            for res in find_aligned_tables(grp, body):
+            # Fused two-stream lines cannot form a real table: their cells
+            # mix both streams (see the virtual-gutter probe above).
+            for res in find_aligned_tables(
+                [ln for ln in grp if id(ln) not in fused], body
+            ):
                 aligned.append((g, res))
     consumed: set = set()
     for _, a in aligned:
@@ -713,6 +783,48 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
     body_lines = [ln for ln in text_lines if id(ln) not in consumed]
     body_lines = _split_sidebars(body_lines, order)
 
+    # A stream cut off by the sidebar splitter can hold a real numbered table
+    # of its own: the prose it sat beside defeated the column split, so the
+    # readers above saw its rows fused into prose lines. Give the stream its
+    # own indexed pass.
+    # After the split every stream sits in its own column group, so a table
+    # whose rows were fused with prose (or with a neighbouring table copy)
+    # can be read cleanly here; the pre-split pass refused those lines. Both
+    # borderless readers get a turn: the indexed one for digit-indexed rows,
+    # the aligned one for grids whose index column sits inside the grid.
+    sidebar_tables: list[_Block] = []
+    if use_text:
+        sidebar_ids: set = set()
+        sgroups: dict[tuple, list[Line]] = {}
+        for ln in body_lines:
+            if ln.virtual:
+                sgroups.setdefault(order.group_line(ln), []).append(ln)
+        for g, grp in sgroups.items():
+            for res in find_indexed_tables(grp, body, near, note_refs):
+                tb = res.table
+                key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])
+                sidebar_tables.append(
+                    _Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key)
+                )
+                sidebar_ids |= res.line_ids
+        if sidebar_ids:
+            body_lines = [ln for ln in body_lines if id(ln) not in sidebar_ids]
+        sgroups = {}
+        for ln in body_lines:
+            if ln.virtual:
+                sgroups.setdefault(order.group_line(ln), []).append(ln)
+        for g, grp in sgroups.items():
+            for res in find_aligned_tables(grp, body):
+                tb = res.table
+                key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])
+                sidebar_tables.append(
+                    _Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key,
+                           footnote_scope=("table", id(tb)))
+                )
+                sidebar_ids |= res.line_ids
+        if sidebar_ids:
+            body_lines = [ln for ln in body_lines if id(ln) not in sidebar_ids]
+
     blocks = _paragraphs(body_lines, body, order)
     for tb in ruled:
         key = order.box_key(tb.bbox[0], tb.bbox[2], tb.bbox[1])
@@ -722,6 +834,8 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key,
                              footnote_scope=("table", id(tb))))
+    blocks.extend(indexed_blocks)
+    blocks.extend(sidebar_tables)
     for bbox, text in matrix_blocks:
         key = order.box_key(bbox[0], bbox[1], bbox[2])
         blocks.append(_Block(kind="markdown", top=bbox[2], bottom=bbox[3], order=key, text=text))
@@ -743,6 +857,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
 SIDEBAR_GAP = 10.0  # horizontal gap (pt) that can separate two text streams on one line
 SIDEBAR_MIN_LINES = 3  # lines sharing a split position before it counts as a stream boundary
 SIDEBAR_SIDE = 2  # column value for lines split off into a floated sidebar
+# A corridor split leans on a coincidence-free strip of whitespace, which
+# short runs of lines can produce by accident; only a sustained fused
+# stream justifies cutting without a visible gap.
+VIRTUAL_MIN_LINES = 6
 
 
 def _split_sidebars(lines: list[Line], order: ReadingOrder) -> list[Line]:
@@ -766,9 +884,115 @@ def _split_sidebars(lines: list[Line], order: ReadingOrder) -> list[Line]:
         groups.setdefault(order.group_line(ln), []).append(ln)
     out: list[Line] = []
     for grp in groups.values():
-        out.extend(_split_sidebar_group(grp, order))
+        split = _split_sidebar_group(grp, order)
+        if split is grp:
+            split = _split_virtual_gutter(grp, order)
+        out.extend(split)
     out.sort(key=lambda ln: order.key_line(ln))
     return out
+
+
+def _cut_stream(
+    lines: list[Line], order: ReadingOrder, cut_x: float
+) -> list[Line]:
+    """Cut every line at ``cut_x`` and send the right half to the sidebar stream.
+
+    The cut goes before each line's first word at or right of the corridor:
+    the streams' left edges can be ragged by a few points, but the corridor
+    itself is word-free, so the first word beyond it starts the right stream.
+    """
+    out: list[Line] = []
+    for ln in lines:
+        if ln.words and ln.words[0].x0 >= cut_x - 2.0:
+            ln.side = SIDEBAR_SIDE  # wholly inside the sidebar stream
+            out.append(ln)
+            continue
+        k = next((k for k, w in enumerate(ln.words) if w.x0 >= cut_x - 3.0), None)
+        if k is None or k == 0:
+            out.append(ln)
+            continue
+        left = Line(ln.words[:k])
+        left.side = ln.side
+        left.virtual = ln.virtual
+        right = Line(ln.words[k:])
+        right.side = SIDEBAR_SIDE
+        right.virtual = ln.virtual
+        out.extend([left, right])
+    out.sort(key=lambda ln: order.key_line(ln))
+    return out
+
+
+def _virtual_corridor(lines: list[Line]) -> Optional[float]:
+    """Find the x of a virtual gutter cutting fused two-stream lines apart.
+
+    A table set beside prose with no clean gutter shares every baseline with
+    it, and the prose's ragged right edge can abut the table's first column,
+    leaving no gap wide enough for the margin test. The two streams never
+    overlap horizontally, though: a vertical corridor that every line's text
+    stops short of still separates them. For each line the cut goes before
+    its first word at or right of the corridor - the streams' left edges can
+    be ragged by a few points, but the corridor itself is word-free. The
+    guards: every cut must open a gutter-width gap (ordinary word spaces are
+    a few points, so prose flowing across the corridor rejects it); enough
+    lines must participate; and the right fragments must be substantial
+    (a table's inner column boundary cuts off only the last column).
+
+    Pure: reads word positions only, so callers can probe a group without
+    disturbing the real lines.
+    """
+    if not lines:
+        return None
+    starts: list[tuple[float, int]] = []
+    for i, ln in enumerate(lines):
+        for w in ln.words:
+            starts.append((w.x0, i))
+    starts.sort()
+    clusters: list[list[tuple[float, int]]] = [[starts[0]]]
+    for s in starts[1:]:
+        if s[0] - clusters[-1][-1][0] <= 3.0:
+            clusters[-1].append(s)
+        else:
+            clusters.append([s])
+    best: Optional[tuple[list, float]] = None
+    for cluster in clusters:
+        idxs = {i for _, i in cluster}
+        if len(idxs) < VIRTUAL_MIN_LINES:
+            continue
+        cut_x = sum(x for x, _ in cluster) / len(cluster)
+        cuts: list[tuple[int, int]] = []
+        flowing = False  # a line's prose flows across the corridor
+        for i in sorted(idxs):
+            k = next(
+                (k for k, w in enumerate(lines[i].words) if w.x0 >= cut_x - 3.0),
+                None,
+            )
+            if not k:
+                continue  # wholly right of the corridor, or nothing on the right
+            # The cut must open a gutter-width gap: if the words on both
+            # sides sit a word-space apart, this line is ordinary prose
+            # flowing across the corridor, not two streams fused end to end.
+            if lines[i].words[k].x0 - lines[i].words[k - 1].x1 < SIDEBAR_GAP:
+                flowing = True
+                break
+            cuts.append((i, k))
+        if flowing or len(cuts) < VIRTUAL_MIN_LINES:
+            continue
+        frag = [len(lines[i].words) - k for i, k in cuts]
+        if sum(frag) / len(frag) < 3.0:
+            continue
+        if best is None or len(cuts) > len(best[0]):
+            best = (cuts, cut_x)
+    if best is None:
+        return None
+    return best[1]
+
+
+def _split_virtual_gutter(lines: list[Line], order: ReadingOrder) -> list[Line]:
+    """Cut ``lines`` at the virtual gutter found by :func:`_virtual_corridor`."""
+    cut_x = _virtual_corridor(lines)
+    if cut_x is None:
+        return lines
+    return _cut_stream(lines, order, cut_x)
 
 
 def _split_sidebar_group(lines: list[Line], order: ReadingOrder) -> list[Line]:
@@ -790,6 +1014,21 @@ def _split_sidebar_group(lines: list[Line], order: ReadingOrder) -> list[Line]:
             clusters.append([g])
     best = max(clusters, key=lambda c: len({i for _, i in c}))
     if len({i for _, i in best}) < SIDEBAR_MIN_LINES:
+        return lines
+    # A recurring gap whose left-hand word carries a number on several lines
+    # is a table's index column ("18  This strange, rocky creature is…",
+    # "01-06  D245  Staff of the woodlands"), not a sidebar margin: cutting
+    # there would scatter the indexes into the text and haul the value cells
+    # off into a phantom sidebar.
+    digit_left = 0
+    for cut_x, i in best:
+        ln = lines[i]
+        for a, b in zip(ln.words, ln.words[1:]):
+            if b.x0 - a.x1 >= SIDEBAR_GAP and abs(b.x0 - cut_x) <= 6.0:
+                if any(ch.isdigit() for ch in a.text):
+                    digit_left += 1
+                break
+    if digit_left >= SIDEBAR_MIN_LINES:
         return lines
     split_x = sum(c for c, _ in best) / len(best)
     # The text beyond the gap must be a real second stream, not the final
@@ -941,6 +1180,10 @@ def _in_box(w: Word, box) -> bool:
 
 
 MAX_HEADING_WORDS = 12
+# A numbered list entry: "1 Expeditious Retreat: …" at the column margin.
+# Domain spell lists and similar numbered text print one entry per line; the
+# paragraph builder would run them together into one flowing paragraph.
+NUM_ENTRY_RE = re.compile(r"^(\d{1,2}) ([A-Z\u201c\u2018(])")
 
 
 def _heading_level(ratio: float) -> int:
@@ -1146,6 +1389,7 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
             ends.setdefault(g, Counter())[round(ln.x1 / 2.0) * 2] += 1
     margin = {g: counts.most_common(1)[0][0] for g, counts in starts.items()}
     right_edge = {g: counts.most_common(1)[0][0] for g, counts in ends.items()}
+    last_entry_num: Optional[int] = None  # number of the most recent list entry
     for ln in lines:
         text = render_line(ln)
         group = order.group_line(ln)
@@ -1210,6 +1454,40 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                          order=order.key_line(ln))
             blocks.append(cur)
         elif (
+            not indented
+            and (entry_num := NUM_ENTRY_RE.match(text))
+            and (
+                (
+                    last_entry_num is not None
+                    and (
+                        int(entry_num.group(1)) == last_entry_num + 1
+                        or (entry_num.group(1) == "1" and last_entry_num > 1)
+                    )
+                )
+                or (
+                    # A list opener after a short caption: spell lists step
+                    # their level from 0, most lists from 1.
+                    entry_num.group(1) in ("0", "1")
+                    and cur is not None
+                    and cur.kind == "para"
+                    and len(cur.lines) == 1
+                    and not prev_text.rstrip().endswith((".", "!", "?"))
+                )
+            )
+        ):
+            # A numbered entry opens a paragraph of its own when the list
+            # continues (the number steps, or a fresh list restarts at 1) or
+            # when it follows a short caption ("Celerity Domain Spells").
+            # ``last_entry_num`` survives a wrapped cell between entries, so
+            # the chain holds across continuations. Ordinary prose whose
+            # wrap opens with a number ("30 ft. ring") never matches, and
+            # the first entry needs a numbered neighbour or a caption -
+            # both lines must speak for the list.
+            last_entry_num = int(entry_num.group(1))
+            cur = _Block(kind="para", top=ln.top, bottom=ln.bottom, lines=[ln],
+                         order=order.key_line(ln))
+            blocks.append(cur)
+        elif (
             cur and cur.kind in ("para", "item")
             and (wrapped_label or not _is_label_line(ln))
             and (
@@ -1221,6 +1499,11 @@ def _paragraphs(lines: list[Line], body: float, order: ReadingOrder) -> list[_Bl
                     and (
                         not indented
                         or prev_full
+                        # A wrapped cell hangs indented under its entry
+                        # (domain spell lists): lowercase and indented is a
+                        # continuation however short the entry line fell of
+                        # the column's right edge.
+                        or (text[:1].islower() and indented)
                         or (
                             _starts_bold(cur.lines[0])
                             and (

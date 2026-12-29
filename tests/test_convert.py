@@ -969,3 +969,101 @@ def test_body_size_fallback_accumulates_every_word():
     words.append(Word("a long word here", 0, 80, 500, 507, 7.0))
     pages = [convert_mod._Page(number=1, height=800.0, words=words)]
     assert convert_mod._body_size(pages) == 9.0
+
+
+def test_fused_baselines_split_by_virtual_gutter(tmp_path):
+    # Cityscape prints a second table copy beside the real one on shared
+    # baselines; every fused line leaves a wide gap before the right-hand
+    # stream, but the left fragment ends in a digit (a DC value), which the
+    # sidebar margin splitter must keep. Only a virtual gutter cuts the
+    # streams apart, and the right stream then reads as an indexed table.
+    from make_fixture import build_fused_gutter_fixture
+
+    path = tmp_path / "fused.pdf"
+    build_fused_gutter_fixture(path)
+    md = convert_pdf(path)
+    # The right-hand stream is a table with the real header and rows, and
+    # the wrapped continuation joined into the prose cell.
+    assert "| DC | Result |" in md
+    assert "| 10 | Knows lorem ipsum<br>dolor |" in md
+    assert "| 50 | Sings lorem ipsum<br>dolor |" in md
+    # The left fragments are content (never discarded) and stay prose.
+    assert "Arcana lore 10 History lore 10 Nature lore 20" in md
+    assert "Engineering 60 Architecture 60" in md
+
+
+def test_numbered_domain_list_keeps_entries_separate(tmp_path):
+    # Complete Divine prints domain spell lists as numbered entries, one
+    # per line with indented wrapped continuations; the builder must start
+    # a new paragraph at each running number and rejoin each wrap to its
+    # own entry, not run the entries together.
+    from make_fixture import build_domain_list_fixture
+
+    path = tmp_path / "domains.pdf"
+    build_domain_list_fixture(path)
+    md = convert_pdf(path)
+    lines = [ln.strip() for ln in md.splitlines() if ln.strip()]
+    # Each numbered entry opens a paragraph of its own: the chain steps
+    # (1, 2, 3) and the first entry follows the short caption.
+    assert "1 Tree Stride: Step from one tree to a distant tree." in lines
+    assert "2 Wind Walk: You and your allies turn vaporous and travel fast." in lines
+    assert "3 Bless: Allies gain +1 attack and +1 on saves." in lines
+    # No entry's wrap leaks into the next entry, and the run never becomes
+    # a table (the wraps hang off the prose column's x).
+    assert "distant tree. 2 Wind Walk" not in md
+    assert "travel fast. 3 Bless" not in md
+    assert "<table>" not in md
+    # The left column's bold-named entries stay paragraphs with their own
+    # wraps rejoined.
+    assert (
+        "Visage of the Deity: As lesser visage of the deity, "
+        "but you become celestial or fiendish."
+    ) in lines
+    assert (
+        "Zealot Pact: You automatically gain combat bonuses "
+        "when you attack someone of opposite alignment."
+    ) in lines
+
+
+def test_folio_on_last_body_line_baseline_is_dropped(tmp_path):
+    # Monster Manual IV prints the folio on the final body line's baseline,
+    # far right beside a border glyph; the line is not a lone folio line, so
+    # only the shared-baseline folio word rule removes it — and only the
+    # folio, never the body text on that line.
+    from make_fixture import build_baseline_folio_fixture
+
+    path = tmp_path / "folio.pdf"
+    build_baseline_folio_fixture(path)
+    md = convert_pdf(path)
+    assert "the page beside the printed folio number and the rule" in md
+    lines = [ln.strip() for ln in md.splitlines() if ln.strip()]
+    assert not any(ln.endswith(" 1") and "rule" not in ln for ln in lines)
+
+
+def test_tight_roll_rows_form_one_table(tmp_path):
+    # The Magic Item Compendium's level tables mix wide-gutter and
+    # tight-gap roll rows; a tight row prints as a single segment and a
+    # three-segment row prints with a large gap before the name. The
+    # majority rule must pick the segment count shared by most rows (not
+    # the widest one), the trailing tight row must not be dropped, and the
+    # three-segment row's tail must not stretch the name column's left
+    # edge over the roll column.
+    from make_fixture import build_tight_roll_fixture
+
+    path = tmp_path / "tightroll.pdf"
+    build_tight_roll_fixture(path)
+    md = convert_pdf(path)
+    # The table reads with its real header and every row, whatever that
+    # row's gap printed as.
+    assert "| d% | Page Item Name |" in md
+    assert "| 01-03 | D244 Staff of earth and stone |" in md
+    assert "| 04-05 | M154 Cognizance crystal, 17 points |" in md
+    assert "| 15 | D268 Well of many worlds |" in md
+    assert "| 43 | D247 Apparatus of Kwalish |" in md
+    assert "| 84-100 | M282 +7 weapon |" in md
+    assert "| 95-100 | M282 +10 armor |" in md
+    # The roll column is not cut off into a phantom second stream, and the
+    # flanking prose stays prose.
+    assert "<table>" not in md
+    assert "Roll on the table to find one at random." in md
+    assert "named is the one the party finds in the vault." in md

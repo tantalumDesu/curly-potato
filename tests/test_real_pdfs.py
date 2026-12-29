@@ -67,7 +67,9 @@ def test_no_page_becomes_an_empty_marker_only_section(pdf_path):
     # the guard runs with that stripping disabled: its job is to catch pages
     # whose *content* the converter failed to carry over.
     marked = convert_pdf(pdf_path, Opts(workers=1, page_markers=True, strip_front_matter=False))
-    sections = marked.split("<!-- page ")[2:]
+    # [1:] keeps every page: a one-page document still emits its marker,
+    # and the leading '' element (the text before the first marker) drops.
+    sections = marked.split("<!-- page ")[1:]
     assert sections, "page markers were requested but none appear"
     for i, section in enumerate(sections, start=1):
         body = section.split("-->", 1)[1]

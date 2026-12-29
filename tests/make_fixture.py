@@ -1215,3 +1215,179 @@ def build_roll_table_fixture(path) -> None:
         c.drawString(72, H - 448 - 12 * i, f"0{i + 1} {hook}")
     c.drawString(72, H - 500, "1 This note is real and must be collected.")
     c.save()
+
+
+def build_fused_gutter_fixture(path) -> None:
+    """A digit-indexed table fused with left-hand text on shared baselines
+    (a Cityscape-style interlude table).
+
+    Every fused line leaves a wide gap before the right-hand stream, but
+    the left fragment ends in a digit (a DC value), which the sidebar
+    margin splitter's digit guard refuses to cut; only a virtual gutter
+    cuts the streams apart, and the right stream then reads as an indexed
+    table in its own pass.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 80, "INTERLUDE: A RESEARCH EFFORT", 13, "Helvetica-Bold")
+    text(72, 104, "Sometimes PCs have esoteric questions they cannot answer")
+    text(72, 118, "themselves, so they hire a sage and pay for the research.")
+
+    # Fused baselines: a knowledge-topic rundown on the left (each fragment
+    # ends in a DC digit), the real table on the right.
+    left = [
+        "Arcana lore 10",
+        "History lore 10",
+        "Nature lore 20",
+        "Local lore 20",
+        "Religion lore 30",
+        "Geometry lore 30",
+        "Dungeoneering 40",
+        "Geography lore 40",
+        "Nobility lore 50",
+        "Planes lore 50",
+        "Engineering 60",
+        "Architecture 60",
+    ]
+    for i, s in enumerate(left):
+        text(72, 160 + i * 11, s)
+    text(370, 160, "DC")
+    text(398, 160, "Result")
+    verbs = ["Knows", "Tells", "Names", "Lists", "Sings"]
+    for i, roll in enumerate(["10", "20", "30", "40", "50"]):
+        text(370, 171 + i * 22, f"{roll} {verbs[i]} lorem ipsum")
+        text(383, 171 + i * 22 + 11, "dolor")
+    text(72, 420, "Full-width prose resumes below the tables and runs to the")
+    text(72, 434, "bottom of the page without any interference at all.")
+    c.showPage()
+    c.save()
+
+
+def build_domain_list_fixture(path) -> None:
+    """A two-column page whose right column runs a numbered spell list under
+    a short caption, beside a left column of ordinary entries (Complete
+    Divine's domain spell lists).
+
+    The entries share baselines with the left column, so no line opens with
+    its number before the columns are split; each entry's bold name ends in
+    a colon, and each wrap hangs indented under its entry but off the prose
+    column's x. The list must read as numbered paragraphs - one per entry,
+    each wrap rejoined - never as an indexed table or one run-on paragraph.
+    """
+    from reportlab.pdfbase.pdfmetrics import stringWidth
+
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def entry(x, top, name, rest, size=9):
+        c.setFont("Helvetica-Bold", size)
+        c.drawString(x, H - top, name)
+        c.setFont("Helvetica", size)
+        c.drawString(x + stringWidth(name, "Helvetica-Bold", size) + 2.5, H - top, rest)
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    entry(72, 160, "Visage of the Deity:", "As lesser visage of the deity,")
+    text(81, 172, "but you become celestial or fiendish.")
+    entry(72, 184, "Zealot Pact:", "You automatically gain combat bonuses")
+    text(81, 196, "when you attack someone of opposite alignment.")
+
+    text(335, 148, "Glory Domain Spells")
+    entry(335, 160, "1 Tree Stride:", "Step from one tree to a distant tree.")
+    entry(335, 172, "2 Wind Walk:", "You and your allies turn vaporous and")
+    text(365, 184, "travel fast.")
+    entry(335, 196, "3 Bless:", "Allies gain +1 attack and +1 on saves.")
+    c.showPage()
+    c.save()
+
+
+def build_baseline_folio_fixture(path) -> None:
+    """A body-sized folio sharing the last body line's baseline far right
+    (Monster Manual IV prints its page number on the final text line's
+    baseline, beside a border glyph, where the bottom-edge test never sees
+    it as a lone line).
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 90, "The scroll lists every item the vault keeps in its deep")
+    text(72, 104, "archive cells, and the last line sits near the bottom of")
+    text(72, 740, "the page beside the printed folio number and the rule")
+    # The folio, same baseline as the body line above, far right.
+    text(560, 740, "1")
+    c.showPage()
+    c.save()
+
+
+def build_tight_roll_fixture(path) -> None:
+    """A d% roll table in a text column, beside a second prose column (the
+    Magic Item Compendium's level tables).
+
+    Every row puts its page-and-item cell at one fixed x; range rows leave
+    a gutter-width gap after the roll value, single-value rows a wider
+    one, and the widest rolls leave less than a word-space's worth of
+    gutter - which is what keeps the virtual-corridor probe from cutting
+    the item column off into a phantom second stream. The segment count
+    still varies row to row (1 or 2), so the majority rule must pick the
+    count most rows share, and the trailing tight row must survive the
+    block flush.
+    """
+    _width, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    # Left column: prose, caption, the roll table, prose.
+    text(72, 90, "The wonders listed here come from many distant vaults and")
+    text(72, 102, "collections, and each is described in full on the page cited")
+    text(72, 114, "beside its entry. Roll on the table to find one at random.")
+    text(72, 132, "20th-Level Wonders", 9.5, "Helvetica-Bold")
+    text(72, 146, "d%")
+    text(108, 146, "Page Item Name")
+    rows = [
+        ("01-03", "D244 Staff of earth and stone"),
+        ("04-05", "M154 Cognizance crystal, 17 points"),
+        ("15", "D268 Well of many worlds"),
+        ("16-19", "D261 Manual of bodily health +3"),
+        ("43", "D247 Apparatus of Kwalish"),
+        ("84-100", "M282 +7 weapon"),
+        ("44-47", "D261 Mantle of spell resistance"),
+        ("95-100", "M282 +10 armor"),
+    ]
+    top = 158
+    for roll, rest in rows:
+        text(72, top, roll)
+        text(108, top, rest)
+        top += 11
+    text(72, top + 5, "The table is read from top to bottom, and the wonder")
+    text(72, top + 17, "named is the one the party finds in the vault.")
+
+    # Right column: ordinary prose, so the page has a real gutter.
+    for i, s in enumerate([
+        "Far away from the vaults, the sages of the coastal cities",
+        "trade in smaller wonders: rings of swimming, cloaks of",
+        "many pockets, and lanterns that burn without oil. Their",
+        "shops keep ledgers of every item they have sold, and the",
+        "ledgers name the buyer, the price, and the day of the",
+        "sale, which makes them a treasure in their own right.",
+    ]):
+        text(330, 90 + i * 12, s)
+    c.showPage()
+    c.save()

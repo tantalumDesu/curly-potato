@@ -20,6 +20,7 @@ from .text import BULLET_RE, Line, group_lines, render_line
 
 ALPHA_RE = re.compile(r"[a-z]+")
 HEADER_MAX_WORDS = 8  # longer margin lines are treated as content (e.g. footnotes)
+FOLIO_ZONE = 0.13  # bottom band where a lone page number is a folio
 RECURRING_MIN_SHARE = 0.1  # a header word must appear near the edge on this share of pages
 # (low on purpose: left and right page headers each appear on only half the pages)
 
@@ -72,6 +73,26 @@ def strip_running_text(pages, margin: float, full_lines=None) -> None:
             tokens = _tokens(render_line(ln))
             if not tokens or tokens <= recurring:  # bare numbers, or only recurring words
                 drop.update(id(w) for w in ln.words)
+        # A folio can sit above the bottom edge band, on the last body
+        # line's own baseline, where the edge test never sees it. A bare
+        # number that spells the page's own number is a folio wherever it
+        # sits in the bottom band - as a lone line, or as the trailing word
+        # of the last body line when the two share a baseline; overprinted
+        # folios print each digit (or the whole number) twice to fake bold.
+        number = getattr(p, "number", None)
+        if isinstance(number, int):
+            plain = str(number)
+            folios = {plain, plain * 2, "".join(d * 2 for d in plain)}
+            zone = (1 - FOLIO_ZONE) * p.height
+            for ln in group_lines(p.words):
+                w = ln.words[-1] if ln.words else None
+                if (
+                    w is not None
+                    and w.text in folios
+                    and w.bottom > zone
+                    and ln.bottom > zone
+                ):
+                    drop.update(id(w) for w in ln.words if w.text in folios)
         if drop:
             p.words = [w for w in p.words if id(w) not in drop]
 
