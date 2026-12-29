@@ -1,3 +1,5 @@
+Incorporating Undead
+
 # Introduction
 
 It doesn’t take too much effort to unearth stories, histories, and legends of the walking dead, those horribly animate monstrosities that prey upon the living. From haunted catacombs to the city necropolis, undead are something every adventurer is likely to encounter, again and again. In the face of such certainty, it is best to be prepared with knowledge of unlife.
@@ -1991,17 +1993,23 @@ Skill Points at Each Additional Hit Die: 4 + Int modifier.
 
 Class Features All of the following are class features of the vampire spawn monster class.
 
-Weapon and Armor Proficiency: Vampire spawn are proficient with all simple weapons, but not with armor or shields.
+Weapon ciency: Vampire spawn are proficient with all simple weapons, but not with armor or shields. gain Alertness at 2nd level, Lightning 8th spawn can suck blood from a living by making a successful grapple check. Constitution the pin is maintained. On each such points spawn can climb sheer surfaces as a vampire spawn’s racial bonus on Search, Sense Motive, and Spot to +4. spawn gains fast healing 1 at 5th spawn heals damage each round so long as it has at least 1 hit point. If reduced to 0 hit points in combat, it automatically assumes gaseous form and attempts to escape. It must reach its coffin home within 2 hours or be utterly destroyed. (It can travel up to nine miles in 2 hours.) Once at rest in its coffin, it is helpless. It regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 2 hit points per round.
 
-Bonus Feats: Vampire spawn gain Alertness at 2nd level, Lightning Reflexes at 5th level, and Improved Initiative at 8th level.
+|  | and Armor Profi |
+| --- | --- |
+| Bonus Feats: level. | Vampire spawn Refl exes at 5th level, |
+| Blood Drain (Ex): victim If it successful that | A vampire with its fangs pins the foe, it drains drain each round attack, a vampire last for up to 1 hour. |
+| Spider Climb (Ex): though with | A vampire a spider climb spell. |
+| Skill Bonus (Ex): Bluff, Hide, checks | At 4th level, Listen, Move Silently, increases from +2 |
+| Fast Healing (Ex): level. At | A vampire 8th level, this improves |
 
-Blood Drain (Ex): A vampire spawn can suck blood from a living victim with its fangs by making a successful grapple check. If it pins the foe, it drains blood, dealing 1d4 points of Constitution drain each round the pin is maintained. On each such successful attack, a vampire spawn gains 5 temporary hit points that last for up to 1 hour.
+and Improved Initiative at
 
-Spider Climb (Ex): A vampire spawn can climb sheer surfaces as though with a spider climb spell.
+blood, dealing 1d4 points of
 
-Skill Bonus (Ex): At 4th level, a vampire spawn’s racial bonus on Bluff, Hide, Listen, Move Silently, Search, Sense Motive, and Spot checks increases from +2 to +4.
+spawn gains 5 temporary hit
 
-Fast Healing (Ex): A vampire spawn gains fast healing 1 at 5th level. At 8th level, this improves to fast healing 2. A vampire spawn heals damage each round so long as it has at least 1 hit point. If reduced to 0 hit points in combat, it automatically assumes gaseous form and attempts to escape. It must reach its coffin home within 2 hours or be utterly destroyed. (It can travel up to nine miles in 2 hours.) Once at rest in its coffin, it is helpless. It regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 2 hit points per round.
+to fast healing 2. A vampire
 
 Gaseous Form (Su): As a standard action, a vampire spawn can assume gaseous form at will, as the spell (caster level 5th), but it can remain gaseous indefinitely and has a fly speed of 20 feet with perfect maneuverability.
 
@@ -2403,17 +2411,32 @@ Skill Points at Each Level: 2 + Int modifier.
 
 All of the following are class features of the master of shrouds prestige class.
 
-Weapon and Armor Proficiency: Masters of shrouds gain no proficiency with any weapons, armor, or shields.
+Weapon ciency: Masters of shrouds gain no proficiency with any weapons, armor, or shields.
 
-Spells per Day/Spells Known: Beginning at 2nd level, a master of shrouds gains new spells per day (and spells known, if applicable) as if she had also gained a level in a divine spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained (metamagic or item creation feats and so on; but see Rebuke Undead, below). If she had more than one divine spellcasting class before becoming a master of shrouds, she must decide to which class to add each level for the purpose of determining spells per day and spells known.
+|  | and Armor Profi |
+| --- | --- |
+| Spells per Day/Spells Known: of shrouds class to She does that class and so one divine she of | gains new spells as if she had also gained which she belonged not, however, gain would have gained on; but see Rebuke spellcasting class must decide to which determining spells |
+| Extra Rebuking (Ex): undead | A ability four additional |
+| Rebuke Undead (Su): levels for the level the Player’s of shrouds | Master of all other classes purpose of determining for rebuking. See Turn Handbook. For example, rebukes undead |
+| Summon Undead (Sp): can | At summon one or more |
 
-Extra Rebuking (Ex): A master of shrouds may use her rebuke undead ability four additional times per day.
+master applicable) ing before adding the prestige class level. of (metamagic or item creation feats Undead, below). If she had more than shrouds, purpose per day and spells known. master of shrouds may use her rebuke times per day. of shrouds class levels stack with that grant the ability to rebuke undead the character’s effective cleric of a 7th-level cleric/5th-level master
 
-Rebuke Undead (Su): Master of shrouds class levels stack with levels of all other classes that grant the ability to rebuke undead for the purpose of determining the character’s effective cleric level for rebuking. See Turn or Rebuke Undead, page 159 of the Player’s Handbook. For example, a 7th-level cleric/5th-level master of shrouds rebukes undead as a 12th-level cleric.
-
-Summon Undead (Sp): At 2nd level and higher, a master of shrouds can summon one or more incorporeal undead creatures a number of times per day equal to 3 + her Charisma modifier (minimum 1). This ability is otherwise identical to the summon monster spells, except that a master of shrouds adds her Charisma modifier (if positive) to the duration of the effect.
+2nd level and higher, a master of shrouds a number of times per day equal to 3 + her Charisma modifier (minimum 1). This ability is otherwise identical to the summon monster spells, except that a master of shrouds adds her Charisma modifier (if positive) to the duration of the effect.
 
 At 2nd level, a master of shrouds can summon a single shadow. At 4th level, she can summon one wraith or two shadows. At 6th level, she can summon one spectre, two wraiths, or four shadows. At 8th level, she can summon one greater shadow, two spectres, four wraiths, or four shadows. At 10th level, she can
+
+Beginning at 2nd level, a per day (and spells known, if a level in a divine spellcast-
+
+any other benefit a character
+
+before becoming a master of class to add each level for the
+
+or Rebuke Undead, page 159
+
+as a 12th-level cleric.
+
+incorporeal undead creatures
 
 summon one dread wraith, two greater shadows, four spectres, person (DC 16), four wraiths, or four shadows. protection from
 
@@ -2847,21 +2870,41 @@ Base
 
 Class Features All of the following are class features of the ephemeral exemplar prestige class.
 
-Weapon ciency: Ephemeral exemplars gain no proficiency with any weapons, armor, or shields.
+Weapon gain no proficiency with any weapons, armor, or shields.
 
 |  | and Armor Profi |
 | --- | --- |
 | Improved Defl ection (Su): class level | to its defl ection bonus |
 | Turn Resistance (Ex): to its turn | An ephemeral resistance. |
-| Enhanced Spawn (Su): of | Any 2nd level or higher |
+| Enhanced Spawn (Su): of its Dexterity this bonus. | Any 2nd level or higher score. If the exemplar |
+| Ghostly Grasp: Grasp the prerequisite. Ephemeral is a longer remembers creature its lair. | At 3rd level, (see page 27) as Exemplar dangerous spectre its living hates the living, and |
+| Lalruun: (incorporeal); | Spectre ephemeral HD 10d12; |
 
-An ephemeral exemplar adds its to AC. exemplar adds its class level spawn created by an ephemeral exemplar gains a +4 enhancement bonus to its Dexterity score. If the exemplar is destroyed, the spawn loses this bonus.
+its to AC.
 
-Ghostly Grasp: At 3rd level, an ephemeral exemplar gains Ghostly Grasp (see page 27) as a bonus feat, even if it doesn’t meet the prerequisite.
+level
 
-Sample Ephemeral Exemplar Lalruun is a dangerous spectre that has been dead so long that it no longer remembers its living existence or even its full name. The creature hates the living, and attempts to destroy any who enter its lair.
+exemplar to is destroyed, the spawn loses
 
-Lalruun: Spectre ephemeral exemplar 3; CR 10; Medium undead (incorporeal); HD 10d12; hp 70; Init +7; Spd 40 ft.,
+Ghostly meet
+
+Sample Lalruun no The attempts to destroy any who enter
+
+undead hp 70; Init +7; Spd 40 ft.,
+
+ciency: Ephemeral exemplars
+
+An ephemeral exemplar adds
+
+exemplar adds its class
+
+spawn created by an ephemeral gains a +4 enhancement bonus
+
+an ephemeral exemplar gains a bonus feat, even if it doesn’t
+
+that has been dead so long that it existence or even its full name.
+
+exemplar 3; CR 10; Medium
 
 fly 80 ft. (perfect); AC 19, touch 19, flat-footed 16; Base Atk +4; Grp —; Atk or Full Atk +7 melee (1d8 plus energy drain, incorporeal touch) or +8 melee (2d4, +1 ghost touch spiked chain); SA create spawn, energy drain; SQ darkvision 60 ft., enhanced spawn, incorporeal traits, sunlight powerlessness, +5 turn resistance, undead traits, unnatural aura; AL LE; SV Fort +3, Ref +6, Will +10; Str —, Dex 16, Con —, Int 14, Wis 14, Cha 16.
 
@@ -2903,30 +2946,48 @@ Skill Points at Each Level: 4 + Int modifier.
 
 Class Features All of the following are class features of the lurking terror prestige class.
 
-Weapon and Armor Proficiency: Lurking terrors gain no proficiency with any weapons, armor, or shields.
+Weapon proficiency with any weapons, armor, or shields.
 
-Deathly Power (Ex): A lurking terror adds its class level to any save DCs for the extraordinary and supernatural special attacks possessed by an undead creature of its kind. This ability has no effect on the lurking terror’s spells or spell-like abilities, nor on any special abilities gained from its nonundead kind (such as a vampiric medusa’s petrifying gaze), feats, or class features (such as the assassin’s death attack).
+|  | and Armor Profi |
+| --- | --- |
+| Deathly Power (Ex): DCs for by on the any special a vampiric as the For example, the 1. If the vampire neither would | A lurking the extraordinary an undead creature lurking terror’s abilities gained medusa’s petrifying assassin’s death attack). a vampire that DC of its dominate were also its spell save DCs be affected. |
+| Improved Darkvision (Ex): of the lurking | a lurking terror’s terror doesn’t out to 60 feet.) |
+| Hide in Plain Sight (Ex): the Hide or concealment. | skill even while |
+| 3–9: The Base Attack | Lurking Terror Fort Ref |
+| Bonus +0 +1 +2 Lurking ago, the killer. The with still. | Save Save +0 +0 +1 Terror small village of village lies deserted, levels in the lurking |
+| The Balcress Horror: undead; | Mohrg HD 17d12; hp |
 
-For example, a vampire that becomes a 1st-level lurking terror increases the DC of its dominate and energy drain special attacks by 1. If the vampire were also a sorcerer with the Stunning Fist feat, neither its spell save DCs nor the save DC for its stunning attacks would be affected.
+save possessed of its kind. This ability has no effect on as gaze), feats, or class features (such becomes a 1st-level lurking terror increases by feat, attacks
 
-Improved Darkvision (Ex): At 2nd level, the effective distance of a lurking terror’s darkvision improves to 90 feet. (If the lurking terror doesn’t already have darkvision, it gains darkvision out to 60 feet.)
+distance (If darkvision
 
-Hide in Plain Sight (Ex): At 3rd level, a lurking terror can use the Hide skill even while being observed, as long as it has cover or concealment.
+At 3rd level, a lurking terror can use cover
 
-Table 3–9: The Lurking Terror
+Table
 
-Base
+| Level |  | Save | Special |
+| --- | --- | --- | --- |
+| 1st | +0 | +2 | Deathly power |
+| 2nd | +0 | +3 | Improved<br>darkvision |
+| 3rd | +1 | +3 | Hide in plain sight |
+| Sample |  |  |  |
+| Years<br>less<br>mohrg<br>there |  | Balcress was<br>but<br>terror<br>lurking | haunted by a merci-<br>the killer, a powerful<br>prestige class, lingers<br>terror 3; CR 11; |
+| Medium<br>touch 15, flat-footed 14; Base Atk +9; Grp +14; Atk +14 melee<br>(1d6+7, slam) or +14 melee touch (paralysis, tongue); Full Atk +14<br>melee (1d6+7, slam) and +14 melee touch (paralysis, tongue); SA<br>create spawn, improved grab, paralyzing touch; SQ darkvision |  | 110; Init | +9; Spd 30 ft.; AC 24, |
+| 90 ft., deathly power | +3, hide in | plain sight, | undead traits; AL |
 
-|  | Attack | Fort | Ref | Will |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
-| 1st | +0 | +0 | +0 | +2 | Deathly power |
-| 2nd | +1 | +0 | +0 | +3 | Improved<br>darkvision |
-| 3rd | +2 | +1 | +1 | +3 | Hide in plain sight |
+ciency: Lurking terrors gain no
 
-Sample Lurking Terror Years ago, the small village of Balcress was haunted by a merciless killer. The village lies deserted, but the killer, a powerful mohrg with levels in the lurking terror prestige class, lingers there still.
+terror adds its class level to any and supernatural special attacks
 
-The Balcress Horror: Mohrg lurking terror 3; CR 11; Medium undead; HD 17d12; hp 110; Init +9; Spd 30 ft.; AC 24, touch 15, flat-footed 14; Base Atk +9; Grp +14; Atk +14 melee (1d6+7, slam) or +14 melee touch (paralysis, tongue); Full Atk +14 melee (1d6+7, slam) and +14 melee touch (paralysis, tongue); SA create spawn, improved grab, paralyzing touch; SQ darkvision 90 ft., deathly power +3, hide in plain sight, undead traits; AL
+spells or spell-like abilities, nor from its nonundead kind (such
+
+and energy drain special attacks a sorcerer with the Stunning Fist nor the save DC for its stunning
+
+At 2nd level, the effective darkvision improves to 90 feet. already have darkvision, it gains
+
+being observed, as long as it has
+
+Will
 
 Lalrunn, an ephemeral exemplar
 
@@ -2970,21 +3031,30 @@ Skill Points at Each Level: 4 + Int modifier.
 
 Class Features All of the following are class features of the master vampire prestige class.
 
-Weapon and Armor Proficiency: Master vampires gain no proficiency with any weapons, armor, or shields.
+Weapon ciency: Master vampires gain no proficiency with any weapons, armor, or shields.
 
-Spells Per Day/Spells Known: At each odd-numbered level, a master vampire gains new spells per day (and spells known, if applicable) as if it had also gained a level in a spellcasting class to which it belonged before adding the prestige class level. It does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, metamagic or item creation feats, and so on). If the creature had more than one spellcasting class before becoming a master vampire, it must decide to which class to add each level for the purpose of determining spells per day and spells known.
+|  | and Armor Profi |
+| --- | --- |
+| Spells Per Day/Spells Known: vampire it belonged however, gained than it of | gains new spells as if it had also gained before adding gain any other benefi (improved chance or item creation feats, one spellcasting must decide to which determining spells |
+| More Spawn (Su): er to enslaved. up | A master its Hit Dice to determine For example, a of 18 is treated as its limit of controlled to 28 HD of spawned |
+| Turn Resistance (Ex): by | A master 1 for each of its spawn |
+| Enhanced Spawn (Su): by vampire spawn loses | a master vampire bonus to its Strength is destroyed or this bonus. |
+| Master’s Chosen (Su): a single create spawn during the master’s its Strength releases the Master of a shattered undead | At 3rd vampire or a vampire ability as its chosen. which the chosen fl esh. The chosen and Dexterity scores. as a standard action. chosen from service, Vampire barony, Laudric minions in a parody |
+| Laudric, Lord of the Bloodhall: vampire | 3; CR 13; |
 
-More Spawn (Su): A master vampire adds its Charisma modifier to its Hit Dice to determine how many spawn it can have enslaved. For example, a master vampire with 10 HD and a Charisma of 18 is treated as having 14 HD for the purpose of determining its limit of controlled spawn, and therefore can enslave up to 28 HD of spawned vampires.
+a master applicable) which not, have of turning or destroying undead, metamagic more class before becoming a master vampire, purpose per day and spells known.
 
-Turn Resistance (Ex): A master vampire’s turn resistance is increased by 1 for each of its spawn within 60 feet.
+modifihow many spawn it can have master vampire with 10 HD and a Charisma having 14 HD for the purpose of determining spawn, and therefore can enslave
 
-Enhanced Spawn (Su): Any vampire or vampire spawn created by a master vampire of 2nd level or higher gains a +2 enhancement bonus to its Strength and Dexterity scores. If the master vampire is destroyed or releases the spawn from service, the spawn loses this bonus.
+increased within 60 feet.
 
-Master’s Chosen (Su): At 3rd level, a master vampire can designate a single vampire or a vampire spawn that it created with its create spawn ability as its chosen. Doing this requires a 1-hour ritual during which the chosen must consume a small portion of the master’s flesh. The chosen gains a +6 enhancement bonus to its Strength and Dexterity scores. The master can remove this designation as a standard action. If the master vampire is destroyed or releases the chosen from service, the chosen loses this bonus.
+Any vampire or vampire spawn created of 2nd level or higher gains a +2 enhancement and Dexterity scores. If the master releases the spawn from service, the
 
-Sample Master Vampire Ruler of a shattered barony, Laudric has filled her ancestral home with undead minions in a parody of her living existence.
+ignate spawn that it created with its Doing this requires a 1-hour ritual of to The master can remove this designation If the master vampire is destroyed or the chosen loses this bonus.
 
-Laudric, Lord of the Bloodhall: Female vampire elf cleric 8/master vampire 3; CR 13; Medium undead (augmented humanoid); HD 11d12; hp 77; Init +7; Spd 30 ft.; AC 28, touch 16, flat-footed 25; Base Atk +7; Grp +12; Atk +12 melee (1d8+7 plus energy drain, slam); Full Atk +12/+7 melee (1d8+7 plus energy drain, slam); SA blood drain, children of the night, create spawn, dominate, energy drain, rebuke undead 6/day (+3, 2d6+12, 9th), spells; SQ alternate form, damage reduction 10/silver and magic, elf traits, enhanced spawn, fast healing 5, gaseous form, low-light
+Sample Ruler has filled her ancestral home with
+
+8/master humanoid); HD 11d12; hp 77; Init +7; Spd 30 ft.; AC 28, touch 16, flat-footed 25; Base Atk +7; Grp +12; Atk +12 melee (1d8+7 plus energy drain, slam); Full Atk +12/+7 melee (1d8+7 plus energy drain, slam); SA blood drain, children of the night, create spawn, dominate, energy drain, rebuke undead 6/day (+3, 2d6+12, 9th), spells; SQ alternate form, damage reduction 10/silver and magic, elf traits, enhanced spawn, fast healing 5, gaseous form, low-light
 
 Table 3–10: The Master Vampire
 
@@ -3018,6 +3088,24 @@ Spells per Day resistance +1 level of existing spellcasting class
 —
 
 +1 level of existing spellcasting class
+
+At each odd-numbered level, per day (and spells known, if a level in a spellcasting class to the prestige class level. It does t a character of that class would
+
+and so on). If the creature had
+
+class to add each level for the
+
+vampire adds its Charisma
+
+vampires. vampire’s turn resistance is
+
+level, a master vampire can des-
+
+must consume a small portion gains a +6 enhancement bonus
+
+of her living existence.
+
+Female vampire elf cleric Medium undead (augmented
 
 Laudric, a master vampire
 
@@ -8747,15 +8835,19 @@ Level Adjustment: —.
 
 When this template is applied, one of the following forms must be chosen for the swarm-shifter:
 
-Swarm of Undead Bats Diminutive Undead (Swarm)
+Swarm of Undead Bats Diminutive
 
-Speed: 5 ft. (1 square), fly 40 ft. (good).
+|  | Undead (Swarm) |
+| --- | --- |
+| Speed: 5 ft. | (1 square), fl y 40 ft. (good). |
+| Special Attacks: additional Wounding continues Multiple bleeding of | An undead in bat swarm form has the fol- special attack. (Ex): A living creature damaged by the swarm to bleed, losing 1 hit point per round thereaf- wounds do not result in cumulative bleeding loss. can be stopped with a DC 10 Heal check or the a cure spell or some other healing magic. |
+| Special Qualities: additional | An undead in bat swarm form has the special qualities, in addition to darkvision |
 
-Special Attacks: An undead in bat swarm form has the following additional special attack.
+lowing
 
-Wounding (Ex): A living creature damaged by the swarm attack continues to bleed, losing 1 hit point per round thereafter. Multiple wounds do not result in cumulative bleeding loss. The bleeding can be stopped with a DC 10 Heal check or the application of a cure spell or some other healing magic.
+attack ter. The application
 
-Special Qualities: An undead in bat swarm form has the following additional special qualities, in addition to darkvision out to 60 feet and undead traits.
+following out to 60 feet and undead traits.
 
 Blindsense (Ex): A bat swarm notices and locates creatures within 20 feet by hearing.
 
@@ -8771,15 +8863,19 @@ Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Dimi
 
 Tremorsense (Ex): A swarm of beetles can pinpoint the location of anything in contact with the ground within 60 feet.
 
-Swarm of Undead Centipedes Diminutive Undead (Swarm)
+Swarm of Undead Centipedes Diminutive
 
-Speed: 20 ft. (4 squares), climb 20 ft.
+|  | Undead (Swarm) |
+| --- | --- |
+| Speed: 20 | ft. (4 squares), climb 20 ft. |
+| Special Attacks: following Poison (Ex): modifi | An undead in centipede swarm form has additional special attack. Swarm attack, Fortitude DC 10 + 1/2 swarm HD er, initial and secondary damage 1d4 Dex. |
+| Special Qualities: following | An undead in centipede swarm form has additional special quality, in addition to darkvision |
 
-Special Attacks: An undead in centipede swarm form has the following additional special attack.
+the
 
-Poison (Ex): Swarm attack, Fortitude DC 10 + 1/2 swarm HD + Cha modifier, initial and secondary damage 1d4 Dex.
++ Cha
 
-Special Qualities: An undead in centipede swarm form has the following additional special quality, in addition to darkvision out to 60 feet and undead traits.
+the out to 60 feet and undead traits.
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Diminutive creatures.
 
@@ -8795,15 +8891,33 @@ Special Qualities: An undead in fly swarm form has the following additional spec
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Fine creatures.
 
-Swarm of Undead Leeches Diminutive Undead (Aquatic, Swarm)
+Swarm of Undead Leeches
 
-Speed: 5 ft. (1 square), swim 30 ft.
+Special Qualities: An undead in parts swarm form has the following additional special quality, in addition to darkvision out to 60 feet and undead traits.
 
-Special Attacks: An undead in leech swarm form has the following additional special attack.
+Half Damage From Slashing and Piercing (Ex): Slashing and piercing attacks deal half damage to a swarm of Tiny creatures.
 
-Wounding (Ex): A living creature damaged by the swarm attack continues to bleed, losing 1 hit point per round thereafter. Multiple wounds do not result in cumulative bleeding loss. The bleeding can be stopped with a DC 10 Heal check or the application of a cure spell or some other healing magic.
+Swarm of Undead Rats Tiny Undead (Swarm)
 
-Special Qualities: An undead in leech swarm form has the following additional special qualities, in addition to darkvision out to 60 feet and undead traits.
+Speed: 15 ft. (3 squares), climb 15 ft.
+
+Special Attacks: An undead in rat swarm form has the following additional special attack.
+
+Disease (Ex): Filth fever—swarm attack, Fortitude DC 10 + 1/2 swarm HD + Cha modifier, incubation period 1d3 days, damage
+
+|  | Undead (Aquatic, Swarm) |
+| --- | --- |
+| Speed: 5 ft. | (1 square), swim 30 ft. |
+| Special Attacks: additional Wounding continues Multiple bleeding of | An undead in leech swarm form has the special attack. (Ex): A living creature damaged by the swarm out to bleed, losing 1 hit point per round thereaf- wounds do not result in cumulative bleeding loss. ing can be stopped with a DC 10 Heal check or the a cure spell or some other healing magic. |
+| Special Qualities: additional | An undead in leech swarm form has the Swarm special qualities, in addition to darkvision (or |
+
+Diminutive
+
+following
+
+attack ter. The application
+
+following out to 60 feet and undead traits.
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Diminutive creatures.
 
@@ -8833,25 +8947,17 @@ Fear (Su): A creature damaged by a parts swarm must make a successful Will save 
 
 Parts (Ex): A parts swarm undead is a swarm made up of the body parts of the undead creature. This causes the swarm to deal an extra 1d6 points of damage with its swarm attack.
 
-Special Qualities: An undead in parts swarm form has the following additional special quality, in addition to darkvision out to 60 feet and undead traits.
+1d3 Dex and 1d3 Con.
 
-Half Damage From Slashing and Piercing (Ex): Slashing and piercing attacks deal half damage to a swarm of Tiny creatures.
+Special Qualities: An undead in rat-swarm form has the following additional special qualities, in addition to darkvision to 60 feet and undead traits.
 
-Swarm of Undead Rats Tiny Undead (Swarm)
-
-Speed: 15 ft. (3 squares), climb 15 ft.
-
-Special Attacks: An undead in rat swarm form has the following additional special attack.
-
-Disease (Ex): Filth fever—swarm attack, Fortitude DC 10 + 1/2 swarm HD + Cha modifier, incubation period 1d3 days, damage 1d3 Dex and 1d3 Con.
-
-Special Qualities: An undead in rat-swarm form has the following additional special qualities, in addition to darkvision out to 60 feet and undead traits.
-
-Half Damage From Slashing and Piercing (Ex): Slashing and piercing attacks deal half damage to a swarm of Tiny creatures.
+Half Damage From Slashing and Piercing (Ex): Slashing and piercattacks deal half damage to a swarm of Tiny creatures.
 
 Scent (Ex): See the Monster Manual.
 
-Swarm of Undead Sand (or Tomb Dust or Grave Dirt) Fine Undead (Swarm)
+of Undead Sand
+
+Tomb Dust or Grave Dirt) Fine Undead (Swarm)
 
 Speed: Fly 60 ft. (12 squares) (perfect).
 
@@ -8859,29 +8965,37 @@ Special Qualities: An undead in sand swarm form has the following additional spe
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Fine creatures.
 
-Swarm of Undead Scorpions Diminutive Undead (Swarm)
+Swarm of Undead Scorpions Diminutive
 
-Speed: 20 ft. (4 squares).
+|  | Undead (Swarm) |
+| --- | --- |
+| Speed: 20 | ft. (4 squares). |
+| Special Attacks: following Poison (Ex): modifi | An undead in scorpion swarm form has additional special attack. Swarm attack, Fortitude DC 10 + 1/2 swarm HD er, initial and secondary damage 1d2 Con. |
+| Special Qualities: the following | An undead in scorpion swarm form additional special qualities, in addition to |
 
-Special Attacks: An undead in scorpion swarm form has the following additional special attack.
+the
 
-Poison (Ex): Swarm attack, Fortitude DC 10 + 1/2 swarm HD + Cha modifier, initial and secondary damage 1d2 Con.
++ Cha
 
-Special Qualities: An undead in scorpion swarm form has the following additional special qualities, in addition to darkvision out to 60 feet and undead traits.
+has darkvision out to 60 feet and undead traits.
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Diminutive creatures.
 
 Tremorsense (Ex): A swarm of scorpions can pinpoint the location of anything in contact with the ground within 60 feet.
 
-Swarm of Undead Spiders Diminutive Undead (Swarm)
+Swarm of Undead Spiders Diminutive
 
-Speed: 20 ft. (4 squares), climb 20 ft.
+|  | Undead (Swarm) |
+| --- | --- |
+| Speed: 20 | ft. (4 squares), climb 20 ft. |
+| Special Attacks: additional Poison (Ex): modifi | An undead in spider swarm form has the special attack. Swarm attack, Fortitude DC 10 + 1/2 swarm HD er, initial and secondary damage 1d3 Str. |
+| Special Qualities: additional | An undead in spider swarm form has the special qualities, in addition to darkvision |
 
-Special Attacks: An undead in spider swarm form has the following additional special attack.
+following
 
-Poison (Ex): Swarm attack, Fortitude DC 10 + 1/2 swarm HD + Cha modifier, initial and secondary damage 1d3 Str.
++ Cha
 
-Special Qualities: An undead in spider swarm form has the following additional special qualities, in addition to darkvision out to 60 feet and undead traits.
+following out to 60 feet and undead traits.
 
 Immune to Weapon Damage (Ex): Weapon attacks are useless against a swarm of Diminutive creatures.
 

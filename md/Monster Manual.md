@@ -1,3 +1,5 @@
+# OF MONSTERS
+
 MONSTERS BY TYPE (AND SUBTYPE)
 
 Aberration: aboleth, athach, beholders, carrion crawler, choker, chuul, cloaker, delver, destrachan, drider, ethereal filcher, ettercap, gauth, ghaur, gibbering mouther, grick, mimic, mind flayer, nagas, otyugh, phasm, rust monster, skum, umber hulk, will-o’-wisp.
@@ -252,20 +254,17 @@ Typical Wizard Spells Prepared (4/6/5/4/4/3; save DC 15 + spell level): 0—daze
 | Special Qualities: | Aquatic subtype, darkvision 60 ft., mucus cloud | Aquatic subtype, darkvision 60 ft., mucus cloud, summon familiar |
 | Saves: | Fort +7, Ref +3, Will +11 | Fort +15, Ref +10, Will +15 |
 | Abilities: | Str 26, Dex 12, Con 20, Int 15, Wis 17, Cha 17 | Str 28, Dex 16, Con 24, Int 20, Wis 16, Cha 14 |
-| Skills: | Concentration +16, Knowledge (any one) +13, Listen +16, Spot +16, | Bluff +13, Concentration +25, Decipher Script +15, Diplomacy +6, Disguise +2 (+4 acting), Intimidate +4, Knowledge (arcana) +15, |
+| Skills: | Concentration +16, Knowledge (any one) +13, Listen +16, Spot +16, Swim +8 | Bluff +13, Concentration +25, Decipher Script +15, Diplomacy +6, Disguise +2 (+4 acting), Intimidate +4, Knowledge (arcana) +15, Knowledge (dungeoneering) +25, Knowledge (history) +15, Knowledge (the planes) +15, Listen +15, Search +10, Sense Motive +15, Spellcraft +20, Spot +17, Survival +3 (+5 following tracks, on other planes, and underground), Swim +8 |
+| Feats: | Alertness, Combat Casting, Iron Will | Combat Casting, Empower Spell, Eschew Materials, Great Fortitude, Improved Initiative, Lightning Reflexes, Scribe Scroll, Spell Focus (illusion), Spell Focus (enchantment), Spell Penetration |
+| Environment | Underground | Underground |
+| Organization: | Solitary, brood (2–4), or slaver brood (1d3+1 plus 7–12 skum) | Solitary |
+| Challenge Rating: | 7 | 17 |
+| Treasure: | Double standard | Double standard |
+| Alignment: | Usually lawful evil | Usually lawful evil |
+| Advancement: | 9–16 HD (Huge); 17–24 HD (Gargantuan) | By character class |
+| Level Adjustment: | — | — |
 
-Swim +8
-
-Feats: Alertness, Combat Casting, Iron Will
-
-| Environment | Underground |
-| --- | --- |
-| Organization: | Solitary, brood (2–4), or<br>slaver brood (1d3+1 plus 7–12 skum) |
-| Challenge Rating: | 7 |
-| Treasure: | Double standard |
-| Alignment: | Usually lawful evil |
-| Advancement: | 9–16 HD (Huge); 17–24 HD (Gargantuan) |
-| Level Adjustment:<br>fly, lightning bolt; 4th—greater invisibility, phantasmal killer, scrying,<br>stoneskin; 5th—hold monster, empowered lightning bolt, wall of force. | — |
+fly, lightning bolt; 4th—greater invisibility, phantasmal killer, scrying, stoneskin; 5th—hold monster, empowered lightning bolt, wall of force.
 
 # ACHAIERAI
 
@@ -311,13 +310,7 @@ Alignment: Always lawful evil
 
 Advancement: 7–12 HD (Large); 13–18 HD (Huge)
 
-Level Adjustment: —
-
-Knowledge (dungeoneering) +25, Knowledge (history) +15, Knowledge (the planes) +15, Listen +15, Search +10, Sense Motive +15, Spellcraft +20, Spot +17, Survival +3 (+5 following tracks, on other planes, and underground), Swim +8 Combat Casting, Empower Spell, Eschew Materials, Great Fortitude, Improved Initiative, Lightning Reflexes, Scribe Scroll, Spell Focus (illusion), Spell Focus (enchantment), Spell Penetration Underground Solitary
-
-17 Double standard Usually lawful evil By character class —
-
-Achaierai
+Level Adjustment: — Achaierai
 
 A large creature stands on four stiltlike legs. It has a birdlike body, round and plump, about the size of a small pony, balanced atop its legs. Feathers that range in color from brown to red cover its body, and its terrible claws and beak glint like burnished metal.
 
@@ -960,29 +953,21 @@ Their broad shoulders and meaty fists mark hound archons as able combatants. Lik
 | Armor Class: | 19 (+9 natural), touch 10, flat-footed 19 | 30 (+9 natural, +11 +3 full plate armor ), touch 10, flat-footed 30 |
 | Base Attack/Grapple: | +6/+8 | +17/+22 |
 | Attack: | Bite +8 melee (1d8+2) or greatsword +8 melee (2d6+3/19–20) | +2 cold iron greatsword +25 melee (2d6+9/19–20) or bite +22 melee (1d8+5) |
-| Full Attack: | Bite +8 melee (1d8+2) and slam +3 melee (1d4+1); or greatsword +8/+3 melee | +2 cold iron greatsword +25/+20/+15/+10 melee (2d6+9/19–20) and bite +17 melee (1d8+2); or bite +22 melee (1d8+5) |
-
-(2d6+3/19–20) and bite +3 melee (1d8+1)
-
-| Space/Reach: | 5 ft./5 ft. |
-| --- | --- |
-| Special Attacks: | Spell-like abilities |
-| Special Qualities: | Aura of menace, change shape,<br>damage reduction 10/evil, darkvision 60 ft.,<br>immunity to electricity and petrification,<br>magic circle against evil, scent, spell<br>resistance 16, teleport, tongues |
-| Saves: | Fort +6 (+10 against poison), Ref +5, Will +6 |
-| Abilities: | Str 15, Dex 10, Con 13, |
-|  | Int 10, Wis 13, Cha 12 |
-| Skills: | Concentration +10, Diplomacy +3, |
-|  | Hide +9*, Jump +15, Listen +10, |
-|  | Move Silently +9, Sense Motive +10, |
-|  | Spot +10, Survival +10* (+12 following tracks) |
-| Feats: | Improved Initiative, Power Attack, Track |
-| Environment | Seven Mounting Heavens of Celestia |
-| Organization: | Solitary, pair, or squad (3–5) |
-| Challenge Rating: | 4 |
-| Treasure: | No coins; double goods; standard items |
-| Alignment: | Always lawful good |
-| Advancement: | 7–9 HD (Medium); 10–18 HD (Large) |
-| Level Adjustment: | +5 |
+| Full Attack: | Bite +8 melee (1d8+2) and slam +3 melee (1d4+1); or greatsword +8/+3 melee (2d6+3/19–20) and bite +3 melee (1d8+1) | +2 cold iron greatsword +25/+20/+15/+10 melee (2d6+9/19–20) and bite +17 melee (1d8+2); or bite +22 melee (1d8+5) and slam +17 melee (1d4+2) |
+| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. |
+| Special Attacks: | Spell-like abilities | Smite evil, spells, spell-like abilities, turn undead 6/day |
+| Special Qualities: | Aura of menace, change shape, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, scent, spell resistance 16, teleport, tongues | Aura of menace, change shape, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, paladin abilities, scent, spell resistance 27, teleport, tongues |
+| Saves: | Fort +6 (+10 against poison), Ref +5, Will +6 | Fort +18 (+22 against poison), Ref +11, Will +13 |
+| Abilities: | Str 15, Dex 10, Con 13, Int 10, Wis 13, Cha 12 | Str 21, Dex 10, Con 16, Int 8, Wis 14, Cha 16 |
+| Skills: | Concentration +10, Diplomacy +3, Hide +9*, Jump +15, Listen +10, Move Silently +9, Sense Motive +10, Spot +10, Survival +10* (+12 following tracks) | Concentration +20, Diplomacy +19, Hide +2*, Jump +0, Listen +10, Ride +14, Sense Motive +19, Spot +10, Survival +2* |
+| Feats: | Improved Initiative, Power Attack, Track | Improved Initiative, Leadership, Mounted Combat, Ride-By Attack, Track, Weapon Focus (greatsword) |
+| Environment | Seven Mounting Heavens of Celestia | Seven Mounting Heavens of Celestia |
+| Organization: | Solitary, pair, or squad (3–5) | Solitary or with juvenile bronze dragon |
+| Challenge Rating: | 4 | 16 |
+| Treasure: | No coins; double goods; standard items | Standard |
+| Alignment: | Always lawful good | Always lawful good |
+| Advancement: | 7–9 HD (Medium); 10–18 HD (Large) | By character class |
+| Level Adjustment: | +5 | +5 |
 
 Combat Hound archons always fight with a will. They prefer to attack with their natural weapons but occasionally use greatswords.
 
@@ -1004,17 +989,15 @@ Spell-Like Abilities: At will—aid, continual flame, detect evil, message. Cast
 
 Aura of Menace (Su): The save DC for the hound archon hero’s aura of menace (DC 18) is adjusted for its higher Charisma score.
 
-and slam +17 melee (1d4+2) 5 ft./5 ft. Smite evil, spells, spell-like abilities, turn undead 6/day Aura of menace, change shape, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, paladin abilities, scent, spell resistance 27, teleport, tongues
-
-Fort +18 (+22 against poison), Ref +11, Will +13 Str 21, Dex 10, Con 16, Int 8, Wis 14, Cha 16 Concentration +20, Diplomacy +19, Hide +2*, Jump +0, Listen +10, Ride +14, Sense Motive +19, Spot +10, Survival +2* Improved Initiative, Leadership, Mounted Combat, Ride-By Attack, Track, Weapon Focus (greatsword) Seven Mounting Heavens of Celestia Solitary or with juvenile bronze dragon 16 Standard Always lawful good By character class +5
-
 Smite Evil (Su): Three times per day a hound archon hero can make a normal melee attack with a +3 bonus that deals an extra 11 points of damage against an evil foe.
 
 Change Shape (Su): A hound archon hero can assume any canine form of Small to Large size. While in canine form, the hound archon loses its bite, slam, and greatsword attacks, but gains the bite attack of the form it chooses. For the purposes of this ability, canines include any doglike or wolflike animal of the animal type.
 
 Skills: *While in canine form, a hound archon hero gains a +4 circumstance bonus on Hide and Survival checks.
 
-Paladin Abilities: Aura of courage, aura of good, detect evil, divine grace, divine health, lay on hands (33 points/day), remove disease 2/week, special mount (juvenile bronze dragon). Typical Paladin Spells Prepared (2/2; save DC 12 + spell level): 1st— divine favor, protection from evil; 2nd—bull’s strength, eagle’s splendor. Possessions: +3 full plate armor, +2 cold iron greatsword.
+Paladin Abilities: Aura of courage, aura of good, detect evil, divine grace, divine health, lay on hands (33 points/day), remove disease 2/week, special mount (juvenile bronze dragon).
+
+Typical Paladin Spells Prepared (2/2; save DC 12 + spell level): 1st— divine favor, protection from evil; 2nd—bull’s strength, eagle’s splendor. Possessions: +3 full plate armor, +2 cold iron greatsword.
 
 Hound Archon Hero Mounts In the course of their adventures, many hound archon heroes befriend bronze dragons, which may come to serve as their mounts. The relationship between these mounts and their celestial riders goes beyond even the special bond between paladin and mount. The dragon and the archon are naturally allies and friends, as can be expected of two powerful servants of cosmic justice. The juvenile bronze dragon mount gains 2 additional HD, 4 points of Strength, an additional 4 points of natural armor, improved evasion, and +10 feet to speed in all its movement forms. The dragon cannot, however, command other creatures of its type as other kinds of paladin mounts can.
 
@@ -1111,13 +1094,25 @@ Spell-Like Abilities: At will—detect evil, continual flame, message. Caster le
 
 Aura of Menace (Su): Will DC 21 negates.
 
-Spells: Trumpet archons can cast divine spells as 14th-level ARROWHAWK clerics. A trumpet archon has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+Spells: Trumpet archons can cast divine spells as 14th-level clerics. A trumpet archon has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
 
-Typical Cleric Spells Prepared (6/7/7/6/5/4/4/3; DC 13 + spell level): 0—detect magic, light, purify food and drink, read magic, resistance (2); 1st—bless (2), divine favor (2), protection from chaos*, sanctuary, shield of faith; 2nd—aid*, bull’s strength (2), consecrate, lesser restoration, owl’s wisdom (2); 3rd—daylight, invisibility purge, magic circle against chaos*, magic vestment, protection from energy (2); 4th— dismissal, divine power, holy smite*, neutralize poison, spell immunity; 5th—dispel evil*, mass cure light wounds, plane shift, raise dead; 6th— An arrowhawk is always in motion while it lives. It can fly from blade barrier*, banishment, heal, undeath to death; 7th—dictum*, holy word, mass cure serious wounds.
+Typical Cleric Spells Prepared (6/7/7/6/5/4/4/3; DC 13 + spell level): 0—detect magic, light, purify food and drink, read magic, resistance (2); 1st—bless (2), divine favor (2), protection from chaos*, sanctuary, shield of faith; 2nd—aid*, bull’s strength (2), consecrate, lesser restoration, owl’s wisdom (2); 3rd—daylight, invisibility purge, magic circle against chaos*, magic vestment, protection from energy (2); 4th— dismissal, divine power, holy smite*, neutralize poison, spell immunity; 5th—dispel evil*, mass cure light wounds, plane shift, raise dead; 6th— blade barrier*, banishment, heal, undeath to death; 7th—dictum*, holy word, mass cure serious wounds.
 
 *Domain spell. Domains: Good and Law.
 
-Trumpet (Su): An archon’s trumpet produces music of utter Arrowhawk eggs have an innate levitation ability. Females lay clarity, piercing beauty, and, if the trumpet archon wills it, paralyzing awe. All creatures except archons within 100 feet of the blast must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner can recover it. Woe betide any thief caught with one. An adult (11 to 40 years old) is about 10 feet long from beak
+Trumpet (Su): An archon’s trumpet produces music of utter clarity, piercing beauty, and, if the trumpet archon wills it, paralyzing awe. All creatures except archons within 100 feet of the blast must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner can recover it. Woe betide any thief caught with one.
+
+# ARROWHAWK
+
+The creature has a sinuous, snakelike body with a long neck and tail. Two pairs of feathered wings extend from the body, one on the top and another on the bottom. Most of the body is covered with iridescent blue scales, with tufts of yellow feathers at the base of the neck and the tail. The head has a black, toothed beak and four eyes, one pair above the beak and the other below.
+
+An arrowhawk is a predator and scavenger from the Elemental Plane of Air. It is a consummate flier that spends its entire life on the wing.
+
+An arrowhawk is always in motion while it lives. It can fly from the moment it hatches, and it eats, sleeps, and mates without ever touching ground. By twisting its body and varying the cadence of its wingbeats, an arrowhawk can fly at top speed in any direction. Arrowhawk eggs have an innate levitation ability. Females lay clutches of 2d4 eggs in midair and leave them to float until they hatch. The female guards the eggs and collects them if the wind scatters them, but otherwise leaves them alone.
+
+A juvenile arrowhawk (1 to 10 years old) is about 5 feet long from beak to tail, with the body accounting for about one-third of that length. Its wingspan is about 7 feet, and it weighs about 20 pounds.
+
+An adult (11 to 40 years old) is about 10 feet long from beak to tail, with a wingspan of about 15 feet and a weight of about 100 pounds.
 
 |  | Juvenile Arrowhawk<br>Small Outsider | Adult Arrowhawk<br>Medium Outsider | Elder Arrowhawk<br>Large Outsider |
 | --- | --- | --- | --- |
@@ -1130,46 +1125,21 @@ Trumpet (Su): An archon’s trumpet produces music of utter Arrowhawk eggs have 
 | Full Attack: | Electricity ray +9 ranged touch (2d6) or bite +9 melee (1d6+1) | Electricity ray +12 ranged touch (2d8) or bite +12 melee (1d8+3) | Electricity ray +19 ranged touch (2d8) or bite +20 melee (2d6+9) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | Electricity ray | Electricity ray | Electricity ray |
-| Special Qualities: | Darkvision 60 ft., immunity to acid, electricity, and poison, resistance to | Darkvision 60 ft., immunity to acid, electricity, and poison, resistance to | Darkvision 60 ft., immunity to acid, electricity, and poison, |
-
-(Air, Extraplanar) (Air, Extraplanar) (Air, Extraplanar) bottom. Most of the body is covered with iridescent blue scales, with tufts of yellow feathers at the base of the neck and the tail. The head has a black, toothed beak and four eyes, one pair above the beak and the other below.
-
-|  | cold 10 and fire 10 | cold 10 and fire 10 | resistance to cold 10 and fire 10 |
-| --- | --- | --- | --- |
+| Special Qualities: | Darkvision 60 ft., immunity to acid, electricity, and poison, resistance to cold 10 and fire 10 | Darkvision 60 ft., immunity to acid, electricity, and poison, resistance to cold 10 and fire 10 | Darkvision 60 ft., immunity to acid, electricity, and poison, resistance to cold 10 and fire 10 |
 | Saves: | Fort +4, Ref +8, Will +4 | Fort +6, Ref +10, Will +6 | Fort +12, Ref +14, Will +10 |
-| Abilities: | Str 12, Dex 21, Con 12, | Str 14, Dex 21, Con 12, | Str 22, Dex 21, Con 16, |
-|  | Int 10, Wis 13, Cha 13 | Int 10, Wis 13, Cha 13 | Int 10, Wis 13, Cha 13 |
-| Skills: | Diplomacy +3, Escape Artist +11, | Diplomacy +3, Escape Artist +15, | Diplomacy +3, Escape Artist +23, |
-|  | Knowledge (the planes) +6, | Knowledge (the planes) +10, | Knowledge (the planes) +18, |
-|  | Listen +7, Move Silently +11, | Listen +11, Move Silently +15, | Listen +21, Move Silently +23, |
-|  | Search +6, Sense Motive +7, | Search +10, Sense Motive +11, | Search +18, Sense Motive +19, |
-|  | Spot +7, Survival +7 (+9 following<br>tracks, +9 Plane of Air), | Spot +11, Survival +11 (+13 following<br>tracks, +13 Plane of Air), | Spot +21, Survival +19 (+21<br>following tracks, +21 Plane of |
-|  | Use Rope +5 (+7 with bindings) | Use Rope +5 (+7 with bindings) | Air), Use Rope +5 (+7 involving<br>bindings) |
-| Feats: | Dodge, Weapon Finesse | Dodge, Flyby Attack, Weapon Finesse | Alertness, Blind-Fight, Combat |
-|  |  |  | Reflexes, Dodge, Flyby Attack, |
-|  |  |  | Weapon Finesse, Weapon Focus<br>(bite)B |
+| Abilities: | Str 12, Dex 21, Con 12, Int 10, Wis 13, Cha 13 | Str 14, Dex 21, Con 12, Int 10, Wis 13, Cha 13 | Str 22, Dex 21, Con 16, Int 10, Wis 13, Cha 13 |
+| Skills: | Diplomacy +3, Escape Artist +11, Knowledge (the planes) +6, Listen +7, Move Silently +11, Search +6, Sense Motive +7, Spot +7, Survival +7 (+9 following tracks, +9 Plane of Air), Use Rope +5 (+7 with bindings) | Diplomacy +3, Escape Artist +15, Knowledge (the planes) +10, Listen +11, Move Silently +15, Search +10, Sense Motive +11, Spot +11, Survival +11 (+13 following tracks, +13 Plane of Air), Use Rope +5 (+7 with bindings) | Diplomacy +3, Escape Artist +23, Knowledge (the planes) +18, Listen +21, Move Silently +23, Search +18, Sense Motive +19, Spot +21, Survival +19 (+21 following tracks, +21 Plane of Air), Use Rope +5 (+7 involving bindings) |
+| Feats: | Dodge, Weapon Finesse | Dodge, Flyby Attack, Weapon Finesse | Alertness, Blind-Fight, Combat Reflexes, Dodge, Flyby Attack, Weapon Finesse, Weapon Focus (bite) B |
 | Environment | Elemental Plane of Air | Elemental Plane of Air | Elemental Plane of Air |
 | Organization: | Solitary or clutch (2–4) | Solitary or clutch (2–4) | Solitary or clutch (2–4) |
 | Challenge Rating: | 3 | 5 | 8 |
 | Treasure: | None | None | None |
 | Alignment: | Always neutral | Always neutral | Always neutral |
-| Advancement: | 4–6 HD (Small) | 8–14 HD (Medium) | 16–24 HD (Large); 25–32 HD<br>(Gargantuan) |
+| Advancement: | 4–6 HD (Small) | 8–14 HD (Medium) | 16–24 HD (Large); 25–32 HD (Gargantuan) |
 
-An arrowhawk is a predator and scavenger from the Elemental Plane of Air. It is a consummate flier that spends its entire life on
+(Air, Extraplanar)
 
-clutches of 2d4 eggs in midair and leave them to float until they hatch. The female guards the eggs and collects them if the wind scatters them, but otherwise leaves them alone.
-
-A juvenile arrowhawk (1 to 10 years old) is about 5 feet long from beak to tail, with the body accounting for about one-third of that length. Its wingspan is about 7 feet, and it weighs about
-
-The creature has a sinuous, snakelike body with a long neck and tail. Two pairs of feathered wings extend from the body, one on the top and another on the
-
-the wing.
-
-the moment it hatches, and it eats, sleeps, and mates without ever touching ground. By twisting its body and varying the cadence of its wingbeats, an arrowhawk can fly at top speed in any direction.
-
-20 pounds.
-
-to tail, with a wingspan of about 15 feet and a weight of about 100 pounds.
+(Air, Extraplanar) (Air, Extraplanar)
 
 An elder arrowhawk (41 to 75 years old) is about 20 feet long with a wingspan Arrowhawk of 30 feet and a weight of about 800 pounds.
 
@@ -1439,24 +1409,16 @@ Change Shape (Su): A barghest can assume the shape of a goblin or a wolf as a st
 | Special Qualities: | Change shape, damage reduction 5/magic, darkvision 60 ft., scent | Change shape, damage reduction 10/magic, darkvision 60 ft., scent |
 | Saves: | Fort +6, Ref +7, Will +7 | Fort +9, Ref +8, Will +10 |
 | Abilities: | Str 17, Dex 15, Con 13, Int 14, Wis 14, Cha 14 | Str 20, Dex 15, Con 16, Int 18, Wis 18, Cha 18 |
-| Skills: | Bluff +11, Diplomacy +6, Disguise +2 (+4 acting), Hide +11*, | Bluff +16, Climb +17, Concentration +15, |
+| Skills: | Bluff +11, Diplomacy +6, Disguise +2 (+4 acting), Hide +11*, Intimidate +13, Jump +12, Listen +11, Move Silently +10, Search +11, Sense Motive +11, Spot +11, Survival +11 (+13 following tracks) | Bluff +16, Climb +17, Concentration +15, Diplomacy +8, Disguise +4 (+6 acting), Hide +10*, Intimidate +18, Jump +21, Listen +16, Move Silently +14, Sense Motive +16, Spot +16 Survival +16 (+18 following tracks), Tumble +16 |
+| Feats: | Combat Reflexes, Improved Initiative, Track | Combat Casting, Combat Reflexes, Improved Initiative, Track |
+| Environment | Bleak Eternity of Gehenna | Bleak Eternity of Gehenna |
+| Organization: Challenge Rating: | Solitary or pack (3–6) 4 | Solitary or pack (3–6) 5 |
+| Treasure: | Double standard | Double standard |
+| Alignment: | Always lawful evil | Always lawful evil |
+| Advancement: | Special (see below) | Special (see below) |
+| Level Adjustment: | — | — |
 
-Intimidate +13, Jump +12,
-
-Listen +11, Move Silently +10, Search +11, Sense Motive +11, Spot +11,
-
-Survival +11 (+13 following tracks)
-
-| Feats: | Combat Reflexes, Improved Initiative, |
-| --- | --- |
-|  | Track |
-| Environment | Bleak Eternity of Gehenna |
-| Organization: | Solitary or pack (3–6) |
-| Challenge Rating: | 4 |
-| Treasure: | Double standard |
-| Alignment: | Always lawful evil |
-| Advancement: | Special (see below) |
-| Level Adjustment:<br>wear armor. In wolf form, a barghest loses its claw attacks but<br>retains its bite attack. | — |
+wear armor. In wolf form, a barghest loses its claw attacks but retains its bite attack.
 
 Pass Without Trace (Ex): A barghest in wolf form can use pass without trace (as the spell) as a free action.
 
@@ -1472,13 +1434,13 @@ Spell-Like Abilities: In addition to the spelllike abilities all barghests posse
 
 Combat Occasionally, a greater barghest uses a magic two-handed weapon in combat instead of its claws, giving it multiple attacks (attack bonus +13/+8). It can also make one bite attack (attack bonus +8) each round. The save DC against a greater barghest’s spell-like abilities is 14 + spell level. Basilisk
 
-Diplomacy +8, Disguise +4 (+6 acting), Hide +10*, Intimidate +18, Jump +21, Listen +16, Move Silently +14, Sense Motive +16, Spot +16 Survival +16 (+18 following tracks), Tumble +16 Combat Casting, Combat Reflexes, Improved Initiative, Track Bleak Eternity of Gehenna Solitary or pack (3–6) 5 Double standard Always lawful evil Special (see below) —
-
 # BASILISK
 
 The creature looks like a thick-bodied reptile with eight legs. Rows of bony spines jut from its back, and its eyes glow with an eerie, pale green incandescence.
 
-A basilisk is a reptilian monster that petrifies living creatures with a mere gaze. Surviving a fight with a basilisk requires either careful preparation or considerable good fortune. Basilisks are found in nearly every climate, and often in underground areas as well. They tend to lair in shallow burrows, caves, or other sheltered areas. The entrance to a basilisk lair is sometimes distinguished by lifelike stone statues or carvings, which are actually creatures that ran afoul of the creature’s gaze. Basilisks are omnivorous and able to consume their petrified victims. They make effective guardians, if one has the magical or monetary
+A basilisk is a reptilian monster that petrifies living creatures with a mere gaze. Surviving a fight with a basilisk requires either careful preparation or considerable good fortune.
+
+Basilisks are found in nearly every climate, and often in underground areas as well. They tend to lair in shallow burrows, caves, or other sheltered areas. The entrance to a basilisk lair is sometimes distinguished by lifelike stone statues or carvings, which are actually creatures that ran afoul of the creature’s gaze. Basilisks are omnivorous and able to consume their petrified victims. They make effective guardians, if one has the magical or monetary
 
 |  | Basilisk<br>Medium Magical Beast | Abyssal Greater Basilisk<br>Large Outsider (Augmented Magical Beast, Extraplanar) |
 | --- | --- | --- |
@@ -1495,26 +1457,22 @@ A basilisk is a reptilian monster that petrifies living creatures with a mere ga
 | Saves: | Fort +9, Ref +4, Will +3 | Fort +18, Ref +12, Will +8 |
 | Abilities: | Str 15, Dex 8, Con 15, Int 2, Wis 12, Cha 11 | Str 24, Dex 8, Con 21, Int 3, Wis 10, Cha 15 |
 | Skills: | Hide +0*, Listen +7, Spot +7 | Hide +0*, Listen +10, Spot +10 |
-| Feats: | Alertness, Blind-Fight, Great Fortitude | Alertness, Blind-Fight, Great Fortitude, Iron Will, Improved Natural Attack (bite), |
+| Feats: | Alertness, Blind-Fight, Great Fortitude | Alertness, Blind-Fight, Great Fortitude, Iron Will, Improved Natural Attack (bite), Lightning Reflexes, Weapon Focus (bite) |
+| Environment: | Warm deserts | Infinite Layers of the Abyss |
+| Organization: | Solitary or colony (3–6) | Solitary or colony (3–6) |
+| Challenge Rating: | 5 | 12 |
+| Treasure: | None | Standard |
+| Alignment: | Always neutral | Always chaotic evil |
+| Advancement: | 7–10 HD (Medium); 11–18 HD (Large) | — |
+| Level Adjustment: | — | — |
 
-| Environment: | Warm deserts |
-| --- | --- |
-| Organization: | Solitary or colony (3–6) |
-| Challenge Rating: | 5 |
-| Treasure: | None |
-| Alignment: | Always neutral |
-| Advancement: | 7–10 HD (Medium); 11–18 HD (Large) |
-| Level Adjustment:<br>resources to capture and contain them. | — |
-
-A basilisk usually has a dull brown body with a yellowish underbelly. Some specimens sport a short, curved horn atop the nose. An adult basilisk’s body grows to about 6 feet long, not including its tail, which Abyssal greater basilisk can reach an additional length of 5 to 7 feet. The creature weighs about 300 pounds.
+resources to capture and contain them. A basilisk usually has a dull brown body with a yellowish underbelly. Some specimens sport a short, curved horn atop the nose. An adult basilisk’s body grows to about 6 feet long, not including its tail, which Abyssal greater basilisk can reach an additional length of 5 to 7 feet. The creature weighs about 300 pounds.
 
 ## COMBAT
 
 A basilisk relies on its gaze attack, biting only when opponents come within reach. Though it has eight legs, its slow metabolism renders it relatively sluggish, so it does not expend energy unnecessarily. Intruders who flee a basilisk rather than fight can expect, at best, a halfhearted pursuit.
 
 These creatures tend to spend most of their time lying in wait for prey, which includes small mammals, birds, reptiles, and similar creatures. When not hunting, basilisks are usually sleeping off their latest meal in their lairs. Basilisks sometimes gather in small colonies for mating or for mutual defense in unusually hostile terrain, and a colony will attack intruders in concert.
-
-Lightning Reflexes, Weapon Focus (bite) Infinite Layers of the Abyss Solitary or colony (3–6) 12 Standard Always chaotic evil — —
 
 Petrifying Gaze (Su): Turn to stone permanently, range 30 feet; Fortitude DC 13 negates. The save DC is Charisma-based.
 
@@ -3975,30 +3933,21 @@ Skills: Succubi have a +8 racial bonus on Listen and Spot checks.
 
 ## VROCK
 
-This creature looks like a cross between a large human and a huge vulture. It has strong, sinewy limbs covered with small gray feathers, a long neck topped with a vulture head, and vast feathered wings.
+Large Outsider (Chaotic, Extraplanar, Evil, Tanar’ri)
 
-Vrocks serve as guards to more powerful demons and as flying assault troops in the abyssal wars.
+Hit Dice: 10d8+70 (115 hp)
 
-A vrock is about 8 feet tall and weighs about 500 pounds.
+Initiative: +2
 
-Combat Vrocks are vicious fighters who like to fly down into the enemy and cause as much damage as possible. They prance about in battle, taking briefly to the air and bringing their clawed feet into play. Despite their advantage in mobility, the vrocks’ deep love of battle frequently leads them into melee combats against heavy odds.
+Speed: 30 ft. (6 squares), fly 50 ft. (average)
 
-A vrock’s natural weapons, as well as any weapons it wields, are treated as chaotic-aligned and evilaligned for the purpose of overcoming damage reduction.
+Armor Class: 22 (–1 size, +2
 
-Dance of Ruin (Su): To use this ability, a group of at least three vrocks must join hands in a
+Dex, +11 natural), touch 11, flat-footed 20
 
-|  | Outsider |
-| --- | --- |
-| Hit Dice: | 10d8+70 |
-| Initiative: | +2 |
-| Speed: ft. (average) | 30 ft. (6 |
-| Armor Class: Dex, | 22 +11 natural), |
+Base Attack/Grapple:
 
-Large (Chaotic, Extraplanar, Evil, Tanar’ri)
-
-flat-footed 20
-
-Base Attack/Grapple: +10/+20
++10/+20
 
 Attack: Claw +15 melee (2d6+6)
 
@@ -4012,7 +3961,9 @@ Special Qualities: Damage reduction 10/good, darkvision 60 ft., immunity to elec
 
 Saves: Fort +14, Ref +9, Will +10
 
-Abilities: Str 23, Dex 15, Con 25, Int 14, Wis 16, Cha 16
+Abilities: Str 23, Dex 15, Con
+
+25, Int 14, Wis 16, Cha 16
 
 Skills: Concentration +20, Diplomacy +5, Hide +11, Intimidate +16, Knowledge (any one) +15, Listen +24, Move Silently +15, Search +15, Sense Motive +16, Spellcraft +15, Spot +24, Survival +3 (+5 following tracks)
 
@@ -4032,11 +3983,17 @@ Advancement: 11–14 HD (Large); 15–30 HD (Huge)
 
 Level Adjustment: +8
 
-circle, dancing wildly and chanting. At the end of 3 rounds of
+This creature looks like a cross between a large human and a huge vulture. It has strong, sinewy limbs covered with small gray feathers, a long neck topped with a vulture head, and vast feathered wings.
 
-energy flashes outward in a
+Vrocks serve as guards to more powerful demons and as flying assault troops in the abyssal wars.
 
-except for demons within the radius take 20d6 points of damage (Reflex DC 18 half ). Stunning, paralyzing, or slaying one of the vrocks stops the dance. The save DC is Charisma-based.
+A vrock is about 8 feet tall and weighs about 500 pounds.
+
+Combat Vrocks are vicious fighters who like to fly down into the enemy and cause as much damage as possible. They prance about in battle, taking briefly to the air and bringing their clawed feet into play. Despite their advantage in mobility, the vrocks’ deep love of battle frequently leads them into melee combats against heavy odds.
+
+A vrock’s natural weapons, as well as any weapons it wields, are treated as chaotic-aligned and evilaligned for the purpose of overcoming damage reduction.
+
+Dance of Ruin (Su): To use this ability, a group of at least three vrocks must join hands in a circle, dancing wildly and chanting. At the end of 3 rounds of dancing, a wave of crackling energy flashes outward in a 100-foot radius. All creatures except for demons within the radius take 20d6 points of damage (Reflex DC 18 half ). Stunning, paralyzing, or slaying one of the vrocks stops the dance. The save DC is Charisma-based.
 
 Spell-Like Abilities: At will—mirror image, telekinesis (DC 18), greater teleport (self plus 50 Vrock pounds of objects only); 1/day—heroism. Caster level 12th. The save DCs are Charisma-based.
 
@@ -7762,19 +7719,12 @@ Tree Dependent (Su): Each dryad is mystically bound
 | Skills: | Appraise +2, Craft (blacksmithing) +2, Craft (stonemasonry) +2, Listen +2, Spot +2 | Appraise +2, Craft (blacksmithing) +2, Craft (stonemasonry) +2, Listen +3, Move Silently –4, Spot +2 |
 | Feats: | Weapon Focus (dwarven waraxe) | Toughness |
 | Environment: | Temperate mountains (Deep: Underground) | Underground |
-| Organization: | Team (2–4), squad (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level), or clan | Team (2–4), squad (9–16 plus 3 3rd-level sergeants and 1 leader of 3rd–8th level) or clan (20–80 plus 25% |
+| Organization: Challenge Rating: | Team (2–4), squad (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level), or clan (30–100 plus 30% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains) 1/2 | Team (2–4), squad (9–16 plus 3 3rd-level sergeants and 1 leader of 3rd–8th level) or clan (20–80 plus 25% noncombatants plus 1 3rd-level sergeant per 5 adults, 3–6 6th-level lieutenants, and 1–4 9th-level captains) 1 |
+| Treasure: | Standard coins; double goods; standard items | Standard coins, double goods, standard items |
+| Alignment: | Often lawful good (Deep: Usually lawful neutral or neutral) | Often lawful evil |
+| Advancement: Level Adjustment: | By character class +0 | By character class +1 |
 
-3rd-level
-
-(30–100 plus 30% noncombatants plus 1 sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains)
-
-| Challenge Rating: | 1/2 |
-| --- | --- |
-| Treasure: | Standard coins; double goods; standard items |
-| Alignment: | Often lawful good<br>(Deep: Usually lawful neutral or neutral) |
-| Advancement: | By character class |
-| Level Adjustment:<br>to a single, enormous oak tree and must never stray more than | +0 |
-| 300 yards from it.<br>hours. A dryad’s oak does not radiate magic. | Any who do become ill and die within 4d6 |
+to a single, enormous oak tree and must never stray more than 300 yards from it. Any who do become ill and die within 4d6 hours. A dryad’s oak does not radiate magic.
 
 Wild Empathy (Ex): This power works like the druid’s wild empathy class feature, except that the dryad has a +6 racial bonus on the check.
 
@@ -7789,18 +7739,6 @@ Dwarves prefer to spend their time making masterpieces of stone, steel, and prec
 Dwarves speak Dwarven. Most who travel outside dwarven lands (as traders, mercenaries, or adventurers) know the Common tongue, while warriors in the dwarven cities usually learn Goblin to better interrogate and spy on those evil denizens of the deep caves.
 
 Most dwarves encountered outside their home are warriors.
-
-noncombatants plus 1 3rd-level sergeant per 5 adults, 3–6 6th-level lieutenants, and 1–4 9th-level captains)
-
-1
-
-Standard coins, double goods, standard items
-
-Often lawful evil
-
-By character class
-
-+1
 
 ## COMBAT
 
@@ -8158,7 +8096,9 @@ The elemental’s movement while in whirlwind form does not provoke attacks of o
 
 Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
 
-table below for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves
+table below for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based.
+
+Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a –4 penalty to Dexterity and a –2 penalty on attack rolls. The elemental can have
 
 |  | Air Elemental, Small<br>Small Elemental | Air Elemental, Medium<br>Medium Elemental | Air Elemental, Large<br>Large Elemental |
 | --- | --- | --- | --- |
@@ -8183,7 +8123,9 @@ table below for details) and may be lifted into the air. An affected creature mu
 | Advancement: | 3 HD (Small) | 5–7 HD (Medium) | 9–15 HD (Large) |
 | Level Adjustment: | — | — | — |
 
-(Air, Extraplanar) (Air, Extraplanar) (Air, Extraplanar)
+(Air, Extraplanar)
+
+(Air, Extraplanar) (Air, Extraplanar)
 
 |  | Air Elemental, Huge<br>Huge Elemental | Air Elemental, Greater<br>Huge Elemental | Air Elemental, Elder<br>Huge Elemental |
 | --- | --- | --- | --- |
@@ -8200,22 +8142,16 @@ table below for details) and may be lifted into the air. An affected creature mu
 | Saves: | Fort +9, Ref +19, Will +5 | Fort +11, Ref +22, Will +9 | Fort +12, Ref +25, Will +10 |
 | Abilities: | Str 18, Dex 29, Con 18, Int 6, Wis 11, Cha 11 | Str 20, Dex 31, Con 18, Int 8, Wis 11, Cha 11 | Str 22, Dex 33, Con 18, Int 10, Wis 11, Cha 11 |
 | Skills: | Listen +11, Spot +12 | Listen +14, Spot +14 | Listen +29, Spot +29 |
-| Feats: | Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved | Alertness, Blind-fight, Combat Reflexes, Flyby Attack, Improved | Alertness, Blind-fight, Cleave, Combat Reflexes, Flyby Attack, |
-
-(Air, Extraplanar) (Air, Extraplanar) (Air, Extraplanar) against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based.
-
-|  | Initiative B, Mobility, Spring | Initiative B, Iron Will, Mobility, | Improved Initiative B, Iron Will, |
-| --- | --- | --- | --- |
-|  | Attack, Weapon FinesseB | Power Attack, Spring Attack, | Mobility, Power Attack, Spring |
-|  |  | Weapon FinesseB | Attack, Weapon FinesseB |
+| Feats: | Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative B , Mobility, Spring Attack, Weapon Finesse B | Alertness, Blind-fight, Combat Reflexes, Flyby Attack, Improved Initiative B , Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse B | Alertness, Blind-fight, Cleave, Combat Reflexes, Flyby Attack, Improved Initiative B , Iron Will, Mobility, Power Attack, Spring Attack, Weapon Finesse B |
 | Environment: | Elemental Plane of Air | Elemental Plane of Air | Elemental Plane of Air |
-| Organization: | Solitary | Solitary | Solitary |
-| Challenge Rating: | 7 | 9 | 11 |
+| Organization: Challenge Rating: | Solitary 7 | Solitary 9 | Solitary 11 |
 | Treasure: | None | None | None |
 | Alignment: | Usually neutral | Usually neutral | Usually neutral |
 | Advancement: | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
 
-Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a –4 penalty to Dexterity and a –2 penalty on attack rolls. The elemental can have
+(Air, Extraplanar)
+
+(Air, Extraplanar) (Air, Extraplanar)
 
 only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume.
 
@@ -8267,31 +8203,16 @@ An elemental in whirlwind form cannot make slam attacks and does not threaten th
 | Saves: | Fort +15, Ref +4, Will +7 | Fort +17, Ref +6, Will +9 | Fort +19, Ref +7, Will +10 |
 | Abilities: | Str 29, Dex 8, Con 21, Int 6, Wis 11, Cha 11 | Str 31, Dex 8, Con 21, Int 8, Wis 11, Cha 11 | Str 33, Dex 8, Con 21, Int 10, Wis 11, Cha 11 |
 | Skills: | Listen +10, Spot +9 | Listen +14, Spot +14 | Listen +29, Spot +29 |
-| Feats: | Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, | Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, | Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, |
+| Feats: | Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Iron Will, Power Attack | Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Power Attack | Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Sunder, Iron Will, Power Attack |
+| Environment: | Elemental Plane of Earth | Elemental Plane of Earth | Elemental Plane of Earth |
+| Organization: Challenge Rating: | Solitary 7 | Solitary 9 | Solitary 11 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Usually neutral | Usually neutral |
+| Advancement: | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
 
 (Earth, Extraplanar)
 
-Iron Will, Power Attack
-
-| Environment: | Elemental Plane of Earth |
-| --- | --- |
-| Organization: | Solitary |
-| Challenge Rating: | 7 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 17–20 HD (Huge) |
-
 (Earth, Extraplanar) (Earth, Extraplanar)
-
-| Improved Sunder, Iron Will, | Improved Critical (slam), Improved |
-| --- | --- |
-| Power Attack | Sunder, Iron Will, Power Attack |
-| Elemental Plane of Earth | Elemental Plane of Earth |
-| Solitary | Solitary |
-| 9 | 11 |
-| None | None |
-| Usually neutral | Usually neutral |
-| 22–23 HD (Huge) | 25–48 HD (Huge) |
 
 Air Elemental Sizes
 
@@ -8380,34 +8301,19 @@ Water elementals speak Aquan but rarely choose to do so. When one speaks, its vo
 | Full Attack: | Slam +3 melee (1d4 plus 1d4 fire) | Slam +6 melee (1d6+1 plus 1d6 fire) | 2 slams +10 melee (2d6+2 plus 2d6 fire) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./10 ft. |
 | Special Attacks: | Burn | Burn | Burn |
-| Special Qualities: | Darkvision 60 ft., elemental traits, immunity to fire, | Darkvision 60 ft., elemental traits, immunity to fire, | Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, |
+| Special Qualities: | Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold | Darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold | Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold |
+| Saves: | Fort +0, Ref +4, Will +0 | Fort +3, Ref +7, Will +1 | Fort +5, Ref +11, Will +2 |
+| Abilities: | Str 10, Dex 13, Con 10, Int 4, Wis 11, Cha 11 | Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11 | Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11 |
+| Skills: | Listen +2, Spot +3 | Listen +3, Spot +4 | Listen +5, Spot +6 |
+| Feats: | Dodge, Improved Initiative B , Weapon Finesse B | Dodge, Improved Initiative B, Mobility, Weapon Finesse B | Dodge, Improved Initiative, B, Mobility, Spring Attack, Weapon Finesse B |
+| Environment: | Elemental Plane of Fire | Elemental Plane of Fire | Elemental Plane of Fire |
+| Organization: Challenge Rating: | Solitary 1 | Solitary 3 | Solitary 5 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Usually neutral | Usually neutral |
+| Advancement: | 3 HD (Small) | 5–7 HD (Medium) | 9–15 HD (Large) |
+| Level Adjustment: | — | — | — |
 
-(Fire, Extraplanar)
-
-vulnerability to cold
-
-| Saves: | Fort +0, Ref +4, Will +0 |
-| --- | --- |
-| Abilities: | Str 10, Dex 13, Con 10, |
-|  | Int 4, Wis 11, Cha 11 |
-| Skills: | Listen +2, Spot +3 |
-| Feats: | Dodge, Improved InitiativeB, |
-|  | Weapon FinesseB |
-| Environment: | Elemental Plane of Fire |
-| Organization: | Solitary |
-| Challenge Rating: | 1 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 3 HD (Small) |
-| Level Adjustment: | — |
-
-(Fire, Extraplanar)
-
-vulnerability to cold Fort +3, Ref +7, Will +1 Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11 Listen +3, Spot +4 Dodge, Improved InitiativeB, Mobility, Weapon FinesseB Elemental Plane of Fire Solitary 3 None Usually neutral 5–7 HD (Medium) —
-
-(Fire, Extraplanar)
-
-vulnerability to cold Fort +5, Ref +11, Will +2 Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11 Listen +5, Spot +6 Dodge, Improved Initiative,B, Mobility, Spring Attack, Weapon FinesseB Elemental Plane of Fire Solitary 5 None Usually neutral 9–15 HD (Large) —
+(Fire, Extraplanar) (Fire, Extraplanar) (Fire, Extraplanar)
 
 |  | Fire Elemental, Huge<br>Huge Elemental | Fire Elemental, Greater<br>Huge Elemental | Fire Elemental, Elder<br>Huge Elemental |
 | --- | --- | --- | --- |
@@ -8420,40 +8326,23 @@ vulnerability to cold Fort +5, Ref +11, Will +2 Str 14, Dex 21, Con 16, Int 6, W
 | Full Attack: | 2 slams +17 melee (2d8+4 plus 2d8 fire) | 2 slams +22 melee (2d8+5 plus 2d8 fire) | 2 slams +26 melee (2d8+6 plus 2d8 fire) |
 | Space/Reach: | 15 ft./15 ft. | 15 ft./15 ft. | 15 ft./15 ft. |
 | Special Attacks: | Burn | Burn | Burn |
-| Special Qualities: | Damage reduction 5/–, darkvision 60 ft., elemental traits, | Damage reduction 10/–, darkvision 60 ft., elemental traits, | Damage reduction 10/–, darkvision 60 ft., elemental traits, |
+| Special Qualities: | Damage reduction 5/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold | Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold | Damage reduction 10/–, darkvision 60 ft., elemental traits, immunity to fire, vulnerability to cold |
+| Saves: | Fort +9, Ref +17, Will +7 | Fort +11, Ref +20, Will +9 | Fort +14, Ref +23, Will +10 |
+| Abilities: | Str 18, Dex 25, Con 18, Int 6, Wis 11, Cha 11 | Str 20, Dex 27, Con 18, Int 6, Wis 11, Cha 11 | Str 22, Dex 29, Con 18, Int 6, Wis 11, Cha 11 |
+| Skills: | Listen +11, Spot +12 | Listen +14, Spot +14 | Listen +28, Spot +29 |
+| Feats: | Alertness, Combat Reflexes, Dodge, Improved Initiative B , Iron Will, Mobility, Spring Attack, Weapon Finesse B | Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative B , Iron Will, Mobility, Spring Attack, Weapon Finesse B , Weapon Focus (slam) | Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative B , Great Fortitude, Iron Will, Mobility, Spring Attack, Weapon Finesse B , Weapon Focus (slam) |
+| Environment: | Elemental Plane of Fire | Elemental Plane of Fire | Elemental Plane of Fire |
+| Organization: Challenge Rating: | Solitary 7 | Solitary 9 | Solitary 11 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Usually neutral | Usually neutral |
+| Advancement: | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
+| Level Adjustment: | — | — | — |
 
-(Fire, Extraplanar)
+(Fire, Extraplanar) (Fire, Extraplanar) (Fire, Extraplanar)
 
-immunity to fire, vulnerability to cold
+Combat A water elemental prefers to fight in a large body of water where it can disappear beneath the waves and suddenly swell up A water elemental can be a serious threat to a ship that behind its opponents.
 
-| Saves: | Fort +9, Ref +17, Will +7 |
-| --- | --- |
-| Abilities: | Str 18, Dex 25, Con 18, |
-|  | Int 6, Wis 11, Cha 11 |
-| Skills: | Listen +11, Spot +12 |
-| Feats: | Alertness, Combat Reflexes, |
-|  | Dodge, Improved Initiative B, |
-|  | Iron Will, Mobility, Spring Attack, |
-|  | Weapon FinesseB |
-| Environment: | Elemental Plane of Fire |
-| Organization: | Solitary |
-| Challenge Rating: | 7 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 17–20 HD (Huge) |
-| Level Adjustment: | — |
-
-(Fire, Extraplanar)
-
-immunity to fire, vulnerability to cold Fort +11, Ref +20, Will +9 Str 20, Dex 27, Con 18, Int 6, Wis 11, Cha 11 Listen +14, Spot +14 Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative B, Iron Will, Mobility, Spring Attack, Weapon FinesseB, Weapon Focus (slam) Elemental Plane of Fire Solitary 9 None Usually neutral 22–23 HD (Huge) —
-
-(Fire, Extraplanar)
-
-immunity to fire, vulnerability to cold Fort +14, Ref +23, Will +10 Str 22, Dex 29, Con 18, Int 6, Wis 11, Cha 11 Listen +28, Spot +29 Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative B, Great Fortitude, Iron Will, Mobility, Spring Attack, Weapon FinesseB, Weapon Focus (slam) Elemental Plane of Fire Solitary 11 None Usually neutral 25–48 HD (Huge) —
-
-Combat A water elemental prefers to fight in a large body of water where it can disappear beneath the waves and suddenly swell behind its opponents.
-
-Water Mastery (Ex): A water elemental gains a +1 bonus attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground,
+Water Mastery (Ex): A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground,
 
 |  | Water Elemental, Small<br>Small Elemental | Water Elemental, Medium<br>Medium Elemental | Water Elemental, Large<br>Large Elemental |
 | --- | --- | --- | --- |
@@ -8478,7 +8367,7 @@ Water Mastery (Ex): A water elemental gains a +1 bonus attack and damage rolls i
 | Advancement: | 3 HD (Small) | 5–7 HD (Medium) | 9–15 HD (Large) |
 | Level Adjustment: | — | — | — |
 
-(Water, Extraplanar)
+(Water, Extraplanar) (Water, Extraplanar) (Water, Extraplanar)
 
 |  | Water Elemental, Huge<br>Huge Elemental | Water Elemental, Greater<br>Huge Elemental | Water Elemental, Elder<br>Huge Elemental |
 | --- | --- | --- | --- |
@@ -8495,36 +8384,18 @@ Water Mastery (Ex): A water elemental gains a +1 bonus attack and damage rolls i
 | Saves: | Fort +15, Ref +9, Will +7 | Fort +17, Ref +14, Will +9 | Fort +19, Ref +16, Will +10 |
 | Abilities: | Str 24, Dex 18, Con 21, Int 6, Wis 11, Cha 11 | Str 26, Dex 20, Con 21, Int 8, Wis 11, Cha 11 | Str 28, Dex 22, Con 21, Int 10, Wis 11, Cha 11 |
 | Skills: | Listen +11, Spot +12 | Listen +14, Spot +14 | Listen +29, Spot +29 |
-| Feats: | Alertness, Cleave, Great Cleave, Power Attack, Improved Bull | Alertness, Cleave, Great Cleave, Improved Bull Rush, Improved | Alertness, Cleave, Great Cleave, Improved Critical (slam), Improved |
+| Feats: | Alertness, Cleave, Great Cleave, Power Attack, Improved Bull Rush, Iron Will | Alertness, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack | Alertness, Cleave, Great Cleave, Improved Critical (slam), Improved Bull Rush, Improved Sunder, Iron Will, Iron Will, Lightning Reflexes, Power Attack |
+| Environment: | Elemental Plane of Water | Elemental Plane of Water | Elemental Plane of Water |
+| Organization: Challenge Rating: | Solitary 7 | Solitary 9 | Solitary 11 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Usually neutral | Usually neutral |
+| Advancement: | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
 
-(Water, Extraplanar)
+(Water, Extraplanar) (Water, Extraplanar) (Water, Extraplanar)
 
-Rush, Iron Will
+the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
 
-| Environment: | Elemental Plane of Water |
-| --- | --- |
-| Organization: | Solitary |
-| Challenge Rating: | 7 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 17–20 HD (Huge) |
-
-the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.) up A water elemental can be a serious threat to a ship that crosses its path. An elemental can easily overturn small craft (5 on feet of length per Hit Die of the elemental) and stop larger vessels (10 feet long per HD). Even large ships (20 feet long per HD) can be slowed to half speed.
-
-(Water, Extraplanar) (Water, Extraplanar)
-
-(Water, Extraplanar) (Water, Extraplanar)
-
-| Sunder, Iron Will, Lightning | Bull Rush, Improved Sunder, Iron Will, |
-| --- | --- |
-| Reflexes, Power Attack | Iron Will, Lightning Reflexes, |
-|  | Power Attack |
-| Elemental Plane of Water | Elemental Plane of Water |
-| Solitary | Solitary |
-| 9 | 11 |
-| None | None |
-| Usually neutral | Usually neutral |
-| 22–23 HD (Huge) | 25–48 HD (Huge) |
+crosses its path. An elemental can easily overturn small craft (5 feet of length per Hit Die of the elemental) and stop larger vessels (10 feet long per HD). Even large ships (20 feet long per HD) can be slowed to half speed.
 
 Drench (Ex): The elemental’s touch puts out torches, campfires, exposed lanterns, and other open flames of nonmagical origin if these are of Large size or smaller. The creature can dispel magical fire it touches as dispel magic (caster level equals elemental’s HD).
 
@@ -8605,31 +8476,13 @@ Elf Traits (Ex): Elves possess the following racial traits.
 | Abilities: | Str 13, Dex 13, Con 10, Int 10, Wis 9, Cha 8 | Str 13, Dex 13, Con 10, Int 12, Wis 9, Cha 10 |
 | Skills: | Hide +1, Listen +2, Search +3, Spot +2 | Hide +0, Listen +2, Search +4, Spot +3 |
 | Feats: | Weapon Focus (longbow) | Weapon Focus (rapier) |
-| Environment: | Temperate forest (Half-elf: Temperate forests) | Underground |
+| Environment: | Temperate forest (Half-elf: Temperate forests) (Aquatic: Temperate aquatic) (Gray: Temperate mountains) (Wild: Warm forests) (Wood: Temperate forests) | Underground |
+| Organization: Challenge Rating: | Squad (2–4), company (11–20 plus 2 3rd-level sergeants and 1 leader of 3rd–6th level), or band (30–100 plus 20% noncombatants plus 1 3rd-level sergeant per 10 adults, 5 5th-level lieutenants, and 3 7th-level captains) 1/2 | Squad (2–4), patrol (5–8 plus 2 2nd-level sergeants and 1 leader of 3rd–6th level), or band (20–50 plus 10% noncombatants plus 1 2nd-level sergeant per 5 adults, 2d4 6th-level lieutenants, and 1d4 9th-level captains) 1 (see text) |
+| Treasure: | Standard | Standard |
+| Alignment: | Usually chaotic good (Wood: Usually neutral) | Usually neutral evil |
+| Advancement: Level Adjustment: | By character class +0 | By character class +2 |
 
-(Aquatic: Temperate aquatic) (Gray: Temperate mountains) (Wild: Warm forests) (Wood: Temperate forests)
-
-3rd-level
-
-Organization: Squad (2–4), company (11–20 plus 2 sergeants and 1 leader of 3rd–6th level), (30–100 plus 20% noncombatants plus 1
-
-Squad (2–4), patrol (5–8 plus 2 2nd-level sergeants and
-
-| or band | 1 leader of 3rd–6th level), or band (20–50 plus 10% |
-| --- | --- |
-| 3rd-level | noncombatants plus 1 2nd-level sergeant per 5 adults, |
-
-lieutenants,
-
-sergeant per 10 adults, 5 5th-level and 3 7th-level captains)
-
-| Challenge Rating: | 1/2 |
-| --- | --- |
-| Treasure: | Standard |
-| Alignment: | Usually chaotic good<br>(Wood: Usually neutral) |
-| Advancement: | By character class |
-| Level Adjustment: | +0 |
-| — +2 racial bonus<br>who merely passes within 5 feet of a secret or concealed door is<br>entitled to a Search check to notice it as if she were actively look-<br>ing for it. | on Listen, Search, and Spot checks. An elf |
+- +2 racial bonus on Listen, Search, and Spot checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it.
 
 —Automatic Languages: Common, Elven. Bonus Languages: Draconic, Gnoll, Gnome, Goblin, Orc, Sylvan.
 
@@ -8643,21 +8496,7 @@ Elves believe that independence and freedom for the individual are more importan
 
 Elves live in harmony with nature, building temporary camps that blend into the trees—or are in the branches of the trees, away from prying eyes. They frequently have animal guardians or giant eagles watching their homes. An elven settlement contains noncombatants (mostly children) equal to 20% of the fighting population. Elf society is egalitarian, and males or females may be found in almost any role.
 
-Their long life span gives elves a patient perspective and allows them to take pleasure in the enduring beauty of the natural world. They don’t see the point in short-term gains and instead learn things that will provide joy for years to come, such
-
-2d4 6th-level lieutenants, and 1d4 9th-level captains)
-
-1 (see text)
-
-Standard
-
-Usually neutral evil
-
-By character class
-
-+2
-
-as stories, music, art, and dance. Treasures such as elven music and crafts disguise the fact that elves are dedicated warriors determined to check the spread of evil in the forests.
+Their long life span gives elves a patient perspective and allows them to take pleasure in the enduring beauty of the natural world. They don’t see the point in short-term gains and instead learn things that will provide joy for years to come, such as stories, music, art, and dance. Treasures such as elven music and crafts disguise the fact that elves are dedicated warriors determined to check the spread of evil in the forests.
 
 Elves eat little, and although they are omnivorous, they eat more plants than meat. This is partly because of their affinity with nature (they believe a harvested plant causes less disruption to nature than a slain animal) and partly because their fondness for roving requires food that is preserved more easily.
 
@@ -9188,19 +9027,35 @@ Workers are the lowest-ranking and most common formians. They exist only to serv
 
 While workers cannot speak, they can convey simple concepts (such as danger) by body movements. Through the hive mind, however, they can communicate just fine—although their intelligence still limits the concepts that they can grasp.
 
-A worker is about 3 feet long and about 2-1/2 feet high at the front. It weighs about 60 pounds. Its hands are suitable only for Warriors rank only slightly above workers. They communimanual labor.
+A worker is about 3 feet long and about 2-1/2 feet high at the front. It weighs about 60 pounds. Its hands are suitable only for manual labor.
 
-Combat A warrior is about is about 5 feet long and about 4-1/2 feet high Formian workers fight only to defend their hive-cities, using their mandibled bite.
+Combat Formian workers fight only to defend their hive-cities, using their mandibled bite.
 
-A formian worker’s natural weapons, as well as any weapons it Combat wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
+A formian worker’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
 
-Cure Serious Wounds (Sp): Eight workers together can heal a creature’s wounds as though using the cure serious wounds spell A formian warrior’s natural weapons, as well as any weapons it (caster level 7th). This is a full-round action for all eight workers.
+Cure Serious Wounds (Sp): Eight workers together can heal a creature’s wounds as though using the cure serious wounds spell (caster level 7th). This is a full-round action for all eight workers.
 
-Make Whole (Sp): Three workers together can repair an object as though using the make whole spell (caster level 7th). This is a full- Poison (Ex): Injury, Fortitude DC 14, initial and secondary round action for all three workers.
+Make Whole (Sp): Three workers together can repair an object as though using the make whole spell (caster level 7th). This is a fullround action for all three workers.
 
-## WARRIOR TASKMASTER
+## WARRIOR
 
 This creature is about the size of a pony. It looks like an ant, but holds its head and thorax upright. Its mouth features powerful-looking mandibles. The creature has humanlike shoulders and arms ending in powerful hands with sharp claws. Its abdomen bears a stinger.
+
+Formian warriors exist only to fight.
+
+Warriors rank only slightly above workers. They communicate through the hive mind to convey battle plans and make reports to their commanders. They cannot speak otherwise.
+
+A warrior is about is about 5 feet long and about 4-1/2 feet high at the front. It weighs about 180 pounds.
+
+Combat Warriors are wicked combatants, using claws, bite, and a poisonous sting all at once. Through the hive mind, they attack with coordinated and extremely efficient tactics.
+
+A formian warrior’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
+
+Poison (Ex): Injury, Fortitude DC 14, initial and secondary damage 1d6 Str. The save DC is Constitution-based.
+
+## TASKMASTER
+
+This creature is about the size of a pony. It looks like an ant, but holds its head and thorax upright. It does not appear to have a mouth. The creature has humanlike shoulders and arms ending in powerful hands with sharp claws. Its abdomen bears a stinger.
 
 |  | Formian Worker<br>Small Outsider | Formian Warrior<br>Medium Outsider | Formian Taskmaster<br>Medium Outsider |
 | --- | --- | --- | --- |
@@ -9210,45 +9065,25 @@ This creature is about the size of a pony. It looks like an ant, but holds its h
 | Armor Class: | 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15 | 18 (+3 Dex, +5 natural), touch 13, flat-footed 15 | 19 (+3 Dex, +6 natural), touch 13, flat-footed 16 |
 | Base Attack/Grapple: | +1/–2 | +4/+7 | +6/+10 |
 | Attack: | Bite +3 melee (1d4+1) | Sting +7 melee (2d4+3 plus poison) | Sting +10 melee (2d4+4 plus poison) |
-| Full Attack: | Bite +3 melee (1d4+1) | Sting +7 melee (2d4+3 plus poison) and 2 claws +5 melee (1d6+1) and | Sting +10 melee (2d4+4 plus poison) and |
-
-(Lawful, Extraplanar) (Lawful, Extraplanar) (Lawful, Extraplanar)
-
-|  |  | bite +5 melee (1d4+1) | 2 claws +8 melee (1d6+2) |
-| --- | --- | --- | --- |
+| Full Attack: | Bite +3 melee (1d4+1) | Sting +7 melee (2d4+3 plus poison) and 2 claws +5 melee (1d6+1) and bite +5 melee (1d4+1) | Sting +10 melee (2d4+4 plus poison) and 2 claws +8 melee (1d6+2) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 5 ft./5 ft. |
-| Special Attacks: | — | Poison | Dominate monster, dominated<br>creature, poison |
-| Special Qualities: | Cure serious wounds, hive mind,<br>immunity to poison, petrification,<br>and cold, make whole, resistance to<br>electricity 10, fire 10, and sonic 10 | Hive mind, immunity to poison,<br>petrification, and cold, resistance to<br>electricity 10, fire 10, and sonic 10,<br>spell resistance 18 | Hive mind, immunity to poison,<br>petrification, and cold, resistance<br>to electricity 10, fire 10, and<br>sonic 10, spell resistance 21,<br>telepathy 100 ft. |
+| Special Attacks: | — | Poison | Dominate monster, dominated creature, poison |
+| Special Qualities: | Cure serious wounds, hive mind, immunity to poison, petrification, and cold, make whole, resistance to electricity 10, fire 10, and sonic 10 | Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 18 | Hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 21, telepathy 100 ft. |
 | Saves: | Fort +3, Ref +4, Will +2 | Fort +6, Ref +7, Will +5 | Fort +7, Ref +8, Will +8 |
-| Abilities: | Str 13, Dex 14, Con 13, | Str 17, Dex 16, Con 14, | Str 18, Dex 16, Con 14, |
-|  | Int 6, Wis 10, Cha 9 | Int 10, Wis 12, Cha 11 | Int 11, Wis 16, Cha 19 |
-| Skills: | Climb +10, Craft (any one) +5, | Climb +10, Hide +10, Jump +14, | Climb +13, Diplomacy +6, |
-|  | Hide +6, Listen +4, Search +2, | Listen +8, Move Silently +10, | Hide +12, Intimidate +13, Listen +12, |
-|  | Spot +4 | Search +7, Spot +8, Survival +1<br>(+3 following tracks), Tumble +12 | Move Silently +12, Search +9,<br>Sense Motive +12, Spot +12, |
-|  |  |  | Survival +3 (+5 following tracks) |
-| Feats: | Skill Focus (Craft [selected skill]) | Dodge, Multiattack | Dodge, Improved Initiative, |
-|  |  |  | Multiattack |
+| Abilities: | Str 13, Dex 14, Con 13, Int 6, Wis 10, Cha 9 | Str 17, Dex 16, Con 14, Int 10, Wis 12, Cha 11 | Str 18, Dex 16, Con 14, Int 11, Wis 16, Cha 19 |
+| Skills: | Climb +10, Craft (any one) +5, Hide +6, Listen +4, Search +2, Spot +4 | Climb +10, Hide +10, Jump +14, Listen +8, Move Silently +10, Search +7, Spot +8, Survival +1 (+3 following tracks), Tumble +12 | Climb +13, Diplomacy +6, Hide +12, Intimidate +13, Listen +12, Move Silently +12, Search +9, Sense Motive +12, Spot +12, Survival +3 (+5 following tracks) |
+| Feats: | Skill Focus (Craft [selected skill]) | Dodge, Multiattack | Dodge, Improved Initiative, Multiattack |
 | Environment: | Clockwork Nirvana of Mechanus | Clockwork Nirvana of Mechanus | Clockwork Nirvana of Mechanus |
-| Organization: | Team (2–4) or crew (7–18) | Solitary, team (2–4), or troop (6–11) | Solitary (1 plus 1 dominated<br>creature) or conscription team<br>(2–4 plus 1 dominated creature<br>per team member) |
-| Challenge Rating: | 1/2 | 3 | 7 |
+| Organization: Challenge Rating: | Team (2–4) or crew (7–18) 1/2 | Solitary, team (2–4), or troop (6–11) 3 | Solitary (1 plus 1 dominated creature) or conscription team (2–4 plus 1 dominated creature per team member) 7 |
 | Treasure: | None | None | Standard |
 | Alignment: | Always lawful neutral | Always lawful neutral | Always lawful neutral |
-| Advancement: | 2–3 HD (Medium) | 5–8 HD (Medium); | 7–9 HD (Medium); |
-|  |  | 9–12 HD (Large) | 10–12 HD (Large) |
+| Advancement: | 2–3 HD (Medium) | 5–8 HD (Medium); 9–12 HD (Large) | 7–9 HD (Medium); 10–12 HD (Large) |
 
-Formian warriors exist only to fight.
+(Lawful,
 
-cate through the hive mind to convey battle plans and make reports to their commanders. They cannot speak otherwise.
+(Lawful, Extraplanar)
 
-at the front. It weighs about 180 pounds.
-
-Warriors are wicked combatants, using claws, bite, and a poisonous sting all at once. Through the hive mind, they attack with coordinated and extremely efficient tactics.
-
-wields, are treated as lawful-aligned for the purpose of overcoming damage reduction.
-
-damage 1d6 Str. The save DC is Constitution-based.
-
-This creature is about the size of a pony. It looks like an ant, but holds its head and thorax upright. It does not appear to have a mouth. The creature has humanlike shoulders and arms ending in powerful hands with sharp claws. Its abdomen bears a stinger.
+Extraplanar) (Lawful, Extraplanar)
 
 |  | Formian Myrmarch<br>Large Outsider | Formian Queen<br>Large Outsider |
 | --- | --- | --- |
@@ -9261,44 +9096,21 @@ This creature is about the size of a pony. It looks like an ant, but holds its h
 | Full Attack: | Sting +15 melee (2d4+4 plus poison) and bite +13 melee (2d6+2); or javelin +15/+10 ranged (1d6+4) | — |
 | Space/Reach: | 10 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | Poison, spell-like abilities | Spell-like abilities, spells |
-| Special Qualities: | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, |
+| Special Qualities: | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 25 | Fast healing 2, hive mind, immunity to poison, petrification, and cold, resistance to electricity 10, fire 10, and sonic 10, spell resistance 30, telepathy |
+| Saves: | Fort +12, Ref +12, Will +11 | Fort +19, Ref —, Will +19 |
+| Abilities: | Str 19, Dex 18, Con 18, Int 16, Wis 16, Cha 17 | Str —, Dex —, Con 20, Int 20, Wis 20, Cha 21 |
+| Skills: | Climb +19, Concentration +18, Diplomacy +20, Hide +15, Knowledge (any one) +18, Listen +18, Move Silently +19, Search +18, Sense Motive +18, Spot +18, Survival +3 (+5 following tracks) | Appraise +28, Bluff +28, Concentration +28, Diplomacy +32, Disguise +5 (+7 acting), Intimidate +30, Knowledge (any three) +28, Listen +30, Sense Motive +28, Spellcraft +28 (+30 scrolls), Spot +30, Use Magic Device +28 (+30 scrolls) |
+| Feats: | Dodge, Improved Initiative, Mobility, Multiattack, Spring Attack | Alertness, Eschew Materials B , Great Fortitude, Improved Counterspell, Iron Will, item creation feat (any one), Maximize Spell, Spell Focus (enchantment) |
+| Environment | Clockwork Nirvana of Mechanus | Clockwork Nirvana of Mechanus |
+| Organization: Challenge Rating: | Solitary, team (2–4), or platoon (1 plus 7–18 workers and 6–11 warriors) 10 | Hive (1 plus 100–400 workers, 11–40 warriors, 4–7 taskmasters with 1 dominated creature each, and 5–8 myrmarchs) 17 |
+| Treasure: | Standard | Double standard |
+| Alignment: | Always lawful neutral | Always lawful neutral |
+| Advancement: | 13–18 HD (Large); 19–24 HD (Huge) | 21–30 HD (Huge); 31–40 HD (Gargantuan) |
+| Level Adjustment: | — | — |
 
 (Lawful, Extraplanar)
 
-fire 10, and sonic 10, spell resistance 25
-
-| Saves: | Fort +12, Ref +12, Will +11 |
-| --- | --- |
-| Abilities: | Str 19, Dex 18, Con 18, Int 16, Wis 16, Cha |
-| Skills: | Climb +19, Concentration +18, Diplomacy |
-
-Hide +15, Knowledge (any one) +18, Listen Move Silently +19, Search +18, Sense Motive Spot +18, Survival +3 (+5 following tracks)
-
-| Feats: | Dodge, Improved Initiative, Mobility, |
-| --- | --- |
-|  | Spring Attack |
-| Environment | Clockwork Nirvana of Mechanus |
-| Organization: | Solitary, team (2–4), or platoon (1 plus<br>7–18 workers and 6–11 warriors) |
-| Challenge Rating: | 10 |
-| Treasure: | Standard |
-| Alignment: | Always lawful neutral |
-| Advancement: | 13–18 HD (Large); 19–24 HD (Huge) |
-| Level Adjustment: | — |
-| Taskmasters resemble<br>mouth at all, in fact. These formians communicate only telepathi-<br>cally and derive sustenance from the mental energies of those<br>they dominate. | warriors with no mandibles—no apparent |
-
-(Lawful, Extraplanar)
-
-fire 10, and sonic 10, spell resistance 30, telepathy Fort +19, Ref —, Will +19
-
-| 17 | Str —, Dex —, Con 20, Int 20, Wis 20, Cha 21 |
-| --- | --- |
-| +20, | Appraise +28, Bluff +28, Concentration +28, |
-| +18, | Diplomacy +32, Disguise +5 (+7 acting), Intimidate +30, |
-| +18, | Knowledge (any three) +28, Listen +30, Sense Motive |
-
-+28, Spellcraft +28 (+30 scrolls), Spot +30, Use Magic Device +28 (+30 scrolls) Alertness, Eschew MaterialsB, Great Fortitude, Improved
-
-Multiattack,
+Taskmasters resemble warriors with no mandibles—no apparent mouth at all, in fact. These formians communicate only telepathically and derive sustenance from the mental energies of those they dominate.
 
 A taskmaster’s duty is to gather and control nonformians for integration into the hive. Put simply, taskmasters enslave other creatures. They do not enjoy controlling others but believe it is the only efficient way to spread the hive to all places, a desirable end for all rational creatures. If a taskmaster can manage to “conscript” a laborer without using its dominate monster ability, it will do so. Those few souls who have escaped refer to formian hivecities as “work pits.” While formians are not cruel, they are still emotionless—and pitiless.
 
@@ -9312,25 +9124,7 @@ Dominate Monster (Su): A taskmaster can use a dominate monster ability as the sp
 
 Dominated Creature (Ex): A taskmaster is never encountered
 
-Counterspell, Iron Will, item creation feat (any one),
-
-Maximize Spell, Spell Focus (enchantment)
-
-Clockwork Nirvana of Mechanus
-
-Hive (1 plus 100–400 workers,
-
-11–40 warriors, 4–7 taskmasters with 1 dominated creature each, and 5–8 myrmarchs)
-
-17
-
-Double standard
-
-Always lawful neutral
-
-21–30 HD (Huge); 31–40 HD (Gargantuan)
-
-—
+(Lawful, Extraplanar)
 
 alone. One dominated nonformian creature always accompanies it (choose or determine randomly any creature of CR 4).
 
@@ -9711,43 +9505,55 @@ Noble Djinn Some djinn (1% of the total population) are noble. A noble djinni ca
 
 ## EFREETI
 
-This being looks like a mighty giant with brick-red skin, fiery eyes, small horns, and jutting tusks.
+Large Outsider (Extraplanar, Fire)
 
-The efreet (singular efreeti) are genies from the Elemental Plane of Fire. They are said to be made of basalt, bronze, and congealed flames.
+Hit Dice: 10d8+20 (65 hp)
 
-Efreet are infamous for their hatred of servitude, desire for revenge, cruel nature, and ability to beguile and mislead. Their primary home is the fabled City of Brass, but there are many efreet outposts throughout the Elemental Plane of Fire, military stations for watching or harassing others on the plane. Efreet are enemies of the djinn and attack them whenever they meet.
+Initiative: +7
 
-The efreet are ruled by a grand sultan who makes his home in
+Speed: 20 ft. (4 squares), fly
 
-|  | (Extra-<br>Fire) |
-| --- | --- |
-| Hit Dice: | 10d8+20 (65 hp) |
-| Initiative: | +7 |
-| Speed: 40 ft. | ft. (4 squares), fly and by six great |
-| Armor Class: natural), | 18 (–1 size, +3 Dex, +6 touch 12, flat-footed 15 |
-| Base Attack/Grapple: | +10/+20 |
-| Attack: plus | +15 melee (1d8+6 fire) |
-| Full Attack: slams | 2 The City of |
+40 ft. (perfect)
 
-Large Outsider planar,
+Armor Class: 18 (–1 size, +3 Dex, +6 natural), touch 12, flat-footed 15
 
-Djinni
+Base Attack/Grapple: +10/+20
 
-melee (1d8+6 plus 1d6 fire)
+Attack: Slam +15 melee (1d8+6 plus 1d6 fire)
 
-Space/Reach: 10 ft./ 10 ft.
+Full Attack: 2 Djinni slams +15 melee (1d8+6 plus 1d6 fire)
+
+Space/Reach: 10 ft./
+
+10 ft.
 
 Special Attacks: Change size, heat, spell-like abilities
 
-Special Qualities: Darkvision 60 ft., immunity to fire, plane shift, telepathy 100 ft., vulnerability to cold
+Special Qualities:
+
+Darkvision 60 ft., immunity to fire, plane shift, telepathy 100 ft., vulnerability to cold
 
 Saves: Fort +9, Ref +10, Will +9
 
 Abilities: Str 23, Dex 17, Con 14, Int 12, Wis 15, Cha 15
 
-Skills: Bluff +15, Craft (any one) +14, Concentration +15, Diplomacy +6, Disguise +2 (+4 acting), Intimidate +17, Listen +15, Move Silently +16, Sense Motive +15, Spellcraft +14, Spot +15
+Skills: Bluff +15, Craft
 
-Feats: Combat Casting, Combat Reflexes, Dodge, Improved InitiativeB, Quicken Spell- Like Ability (scorching ray)
+(any one) +14, Concentration
+
++15, Diplomacy +6, Disguise
+
++2 (+4 acting), Intimidate +17,
+
+Listen +15, Move Silently +16,
+
+Sense Motive +15, Spellcraft +14,
+
+Spot +15
+
+Feats: Combat Casting, Combat Reflexes, Dodge, Improved InitiativeB, Quicken Spell-
+
+Like Ability (scorching ray)
 
 Environment: Elemental Plane of Fire
 
@@ -9763,11 +9569,13 @@ Advancement: 11–15 HD (Large); 16–30 HD (Huge)
 
 Level Adjustment: —
 
-the City of Brass. He is advised by a variety of beys, amirs, and maliks concerning actions on the plane,
+This being looks like a mighty giant with brick-red skin, fiery eyes, small horns, and jutting tusks.
 
-pashas who deal with e f r e e t business on the Material Plane.
+The efreet (singular efreeti) are genies from the Elemental Plane of Fire. They are said to be made of basalt, bronze, and congealed flames.
 
-Brass is a huge citadel that is home to the majority of efreet. It hovers in the Efreeti hot regions of the plane and is bordered by seas and lakes of glowing magma. The city sits upon a hemisphere of glowing brass some 40 miles in diameter. From the upper towers rise the minarets of the great bastion of the sultan’s palace, which is said to hold vast riches. The city’s population far outnumbers that of any of the great cities of the Material Plane.
+Efreet are infamous for their hatred of servitude, desire for revenge, cruel nature, and ability to beguile and mislead. Their primary home is the fabled City of Brass, but there are many efreet outposts throughout the Elemental Plane of Fire, military stations for watching or harassing others on the plane. Efreet are enemies of the djinn and attack them whenever they meet.
+
+The efreet are ruled by a grand sultan who makes his home in the City of Brass. He is advised by a variety of beys, amirs, and maliks concerning actions on the plane, and by six great pashas who deal with e f r e e t business on the Material Plane. The City of Brass is a huge citadel that is home to the majority of efreet. It hovers in the Efreeti hot regions of the plane and is bordered by seas and lakes of glowing magma. The city sits upon a hemisphere of glowing brass some 40 miles in diameter. From the upper towers rise the minarets of the great bastion of the sultan’s palace, which is said to hold vast riches. The city’s population far outnumbers that of any of the great cities of the Material Plane.
 
 An efreeti stands about 12 feet tall and weighs about 2,000 pounds.
 
@@ -10309,30 +10117,22 @@ Fire giants like to take captives. For each ten adult giants giant Frost giant i
 | Speed: | 40 ft. (8 squares) | 30 ft. in +2 full plate armor (6 squares); base speed 40 ft. |
 | Armor Class: | 21 (–1 size, –1 Dex, +9 natural, +4 chain shirt) touch 8, flat-footed 21 | 29 (–1 size, +1 Dex, +9 natural, +10 +2 full plate armor ) touch 10, flat-footed 28 |
 | Base Attack/Grapple: | +10/+23 | +18/+33 |
-| Attack: | Greataxe +18 melee (3d6+13/ × 3) or slam +18 melee (1d4+9) or rock | +2 frost greataxe +30 melee (3d6+18/ × 3 plus 1d6 cold) or slam +28 melee (1d4+11) or rock +18 ranged (2d6+11) |
-
-+9 ranged (2d6+9)
-
-| Full Attack: | Huge greataxe +18/+13 melee<br>(3d6+13/×3) or 2 slams +18 melee<br>(1d4+9) or rock +9 ranged (2d6+9) |
-| --- | --- |
-| Space/Reach: | 10 ft./10 ft. |
-| Special Attacks: | Rock throwing |
-| Special Qualities: | Immunity to cold, low-light vision,<br>rock catching, vulnerability to fire |
-| Saves: | Fort +14, Ref +3, Will +6 |
-| Abilities: | Str 29, Dex 9, Con 21, Int 10, Wis 14, Cha 11 |
-| Skills: | Climb +13, Craft (any one) +6, |
-|  | Intimidate +6, Jump +17, Spot +12 |
-| Feats: | Cleave, Great Cleave, Improved |
-|  | Overrun, Improved Sunder, Power Attack |
-| Environment | Cold mountains |
-| Organization: | Solitary, gang (2–5), band (6–9 plus 35%<br>noncombatants plus 1 adept or cleric of |
-|  | 1st or 2nd level), hunting/raiding party (6–9<br>plus 35% noncombatants plus 1 adept or<br>sorcerer of 3rd–5th level plus 2–4 winter<br>and 2–3 ogres), or tribe (21–30 plus 1 adept,<br>cleric, or sorcerer of 6th or 7th level plus |
-|  | 12–30 winter wolves, 12–22 ogres,<br>and 1–2 young white dragons) |
-| Challenge Rating: | 9 |
-| Treasure: | Standard |
-| Alignment: | Often chaotic evil |
-| Advancement: | By character class |
-| Level Adjustment: | +4 |
+| Attack: | Greataxe +18 melee (3d6+13/ × 3) or slam +18 melee (1d4+9) or rock +9 ranged (2d6+9) | +2 frost greataxe +30 melee (3d6+18/ × 3 plus 1d6 cold) or slam +28 melee (1d4+11) or rock +18 ranged (2d6+11) |
+| Full Attack: | Huge greataxe +18/+13 melee (3d6+13/ × 3) or 2 slams +18 melee (1d4+9) or rock +9 ranged (2d6+9) | +2 frost greataxe +30/+25/+20/+15 melee (3d6+18/ × 3 plus 1d6 cold) or 2 slams +28 melee (1d4+11) or rock +18 ranged (2d6+11) |
+| Space/Reach: | 10 ft./10 ft. | 10 ft./10 ft. |
+| Special Attacks: | Rock throwing | Rock throwing, smite good, sneak attack +2d6 |
+| Special Qualities: | Immunity to cold, low-light vision, rock catching, vulnerability to fire | Aura of despair, aura of evil, command undead, dark blessing, detect good, immunity to cold, low-light vision, poison use, resistance to fire 10, rock catching, vulnerability to fire |
+| Saves: | Fort +14, Ref +3, Will +6 | Fort +25, Ref +13, Will +13 |
+| Abilities: | Str 29, Dex 9, Con 21, Int 10, Wis 14, Cha 11 | Str 32, Dex 12, Con 22, Int 10, Wis 12, Cha 18 |
+| Skills: | Climb +13, Craft (any one) +6, Intimidate +6, Jump +17, Spot +12 | Climb +17, Hide +2, Jump +17, Knowledge (religion) +2, Ride +11, Spot +5 |
+| Feats: | Cleave, Great Cleave, Improved Overrun, Improved Sunder, Power Attack | Cleave, Great Cleave, Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Quick Draw |
+| Environment | Cold mountains | Cold mountains |
+| Organization: | Solitary, gang (2–5), band (6–9 plus 35% noncombatants plus 1 adept or cleric of 1st or 2nd level), hunting/raiding party (6–9 plus 35% noncombatants plus 1 adept or sorcerer of 3rd–5th level plus 2–4 winter wolves and 2–3 ogres), or tribe (21–30 plus 1 adept, cleric, or sorcerer of 6th or 7th level plus 12–30 winter wolves, 12–22 ogres, and 1–2 young white dragons) | Solitary or with tribe |
+| Challenge Rating: | 9 | 17 |
+| Treasure: | Standard | Standard |
+| Alignment: | Often chaotic evil | Always chaotic evil |
+| Advancement: | By character class | By character class |
+| Level Adjustment: | +4 | — |
 
 that the lair has 1d2 captives. These prisoners can be any sort of creature.
 
@@ -10348,17 +10148,15 @@ A frost giant’s hair can be light blue or dirty yellow, and its eyes usually m
 
 An adult male is about 15 feet tall and weighs about 2,800 pounds. Females are slightly shorter and lighter, but otherwise identical with males. Frost giants can live to be 250 years old. A frost giant’s bag usually contains 1d4+1 throwing rocks, 3d4 mundane items, and the giant’s personal wealth. Everything in a frost giant’s bag is old, worn, dirty, and smelly, making the identification of any valuable items difficult.
 
-+2 frost greataxe +30/+25/+20/+15 melee (3d6+18/×3 plus 1d6 cold) or 2 slams +28 melee (1d4+11) or rock +18 ranged (2d6+11) 10 ft./10 ft. Rock throwing, smite good, sneak attack +2d6 Aura of despair, aura of evil, command undead, dark blessing, detect good, immunity to cold, low-light vision, poison use, resistance to fire 10, rock catching, vulnerability to fire Fort +25, Ref +13, Will +13 Str 32, Dex 12, Con 22, Int 10, Wis 12, Cha 18 Climb +17, Hide +2, Jump +17, Knowledge (religion) +2, Ride +11, Spot +5 Cleave, Great Cleave, Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Quick Draw Cold mountains Solitary or with tribe
+Combat Frost giants usually start combat at a distance, throwing rocks until they run out of ammunition or the opponent closes, then wading in with their enormous battleaxes.
 
-wolves
-
-17 Standard Always chaotic evil By character class —
-
-Combat Frost giants usually start combat at a distance, throwing rocks until they run out of ammunition or the opponent closes, then wading in with their enormous battleaxes. A favorite tactic is to lay an ambush by hiding buried in the snow at the top of an icy or snowy slope, where opponents will have difficulty reaching them.
+A favorite tactic is to lay an ambush by hiding buried in the snow at the top of an icy or snowy slope, where opponents will have difficulty reaching them.
 
 Rock Throwing (Ex): The range increment is 120 feet for a frost giant’s thrown rocks.
 
-Frost Giant Society Frost giants live in frigid, arctic lands of glaciers and heavy snowfall. They make their lairs in crude castles or frigid caverns. Tribal leaders call themselves “jarl.” Frost giant groups depend on hunting and raiding, though they sometimes make trading and defensive alliances with neighboring giants. Frost giants like to take captives. For each ten adult giants in a tribe, there is a 20% chance that the lair has 1d2 captives. These prisoners can be any sort of creature.
+Frost Giant Society Frost giants live in frigid, arctic lands of glaciers and heavy snowfall. They make their lairs in crude castles or frigid caverns. Tribal leaders call themselves “jarl.” Frost giant groups depend on hunting and raiding, though they sometimes make trading and defensive alliances with neighboring giants.
+
+Frost giants like to take captives. For each ten adult giants in a tribe, there is a 20% chance that the lair has 1d2 captives. These prisoners can be any sort of creature.
 
 Frost Giant Characters Many groups of frost giants include clerics. A frost giant cleric has access to two of the following domains: Chaos, Destruction, Evil, or War (most choose Destruction or War, some choose both).
 
@@ -11036,16 +10834,15 @@ Githzerai characters possess the following racial traits.
 
 # GNOLL
 
-Medium
+Medium Humanoid (Gnoll)
 
-|  | Humanoid (Gnoll) |
-| --- | --- |
-| Hit Dice: | 2d8+2 (11 hp) |
-| Initiative: | +0 |
-| Speed: 30 | ft. (6 squares) |
-| Armor Class: natural, | 15 (+1 +2 leather |
+Hit Dice: 2d8+2 (11 hp)
 
-armor, +2 heavy steel shield), touch 10, flat-footed 15
+Initiative: +0
+
+Speed: 30 ft. (6 squares)
+
+Armor Class: 15 (+1 natural, +2 leather armor, +2 heavy steel shield), touch 10, flat-footed 15
 
 Base Attack/Grapple:
 
@@ -11227,16 +11024,10 @@ The information above is for rock gnomes, the most common variety. There are two
 | Skills: | Hide +3, Listen +1, Spot +1 | Hide +2, Listen +2, Spot +2 |
 | Feats: | Weapon Focus (light crossbow) | Toughness |
 | Environment: | Temperate hills (Forest gnomes: Temperate forests) | Underground |
-| Organization: | Company (2–4), squad (11–20 plus 1 leader of 3rd–6th level and 2 3rd-level lieutenants), | Company (2–4), squad (11–20 plus 1 leader of 3rd–6th level and 2 3rd-level lieutenants), |
-
-or band (30–50 plus 1 3rd-level sergeant 20 adults, 5 5th-level lieutenants, 3 7th-level captains, and 2–5 dire badgers)
-
-| Challenge Rating: | 1/2 |
-| --- | --- |
-| Treasure: | Standard |
-| Alignment: | Usually neutral good |
-| Advancement: | By character class |
-| Level Adjustment: | +0 |
+| Organization: Challenge Rating: | Company (2–4), squad (11–20 plus 1 leader of 3rd–6th level and 2 3rd-level lieutenants), or band (30–50 plus 1 3rd-level sergeant per 20 adults, 5 5th-level lieutenants, 3 7th-level captains, and 2–5 dire badgers) 1/2 | Company (2–4), squad (11–20 plus 1 leader of 3rd–6th level and 2 3rd-level lieutenants), or band (30–50 plus 1 3rd-level sergeant per 20 adults, 5 5th-level lieutenants, 3 7th-level captains, and 2–5 Medium earth elementals) 1 |
+| Treasure: | Standard | Standard |
+| Alignment: | Usually neutral good | Usually neutral |
+| Advancement: Level Adjustment: | By character class +0 | By character class +3 |
 
 Svirfneblin This humanoid stands a little more than half as tall as a human. It has a wiry, gnarled physique, stone-colored skin, and large gray eyes. It is bald.
 
@@ -11260,20 +11051,6 @@ Svirfneblin Traits (Ex): These traits are in addition to the rock gnome traits, 
 
 - +1 racial bonus on attack rolls against kobolds and goblinoids.
 - +4 dodge bonus to Armor Class against all creatures (figured into the statistics for the character presented here). This trait replaces the rock gnome’s dodge bonus against giants.
-
-per or band (30–50 plus 1 3rd-level sergeant per
-
-20 adults, 5 5th-level lieutenants, 3 7th-level captains, and 2–5 Medium earth elementals)
-
-1
-
-Standard
-
-Usually neutral
-
-By character class
-
-+3
 
 —Automatic Languages: Undercommon, Gnome, Common. Bonus Languages: Dwarven, Elven, Giant, Goblin, Orc, Terran. This trait replaces the rock gnome’s automatic and bonus languages. —Spell-Like Abilities: 1/day—blindness/deafness (typical save DC 13), blur, disguise self. Caster level equals the svirfneblin’s class levels. The save DC is Charisma-based and include a +4 racial modifier. This trait replaces the rock gnome’s spell-like abilities.
 
@@ -12653,31 +12430,21 @@ This powerful humanoid has black, scaled skin, sharp claws and fangs, and a pair
 
 Here is an example of a half-dragon using a 4th-level human fighter as the base creature and a black dragon as the nonhuman parent.
 
-Half-Black Dragon 4th-Level Human Fighter Medium Dragon (Augmented Humanoid)
+Half-Black Medium Dragon
 
-Hit Dice: 4d10+16 (43 hp)
-
-Initiative: +1
-
-Speed: 20 ft. in full plate armor (4 squares); base speed 30 ft.
-
-Armor Class: 24 (+1 Dex, +4 natural, +9 +1 full plate armor), touch 11, flat-footed 23
-
-Base Attack/Grapple: +4/+10
-
-Attack: Masterwork two-bladed sword +12 melee
-
-(1d8+11/19–20) or javelin +5 ranged (1d6+6)
-
-Full Attack: Masterwork two-bladed sword +10 melee/+10 melee (1d8+8/19–20, 1d8+5/19–20) and bite +5 melee (1d6+3); or 2 claws +10 melee (1d4+6) and bite +5 melee (1d6+3); or javelin +5 ranged (1d6+6)
-
-Space/Reach: 5 ft./5 ft.
-
-Special Attacks: Breath weapon
-
-Special Qualities: Darkvision 60 ft., immunity to acid, sleep, and paralysis, low-light vision
-
-Saves: Fort +8, Ref +2, Will +4
+|  | Dragon 4th-Level Human Fighter<br>(Augmented Humanoid) |
+| --- | --- |
+| Hit Dice: 4d10+16 | (43 hp) |
+| Initiative: | +1 |
+| Speed: 20 ft. | in full plate armor (4 squares); base speed 30 ft. |
+| Armor Class: touch 11, | 24 (+1 Dex, +4 natural, +9 +1 full plate armor ), flat-footed 23 |
+| Base Attack/Grapple: | +4/+10 |
+| Attack: Masterwork (1d8+11/19–20) | two-bladed sword +12 melee or javelin +5 ranged (1d6+6) |
+| Full Attack: melee (1d8+8/19–20, or 2 claws javelin +5 | Masterwork two-bladed sword +10 melee/+10 1d8+5/19–20) and bite +5 melee (1d6+3); +10 melee (1d4+6) and bite +5 melee (1d6+3); or ranged (1d6+6) |
+| Space/Reach: | 5 ft./5 ft. |
+| Special Attacks: | Breath weapon |
+| Special Qualities: paralysis, | Darkvision 60 ft., immunity to acid, sleep, and low-light vision |
+| Saves: Fort | +8, Ref +2, Will +4 |
 
 Abilities: Str 22, Dex 13, Con 18, Int 10, Wis 12, Cha 12
 
@@ -13108,37 +12875,46 @@ Harpy
 | Saves: | Fort +2, Ref +7, Will +6 | Fort +11, Ref +14, Will +11 |
 | Abilities: | Str 10, Dex 15, Con 10, Int 7, Wis 12, Cha 17 | Str 12, Dex 20, Con 14, Int 6, Wis 11, Cha 19 |
 | Skills: | Bluff +11, Intimidate +7, Listen +7, Perform (oratory) +5, Spot +3 | Bluff +11, Intimidate +5, Listen +7, Perform (oratory) +10, Spot +5 |
-| Feats: | Dodge, Flyby Attack, Persuasive | Alertness, Improved Critical (composite longbow), Improved Initiative, Iron Will, Manyshot, Point Blank Shot, Rapid Shot, Weapon Focus |
+| Feats: | Dodge, Flyby Attack, Persuasive | Alertness, Improved Critical (composite longbow), Improved Initiative, Iron Will, Manyshot, Point Blank Shot, Rapid Shot, Weapon Focus (composite longbow), Weapon Specialization (composite longbow) |
+| Environment: | Temperate marshes | Temperate marshes |
+| Organization: Challenge Rating: | Solitary, pair, or flight (7–12) 4 | Solitary 11 |
+| Treasure: | Standard | Standard (including equipment) |
+| Alignment: | Usually chaotic evil | Usually chaotic evil |
+| Advancement: Level Adjustment: | By character class +3 | By character class +3 |
 
-(composite longbow), Weapon Specialization (composite longbow)
+# HELL HOUND
 
-Environment: Temperate marshes Temperate marshes
+The creature resembles a big, powerfully built dog with short, rust-red fur; its markings, teeth, and tongue are sooty black. It has red, glowing eyes.
 
-Organization: Solitary, pair, or flight (7–12) Solitary
+Hell hounds are aggressive, fire-breathing canines from the plane of Acheron. Specimens are frequently brought to the Material Plane to serve evil beings, and many have established indigenous breeding populations.
 
-Challenge Rating: 4 11
+A typical hell hound stands 4-1/2 feet high at the shoulder and weighs 120 pounds.
 
-Treasure: Standard Standard (including equipment)
+Hell hounds do not speak but understand Infernal.
 
-Alignment: Usually chaotic evil Usually chaotic evil
+## COMBAT
 
-Advancement: By character class By character class
+Hell hounds are efficient hunters. A favorite pack tactic is to surround prey quietly, then attack with one or two hounds, driving it toward the rest with their fiery breath. If the prey doesn’t run, the pack closes in. Hell hounds track fleeing prey relentlessly.
 
-Level Adjustment: +3 +3
+A hell hound’s natural weapons, as well as any weapons it wields, are treated as evilaligned and lawful-aligned for the purpose of overcoming damage reduction.
 
-## HELL HOUND NESSIAN WARHOUND
+Breath Weapon (Su): 10-foot cone, once every 2d4 rounds, damage 2d6 fire, Reflex DC 13 half. The save DC is Constitutionbased.
 
-The creature resembles a big, powerfully built dog with short, rust-red fur; The Lords of the Nine, the great devil princes who rule over the its markings, teeth, and tongue are sooty black. It has red, glowing eyes. Nine Hells, keep vast kennels of hell hounds. From the fiery pits beneath the palace of Asmodeus in Nessus, the Hell hounds are aggressive, fire-breathing canines from the plane lowest of the Nine Hells, come the Nessian of Acheron. Specimens are frequently brought to the Material warhounds, a terrifying breed of hell Plane to serve evil beings, and many have established indige- hound. Nessian warhounds are coalnous breeding populations. black mastiffs the size of draft A typical hell hound stands 4-1/2 feet high at the shoul- horses, often fitted with shirts of der and weighs 120 pounds. infernal chainmail.
+Fiery Bite (Su): A hell hound deals an extra 1d6 points of fire damage every time it bites an opponent, as if its bite were a flaming weapon.
 
-Hell hounds do not speak but understand Infernal. Nessian warhounds resemble hell hounds, except as COMBAT otherwise noted. Hell hounds are efficient hunters. A favorite pack Breath Weapon tactic is to surround prey quietly, then attack (Su): 10-foot cone, with one or two hounds, driving it toward the once every 2d4 rest with their fiery breath. If the prey doesn’t rounds, damage run, the pack closes in. Hell hounds track flee- 3d6 fire, Reflex DC ing prey relentlessly. 21 half. The save A hell hound’s natural weapons, as well as DC is Constituany weapons it wields, are treated as evil- tion-based. aligned and lawful-aligned for the purpose Fiery Bite of overcoming damage reduction. (Su): A Nessian
-
-Breath Weapon (Su): 10-foot cone, once warhound deals every 2d4 rounds, damage 2d6 fire, Reflex an extra 1d8 DC 13 half. The save DC is Constitution- points of fire based. d a m a g e
-
-Fiery Bite (Su): A hell hound deals an every time extra 1d6 points of fire damage every time it it bites an bites an opponent, as if its bite were a flam- opponent, ing weapon. as if its bite
-
-Skills: Hell hounds have a +5 racial bonus on were a flaming Hide and Move Silently checks. Hell hound weapon.
+Skills: Hell hounds have a +5 racial bonus on Hide and Move Silently checks.
 
 *They also receive a +8 racial bonus on Survival checks when tracking by scent, due to their keen sense of smell.
+
+## NESSIAN WARHOUND
+
+The Lords of the Nine, the great devil princes who rule over the Nine Hells, keep vast kennels of hell hounds. From the fiery pits beneath the palace of Asmodeus in Nessus, the lowest of the Nine Hells, come the Nessian warhounds, a terrifying breed of hell hound. Nessian warhounds are coalblack mastiffs the size of draft horses, often fitted with shirts of infernal chainmail. Nessian warhounds resemble hell hounds, except as otherwise noted. Breath Weapon
+
+(Su): 10-foot cone, once every 2d4 rounds, damage 3d6 fire, Reflex DC 21 half. The save DC is Constitution-based.
+
+Fiery Bite
+
+(Su): A Nessian warhound deals an extra 1d8 points of fire d a m a g e every time it bites an opponent, as if its bite were a flaming Hell hound weapon.
 
 |  | Hell Hound<br>Medium Outsider<br>(Evil, Extraplanar, Fire, Lawful) | Nessian Warhound<br>Large Outsider<br>(Evil, Extraplanar, Fire, Lawful) |
 | --- | --- | --- |
@@ -13154,19 +12930,14 @@ Skills: Hell hounds have a +5 racial bonus on were a flaming Hide and Move Silen
 | Special Qualities: | Darkvision 60 ft., immunity to fire, scent, vulnerability to cold | Darkvision 60 ft., immunity to fire, scent, vulnerability to cold |
 | Saves: | Fort +5, Ref +5, Will +4 | Fort +13, Ref +10, Will +9 |
 | Abilities: | Str 13, Dex 13, Con 13, Int 6, Wis 10, Cha 6 | Str 26, Dex 14, Con 20, Int 4, Wis 12, Cha 6 |
-| Skills: | Hide +13, Jump +12, Listen +7, Move Silently +13, Spot +7, | Hide +17, Jump +19, Listen +18, Move Silently +21, Spot +18, Survival +8*, Tumble +3 |
-
-Survival +7*
-
-| Feats: | Improved Initiative, Run, TrackB |
-| --- | --- |
-| Environment: | Nine Hells of Baator |
-| Organization: | Solitary, pair, or pack (5–12) |
-| Challenge Rating: | 3 |
-| Treasure: | None |
-| Alignment: | Always lawful evil |
-| Advancement: | 5–8 HD (Medium); 9–12 HD (Large) |
-| Level Adjustment: | +3 (cohort) |
+| Skills: | Hide +13, Jump +12, Listen +7, Move Silently +13, Spot +7, Survival +7* | Hide +17, Jump +19, Listen +18, Move Silently +21, Spot +18, Survival +8*, Tumble +3 |
+| Feats: | Improved Initiative, Run, Track B | Alertness, Improved Critical (bite), Improved Initiative, Track, Weapon Focus (bite) |
+| Environment: | Nine Hells of Baator | Nine Hells of Baator (Nessus) |
+| Organization: Challenge Rating: | Solitary, pair, or pack (5–12) 3 | Solitary, pair, or pack (1–2 Nessian warhounds and 5–12 hell hounds) 9 |
+| Treasure: | None | +2 chain shirt barding |
+| Alignment: | Always lawful evil | Always lawful evil |
+| Advancement: | 5–8 HD (Medium); 9–12 HD (Large) | 13–17 HD (Large); 18–24 HD (Huge) |
+| Level Adjustment: | +3 (cohort) | +4 (cohort) |
 
 # HIPPOGRIFF
 
@@ -13217,24 +12988,6 @@ Level Adjustment: —
 This beast has the torso and hindquarters of a horse and the forelegs, wings, and head of a giant eagle.
 
 Hippogriffs are aggressive flying creatures that combine features of horses and giant eagles. Voracious omnivores, hippogriffs will hunt humanoids as readily as any other meal.
-
-Alertness, Improved Critical (bite), Improved
-
-Initiative, Track, Weapon Focus (bite)
-
-Nine Hells of Baator (Nessus)
-
-Solitary, pair, or pack (1–2 Nessian warhounds and 5–12 hell hounds)
-
-9
-
-+2 chain shirt barding
-
-Always lawful evil
-
-13–17 HD (Large); 18–24 HD (Huge)
-
-+4 (cohort)
 
 These beasts are very territorial, defending their preferred hunting and grazing areas against intruders with unusual ferocity. Their range usually extends about 5d10 miles from their nest, in which the young remain while the adults hunt. Hippogriffs never leave their young undefended, however: Discovering a hippogriff nest always means encountering adult creatures.
 
@@ -13524,9 +13277,23 @@ Each time a head is severed, two new heads spring from the stump in 1d4 rounds. 
 
 BEHIND THE CURTAIN: HYDRAS Hydras are intended to be monsters that are difficult to defeat by conventional means. Characters without the Improved Sunder feat will find it difficult and dangerous to attack by lopping off the monster’s heads, and the hydra’s fast healing ability means that damage directed at its body is quickly restored. The hydra rewards characters who have the Improved Sunder feat and parties who learn to coordinate their attacks effectively.
 
-(a touch attack to hit) before the new heads appear. A flaming Fast Healing (Ex): Each round, a hydra heals damage equal to weapon (or similar effect) deals its energy damage to the stump in the same blow in which a head is severed. Fire or acid damage Skills: Hydras have a +2 racial bonus on Listen and Spot checks, from an area effect (such as a fireball spell or dragon breath) may burn multiple stumps in addition to dealing damage to the hydra’s A hydra has a +8 racial bonus on any Swim check to perform body. A hydra does not die from losing its heads until all its heads have been cut off and the stumps seared by fire or acid.
+(a touch attack to hit) before the new heads appear. A flaming weapon (or similar effect) deals its energy damage to the stump in the same blow in which a head is severed. Fire or acid damage from an area effect (such as a fireball spell or dragon breath) may burn multiple stumps in addition to dealing damage to the hydra’s body. A hydra does not die from losing its heads until all its heads have been cut off and the stumps seared by fire or acid.
 
-A hydra’s body can be slain just like any other creature’s, but hydras possess Feats: A hydra’s Combat Reflexes feat fast healing (see below) Hydra allows it to use all its heads for attacks of and are difficult to defeat opportunity. in this fashion. Any attack that is not (or PYROHYDRA cannot be) an at- Huge Magical Beast (Fire) tempt to sunder a These reddish hydras can breathe jets of fire head affects the 10 feet high, 10 feet wide, and 20 feet body. For ex- long. All heads breathe once every ample, area 1d4 rounds. Each jet deals 3d6 effects deal points of fire damage per damage to a head. A successful Reflex hydra’s body, save halves the damage. The not to its heads. save DC is 10 + 1/2 hydra’s Targeted magical ef- original number of heads fects cannot sever a + hydra’s Con modifier. hydra’s heads (and thus must be directed at the body) unless they deal slashing damage and could be used to make sunder attempts.
+A hydra’s body can be slain just like any other creature’s, but hydras possess fast healing (see below) Hydra and are difficult to defeat in this fashion. Any attack that is not (or cannot be) an attempt to sunder a head affects the body. For example, area effects deal damage to a hydra’s body, not to its heads. Targeted magical effects cannot sever a hydra’s heads (and thus must be directed at the body) unless they deal slashing damage and could be used to make sunder attempts.
+
+Fast Healing (Ex): Each round, a hydra heals damage equal to 10 + the number of its original heads.
+
+Skills: Hydras have a +2 racial bonus on Listen and Spot checks, thanks to their multiple heads.
+
+A hydra has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+
+Feats: A hydra’s Combat Reflexes feat allows it to use all its heads for attacks of opportunity.
+
+## PYROHYDRA
+
+Huge Magical Beast (Fire)
+
+These reddish hydras can breathe jets of fire 10 feet high, 10 feet wide, and 20 feet long. All heads breathe once every 1d4 rounds. Each jet deals 3d6 points of fire damage per head. A successful Reflex save halves the damage. The save DC is 10 + 1/2 hydra’s original number of heads + hydra’s Con modifier.
 
 |  | Five-Headed Hydra<br>Huge Magical Beast | Six-Headed Hydra<br>Huge Magical Beast | Seven-Headed Hydra<br>Huge Magical Beast |
 | --- | --- | --- | --- |
@@ -13544,21 +13311,12 @@ A hydra’s body can be slain just like any other creature’s, but hydras posse
 | Abilities: | Str 17, Dex 12, Con 20, Int 2, Wis 10, Cha 9 | Str 17, Dex 12, Con 20, Int 2, Wis 10, Cha 9 | Str 19, Dex 12, Con 20, Int 2, Wis 10, Cha 9 |
 | Skills: | Listen +6, Spot +6, Swim +11 | Listen +6, Spot +7, Swim +11 | Listen +7, Spot +7, Swim +12 |
 | Feats: | Combat Reflexes B , Iron Will, Toughness | Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) | Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) |
-| Environment: | Temperate marshes (Pyro: Warm marshes) | Temperate marshes (Pyro: Warm marshes) | Temperate marshes (Pyro: Warm marshes) |
-
-|  | (Cryo: Cold marshes) | (Cryo: Cold marshes) | (Cryo: Cold marshes) |
-| --- | --- | --- | --- |
+| Environment: | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) |
 | Organization: | Solitary | Solitary | Solitary |
 | Challenge Rating: | 4 (normal); 6 (pyro- or cryo-) | 5 (normal); 7 (pyro- or cryo-) | 6 (normal); 8 (pyro- or cryo-) |
 | Treasure: | 1/10 coins; 50 goods; 50 items | 1/10 coins; 50 goods; 50 items | 1/10 coins; 50 goods; 50 items |
 | Alignment: | Usually neutral | Usually neutral | Usually neutral |
 | Advancement: | — | — | — |
-
-10 + the number of its original heads.
-
-thanks to their multiple heads.
-
-some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 |  | Eight-Headed Hydra<br>Huge Magical Beast | Nine-Headed Hydra<br>Huge Magical Beast | Ten-Headed Hydra<br>Huge Magical Beast |
 | --- | --- | --- | --- |
@@ -13576,10 +13334,7 @@ some special action or avoid a hazard. It can always choose to take 10 on a Swim
 | Abilities: | Str 19, Dex 12, Con 20, Int 2, Wis 10, Cha 9 | Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9 | Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9 |
 | Skills: | Listen +7, Spot +8, Swim +12 | Listen +8, Spot +8, Swim +13 | Listen +8, Spot +9, Swim +13 |
 | Feats: | Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) | Blind-Fight, Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) | Blind-Fight, Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) |
-| Environment: | Temperate marshes (Pyro: Warm marshes) | Temperate marshes (Pyro: Warm marshes) | Temperate marshes (Pyro: Warm marshes) |
-
-|  | (Cryo: Cold marshes) | (Cryo: Cold marshes) | (Cryo: Cold marshes) |
-| --- | --- | --- | --- |
+| Environment: | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) |
 | Organization: | Solitary | Solitary | Solitary |
 | Challenge Rating: | 7 (normal); 9 (pyro- or cryo-) | 8 (normal); 10 (pyro- or cryo-) | 9 (normal); 11 (pyro- or cryo-) |
 | Treasure: | 1/10 coins; 50 goods; 50 items | 1/10 coins; 50 goods; 50 items | 1/10 coins; 50 goods; 50 items |
@@ -13603,10 +13358,7 @@ some special action or avoid a hazard. It can always choose to take 10 on a Swim
 | Abilities: | Str 23, Dex 12, Con 20, Int 2, Wis 10, Cha 9 | Str 23, Dex 12, Con 20, Int 2, Wis 10, Cha 9 |
 | Skills: | Listen +9, Spot +9, Swim +14 | Listen +9, Spot +10, Swim +14 |
 | Feats: | Blind-Fight, Combat Reflexes B , Iron Will, Toughness, Weapon Focus (bite) | Blind-Fight, Combat Reflexes B , Improved Natural Attack (bite), Iron Will, Toughness, Weapon Focus (bite) |
-| Environment: | Temperate marshes (Pyro: Warm marshes) | Temperate marshes (Pyro: Warm marshes) |
-
-|  | (Cryo: Cold marshes) | (Cryo: Cold marshes) |
-| --- | --- | --- |
+| Environment: | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) | Temperate marshes (Pyro: Warm marshes) (Cryo: Cold marshes) |
 | Organization: | Solitary | Solitary |
 | Challenge Rating: | 10 (normal); 12 (pyro- or cryo-) | 11 (normal); 13 (pyro- or cryo-) |
 | Treasure: | 1/10 coins; 50 goods; 50 items | 1/10 coins; 50 goods; 50 items |
@@ -13616,11 +13368,11 @@ some special action or avoid a hazard. It can always choose to take 10 on a Swim
 
 Fire attacks cannot prevent a pyrohydra’s stump from growing new heads (since a pyrohydra has immunity to fire), but 5 points of cold damage does.
 
-CRYOHYDRA Cold attacks cannot prevent a cryohydra’s stump from growing Huge Magical Beast (Cold) These purplish hydras can breathe jets of frost 10 feet high, 10 feet
+## CRYOHYDRA
 
-wide, and 20 feet long. All heads breathe once every 1d4 rounds. Each jet deals 3d6 points of cold damage per head. A successful Reflex save halves the damage. The save DC is 10 + 1/2 hydra’s original number of heads + hydra’s Con modifier.
+Huge Magical Beast (Cold) These purplish hydras can breathe jets of frost 10 feet high, 10 feet wide, and 20 feet long. All heads breathe once every 1d4 rounds. Each jet deals 3d6 points of cold damage per head. A successful Reflex save halves the damage. The save DC is 10 + 1/2 hydra’s original number of heads + hydra’s Con modifier.
 
-new heads (since a cryohydra has immunity to cold), but 5 points of fire damage does.
+Cold attacks cannot prevent a cryohydra’s stump from growing new heads (since a cryohydra has immunity to cold), but 5 points of fire damage does.
 
 # INEVITABLE
 
@@ -14399,27 +14151,19 @@ Breath Weapon (Su): 30-foot cone, 1/day, damage 6d8 fire, Reflex DC 21 half.
 | Full Attack: | 2 claws +12 melee (1d6+6) | Claw +19 melee (1d6+9) and bite +13 melee (1d8+4) |
 | Space/Reach: | 10 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | Pounce, rake 1d6+3, spells | Breath weapon, pounce, smite evil, rake 1d6+4, spells |
-| Special Qualities: | Darkvision 60 ft., low-light vision, magic circle against evil, spell-like | Damage reduction 5/magic, darkvision 60 ft., immunity to fire, sleep, and paralysis, low-light vision, magic circle against evil, resistance to |
+| Special Qualities: | Darkvision 60 ft., low-light vision, magic circle against evil, spell-like abilities | Damage reduction 5/magic, darkvision 60 ft., immunity to fire, sleep, and paralysis, low-light vision, magic circle against evil, resistance to acid 10, cold 10, and electricity 10, spell-like abilities, spell resistance 15 |
+| Saves: | Fort +8, Ref +8, Will +7 | Fort +13, Ref +12, Will +10 |
+| Abilities: | Str 23, Dex 12, Con 17, Int 16, Wis 17, Cha 14 | Str 28, Dex 17, Con 22, Int 18, Wis 20, Cha 18 |
+| Skills: | Concentration +13, Diplomacy +4, Knowledge (arcana) +13, Listen +13, Sense Motive +13, Spot +15 | Concentration +19, Diplomacy +19, Knowledge (arcana) +17, Knowledge (the planes) +17, Listen +18, Search +17, Sense Motive +18, Spellcraft +19, Spot +20, Survival +18 (+20 other planes and tracking) |
+| Feats: | Blind-Fight, Iron Will, Lightning Reflexes | Blind-Fight, Iron Will, Lightning Reflexes, Weapon Focus (claw) |
+| Environment: | Temperate deserts | Seven Mounting Heavens of Celestia |
+| Organization: Challenge Rating: | Solitary 8 | Solitary 13 |
+| Treasure: | Standard | Standard |
+| Alignment: | Always lawful good | Always lawful good |
+| Advancement: | 8–10 HD (Large); 11–21 HD (Huge) | 11–30 HD (Huge) |
+| Level Adjustment: | +5 | +10 |
 
-abilities
-
-| Saves: | Fort +8, Ref +8, Will +7 |
-| --- | --- |
-| Abilities: | Str 23, Dex 12, Con 17, |
-|  | Int 16, Wis 17, Cha 14 |
-| Skills: | Concentration +13, Diplomacy +4, |
-|  | Knowledge (arcana) +13, Listen +13, |
-|  | Sense Motive +13, Spot +15 |
-| Feats: | Blind-Fight, Iron Will, |
-|  | Lightning Reflexes |
-| Environment: | Temperate deserts |
-| Organization: | Solitary |
-| Challenge Rating: | 8 |
-| Treasure: | Standard |
-| Alignment: | Always lawful good |
-| Advancement: | 8–10 HD (Large); 11–21 HD (Huge) |
-| Level Adjustment: | +5 |
-| GOLDEN PROTECTOR<br>(CELESTIAL HALF-DRAGON LAMMASU) |  |
+## GOLDEN PROTECTOR (CELESTIAL HALF-DRAGON LAMMASU)
 
 Child of a celestial lammasu and a gold dragon, the golden protector has migrated to the Material Plane to more actively combat evil.
 
@@ -14430,15 +14174,6 @@ Breath Weapon (Su): 30-foot cone, 1/day, damage 6d8 fire, Reflex DC 21 half.
 Smite Evil (Su): Once per day a golden protector can make a normal melee attack to deal an extra 10 points of damage against an evil opponent.
 
 Typical Cleric Spells Prepared (6/7/5/4/3; save DC 15 + spell level): 0—detect magic, guidance (2), light, read magic, resistance; 1st—bless (2), detect evil, divine favor (2), entropic shield, protection from evil*; 2nd—aid*, bear’s endurance, bull’s strength, lesser restoration, resist energy; 3rd—daylight, dispel magic, magic circle against evil*, remove curse; 4th—dismissal, holy smite*, neutralize poison.
-
-|  | Human Wizard<br>Undead (Augmented Humanoid) |
-| --- | --- |
-| Hit Dice: | 11d12+3 (74 hp) |
-| Initiative: | +3 |
-| Speed: | ft. (6 squares) |
-| Armor Class: +1 | 23 (+3 Dex, +5 natural, +4 bracers of armor +4, of protection ), touch 14, flat-footed 20 |
-| Base Attack/Grapple: | +5/+5 |
-| Attack: quarterstaff | +5 melee (1d8+5 negative energy plus paralysis) or +5 melee (1d6) or dagger +5 melee (1d4/19–20) or |
 
 *Domain spell. Domains: Good and Healing.
 
@@ -14452,8 +14187,6 @@ A lich is an undead spellcaster, usually a wizard or sorcerer but sometimes a cl
 
 As a rule, these creatures are scheming and, some say, insane. They hunger for ever greater power, long-forgotten knowledge, and the most terrible of arcane secrets. Because the shadow of death does not hang over them, they often conceive plans taking years, decades, or even centuries to come to fruition.
 
-acid 10, cold 10, and electricity 10, spell-like abilities, spell resistance 15 Fort +13, Ref +12, Will +10 Str 28, Dex 17, Con 22, Int 18, Wis 20, Cha 18 Concentration +19, Diplomacy +19, Knowledge (arcana) +17, Knowledge (the planes) +17, Listen +18, Search +17, Sense Motive +18, Spellcraft +19, Spot +20, Survival +18 (+20 other planes and tracking) Blind-Fight, Iron Will, Lightning Reflexes, Weapon Focus (claw) Seven Mounting Heavens of Celestia Solitary 13 Standard Always lawful good 11–30 HD (Huge) +10
-
 A lich is a gaunt and skeletal humanoid with withered flesh stretched tight across horribly visible bones. Its eyes have long ago been lost to decay, but bright pinpoints of crimson light burn on in the empty sockets. Even the least of these creatures was a powerful person in life, so they often are draped in once-grand clothing. Multiclass fighters or clerics may still bear the armor of a warrior. Like its body, however, the garb of a lich shows all too well the weight of years. Decay and corruption are its constant companion. Liches speak Common plus any other languages they knew in life.
 
 ## SAMPLE LICH
@@ -14462,9 +14195,19 @@ This skeletal creature wears the rotting, rich robes of a mighty wizard long dea
 
 This example uses an 11th-level human wizard as the character.
 
-Lich, 11th-Level Medium
+Lich, 11th-Level Human Wizard Medium Undead (Augmented Humanoid)
 
-masterwork light crossbow +9 ranged (1d8/19–20)
+Hit Dice: 11d12+3 (74 hp)
+
+Initiative: +3
+
+Speed: 30 ft. (6 squares)
+
+Armor Class: 23 (+3 Dex, +5 natural, +4 bracers of armor +4, +1 ring of protection), touch 14, flat-footed 20
+
+Base Attack/Grapple: +5/+5
+
+Attack: Touch +5 melee (1d8+5 negative energy plus paralysis) or quarterstaff +5 melee (1d6) or dagger +5 melee (1d4/19–20) or masterwork light crossbow +9 ranged (1d8/19–20)
 
 Full Attack: Touch +5 melee (1d8+5 negative energy plus paralysis) or quarterstaff +5 melee (1d6) or dagger +5 melee (1d4/
 
@@ -14650,19 +14393,21 @@ Skills: Lillends have a +4 racial bonus on Survival checks.
 
 # LIZARDFOLK
 
-Medium
+Medium Humanoid (Reptilian)
 
-|  | Humanoid (Reptilian) |
-| --- | --- |
-| Hit Dice: | 2d8+2 (11 hp) |
-| Initiative: | +0 |
-| Speed: 30 | ft. (6 squares) |
-| Armor Class: touch 10, | 15 (+5 natural) or 17 (+5 natural, +2 heavy shield), flat-footed 15 or 17 |
-| Base Attack/Grapple: | +1/+2 |
-| Attack: Claw javelin | +2 melee (1d4+1) or club +2 melee (1d6+1) or +1 ranged (1d6+1) |
-| Full Attack: or club | 2 claws +2 melee (1d4+1) and bite +0 melee (1d4); +2 melee (1d6+1) and bite +0 melee (1d4); or javelin +1 |
+Hit Dice: 2d8+2 (11 hp)
 
-ranged (1d6+1)
+Initiative: +0
+
+Speed: 30 ft. (6 squares)
+
+Armor Class: 15 (+5 natural) or 17 (+5 natural, +2 heavy shield), touch 10, flat-footed 15 or 17
+
+Base Attack/Grapple: +1/+2
+
+Attack: Claw +2 melee (1d4+1) or club +2 melee (1d6+1) or javelin +1 ranged (1d6+1)
+
+Full Attack: 2 claws +2 melee (1d4+1) and bite +0 melee (1d4); or club +2 melee (1d6+1) and bite +0 melee (1d4); or javelin +1 ranged (1d6+1)
 
 Special Attacks: —
 
@@ -14898,84 +14643,67 @@ Quick and feral, this humanoid is covered with matted brown fur and has a long, 
 | Armor Class: | 18 (+2 natural, +4 scale mail, +2 heavy shield) touch 10, flat-footed 18 | 18 (+8 natural) touch 10, flat- footed 18 | 18 (+8 natural) touch 10, flat-footed 18 |
 | Base Attack/Grapple: | +3/+4 | +3/+6 | +3/+6 |
 | Attack: | Battleaxe +4 melee (1d8+1/ × 3) or javelin +3 ranged (1d6+1) | Gore +6 melee (1d8+4) | Battleaxe +6 melee (1d8+4/ × 3) or claw +6 melee (1d4+3) |
-| Full Attack: | Battleaxe +4 melee (1d8+1/ × 3) or | Gore +6 melee (1d8+4) javelin +3 ranged (1d6+1) | Battleaxe +6 melee (1d8+4/ × 3) and gore +1 melee (1d6+1); or |
-
+| Full Attack: | Battleaxe +4 melee (1d8+1/ × 3) or | Gore +6 melee (1d8+4) javelin +3 ranged (1d6+1) | Battleaxe +6 melee (1d8+4/ × 3) and gore +1 melee (1d6+1); or 2 claws +6 melee (1d4+3) and gore +1 melee (1d6+1) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 5 ft./5 ft. |
-| --- | --- | --- | --- |
 | Special Attacks: | — | Curse of lycanthropy | Curse of lycanthropy |
-| Special Qualities: | Alternate form, boar empathy,<br>ferocity, low-light vision, scent | Alternate form, boar empathy,<br>damage reduction 10/silver, ferocity,<br>low-light vision, scent | Alternate form, boar empathy,<br>damage reduction 10/silver,<br>ferocity, low-light vision, scent |
+| Special Qualities: | Alternate form, boar empathy, ferocity, low-light vision, scent | Alternate form, boar empathy, damage reduction 10/silver, ferocity, low-light vision, scent | Alternate form, boar empathy, damage reduction 10/silver, ferocity, low-light vision, scent |
 | Saves: | Fort +6, Ref +3, Will +3 | Fort +9, Ref +3, Will +3 | Fort +9, Ref +3, Will +3 |
-| Abilities: | Str 13, Dex 11, Con 12 | Str 17, Dex 11, Con 18, | Str 17, Dex 11, Con 18, |
-|  | Int 10, Wis 11, Cha 8 | Int 10, Wis 11, Cha 8 | Int 10, Wis 11, Cha 8 |
-| Skills: | Handle Animal +3, Intimidate +3, | Handle Animal +3, Intimidate +3, | Handle Animal +3, Intimidate +3, |
-|  | Listen +5, Spot +4 | Listen +5, Spot +4 | Listen +5, Spot +4 |
-| Feats: | AlertnessB, Improved Bull Rush, | (same as human form) | (same as human form) |
-|  | Iron WillB, Power Attack, Toughness |  |  |
+| Abilities : | Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8 | Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8 | Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8 |
+| Skills: | Handle Animal +3, Intimidate +3, Listen +5, Spot +4 | Handle Animal +3, Intimidate +3, Listen +5, Spot +4 | Handle Animal +3, Intimidate +3, Listen +5, Spot +4 |
+| Feats: | Alertness B , Improved Bull Rush, Iron Will B , Power Attack, Toughness | (same as human form) | (same as human form) |
 | Environment: | Temperate forests | Temperate forests | Temperate forests |
-| Organization: | Solitary, pair, brood (3–4), or<br>troupe (2–4 plus 1–4 boars) | (same as human form) | (same as human form) |
+| Organization: | Solitary, pair, brood (3–4), or troupe (2–4 plus 1–4 boars) | (same as human form) | (same as human form) |
 | Challenge Rating: | 4 | 4 | 4 |
 | Treasure: | Standard | Standard | Standard |
 | Alignment: | Always neutral | Always neutral | Always neutral |
 | Advancement: | By character class | By character class | By character class |
 | Level Adjustment: | +3 | +3 | +3 |
-| A wererat in humanoid<br>shorter than average<br>the nose and mouth may<br>have thin, ragged mustaches. | form tends to be a thin, wiry individual<br>height. The eyes constantly dart around, and<br>twitch if he or she is excited. Males often | of WERETIGER<br>Sleek and powerful, this humanoid<br>claws and teeth. It stands more | has tawny, striped fur and deadly<br>than 8 feet tall. |
-|  |  | Weretigers in humanoid form | tend to be sleekly muscular, taller |
-| Combat |  | than average, and very agile. |  |
-| In animal form, wererats<br>rat shape for skulking<br>with a rapier and light | avoid combat, preferring to use their dire<br>and spying. In hybrid form, a wererat fights<br>crossbow. | Combat<br>Weretigers can assume a hybrid | form as well as an animal form. In |
-| Alternate Form (Su):<br>form or the form of a | A wererat can assume a bipedal hybrid<br>dire rat. | tiger form, they can pounce<br>hybrid form, they rely on their | and grab just as normal tigers do. In<br>deadly claws. |
-| Curse of Lycanthropy<br>wererat’s bite attack in animal or hybrid form must succeed on a | (Su): Any humanoid or giant hit by | a Alternate Form (Su): A | weretiger can assume a bipedal hybrid |
 
-DC 15 Fortitude save or contract lycanthropy.
+A wererat in humanoid form tends to be a thin, wiry individual of shorter than average height. The eyes constantly dart around, and the nose and mouth may twitch if he or she is excited. Males often have thin, ragged mustaches.
+
+Combat In animal form, wererats avoid combat, preferring to use their dire rat shape for skulking and spying. In hybrid form, a wererat fights with a rapier and light crossbow.
+
+Alternate Form (Su): A wererat can assume a bipedal hybrid form or the form of a dire rat.
+
+Curse of Lycanthropy (Su): Any humanoid or giant hit by a wererat’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
 
 Disease (Ex): Filth fever; bite, Fortitude DC 12, incubation period 1d3 days, damage 1d3 Dex and 1d3 Con. The save DC is Constitution-based.
 
 Rat Empathy (Ex): Communicate with rats and dire rats, and +4 racial bonus on Charisma-based checks against rats and dire rats.
 
-Skills: A wererat in rat or hybrid form uses its Dexterity modifier for Climb or Swim checks. It has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if Pounce (Ex): If a weretiger in tiger form charges an opponent, rushed or threatened.
+Skills: A wererat in rat or hybrid form uses its Dexterity modifier for Climb or Swim checks. It has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.
 
-Wererats have a +8 racial bonus on Swim checks from their dire Rake (Ex): Attack bonus +9 melee, damage 1d8+3. rat form. Tiger Empathy (Ex): Communicate with tigers and dire tigers,
+Wererats have a +8 racial bonus on Swim checks from their dire rat form.
 
 Feats: Wererats gain Weapon Finesse as a bonus feat.
 
-The wererat presented here is based on a 1st-level human warrior Skills: In any form, weretigers have a +4 bonus on Balance, who is a natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
+The wererat presented here is based on a 1st-level human warrior who is a natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
-form or the form of a tiger.
+## WERETIGER
+
+Sleek and powerful, this humanoid has tawny, striped fur and deadly claws and teeth. It stands more than 8 feet tall.
+
+Weretigers in humanoid form tend to be sleekly muscular, taller than average, and very agile.
+
+Combat Weretigers can assume a hybrid form as well as an animal form. In tiger form, they can pounce and grab just as normal tigers do. In hybrid form, they rely on their deadly claws.
+
+Alternate Form (Su): A weretiger can assume a bipedal hybrid form or the form of a tiger.
 
 Curse of Lycanthropy (Su): Any humanoid or giant hit by a weretiger’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
 
-Improved Grab (Ex): To use this ability, a weretiger in tiger form must hit with a claw or bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and
+Improved Grab (Ex): To use this ability, a weretiger in tiger form must hit with a claw or bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
 
-2 claws +6 melee (1d4+3) and gore +1 melee (1d6+1)
+Pounce (Ex): If a weretiger in tiger form charges an opponent, it can make a full attack, including two rake attacks.
 
-can rake.
+Rake (Ex): Attack bonus +9 melee, damage 1d8+3.
 
-it can make a full attack, including two rake attacks.
+Tiger Empathy (Ex): Communicate with tigers and dire tigers, and +4 racial bonus on Charisma-based checks against tigers and dire tigers.
 
-and +4 racial bonus on Charisma-based checks against tigers and dire tigers.
+Skills: In any form, weretigers have a +4 bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +8 in the tiger form.
 
-Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +8 in the tiger form.
-
-The weretiger presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
-
-Wererat
+The weretiger presented WEREWOLF here is a 1st-level Short, gray fur covers this lean, feral humanoid. It has human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8. In wolf form, a werewolf Wererat can trip just as a normal
 
 Werewolf
-
-## WEREWOLF
-
-Short, gray fur covers this lean, feral humanoid. It has sharp claws and a wolflike muzzle.
-
-Werewolves in humanoid form have no distinguishing traits.
-
-Werebear Combat
-
-In wolf form, a werewolf can trip just as a normal wolf does. A werewolf in hybrid form usually dispenses with weapon attacks, though it can wield a weapon and use its bite as a secondary natural attack.
-
-Alternate Form
-
-(Su): A werewolf can assume a bipedal hybrid form or the form of a wolf.
-
-Curse of Lycanthropy (Su): Any humanoid or giant hit by a werewolf’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
 
 |  | Wererat, Human Form<br>Medium Humanoid<br>(Human, Shapechanger) | Wererat, Dire Rat Form<br>Small Humanoid<br>(Human, Shapechanger) | Wererat, Hybrid Form<br>Medium Humanoid<br>(Human, Shapechanger) |
 | --- | --- | --- | --- |
@@ -14984,58 +14712,69 @@ Curse of Lycanthropy (Su): Any humanoid or giant hit by a werewolf’s bite atta
 | Speed: | 30 ft. (6 squares) | 40 ft. (8 squares), climb 20 ft. | 30 ft. (6 squares) |
 | Armor Class: | 15 (+2 natural, +2 leather, +1 buckler) touch 10, flat-footed 15 | 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14 | 16 (+3 Dex, +3 natural) touch 13, flat-footed 13 |
 | Base Attack/Grapple: | +1/+2 | +1/–2 | +1/+2 |
-| Attack: | Rapier +2 melee (1d6+1/18–20) or light crossbow +1 ranged (1d8/19–20) | Bite +6 melee (1d4+1 plus disease) | Rapier +5 melee (1d6+1/18–20) or light crossbow +4 ranged |
+| Attack: | Rapier +2 melee (1d6+1/18–20) or light crossbow +1 ranged (1d8/19–20) | Bite +6 melee (1d4+1 plus disease) | Rapier +5 melee (1d6+1/18–20) or light crossbow +4 ranged (1d8/19–20) |
+| Full Attack: | Rapier +2 melee (1d6+1/18–20) or light crossbow +1 ranged (1d8/19–20) | Bite +6 melee (1d4+1 plus disease) | Rapier +4 melee (1d6+1/18–20) and bite –1 melee (1d6 plus disease); or light crossbow +4 ranged (1d8/19–20) |
+| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 5 ft./5 ft. |
+| Special Attacks: | — | Curse of lycanthropy, disease | Curse of lycanthropy, disease |
+| Special Qualities: | Alternate form, rat empathy, low-light vision, scent | Alternate form, rat empathy, damage reduction 10/silver, low-light vision, scent | Alternate form, rat empathy, damage reduction 10/silver, low-light vision, scent |
+| Saves: | Fort +5, Ref +2, Will +4 | Fort +6, Ref +5, Will +4 | Fort +6, Ref +5, Will +4 |
+| Abilities: | Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8 | Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8 | Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8 |
+| Skills: | Climb +0, Handle Animal +3, Hide +1, Listen +4, Move Silently +0, Spot +4, Swim +9 | Climb +11, Handle Animal +3, Hide +8, Listen +4, Move Silently +4, Spot +4, Swim +11 | Climb +4, Handle Animal +3, Hide +5, Listen +4, Move Silently +4, Spot +4, Swim +9 |
+| Feats: | Alertness, Dodge, Iron Will B , Weapon Finesse B | (same as human form) | (same as human form) |
+| Environment: | Any | Any | Any |
+| Organization: | Solitary, pair, pack (6–10), or troupe (2–5 plus 5–8 dire rats) | (same as human form) | (same as human form) |
+| Challenge Rating: | 2 | 2 | 2 |
+| Treasure: | Standard | Standard | Standard |
+| Alignment: | Always lawful evil | Always lawful evil | Always lawful evil |
+| Advancement: | By character class | By character class | By character class |
 
-Full Attack: Rapier +2 melee (1d6+1/18–20) or light crossbow +1 ranged (1d8/19–20)
+sharp claws and a wolflike muzzle.
 
-| Space/Reach: | 5 ft./5 ft. |
-| --- | --- |
-| Special Attacks: | — |
-| Special Qualities: | Alternate form, rat empathy,<br>low-light vision, scent |
-| Saves: | Fort +5, Ref +2, Will +4 |
-| Abilities: | Str 13, Dex 11, Con 12 |
-|  | Int 10, Wis 11, Cha 8 |
-| Skills: | Climb +0, Handle Animal +3, Hide |
-|  | Listen +4, Move Silently +0, Spot +4, |
-|  | Swim +9 |
-| Feats: | Alertness, Dodge, Iron WillB, Weapon |
-|  | FinesseB |
-| Environment: | Any |
-| Organization: | Solitary, pair, pack (6–10), or<br>troupe (2–5 plus 5–8 dire rats) |
-| Challenge Rating: | 2 |
-| Treasure: | Standard |
-| Alignment: | Always lawful evil |
-| Advancement: | By character class |
+Werewolves in humanoid form have no distinguishing traits.
 
-Bite +6 melee (1d4+1 plus disease)
+Werebear Combat
 
-5 ft./5 ft. Curse of lycanthropy, disease Alternate form, rat empathy, damage reduction 10/silver, low-light vision, scent Fort +6, Ref +5, Will +4 Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8 +1, Climb +11, Handle Animal +3, Hide +8, Listen +4, Move Silently +4, Spot +4, Swim +11 (same as human form)
+wolf does. A werewolf in hybrid form usually dispenses with weapon attacks, though it can wield a weapon and use its bite as a secondary natural attack.
 
-Any (same as human form)
+Alternate Form
 
-2 Standard Always lawful evil By character class
+(Su): A werewolf can assume a bipedal hybrid form or the form of a wolf.
 
-(1d8/19–20) Rapier +4 melee (1d6+1/18–20) and bite –1 melee (1d6 plus disease); or light crossbow +4 ranged (1d8/19–20) 5 ft./5 ft. Curse of lycanthropy, disease Alternate form, rat empathy, damage reduction 10/silver, low-light vision, scent Fort +6, Ref +5, Will +4 Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8 Climb +4, Handle Animal +3, Hide +5, Listen +4, Move Silently +4, Spot +4, Swim +9 (same as human form)
+Curse of Lycanthropy (Su): Any humanoid or giant hit by a werewolf’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
 
-Any (same as human form)
+Trip (Ex): A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
 
-2 Standard Always lawful evil By character class
+Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
 
-Trip (Ex): A werewolf in animal form that hits with a bite attack Combat can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
-
-Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against Curse of Lycanthropy (Su): Any humanoid or giant hit by a wolves and dire wolves.
-
-Skills: *A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent. Trip (Ex): A werewolf lord in dire wolf form that hits with a bite
+Skills: *A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.
 
 The werewolf presented here is based on a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.
 
 ## LYCANTHROPE, WEREWOLF LORD
 
-Feral and powerful, this humanoid is covered in gray fur and armed with sharp claws and teeth. It stands as tall as an ogre, and it has a wolflike Skills: *A werewolf lord in hybrid or wolf form gains a +4 racial muzzle and hateful eyes.
+Feral and powerful, this humanoid is covered in gray fur and armed with sharp claws and teeth. It stands as tall as an ogre, and it has a wolflike muzzle and hateful eyes.
 
 Stronger, hardier, and more deadly than its lesser fellows, the werewolf lord is a murderous beast that delights in wreaking havoc.
 
-The werewolf lord presented here is a 10th-level human fighter and natural lycanthrope, using the following base ability scores: HILL GIANT DIRE WEREBOAR Str 16, Dex 14, Con 14, Int 10, Wis 10, Cha 12.
+The werewolf lord presented here is a 10th-level human fighter and natural lycanthrope, using the following base ability scores: Str 16, Dex 14, Con 14, Int 10, Wis 10, Cha 12.
+
+Combat Werewolf lords can assume a hybrid form as well as an animal form. In dire wolf form, they can trip just as normal wolves do. In hybrid form, they can wield weapons or fight with their claws.
+
+Alternate Form (Su): A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+
+Curse of Lycanthropy (Su): Any humanoid or giant hit by a werewolf lord’s bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+
+Trip (Ex): A werewolf lord in dire wolf form that hits with a bite attack can attempt to trip the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
+
+Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+
+Skills: *A werewolf lord in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.
+
+Possessions: +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus). (Different werewolf lords may have different possessions.)
+
+## HILL GIANT DIRE WEREBOAR
+
+This giant is covered in short, bristly fur and has sharp claws. Its head is piglike, with jutting tusks and small, angry red eyes.
 
 |  | Weretiger, Human Form<br>Medium Humanoid<br>(Human, Shapechanger) | Weretiger, Tiger Form<br>Large Humanoid<br>(Human, Shapechanger) | Weretiger, Hybrid Form<br>Large Humanoid<br>(Human, Shapechanger) |
 | --- | --- | --- | --- |
@@ -15044,46 +14783,21 @@ The werewolf lord presented here is a 10th-level human fighter and natural lycan
 | Speed: | 20 ft. in breastplate (4 squares); base speed 30 ft. | 40 ft. (8 squares) | 30 ft. (6 squares) |
 | Armor Class: | 17 (+2 natural, +5 breastplate) touch 10, flat-footed 17 | 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14 | 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14 |
 | Base Attack/Grapple: | +5/+6 | +5/+16 | +5/+16 |
-| Attack: | Glaive +6 melee (1d10+1/ × 3) or composite longbow (+1 Str bonus) | Claw +11 melee (1d8+7) | Claw +11 melee (1d8+7) |
-
-+5 ranged (1d8+1/×3)
-
-| Full Attack: | Glaive +6 melee (1d10+1/×3) or<br>composite longbow (+1 Str bonus) | 2 claws +11 melee (1d8+7) and<br>bite +6 melee (2d6+3) | 2 claws +11 melee (1d8+7) and<br>bite +6 melee (2d6+3) |
-| --- | --- | --- | --- |
-|  | +5 ranged (1d8+1/×3) |  |  |
+| Attack: | Glaive +6 melee (1d10+1/ × 3) or composite longbow (+1 Str bonus) +5 ranged (1d8+1/ × 3) | Claw +11 melee (1d8+7) | Claw +11 melee (1d8+7) |
+| Full Attack: | Glaive +6 melee (1d10+1/ × 3) or composite longbow (+1 Str bonus) +5 ranged (1d8+1/ × 3) | 2 claws +11 melee (1d8+7) and bite +6 melee (2d6+3) | 2 claws +11 melee (1d8+7) and bite +6 melee (2d6+3) |
 | Space/Reach: | 5 ft./5 ft. (10 ft. with glaive) | 10 ft./5 ft. | 10 ft./10 ft. |
-| Special Attacks: | — | Pounce, improved grab, rake,<br>curse of lycanthropy | Curse of lycanthropy |
-| Special Qualities: | Alternate form, tiger empathy,<br>low-light vision, scent | Alternate form, tiger empathy,<br>damage reduction 10/silver,<br>low-light vision, scent | Alternate form, tiger empathy,<br>damage reduction 10/silver,<br>low-light vision, scent |
+| Special Attacks: | — | Pounce, improved grab, rake, curse of lycanthropy | Curse of lycanthropy |
+| Special Qualities: | Alternate form, tiger empathy, low-light vision, scent | Alternate form, tiger empathy, damage reduction 10/silver, low-light vision, scent | Alternate form, tiger empathy, damage reduction 10/silver, low-light vision, scent |
 | Saves: | Fort +8, Ref +5, Will +4 | Fort +10, Ref +7, Will +4 | Fort +10, Ref +7, Will +4 |
-| Abilities: | Str 13, Dex 11, Con 12 | Str 25, Dex 15, Con 16 | Str 25, Dex 15, Con 16 |
-|  | Int 10, Wis 11, Cha 8 | Int 10, Wis 11, Cha 8 | Int 10, Wis 11, Cha 8 |
-| Skills: | Balance +0, Climb +1, Handle | Balance +6, Climb +12, Handle | Balance +6, Climb +12, Handle |
-|  | Animal +3, Hide +0, Listen +6, | Animal +3, Hide +2*, Listen +6, | Animal +3, Hide +2, Listen +6, |
-|  | Move Silently +0, Spot +6 | Move Silently +12, Spot +6 | Move Silently +12, Spot +6 |
-| Feats: | AlertnessB, Combat Reflexes, Improved | (same as human form) | (same as human form) |
-|  | Initiative, Improved Natural Attack<br>(bite, claw), Iron WillB |  |  |
+| Abilities: | Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8 | Str 25, Dex 15, Con 16 Int 10, Wis 11, Cha 8 | Str 25, Dex 15, Con 16 Int 10, Wis 11, Cha 8 |
+| Skills: | Balance +0, Climb +1, Handle Animal +3, Hide +0, Listen +6, Move Silently +0, Spot +6 | Balance +6, Climb +12, Handle Animal +3, Hide +2*, Listen +6, Move Silently +12, Spot +6 | Balance +6, Climb +12, Handle Animal +3, Hide +2, Listen +6, Move Silently +12, Spot +6 |
+| Feats: | Alertness B , Combat Reflexes, Improved Initiative, Improved Natural Attack (bite, claw), Iron Will B | (same as human form) | (same as human form) |
 | Environment: | Warm forests | Warm forests | Warm forests |
 | Organization: | Solitary or pair | (same as human form) | (same as human form) |
 | Challenge Rating: | 5 | 5 | 5 |
 | Treasure: | Standard | Standard | Standard |
 | Alignment: | Always neutral | Always neutral | Always neutral |
 | Advancement: | By character class | By character class | By character class |
-
-Werewolf lords can assume a hybrid form as well as an animal form. In dire wolf form, they can trip just as normal wolves do. In hybrid form, they can wield weapons or fight with their claws.
-
-Alternate Form (Su): A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
-
-werewolf lord’s bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
-
-attack can attempt to trip the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
-
-Wolf Empathy (Ex): Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
-
-bonus on Survival checks when tracking by scent.
-
-Possessions: +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus). (Different werewolf lords may have different possessions.)
-
-This giant is covered in short, bristly fur and has sharp claws. Its head is piglike, with jutting tusks and small, angry red eyes.
 
 |  | Werewolf, Human Form<br>Medium Humanoid<br>(Human, Shapechanger) | Werewolf, Wolf Form<br>Medium Humanoid<br>(Human, Shapechanger) | Werewolf, Hybrid Form<br>Medium Humanoid<br>(Human, Shapechanger) |
 | --- | --- | --- | --- |
@@ -15096,43 +14810,30 @@ This giant is covered in short, bristly fur and has sharp claws. Its head is pig
 | Full Attack: | Longsword +3 melee (1d8+1/19–20) or light crossbow +2 ranged (1d8/19–20) | Bite +5 melee (1d6+3) | 2 claws +4 melee (1d4+2) and bite +0 melee (1d6+1) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 5 ft./5 ft. |
 | Special Attacks: | — | Curse of lycanthropy, trip | Curse of lycanthropy |
-| Special Qualities: | Alternate form, wolf empathy, low-light vision, scent | Alternate form, wolf empathy, damage reduction 10/silver, | Alternate form, wolf empathy, damage reduction 10/silver, |
-
-low-light vision, scent low-light vision, scent
-
-Saves: Fort +6, Ref +3, Will +2 Fort +8, Ref +5, Will +2 Fort +8 Ref +5, Will +2
-
-Abilities: Str 13, Dex 11, Con 12, Str 15, Dex 15, Con 16, Str 15, Dex 15, Con 16, Int 10, Wis 11, Cha 8 Int 10, Wis 11, Cha 8 Int 10, Wis 11, Cha 8
-
-Skills: Handle Animal +1, Hide +1, Listen +1, Handle Animal +1, Hide +6, Listen +1, Handle Animal +1, Hide +6, Move Silently +2, Spot +1, Survival +2 Move Silently +6, Spot +1, Survival +2* Listen +1, Move Silently +6,
-
-Feats: Improved Initiative, Iron WillB, (same as human form) (same as human form) Stealthy, TrackB, Weapon Focus (bite)
-
-Environment: Temperate forests Temperate forests Temperate forests
-
-Organization: Solitary, pair, pack (6–10), or (same as human form) (same as human form) troupe (2–5 plus 5–8 wolves)
-
-Challenge Rating: 3 3 3
-
-Treasure: Standard Standard Standard
-
-Alignment: Always chaotic evil Always chaotic evil Always chaotic evil
-
-Advancement: By character class By character class By character class
-
-Level Adjustment: +3 +3 +3
+| Special Qualities: | Alternate form, wolf empathy, low-light vision, scent | Alternate form, wolf empathy, damage reduction 10/silver, low-light vision, scent | Alternate form, wolf empathy, damage reduction 10/silver, low-light vision, scent |
+| Saves: | Fort +6, Ref +3, Will +2 | Fort +8, Ref +5, Will +2 | Fort +8 Ref +5, Will +2 |
+| Abilities: | Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8 | Str 15, Dex 15, Con 16, Int 10, Wis 11, Cha 8 | Str 15, Dex 15, Con 16, Int 10, Wis 11, Cha 8 |
+| Skills: | Handle Animal +1, Hide +1, Listen +1, Move Silently +2, Spot +1, Survival +2 | Handle Animal +1, Hide +6, Listen +1, Move Silently +6, Spot +1, Survival +2* | Handle Animal +1, Hide +6, Listen +1, Move Silently +6, Spot +1, Survival +2* |
+| Feats: | Improved Initiative, Iron Will B , Stealthy, Track B , Weapon Focus (bite) | (same as human form) | (same as human form) |
+| Environment: | Temperate forests | Temperate forests | Temperate forests |
+| Organization: | Solitary, pair, pack (6–10), or troupe (2–5 plus 5–8 wolves) | (same as human form) | (same as human form) |
+| Challenge Rating: | 3 | 3 | 3 |
+| Treasure: | Standard | Standard | Standard |
+| Alignment: | Always chaotic evil | Always chaotic evil | Always chaotic evil |
+| Advancement: | By character class | By character class | By character class |
+| Level Adjustment: | +3 | +3 | +3 |
 
 Dire wereboars in giant form look much like normal hill giants, though slightly stockier, and with coarser, stiffer hair and stiff.
 
 The dire wereboar described here is based on a hill giant and natural lycanthrope with normal ability scores for a hill giant.
 
-Combat Dire wereboars anger quickly. They usually begin a battle in giant A lycanthrope uses either the base creature’s or the base animal’s form, then switch to hybrid form to take advantage of their immense strength in that shape. They like to use their Improved Bull Hit Dice and Hit Points: Same as the base creature plus those Rush and Improved Sunder feats to shove opponents around and smash their weapons and shields.
+Combat Dire wereboars anger quickly. They usually begin a battle in giant form, then switch to hybrid form to take advantage of their immense strength in that shape. They like to use their Improved Bull Rush and Improved Sunder feats to shove opponents around and smash their weapons and shields.
 
 Alternate Form (Su): A dire wereboar can assume a bipedal hybrid form or the form of a dire boar.
 
-Boar Empathy (Ex): Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and Speed: Same as the base creature or base animal, depending on dire boars.
+Boar Empathy (Ex): Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
 
-Curse of Lycanthropy (Su): Any humanoid or giant hit by a dire wereboar’s bite attack in animal or hybrid form must succeed Armor Class: The base creature’s natural armor bonus increases on a DC 15 Fortitude save or contract lycanthropy.
+Curse of Lycanthropy (Su): Any humanoid or giant hit by a dire wereboar’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
 
 Ferocity (Ex): A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying.
 
@@ -15140,79 +14841,61 @@ Ferocity (Ex): A dire wereboar is such a tenacious combatant that it continues t
 
 “Lycanthrope” is a template that can be added to any humanoid or giant (referred to hereafter as the base creature). The lycanthrope template can be inherited (for natural lycanthropes) or acquired (for afflicted lycanthropes). Becoming a lycanthrope is very much like multiclassing as an animal and gaining the appropriate Hit Dice.
 
-Size and Type: The base creature’s type does not change, but the creature gains the shapechanger subtype. The lycanthrope takes on the characteristics of some type of carnivorous or omnivorous creathrope’s grapple bonus uses its attack bonus and modifiers for Strength and size depending on the lycanthrope’s form.
+Size and Type: The base creature’s type does not change, but the creature gains the shapechanger subtype. The lycanthrope takes on the characteristics of some type of carnivorous or omnivorous creature of the animal type (referred to hereafter as the base animal). This animal can be any predator, scavenger, or omnivore whose size is within one size category of the base creature’s size (Small, Medium, or Large for a Medium base creature). Lycanthropes can also adopt a hybrid shape that combines features of the base creature and the base animal. A lycanthrope’s hybrid form is the same size as the base animal or the base creature, whichever is larger. A lycanthrope uses either the base creature’s or the base animal’s statistics and special abilities in addition to those described here.
+
+Hit Dice and Hit Points: Same as the base creature plus those of the base animal. To calculate total hit points, apply Constitution modifiers according to the score the lycanthrope has in each form. For example, a human commoner with a Constitution score of 11 as a human and a Constitution score of 15 as a wolf has 1d4 plus 2d8+4 hit points.
+
+Speed: Same as the base creature or base animal, depending on which form the lycanthrope is using. Hybrids use the base creature’s speed.
+
+Armor Class: The base creature’s natural armor bonus increases by +2 in all forms. In hybrid form, the lycanthrope’s natural armor bonus is equal to the natural armor bonus of the base animal or the base creature, whichever is better.
+
+Base Attack/Grapple: Add the base attack bonus for the base animal to the base attack bonus for the base creature. The lycanthrope’s grapple bonus uses its attack bonus and modifiers for Strength and size depending on the lycanthrope’s form.
 
 Attacks: Same as the base creature or base animal, depending on which form the lycanthrope is using. A lycanthrope in hybrid form gains two claw attacks and a bite attack as natural weapons. These weapons deal damage based on the hybrid form’s size. A hybrid may attack with a weapon and a bite, or may attack with its natural weapons. The bite attack of a hybrid is a secondary attack.
-
-Spot +1, Survival +2*
-
-ture of the animal type (referred to hereafter as the base animal). This animal can be any predator, scavenger, or omnivore whose size is within one size category of the base creature’s size (Small, Medium, or Large for a Medium base creature). Lycanthropes can also adopt a hybrid shape that combines features of the base creature and the base animal. A lycanthrope’s hybrid form is the same size as the base animal or the base creature, whichever is larger.
-
-statistics and special abilities in addition to those described here.
-
-of the base animal. To calculate total hit points, apply Constitution modifiers according to the score the lycanthrope has in each form. For example, a human commoner with a Constitution score of 11 as a human and a Constitution score of 15 as a wolf has 1d4 plus 2d8+4 hit points.
-
-which form the lycanthrope is using. Hybrids use the base creature’s speed.
-
-by +2 in all forms. In hybrid form, the lycanthrope’s natural armor bonus is equal to the natural armor bonus of the base animal or the base creature, whichever is better.
-
-Base Attack/Grapple: Add the base attack bonus for the base animal to the base attack bonus for the base creature. The lycan-
 
 |  | Werewolf Lord, Human Form<br>Medium Humanoid<br>(Human, Shapechanger) | Werewolf Lord, Dire Wolf Form<br>Large Humanoid<br>(Human, Shapechanger) | Werewolf Lord, Hybrid Form<br>Large Humanoid<br>(Human, Shapechanger) |
 | --- | --- | --- | --- |
 | Hit Dice: | 10d10+20 plus 6d8+30 (132 hp) | 10d10+20 plus 6d8+30 (132 hp) | 10d10+20 plus 6d8+30 (132 hp) |
 | Initiative: | +2 | +4 | +4 |
 | Speed : | 30 ft. (6 squares) | 40 ft. (8 squares) | 30 ft. (6 squares) |
-| Armor Class: | 26 (+2 Dex, +3 natural, +6 +2 mithral chain shirt, +5 +3 heavy shield ) | 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 | 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 |
+| Armor Class: | 26 (+2 Dex, +3 natural, +6 +2 mithral chain shirt, +5 +3 heavy shield ) touch 12, flat-footed 24 | 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 | 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15 |
+| Base Attack/Grapple: | +14/+18 | +14/+29 | +14/+27 |
+| Attack: | +2 bastard sword +21 melee (1d10+8/17–20) or masterwork composite longbow (+4 Str bonus) +17 ranged (1d8+4/ × 3) | Bite +25 melee (2d6+16/19–20) | Claw +24 melee (1d6+11) or +2 bastard sword +27 melee (2d8+15/17–20) |
+| Full Attack: | +2 bastard sword +21/+16/+11 melee (1d10+8/17–20) or masterwork composite longbow (+4 Str bonus) +17/+12/+7ranged (1d8+4/ × 3) | Bite +25 melee (2d6+16/19–20) | 2 claws +24 melee (1d6+11) and bite +20 melee (2d6+5/19–20); or +2 bastard sword +27/+22/+17 melee (2d8+15/17–20) and bite +20 melee (2d6+5/19–20) |
+| Space/Reach: | 5 ft./5 ft. | 10 ft./5 ft. | 10 ft./10 ft. |
+| Special Attacks: | — | Curse of lycanthropy, trip | Curse of lycanthropy |
+| Special Qualities: | Alternate form, wolf empathy, low-light vision, scent | Alternate form, wolf empathy, damage reduction 10/silver, low-light vision, scent | Alternate form, wolf empathy, damage reduction 10/silver, low-light vision, scent |
+| Saves: | Fort +16, Ref +12, Will +13 | Fort +17, Ref +12, Will +11 | Fort +17, Ref +12, Will +11 |
+| Abilities: | Str 18, Dex 14, Con 14 Int 10, Wis 12, Cha 12 | Str 32, Dex 18, Con 20 Int 10, Wis 12, Cha 12 | Str 32, Dex 18, Con 20 Int 10, Wis 12, Cha 12 |
+| Skills: | Handle Animal +4, Hide +6, Listen +9, Move Silently +8, Spot +13, Survival +5 | Handle Animal +4, Hide +6, Listen +9, Move Silently +12, Spot +13, Survival +5* | Handle Animal +4, Hide +6, Listen +9, Move Silently +12, Spot +13, Survival +5* |
+| Feats: | Alertness, Cleave, Combat Reflexes, Exotic Weapon Proficiency (bastard Sword), Improved Critical (bastard sword), Improved Critical (bite), Improved Natural Armor, Improved Natural Attack (bite), Iron Will B , Power Attack, Run, Stealthy, Track B , Weapon Focus (bastard sword), Weapon Focus (bite), Weapon Specialization (bastard sword) | (same as human form) | (same as human form) |
+| Environment: | Temperate forests | Temperate forests | Temperate forests |
+| Organization: | Solitary, pair, or pack (1–2 werewolf lords plus 2–4 werewolves plus 5–8 wolves) | (same as human form) | (same as human form) |
+| Challenge Rating: | 14 | 14 | 14 |
+| Treasure: | Standard | Standard | Standard |
+| Alignment: | Always chaotic evil | Always chaotic evil | Always chaotic evil |
+| Advancement: | By character class | By character class | By character class |
+| Level Adjustment: | +3 | +3 | +3 |
 
-touch 12, flat-footed 24
-
-| Base Attack/Grapple: | +14/+18 | +14/+29 +14/+27 |
+| Hybrid Size | Claw | Bite |
 | --- | --- | --- |
-| Attack: | +2 bastard sword +21 melee<br>(1d10+8/17–20) or masterwork<br>composite longbow (+4 Str bonus) | Bite +25 melee (2d6+16/19–20) Claw +24 melee (1d6+11) or<br>+2 bastard sword +27 melee<br>(2d8+15/17–20) |
-|  | +17 ranged (1d8+4/×3) |  |
-| Full Attack: | +2 bastard sword +21/+16/+11 melee<br>(1d10+8/17–20) or masterwork<br>composite longbow (+4 Str bonus) | Bite +25 melee (2d6+16/19–20) 2 claws +24 melee (1d6+11) and<br>bite +20 melee (2d6+5/19–20); or<br>+2 bastard sword +27/+22/+17 |
-|  | +17/+12/+7ranged (1d8+4/×3) | melee (2d8+15/17–20) and<br>bite +20 melee (2d6+5/19–20) |
-| Space/Reach: | 5 ft./5 ft. | 10 ft./5 ft. 10 ft./10 ft. |
-| Special Attacks: | — | Curse of lycanthropy, trip Curse of lycanthropy |
-| Special Qualities: | Alternate form, wolf empathy,<br>low-light vision, scent | Alternate form, wolf empathy, Alternate form, wolf empathy,<br>damage reduction 10/silver, damage reduction 10/silver,<br>low-light vision, scent low-light vision, scent |
-| Saves: | Fort +16, Ref +12, Will +13 | Fort +17, Ref +12, Will +11 Fort +17, Ref +12, Will +11 |
-| Abilities: | Str 18, Dex 14, Con 14 | Str 32, Dex 18, Con 20 Str 32, Dex 18, Con 20 |
-|  | Int 10, Wis 12, Cha 12 | Int 10, Wis 12, Cha 12 Int 10, Wis 12, Cha 12 |
-| Skills: | Handle Animal +4, Hide +6, Listen +9, | Handle Animal +4, Hide +6, Listen +9, Handle Animal +4, Hide +6, |
-|  | Move Silently +8, Spot +13, | Move Silently +12, Spot +13, Listen +9, Move Silently +12, |
-|  | Survival +5 | Survival +5* Spot +13, Survival +5* |
-| Feats: | Alertness, Cleave, Combat Reflexes, | (same as human form) (same as human form) |
-|  | Exotic Weapon Proficiency (bastard<br>Sword), Improved Critical (bastard sword), |  |
-|  | Improved Critical (bite), Improved Natural |  |
-|  | Armor, Improved Natural Attack (bite), |  |
-|  | Iron WillB, Power Attack, Run, Stealthy, |  |
-|  | TrackB, Weapon Focus (bastard sword), |  |
-|  | Weapon Focus (bite), Weapon |  |
-|  | Specialization (bastard sword) |  |
-| Environment: | Temperate forests | Temperate forests Temperate forests |
-| Organization: | Solitary, pair, or pack (1–2 werewolf<br>lords plus 2–4 werewolves plus | (same as human form) (same as human form) |
-|  | 5–8 wolves) |  |
-| Challenge Rating: | 14 | 14 14 |
-| Treasure: | Standard | Standard Standard |
-| Alignment: | Always chaotic evil | Always chaotic evil Always chaotic evil |
-| Advancement: | By character class | By character class By character class |
-| Level Adjustment: | +3 | +3 +3 |
-| Hybrid Size | Claw Bite | example, a hill giant bitten by a wererat), the victim cannot con- |
-| Small | 1d3 1d4 | tract lycanthropy from that lycanthrope. Afflicted lycanthropes |
-| Medium | 1d4 1d6 | cannot pass on the curse of lycanthropy. |
-| Large | 1d6 1d8 | Special Qualities: A lycanthrope retains all the special quali- |
-| Huge | 2d4 2d6 | ties of the base creature and the base animal, and also gains those |
-| Damage: Same as the<br>on which form the | base creature or base animal, depending<br>lycanthrope is in. | described below.<br>Alternate Form (Su): A lycanthrope can shift into animal form as |
-| Special Attacks: A<br>the base creature or base animal, depending on which form it is<br>using, and also gains the special attacks described below. | lycanthrope retains the special attacks | of |
+| Small | 1d3 | 1d4 |
+| Medium | 1d4 | 1d6 |
+| Large | 1d6 | 1d8 |
+| Huge | 2d4 | 2d6 |
+| Damage: Same as the base<br>on which form the lycanthrope is in. | creature or base | animal, depending |
+
+Special Attacks: A lycanthrope retains the special attacks of the base creature or base animal, depending on which form it is using, and also gains the special attacks described below.
 
 A lycanthrope’s hybrid form does not gain any special attacks of the base animal. A lycanthrope spellcaster cannot cast spells with verbal, somatic, or material components while in animal form, or spells with verbal components while in hybrid form.
 
-Curse of Lycanthropy (Su): Any humanoid or giant hit by a natural Changing to or from animal or hybrid form is a standard action. lycanthrope’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy. If the victim’s size is not within one size category of the lycanthrope (for though using the polymorph spell on itself, though its gear is not affected, it does not regain hit points for changing form, and only the specific animal form indicated for the lycanthrope can be assumed. It does not assume the ability scores of the animal, but instead adds the animal’s physical ability score modifiers to its own ability scores. A lycanthrope also can assume a bipedal hybrid
+Curse of Lycanthropy (Su): Any humanoid or giant hit by a natural lycanthrope’s bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy. If the victim’s size is not within one size category of the lycanthrope (for example, a hill giant bitten by a wererat), the victim cannot contract lycanthropy from that lycanthrope. Afflicted lycanthropes cannot pass on the curse of lycanthropy.
 
-form with prehensile hands and animalistic features.
+Special Qualities: A lycanthrope retains all the special qualities of the base creature and the base animal, and also gains those described below.
 
-A slain lycanthrope reverts to its humanoid form, although it remains dead. Separated body parts retain their animal form, however. Afflicted lycanthropes find this ability difficult to control
+Alternate Form (Su): A lycanthrope can shift into animal form as though using the polymorph spell on itself, though its gear is not affected, it does not regain hit points for changing form, and only the specific animal form indicated for the lycanthrope can be assumed. It does not assume the ability scores of the animal, but instead adds the animal’s physical ability score modifiers to its own ability scores. A lycanthrope also can assume a bipedal hybrid form with prehensile hands and animalistic features.
+
+Changing to or from animal or hybrid form is a standard action. A slain lycanthrope reverts to its humanoid form, although it remains dead. Separated body parts retain their animal form, however. Afflicted lycanthropes find this ability difficult to control
 
 (see Lycanthropy as an Affliction, below), but natural lycanthropes have full control over this power.
 
@@ -15226,11 +14909,23 @@ Scent (Ex): A lycanthrope has the scent ability in any form.
 
 Base Save Bonuses: Add the base save bonuses of the base animal to the base save bonuses of the base creature.
 
-Abilities: All lycanthropes gain +2 to Wisdom. In addition, when in animal form, a lycanthrope’s physical ability scores improve according to its kind, as set out in the table below. These adjustments are equal to the animal’s normal ability scores –10 or Environment: Same as either the base creature or base animal. –11. For example, a werecrocodile (Str 19, Dex 12, Con 17) would Organization: Solitary or pair, sometimes family (3–4), pack add Str +8, Dex +2, and Con +6 to its normal ability scores when it takes crocodile form. A lycanthrope in hybrid form modifies its Challenge Rating: By class level or base creature, modified physical ability scores by the same amount.
+Abilities: All lycanthropes gain +2 to Wisdom. In addition, when in animal form, a lycanthrope’s physical ability scores improve according to its kind, as set out in the table below. These adjustments are equal to the animal’s normal ability scores –10 or –11. For example, a werecrocodile (Str 19, Dex 12, Con 17) would add Str +8, Dex +2, and Con +6 to its normal ability scores when it takes crocodile form. A lycanthrope in hybrid form modifies its physical ability scores by the same amount.
 
 In addition, a lycanthrope may also gain an additional ability score increase by virtue of its extra Hit Dice.
 
-Skills: A lycanthrope gains skill points equal to (2 + Int modifier, Treasure: Standard.
+Skills: A lycanthrope gains skill points equal to (2 + Int modifier, minimum 1) per Hit Die of its animal form, as if it had multiclassed into the animal type. (Animal is never its first Hit Die, though, and it does not gain quadruple skill points for any animal Hit Die.) Any skill given in the animal’s description is a class skill for the lycanthrope’s animal levels. In any form, a lycanthrope also has any racial skill bonuses of the base creature and of the base animal, although conditional skill bonuses, such as a weretiger’s camouflage bonus on Hide checks, only apply in the associated form.
+
+Feats: Add the base animal’s feats to the base creature’s. If this results in a lycanthrope having the same feat twice, the lycanthrope gains no additional benefit unless the feat normally can be taken more once, in which case the duplicated feat works as noted in the feat description. This process may give the lycanthrope more feats than a character of its total Hit Dice would normally be entitled to; if this occurs, any “extra” feats are denoted as bonus feats.
+
+It’s possible that a lycanthrope cannot meet the prerequisites for all its feats when in humanoid form. If this occurs, the lycanthrope still has the feats, but cannot use them when in humanoid form. A lycanthrope receives Iron Will as a bonus feat.
+
+Environment: Same as either the base creature or base animal.
+
+Organization: Solitary or pair, sometimes family (3–4), pack (6–10), or troupe (family plus related animals)
+
+Challenge Rating: By class level or base creature, modified according to the HD of the base animal: 1 HD or 2 HD, +2; 3 HD to 5 HD, +3; 6 HD to 10 HD, +4; 11 HD to 20 HD, +5; 21 or more HD, +6.
+
+Treasure: Standard.
 
 |  | Hill Giant Dire Wereboar<br>Giant Form<br>Large Giant (Shapechanger) | Hill Giant Dire Wereboar<br>Dire Boar Form<br>Large Giant (Shapechanger) | Hill Giant Dire Wereboar<br>Hybrid Boar Form<br>Large Giant (Shapechanger) |
 | --- | --- | --- | --- |
@@ -15239,43 +14934,21 @@ Skills: A lycanthrope gains skill points equal to (2 + Int modifier, Treasure: S
 | Speed: | 30 ft. in hide armor (6 squares); base speed 40 ft. | 40 ft. (8 squares) | 40 ft. (8 squares) |
 | Armor Class: | 22 (–1 size, –1 Dex, +11 natural, +3 hide armor), touch 8, flat-footed 22 | 16 (–1 size, –1 Dex, +8 natural), touch 8, flat-footed 16 | 19 (–1 size, –1 Dex, +11 natural), touch 8, flat-footed 19 |
 | Base Attack/Grapple: | +14/+25 | +14/+33 | +14/+33 |
-| Attack: | Greatclub +21 melee (2d8+10) or slam +20 melee (1d4+7) or | Gore +28 melee (1d8+22) | Greatclub +29 melee (2d8+22) or claw +28 melee (1d6+15) |
-
-rock +12 ranged (2d6+7) minimum 1) per Hit Die of its animal form, as if it had multiclassed into the animal type. (Animal is never its first Hit Die, though, and it does not gain quadruple skill points for any animal Hit Die.) Any skill given in the animal’s description is a class skill for the lycanthrope’s animal levels. In any form, a lycanthrope also has any racial skill bonuses of the base creature and of the base animal, although conditional skill bonuses, such as a weretiger’s camouflage bonus on Hide checks, only apply in the associated form.
-
-| Full Attack: | Greatclub +21/+16 melee (2d8+10) or | Gore +28 melee (1d8+22) | Greatclub +29 melee (2d8+22) |
-| --- | --- | --- | --- |
-|  | 2 slams +20 melee (1d4+7) or<br>rock +12 ranged (2d6+7) |  | and gore +23 melee (1d8+7); or<br>2 claws +28 melee (1d6+15)<br>and gore +23 melee (1d8+7) |
+| Attack: | Greatclub +21 melee (2d8+10) or slam +20 melee (1d4+7) or rock +12 ranged (2d6+7) | Gore +28 melee (1d8+22) | Greatclub +29 melee (2d8+22) or claw +28 melee (1d6+15) |
+| Full Attack: | Greatclub +21/+16 melee (2d8+10) or 2 slams +20 melee (1d4+7) or rock +12 ranged (2d6+7) | Gore +28 melee (1d8+22) | Greatclub +29 melee (2d8+22) and gore +23 melee (1d8+7); or 2 claws +28 melee (1d6+15) and gore +23 melee (1d8+7) |
 | Space/Reach: | 10 ft./10 ft. | 10 ft./5 ft. | 10 ft./10 ft. |
 | Special Attacks: | Rock throwing | Curse of lycanthropy | Curse of lycanthropy |
-| Special Qualities: | Alternate form, boar empathy, ferocity,<br>low-light vision, rock catching, scent | Alternate form, boar empathy,<br>damage reduction 10/silver,<br>ferocity, low-light vision, scent | Alternate form, boar empathy,<br>damage reduction 10/silver,<br>ferocity, low-light vision, scent |
+| Special Qualities: | Alternate form, boar empathy, ferocity, low-light vision, rock catching, scent | Alternate form, boar empathy, damage reduction 10/silver, ferocity, low-light vision, scent | Alternate form, boar empathy, damage reduction 10/silver, ferocity, low-light vision, scent |
 | Saves: | Fort +17, Ref +8, Will +12 | Fort +20, Ref +8, Will +12 | Fort +20, Ref +8, Will +12 |
-| Abilities: | Str 25, Dex 8, Con 19, | Str 41, Dex 8, Con 25, | Str 41, Dex 8, Con 25, |
-|  | Int 6, Wis 12, Cha 7 | Int 6, Wis 12, Cha 7 | Int 6, Wis 12, Cha 7 |
-| Skills: | Climb +10, Jump +10, Listen +10, | Climb +18, Jump +22, Listen +10, | Climb +18, Jump +22, Listen 10, |
-|  | Spot +12 | Spot +12 | Spot +12 |
-| Feats: | AlertnessB, Cleave, Endurance, | (same as giant form) | (same as giant form) |
-|  | Improved Bull Rush, Improved |  |  |
-|  | Sunder, Iron WillB, Power Attack, |  |  |
-|  | Weapon Focus (greatclub) |  |  |
+| Abilities: | Str 25, Dex 8, Con 19, Int 6, Wis 12, Cha 7 | Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7 | Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7 |
+| Skills: | Climb +10, Jump +10, Listen +10, Spot +12 | Climb +18, Jump +22, Listen +10, Spot +12 | Climb +18, Jump +22, Listen 10, Spot +12 |
+| Feats: | Alertness B , Cleave, Endurance, Improved Bull Rush, Improved Sunder, Iron Will B , Power Attack, Weapon Focus (greatclub) | (same as giant form) | (same as giant form) |
 | Environment: | Temperate hills | Temperate hills | Temperate hills |
-| Organization: | Solitary, pair, brood (3–4), or<br>troupe (2–4 plus 1–4 dire boars) | (same as giant form) | (same as giant form) |
+| Organization: | Solitary, pair, brood (3–4), or troupe (2–4 plus 1–4 dire boars) | (same as giant form) | (same as giant form) |
 | Challenge Rating: | 11 | 11 | 11 |
 | Treasure: | Standard | Standard | Standard |
 | Alignment: | Always neutral | Always neutral | Always neutral |
 | Advancement: | By character class | By character class | By character class |
-
-Feats: Add the base animal’s feats to the base creature’s. If this results in a lycanthrope having the same feat twice, the lycanthrope gains no additional benefit unless the feat normally can be taken more once, in which case the duplicated feat works as noted in the
-
-if this occurs, any “extra” feats are denoted as bonus feats.
-
-It’s possible that a lycanthrope cannot meet the prerequisites for all its feats when in humanoid form. If this occurs, the lycanthrope still has the feats, but cannot use them when in humanoid form. A lycanthrope receives Iron Will as a bonus feat.
-
-feat description. This process may give the lycanthrope more feats than a character of its total Hit Dice would normally be entitled to;
-
-(6–10), or troupe (family plus related animals)
-
-according to the HD of the base animal: 1 HD or 2 HD, +2; 3 HD to 5 HD, +3; 6 HD to 10 HD, +4; 11 HD to 20 HD, +5; 21 or more HD, +6.
 
 Alignment: Any. Noble creatures such as bears, eagles, and lions tend to produce good-aligned lycanthropes. Sinister creatures such as rats, snakes, and wolves tend to produce evil-aligned lycanthropes. This is a reflection of how these animals are perceived, not any innate quality of the animal itself, so the Dungeon Master can arbitrarily assign the alignment of the animal form.
 
@@ -15419,16 +15092,17 @@ Melt Weapons (Ex): Any metal weapon that strikes a magmin must succeed on a DC 1
 
 # MANTICORE
 
-Large
+Large Magical Beast
 
-|  | Magical Beast |
-| --- | --- |
-| Hit Dice: | 6d10+24 (57 hp) |
-| Initiative: | +2 |
-| Speed: 50 ft. (clumsy) | 30 ft. (6 squares), fly |
-| Armor Class: Dex, +6 | 17 (–1 size, +2 natural), touch 11, |
+Hit Dice: 6d10+24 (57 hp)
 
-flat-footed 15
+Initiative: +2
+
+Speed: 30 ft. (6 squares), fly
+
+50 ft. (clumsy)
+
+Armor Class: 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15
 
 Base Attack/Grapple: +6/+15
 
@@ -16460,21 +16134,13 @@ Combat The save DCs for this mind flayer sorcerer’s mind blast (DC 21) and its
 | Special Qualities: | Spell resistance 25, telepathy 100 ft. | Spell resistance 34, telepathy 100 ft. |
 | Saves: | Fort +3, Ref +4, Will +9 | Fort +8, Ref +9, Will +16 |
 | Abilities: | Str 12, Dex 14, Con 12, Int 19, Wis 17, Cha 17 | Str 10, Dex 18, Con 16, Int 18, Wis 18, Cha 24 |
-| Skills: | Bluff +11, Concentration +11, Diplomacy +7, Disguise +3 (+5 acting), Hide +10, Intimidate +9, | Bluff +14, Concentration +22, Craft (alchemy) +13, Diplomacy +11, Disguise +7 (+9 acting), Hide +11, |
-
-Knowledge (any) +12, Listen +11, Move +10, Sense Motive +7, Spot +11
-
-| Feats: | Combat Casting, Improved Initiative, Weapon |
-| --- | --- |
-|  | Finesse |
-| Environment: | Underground |
-| Organization: | Solitary, pair, inquisition (3–5), or<br>cult (3–5 plus 6–10 grimlocks) |
-| Challenge Rating: | 8 |
-| Treasure: | Double standard |
-| Alignment: | Usually lawful evil |
-| Advancement: | By character class |
-
-Silently Intimidate +21, Knowledge (arcana) +20, Knowledge (the planes) +15, Listen +13, Move Silently +11, Spellcraft +13, Spot +13, Survival +4 (+6 planes) Alertness, Combat Casting, Dodge, Improved Initiative, Weapon Finesse, Weapon Focus (tentacle) Underground Solitary, inquisition (1 plus 2–4 mind flayers), or cult (2 plus 2–4 mind flayers and 6–10 grimlocks) 17 Double standard (including ring of protection +2, +1 mithral chain shirt, and cloak of Charisma +2) Usually lawful evil By character class
+| Skills: | Bluff +11, Concentration +11, Diplomacy +7, Disguise +3 (+5 acting), Hide +10, Intimidate +9, Knowledge (any) +12, Listen +11, Move Silently +10, Sense Motive +7, Spot +11 | Bluff +14, Concentration +22, Craft (alchemy) +13, Diplomacy +11, Disguise +7 (+9 acting), Hide +11, Intimidate +21, Knowledge (arcana) +20, Knowledge (the planes) +15, Listen +13, Move Silently +11, Spellcraft +13, Spot +13, Survival +4 (+6 planes) |
+| Feats: | Combat Casting, Improved Initiative, Weapon Finesse | Alertness, Combat Casting, Dodge, Improved Initiative, Weapon Finesse, Weapon Focus (tentacle) |
+| Environment: | Underground | Underground |
+| Organization: Challenge Rating: | Solitary, pair, inquisition (3–5), or cult (3–5 plus 6–10 grimlocks) 8 | Solitary, inquisition (1 plus 2–4 mind flayers), or cult (2 plus 2–4 mind flayers and 6–10 grimlocks) 17 |
+| Treasure: | Double standard | Double standard (including ring of protection +2, +1 mithral chain shirt, and cloak of Charisma +2 ) |
+| Alignment: | Usually lawful evil | Usually lawful evil |
+| Advancement: | By character class | By character class |
 
 ity, stoneskin, resist energy, mage armor) and improve its own effectiveness in combat (haste, see invisibility), and only secondarily to supplement its own innate attacks with magical ones (ray of exhaustion, suggestion, touch of idiocy).
 
@@ -16731,15 +16397,10 @@ Unlike normal diseases, mummy rot continues until the victim reaches Constitutio
 | Skills: | Hide +7, Listen +8, Move Silently +7, Spot +8 | Concentration +8, Knowledge (religion) +4, Listen +18, Move Silently +5, Spot +18 |
 | Feats: | Alertness, Great Fortitude, Toughness | Alertness, Combat Casting, Great Fortitude, Improved Critical (slam), Improved Initiative, Weapon Focus (slam) |
 | Environment: | Any | Any |
-| Organization: | Solitary, warden squad (2–4), or guardian detail (6–10) | Solitary or tomb guard (1 mummy lord and 6–10 mummies) |
-
-| Challenge Rating: | 5 |
-| --- | --- |
-| Treasure: | Standard |
-| Alignment: | Usually lawful evil |
-| Advancement: | 9–16 HD (Medium); 17–24 HD (Large) |
-
-15 Standard plus possessions noted below Usually lawful evil By character class
+| Organization: Challenge Rating: | Solitary, warden squad (2–4), or guardian detail (6–10) 5 | Solitary or tomb guard (1 mummy lord and 6–10 mummies) 15 |
+| Treasure: | Standard | Standard plus possessions noted below |
+| Alignment: | Usually lawful evil | Usually lawful evil |
+| Advancement: | 9–16 HD (Medium); 17–24 HD (Large) | By character class |
 
 Mummy rot is a powerful curse, not a natural disease. A character attempting to cast any conjuration (healing) spell on a creature afflicted with mummy rot must succeed on a DC 20 caster level check, or the spell has no effect on the afflicted character.
 
@@ -16839,71 +16500,66 @@ Spells: Dark nagas cast spells as 7th-level sorcerers.
 
 Typical Sorcerer Spells Known (6/7/7/5; save DC 13 + spell level): 0—daze, detect magic, light, mage hand, open/close, ray of frost, read magic; 1st—expeditious retreat, magic missile, ray of enfeeblement, shield, silent image; 2nd—cat’s grace, invisibility, scorching ray; 3rd—displacement, lightning bolt.
 
-Resistance to Charm: Dark nagas have a +2 racial bonus on saving throws against all charm effects (not included in the statistics block).
+Resistance : Dark nagas have a +2 racial bonus on saving throws against all charm effects (not included in the statistics block).
 
-Detect Thoughts (Su): A dark naga can continuously use detect thoughts as the spell (caster level 9th; Will DC 15 negates). This ability is always active. The save DC is Charisma-based.
+|  | to Charm |
+| --- | --- |
+| Detect Thoughts (Su): thoughts ability is always | as the spell active. |
+| Guarded Thoughts (Ex): mind reading. | NAGA |
+| Aberration Dice: 11d8+44 +2 40 ft. (8 Class: flat-footed 16 Attack/Grapple: Bite +12 touch (poison) Attack: Bite ranged touch Attacks: Qualities: Fort +7, Str 21, Bluff +18, Disguise +4 Spellcraft +17, Alertness, Lightning Reflexes Rating: Standard Usually Adjustment: beautiful creature scales. A golden sweet scent and good, often places or a lookout deeds. A guardian naga it becomes Guardian nagas nagas intruders before the warning begin a spell | (93 hp) squares) 18 (–1 size, +8/+17 melee (2d6+7 +12 melee (poison) 10 ft./5 ft. Poison, Darkvision Ref +7, Will Dex 14, Concentration (+6 acting), Spot +13 Combat Temperate Solitary or 10 lawful 12–16 HD — looks frill runs of flowers accompanies guardian protect main- against tends angry. speak usually attacking. is ignored, assault |
+| Poison (Ex): damage | Injury or 1d10 Con. |
+| Spit (Ex): A | guardian |
 
-Guarded Thoughts (Ex): Dark nagas are immune to any form of mind reading.
+A dark naga can continuously use
 
-## GUARDIAN NAGA
+| detect | (caster level 9th; Will DC 15 negates). |
+| --- | --- |
+| This | The save DC is Charisma-based. |
+| of | Dark nagas are immune to any form |
 
-Large Aberration
+## GUARDIAN
 
-Hit Dice: 11d8+44 (93 hp)
+Large Hit
 
-Initiative: +2
+Initiative:
 
-Speed: 40 ft. (8 squares)
+Speed:
 
-Armor Class: 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+| Armor | +2 Dex, +7 natural), touch 11, |
+| --- | --- |
+| Base |  |
+| Attack: | plus poison) or spit +9 ranged |
+| Full | (2d6+7 plus poison) or spit +9 |
+| Space/Reach: |  |
+| Special | spit, spells |
+| Special | 60 ft. |
+| Saves: | +11 |
+| Abilities: | Con 19, Int 16, Wis 19, Cha 18 |
+| Skills: | +19, Listen +13, Diplomacy +8, |
+|  | Intimidate +6, Sense Motive +18, |
+| Feats: | Casting, Dodge, Eschew MaterialsB, |
+| Environment: | plains |
+| Organization: | nest (2–4) |
 
-Base Attack/Grapple: +8/+17
+Challenge
 
-Attack: Bite +12 melee (2d6+7 plus poison) or spit +9 ranged touch (poison)
+Treasure:
 
-Full Attack: Bite +12 melee (2d6+7 plus poison) or spit +9 ranged touch (poison)
+| Alignment: | good |
+| --- | --- |
+| Advancement: | (Large); 17–33 HD (Huge) |
+| Level |  |
+| This<br>gold | like a snake with a human face and green-<br>from the top of its head to the tip of its tail. |
+| The | the creature. |
+| Wise<br>nagas<br>sacred<br>tain<br>evil<br>to raise its crest<br>when |  |
 
-Space/Reach: 10 ft./5 ft.
+Celestial and Common.
 
-Special Attacks: Poison, spit, spells
+Combat standard action. This is a ranged touch attack with no range increment. Opponents hit by this attack must make successful saves (see above) to avoid the effect.
 
-Special Qualities: Darkvision 60 ft.
-
-Saves: Fort +7, Ref +7, Will +11
-
-Abilities: Str 21, Dex 14, Con 19, Int 16, Wis 19, Cha 18
-
-Skills: Bluff +18, Concentration +19, Listen +13, Diplomacy +8, Disguise +4 (+6 acting), Intimidate +6, Sense Motive +18, Spellcraft +17, Spot +13
-
-Feats: Alertness, Combat Casting, Dodge, Eschew MaterialsB, Lightning Reflexes
-
-Environment: Temperate plains
-
-Organization: Solitary or nest (2–4)
-
-Challenge Rating: 10
-
-Treasure: Standard
-
-Alignment: Usually lawful good
-
-Advancement: 12–16 HD (Large); 17–33 HD (Huge)
-
-Level Adjustment: —
-
-This beautiful creature looks like a snake with a human face and greengold scales. A golden frill runs from the top of its head to the tip of its tail. The sweet scent of flowers accompanies the creature.
-
-Wise and good, guardian nagas often protect sacred places or maintain a lookout against evil deeds.
-
-A guardian naga tends to raise its crest when it becomes angry.
-
-Guardian nagas speak Celestial and Common.
-
-Combat Guardian nagas usually warn off intruders before attacking. If the warning is ignored, they may begin a spell assault or spit poison.
-
-Poison (Ex): Injury or contact, Fortitude DC 19, initial and secondary damage 1d10 Con. The save DC is Constitution-based.
-
-Spit (Ex): A guardian naga can spit its venom up to 30 feet as a standard action. This is a ranged touch attack with no range increment. Opponents hit by this attack must make successful saves (see above) to avoid the effect.
+| Guardian<br>off | warn |
+| --- | --- |
+| If<br>may<br>poison.<br>ondary<br>naga can spit its venom up to 30 feet as a | they<br>or spit<br>contact,<br>The |
 
 Spells: Guardian nagas cast spells as 9th-level sorcerers, and can also cast spells from the cleric list and from the Good and Law domains. The cleric spells and domain spells are considered arcane spells for a guardian naga, meaning that the creature does not need a divine focus to cast them.
 
@@ -16977,14 +16633,19 @@ Typical Spells Known (6/7/7/5; save DC 13 + spell level): 0—cure minor wounds,
 
 ## WATER NAGA
 
-Large
+Large Aberration (Aquatic)
 
-|  | Aberration (Aquatic) |
-| --- | --- |
-| Hit Dice: | 7d8+28 (59 hp) |
-| Initiative: | +1 |
-| Speed: 50 ft. | 30 ft. (6 squares), swim |
-| Armor Class: Dex, | 15 (–1 size, +1 +5 natural), touch |
+Hit Dice: 7d8+28 (59 hp)
+
+Initiative: +1
+
+Speed: 30 ft. (6 squares), swim
+
+50 ft.
+
+Armor Class: 15 (–1 size, +1
+
+Dex, +5 natural), touch
 
 10, flat-footed 14
 
@@ -17160,23 +16821,14 @@ A nightmare does battle by biting with its viperish fangs and kicking with its p
 | Special Qualities: | Astral projection, darkvision 60 ft., etherealness | Astral projection, darkvision 60 ft., etherealness |
 | Saves: | Fort +8, Ref +7, Will +6 | Fort +16, Ref +11, Will +10 |
 | Abilities: | Str 18, Dex 15, Con 16, Int 13, Wis 13, Cha 12 | Str 31, Dex 14, Con 24, Int 16, Wis 12, Cha 12 |
-| Skills: | Concentration +12, Diplomacy +3, Intimidate +10, Knowledge (the planes) | Bluff +19, Concentration +25, Diplomacy +5, Disguise +1 (+3 acting), Intimidate +21, Knowledge (arcana) +21, |
-
-+10, Listen +12, Move Silently +11, Search +10, Sense Motive +10, Spot +12, Survival +10 (+12 on other planes and following tracks)
-
-| Feats: | Alertness, Improved Initiative, Run |
-| --- | --- |
-| Environment: | Gray Waste of Hades |
-| Organization: | Solitary |
-| Challenge Rating: | 5 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | 7–10 HD (Large); 11–18 HD (Huge) |
-| Level Adjustment: | +4 (cohort) |
-
-Knowledge (the planes) +21, Listen +21, Move Silently +20, Search +21, Sense Motive +19, Spot +21, Survival +19 (+21 on other planes and following tracks)
-
-Alertness, Cleave, Improved Initiative, Power Attack, Run, Track Gray Waste of Hades Solitary 11 None Always neutral evil — +4 (cohort)
+| Skills: | Concentration +12, Diplomacy +3, Intimidate +10, Knowledge (the planes) +10, Listen +12, Move Silently +11, Search +10, Sense Motive +10, Spot +12, Survival +10 (+12 on other planes and following tracks) | Bluff +19, Concentration +25, Diplomacy +5, Disguise +1 (+3 acting), Intimidate +21, Knowledge (arcana) +21, Knowledge (the planes) +21, Listen +21, Move Silently +20, Search +21, Sense Motive +19, Spot +21, Survival +19 (+21 on other planes and following tracks) |
+| Feats: | Alertness, Improved Initiative, Run | Alertness, Cleave, Improved Initiative, Power Attack, Run, Track |
+| Environment: | Gray Waste of Hades | Gray Waste of Hades |
+| Organization: Challenge Rating: | Solitary 5 | Solitary 11 |
+| Treasure: | None | None |
+| Alignment: | Always neutral evil | Always neutral evil |
+| Advancement: | 7–10 HD (Large); 11–18 HD (Huge) | — |
+| Level Adjustment : | +4 (cohort) | +4 (cohort) |
 
 A nightmare’s natural weapons, as well as any weapons it wields, are treated as evil-aligned for the purpose of overcoming damage reduction.
 
@@ -19580,43 +19232,43 @@ Skills: Salamanders have a +4 racial bonus on Craft (blacksmithing) checks.
 | Armor Class: | 19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18 | 18 (+1 Dex, +7 natural), touch 11, flat-footed 17 | 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17 |
 | Base Attack/Grapple: | +4/+1 | +9/+11 | +15/+25 |
 | Attack: | Spear +6 melee (1d6+1/ × 3 plus 1d6 fire) | Spear +11 melee (1d8+3/ × 3 plus 1d6 fire) | longspear +23 melee (1d8+9/ × 3 plus 1d8 fire) |
-| Full Attack: | Spear +6 melee (1d6+1/ × 3 plus 1d6 fire) and | Spear +11/+6 melee (1d8+3/ × 3 plus 1d6 fire) and | longspear +23/+18/+13 melee (1d8+9/ × 3 plus 1d8 fire) |
-
-|  | tail slap +4 melee (1d4 plus<br>1d6 fire) | tail slap +9 melee (2d6+1 plus<br>1d6 fire) | and tail slap +18 melee (2d8+3<br>plus 1d8 fire) |
-| --- | --- | --- | --- |
-| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. (10 ft. with tail) | 10 ft./10 ft. (20 ft. with tail<br>or longspear) |
-| Special Attacks: | Constrict 1d4 plus 1d6 fire, heat,<br>improved grab | Constrict 2d6+1 plus 1d6 fire, heat,<br>improved grab | Constrict 2d8+3 plus 1d8 fire, heat,<br>improved grab, spell-like abilities |
-| Special Qualities: | Darkvision 60 ft., immunity to<br>fire, vulnerability to cold | Damage reduction 10/magic,<br>darkvision 60 ft., immunity to fire,<br>vulnerability to cold | Damage reduction 15/magic,<br>darkvision 60 ft., immunity to fire,<br>vulnerability to cold |
+| Full Attack: | Spear +6 melee (1d6+1/ × 3 plus 1d6 fire) and tail slap +4 melee (1d4 plus 1d6 fire) | Spear +11/+6 melee (1d8+3/ × 3 plus 1d6 fire) and tail slap +9 melee (2d6+1 plus 1d6 fire) | longspear +23/+18/+13 melee (1d8+9/ × 3 plus 1d8 fire) and tail slap +18 melee (2d8+3 plus 1d8 fire) |
+| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. (10 ft. with tail) | 10 ft./10 ft. (20 ft. with tail or longspear) |
+| Special Attacks: | Constrict 1d4 plus 1d6 fire, heat, improved grab | Constrict 2d6+1 plus 1d6 fire, heat, improved grab | Constrict 2d8+3 plus 1d8 fire, heat, improved grab, spell-like abilities |
+| Special Qualities: | Darkvision 60 ft., immunity to fire, vulnerability to cold | Damage reduction 10/magic, darkvision 60 ft., immunity to fire, vulnerability to cold | Damage reduction 15/magic, darkvision 60 ft., immunity to fire, vulnerability to cold |
 | Saves: | Fort +6, Ref +5, Will +6 | Fort +8, Ref +7, Will +8 | Fort +12, Ref +10, Will +11 |
-| Abilities: | Str 12, Dex 13, Con 14, | Str 14, Dex 13, Con 14, | Str 22, Dex 13, Con 16, |
-|  | Int 14, Wis 15, Cha 13 | Int 14, Wis 15, Cha 13 | Int 16, Wis 15, Cha 15 |
-| Skills: | Craft (blacksmithing) +8, | Bluff +11, Craft (blacksmithing) +19, | Bluff +19, Craft (blacksmithing) +25, |
-|  | Hide +12, Listen +11, | Diplomacy +3, Disguise +1 (+3 acting), | Diplomacy +4, Hide +15, |
-|  | Move Silently +6, Spot +11 | Hide +11, Intimidate +3, Listen +8, | Intimidate +4, Listen +13, |
-|  |  | Move Silently +11,Search +12, Spot +8 | Move Silently +17, Spot +13 |
-| Feats: | Alertness, Multiattack | Alertness, Multiattack, Power Attack | Alertness, Cleave, Great Cleave, |
-|  |  |  | Multiattack, Power Attack, |
-|  |  |  | Skill Focus (Craft blacksmithing ) |
+| Abilities: | Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13 | Str 14, Dex 13, Con 14, Int 14, Wis 15, Cha 13 | Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15 |
+| Skills: | Craft (blacksmithing) +8, Hide +12, Listen +11, Move Silently +6, Spot +11 | Bluff +11, Craft (blacksmithing) +19, Diplomacy +3, Disguise +1 (+3 acting), Hide +11, Intimidate +3, Listen +8, Move Silently +11,Search +12, Spot +8 | Bluff +19, Craft (blacksmithing) +25, Diplomacy +4, Hide +15, Intimidate +4, Listen +13, Move Silently +17, Spot +13 |
+| Feats: | Alertness, Multiattack | Alertness, Multiattack, Power Attack | Alertness, Cleave, Great Cleave, Multiattack, Power Attack, Skill Focus (Craft blacksmithing ) |
 | Environment: | Elemental Plane of Fire | Elemental Plane of Fire | Elemental Plane of Fire |
 | Organization: | Solitary, pair, or cluster (3–5) | Solitary, pair, or cluster (3–5) | Solitary, pair, or noble party (9–14) |
 | Challenge Rating: | 3 | 6 | 10 |
-| Treasure: | Standard (nonflammables only) | Standard (nonflammables only) | Double standard (nonflammables<br>only) and longspear |
+| Treasure: | Standard (nonflammables only) | Standard (nonflammables only) | Double standard (nonflammables only) and longspear |
 | Alignment: | Usually evil (any) | Usually evil (any) | Usually evil (any) |
 | Advancement: | 4–6 HD (Small) | 8–14 HD (Medium) | 16–21 HD (Large); 22–45 HD (Huge) |
 | Level Adjustment: | +4 | +5 | — |
-| Feats: Salamanders<br>do not have the requisite | have the Multiattack feat even though<br>three natural weapons. | they<br>Medium Fey | SATYR |
-|  |  | Hit Dice: 5d6+5 (22 hp) |  |
-| SALAMANDER | SOCIETY | Initiative: +1 |  |
-| Flamebrothers, the smallest<br>tribal. Often more sophisticated salamanders force their civiliza-<br>tion upon their smaller kin. Salamander nobility make a point of<br>traveling through the planes, learning secrets to further their<br>power. These experienced<br>their own kind and raise | of the salamanders, are barbaric<br>creatures eventually return to<br>mighty kingdoms. | and<br>master (1d6/×3)<br>Full Attack: Head butt +2 | melee (1d6) and dagger –3 melee |
-| In a mixed society,<br>flamebrothers are the<br>der armies. Average<br>fighting force, while noble | status is determined by size and<br>lowest class and the front ranks of<br>salamanders are the middle class and the<br>salamanders are commanders. | power— (1d4/19–20); or shortbow<br>salaman- Space/Reach: 5 ft./5 ft.<br>main Special Attacks: Pipes<br>Special Qualities: Damage | +3 ranged (1d6/×3)<br>reduction 5/cold iron, low-light |
-| Salamander nations do<br>lords on their plane, and<br>inhabitants. They often<br>fiery masters or conscripted | their best to resist the mighty<br>they disdain the azers, efreet, and<br>fail, though, and are enslaved by<br>into elemental armies. | elemental vision<br>other Saves: Fort +2, Ref +5, Will<br>other Abilities: Str 10, Dex 13, Con<br>Skills: Bluff +9, Diplomacy | +5<br>12, Int 12, Wis 13, Cha 13<br>+3, Disguise +1 (+3 acting), Hide +13, |
-|  |  | Intimidate +3, Knowledge | (nature) +9, Listen +15, Move |
-| SALAMANDER | CHARACTERS | Silently +13, Perform (wind | instruments) +9, Spot +15, |
-| Flamebrothers have no<br>adepts or warriors. Average<br>sorcerers, or fighters (their | favored class. They sometimes<br>or noble salamanders may be<br>favored class). | become Survival +1 (+3 aboveground)<br>clerics, Feats: AlertnessB, Dodge,<br>Environment: Temperate | Mobility<br>forests |
 
-Organization: Solitary, pair, band (3–5), or troop (6–11)
+Feats: Salamanders have the Multiattack feat even though they do not have the requisite three natural weapons.
 
-Challenge Rating: 2 (without pipes) or 4 (with pipes)
+## SALAMANDER SOCIETY
+
+Flamebrothers, the smallest of the salamanders, are barbaric and tribal. Often more sophisticated salamanders force their civilization upon their smaller kin. Salamander nobility make a point of traveling through the planes, learning secrets to further their power. These experienced creatures eventually return to master their own kind and raise mighty kingdoms.
+
+In a mixed society, status is determined by size and power— flamebrothers are the lowest class and the front ranks of salamander armies. Average salamanders are the middle class and the main fighting force, while noble salamanders are commanders.
+
+Salamander nations do their best to resist the mighty elemental lords on their plane, and they disdain the azers, efreet, and other inhabitants. They often fail, though, and are enslaved by other fiery masters or conscripted into elemental armies.
+
+## SALAMANDER CHARACTERS
+
+Flamebrothers have no favored class. They sometimes become adepts or warriors. Average or noble salamanders may be clerics, sorcerers, or fighters (their favored class).
+
+# SATYR
+
+Medium Fey
+
+Hit Dice: 5d6+5 (22 hp)
+
+Initiative: +1
 
 Speed: 40 ft. (8 squares)
 
@@ -19624,7 +19276,29 @@ Armor Class: 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
 
 Base Attack/Grapple: +2/+2
 
-Attack: Head butt +2 melee (1d6) or shortbow +3 ranged
+Attack: Head butt +2 melee (1d6) or shortbow +3 ranged (1d6/×3)
+
+Full Attack: Head butt +2 melee (1d6) and dagger –3 melee (1d4/19–20); or shortbow +3 ranged (1d6/×3)
+
+Space/Reach: 5 ft./5 ft.
+
+Special Attacks: Pipes
+
+Special Qualities: Damage reduction 5/cold iron, low-light vision
+
+Saves: Fort +2, Ref +5, Will +5
+
+Abilities: Str 10, Dex 13, Con 12, Int 12, Wis 13, Cha 13
+
+Skills: Bluff +9, Diplomacy +3, Disguise +1 (+3 acting), Hide +13, Intimidate +3, Knowledge (nature) +9, Listen +15, Move Silently +13, Perform (wind instruments) +9, Spot +15, Survival +1 (+3 aboveground)
+
+Feats: AlertnessB, Dodge, Mobility
+
+Environment: Temperate forests
+
+Organization: Solitary, pair, band (3–5), or troop (6–11)
+
+Challenge Rating: 2 (without pipes) or 4 (with pipes)
 
 Treasure: Standard
 
@@ -20139,13 +19813,9 @@ Speed: Winged skeletons can’t use their wings to fly. If the base creature fle
 | Full Attack: | Scimitar +1 melee (1d6+1/18–20) or 2 claws +1 melee (1d4+1) | Bite +2 melee (1d6+1) | 2 claws +6 melee (1d6+5) and bite +1 melee (1d8+2) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | — | — | — |
-| Special Qualities: | Damage reduction 5/bludgeoning, darkvision 60 ft., | Damage reduction 5/bludgeoning, darkvision 60 ft., | Damage reduction 5/bludgeoning, darkvision 60 ft., |
-
-|  | immunity to cold, undead traits | immunity to cold, undead traits | immunity to cold, undead traits |
-| --- | --- | --- | --- |
+| Special Qualities: | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits |
 | Saves: | Fort +0, Ref +1, Will +2 | Fort +0, Ref +3, Will +3 | Fort +1, Ref +3, Will +4 |
-| Abilities: | Str 13, Dex 13, Con —, | Str 13, Dex 17, Con —, | Str 21, Dex 14, Con —, |
-|  | Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 |
+| Abilities: | Str 13, Dex 13, Con —, Int —, Wis 10, Cha 1 | Str 13, Dex 17, Con —, Int —, Wis 10, Cha 1 | Str 21, Dex 14, Con —, Int —, Wis 10, Cha 1 |
 | Feats: | Improved Initiative | Improved Initiative | Improved Initiative |
 | Environment: | Temperate plains | Temperate forests | Temperate forests |
 | Organization: | Any | Any | Any |
@@ -20155,30 +19825,66 @@ Speed: Winged skeletons can’t use their wings to fly. If the base creature fle
 | Advancement: | — | 3 HD (Medium); 4–6 HD (Large) | 6–8 HD (Large); 9–15 HD (Huge) |
 | Level Adjustment: | — | — | — |
 
-| Armor Class: Natural<br>the skeleton’s size: | armor bonus changes to a | number based improve its melee or ranged<br>ing special qualities. |  |
-| --- | --- | --- | --- |
-|  |  | Immunity to Cold (Ex): | Skeletons |
-| Tiny or smaller | +0 | Damage Reduction 5/Bludgeoning: |  |
-| Small | +1 | organs. |  |
-| Medium or Large | +2 | Saves: Base save bonuses |  |
-| Huge | +3 | Will +1/2 HD + 2. |  |
-| Gargantuan | +6 | Abilities: A skeleton’s |  |
-| Colossal | +10 | stitution or Intelligence | score, |
-|  |  | Charisma changes to 1. |  |
-| Attacks: A skeleton<br>tured weapon attacks, and<br>ture, except for attacks<br>mind flayer’s tentacle<br>claw attack per hand; the<br>attacks at its full attack<br>equal to 1/2 its Hit Dice. | retains all the natural weapons,<br>weapon proficiencies of<br>that can’t work without flesh<br>attacks). A creature with hands<br>skeleton can strike with<br>bonus. A skeleton’s base | manufac- Skills: A skeleton has no<br>the base crea- Feats: A skeleton loses<br>(such as a Improved Initiative.<br>gains one Environment: Any, usually<br>each of its claw Organization: Any.<br>attack bonus is Challenge Rating: Depends | all |
-| Damage: Natural and<br>mally. A claw attack deals<br>size. (If the base creature<br>use the skeleton claw damage | manufactured weapons deal<br>damage depending on<br>already had claw attacks<br>only if it’s better.) | damage nor- Hit Dice Challenge<br>the skeleton’s 1/2<br>with its hands, 1<br>2–3 | 1/6<br>1/3<br>1 |
-|  |  | 4–5 | 2 |
-| Diminutive or Fine | 1 | 6–7 | 3 |
-| Tiny | 1d2 | 8–9 | 4 |
-| Small | 1d3 | 10–11 | 5 |
-| Medium | 1d4 | 12–14 | 6 |
-| Large | 1d6 | 15–17 | 7 |
-| Huge | 1d8 | 18–20 | 8 |
-| Gargantuan | 2d6 |  |  |
-| Colossal | 2d8 | Treasure: None. |  |
-|  |  | Alignment: Always neutral |  |
-| Special Attacks: A<br>special attacks. | skeleton retains none of the | base creature’s Advancement: As base<br>vances by character class). |  |
-| Special Qualities: A<br>the base creature. It retains any extraordinary special qualities that | skeleton loses most special | qualities of Level Adjustment: —. |  |
+Armor Class: Natural armor bonus changes to a number based on the skeleton’s size:
+
+| Tiny or smaller | +0 |
+| --- | --- |
+| Small | +1 |
+| Medium or Large | +2 |
+| Huge | +3 |
+| Gargantuan | +6 |
+| Colossal | +10 |
+| Attacks: A skeleton retains<br>tured weapon attacks, and weapon proficiencies of the base crea-<br>ture, except for attacks that can’t work without flesh (such as a<br>mind flayer’s tentacle attacks). A creature with hands gains one<br>claw attack per hand; the skeleton can strike with each of its claw<br>attacks at its full attack bonus. A skeleton’s base attack bonus is<br>equal to 1/2 its Hit Dice. | all |
+
+Damage: Natural and manufactured weapons deal damage normally. A claw attack deals damage depending on the skeleton’s size. (If the base creature already had claw attacks with its hands, use the skeleton claw damage only if it’s better.)
+
+| Diminutive or Fine | 1 |
+| --- | --- |
+| Tiny | 1d2 |
+| Small | 1d3 |
+| Medium | 1d4 |
+| Large | 1d6 |
+| Huge | 1d8 |
+| Gargantuan | 2d6 |
+| Colossal | 2d8 |
+| Special Attacks: A<br>special attacks. | skeleton |
+
+Special Qualities: A skeleton loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks. A skeleton gains the following special qualities. Immunity to Cold (Ex): Skeletons are not affected by cold. Damage Reduction 5/Bludgeoning: Skeletons lack flesh or internal organs.
+
+Saves: Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2.
+
+Abilities: A skeleton’s Dexterity increases by +2, it has no Constitution or Intelligence score, its Wisdom changes to 10, and its Charisma changes to 1.
+
+Skills: A skeleton has no skills.
+
+Feats: A skeleton loses all feats of the base creature and gains Improved Initiative.
+
+Environment: Any, usually same as base creature.
+
+Organization: Any.
+
+Challenge Rating: Depends on Hit Dice, as follows:
+
+| Hit Dice | Challenge Rating |
+| --- | --- |
+| 1/2 | 1/6 |
+| 1 | 1/3 |
+| 2–3 | 1 |
+| 4–5 | 2 |
+| 6–7 | 3 |
+| 8–9 | 4 |
+| 10–11 | 5 |
+| 12–14 | 6 |
+| 15–17 | 7 |
+| 18–20 | 8 |
+
+Treasure: None.
+
+Alignment: Always neutral evil.
+
+Advancement: As base creature (or — if the base creature advances by character class).
+
+Level Adjustment: —.
 
 |  | Troll Skeleton<br>Large Undead | Chimera Skeleton<br>Large Undead | Ettin Skeleton<br>Large Undead |
 | --- | --- | --- | --- |
@@ -20187,42 +19893,21 @@ Speed: Winged skeletons can’t use their wings to fly. If the base creature fle
 | Speed: | 30 ft. (6 squares) | 30 ft. (6 squares) | 40 ft. (8 squares) |
 | Armor Class: | 14 (+3 Dex, –1 size, +2 natural) touch 12, flat-footed 11 | 13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11 | 11 (–1 size, +2 natural) touch 9, flat-footed 11 |
 | Base Attack/Grapple: | +3/+13 | +4/+12 | +5/+15 |
-| Attack: | Claw +8 melee (1d6+6) | Bite +7 melee (2d6+4) | Morningstar +10 melee (2d6+6) or claw +10 melee (1d6+6) or |
-
-| Full Attack: | 2 claws +8 melee (1d6+6) and<br>bite +3 melee (1d6+3) |
-| --- | --- |
-| Space/Reach: | 10 ft./10 ft |
-| Special Attacks: | — |
-| Special Qualities: | Damage reduction 5/bludgeoning,<br>darkvision 60 ft.,<br>immunity to cold, undead traits |
-| Saves: | Fort +2, Ref +5, Will +5 |
-| Abilities: | Str 23, Dex 16, Con —, |
-|  | Int —, Wis 10, Cha 1 |
-| Feats: | Improved Initiative |
-| Environment: | Cold mountains |
-| Organization: | Any |
-| Challenge Rating: | 3 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | — |
-
-Level Adjustment: — javelin +4 ranged (1d8+6) Bite +7 melee (2d6+4) and bite+7 melee 2 morningstars +10 melee (2d6+6)
-
-| (1d8+4) and gore +7 melee (1d8+4)<br>and 2 claws +2 melee (1d6+2) | or 2 claws +10 melee (1d6+6)<br>or 2 javelins +4 ranged (1d8+6) |
-| --- | --- |
-| 10 ft./5 ft | 10 ft./10 ft. |
-| — | — |
-| Damage reduction 5/bludgeoning,<br>darkvision 60 ft.,<br>immunity to cold, undead traits | Damage reduction 5/bludgeoning,<br>darkvision 60 ft.,<br>immunity to cold, superior two-<br>weapon fighting, undead traits |
-| Fort +3, Ref +5, Will +6 | Fort +3, Ref +3, Will +7 |
-| Str 19, Dex 15, Con —, | Str 23, Dex 10, Con —, |
-| Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 |
-| Improved Initiative | Improved Initiative |
-| Temperate hills | Cold hills |
-| Any | Any |
-| 4 | 5 |
-| None | None |
-| Always neutral evil | Always neutral evil |
-| 10–13 HD (Large); 14–27 HD (Huge) | — |
-| — | — |
+| Attack: | Claw +8 melee (1d6+6) | Bite +7 melee (2d6+4) | Morningstar +10 melee (2d6+6) or claw +10 melee (1d6+6) or javelin +4 ranged (1d8+6) |
+| Full Attack: | 2 claws +8 melee (1d6+6) and bite +3 melee (1d6+3) | Bite +7 melee (2d6+4) and bite+7 melee (1d8+4) and gore +7 melee (1d8+4) and 2 claws +2 melee (1d6+2) | 2 morningstars +10 melee (2d6+6) or 2 claws +10 melee (1d6+6) or 2 javelins +4 ranged (1d8+6) |
+| Space/Reach: | 10 ft./10 ft | 10 ft./5 ft | 10 ft./10 ft. |
+| Special Attacks: | — | — | — |
+| Special Qualities: | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, superior two- weapon fighting, undead traits |
+| Saves: | Fort +2, Ref +5, Will +5 | Fort +3, Ref +5, Will +6 | Fort +3, Ref +3, Will +7 |
+| Abilities: | Str 23, Dex 16, Con —, Int —, Wis 10, Cha 1 | Str 19, Dex 15, Con —, Int —, Wis 10, Cha 1 | Str 23, Dex 10, Con —, Int —, Wis 10, Cha 1 |
+| Feats: | Improved Initiative | Improved Initiative | Improved Initiative |
+| Environment: | Cold mountains | Temperate hills | Cold hills |
+| Organization: | Any | Any | Any |
+| Challenge Rating: | 3 | 4 | 5 |
+| Treasure: | None | None | None |
+| Alignment: | Always neutral evil | Always neutral evil | Always neutral evil |
+| Advancement: | — | 10–13 HD (Large); 14–27 HD (Huge) | — |
+| Level Adjustment: | — | — | — |
 
 |  | Advanced Megaraptor<br>Skeleton<br>Huge Undead | Cloud Giant<br>Skeleton<br>Huge Undead | Young Adult Red Dragon<br>Skeleton<br>Huge Undead (Fire) |
 | --- | --- | --- | --- |
@@ -20231,34 +19916,21 @@ Level Adjustment: — javelin +4 ranged (1d8+6) Bite +7 melee (2d6+4) and bite+7
 | Speed: | 60 ft. (12 squares) | 50 ft. (10 squares) | 40 ft. (8 squares) |
 | Armor Class: | 14 (–2 size, +3 Dex, +3 natural), touch 11, flat-footed 11 | 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11 | 12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11 |
 | Base Attack/Grapple: | +6/+19 | +8/+28 | +9/+27 |
-| Attack: | Talons +9 melee (2d8+5) | Gargantuan morningstar +18 melee (4d6+18) or claw +18 melee (1d8+12) | Bite +17 melee (2d8+10) |
-
-| Full Attack: | Talons +9 melee (2d8+5) and |
-| --- | --- |
-|  | 2 claws +4 melee (1d8+2) and<br>bite +4 melee (2d6+2) |
-| Space/Reach: | 15 ft./10 ft. |
-| Special Attacks: | — |
-| Special Qualities: | Damage reduction 5/bludgeoning,<br>darkvision 60 ft.,<br>immunity to cold, undead traits |
-| Saves: | Fort +4, Ref +7, Will +8 |
-| Abilities: | Str 21, Dex 17, Con —, |
-|  | Int —, Wis 10, Cha 1 |
-| Feats: | Improved Initiative |
-| Environment: | Warm forests |
-| Organization: | Any |
-| Challenge Rating: | 6 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | 13–16 HD (Huge); |
-
-17–20 HD (Gargantuan)
-
-Level Adjustment: — or rock +8 ranged (2d8+12) Gargantuan morningstar +18/+13 melee (4d6+18) or 2 claws +18 melee (1d8+12) or rock +8 ranged (2d8+12) 15 ft./15 ft. — Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, oversize weapon, undead traits Fort +5, Ref +7, Will +10 Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1 Improved Initiative Temperate mountains Any 7 None Always neutral evil —
-
-—
-
-Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15) 15 ft./10 ft. — Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, undead traits Fort +6, Ref +7, Will +8 Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1 Improved Initiative Warm mountains Any 8 None Always neutral evil 20 HD (Huge)
-
-—
+| Attack: | Talons +9 melee (2d8+5) | Gargantuan morningstar +18 melee (4d6+18) or claw +18 melee (1d8+12) or rock +8 ranged (2d8+12) | Bite +17 melee (2d8+10) |
+| Full Attack: | Talons +9 melee (2d8+5) and 2 claws +4 melee (1d8+2) and bite +4 melee (2d6+2) | Gargantuan morningstar +18/+13 melee (4d6+18) or 2 claws +18 melee (1d8+12) or rock +8 ranged (2d8+12) | Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15) |
+| Space/Reach: | 15 ft./10 ft. | 15 ft./15 ft. | 15 ft./10 ft. |
+| Special Attacks: | — | — | — |
+| Special Qualities: | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold, oversize weapon, undead traits | Damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, undead traits |
+| Saves: | Fort +4, Ref +7, Will +8 | Fort +5, Ref +7, Will +10 | Fort +6, Ref +7, Will +8 |
+| Abilities: | Str 21, Dex 17, Con —, Int —, Wis 10, Cha 1 | Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1 | Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1 |
+| Feats: | Improved Initiative | Improved Initiative | Improved Initiative |
+| Environment: | Warm forests | Temperate mountains | Warm mountains |
+| Organization: | Any | Any | Any |
+| Challenge Rating: | 6 | 7 | 8 |
+| Treasure: | None | None | None |
+| Alignment: | Always neutral evil | Always neutral evil | Always neutral evil |
+| Advancement: | 13–16 HD (Huge); 17–20 HD (Gargantuan) | — | 20 HD (Huge) |
+| Level Adjustment: | — | — | — |
 
 # SKUM
 
@@ -22171,47 +21843,40 @@ A tojanida’s shell is blue-green in color. Inside the shell is a fleshy body f
 | Full Attack: | Bite +6 melee (2d6+2) and 2 claws +1 melee (1d4+1) | Bite +10 melee (2d8+3) and 2 claws +5 melee (1d6+1) | Bite +20 melee (4d6+6) and 2 claws +15 melee (1d8+3) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | Improved grab, ink cloud | Improved grab, ink cloud | Improved grab, ink cloud |
-| Special Qualities: | All-around vision, darkvision 60 ft., immunity to acid and cold, resistance to | All-around vision, darkvision 60 ft., immunity to acid and cold, | All-around vision, darkvision 60 ft., immunity to acid and cold, |
+| Special Qualities: | All-around vision, darkvision 60 ft., immunity to acid and cold, resistance to electricity 10 and fire 10 | All-around vision, darkvision 60 ft., immunity to acid and cold, resistance to electricity 10 and fire 10 | All-around vision, darkvision 60 ft., immunity to acid and cold, resistance to electricity 10 and fire 10 |
+| Saves: | Fort +5, Ref +4, Will +4 | Fort +7, Ref +6, Will +6 | Fort +13, Ref +10, Will +10 |
+| Abilities: | Str 14, Dex 13, Con 15, Int 10, Wis 12, Cha 9 | Str 16, Dex 13, Con 15, Int 10, Wis 12, Cha 9 | Str 22, Dex 13, Con 19, Int 10, Wis 12, Cha 9 |
+| Skills: | Diplomacy +1, Escape Artist +7, Hide +11, Knowledge (the planes) +6, Listen +7, Search +6, Spot +9, Sense Motive +7, Survival +1 (+3 other planes and following tracks), Swim +10, Use Rope +1 (+3 with bindings) | Diplomacy +1, Escape Artist +11, Hide +11, Knowledge (the planes) +6, Listen +11, Search +14, Sense Motive +11, Spot +15, Survival +1 (+3 other planes and following tracks), Swim +11, Use Rope+1 (+3 with bindings) | Escape Artist +19, Hide +15, Intimidate +17, Knowledge (the Planes) +18, Listen +21, Search +22, Sense Motive +17, Spot +25, Survival +1 (+3 other planes and following tracks), Swim +14, Use Rope+1 (+3 with bindings) |
+| Feats: | Blind-Fight, Dodge | Blind-Fight, Dodge, Power Attack | Alertness, Blind-Fight, Cleave, Dodge, Improved Sunder, Power Attack |
+| Environment: | Elemental Plane of Water | Elemental Plane of Water | Elemental Plane of Water |
+| Organization: | Solitary or clutch (2–4) | Solitary or clutch (2–4) | Solitary or clutch (2–4) |
+| Challenge Rating: | 3 | 5 | 9 |
+| Treasure: | Standard | Standard | Standard |
+| Alignment: | Always neutral | Always neutral | Always neutral |
+| Advancement: | 4–6 HD (Small) | 8–14 HD (Medium) | 16–24 HD (Large); 25–45 HD (Huge) |
+| Level Adjustment: | — | — | — |
 
-electricity 10 and fire 10 resistance to electricity 10 resistance to electricity 10 and fire 10 and fire 10
+have paddles for locomotion, two are tipped with claws, and one bears the creature’s head. Eight vents in the shell, four at each end, allow the tojanida to thrust its stalks out in whatever configuration it finds convenient.
 
-Saves: Fort +5, Ref +4, Will +4 Fort +7, Ref +6, Will +6 Fort +13, Ref +10, Will +10
+A juvenile tojanida is up to 25 years old. It has a shell about 3 feet long, and it weighs about 60 pounds. An adult is aged 26 to 80. Its shell is about 6 feet long, and it weighs about 220 pounds. An elder can reach 150 years of age. It has a shell about 9 feet long, and it weighs about 500 pounds.
 
-Abilities: Str 14, Dex 13, Con 15, Str 16, Dex 13, Con 15, Str 22, Dex 13, Con 19, Int 10, Wis 12, Cha 9 Int 10, Wis 12, Cha 9 Int 10, Wis 12, Cha 9
+Tojanidas speak Aquan and can be loquacious, but usually only on the subject of food.
 
-Skills: Diplomacy +1, Escape Artist +7, Diplomacy +1, Escape Artist +11, Escape Artist +19, Hide +15, Hide +11, Knowledge (the planes) +6, Hide +11, Knowledge (the Intimidate +17, Knowledge
+## COMBAT
 
-Listen +7, Search +6, Spot +9, planes) +6, Listen +11, Search (the Planes) +18, Listen +21, Search Sense Motive +7, Survival +1 (+3 other +14, Sense Motive +11, Spot +15, +22, Sense Motive +17, Spot +25, planes and following tracks), Swim +10, Survival +1 (+3 other planes and Survival +1 (+3 other planes and
+Tojanidas are fairly even-tempered but can be ferocious if molested. They are very jealous of their food supply and become testy if they suspect a newcomer is trying to beat them to a meal.
 
-Use Rope +1 (+3 with bindings) following tracks), Swim +11, following tracks), Swim +14,
+Improved Grab (Ex): To use this ability, a tojanida must hit with a bite or claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. Underwater, a tojanida can tow a grabbed victim of its own size or smaller at its swim speed (but it cannot run). A favorite tactic is to grab a single opponent, then withdraw, hauling the opponent away from its allies.
 
-Use Rope+1 (+3 with bindings) Use Rope+1 (+3 with bindings)
+Ink Cloud (Ex): A tojanida can emit a spherical cloud of jetblack ink with a radius of 30 feet once per minute as a free action. The effect is otherwise similar to fog cloud cast by an individual of a level equal to the tojanida’s Hit Dice. Out of water, the ink emerges in a stream up to 30 feet long, which a tojanida can squirt into an opponent’s eyes. The affected creature must succeed on a Reflex save or be blinded for 1 round. The save DC is 13 against a juvenile, 15 against an adult, and 21 against an elder. The save DCs are Constitution based.
 
-Feats: Blind-Fight, Dodge Blind-Fight, Dodge, Alertness, Blind-Fight, Cleave, Power Attack Dodge, Improved Sunder, Power Attack
+All-Around Vision (Ex): The multiple apertures in a tojanida’s shell allow it to look in any direction, bestowing a +4 racial bonus on Spot and Search checks. Opponents gain no flanking bonuses when attacking a tojanida.
 
-Environment: Elemental Plane of Water Elemental Plane of Water Elemental Plane of Water
+Skills: A tojanida has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
-Organization: Solitary or clutch (2–4) Solitary or clutch (2–4) Solitary or clutch (2–4)
+# TREANT
 
-Challenge Rating: 3 5 9
-
-Treasure: Standard Standard Standard
-
-Alignment: Always neutral Always neutral Always neutral
-
-Advancement: 4–6 HD (Small) 8–14 HD (Medium) 16–24 HD (Large); 25–45 HD
-
-(Huge)
-
-Level Adjustment: — — —
-
-have paddles for locomotion, two are tipped with claws, and one emerges in a stream up to 30 feet long, which a tojanida can squirt bears the creature’s head. Eight vents in the shell, four at each end, into an opponent’s eyes. The affected creature must succeed on a allow the tojanida to thrust its stalks out in whatever configura- Reflex save or be blinded for 1 round. The save DC is 13 against a tion it finds convenient. juvenile, 15 against an adult, and 21 against an elder. The save DCs A juvenile tojanida is up to 25 years old. It has a shell about 3 are Constitution based. feet long, and it weighs about 60 pounds. An adult is aged 26 to 80. All-Around Vision (Ex): The multiple apertures in a tojanida’s Its shell is about 6 feet long, and it weighs about 220 pounds. An shell allow it to look in any direction, bestowing a +4 racial bonus elder can reach 150 years of age. It has a shell about 9 feet long, and on Spot and Search checks. Opponents gain no flanking bonuses it weighs about 500 pounds. when attacking a tojanida.
-
-Tojanidas speak Aquan and can be loquacious, but usually only Skills: A tojanida has a +8 racial bonus on any Swim check to on the subject of food. perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endan- COMBAT gered. It can use the run action while swimming, provided it Tojanidas are fairly even-tempered but can be ferocious if mo- swims in a straight line. lested. They are very jealous of their food supply and become testy if they suspect a newcomer is trying to beat them to a meal. TREANT
-
-Improved Grab (Ex): To use this ability, a tojanida must hit with a bite or claw attack. It can then attempt to start a grapple as Huge Plant a free action without provoking an attack of opportunity. Underwater, a tojanida can tow a grabbed victim of its own size or smaller at its swim speed (but it cannot run). A favorite tactic is to grab a single opponent, then withdraw, hauling the opponent away from its allies.
-
-Ink Cloud (Ex): A tojanida can emit a spherical cloud of jetblack ink with a radius of 30 feet once per minute as a free action. The effect is otherwise similar to fog cloud cast by an individual of a level equal to the tojanida’s Hit Dice. Out of water, the ink
+Huge Plant
 
 Hit Dice: 7d8+35 (66 hp)
 
@@ -22353,18 +22018,17 @@ Skills: A triton has a +8 racial bonus on any Swim check to perform some special
 
 # TROGLODYTE
 
-Medium
-
-|  | Humanoid |
-| --- | --- |
-| Hit Dice: | 2d8+4 (13 hp) |
-| Initiative: | –1 |
-| Speed: 30 | ft. (6 squares) |
-| Armor Class: +6 natural), | 15 (–1 Dex, touch 9, |
+Medium Humanoid
 
 (Reptilian)
 
-flat-footed 15
+Hit Dice: 2d8+4 (13 hp)
+
+Initiative: –1
+
+Speed: 30 ft. (6 squares)
+
+Armor Class: 15 (–1 Dex, +6 natural), touch 9, flat-footed 15
 
 Base Attack/Grapple:
 
@@ -22432,12 +22096,34 @@ Troglodyte tribes are ruled by the largest and fiercest among them, with subchie
 
 Troglodyte
 
-Troglodytes prize steel above all else. Though individuals usu- TROLL ally have no wealth, a lair may contain valuable items casually discarded, pushed into corners, or mixed in with refuse. The lair is This big, bipedal creature is about one and a half times as tall as a human usually a large cave with smaller caves for the hatchlings and eggs. but very thin. It has long and ungainly arms and legs The legs end in great A lair has hatchlings equal to one-fifth the number of adults and three-toed feet, the arms in wide, powerful hands with sharpened claws. eggs equal to one-tenth. The hide is rubbery, and its hair is thick and ropy, and seems to writhe with Troglodytes revere Laogzed, a vile deity who resembles a cross its own energy. between a toad and a lizard.
+Troglodytes prize steel above all else. Though individuals usually have no wealth, a lair may contain valuable items casually discarded, pushed into corners, or mixed in with refuse. The lair is usually a large cave with smaller caves for the hatchlings and eggs. A lair has hatchlings equal to one-fifth the number of adults and eggs equal to one-tenth. Troglodytes revere Laogzed, a vile deity who resembles a cross between a toad and a lizard.
 
-Trolls are horrid carnivores found in all climes, from arctic waste- TROGLODYTE CHARACTERS lands to tropical jungles. Most creatures avoid these beasts, who Troglodyte characters possess the following racial traits. know no fear and attack unceasingly when hungry.
+## TROGLODYTE CHARACTERS
 
-- –2 Dexterity, +4 Constitution, –2 Intelligence. Trolls have ravenous appetites, devouring everything from —Medium size. grubs to bears and humanoids. They often lair near settlements —A troglodyte’s base land speed is 30 feet. and hunt the inhabitants until they devour every last one. —Darkvision out to 90 feet. Trolls walk upright but hunched forward with sagging shoul- —Racial Hit Dice: A troglodyte begins with two levels of hu- ders. Their gait is uneven, and when they run, their arms dangle manoid, which provide 2d8 Hit Dice, a base attack bonus of +1, and drag along the ground. For all this seeming awkwardness, and base saving throw bonuses of Fort +3, Ref +0, and Will +0. trolls are very agile. —Racial Skills: A troglodyte’s humanoid levels give it skill A typical adult troll stands 9 feet tall and weighs 500 pounds. points equal to 5 × (2 + Int modifier, minimum 1). Its class skills Females are slightly larger than males. A troll’s rubbery hide is are Hide and Listen. Troglodytes have a +4 racial bonus on Hide moss green, mottled green and gray, or putrid gray. The hair is usuchecks (+8 in rocky or underground surroundings). ally greenish black or iron gray. —Racial Feats: A troglodyte’s humanoid levels give it one feat. A Trolls speak Giant. troglodyte receives Multiattack as a bonus feat.
-- +6 natural armor bonus. COMBAT —Natural Weapons: 2 claws (1d4) and bite (1d4). Trolls have no fear of death: They launch themselves into combat —Special Attacks (see above): Stench. without hesitation, flailing wildly at the closest opponent. Even —Automatic Languages: Draconic. Bonus Languages: Com- when confronted with fire, they try to get around the flames and mon, Giant, Goblin, Orc. attack. —Favored Class: Cleric. Rend (Ex): If a troll hits with both claw attacks, it latches onto —Level adjustment +2. the opponent’s body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
+Troglodyte characters possess the following racial traits.
+
+- –2 Dexterity, +4 Constitution, –2 Intelligence. —Medium size. —A troglodyte’s base land speed is 30 feet. —Darkvision out to 90 feet. —Racial Hit Dice: A troglodyte begins with two levels of humanoid, which provide 2d8 Hit Dice, a base attack bonus of +1, and base saving throw bonuses of Fort +3, Ref +0, and Will +0. —Racial Skills: A troglodyte’s humanoid levels give it skill points equal to 5 × (2 + Int modifier, minimum 1). Its class skills are Hide and Listen. Troglodytes have a +4 racial bonus on Hide checks (+8 in rocky or underground surroundings). —Racial Feats: A troglodyte’s humanoid levels give it one feat. A troglodyte receives Multiattack as a bonus feat.
+- +6 natural armor bonus. —Natural Weapons: 2 claws (1d4) and bite (1d4). —Special Attacks (see above): Stench. —Automatic Languages: Draconic. Bonus Languages: Common, Giant, Goblin, Orc. —Favored Class: Cleric. —Level adjustment +2.
+
+# TROLL
+
+This big, bipedal creature is about one and a half times as tall as a human but very thin. It has long and ungainly arms and legs The legs end in great three-toed feet, the arms in wide, powerful hands with sharpened claws. The hide is rubbery, and its hair is thick and ropy, and seems to writhe with its own energy.
+
+Trolls are horrid carnivores found in all climes, from arctic wastelands to tropical jungles. Most creatures avoid these beasts, who know no fear and attack unceasingly when hungry.
+
+Trolls have ravenous appetites, devouring everything from grubs to bears and humanoids. They often lair near settlements and hunt the inhabitants until they devour every last one.
+
+Trolls walk upright but hunched forward with sagging shoulders. Their gait is uneven, and when they run, their arms dangle and drag along the ground. For all this seeming awkwardness, trolls are very agile.
+
+A typical adult troll stands 9 feet tall and weighs 500 pounds. Females are slightly larger than males. A troll’s rubbery hide is moss green, mottled green and gray, or putrid gray. The hair is usually greenish black or iron gray.
+
+Trolls speak Giant.
+
+## COMBAT
+
+Trolls have no fear of death: They launch themselves into combat without hesitation, flailing wildly at the closest opponent. Even when confronted with fire, they try to get around the flames and attack.
+
+Rend (Ex): If a troll hits with both claw attacks, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
 
 |  | Troll<br>Large Giant | Troll Hunter, 6th-Level Ranger<br>Large Giant |
 | --- | --- | --- |
@@ -22447,23 +22133,15 @@ Trolls are horrid carnivores found in all climes, from arctic waste- TROGLODYTE 
 | Armor Class: | 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14 | 21 (–1 size, +1 Dex, +6 natural, +5 chain shirt ), touch 10, flat-footed 20 |
 | Base Attack/Grapple: | +4/+14 | +10/+21 |
 | Attack: | Claw +9 melee (1d6+6) | Claw +16 melee (1d6+7) or battleaxe +17 melee (2d6+8/ × 3) or javelin +10 ranged (1d8+7) |
-| Full Attack: | 2 claws +9 melee (1d6+6) and bite +4 melee (1d6+3) | 2 claws +16 melee (1d6+7) and bite +11 melee (1d6+3); or battleaxe +17/+12 melee (2d6+8/ × 3) and claw +12 melee (1d6+3) and bite +12 |
-
-(1d6+3); or javelin +10 ranged (1d8+7)
-
+| Full Attack: | 2 claws +9 melee (1d6+6) and bite +4 melee (1d6+3) | 2 claws +16 melee (1d6+7) and bite +11 melee (1d6+3); or battleaxe +17/+12 melee (2d6+8/ × 3) and claw +12 melee (1d6+3) and bite +12 (1d6+3); or javelin +10 ranged (1d8+7) |
 | Space/Reach: | 10 ft./10 ft. | 10 ft./10 ft. |
-| --- | --- | --- |
 | Special Attacks: | Rend 2d6+9 | Rend 2d6+10, spells |
-| Special Qualities: | Darkvision 90 ft., low-light vision,<br>regeneration 5, scent | Darkvision 90 ft., favored enemy elves (+4), favored enemy humans (+2),<br>low-light vision, regeneration 5, scent, wild empathy |
+| Special Qualities: | Darkvision 90 ft., low-light vision, regeneration 5, scent | Darkvision 90 ft., favored enemy elves (+4), favored enemy humans (+2), low-light vision, regeneration 5, scent, wild empathy |
 | Saves: | Fort +11, Ref +4, Will +3 | Fort +16, Ref +8, Will +8 |
-| Abilities: | Str 23, Dex 14, Con 23, | Str 25, Dex 12, Con 22, |
-|  | Int 6, Wis 9, Cha 6 | Int 10, Wis 15, Cha 10 |
-| Skills: | Listen +5, Spot +6 | Knowledge (nature) +6, Knowledge (dungeoneering) +6, Listen +13, |
-|  |  | Move Silently +9, Search +6, Spot +13, Survival +11<br>(+13 above- or underground and following tracks) |
-| Feats: | Alertness, Iron Will, Track | Alertness, Cleave, EnduranceB, Improved Natural Armor, |
-|  |  | Improved Two-Weapon FightingB, Iron Will, Power Attack, TrackB, |
-|  |  | Two-Weapon FightingB |
-| Environment: | Cold mountains<br>(Scrag: Cold aquatic) | Cold mountains |
+| Abilities: | Str 23, Dex 14, Con 23, Int 6, Wis 9, Cha 6 | Str 25, Dex 12, Con 22, Int 10, Wis 15, Cha 10 |
+| Skills: | Listen +5, Spot +6 | Knowledge (nature) +6, Knowledge (dungeoneering) +6, Listen +13, Move Silently +9, Search +6, Spot +13, Survival +11 (+13 above- or underground and following tracks) |
+| Feats: | Alertness, Iron Will, Track | Alertness, Cleave, Endurance B , Improved Natural Armor, Improved Two-Weapon Fighting B , Iron Will, Power Attack, Track B , Two-Weapon Fighting B |
+| Environment: | Cold mountains (Scrag: Cold aquatic) | Cold mountains |
 | Organization: | Solitary or gang (2–4) | Solitary |
 | Challenge Rating: | 5 | 11 |
 | Treasure: | Standard | Standard |
@@ -22605,24 +22283,18 @@ A unicorn can use cure light wounds three times per day and cure moderate wounds
 | Full Attack: | Horn +11 melee (1d8+8) and 2 hooves +3 melee (1d4+2) | Horn +22 melee (1d8+10) and 2 hooves +14 melee (1d4+3) |
 | Space/Reach: | 10 ft./5 ft. | 10 ft./5 ft. |
 | Special Attacks: | — | Turn undead 13/day, smite evil, spells |
-| Special Qualities: | Darkvision 60 ft., magic circle against evil, spell-like abilities, immunity to | Damage reduction 10/magic, darkvision 60 ft., immunity to poison, charm, and compulsion, low-light vision, magic circle |
-
-poison, charm, and compulsion, low-light vision, scent, wild empathy
-
-| Saves: | Fort +9, Ref +7, Will +6 |
-| --- | --- |
-| Abilities: | Str 20, Dex 17, Con 21, |
-|  | Int 10, Wis 21, Cha 24 |
-| Skills: | Jump +21, Listen +11, Move Silently +9, |
-|  | Spot +11, Survival +8* |
-| Feats: | Alertness, Skill Focus (Survival) |
-| Environment: | Temperate forests |
-| Organization: | Solitary, pair, or grace (3–6) |
-| Challenge Rating: | 3 |
-| Treasure: | None |
-| Alignment: | Always chaotic good |
-| Advancement: | 5–8 HD (Large) |
-| Level Adjustment: | +4 (cohort) |
+| Special Qualities: | Darkvision 60 ft., magic circle against evil, spell-like abilities, immunity to poison, charm, and compulsion, low-light vision, scent, wild empathy | Damage reduction 10/magic, darkvision 60 ft., immunity to poison, charm, and compulsion, low-light vision, magic circle against evil, resistance to acid 10, cold 10, and electricity 10, scent, spell-like abilities, spell resistance 20, wild empathy |
+| Saves: | Fort +9, Ref +7, Will +6 | Fort +16, Ref +12, Will +15 |
+| Abilities: | Str 20, Dex 17, Con 21, Int 10, Wis 21, Cha 24 | Str 24, Dex 18, Con 20, Int 13, Wis 27, Cha 22 |
+| Skills: | Jump +21, Listen +11, Move Silently +9, Spot +11, Survival +8* | Concentration +11, Knowledge (nature) +9, Knowledge (religion) +8, Listen +15, Move Silently +12, Spellcraft +5, Spot +15, Survival +15 (+17 aboveground)* |
+| Feats: | Alertness, Skill Focus (Survival) | Alertness, Combat Casting, Extra Turning, Improved Turning, Run, Skill Focus (Survival) |
+| Environment: | Temperate forests | Seven Mounting Heavens of Celestia |
+| Organization: | Solitary, pair, or grace (3–6) | Solitary |
+| Challenge Rating: | 3 | 13 |
+| Treasure: | None | None |
+| Alignment: | Always chaotic good | Always chaotic good |
+| Advancement: | 5–8 HD (Large) | By character class |
+| Level Adjustment: | +4 (cohort) | +8 (cohort) |
 
 day it can use neutralize poison (DC 21, caster level 8th) with a touch of its horn. The save DC is Charisma-based.
 
@@ -22645,38 +22317,6 @@ Smite Evil (Su): Once per day a celestial charger can make a normal melee attack
 Cleric Spells Prepared (6/7/6/5/4; save DC 18 + spell level): 0— detect magic, detect poison (2), light, virtue (2); 1st—bless (2), calm animals*, obscuring mist, remove fear, sanctuary, shield of faith; 2nd—aid* (2), animal messenger, lesser restoration, remove paralysis, shield other; 3rd—prayer, protection from energy, remove curse, searing light (2); 4th—air walk, divine power, holy smite*, restoration.
 
 *Domain spell. Domains: Animal and Good.
-
-against evil, resistance to acid 10, cold 10, and electricity 10, scent, spell-like abilities, spell resistance 20, wild empathy
-
-Fort +16, Ref +12, Will +15
-
-Str 24, Dex 18, Con 20,
-
-Int 13, Wis 27, Cha 22
-
-Concentration +11, Knowledge (nature) +9,
-
-Knowledge (religion) +8, Listen +15, Move Silently +12,
-
-Spellcraft +5, Spot +15, Survival +15 (+17 aboveground)*
-
-Alertness, Combat Casting, Extra Turning,
-
-Improved Turning, Run, Skill Focus (Survival)
-
-Seven Mounting Heavens of Celestia
-
-Solitary
-
-13
-
-None
-
-Always chaotic good
-
-By character class
-
-+8 (cohort)
 
 # VAMPIRE
 
@@ -22755,25 +22395,15 @@ Elite Vampire, Monk/Shadowdancer Medium
 | Hit Dice: | 13d12 (90 hp) |
 | Initiative: | +8 |
 | Speed: | ft. (12 squares) |
-| Armor Class: +6 | 32 (+4 Dex, +6 natural, +1 intrinsic, bracers of |
+| Armor Class: +6 armor touch | 32 (+4 Dex, +6 natural, +1 intrinsic, bracers of ring of protection +2 ), 23, flat-footed 32 |
+| Base Attack/Grapple: | +9/+14 |
+| Attack: (1d10+5 keen frost cold) | strike +14 melee plus energy drain) or +2 +16 melee (1d6+7) or +1 +14 ranged (1d4+1 plus 1d6 |
+| Full Attack: melee keen (1d6+7) ranged | Unarmed strike +14/+14/+9 (1d10+5 plus energy drain) or +2 +16/+16/+11 melee or +1 frost sling +14 (1d4+1 plus 1d6 cold) |
+| Space/Reach: | 5 ft./5 ft. |
+| Special Attacks: of nate, ki summon | Blood drain, children night, create spawn, domi- drain, flurry of blows, (magic), shadow illusion, shadow |
+| Special Qualities: form, | Alternate reduction 10/silver and |
 
-armor +3, ring of protection +2), touch 23, flat-footed 32
-
-Base Attack/Grapple: +9/+14
-
-Attack: Unarmed strike +14 melee
-
-(1d10+5 plus energy drain) or +2 keen kama +16 melee (1d6+7) or +1 frost sling +14 ranged (1d4+1 plus 1d6 cold)
-
-Full Attack: Unarmed strike +14/+14/+9 melee (1d10+5 plus energy drain) or +2 keen kama +16/+16/+11 melee
-
-(1d6+7) or +1 frost sling +14 ranged (1d4+1 plus 1d6 cold)
-
-Space/Reach: 5 ft./5 ft.
-
-Special Attacks: Blood drain, children of the night, create spawn, dominate, energy drain, flurry of blows, ki strike (magic), shadow illusion, summon shadow
-
-Special Qualities: Alternate form, damage reduction 10/silver and magic, darkvision 60 ft., fast healing 5, gaseous form, half-elf traits, hide in
+magic, darkvision 60 ft., fast healing 5, gaseous form, half-elf traits, hide in
 
 plain sight, improved evasion, purity of body, resistance to cold 10 and electricity 10, shadow jump 20 ft., slow fall 40 ft., spider climb, still mind, uncanny dodge (Dex bonus to AC), undead traits, vampire weaknesses, wholeness of body
 
@@ -23407,27 +23037,17 @@ Create Spawn (Su): Any humanoid slain by a dread wraith becomes a wraith in 1d4 
 | Full Attack: | Incorporeal touch +5 melee (1d4 plus 1d6 Constitution drain) | Incorporeal touch +16 melee (2d6 plus 1d8 Constitution drain) |
 | Space/Reach: | 5 ft./5 ft. | 10 ft./10 ft. |
 | Special Attacks: | Constitution drain, create spawn | Constitution drain, create spawn |
-| Special Qualities: | Darkvision 60 ft., daylight powerlessness, incorporeal traits, +2 turn resistance, | Darkvision 60 ft., daylight powerlessness, incorporeal traits, lifesense 60 ft., undead traits, unnatural aura |
-
-undead traits, unnatural aura
-
-| Saves: | Fort +1, Ref +4, Will +6 |
-| --- | --- |
-| Abilities: | Str —, Dex 16, Con —, |
-|  | Int 14, Wis 14, Cha 15 |
-| Skills: | Diplomacy +6, Hide +11, Intimidate +10, |
-|  | Listen +12, Search +10, Sense Motive +8, |
-|  | Spot +12, Survival +2 (+4 following tracks) |
-| Feats: | AlertnessB, Blind-Fight, Combat Reflexes, |
-|  | Improved InitiativeB |
-| Environment: | Any |
-| Organization: | Solitary, gang (2–5), or pack (6–11) |
-| Challenge Rating: | 5 |
-| Treasure: | None |
-| Alignment: | Always lawful evil |
-| Advancement: | 6–10 HD (Medium) |
-
-Fort +5, Ref +14, Will +14 Str —, Dex 28, Con —, Int 17, Wis 18, Cha 24 Diplomacy +9, Hide +24, Intimidate +26, Knowledge (religion) +22, Listen +25, Search +22, Sense Motive +23, Spot +25, Survival +4 (+6 following tracks) AlertnessB, Blind-Fight, Combat Reflexes, Dodge, Improved InitiativeB, Improved Natural Attack (incorporeal touch), Mobility, Spring Attack Any Solitary 11 None Always lawful evil 17–32 HD (Large)
+| Special Qualities: | Darkvision 60 ft., daylight powerlessness, incorporeal traits, +2 turn resistance, undead traits, unnatural aura | Darkvision 60 ft., daylight powerlessness, incorporeal traits, lifesense 60 ft., undead traits, unnatural aura |
+| Saves: | Fort +1, Ref +4, Will +6 | Fort +5, Ref +14, Will +14 |
+| Abilities: | Str —, Dex 16, Con —, Int 14, Wis 14, Cha 15 | Str —, Dex 28, Con —, Int 17, Wis 18, Cha 24 |
+| Skills: | Diplomacy +6, Hide +11, Intimidate +10, Listen +12, Search +10, Sense Motive +8, Spot +12, Survival +2 (+4 following tracks) | Diplomacy +9, Hide +24, Intimidate +26, Knowledge (religion) +22, Listen +25, Search +22, Sense Motive +23, Spot +25, Survival +4 (+6 following tracks) |
+| Feats: | Alertness B , Blind-Fight, Combat Reflexes, Improved Initiative B | Alertness B , Blind-Fight, Combat Reflexes, Dodge, Improved Initiative B , Improved Natural Attack (incorporeal touch), Mobility, Spring Attack |
+| Environment: | Any | Any |
+| Organization: | Solitary, gang (2–5), or pack (6–11) | Solitary |
+| Challenge Rating: | 5 | 11 |
+| Treasure: | None | None |
+| Alignment: | Always lawful evil | Always lawful evil |
+| Advancement: | 6–10 HD (Medium) | 17–32 HD (Large) |
 
 # WYVERN
 
@@ -23649,43 +23269,25 @@ Feats: Improved Initiative, Track
 | Full Attack: | Bite +6 melee (2d8+2) and 3 claws +4 melee (1d3+1) | Bite +10 melee (4d6+3) and 3 claws +8 melee (1d4+1) | Bite +21 melee (4d8+7) and 3 claws +19 melee (1d6+3) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./10 ft. |
 | Special Attacks: | — | — | — |
-| Special Qualities: | All-around vision, earth glide, damage reduction 5/bludgeoning, | All-around vision, earth glide, damage reduction 5/bludgeoning, | All-around vision, earth glide, damage reduction 5/bludgeoning, |
-
-darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft.
-
-| Saves: | Fort +5, Ref +3, Will +3 |
-| --- | --- |
-| Abilities: | Str 15, Dex 10, Con 15, |
-|  | Int 10, Wis 11, Cha 10 |
-| Skills: | Hide +10, Intimidate +3, Knowledge<br>(dungeoneering) +6, Listen +6, |
-|  | Move Silently +3, Search +6, Spot +8, |
-|  | Survival +6 (+8 following tracks<br>or underground) |
-| Feats: | Multiattack, Toughness |
-
-Power Attack, Toughness
-
-| Environment: | Elemental Plane of Earth |
-| --- | --- |
-| Organization: | Solitary, pair, or cluster (3–5) |
-| Challenge Rating: | 3 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 4–6 HD (Small) |
-| Level Adjustment: | — |
-
-Environment: Gray Waste of Hades
-
-Organization: Solitary, pair, or pack (6–11)
-
-Challenge Rating: 3
-
-Treasure: None
-
-Alignment: Always neutral evil
-
-Advancement: 4–6 HD (Medium); 7–9 HD (Large)
-
-Level Adjustment: +3 (cohort)
+| Special Qualities: | All-around vision, earth glide, damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft. | All-around vision, earth glide, damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft. | All-around vision, earth glide, damage reduction 5/bludgeoning, darkvision 60 ft., immunity to cold and fire, resistance to electricity 10, tremorsense 60 ft. |
+| Saves: | Fort +5, Ref +3, Will +3 | Fort +7, Ref +5, Will +5 | Fort +13, Ref +9, Will +9 |
+| Abilities: | Str 15, Dex 10, Con 15, Int 10, Wis 11, Cha 10 | Str 17, Dex 10, Con 15, Int 10, Wis 11, Cha 10 | Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10 |
+| Skills: | Hide +10, Intimidate +3, Knowledge (dungeoneering) +6, Listen +6, Move Silently +3, Search +6, Spot +8, Survival +6 (+8 following tracks or underground) | Hide +10, Intimidate +10, Knowledge(dungeoneering) +10, Listen +10, Move Silently +10, Search +10, Spot +10, Survival+10 (+12 following tracks or underground) | Hide +14, Intimidate +18, Knowledge (dungeoneering) +18, Listen +18, Move Silently +18, Search +22, Spot +22, Survival+18 (+20 following tracks or underground) |
+| Feats: | Multiattack, Toughness Power Attack, Toughness | Cleave B , Multiattack, Cleave, Improved Bull Rush, Multiattack, Power Attack, Toughness | Awesome Blow, Cleave B , Great |
+| Environment: | Elemental Plane of Earth | Elemental Plane of Earth | Elemental Plane of Earth |
+| Organization: | Solitary, pair, or cluster (3–5) | Solitary, pair, or cluster (3–5) | Solitary, pair, or party (6–11) |
+| Challenge Rating: | 3 | 6 | 8 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Usually neutral | Usually neutral |
+| Advancement: | 4–6 HD (Small) | 8–14 HD (Medium) | 16–21 HD (Large); 22–45 HD (Huge) |
+| Level Adjustment: | — | — | — |
+| Environment: Gray Waste | of Hades | A yeth hound’s natural weapons, | as well as any weapons it |
+| Organization: Solitary, | pair, or pack (6–11) | wields, are treated as evil-aligned | for the purpose of overcoming |
+| Challenge Rating: 3 |  | damage reduction. |  |
+| Treasure: None |  |  |  |
+| Alignment: Always neutral | evil |  |  |
+| Advancement: 4–6 HD | (Medium); 7–9 HD (Large) |  |  |
+| Level Adjustment: +3 (cohort) |  |  |  |
 
 This creature looks something like an oversized greyhound with dull black fur. Its eyes glow cherry red.
 
@@ -23693,24 +23295,9 @@ These fearsome flying hounds glide low over the countryside at night, seeking li
 
 Yeth hounds cannot speak, but understand Infernal.
 
-## COMBAT
+## COMBAT Yeth
 
-Yeth hounds hunt only at night. They fear the sun and never venture out in daylight, even if their lives depend on it.
-
-darkvision 60 ft., immunity to darkvision 60 ft., immunity to cold cold and fire, resistance to and fire, resistance to electricity 10, tremorsense 60 ft. electricity 10, tremorsense 60 ft. Fort +7, Ref +5, Will +5 Fort +13, Ref +9, Will +9 Str 17, Dex 10, Con 15, Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10 Int 10, Wis 11, Cha 10 Hide +10, Intimidate +10, Hide +14, Intimidate +18, Knowledge(dungeoneering) +10, Knowledge (dungeoneering) +18, Listen +10, Move Silently +10, Listen +18, Move Silently +18, Search +10, Spot +10, Survival+10 Search +22, Spot +22, Survival+18 (+12 following tracks (+20 following tracks or underground) or underground) CleaveB, Multiattack, Awesome Blow, CleaveB, Great Cleave, Improved Bull Rush, Multiattack, Power Attack, Toughness
-
-| Elemental Plane of Earth | Elemental Plane of Earth |
-| --- | --- |
-| Solitary, pair, or cluster (3–5) | Solitary, pair, or party (6–11) |
-| 6 | 8 |
-| None | None |
-| Usually neutral | Usually neutral |
-| 8–14 HD (Medium) | 16–21 HD (Large); |
-|  | 22–45 HD (Huge) |
-| — | — |
-| A yeth hound’s natural<br>wields, are treated as evil-aligned for the purpose of overcoming<br>damage reduction. | weapons, as well as any weapons it |
-
-Yeth hound
+Yeth hounds hunt hound only at night. They fear the sun and never venture out in daylight, even if their lives depend on it.
 
 Bay (Su): When a yeth hound howls or barks, all creatures except other evil outsiders within a 300-foot spread must succeed on a DC 11 Will save or become panicked for 2d4 rounds. This is a sonic mind-affecting fear effect. Whether or not the save is successful, an affected creature is immune to the same hound’s bay for 24 hours. The save DC is Charisma-based.
 
@@ -23936,16 +23523,19 @@ Yuan-Ti Purebloods as Characters Yuan-ti pureblood characters possess the follow
 
 ## YUAN-TI HALFBLOOD
 
-Medium
+Medium Monstrous Humanoid
 
-|  | Monstrous Humanoid |
-| --- | --- |
-| Hit Dice: | 7d8+7 (38 hp) |
-| Initiative: | +5 |
-| Speed: 30 | ft. (6 squares) |
-| Armor Class: leather, | 20 (+1 Dex, +4 natural, +3 masterwork studded +2 masterwork heavy shield), touch 11, flat-footed 19 |
-| Base Attack/Grapple: | +7/+9 |
-| Attack: Masterwork masterwork | scimitar +10 melee (1d6+2/18–20) or composite longbow (+2 Str bonus) +9 ranged |
+Hit Dice: 7d8+7 (38 hp)
+
+Initiative: +5
+
+Speed: 30 ft. (6 squares)
+
+Armor Class: 20 (+1 Dex, +4 natural, +3 masterwork studded leather, +2 masterwork heavy shield), touch 11, flat-footed 19
+
+Base Attack/Grapple: +7/+9
+
+Attack: Masterwork scimitar +10 melee (1d6+2/18–20) or masterwork composite longbow (+2 Str bonus) +9 ranged
 
 (1d8+2/×3)
 
@@ -24111,29 +23701,72 @@ Hit Dice: Drop any Hit Dice from class levels (to a minimum of 1), double the nu
 
 Speed: If the base creature can fly, its maneuverability rating Zombie drops to clumsy.
 
-| Armor Class: Natural<br>based on the zombie’s size: | armor bonus increases | by a number Single Actions Only (Ex):<br>form only a single move | Zombies<br>action |
-| --- | --- | --- | --- |
-| Tiny or smaller | +0 | zombie can move up to its | speed |
-| Small | +1 | only if it attempts a charge. |  |
-| Medium | +2 | Saves: Base save bonuses | are |
-| Large | +3 | Will +1/2 HD + 2. |  |
-| Huge | +4 | Abilities: A zombie’s | Strength |
-| Gargantuan | +7 | decreases by 2, it has no |  |
-| Colossal | +11 | Wisdom changes to 10, and | its |
-| Base Attack: A zombie | has a base attack bonus | equal to 1/2 its Skills: A zombie has no | skills. |
-| Hit Dice. |  | Feats: A zombie loses | all |
-| Attacks: A zombie retains<br>tured weapon attacks, and<br>ture. A zombie also gains a | all the natural weapons,<br>weapon proficiencies of<br>slam attack. | manufac- Toughness.<br>the base crea- Environment: Any land<br>Organization: Any. | and |
-| Damage: Natural and<br>mally. A slam attack deals<br>(Use the base creature’s slam | manufactured weapons deal<br>damage depending on the<br>damage if it’s better.) | damage nor- Challenge Rating:<br>zombie’s size. Hit Dice Challenge<br>1/2 | Depends<br>1/8 |
-| Fine | 1 | 1 | 1/4 |
-| Diminutive | 1d2 | 2 | 1/2 |
-| Tiny | 1d3 | 4 | 1 |
-| Small | 1d4 | 6 | 2 |
-| Medium | 1d6 | 8–10 | 3 |
-| Large | 1d8 | 12–14 | 4 |
-| Huge | 2d6 | 15–16 | 5 |
-| Gargantuan | 2d8 | 18–20 | 6 |
-| Colossal | 4d6 | Treasure: None. |  |
-| Special Attacks: A<br>special attacks.<br>Special Qualities: A<br>base creature. It retains<br>improve its melee or ranged attacks. A zombie gains the following<br>special quality. | zombie retains none of the<br>zombie loses most special<br>any extraordinary special | base creature’s Alignment: Always<br>Advancement: As base<br>qualities of the mum 20), or — if the base<br>qualities that Level Adjustment: —. | neutral |
+Armor Class: Natural armor bonus increases by a number based on the zombie’s size:
+
+| Tiny or smaller | +0 |
+| --- | --- |
+| Small | +1 |
+| Medium | +2 |
+| Large | +3 |
+| Huge | +4 |
+| Gargantuan | +7 |
+| Colossal | +11 |
+
+Base Attack: A zombie has a base attack bonus equal to 1/2 its Hit Dice.
+
+Attacks: A zombie retains all the natural weapons, manufactured weapon attacks, and weapon proficiencies of the base creature. A zombie also gains a slam attack.
+
+Damage: Natural and manufactured weapons deal damage normally. A slam attack deals damage depending on the zombie’s size. (Use the base creature’s slam damage if it’s better.)
+
+| Fine | 1 |
+| --- | --- |
+| Diminutive | 1d2 |
+| Tiny | 1d3 |
+| Small | 1d4 |
+| Medium | 1d6 |
+| Large | 1d8 |
+| Huge | 2d6 |
+| Gargantuan | 2d8 |
+| Colossal | 4d6 |
+| Special Attacks: A<br>special attacks. | zombie |
+
+Special Qualities: A zombie loses most special qualities of the base creature. It retains any extraordinary special qualities that improve its melee or ranged attacks. A zombie gains the following special quality.
+
+Single Actions Only (Ex): Zombies have poor reflexes and can perform only a single move action or attack action each round. A zombie can move up to its speed and attack in the same round, but only if it attempts a charge.
+
+Saves: Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2.
+
+Abilities: A zombie’s Strength increases by +2, its Dexterity decreases by 2, it has no Constitution or Intelligence score, its Wisdom changes to 10, and its Charisma changes to 1.
+
+Skills: A zombie has no skills.
+
+Feats: A zombie loses all feats of the base creature and gains Toughness.
+
+Environment: Any land and underground.
+
+Organization: Any.
+
+Challenge Rating: Depends on Hit Dice, as follows:
+
+| Hit Dice | Challenge Rating |
+| --- | --- |
+| 1/2 | 1/8 |
+| 1 | 1/4 |
+| 2 | 1/2 |
+| 4 | 1 |
+| 6 | 2 |
+| 8–10 | 3 |
+| 12–14 | 4 |
+| 15–16 | 5 |
+| 18–20 | 6 |
+
+Treasure: None.
+
+Alignment: Always neutral evil.
+
+Advancement: As base creature, but double Hit Dice (maximum 20), or — if the base creature advances by character class.
+
+Level Adjustment: —.
 
 |  | Kobold Zombie<br>Small Undead | Human Commoner Zombie<br>Medium Undead | Troglodyte Zombie<br>Medium Undead |
 | --- | --- | --- | --- |
@@ -24142,20 +23775,13 @@ Speed: If the base creature can fly, its maneuverability rating Zombie drops to 
 | Speed: | 30 ft. (6 squares; can’t run) | 30 ft. (6 squares; can’t run) | 30 ft. (6 squares; can’t run) |
 | Armor Class: | 13 (+1 size, +2 natural), touch 11, flat-footed 13 | 11 (–1 Dex, +2 natural), touch 9, flat-footed 11 | 16 (–2 Dex, +8 natural), touch 8, flat-footed 16 |
 | Base Attack/Grapple: | +1/–4 | +1/+2 | +2/+3 |
-| Attack: | Spear +1 melee (1d6–1/ × 3) or slam +1 melee (1d4–1) or light crossbow | Slam+2 melee (1d6+1) or club +2 melee (1d6+1) | Greatclub +3 melee (1d10+1) or bite +3 melee (1d4+1) |
-
-+2 ranged (1d6/19–20) or slam +3 melee (1d6+1) or javelin +0 ranged (1d6+1)
-
-| Full Attack: | Spear +0 melee (1d6–1/×3) or slam | Slam+2 melee, (1d6+1) | Greatclub +3 melee (1d10+1) |
-| --- | --- | --- | --- |
-|  | +0 melee (1d4–1) or light crossbow +1<br>ranged (1d6/19–20) | or club +2 melee (1d6+1) | or bite +3 melee (1d4+1)<br>or slam +3 melee (1d6+1)<br>or javelin +0 ranged (1d6+1) |
+| Attack: | Spear +1 melee (1d6–1/ × 3) or slam +1 melee (1d4–1) or light crossbow +2 ranged (1d6/19–20) | Slam+2 melee (1d6+1) or club +2 melee (1d6+1) | Greatclub +3 melee (1d10+1) or bite +3 melee (1d4+1) or slam +3 melee (1d6+1) or javelin +0 ranged (1d6+1) |
+| Full Attack: | Spear +0 melee (1d6–1/ × 3) or slam +0 melee (1d4–1) or light crossbow +1 ranged (1d6/19–20) | Slam+2 melee, (1d6+1) or club +2 melee (1d6+1) | Greatclub +3 melee (1d10+1) or bite +3 melee (1d4+1) or slam +3 melee (1d6+1) or javelin +0 ranged (1d6+1) |
 | Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft | 5 ft./5 ft |
 | Special Attacks: | — | — | — |
-| Special Qualities: | Single actions only, damage<br>reduction 5/slashing, darkvision | Single actions only, damage<br>reduction 5/slashing, darkvision | Single actions only, damage<br>reduction 5/slashing, darkvision |
-|  | 60 ft., undead traits | 60 ft., undead traits | 60 ft., undead traits |
+| Special Qualities: | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits |
 | Saves: | Fort +0, Ref +0, Will +3 | Fort +0, Ref –1, Will +3 | Fort +1, Ref –1, Will +4 |
-| Abilities: | Str 8, Dex 11, Con —, | Str 12, Dex 8, Con —, | Str 12, Dex 7, Con —, |
-|  | Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 |
+| Abilities: | Str 8, Dex 11, Con —, Int —, Wis 10, Cha 1 | Str 12, Dex 8, Con —, Int —, Wis 10, Cha 1 | Str 12, Dex 7, Con —, Int —, Wis 10, Cha 1 |
 | Skills: | — | — | — |
 | Feats: | Toughness | Toughness | Toughness |
 | Environment: | Temperate forests | Any | Underground |
@@ -24172,30 +23798,22 @@ Speed: If the base creature can fly, its maneuverability rating Zombie drops to 
 | Speed: | 30 ft. (6 squares; can’t run) | 40 ft. (8 squares; can’t run) | 30 ft. (6 squares; can’t run) |
 | Armor Class: | 16 (+5 natural, +1 light wooden shield), touch 10, flat-footed 16 | 15 (–1 size, –2 Dex, +8 natural) touch 7, flat-footed 15 | 16 (–1 size, –1 Dex, +8 natural) touch 8, flat-footed 16 |
 | Base Attack/Grapple: | +3/+6 | +4/+14 | +6/+15 |
-| Attack: | Morningstar +6 melee (1d8+3) or slam +6 melee (1d6+3) | Greatclub +9 melee (2d8+9) or slam +9 melee (1d8+9) | Greataxe +10 melee (3d6+7/ × 3) or gore +10 melee (1d8+5) |
-
-or javelin +3 ranged (1d6+2) or javelin +1 ranged (1d8+6) Greatclub +9 melee (2d8+9) or slam +6 melee (1d8+9) or javelin +1 ranged (1d8+6) 10 ft./10 ft. — Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits Fort +2, Ref +0, Will +6 Str 23, Dex 6, Con —, Int —, Wis 10, Cha 1 — Toughness Temperate hills Any 3 None Always neutral evil None —
-
-| Full Attack: | Morningstar +6 melee (1d8+3) or<br>slam +6 melee (1d6+3) or<br>javelin +3 ranged (1d6+2) |
-| --- | --- |
-| Space/Reach: | 5 ft./5 ft. |
-| Special Attacks: | — |
-| Special Qualities: | Single actions only, damage<br>reduction 5/slashing, darkvision |
-|  | 60 ft., undead traits |
-| Saves: | Fort +2, Ref +2, Will +5 |
-| Abilities: | Str 17, Dex 10, Con —, |
-|  | Int —, Wis 10, Cha 1 |
-| Skills: | — |
-| Feats: | Toughness |
-| Environment: | Temperate mountains |
-| Organization: | Any |
-| Challenge Rating: | 2 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | None |
-| Level Adjustment: | — |
-
-or slam +10 melee (1d8+5) Greataxe +10 melee (3d6+7/×3) or gore +10 melee (1d8+5) or slam +10 melee (1d8+5) 10 ft./10 ft. — Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits Fort +4, Ref +3, Will +8 Str 21, Dex 8, Con —, Int —, Wis 10, Cha 1 — Toughness Underground Any 4 None Always neutral evil None —
+| Attack: | Morningstar +6 melee (1d8+3) or slam +6 melee (1d6+3) or javelin +3 ranged (1d6+2) | Greatclub +9 melee (2d8+9) or slam +9 melee (1d8+9) or javelin +1 ranged (1d8+6) | Greataxe +10 melee (3d6+7/ × 3) or gore +10 melee (1d8+5) or slam +10 melee (1d8+5) |
+| Full Attack: | Morningstar +6 melee (1d8+3) or slam +6 melee (1d6+3) or javelin +3 ranged (1d6+2) | Greatclub +9 melee (2d8+9) or slam +6 melee (1d8+9) or javelin +1 ranged (1d8+6) | Greataxe +10 melee (3d6+7/ × 3) or gore +10 melee (1d8+5) or slam +10 melee (1d8+5) |
+| Space/Reach: | 5 ft./5 ft. | 10 ft./10 ft. | 10 ft./10 ft. |
+| Special Attacks: | — | — | — |
+| Special Qualities: | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits |
+| Saves: | Fort +2, Ref +2, Will +5 | Fort +2, Ref +0, Will +6 | Fort +4, Ref +3, Will +8 |
+| Abilities: | Str 17, Dex 10, Con —, Int —, Wis 10, Cha 1 | Str 23, Dex 6, Con —, Int —, Wis 10, Cha 1 | Str 21, Dex 8, Con —, Int —, Wis 10, Cha 1 |
+| Skills: | — | — | — |
+| Feats: | Toughness | Toughness | Toughness |
+| Environment: | Temperate mountains | Temperate hills | Underground |
+| Organization: | Any | Any | Any |
+| Challenge Rating: | 2 | 3 | 4 |
+| Treasure: | None | None | None |
+| Alignment: | Always neutral evil | Always neutral evil | Always neutral evil |
+| Advancement: | None | None | None |
+| Level Adjustment: | — | — | — |
 
 |  | Wyvern Zombie<br>Large Undead | Umber Hulk Zombie<br>Large Undead | Gray Render Zombie<br>Large Undead |
 | --- | --- | --- | --- |
@@ -24208,40 +23826,20 @@ or slam +10 melee (1d8+5) Greataxe +10 melee (3d6+7/×3) or gore +10 melee (1d8+
 | Full Attack: | Slam +11 melee (2d6+7) or talons +11 melee (2d6+5) | Claw +14 melee (2d4+7 ) or bite +14 melee (2d8+3) | Bite +16 melee (2d6+7) or slam +16 melee (1d8+10) |
 | Space/Reach: | 10 ft./5 ft. | 10 ft./10 ft. | 10 ft./10 ft. |
 | Special Attacks: |  | — | — |
-| Special Qualities: | Single actions only, damage reduction 5/slashing, darkvision | Single actions only, damage reduction 5/slashing, darkvision | Single actions only, damage reduction 5/slashing, darkvision |
-
-60 ft., undead traits
-
-| Saves: | Fort +4, Ref +4, Will +9 |
-| --- | --- |
-| Abilities: | Str 21, Dex 10, Con —, |
-|  | Int —, Wis 10, Cha 1 |
-| Skills: | — |
-| Feats: | Toughness |
-| Environment: | Warm hills |
-| Organization: | Any |
-| Challenge Rating: | 4 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | 16–20 HD (Huge) |
-| Level Adjustment: | — |
+| Special Qualities: | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits | Single actions only, damage reduction 5/slashing, darkvision 60 ft., undead traits |
+| Saves: | Fort +4, Ref +4, Will +9 | Fort +5, Ref +5, Will +10 | Fort +6, Ref +5, Will +12 |
+| Abilities: | Str 21, Dex 10, Con —, Int —, Wis 10, Cha 1 | Str 25, Dex 11, Con —, Int —, Wis 10, Cha 1 | Str 25, Dex 8, Con —, Int —, Wis 10, Cha 1 |
+| Skills: | — | — | — |
+| Feats: | Toughness | Toughness | Toughness |
+| Environment: | Warm hills | Underground | Temperate marshes |
+| Organization: | Any | Any | Any |
+| Challenge Rating: | 4 | 5 | 6 |
+| Treasure: | None | None | None |
+| Alignment: | Always neutral evil | Always neutral evil | Always neutral evil |
+| Advancement: | 16–20 HD (Huge) | 18–20 HD (Large) | None |
+| Level Adjustment: | — | — | — |
 
 —
-
-| 60 ft., undead traits | 60 ft., undead traits |
-| --- | --- |
-| Fort +5, Ref +5, Will +10 | Fort +6, Ref +5, Will +12 |
-| Str 25, Dex 11, Con —, | Str 25, Dex 8, Con —, |
-| Int —, Wis 10, Cha 1 | Int —, Wis 10, Cha 1 |
-| — | — |
-| Toughness | Toughness |
-| Underground | Temperate marshes |
-| Any | Any |
-| 5 | 6 |
-| None | None |
-| Always neutral evil | Always neutral evil |
-| 18–20 HD (Large) | None |
-| — | — |
 
 # CHAPTER 2: ANIMALS
 
@@ -26436,17 +26034,15 @@ Combat Constrictor snakes hunt by grabbing prey with their mouths and
 | Special Qualities: | Scent | Scent | Scent |
 | Saves: | Fort +3, Ref +6, Will +1 | Fort +3, Ref +6, Will +2 | Fort +6, Ref +7, Will +3 |
 | Abilities: | Str 8, Dex 17, Con 11, Int 1, Wis 12, Cha 2 | Str 10, Dex 17, Con 11, Int 1, Wis 12, Cha 2 | Str 16, Dex 15, Con 13, Int 1, Wis 12, Cha 2 |
-| Skills: | Balance +11, Climb +11, Hide +12, Listen +5, | Balance +11, Climb +11, Hide +8, Listen +5, | Balance +10, Climb +11, Hide +3, Listen +7, |
+| Skills: | Balance +11, Climb +11, Hide +12, Listen +5, Spot +5, Swim +7 | Balance +11, Climb +11, Hide +8, Listen +5, Spot +6, Swim +8 | Balance +10, Climb +11, Hide +3, Listen +7, Spot +7, Swim +11 |
+| Feats: | Weapon Finesse | Improved Initiative, Weapon Finesse | Improved Initiative, Run, Weapon Focus (bite) |
+| Environment: | Temperate marshes | Temperate marshes | Temperate marshes |
+| Organization: | Solitary | Solitary | Solitary |
+| Challenge Rating: | 1 | 2 | 3 |
+| Advancement: | — | — | 7–18 HD (Huge) |
+| Level Adjustment: | — | — | — |
 
-Spot +5, Swim +7
-
-| Feats: | Weapon Finesse |
-| --- | --- |
-| Environment: | Temperate marshes |
-| Organization: | Solitary |
-| Challenge Rating: | 1 |
-| Advancement: | — |
-| Level Adjustment:<br>then squeezing it with their powerful bodies. | — |
+then squeezing it with their powerful bodies.
 
 Constrict (Ex): On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
 
@@ -26460,19 +26056,9 @@ Initiative: +3
 
 Speed: 20 ft. (4 squares), climb 20 ft., swim 20 ft.
 
-Armor Class: 15 (–2 size, +3 Dex, +4 natural), touch 11,
+Armor Class: 15 (–2 size, +3 Dex, +4 natural), touch 11, flat-footed 12
 
 Base Attack/Grapple: +8/+23
-
-| Spot +6, Swim +8 | Spot +7, Swim +11 |
-| --- | --- |
-| Improved Initiative, | Improved Initiative, Run, |
-| Weapon Finesse | Weapon Focus (bite) |
-| Temperate marshes | Temperate marshes |
-| Solitary | Solitary |
-| 2 | 3 |
-| — | 7–18 HD (Huge) |
-| — | — |
 
 Attack: Bite +13 melee (1d8+10)
 
@@ -26496,7 +26082,9 @@ Environment: Warm forests
 
 Organization: Solitary
 
-Challenge Rating: 5 flat-footed 12 Advancement: 12–16 HD (Huge); 17–33 HD (Gargantuan)
+Challenge Rating: 5
+
+Advancement: 12–16 HD (Huge); 17–33 HD (Gargantuan)
 
 Level Adjustment: —
 
@@ -30003,45 +29591,43 @@ ing to metalwork or traps), Concentration +6, Craft (metalworking) +7, Craft (tr
 
 level): 0—cure minor wounds, light, mending; 1st—bless, command.
 
-Possessions: Quarterstaff, light crossbow, case of 10 bolts, scroll of dispel magic, scroll of cure critical wounds, potion of cure moderate wounds, wand of burning hands (38 charges), wand of cure light wounds (22 D Vuroosk: Male hobgoblin Fighter 2/Ranger 2; charges).
+Possessions: Quarterstaff, light crossbow, case of best of them into his schemes. He also spends a fair 10 bolts, scroll of dispel magic, scroll of cure critical amount of time keeping records and writing reports for wounds, potion of cure moderate wounds wand of burning his chieftain. hands (38 charges), wand of cure light wounds (22 D Vuroosk: Male hobgoblin Fighter 2/Ranger 2; charges). CR 4; Medium humanoid (goblinoid); HD 2d10+2 plus
 
-Tactics: If attacked in this chamber, Hoortchuc flees to area 6, where his apes can help him. He uses his bless spell as soon as he can, followed by his command spell, which he aims at the foe that appears most physically imposing. He uses his wand of cure light wounds on the apes when necessary. Otherwise, he plies his wand of burning hands and his crossbow whenever suitable targets present themselves.
+|  | , |
+| --- | --- |
+| Tactics: If attacked in this chamber, to area 6, where his apes can help spell as soon as he can, followed which he aims at the foe that appears imposing. He uses his wand of cure apes when necessary. Otherwise, hands and his crossbow whenever present themselves. | Hoortchuc 2d8+2; him. He uses his footed by his command (1d6+2/19–20, most physi- 1d8+2/[TS]3, light wounds on bonus]); he plies his wand short suitable short composite |
+| Development: Any disturbance from area 6. Likewise, Hoortchuc if they’re attacked in their lair (see Hoortchuc remains lost in his own of activity elsewhere in the (typically one of the goblin comes to rouse him. When informed goes to area 6 and sends the takes down the everburning torch the trio reaches area 4, all three they find, using the tactics described for areas 4 and 6. If there is no and the apes either go where them or follow the sounds of battle as best they can. If the alarm is raised, the goblin to area 4 tags along behind the apes to fight but slips away possible. Should the goblin find Hoortchuc dead, she immediately heads for area 8: SERGEANT’S CHAMBER the sergeant in charge of the His chamber is similar to area 7, water clock or niche with skulls A neatly kept ledger on the writing and loot the hobgoblins have notes are nearly identical to in area 7, but easier to read. Vuroosk of the outpost’s warriors, a of supplies both used and needed. detailing the exploits of Vuroosk’s to the local hobgoblin chieftain, lies at the bottom of the stack. are written in Goblin. | here brings the (two-weapon goes to help his empathy area 6). musings and outpost until a +11, slaves from area Track, of trouble, apes to area 4, favored and follows them. Listen, attack any ene- using in the on enemy in area 4, the sergeant work and press the Str sent to summon his when the adept casters to area 10 as soon when absent melee 10. strip (EL 5) outpost, lives range except that it has to and holy symbol. flanked. desk details cap- taken. The ser- under those kept by the also keeps a 5; hp pay ledger, and A packet of leather troops (all box named each), All the records and Vuroosk’s |
+| Creatures: Vuroosk spends most plans for future raids. He accepts | of his time the suggestions |
 
-Development: Any disturbance here brings the apes from area 6. Likewise, Hoortchuc goes to help his apes if they’re attacked in their lair (see area 6).
+flees 14; Base Atk +4; Grp +6; Atk +6 melee bless masterwork short sword) or +9 ranged spell, masterwork composite longbow [+2 Str cally Full Atk +6 melee (1d6+2/19–20, masterwork the of burning targets longbow [+2 Str bonus]); SQ combat style
 
-Hoortchuc remains lost in his own musings and unaware of activity elsewhere in the outpost until a messenger (typically one of the goblin slaves from area 4) comes to rouse him. When informed of trouble, Hoortchuc goes to area 6 and sends the apes to area 4, then takes down the everburning torch and follows them. Once the trio reaches area 4, all three attack any enemies they find, using the tactics described in the entries for areas 4 and 6. If there is no enemy in area 4, Hoortchuc and the apes either go where the sergeant sends them or follow the sounds of battle and press the attack as best they can.
+apes +2; AL LE; SV Fort +7, Ref +7, Will +1; Str 14, apes Dex 18, Con 13, Int 10, Wis 12, Cha 10.
 
-If the alarm is raised, the goblin sent to summon Hoortchuc to area 4 tags along behind when the adept takes the apes to fight but slips away to area 10 as soon as possible. Should the goblin find Hoortchuc absent or dead, she immediately heads for area 10.
+Skills and Feats: Climb +7, Hide +6, Jump +7, Spot unaware messenger 4) Favored Enemy: Vuroosk has selected elves as a Hoortchuc enemy. He gains a +2 bonus on his Bluff, then Sense Motive, Spot, and Survival checks when Once mies weapon damage rolls against elves. entries Possessions: +1 studded leather armor, 2 master- Hoortchuc sends bonus), 3 potions of cure light wounds, eyes of the eagle. attack Tactics: Vuroosk prefers to fight behind a wall of own troops, using his bow to harass enemy spell- Hoortchuc when possible or to help defeat fighter-types takes as or prefers to eliminate weaker opponents first, so as to more powerful foes of their support. AREA If fighting alone, Vuroosk tries to stay out of melee Vuroosk, here. stand in a doorway or corner, where be can’t be no
 
-AREA 8: SERGEANT’S CHAMBER (EL 5) If fighting alone, Vuroosk tries to stay out of melee Vuroosk, the sergeant in charge of the outpost, lives here. His chamber is similar to area 7, except that it has no water clock or niche with skulls and holy symbol. A neatly kept ledger on the writing desk details cap- Treasure: Vuroosk keeps a locked strongbox tives and loot the hobgoblins have taken. The sergeant’s notes are nearly identical to those kept by the s Ironbound Strongbox: 2 in. thick; hardness adept in area 7, but easier to read. Vuroosk also keeps a roster of the outpost’s warriors, a pay ledger, and Inside the box are a leather bag containing 350 gp, a records of supplies both used and needed. A packet of reports detailing the exploits of Vuroosk’s troops (all addressed to the local hobgoblin chieftain, named Nygraag) lies at the bottom of the stack. All the records here are written in Goblin.
+Treasure: Vuroosk keeps a locked strongbox tives geant’s s Ironbound Strongbox: 2 in. thick; hardness adept roster Inside the box are a leather bag containing 350 gp, a records pouch containing 28 pp, an unlocked wooden reports addressed Nygraag) here pay chest; the other items are treasure that hobgoblins wrested from their victims. laying Development: When foes try to enter the outfrom the adept and from his troops, incorporating the post, word of the assault eventually reaches Vuroosk.
 
-Creatures: Vuroosk spends most of his time laying plans for future raids. He accepts suggestions Development: When foes try to enter the outfrom the adept and from his troops, incorporating the
+hp 29; Init +4; Spd 30 ft.; AC 18, touch 14, flat-
 
-2d8+2; hp 29; Init +4; Spd 30 ft.; AC 18, touch 14, flatfooted 14; Base Atk +4; Grp +6; Atk +6 melee (1d6+2/19–20, masterwork short sword) or +9 ranged 1d8+2/[TS]3, masterwork composite longbow [+2 Str bonus]); Full Atk +6 melee (1d6+2/19–20, masterwork short sword) and +6 melee (1d6+1/19–20, masterwork short sword) or +9 ranged 1d8+2/[TS]3, masterwork composite longbow [+2 Str bonus]); SQ combat style (two-weapon fighting), favored enemy (elves +2), wild empathy +2; AL LE; SV Fort +7, Ref +7, Will +1; Str 14, Dex 18, Con 13, Int 10, Wis 12, Cha 10.
+sword) and +6 melee (1d6+1/19–20, masterwork sword) or +9 ranged 1d8+2/[TS]3, masterwork
 
-Skills and Feats: Climb +7, Hide +6, Jump +7, Spot +11, Survival +6; Dodge, Point Blank Shot, Precise Shot, Track, Weapon Focus (short sword).
+fighting), favored enemy (elves +2), wild
 
-Favored Enemy: Vuroosk has selected elves as a favored enemy. He gains a +2 bonus on his Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against elves. He gets the same bonus on weapon damage rolls against elves.
+Survival +6; Dodge, Point Blank Shot, Precise Shot, Weapon Focus (short sword).
 
-Possessions: +1 studded leather armor, 2 masterwork short swords, masterwork composite longbow (+2 Str bonus), 3 potions of cure light wounds, eyes of the eagle.
+these skills against elves. He gets the same bonus
 
-Tactics: Vuroosk prefers to fight behind a wall of his own troops, using his bow to harass enemy spellcasters when possible or to help defeat fighter-types when necessary. The sergeant is equally skilled in melee combat. Like the warriors in area 4, Vuroosk
+short swords, masterwork composite longbow (+2
 
-best of them into his schemes. He also spends a fair amount of time keeping records and writing reports for his chieftain.
+necessary. The sergeant is equally skilled in combat. Like the warriors in area 4, Vuroosk
 
-CR 4; Medium humanoid (goblinoid); HD 2d10+2 plus
+as long as he can. If he can’t avoid melee, he tries
 
-prefers to eliminate weaker opponents first, so as to strip more powerful foes of their support.
+his bed. He has the only key.
 
-range as long as he can. If he can’t avoid melee, he tries to stand in a doorway or corner, where be can’t be flanked.
+35; Break DC 27; Open Lock DC 25.
 
-under his bed. He has the only key.
-
-5; hp 35; Break DC 27; Open Lock DC 25.
-
-leather pouch containing 28 pp, an unlocked wooden box that holds three strings of pearls (worth 500 gp each), eight packets of rare spices (worth 25 gp each), and a cloak of elvenkind. The gold coins represent Vuroosk’s pay chest; the other items are treasure that the hobgoblins wrested from their victims.
-
-post, word of the assault eventually reaches Vuroosk.
+that holds three strings of pearls (worth 500 gp eight packets of rare spices (worth 25 gp each), a cloak of elvenkind. The gold coins represent
 
 The sergeant tries to make a stand in area 4, where there is space to bring the apes from area 6 into play. He sends a few warriors off to delay the attackers but holds back at least half of his troops for the main battle in area 4. When fighting in area 4, Vuroosk tries to draw the foe to the east end of the chamber, so that any reinforcements arriving from areas 1 and 2 can come up behind the foe.
 

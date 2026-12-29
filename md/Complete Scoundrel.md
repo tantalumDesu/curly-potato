@@ -1,3 +1,5 @@
+# 
+
 # Introduction
 
 “It’s locked,” Lidda said, backing away from the heavily bound iron door. Its hundreds of etched demonic faces leered at her.
@@ -550,23 +552,7 @@ shadows and become as difficult to locate as any mundane scoundrel .
 
 Strengths: Divine scoundrels have many strengths . The divine spellcasting classes are powerful in their own right, giving those who belong to this archetype an advantage . In addition, you usually work for organizations and can tap those groups for support . If you are a follower of a good deity, you have near immunity from local constabularies based on the good works you and your colleagues perform . Who would suspect a cleric of Pelor of a crime when a known thief was spotted in the same area?
 
-Weaknesses: The organization that supports you also restricts you . You must obey your superiors, both worldly and extraplanar . The good divine scoundrel in particular faces a challenge, since you are tasked with performing deeds that fall outside the purview of your faith . In some cases, you must lie, steal, and even kill for the church, all of which probably violate your religion’s tenets . This creates a difficult position for you, one that requires frequent atonement.
-
-Best Classes: Clerics have the greatest flexibility of all the divine classes, and they dominate the clergy of every religion . They make strong divine scoundrels regardless of deity or alignment . The already stealthy ranger also makes an excellent choice . Outside city walls, druids are the archetype’s most numerous representatives, operating as sappers, guerrillas, and, most frequently, spies and scouts .
-
-Best Skills: Like any spellcaster, you need a good Concentration modifier . Knowledge (religion) and Spellcraft are also useful . Diplomacy, often a class skill for divine classes and almost always useful to a scoundrel, is essential . Beyond those, focus on the skills in which mundane scoundrels are expert: Hide and Move Silently . If you still have skill points left over after that, look into other useful skills such as Bluff, Disable Device, Open Lock, and Search .
-
-Best Skill Tricks: If you have a couple of skill points to spare, consider one of these tricks .
-
-Conceal Spellcasting: This trick is even more useful for you than for the arcane scoundrel, because it lets you cast a spell safely while in combat .
-
-Swift Concentration: Concentrate on an ongoing spell while firing off another .
-
-Best Feats: These feats are optimal choices for the divine scoundrel .
-
-Combat Casting: The divine spellcasting classes are not known for their agility or speed, and thus they often end up in the middle of melee combat . Reduce the chances of your vital spells being disrupted .
-
-Companion Spellbond (PH II): If you have an animal companion to serve as a scout or distraction, this feat can help you keep it alive or provide it with additional spell benefits .
+Weaknesses: The organization that supports you also restricts you . You must obey your superiors, both worldly and extraplanar . The good divine scoundrel in particular faces a challenge, since you are tasked with performing deeds that fall outside the purview of your faith . In some cases, you must lie, steal, and even kill for the church, all of which probably violate your religion’s tenets . This creates a difficult position for you, one that requires frequent atonement
 
 Hawk’s Vision (Complete Adventurer): Many of the wild feats come in handy for a druid; the benefit of improved Spot checks is obvious .
 
@@ -578,23 +564,54 @@ Best Spells: Divine spellcasters have a surprisingly high number of scoundrel-fr
 
 0—detect poison: Make yourself popular by uncovering poison in a noble’s food or drink . Of course, those who dwell at the higher ends of society should consider using this spell on their own fare as well .
 
-1st—camouflage (Spell Compendium): Druids and rangers can be sneaky, too . This spell lets you infiltrate a location with a better than usual chance of being undetected .
+1st—camouflage (Spell Compendium): Druids and rangers
+
+|  | . |
+| --- | --- |
+| Best Classes: divine They deity or an archetype’s as sappers, | Clerics have the greatest flexibility of all with a better than usual chance of being undetected . classes, and they dominate the clergy of every make strong divine scoundrels regardless alignment . The already stealthy ranger also excellent choice . Outside city walls, druids are most numerous representatives, operat- guerrillas, and, most frequently, spies and trap when you can simply do away with it safely and permanently? |
+| Best Skills: divine essential . you still useful and | Like any spellcaster, you need a good modifier . Knowledge (religion) and you can look for ways to manipulate him through his are also useful . Diplomacy, often a class skill classes and almost always useful to a scoundrel, Beyond those, focus on the skills in which scoundrels are expert: Hide and Move Silently . meeting its prerequisite . have skill points left over after that, look into skills such as Bluff, Disable Device, Open nonscoundrels . If you know where you have to go, this Search . |
+| Best Skill Tricks: spare, consider Conceal than safely Swift Concentration: firing | If you have a couple of skill points one of these tricks . Spellcasting: This trick is even more useful for for the arcane scoundrel, because it lets you cast while in combat . Concentrate on an ongoing spell off another . |
+| Best Feats: scoundrel . | These feats are optimal choices for the and general mischief are parts of your deity’s sphere of |
+
+the religion . of makes the ing scouts .
+
+Concentration Spellcraft for is mundane If other Lock,
+
+to
+
+you a spell
+
+while
+
+divine
+
+Combat Casting: The divine spellcasting classes are not known for their agility or speed, and thus they often end up in the middle of melee combat . Reduce the chances of your vital spells being disrupted .
+
+Companion Spellbond (PH II): If you have an animal companion to serve as a scout or distraction, this feat can help you keep it alive or provide it with additional spell benefits .
+
+can be sneaky, too . This spell lets you infiltrate a location
 
 2nd—silence: The essential companion to the arcane scoundrel’s invisibility. The only drawback to this spell is its area—a guard is likely to notice when surrounded by perfect silence .
 
-3rd—dispel magic: Why bother trying to disarm a magic trap when you can simply do away with it safely and permanently?
+3rd—dispel magic: Why bother trying to disarm a magic
 
-4th—discern lies: When you know someone is lying, you can look for ways to manipulate him through his falsehoods .
+4th—discern lies: When you know someone is lying,
 
-5th—divine agility (Spell Compendium): Make yourself or an ally harder to hit and grant a useful feat without meeting its prerequisite .
+falsehoods .
 
-6th—find the path: An incredibly useful spell even for nonscoundrels . If you know where you have to go, this shows you the way to get there .
+5th—divine agility (Spell Compendium): Make yourself or an ally harder to hit and grant a useful feat without
+
+6th—find the path: An incredibly useful spell even for
+
+shows you the way to get there .
 
 7th—true seeing: If you’re a druid, by the time you have access to this spell you’re going to need it—magically concealed treasure, invisible opponents, and a host of other optical tricks await to thwart your attempts at skulduggery .
 
 8th—discern location: Why go through all the trouble of searching for your target?
 
-9th—miracle: Especially useful if tomb robbing, trickery, and general mischief are parts of your deity’s sphere of interest .
+9th—miracle: Especially useful if tomb robbing, trickery,
+
+interest .
 
 Best Wild Shape Forms: One of the strengths of the druid is the wild shape ability . Some forms you can assume are well known as being perfect for combat, but as a scoundrel you often need a stealthy form instead . The following list covers all the sizes of animals a druid can assume . All the animals mentioned here come from the Monster Manual.
 
@@ -620,17 +637,23 @@ Personality: You consider yourself to be superior to normal folk and expect othe
 
 Strengths: As a psionic scoundrel, your greatest weapon is your mind . Free from the shackles of arcane rigmarole or divine laws, you are the ultimate in self-sufficiency and freedom . Your powers of stealth, persuasion, and trickery defy understanding by common folk, giving you a great edge .
 
-Weaknesses: Most psionic characters lack skill points and the wide array of class skills needed for a fully functional scoundrel . Focus on a few key skills as much as you can, and select psionic powers that fill a role similar to that of the skills you’re neglecting . For example, Climb, Jump, and Tumble are common scoundrel skills, but psionic levitate, dimension swap, skate, and dimension slide all accomplish similar effects .
+Weaknesses: Most psionic characters lack skill points and the wide array of class skills needed for a fully functional scoundrel . Focus on a few key skills as much as you can, and select psionic powers that fill a role similar to that of the skills you’re neglecting . For example, Climb, Jump, and Tumble are common scoundrel skills, but psionic levitate dimension swap skate, and dimension slide all accomplish similar effects .
 
-Best Classes: Of all the psionic classes, the psion is the most common and often most effective scoundrel, thanks to the class’s broad range of appropriate powers . Telepaths, in particular, make ideal scoundrels . Wilders also can be excellent scoundrels, in part because of their greater array of skills . The lurk is an obvious strong choice as a psionic scoundrel, since the class includes a variety of roguelike class features and skills . A psychic warrior can be effective as a scoundrel, though the class’s skill and power selection isn’t ideal for the role .
+|  | , | , |
+| --- | --- | --- |
+| Best Classes: most common to the in can be excellent array of a psionic scoundrel, roguelike class be effective power selection An ardent appropriate mantles Freedom, | Of all the psionic and often class’s broad range particular, make scoundrels, skills . The lurk since features and as a scoundrel, isn’t ideal or a divine mind mantles can for scoundrels Corruption Pain and Suffering, | classes, the psion is most effective scoundrel, of appropriate powers . ideal scoundrels . Wilders in part because of their is an obvious strong choice the class includes a variety skills . A psychic warrior though the class’s skill for the role . ( Complete Psionic ) who also be a good scoundrel . of these classes include and Madness, Deception, and Time . |
+| Best Skills: identity one skill situation skill Intimidate for manifesting different discipline out if The lurk has but only to focus archetype, and Move eyes and as well . | Psionic characters from skills, that is useful (such as Climb if you can (Diplomacy for wilders) . You’ll powers in array of class are ideal scoundrel possible . a class skill list half as many skill on a subset of skills . you should Silently, but ears, you’ll need | don’t derive their though most have at for slipping into or out of or Jump) . Max out an for ardents, Bluff likely need Concentra- combat . Every psion has skills, but those gained skills and should be resembling that of the points per level, so you’ll If you favor the classic max out Bluff, Disguise, if you prefer serving as the a few ranks in Listen and |
+| Best Skill Tricks: many skill | Psionic points to spend | scoundrels usually don’t on tricks, but if you do, |
 
-An ardent or a divine mind (Complete Psionic) who chooses appropriate mantles can also be a good scoundrel . Ideal mantles for scoundrels of these classes include Communication, Corruption and Madness, Deception, Fate, Freedom, Pain and Suffering, and Time .
+the thanks Telepaths, also greater as of can and
 
-Best Skills: Psionic characters don’t derive their scoundrel identity from skills, though most have at least one skill that is useful for slipping into or out of a tricky situation (such as Climb or Jump) . Max out an interaction skill if you can (Diplomacy for ardents, Bluff or Intimidate for wilders) . You’ll likely need Concentration for manifesting powers in combat . Every psion has a slightly different array of class skills, but those gained by discipline are ideal scoundrel skills and should be maxed out if possible .
+chooses Ideal Communication, Fate,
 
-The lurk has a class skill list resembling that of the rogue but only half as many skill points per level, so you’ll have to focus on a subset of skills . If you favor the classic scoundrel archetype, you should max out Bluff, Disguise, Hide, and Move Silently, but if you prefer serving as the party’s eyes and ears, you’ll need a few ranks in Listen and Spot as well .
+scoundrel least a tricky interaction or tion a slightly by maxed
 
-Best Skill Tricks: Psionic scoundrels usually don’t have many skill points to spend on tricks, but if you do, consider these .
+rogue have scoundrel Hide, party’s Spot
+
+have consider these .
 
 Clever Improviser and Opening Tap: The fewer items you carry that look dangerous or suspicious in nature, the more innocuous you seem .
 

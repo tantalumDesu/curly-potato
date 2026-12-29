@@ -2673,17 +2673,29 @@ holds to climb takes 1 point of damage for every 10 feet of vertical travel.
 
 Crevasse of Regret: Mortals of alignments other than lawful evil who approach this gorge with the intention of descending into it feel a twinge of unease, as if even entering such a place would be a transgression against their beliefs. Any character attempting to enter must make a successful DC 25 Will save to continue downward.
 
-The Eel: Great nests of fiendish wasps hang from the walls of this rift, growing especially dense near its western terminus point.
+the Styx to break down. The excess beautiful memories fall down into the Forgotten Lake and are finally broken apart here, under its churning waterfall.
 
-Sawtooth Gorge: Catacombs carved into the walls of this wide fissure house much of Asmodeus’s bureaucracy, led by a lewd and sniveling 27-HD amnizu named Manisalik.
+For a few transitory moments, visual representations of these splendid recollections appear suspended over the lake’s surface. Thus, a character might see a sylvan glade, a stunning elf maiden in robes of flowing white, or a laughing, innocent child running through a field of wildflowers. Then these images are brutally
 
-Spectre Gorge: Mortals killed here can’t be raised or resurrected—at least not immediately. They return in the form of spectres 1d12+4 days after their deaths to attack any former colleagues who were present at their demise. Only after such a spectre is definitively killed does the mortal’s soul migrate to its designated resting place. Then it can be brought back from the dead, with only a faint and nagging memory of its temporary existence as a spectre.
+|  | Eel |
+| --- | --- |
+| Sawtooth Gorge: fi | Catacombs carved into the walls of this even a character who understands their true nature might suffer ssure house much of Asmodeus’s bureaucracy, led by an intense emotional jolt. Anyone who sees one of these images and sniveling 27-HD amnizu named Manisalik. |
+| Spectre Gorge: of such from temporary | Mortals killed here can’t be raised or MALSHEEM least not immediately. They return in the spectres 1d12+4 days after their deaths to attack any The stunningly vast citadel known as Malsheem sits at the colleagues who were present at their demise. Only a spectre is defi nitively killed does the mortal’s soul to its designated resting place. Then it can be brought the dead, with only a faint and nagging memory of and garrisons have been created by digging deep into the canyon existence as a spectre. |
+| Hell’s Lips: become and | Mortals venturing through the entrance to this die in the crush of rock, but since the citadel was designed by unnaturally hungry and thirsty. They consume water supplies at four times the normal rate. |
+| Reaper’s Canyon: or fewer to | Travelers entering this gorge invol- number every time he sheds a drop of blood. These forces shudder when they sense the palpable presence of While in Reaper’s Canyon, any creature reduced to hit points immediately takes another 5 points of from blood loss. Bleeding characters can’t be stabilized subjected to a cure spell (or similar magic) that brings Adventurers occasionally fi nd documents purporting to map 0 hit points or above. |
+| Crevasse of Eternity: | This fi ssure lacks a fi nite endpoint. FORTRESS NESSUS live in the canyon walls but not on its nonexistent |
 
-Hell’s Lips: Mortals venturing through the entrance to this gorge become unnaturally hungry and thirsty. They consume food and water supplies at four times the normal rate.
+The : Great nests of fiendish wasps hang from the walls of this rift, growing especially dense near its western terminus point.
 
-Reaper’s Canyon: Travelers entering this gorge involuntarily shudder when they sense the palpable presence of death. While in Reaper’s Canyon, any creature reduced to –1 or fewer hit points immediately takes another 5 points of damage from blood loss. Bleeding characters can’t be stabilized unless subjected to a cure spell (or similar magic) that brings them to 0 hit points or above.
+wide a lewd
 
-Crevasse of Eternity: This fissure lacks a finite endpoint. Devils live in the canyon walls but not on its nonexistent floor. A creature that falls into the crevasse that is not caught or given some kind of aerial rescue vanishes, falling for days until it finally dies of thirst or starvation.
+resurrected—at form former after migrate back its
+
+gorge food
+
+untarily death. –1 damage unless them
+
+Devils floor. A creature that falls into the crevasse that is not caught or given some kind of aerial rescue vanishes, falling for days until it finally dies of thirst or starvation.
 
 ## FORGOTTEN LAKE
 
@@ -2691,19 +2703,23 @@ The River Styx drops down from Cania in a thundering waterfall and collects here
 
 Tributaries of the Styx cover the canyon floors directly below the lake and fill each gorge for approximately another 50 miles in either direction. The Styx’s waters are then consumed by the dry earth of Nessus, only to reappear in the neighboring evil plane of Gehenna.
 
-The waterfall kicks up a thick, oily mist that billows up over the lake. Adventurers who come within a half-mile of the lakeshore can thus inhale the water in microscopic droplets, or it can seep into their pores. Either sort of exposure necessitates the same saving throw as a character would have to make for ingesting or falling into the waters of the Styx (see page 39). In legend, Forgotten Lake is known as the place where beautiful memories go to die. Even the most despicable of the damned can recall a few transitory moments of sweetness or tranquility in their mortal lives. These thoughts, once shorn from their owners, are the hardest for the corrupt waters of the Styx to break down. The excess beautiful memories fall down into the Forgotten Lake and are finally broken apart here, under its churning waterfall.
+The waterfall kicks up a thick, oily mist that billows up over the lake. Adventurers who come within a half-mile of the lakeshore can thus inhale the water in microscopic droplets, or it can seep into their pores. Either sort of exposure necessitates the same saving throw as a character would have to make for ingesting or falling into the waters of the Styx (see page 39). In legend, Forgotten Lake is known as the place where beautiful memories go to die. Even the most despicable of the damned can recall a few transitory moments of sweetness or tranquility in their mortal lives. These thoughts, once shorn from their owners, are the hardest for the corrupt waters of torn apart, apparently by grasping tentacles, devouring insects, or nets of suffocating chain, each link of which is covered in razor-sharp hooks. These images of horror are so disturbing that
 
-For a few transitory moments, visual representations of these splendid recollections appear suspended over the lake’s surface. Thus, a character might see a sylvan glade, a stunning elf maiden in robes of flowing white, or a laughing, innocent child running through a field of wildflowers. Then these images are brutally torn apart, apparently by grasping tentacles, devouring insects, or nets of suffocating chain, each link of which is covered in razor-sharp hooks. These images of horror are so disturbing that even a character who understands their true nature might suffer an intense emotional jolt. Anyone who sees one of these images and fails a DC 25 Will save is shaken for 2d4+2 rounds.
+and fails a DC 25 Will save is shaken for 2d4+2 rounds.
 
-## MALSHEEM
+juncture of Hell’s Lips and Reaper’s Canyon. The main structure, built of stone and Baatorian green steel, stretches in an X-shape for miles along the floors of both gorges. Additional chambers
 
-The stunningly vast citadel known as Malsheem sits at the juncture of Hell’s Lips and Reaper’s Canyon. The main structure, built of stone and Baatorian green steel, stretches in an X-shape for miles along the floors of both gorges. Additional chambers and garrisons have been created by digging deep into the canyon walls. If Malsheem ever collapsed, millions of devils would die in the crush of rock, but since the citadel was designed by Asmodeus himself, fears of such an event seem foolish.
+walls. If Malsheem ever collapsed, millions of devils would
 
-Malsheem houses Asmodeus’s vast army, which swells in number every time he sheds a drop of blood. These forces are restricted for his personal use, when the moment comes to storm the heavens.
+Asmodeus himself, fears of such an event seem foolish.
 
-The citadel and its connecting tunnel complexes are so large that a map of them would run to thousands of pages. Adventurers occasionally find documents purporting to map small portions of it, but these are undoubtedly bogus.
+Malsheem houses Asmodeus’s vast army, which swells in
 
-## FORTRESS NESSUS
+are restricted for his personal use, when the moment comes to storm the heavens.
+
+The citadel and its connecting tunnel complexes are so large that a map of them would run to thousands of pages.
+
+small portions of it, but these are undoubtedly bogus.
 
 At the endpoint of The Serpent’s Coil sits Fortress Nessus, Asmodeus’s bleak citadel. Built up around the crater where he finally landed after the fall, the fortress is a place of paradoxical splendor and bleakness. Every surface is decorated with precious metals, rare fabrics, and gems of astonishing size, but a sense of regret and despair permeates its well-appointed hallways. Though Asmodeus can summon any devil from anywhere to serve him, his fortress seems uninhabited. Vast hallways appear to stretch for miles, and muffled noises echo emptily through the corridors. Despite its apparent lack of residents, however, the sound of weeping constantly seeps through the walls.
 

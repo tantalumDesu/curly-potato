@@ -6,6 +6,8 @@ in the DUNGEONS & DRAGONS game, these are the earmarks of power, for they are th
 
 This introduction describes the features of this book and how to use them. After reading it, open this book to any page; you’ll find something magical on every one.
 
+# USING THIS BOOK
+
 This book puts over a thousand spells at your fingertips. That fact might be a little intimidating, but Spell Compendium is easy to use. It works just like Chapter 11: Spells in the Player’s Handbook. When selecting spells for your character, simply open and place Spell Compendium next to your Player’s Handbook and use both books’ spell lists for your character’s class to make your spell selections. Use the same spellcasting rules presented in the Player’s Handbook when casting spells from Spell Compendium, and look to Chapter 10 of the Player’s Handbook for explanations of elements of the spell’s descriptions.
 
 Spell Compendium presents spells slightly differently from the Player’s Handbook format.
@@ -16,7 +18,11 @@ References to Other Books: When Spell Compendium mentions a spell, monster, or s
 
 Deities for Domains: The domains presented in this book do not include lists of deities that provide these domains to their clerics. You can assign the domains to deities as you see fit, or leave the domains as options for generalist clerics who don’t devote themselves to a particular deity.
 
+## INTRODUCING SPELLS
+
 The simplest way to introduce the spells in this book to your character or your campaign is to have a character choose them and cast them in play. You can assume that spellcasters always possessed the ability to cast the spells but they simply hadn’t been cast in the presence of the PCs before. Alternatively, spells might be discovered in lost books of lore or newly created by a PC or NPC. Wands, scrolls, and other magic items also present great ways to introduce the spells you want your character to cast or you want to see cast by your players’ PCs. Whichever way you choose to introduce Spell Compendium spells, don’t hesitate or wait for the perfect moment; the best way to get the most from this or any rules supplement is to put it into play right away.
+
+## OTHER SPELLCASTING CLASSES
 
 Spell Compendium deals exclusively with spells used by the classes and prestige classes introduced in the Player’s Handbook and Dungeon Master’s Guide, but even if you’re playing a different spellcasting class, you can still use this book. The advice below should help you decide how to adopt spells for your character. If the spellcasting class or prestige class you’re playing isn’t mentioned here, find a similar class and follow its advice. Also, many new classes and prestige classes reference the spell lists of existing classes. If your spellcaster uses the spell list of a character class mentioned in Chapter 2, your character gains access to all the spells presented for that class.
 
@@ -15236,60 +15242,89 @@ Phantom stags gain certain powers according to caster level. A mount’s abiliti
 
 14th Level: The phantom stag can fly at its speed (average maneuverability). The phantom stag gains a +4 deflection bonus to AC.
 
-16th Level: The phantom stag’s antlers Phantom Wolf CR 12 have the ghost touch (DMG 224) and wounding (DMG 226) weapon special abilities. The phantom stag gains a +6 +20, Spot +20 deflection bonus to AC.
+16th Level: The phantom stag’s antlers Phantom have the ghost touch (DMG 224) and wounding (DMG 226) weapon special abilities. The phantom stag gains a +6 deflection bonus to AC.
 
-18th Level: The phantom stag can use etherealness on behalf of its rider (as Mobility the spell, PH 228, caster level 18th). The phantom stag gains a +8 deflection bonus to AC.
+18th Level: The phantom stag can use etherealness on behalf of its rider (as the spell, PH 228, caster level 18th). The phantom stag gains a +8 deflection bonus to AC.
 
-|  | Melee<br>Space<br>Base Atk |
-| --- | --- |
-| Level: Bard 1 | Atk Options |
-| Components: V, S |  |
-| Casting Time: 1 standard action | Abilities Str Wis 17, Cha |
-| Range: Close (25 ft. + 5 ft./2 levels) | SQ incorporeal |
-| Target: One creature | Feats Alertness, |
-| Duration: 1 round/level | Dodge, Mobility, |
-| Saving Throw: Will negates | (bite) |
-| Spell Resistance: Yes | Skills Listen |
+## PHANTOM THREAT
 
-## PHANTOM THREAT plus 3d6 cold)
+Illusion (Phantasm) [Mind-Affecting]
 
-Illusion (Phantasm) [Mind-Affecting] 15 ft.; Reach 15 ft.
+Level: Bard 1
 
-Reaching out to your foe’s mind, you cause Will DC 24 negates. Creatures with him to feel as though a threat looms close less than 12 HD become frightened behind no matter which way he turns. for 3d6 rounds if they fail their
+Components: V, S
 
-You create the sensation in the subject’s on the save is immune to that same mind that it is threatened by more phantom wolf’s frightful presence foes than it actually faces. Though the for 24 hours. subject doesn’t actually perceive any additional enemies (and thus doesn’t waste any attacks on the phantasm), a creature affected by this spell is considered flanked, even if not threatened by other creatures. No amount of convincing by others can help the subject of this spell avoid its effect—only a A phantom wolf appears where you successful saving throw against the spell when initially cast can help the target. A creature that can’t be flanked is immune to this spell.
+Casting Time: 1 standard action
+
+Range: Close (25 ft. + 5 ft./2 levels)
+
+Target: One creature
+
+Duration: 1 round/level
+
+Saving Throw: Will negates
+
+Spell Resistance: Yes
+
+Reaching out to your foe’s mind, you cause him to feel as though a threat looms close behind no matter which way he turns.
+
+You create the sensation in the subject’s mind that it is threatened by more foes than it actually faces. Though the subject doesn’t actually perceive any additional enemies (and thus doesn’t waste any attacks on the phantasm), a creature affected by this spell is considered flanked, even if not threatened by other creatures. No amount of convincing by others can help the subject of this spell avoid its effect—only a successful saving throw against the spell when initially cast can help the target. A creature that can’t be flanked is immune to this spell.
 
 ## PHANTOM WOLF
 
-| Conjuration (Summoning) | PLAGUE OF RATS |
-| --- | --- |
-| Level: Druid 8 | Conjuration (Summoning) |
-| Components: V, S, DF | Level: Pestilence 5 |
-| Casting Time: 1 round | Components: V, S, DF |
-| Range: Medium (100 ft. + 10 ft./level) | Casting Time: 1 round |
-| Effect: One summoned phantom<br>wolf | Range: Medium (100 ft. + 10 ft./level)<br>Effect: One swarm of rats/2 levels, |
-| Duration: Concentration, up to | each of which is adjacent to at least |
-| 1 round/level | one other swarm |
-| Saving Throw: None | Duration: 1 round/level |
-| Spell Resistance: No | Saving Throw: None |
+Conjuration (Summoning) PLAGUE
+
+Level: Druid 8
+
+Components: V, S, DF
+
+Casting Time: 1 round
+
+Range: Medium (100 ft. + 10 ft./level)
+
+Effect: One summoned phantom wolf
+
+Duration: Concentration, up to
+
+1 round/level
+
+Saving Throw: None
+
+Spell Resistance: No
 
 Cupping a hand to your mouth, you howl like a wolf, and in a moment, mist coalesces into a wolflike form with terrible jaws.
 
-N Large magical beast (incorporeal) Init +9; Senses darkvision 60 ft.; Listen
+### Wolf CR 12
 
-Aura frightful presence AC 25, touch 25, flat-footed 16; Dodge,
+N Large magical beast (incorporeal) Init +9; Senses darkvision 60 ft.; Listen +20, Spot +20 Aura frightful presence AC 25, touch 25, flat-footed 16; Dodge, Mobility hp 113 (12 HD) Fort +12, Ref +17, Will +7 Speed fly 60 ft. (good) Melee bite +22 incorporeal touch (2d6 plus 3d6 cold) Space 15 ft.; Reach 15 ft. Base Atk +14; Grp — Atk Options Combat Reflexes Abilities Str —, Dex 29, Con 18, Int 11, Wis 17, Cha 26 SQ incorporeal traits Feats Alertness, Combat Reflexes,
 
-hp 113 (12 HD) Fort +12, Ref +17, Will +7 Speed fly 60 ft. (good) bite +22 incorporeal touch (2d6
+Dodge, Mobility, Weapon Focus
 
-+14; Grp —
+(bite) Skills Listen +20, Spot +20 Frightful Presence (Su) 30-ft. radius,
 
-Frightful Presence (Su) 30-ft. radius,
-
-saves. An opponent that succeeds
+Will DC 24 negates. Creatures with less than 12 HD become frightened for 3d6 rounds if they fail their saves. An opponent that succeeds on the save is immune to that same phantom wolf’s frightful presence for 24 hours.
 
 You conjure forth an incorporeal white wolf with abnormally large, frosty jaws. This phantom wolf follows your mental commands, acting on your behalf as long as it remains within range and you continue to concentrate on it.
 
-designate and acts as you direct on your turn. You don’t need to maintain line of effect once the spell is cast, but the spell ends if the phantom wolf is ever outside the spell’s range.
+A phantom wolf appears where you designate and acts as you direct on your turn. You don’t need to maintain line of effect once the spell is cast, but the spell ends if the phantom wolf is ever outside the spell’s range.
+
+## OF RATS
+
+Conjuration (Summoning)
+
+Level: Pestilence 5
+
+Components: V, S, DF
+
+Casting Time: 1 round
+
+Range: Medium (100 ft. + 10 ft./level)
+
+Effect: One swarm of rats/2 levels, each of which is adjacent to at least one other swarm
+
+Duration: 1 round/level
+
+Saving Throw: None
 
 Spell Resistance: No
 
@@ -26893,19 +26928,26 @@ Gutsnake: 10-ft. tentacle grows from your stomach and attacks your enemies.
 
 Lucent Lance: Ambient light forms lance, deals various damage.
 
-Nightstalker’s TransformationM: Gain +4 Dex, +3 luck bonus to AC, +5 luck bonus on Ref saves, +3d6 sneak attack, and evasion.
+Nightstalker’s M: Gain +4 Dex, +3 luck bonus to AC, +5 luck bonus on Ref saves, +3d6 sneak attack, and evasion. remains reduced
 
-Reduce Person, Greater: Subject remains reduced for 10 minutes/level.
+|  | Transformation |
+| --- | --- |
+| Reduce Person, Greater: for 10 minutes/level. | Subject |
+| Spell Matrix, Lesser : a 3rd-level or quickened spell. | F Magical matrix lower spell to be cast |
+| Stunning Breath: creatures for | Your breath weapon 1 round. |
+| Surefooted Stride, Mass: multiple subjects. | As surefooted |
+| Vulnerability: reduction. | Reduces an opponent’s |
+| Xorn Movement: through earth | Touched creature like a xorn. |
 
-Spell Matrix, LesserF: Magical matrix stores a 3rd-level or lower spell to be cast later as quickened spell.
+stores later as
 
-Stunning Breath: Your breath weapon also stuns creatures for 1 round.
+also stuns
 
-Surefooted Stride, Mass: As surefooted stride but multiple subjects.
+stride but
 
-Vulnerability: Reduces an opponent’s damage reduction.
+damage
 
-Xorn Movement: Touched creature swims through earth like a xorn.
+swims
 
 ## 6TH-LEVEL SORCERER/WIZARD SPELLS
 
@@ -27239,49 +27281,38 @@ Balance Domain Spells
 
 7 Word of Balance†: Kills, paralyzes, weakens, or nauseates nonneutral creatures.
 
-8 Protection from SpellsMF: Confers +8 resistance bonus.
+8 Protection MF: Confers +8 resistance bonus. Harms or heals creatures
 
-9 Weighed in the Balance†: Harms or heals creatures within 30 feet of you.
+|  | from Spells |
+| --- | --- |
+| 9 Weighed in the Balance†: within 30 DOMAIN Granted Power: If you already to notice unusual Domain 1 Detect Secret 2 Darkness: 3 Meld into Stone: 4 Leomund’s 5 Passwall: Creates 6 Find the Path: 7 Maw of Stone†: 8 Earthquake: 9 Imprisonment: Granted Power: for your race by medium or heavy Domain | feet of you. You gain have stonecunning, stonework Spells Reveals 20-ft. radius of You and passage Shows most Animates Intense tremor Entombs DOMAIN Your land 10 feet. This armor or carrying Spells |
+| 1 Expeditious Retreat: | Your |
+| 2 Cat’s Grace: | Subject gains |
+| 3 Blur: Attacks | miss subject |
+| 4 Haste: One AC, and | creature/level Refl ex saves. |
+| 5 Tree Stride: | Step from one |
 
-## CAVERN DOMAIN
+## CAVERN
 
-Granted Power: You gain the stonecunning ability (PH 15). If you already have stonecunning, your racial bonus on checks to notice unusual stonework increases to +4.
+the stonecunning ability (PH 15). your racial bonus on checks increases to +4.
 
-Cavern Domain Spells
+Cavern
 
-1 Detect Secret Doors: Reveals hidden doors within 60 ft.
+Doors: hidden doors within 60 ft. supernatural shadow. your gear merge with stone.
 
-2 Darkness: 20-ft. radius of supernatural shadow.
+Secure Shelter: Creates sturdy cottage. through wood or stone wall. direct way to a location. cavern opening or chamber. shakes 5-ft./level radius. subject beneath the earth.
 
-3 Meld into Stone: You and your gear merge with stone.
+## CELERITY
 
-4 Leomund’s Secure Shelter: Creates sturdy cottage.
+speed is faster than the norm benefit is lost if you are wearing a medium or heavy load.
 
-5 Passwall: Creates passage through wood or stone wall.
+Celerity speed increases by 30 ft.
 
-6 Find the Path: Shows most direct way to a location.
++4 to Dex for 1 minute/level.
 
-7 Maw of Stone†: Animates cavern opening or chamber.
+20% of the time. moves faster, +1 on attack rolls,
 
-8 Earthquake: Intense tremor shakes 5-ft./level radius.
-
-9 Imprisonment: Entombs subject beneath the earth.
-
-## CELERITY DOMAIN
-
-Granted Power: Your land speed is faster than the norm for your race by 10 feet. This benefit is lost if you are wearing medium or heavy armor or carrying a medium or heavy load.
-
-Celerity Domain Spells
-
-1 Expeditious Retreat: Your speed increases by 30 ft.
-
-2 Cat’s Grace: Subject gains +4 to Dex for 1 minute/level.
-
-3 Blur: Attacks miss subject 20% of the time.
-
-4 Haste: One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves.
-
-5 Tree Stride: Step from one tree to another far away.
+tree to another far away.
 
 6 Wind Walk: You and your allies turn vaporous and travel fast.
 
@@ -28291,27 +28322,28 @@ Pact Domain Spells
 
 7 Renewal Pact†M: Creature is automatically healed if adverse condition affects it.
 
-8 Death Pact†M: Deity brings subject back from the dead automatically.
+8 Death M: Deity brings subject back from the dead automatically. two planes for travel or summoning.
 
-9 GateX: Connects two planes for travel or summoning.
+|  | Pact† |
+| --- | --- |
+| 9 Gate X : Granted diseases, | Connects though Domain |
+| 1 Doom: checks. | One subject |
+| 2 Summon Swarm: spiders. |  |
+| 3 Contagion: | Infects |
 
 ## PESTILENCE DOMAIN
 
-Granted Power: You gain immunity to the effects of all diseases, though you can still carry infectious diseases.
+Power: You gain immunity to the effects of all you can still carry infectious diseases.
 
-Pestilence Domain Spells
+Pestilence Spells takes –2 on attacks, damage, saves, and
 
-1 Doom: One subject takes –2 on attacks, damage, saves, and checks.
+Summons swarm of bats, rats, or
 
-2 Summon Swarm: Summons swarm of bats, rats, or spiders.
-
-3 Contagion: Infects subject with chosen disease.
+subject with chosen disease.
 
 4 Poison: Touch deals 1d10 Con damage, repeats in
 
-1 minute.
-
-5 Plague of Rats† Summons horde of rats.
+1 minute. 5 Plague of Rats† Summons horde of rats.
 
 6 Curse of Lycanthropy†: Kills subject and summons wererats.
 

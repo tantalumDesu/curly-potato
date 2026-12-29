@@ -4,6 +4,24 @@ Notable changes to `pdf2md`. The package reads its version from the
 installed distribution metadata (`importlib.metadata`), so the version here
 tracks `pyproject.toml`.
 
+## Unreleased
+
+- **Stat matrices survive tall wrapped rows**: a monster stat table whose
+  Skills or Feats cell wraps over many lines is no longer split in two at
+  the row gap, and the rows under the gap (including a bold colon-less row
+  label such as `Environment`) join the table above instead of becoming a
+  fragment table with a data row as its header. (Reported against the
+  Monster Manual: 37 malformed stat tables -> 1.)
+- **Contents blocks**: a contents heading printed white on the cover band
+  (the 3.5 Update Booklet's "Table of Contents") is no longer knocked out
+  with the other margin decoration, so the whole contents block is found
+  and dropped instead of leaking its page-number column into the adjacent
+  prose as a bogus digit table; a contents heading sharing its baseline
+  with another column's text is recognized as the heading of its own
+  column, and leftover entries in foreign columns must carry a page
+  reference to be swept, so short prose fragments ("No.", "popular
+  product.") are no longer dropped with the block.
+
 ## 0.2.0 - 2026-12-29
 
 Borderless-table reading, folio removal and the audit/CI tooling. No breaking

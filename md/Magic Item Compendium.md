@@ -1,3 +1,5 @@
+# Introduction
+
 Magic items are an integral part of the DUNGEONS & DRAGONS® game experience. As long as D&D has been around, there have been +1 swords and potions of healing—they’re as inextricably linked with the game’s identity as 18th-level fighters and magic missile spells. Every fighter saves up for his first magic weapon, and no one who’s played a paladin hasn’t dreamed about what it would be like to wield a holy avenger.
 
 Magic items also make up a crucial part of every D&D character’s array of abilities. A magic weapon can slice through a creature’s damage reduction, a ring of protection diverts otherwise deadly attacks, and a handy potion or scroll can tip the balance in a critical encounter. A character without magic items is like a wizard with only half her spells prepared or a fighter who hasn’t bothered to select all his feats—he’s simply incomplete.
@@ -14,7 +16,7 @@ But don’t just take our word for it: Go ahead, start turning the pages. Check 
 
 Traditionally, magic items have been divided into categories based partially on form and partially on function, creating a system that doesn’t always help the reader know where to go looking for something. An item holding 50 uses of a particular 1st- to 4th-level spell is called a wand, but a similarly shaped item that has an unusual nonspell effect that it can generate a few times per day might be a rod or even a wondrous item. An item you wear that provides a continuous magical effect is probably a wondrous item . . . but it might be a ring, or even a suit of armor.
 
-This book instead divides magic items into four basic categories—armor, weapons, clothing, and tools—with each category receiving a separate chapter. This classification has no effect on game play—you still use Forge Ring to craft an item described as a ring (or, more important, an item that has Forge Ring as a prerequisite)—but it should make it a bit easier for you to find
+This book instead divides magic items into four basic categories—armor, weapons, clothing, and tools—with each category receiving a separate chapter. This classification has no effect on game play—you still use Forge Ring to craft an item described as a ring (or, more important, an item that has Forge Ring as a prerequisite)—but it should make it a bit easier for you to find various items.
 
 Armor (Chapter 1): This category includes both specific, preconstructed magic suits of armor or shields as well as the various properties that can be added to any appropriate suit of armor or shield (such as fortification or acid resistance). It doesn’t include robes (or other items worn in the same body slot as armor), since most of those items don’t offer the same kinds of effects, nor does it include bracers of armor or other items that provide similar protection—those are both clothing items.
 
@@ -2950,23 +2952,25 @@ After a successful melee attack with a defensive surge weapon in any round in wh
 
 This ability is usable a number of times per day equal to 1 + your Int bonus (if any). Once you activate this property, it can’t be activated by any other creature until the following day.
 
-Prerequisites: Craft Magic Arms and Plant/ Armor, shield.
+| Prerequisites: Craft Magic Arms and |  |  | Plant/ |
+| --- | --- | --- | --- |
+| Armor, shield. | Critical | Extra | Elemental |
+| Cost to Create: Varies. | Multiplier | Damage | Damage |
+|  | ×2 | 1d8 | 2d8 |
+|  | ×3 | 2d8 | 4d8 |
+| DESICCATING | ×4 | 3d8 | 6d8 |
+| Price: +1 bonus |  |  |  |
+| Property: Weapon | In addition, the | critical | hit renders the |
+| Caster Level: 8th | struck creature | fatigued | for 8 hours or |
+| Aura: Moderate; (DC 19) necromancy | until it consumes | at least 1 | gallon of water |
+| Activation: — | or some other | rehydrating | liquid. |
+|  | Projectile | weapons bestow | this prop- |
+| This weapon looks cracked and parched, as if it<br>has spent decades baking in the desert sun. | erty upon their<br>Prerequisites: | ammunition.<br>Craft Magic | Arms and |
+|  | Armor, horrid | wilting. |  |
+| A desiccating weapon destroys the water<br>in a living creature that it strikes, deal-<br>ing an extra 1d4 points of damage (or an DISARMING<br>extra 1d8 points against plants and against | Cost to Create: | Varies. |  |
+| elementals that have the water subtype). | Price: +2 bonus |  |  |
 
-Cost to Create: Varies. Damage Damage
-
-|  | Multiplier |
-| --- | --- |
-| Price: +1 bonus |  |
-| Property: Weapon | In addition, the |
-| Caster Level: 8th | struck creature |
-| Aura: Moderate; (DC 19) necromancy | until it consumes |
-| Activation: — | or some other Projectile weapons |
-
-## DESICCATING
-
-This weapon looks cracked and parched, as if it has spent decades baking in the desert sun. Prerequisites: Craft Magic Arms and
-
-A desiccating weapon destroys the water Cost to Create: Varies. in a living creature that it strikes, dealing an extra 1d4 points of damage (or an DISARMING extra 1d8 points against plants and against elementals that have the water subtype). Projectile weapons bestow this property upon their ammunition.
+Projectile weapons bestow this property upon their ammunition.
 
 Prerequisites: Craft Magic Arms and Armor, desiccating bubble (SC 63).
 
@@ -2995,16 +2999,6 @@ All the moisture seems to have been sapped from this brittle, gray weapon, as if
 A desiccating burst weapon functions as a desiccating weapon (see above).
 
 In addition, the weapon explodes with a dehydrating blast on a successful critical hit, dealing extra damage as set out in the table below. (This effect activates even if the target is not normally vulnerable to extra damage from critical hits.) The amount of damage is determined by the weapon’s critical muliplier and is doubled against plants and against elementals that have the water subtype. This burst does not harm you or any creature other than the target. This is a continuous effect and requires no activation. Even if the weapon has not been activated to deal Projectile weapons bestow this propextra damage because of the desiccating property, the weapon still deals its extra A dislocator weapon functions three damage on a successful critical hit.
-
-Critical Extra Elemental
-
-×2 1d8 2d8 ×3 2d8 4d8 ×4 3d8 6d8
-
-erty upon their ammunition.
-
-Armor, horrid wilting.
-
-Price: +2 bonus
 
 Property: Weapon
 
@@ -4105,25 +4099,21 @@ Good
 | ×4 | 3d10 | 6d10 |
 | Projectile<br>upon their ammunition. | weapons | bestow this property |
 
-Prerequisites: Craft Magic Arms and Armor, inflict critical wounds. Cost to Create: Varies.
+Prerequisites: Craft Magic Arms and Armor, inflict critical wounds.
 
-based on the wielder’s current power point reserve, as shown on the table below. (This benefit doesn’t stack with the weapon’s normal enhancement bonus.) The weapon’s enhancement bonus decreases (to a minimum of +1) as the wielder spends In addition, the weapon releases a blast power points, and it increases whenever the wielder gains enough power points (by any means) to put his power point reserve into the next higher category.
-
-Silvery-black and potent, this weapon is very smooth and difficult to grip tightly.
-
-This weapon functions as a pschokinetic weapon (see above).
-
-of destructive psionic energy on a successful critical hit, dealing extra force damage as set out in the table below. (This effect activates even if the target is not normally subject to extra damage from critical hits.) This burst does not harm you or
-
-|  | Power Point<br>Reserve | Enhancement<br>Bonus |
-| --- | --- | --- |
-| Price: +2 bonus | 30–79 | +3 |
-| Property: Weapon | 80–129 | +4 |
-| Caster Level: 15th | 130 or higher | +5 still deals its extra force damage on a suc- |
-| Aura: Strong; (DC 22) divination | *Includes any wielder | without power cessful critical hit. |
-| Activation: — | points. Prerequisites: Craft Magic | Arms and |
+Cost to Create: Varies.
 
 ## PSIBANE
+
+Price: +2 bonus
+
+Property: Weapon
+
+Caster Level: 15th
+
+Aura: Strong; (DC 22) divination
+
+Activation: —
 
 This extraordinary weapon is shot through with translucent purple crystal shards. You detect a vague air of menace about it.
 
@@ -4151,79 +4141,51 @@ Activation: —
 
 This weapon has an inner glow of varying brightness. It glows more brightly when brought near those with psionic ability.
 
-A psychic weapon’s power depends on its wielder. It gains an enhancement bonus
+A psychic weapon’s power depends on its wielder. It gains an enhancement bonus based on the wielder’s current power point Silvery-black and potent, this weapon is very reserve, as shown on the table below. (This smooth and difficult to grip tightly. benefit doesn’t stack with the weapon’s normal enhancement bonus.) The weap- This weapon functions as a pschokinetic on’s enhancement bonus decreases (to a weapon (see above). minimum of +1) as the wielder spends In addition, the weapon releases a blast power points, and it increases whenever of destructive psionic energy on a successthe wielder gains enough power points (by ful critical hit, dealing extra force damage any means) to put his power point reserve as set out in the table below. (This effect into the next higher category. activates even if the target is not normally subject to extra damage from critical Power Point Enhancement hits.) This burst does not harm you or Reserve Bonus any creature other than the target. This is 0* +1 a continuous effect and requires no acti- 1–29 +2 vation. Even if the weapon has not been 30–79 +3 activated to deal extra damage because of 80–129 +4 the psychokinetic property, the weapon 130 or higher +5 still deals its extra force damage on a suc- *Includes any wielder without power cessful critical hit. points.
 
-| 0* | +1 | a continuous effect and requires no acti- |
-| --- | --- | --- |
-| 1–29 | +2 | vation. Even if the weapon has not been<br>activated to deal extra damage because of<br>the psychokinetic property, the weapon |
+Prerequisites: Craft Magic Arms and Critical Extra Armor, wish or reality revision (EPH 128). Multiplier Force Damage Cost to Create: Varies. ×2 1d6
 
-Armor, wish or reality revision (EPH 128). Cost to Create: Varies.
+×3 2d6
+
+×4 3d6
 
 ## PSYCHOKINETIC
 
 Price: +1 bonus
 
-Property: Weapon
+This extra damage is not affected by
 
-Caster Level: 10th
+Property: Weapon damage reduction, and it affects incor-
 
-Aura: Moderate; (DC 20) evocation
+Caster Level: 10th poreal creatures even if the attack would
 
-Activation: Standard (command)
+Aura: Moderate; (DC 20) evocation normally miss due to the incorporeal
 
-This silvery-white weapon has a smooth sheen and is difficult to grip tightly.
+Activation: Standard (command) miss chance.
 
-Upon command, a psychokinetic weapon glows from the inside with lethal psionic energy. Such a weapon deals an extra 1d4 points of force damage on a successful hit. This extra damage is not affected by QUICK LOADING damage reduction, and it affects incorporeal creatures even if the attack would normally miss due to the incorporeal miss chance. The energy does not harm you while wielding the weapon.
+Projectile weapons bestow this prop- This silvery-white weapon has a smooth sheen erty upon their ammunition. and is difficult to grip tightly.
+
+Prerequisites: Craft Magic Arms and Armor, blast of force (SC 31) or concussive Upon command, a psychokinetic weapon blast (EPH 85). glows from the inside with lethal psionic
+
+Cost to Create: Varies. energy. Such a weapon deals an extra 1d4 points of force damage on a successful hit. This extra damage is not affected by QUICK LOADING damage reduction, and it affects incor- Price: +1 bonus poreal creatures even if the attack would Property: Crossbow normally miss due to the incorporeal miss Caster Level: 9th chance. The energy does not harm you Aura: Moderate; (DC 19) conjuration while wielding the weapon. Activation: Free (manipulation) or
 
 Projectile weapons bestow this prop- move (manipulation); see text erty upon their ammunition.
 
-Prerequisites: Craft Magic Arms and Armor, blast of force (SC 31) or concussive blast (EPH 85).
+Prerequisites: Craft Magic Arms and Volleys of soaring bolts are engraved upon this Armor, blast of force (SC 31) or concussive loaded crossbow. blast (EPH 85).
 
-Cost to Create: Varies.
+Cost to Create: Varies. A quick loading crossbow accesses an extradimensional space that can hold up to PSYCHOKINETIC 100 bolts, allowing you to reload the cross- BURST [SYNERGY] bow more rapidly than normal. Reloading a quick loading hand or light crossbow is a
 
-## PSYCHOKINETIC
+Price: +1 bonus free action (allowing a character with mul-
 
-### BURST [SYNERGY]
+Property: Weapon tiple attacks to use his full attack rate), and
 
-Price: +1 bonus
+Caster Level: 12th reloading a quick loading heavy crossbow
 
-Property: Weapon
+Aura: Strong; (DC 21) evocation is a move action.
 
-Caster Level: 12th
+Activation: Standard (command) Different types of bolts can be held in and — the extradimensional space, and you can
 
-Aura: Strong; (DC 21) evocation
-
-Activation: Standard (command) Different types of bolts can be held in and —
-
-Synergy Prerequisite: Psychokinetic
-
-any creature other than the target. This is
-
-Critical Extra Multiplier Force Damage ×2 1d6 ×3 2d6 ×4 3d6
-
-This extra damage is not affected by damage reduction, and it affects incorporeal creatures even if the attack would normally miss due to the incorporeal miss chance.
-
-Projectile weapons bestow this property upon their ammunition.
-
-Prerequisites: Craft Magic Arms and Armor, blast of force (SC 31) or concussive blast (EPH 85).
-
-Cost to Create: Varies.
-
-Price: +1 bonus
-
-Property: Crossbow
-
-Caster Level: 9th
-
-Aura: Moderate; (DC 19) conjuration
-
-Activation: Free (manipulation) or
-
-Volleys of soaring bolts are engraved upon this loaded crossbow.
-
-A quick loading crossbow accesses an extradimensional space that can hold up to 100 bolts, allowing you to reload the crossbow more rapidly than normal. Reloading a quick loading hand or light crossbow is a free action (allowing a character with multiple attacks to use his full attack rate), and reloading a quick loading heavy crossbow is a move action.
-
-the extradimensional space, and you can select freely from these when reloading the crossbow. Adding or removing a bolt
+Synergy Prerequisite: Psychokinetic select freely from these when reloading the crossbow. Adding or removing a bolt
 
 by hand from an extradimensional space requires a move (manipulation) action. Prerequisites: Craft Magic Arms and Armor, Leomund’s secret chest, shrink item. Cost to Create: Varies.
 
@@ -6976,16 +6938,19 @@ choices. Unless you’re comfortable making a lot of ad hoc decisions about weir
 
 2 charges: +15-foot enhance-
 
-|  | Market Price<br>(Item Level) |
-| --- | --- |
-| Price (Item Level): 2,000 gp (6th) | 500 gp (3rd) |
-| Body Slot: Hands | 700 gp (3rd) |
-| Caster Level: 9th | 700 gp (3rd) |
-| Aura: Moderate; (DC 19) transmutation | 700 gp (3rd) 700 gp (3rd) |
-| Activation: — | 700 gp (3rd) |
-| Weight: 1 lb. | 800 gp (3rd) |
-
 ## ADAMANTINE MIND BLADE GAUNTLETS
+
+Price (Item Level): 2,000 gp (6th)
+
+Body Slot: Hands
+
+Caster Level: 9th
+
+Aura: Moderate; (DC 19) transmutation
+
+Activation: —
+
+Weight: 1 lb.
 
 Each of these heavy leather gloves bears a violet crystal set on a small plate of adamantine.
 
@@ -7019,7 +6984,16 @@ This item summons a giant vermin that appears and obeys your commands for 1 minu
 
 Amber Amulet of Vermin
 
-Vermin CL 7th 10th 10th 10th 10th 10th 15th Giant stag beetle 19th
+| Vermin | CL |
+| --- | --- |
+| Giant bee | 7th |
+| Giant queen ant | 10th |
+| Giant praying mantis | 10th |
+| Huge monstrous centipede | 10th |
+| Huge monstrous scorpion | 10th |
+| Large monstrous spider | 10th |
+| Giant wasp | 15th |
+| Giant stag beetle | 19th |
 
 nature’s ally). At the end of this duration, the creature vanishes.
 
@@ -7071,7 +7045,18 @@ This crimson-tinted metal amulet is rimmed with dozens of copper pyramids. It hu
 
 When activated, this amulet emits a 30-footradius area of telepathic noise, centered on
 
-Aura Moderate (DC 17) Moderate (DC 20) Moderate (DC 20) Moderate (DC 20) Moderate (DC 20) Moderate (DC 20) Strong (DC 22) Strong (DC 24) 1,200 gp (4th)
+Market Price
+
+| Aura | (Item Level) |
+| --- | --- |
+| Moderate (DC 17) | 500 gp (3rd) |
+| Moderate (DC 20) | 700 gp (3rd) |
+| Moderate (DC 20) | 700 gp (3rd) |
+| Moderate (DC 20) | 700 gp (3rd) |
+| Moderate (DC 20) | 700 gp (3rd) |
+| Moderate (DC 20) | 700 gp (3rd) |
+| Strong (DC 22) | 800 gp (3rd) |
+| Strong (DC 24) | 1,200 gp (4th) |
 
 you, for 9 rounds. If any creature in this area (including you) attempts to manifest a power, it must succeed on a DC 17 Will save or pay 4 more points than it otherwise would for that power manifestation. The limit on the number of power points a subject can spend on a power remains in effect, so a creature that fails its saving throw might not be able to manifest its highest-level powers.
 
@@ -16722,56 +16707,44 @@ Prerequisites: Craft Cognizance Crystal (EPH 44).
 
 Cost to Create: See table.
 
-|  | d% | of the Needful<br>Fruit | Effect |
-| --- | --- | --- | --- |
-| Price (Item Level): 6,000 gp (10th) | 01–15 | Apple | You are healed (as the heal spell) |
-| Body Slot: — (held) | 16–30 | Grape cluster | If split into twelve portions, each portion functions as a |
-| Caster Level: 13th |  |  | heroes’ feast spell for the individual who consumes it |
-| Aura: Strong; (DC 21) abjuration |  |  | (only functions for LG, NG, or LN characters) |
-| Activation: Swift (command) | 31–45 | Tangerine | This fruit produces a break enchantment effect on you |
-| Weight: 3 lb. | 46–60 61–74 | Strawberry Cherry | You gain spell resistance 25 for 5 rounds You gain the benefit of a death ward spell for 12 minutes |
+|  | d% |
+| --- | --- |
+| Price (Item Level): 6,000 gp (10th) | 01–15 |
+| Body Slot: — (held) | 16–30 |
+| Caster Level: 13th |  |
+| Aura: Strong; (DC 21) abjuration |  |
+| Activation: Swift (command) | 31–45 |
+| Weight: 3 lb. Each end of this slender ebony rod is set with a clear, jagged crystal. A wild energy seems to fl icker in the depths of these stones, and gazing intently into one reveals minute fl ares of fi re, tiny sparks of electricity, and other glimpses of suppressed energy. Conduit rods alter the fundamental ways in which magical energies interact. When you activate a conduit rod and specify an energy type (acid, cold, electricity, fi re, or sonic), your existing resis- tance to energy of the chosen type increases by 20. This protection also extends to every creature adjacent to you (though the value is based on the value of the energy resistance of those creatures rather than your own) and lasts for 1 round. The rod has no effect on creatures that are immune to the chosen energy type or have no resistance to it at all. This ability functions three times per day. Prerequisites: Craft Rod, antimagic fi eld. Cost to Create: 3,000 gp, 240 XP, 6 days. OF THE [RELIC] | 46–60 61–74 75–89 90–100 lawful tral. (a based |
+| Price (Item Level): 6,000 gp (10th) |  |
+| Body Slot: — (held) | not |
+| Caster Level: 20th | cornucopia |
+| Aura: Strong; (DC 25) conjuration |  |
+| Activation: Standard (command) and standard (manipulation) | the of |
+| Weight: 8 lb. | morning each) |
 
 ## CONDUIT ROD
 
-Each end of this slender ebony rod is set with a clear, jagged crystal. A wild energy seems to flicker in the depths of these stones, and gazing intently into one reveals minute flares of fire, tiny sparks of electricity, and other glimpses of suppressed energy.
-
-Conduit rods alter the fundamental ways in which magical energies interact. When you activate a conduit rod and specify an energy type (acid, cold, electricity, fire, or sonic), your existing resistance to energy of the chosen type increases by 20. This protection also extends to every creature adjacent to you (though the value is based on the value of the energy resistance of those creatures rather than your own) and lasts for 1 round. The rod has no effect on creatures that are immune to the chosen energy type or have no resistance to it at all.
-
-This ability functions three times per day.
-
-Prerequisites: Craft Rod, antimagic field. Cost to Create: 3,000 gp, 240 XP, 6 days.
-
-## CORNUCOPIA OF THE NEEDFUL [RELIC]
-
-Price (Item Level): 6,000 gp (10th)
-
-Body Slot: — (held)
-
-Caster Level: 20th
-
-Aura: Strong; (DC 25) conjuration
-
-Activation: Standard (command) and standard (manipulation)
-
-Weight: 8 lb.
+## CORNUCOPIA NEEDFUL
 
 This conical basket is woven from the bark of various deciduous trees. Attached to it with a bit of dried grapevine is a clay medallion bearing the holy symbol of Yondalla.
 
 Cornucopias of the needful were created to provide Yondalla’s most intrepid followers with aid for their journeys. For as long as you possess the cornucopia, you can withdraw one fruit from it every morning (roll d% each morning to determine the kind of fruit obtained), provided that you are
 
-Cornucopia
+Cornucopia of the Needful
 
-75–89 Peach You gain the benefit of a divine power spell for 10 rounds 90–100 Lemon You gain the benefit of a neutralize poison spell (self only) for 2 hours
+Fruit Effect
 
-lawful good, neutral good, or lawful neu- Prerequisites: Craft Wondrous Item, tral. When consumed by such a character (a standard action), this fruit has an effect based on its type, as given in the table.
+Apple You are healed (as the heal spell) Grape cluster If split into twelve portions, each portion functions as a heroes’ feast spell for the individual who consumes it (only functions for LG, NG, or LN characters) Tangerine This fruit produces a break enchantment effect on you Strawberry You gain spell resistance 25 for 5 rounds Cherry You gain the benefit of a death ward spell for 12 minutes Peach You gain the benefit of a divine power spell for 10 rounds Lemon You gain the benefit of a neutralize poison spell (self only) for 2 hours
+
+good, neutral good, or lawful neu- Prerequisites: Craft Wondrous Item, When consumed by such a character standard action), this fruit has an effect on its type, as given in the table.
 
 ## CRYSTAL ANCHOR OF ALERTNESS
 
 Cornucopia of the needful Listen and Spot checks
 
-Each fruit disappears after 24 hours if This effect lasts for 1 hour, and the not eaten. The following morning, the cornucopia again yields one fruit. Prerequisites: Craft Wondrous Item,
+Each fruit disappears after 24 hours if This effect lasts for 1 hour, and the eaten. The following morning, the again yields one fruit. Prerequisites: Craft Wondrous Item,
 
-Relic Power: If you have established the proper divine connection, a cornucopia Cost to Create: 1,250 gp, 100 XP, 3 days. of the needful contains 1d4+1 fruits each morning (roll d% and consult the table for DAERN’S each) rather than only one. As before, the INSTANT TENT cornucopia once again yields 1d4+1 fruits the following morning, regardless of how many were withdrawn and consumed.
+Relic Power: If you have established proper divine connection, a cornucopia Cost to Create: 1,250 gp, 100 XP, 3 days. the needful contains 1d4+1 fruits each (roll d% and consult the table for DAERN’S rather than only one. As before, the INSTANT TENT cornucopia once again yields 1d4+1 fruits the following morning, regardless of how many were withdrawn and consumed.
 
 To use the relic power, you must worship Yondalla and either sacrifice a 6th-level divine spell slot or have the True Believer feat and at least 11 HD.
 

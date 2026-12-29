@@ -1,3 +1,13 @@
+Full-Page Maps
+
+For Player Characters: Creatable Creatures
+
+*Requires the Craft Construct feat
+
+Power Components
+
+Weapons
+
 # Introduction
 
 Welcome to Monster Manual IV. This book contains new creatures for use in DUNGEONS & DRAGONS® adventures. The monster entries are generally alphabetical by name, with closely related monsters grouped together. In addition to the table of contents at the front of this book, monsters are also listed by type and subtype on page 221, and by Challenge Rating and ECL on page 204.
@@ -6801,31 +6811,7 @@ Class Level: The Class Level column of the varag racial class table indicates wh
 
 Racial Hit Die: 1st- through 5th-level varags do not possess class levels. Instead, they gain racial Hit Dice and abilities.
 
-At 1st level, the varag’s first racial Hit Die grants 8 hit points and +0 base attack bonus, and base saves of Fortitude +0, Reflex +2, and Will +0. A 1st-level varag gains a number of skill points equal to (2 + Int modifier [minimum 1]) × 4. Its racial class skills are Jump, Move Silently, and Survival. At 2nd level, a varag gains an additional 1d8 hit points and +1 base attack bonus, and base saves of Fortitude +0, Reflex +3, and Will +0. A 2nd-level varag gains a number of additional skill points equal to 2 + Int modifier (minimum 1). At 4th level, a varag gains an additional 1d8 hit points and +0 base attack bonus, and base saves of Fortitude +1, Reflex +3, and Will +1. A 4th-level varag gains a number of additional skill points equal to 2 + Int modifier (minimum 1).
-
-Varag Base Traits: Varags have the following base racial traits.
-
-—+2 Strength, –4 Intelligence.
-
-—Medium size: Varags have no special bonuses or penalties due to their size.
-
-—Humanoid (goblinoid): A varag is a humanoid that has the goblinoid subtype.
-
-—Varag base land speed is 40 feet.
-
-—Darkvision out to 60 feet.
-
-—+4 racial bonus on Move Silently checks and a +4 racial bonus on Survival checks when tracking by scent.
-
-—Automatic Languages: Goblin. Bonus Languages: Common, Draconic, Dwarven, Infernal, Giant, Orc.
-
-—Favored Class: Scout (Complete Adventurer 10).
-
-Natural Armor (Ex): A varag’s skin is tough, and it toughens further as the varag does—at 1st level, a varag has a +1 natural armor bonus. At 3rd level, a varag’s natural armor bonus increases to +2. The varag’s natural armor bonus increases to +3 at 5th level.
-
-Feat: Like every other character, a varag character gains one feat at 1st level and another at every Hit Dice total divisible by 3. These feats are in addition to any bonus feats granted as class features or any other bonus feats.
-
-Ability Score Increases: At 2nd level, a varag character’s Dexterity score increases by 2. At 3rd level, Constitution increases by 2. At 4th level, Dexterity increases again by 2, and at 5th level, Strength increases by 2.
+At 1st level, the varag’s first racial Hit Die grants 8 hit points and +0 base attack bonus, and base saves of Fortitude +0, Reflex +2, and Will +0. A 1st-level varag gains a number of skill points equal to (2 + Int modifier [minimum 1]) × 4. Its racial class skills are Jump, Move Silently, and Survival. At 2nd level, a varag gains an additional 1d8 hit points and +1 base attack bonus, and base saves of Fortitude +0, Reflex +3, and Will +0. A 2nd-level varag gains a number of additional skill points equal to 2 + Int modifier (minimum 1). At 4th level, a varag gains an additional 1d8 hit points and
 
 Upon attaining any Hit Die total divisible by 4, a varag character increases one ability score by 1 point, as any character does. The player chooses which ability score to improve in this case. The ability improvement is permanent.
 
@@ -6841,28 +6827,43 @@ Vital Statistics You can choose your varag character’s starting age, height, a
 
 Random Starting Ages
 
-Barbarian, Bard, Cleric, Rogue, Fighter, Druid, Scout, Paladin, Monk, Race Adulthood Sorcerer Ranger Wizard Varag 8 years +1d3 +1d4 +2d4
+| Barbarian, | Bard, | Cleric, |
+| --- | --- | --- |
+| Rogue, | Fighter, | Druid, |
+| Scout, | Paladin, | Monk, |
 
-Aging Effects
+|  | Race | Sorcerer | Ranger | Wizard |
+| --- | --- | --- | --- | --- |
+| Varag Base Traits: Varags have the following base racial —+2 Strength, –4 Intelligence. —Medium size: Varags have no special bonuses or penal- due to their size. —Humanoid (goblinoid): A varag is a humanoid that has goblinoid subtype. —Varag base land speed is 40 feet. —Darkvision out to 60 feet. —+4 racial bonus on Move Silently checks and a +4 racial on Survival checks when tracking by scent. —Automatic Languages: Goblin. Bonus Languages: Draconic, Dwarven, Infernal, Giant, Orc. —Favored Class: Scout ( Complete Adventurer 10). Aging Random VARAGS | Effects Race Varag Height Race Varag, male Varag, female Long ago, bred goblins | Old 24 years 32 Height Modifier +2d12 +2d12 the playground as slaves and | Maximum Age years +2d8 Base Weight Modifier 230 lb. × 200 lb. × of hobgoblins, warriors. In | years (2d6) lb. (2d6) lb. who the same |
+| Natural Armor (Ex): A varag’s skin is tough, and it tough- further as the varag does—at 1st level, a varag has a +1 armor bonus. At 3rd level, a varag’s natural armor increases to +2. The varag’s natural armor bonus to +3 at 5th level. | way, varags the Dhakaani ing and killing are the most humanoid | the hobgoblins. now roam Of all far from | With across the the goblinoids, Darguun | the fall of land, raid- varags and other |
+| Feat: Like every other character, a varag character gains feat at 1st level and another at every Hit Dice total by 3. These feats are in addition to any bonus feats as class features or any other bonus feats. VARAGS | Varags have Faerûn through | out a corner might. | for themselves Clearly stronger | in than |
+| Ability Score Increases: At 2nd level, a varag character’s score increases by 2. At 3rd level, Constitution | hobgoblins | varags provide | a challenge | even for |
 
-Maximum
++0 base attack bonus, and base saves of Fortitude +1, Reflex +3, and Will +1. A 4th-level varag gains a number of additional skill points equal to 2 + Int modifier (minimum 1).
 
-| Race Middle Age | Old Venerable Age |
-| --- | --- |
-| Varag 16 years | 24 years 32 years +2d8 years |
-| Random Height and Weight |  |
-| Base | Height Base Weight |
-| Race Height | Modifier Weight Modifier |
-| Varag, male 5´ 11˝ | +2d12 230 lb. × (2d6) lb. |
-| Varag, female 5´ 7˝ | +2d12 200 lb. × (2d6) lb. |
+traits.
 
-## VARAGS IN EBERRON
+ties
 
-Long ago, Khorvaire was the playground of hobgoblins, who bred goblins and bugbears as slaves and warriors. In the same way, varags once toiled for the hobgoblins. With the fall of the Dhakaani empire, varags now roam across the land, raiding and killing as they please. Of all the goblinoids, varags are the most likely to wander far from Darguun and other humanoid lands.
+the
 
-## VARAGS IN FAERÛN
+bonus
 
-Varags have easily carved out a corner for themselves in Faerûn through sheer physical might. Clearly stronger than hobgoblins and goblins, varags provide a challenge even for bugbears. When it comes to thinking through a challenge, however, bugbears beat the chasers every time.
+Common,
+
+ens natural bonus increases
+
+one divisible granted
+
+Dexterity increases by 2. At 4th level, Dexterity increases again by 2, and at 5th level, Strength increases by 2.
+
+Adulthood Varag 8 years +1d3 +1d4 +2d4
+
+Venerable
+
+Weight
+
+bugbears. When it comes to thinking through a challenge, however, bugbears beat the chasers every time.
 
 # VERDANT PRINCE
 

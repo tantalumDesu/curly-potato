@@ -1,3 +1,9 @@
+Designing Adventures
+
+Multiclass Specialists and
+
+Epic Warlocks, Warmages,
+
 Almost every session of a D&D game will at some point turn on the power of arcane magic. Even if no players in a campaign are playing arcane spellcasters (as rare as that would be in most games), the heroes will inevitably encounter villains or NPC allies who do command arcane power, not to mention the wealth of monsters in the game that wield ARCANIST, MAGE, OR WIZARD? arcane spells or spell-like abilities of their own. Regardless of their own involvement with magic, heroes ignore the power of the arcane at their peril.
 
 THE NATURE OF MAGIC Archmage: A character with levels in the archmage pres- While magic allows characters to perform many wondrous acts, it’s also important to roleplay the limitations of magic—exclusivity, mystery, and unpredictability.
@@ -2318,30 +2324,71 @@ mindbender,
 
 Kal Brandric, a and his ogre slave
 
-| individually)<br>and Spellcraft | (Int),<br>(Int). | Profession | (Wis), | Sense | Motive (Wis), wizards, Charisma<br>clerics, and so | for sorcerers and warlocks, Wisdom for<br>forth.) |
-| --- | --- | --- | --- | --- | --- | --- |
-| Skill | Points at Each | Level: | 2 + Int | modifi | er. A mindbender<br>day per three | can use this ability one additional time per<br>class levels gained (two times per day at 5th and |
-| Class Features |  |  |  |  | three times per | day at 8th). |
-| All the<br>prestige | following are<br>class. | class | features | of the | mindbender Mindread<br>can read the | (Sp): At 3rd level and higher, a mindbender<br>surface thoughts of a living creature within 100 |
-| Weapon<br>proficiency | and Armor<br>with any | Profi<br>weapon | ciency:<br>or armor. | Mindbenders | gain no feet. This is a<br>action to use. | mind-affecting ability that requires a standard<br>The mindbender must be able to see the target; |
-| Spells<br>level, a<br>known, if<br>arcane<br>the prestige<br>benefit a<br>as the bonus<br>more than<br>a mindbender,<br>level for<br>spells | per Day/Spells<br>mindbender<br>applicable)<br>spellcasting class<br>class level.<br>character of<br>feat<br>one arcane<br>he must<br>the purpose<br>known. | gains<br>as if he<br>to<br>He<br>that<br>sometimes<br>decide<br>of | Known:<br>new spells<br>had also<br>which he<br>does not,<br>class would<br>gained<br>spellcasting<br>to<br>determining | At each<br>per day<br>gained<br>belonged<br>however,<br>have<br>by a wizard).<br>class before<br>which class<br>spells | odd-numbered a successful<br>(and spells modifier) negates<br>a level in an (Int 1 or 2) have<br>before adding Maintaining<br>gain any other maximum<br>gained (such barriers, but 1<br>If he had sheet of lead,<br>becoming the equivalent<br>to add each A mindbender<br>per day and level and four<br>Eternal | Will save (DC 12 + primary spellcasting ability<br>the effect. Creatures of animal intelligence<br>only simple, instinctual thoughts.<br>the effect requires concentration; the<br>duration is 10 minutes. The ability can penetrate<br>foot of stone, 1 inch of common metal, a thin<br>or 3 feet of wood or dirt blocks it. This effect is<br>of a 2nd-level spell.<br>can use this ability two times per day at 3rd<br>times per day at 7th level.<br>Charm (Sp): At 4th level and higher, a mind- |
-| Telepathy<br>basic<br>ability to<br>within 100 | (Su): A<br>elements of his<br>communicate<br>feet that | mindbender<br>mental<br>has a | craft at<br>telepathically<br>language. | unlocks one<br>1st level,<br>with | of the most bender can<br>gaining the within 100 feet<br>any creature Will save (DC<br>negates the | charm any single Large or smaller living creature<br>(as charm monster) once per day. A successful<br>14 + primary spellcasting ability modifier)<br>effect. The duration is permanent; however, a |
-| Skill<br>student | Boost (Ex):<br>of manipulation, | A | mindbender<br>be it | is a<br>magical | consummate mindbender<br>or mundane. given time. If | can have only one creature so charmed at any<br>he attempts to use this power on a creature |
-| Beginning<br>competence<br>Sense | at 2nd level,<br>bonus on<br>Motive checks. | he<br>Bluff, | can add<br>Diplomacy, | 1/2 his | class level as a while he has<br>Intimidate, and matically broken<br>attempt). The | another so charmed, the first charm is auto-<br>(regardless of the success of the second<br>effect is also broken if a mindbender or one |
-| Push<br>mindbender<br>of Large or<br>like a<br>the duration<br>bender can<br>telepathically<br>effect<br>save (DC<br>the effect. | the Weak<br>can infl<br>smaller size<br>suggestion spell,<br>is 5 hours<br>communicate<br>if he<br>regardless of the<br>13 + primary<br>(Primary | Mind<br>uence<br>once<br>except<br>plus 1<br>chooses,<br>target’s<br>spellcasting<br>spellcasting | (Sp): At<br>the actions<br>per day.<br>that the<br>hour per<br>the suggested<br>which<br>language.<br>ability | 2nd level<br>of a<br>This<br>range is<br>class<br>allows<br>A<br>ability modifi<br>is | and higher, a of his allies<br>living creature an eternal charm,<br>ability functions (treat the<br>100 feet and this purpose).<br>level. The mind- At 6th level<br>course of action two creatures<br>him to use the he attempts to<br>successful Will influence the<br>er) negates up to three<br>Intelligence for to four creatures. | injures the target. Dispel magic has no effect on<br>though break enchantment frees the victim<br>mindbender’s caster level as 5 + his class level for<br>and higher, a mindbender can have up to<br>affected by this power at any given time; if<br>charm a third, the previous victim under his<br>longest is freed. At 8th level, he can control<br>creatures with this ability, and at 10th level up |
-| Table 2–15: | The Mindbender |  |  |  |  |  |
-| Base | Attack | Fort | Ref | Will |  |  |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
-| 1st | +0 | +2 | +0 | +2 | Telepathy | +1 level of existing arcane spellcasting class |
-| 2nd | +1 | +3 | +0 | +3 | Push the weak mind 1/day,<br>skill boost | — |
-| 3rd | +1 | +3 | +1 | +3 | Mindread 2/day | +1 level of existing arcane spellcasting class |
-| 4th | +2 | +4 | +1 | +4 | Eternal charm (1) | — |
-| 5th | +2 | +4 | +1 | +4 | Push the weak mind 2/day | +1 level of existing arcane spellcasting class |
-| 6th | +3 | +5 | +2 | +5 | Enchantment spell power +2,<br>eternal charm (2) | — |
-| 7th | +3 | +5 | +2 | +5 | Dominate, mindread 4/day | +1 level of existing arcane spellcasting class |
-| 8th | +4 | +6 | +2 | +6 | Eternal charm (3), push the<br>weak mind 3/day | — |
-| 9th | +4 | +6 | +3 | +6 | — | +1 level of existing arcane spellcasting class |
-| 10th | +5 | +7 | +3 | +7 | Enchantment spell power +4,<br>eternal charm (4), thrall | — |
+individually) (Int), Profession (Wis), Sense Motive (Wis), and Spellcraft (Int).
+
+Skill Points at Each Level: 2 + Int modifier.
+
+Class Features All the following are class features of the mindbender prestige class.
+
+Weapon ciency: Mindbenders gain no proficiency with any weapon or armor.
+
+|  | and Armor Profi |
+| --- | --- |
+| Spells per Day/Spells Known: a mindbender if applicable) spellcasting prestige t a character the bonus than for the known. | gains new as if he class to which class level. He does of that class feat sometimes one arcane spellcasting he must decide purpose of determining |
+| Telepathy (Su): elements to communicate 100 | A mindbender of his mental telepathically feet that has a language. |
+| Skill Boost (Ex): of Motive | A mindbender manipulation, at 2nd level, he can bonus on Bluff, checks. |
+| Push the Weak Mind (Sp): | can infl uence the |
+
+At each odd-numbered level, spells per day (and spells known, had also gained a level in an arcane he belonged before adding the not, however, gain any other benefiwould have gained (such as gained by a wizard). If he had more class before becoming a mindbender, to which class to add each level spells per day and spells unlocks one of the most basic craft at 1st level, gaining the ability with any creature within is a consummate student be it magical or mundane. Beginning add 1/2 his class level as a competence Diplomacy, Intimidate, and Sense
+
+At 2nd level and higher, a mindbender actions of a living creature of Large or smaller size once per day. This ability functions like a suggestion spell, except that the range is 100 feet and the duration is 5 hours plus 1 hour per class level. The mindbender can communicate the suggested course of action telepathically if he chooses, which allows him to use the effect regardless of the target’s language. A successful Will save (DC 13 + primary spellcasting ability modifier) negates the effect. (Primary spellcasting ability is Intelligence for
+
+Table 2–15: The Mindbender given time. If he attempts to use this power on a creature while he has another so charmed, the first charm is automatically broken (regardless of the success of the second attempt). The effect is also broken if a mindbender or one of his allies injures the target. Dispel magic has no effect on an eternal charm, though break enchantment frees the victim (treat the mindbender’s caster level as 5 + his class level for this purpose).
+
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +2 | +0 | +2 | Telepathy |
+| 2nd | +1 | +3 | +0 | +3 | Push the weak mind<br>skill boost |
+| 3rd | +1 | +3 | +1 | +3 | Mindread 2/day |
+| 4th | +2 | +4 | +1 | +4 | Eternal charm (1) |
+| 5th | +2 | +4 | +1 | +4 | Push the weak mind |
+| 6th | +3 | +5 | +2 | +5 | Enchantment spell<br>eternal charm (2) |
+| 7th | +3 | +5 | +2 | +5 | Dominate, mindread |
+| 8th | +4 | +6 | +2 | +6 | Eternal charm (3),<br>weak mind 3/day |
+| 9th | +4 | +6 | +3 | +6 | — |
+| 10th | +5 | +7 | +3 | +7 | Enchantment spell<br>eternal charm (4), |
+
+At 6th level and higher, a mindbender can have up to two creatures affected by this power at any given time; if he attempts to charm a third, the previous victim under his influence the longest is freed. At 8th level, he can control up to three creatures with this ability, and at 10th level up
+
+wizards, Charisma for sorcerers and warlocks, Wisdom for clerics, and so forth.)
+
+A mindbender can use this ability one additional time per day per three class levels gained (two times per day at 5th and three times per day at 8th).
+
+Mindread (Sp): At 3rd level and higher, a mindbender can read the surface thoughts of a living creature within 100 feet. This is a mind-affecting ability that requires a standard action to use. The mindbender must be able to see the target; a successful Will save (DC 12 + primary spellcasting ability modifier) negates the effect. Creatures of animal intelligence (Int 1 or 2) have only simple, instinctual thoughts.
+
+Maintaining the effect requires concentration; the maximum duration is 10 minutes. The ability can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it. This effect is the equivalent of a 2nd-level spell.
+
+A mindbender can use this ability two times per day at 3rd level and four times per day at 7th level.
+
+Eternal Charm (Sp): At 4th level and higher, a mindbender can charm any single Large or smaller living creature within 100 feet (as charm monster) once per day. A successful Will save (DC 14 + primary spellcasting ability modifier) negates the effect. The duration is permanent; however, a mindbender can have only one creature so charmed at any
+
+to four creatures.
+
+Spells per Day/Spells Known
+
++1 level of existing arcane spellcasting class
+
+1/day, —
+
++1 level of existing arcane spellcasting class
+
+—
+
+| 2/day<br>power +2, — | +1 level of existing arcane spellcasting class |
+| --- | --- |
+| 4/day<br>push the | +1 level of existing arcane spellcasting class<br>— |
+| power +4, —<br>thrall | +1 level of existing arcane spellcasting class |
 
 Enchantment Spell Power (Ex): At 6th level and higher, a mindbender casts more powerful enchantment spells: He adds 2 to his caster level when casting any enchantment spell. This increase improves to 4 at 10th level.
 
@@ -4220,27 +4267,48 @@ Repair Critical Damage: Repairs 4d8 +1/level damage (max +20) to any construct. 
 
 ## 5TH-LEVEL SORCERER/WIZARD SPELLS
 
-Abjur Aiming at the Target: +10 bonus on Concentration checks for previously cast spell. 7TH-LEVEL
+Abjur Aiming Target: +10 bonus on Concentration checks for previously cast spell. 7TH-LEVEL on Spellcraft checks, counterspell as SPELLS action.
 
-Duelward: +4 on Spellcraft checks, counterspell as SPELLS an immediate action.
+|  | at the |
+| --- | --- |
+| Duelward: an immediate | +4 |
+| Reciprocal damage/level |  |
+| Refusal: abilities | Spellcasters are prevented |
+| Arc of Lightning: creatures | (1d6/level |
+| Freezing Fog: hinders | movement. |
+| Leomund’s camoufl | aged |
+| Servant Horde: (max +15). |  |
+| Vitriolic Sphere: (max 15d4) rounds. | plus |
+| Fire Shield, damage; | allies |
+| Fireburst, Greater: 1d8/level | fi re |
+| Prismatic Ray: random | effect. |
+| Sword of Deception: pendently, | deals |
 
-Reciprocal Gyre: Creature or object takes 1d6 damage/level of spell affecting it (max 25d6).
+Gyre: Creature or object takes 1d6 of spell affecting it (max 25d6). and creatures with spell-like from entering an area. Conj Line of electricity between two damage).
 
-Refusal: Spellcasters and creatures with spell-like abilities are prevented from entering an area. Conj Arc of Lightning: Line of electricity between two creatures (1d6/level damage).
+Fog slows creatures, obscures vision,
 
-Freezing Fog: Fog slows creatures, obscures vision, hinders movement.
+Hidden Lodge: Creates sturdy cottage to blend into natural surroundings.
 
-Leomund’s Hidden Lodge: Creates sturdy cottage camouflaged to blend into natural surroundings.
+Create 2d6 unseen servants +1/level
 
-Servant Horde: Create 2d6 unseen servants +1/level (max +15).
+Potent acid deals 1d4/level damage possible damage in following two 8TH-LEVEL
 
-Vitriolic Sphere: Potent acid deals 1d4/level damage (max 15d4) plus possible damage in following two 8TH-LEVEL rounds. SPELLS Evoc Fire Shield, Mass*: Creatures attacking allies take damage; allies are protected from fire or cold.
+## SPELLS
 
-Fireburst, Greater: Subjects within 10 ft. take 1d8/level fire damage.
+Evoc Mass*: Creatures attacking allies take are protected from fire or cold.
 
-Prismatic Ray: Ray of light blinds target, deals random effect.
+Subjects within 10 ft. take damage.
 
-Sword of Deception: Blade of energy attacks independently, deals 1d4 damage, penalizes subsequent save. Necro Spiritwall: Wall of spirit-forms causes panic, deals 1d10 damage if touched, can bestow negative levels if passed through. Trans Blink, Greater: Controlled blinking between the 9TH-LEVEL Material and Ethereal Planes grants defenses for 1 SPELLS round/level.
+Ray of light blinds target, deals
+
+Blade of energy attacks inde- 1d4 damage, penalizes subsequent save. Necro Spiritwall: Wall of spirit-forms causes panic, deals 1d10 damage if touched, can bestow negative levels if passed through. Trans Blink, Greater: Controlled blinking between the 9TH-LEVEL Material and Ethereal Planes grants defenses for 1 SPELLS round/level.
+
+|  | of Stone |
+| --- | --- |
+| Flensing: Con damage, | Pain and 1d6 SORCERER/WIZARD |
+| Absorption: power | You spells of your |
+| Reaving Dispel: power | and effects |
 
 Fly, Mass: One creature/level flies at speed of 60 ft.
 
@@ -4258,13 +4326,11 @@ Otiluke’s Greater Dispelling Screen: Targeted dispel magic on any creatures an
 
 ## SORCERER/WIZARD
 
-Abjur Anticipate Teleportation, GreaterF: Predict and delay the arrival of creatures teleporting into range by 3 rounds. Necro Blackfire: Target is engulfed in black flame, takes 1d4 Con damage and becomes nauseated; flames and effects can spread to adjacent living creatures. Heart of StoneF,X: Exchange your heart with stone heart to gain damage reduction, resistance to energy for 1 year. Trans Flensing: Pain and trauma deal 2d6 damage, 1d6 Con damage, 1d6 Cha damage for up to 4 rounds.
+Abjur Anticipate Teleportation, GreaterF: Predict and delay the arrival of creatures teleporting into range by 3 rounds. Necro Blackfire: Target is engulfed in black flame, takes 1d4 Con damage and becomes nauseated; flames and effects can spread to adjacent living creatures. Heart F,X: Exchange your heart with stone heart to gain damage reduction, resistance to energy for 1 year. Trans trauma deal 2d6 damage, 1d6 Cha damage for up to 4 rounds.
 
-## SORCERER/WIZARD
+Abjur absorb targeted spell energy to own.
 
-Abjur Absorption: You absorb targeted spell energy to power spells of your own.
-
-Reaving Dispel: On a targeted dispel, steal spell power and effects for yourself.
+On a targeted dispel, steal spell for yourself.
 
 Conj Sphere of Ultimate Destruction: Featureless black sphere moves 30 ft./round, disintegrates on ranged touch attack.
 
@@ -9312,20 +9378,17 @@ With a tawny, spotted coat and a short mane, this huge lion stares blankly ahead
 
 This example uses an 8 HD dire lion as the base creature.
 
-## CREATING AN EFFIGY
-
-“Effigy” is an acquired template that can be added to any corporeal aberration, animal, dragon, giant, humanoid, magical beast, monstrous humanoid, or vermin (referred to hereafter as the base creature). An effigy uses all the base creature’s statistics and special abilities except as noted here.
-
-|  | Size and |
-| --- | --- |
-| Hit Dice: | type |
-| Initiative: | It loses |
-| Speed: | does not gain |
-| Armor Class: Dex, | Recalculate bonus, saving |
-
 Dire Lion Effigy Large Construct
 
-flat-footed 15
+Hit Dice: 8d10 + 30 (74 hp)
+
+Initiative: +1
+
+Speed: 40 ft. (8 squares)
+
+Armor Class: 16 (–1 size, +1
+
+Dex, +6 natural) touch 10, flat-footed 15
 
 Base Attack/Grapple:
 
@@ -9375,7 +9438,11 @@ Pounce (Ex): If a dire lion charges, it can make a full attack, including two ra
 
 Rake (Ex): Attack bonus +15 melee, damage 1d6+9.
 
-Type: The creature’s changes to construct. all subtypes and the augmented subtype. base attack throws, feats, and skills accordingly as described below.
+## CREATING AN EFFIGY
+
+“Effigy” is an acquired template that can be added to any corporeal aberration, animal, dragon, giant, humanoid, magical beast, monstrous humanoid, or vermin (referred to hereafter as the base creature). An effigy uses all the base creature’s statistics and special abilities except as noted here.
+
+Size and Type: The creature’s type changes to construct. It loses all subtypes and does not gain the augmented subtype. Recalculate base attack bonus, saving throws, feats, and skills accordingly as described below.
 
 Hit Dice and Hit
 
@@ -10137,13 +10204,9 @@ Special Qualities: Damage resistance 5/magic or silver, spell resistance 18, +4 
 
 Saves: Fort +3, Ref +6, Will +8
 
-Abilities: Str 17, Dex 17, Con —, Int 13, Wis
+Abilities: Str 17, Dex 17, Con —, Int 13, Wis 14, Cha 16
 
-14, Cha 16
-
-Skills: Balance +7, Climb +9, Hide +8, Jump
-
-+9, Move Silently +8, Spot +8
+Skills: Balance +7, Climb +9, Hide +8, Jump +9, Move Silently +8, Spot +8
 
 Feats: Multiattack, Toughness
 
@@ -10163,42 +10226,48 @@ Level Adjustment: —
 
 Combat A spellstitched ghast uses its spell-like abilities to begin a battle, resorting to its natural attacks when an opponent closes to melee range or its spell abilities are exhausted. Aware of its increased and potent defenses, it doesn’t fear divine spellcasters as it once did.
 
-Ghoul Fever (Su): Disease—bite, Fortitude DC 15, incubation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
-
-Paralysis (Ex): Anyone hit by a spellstitched ghast’s bite or claw attack must succeed on a DC 15 Fortitude save or be paralyzed for 1d4+1 rounds. Even elves are vulnerable to this paralysis. The save DC is Charisma-based.
-
-Stench (Ex): The stink of death and corruption surrounding a ghast is overwhelming, and living creatures within 10 feet must succeed on a DC 15 Fortitude save or be sickened for 1d6+4 minutes. A creature that successfully saves cannot be affected again by the same spellstitched ghast’s stench for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws. The save DC is Charisma-based.
-
-Spell-Like Abilities: 3/day—darkness, magic missile; 1/ day—flame arrow, Melf’s acid arrow (+5 ranged touch), obscuring mist, vampiric touch (+5 melee touch). Caster level 4th.
-
-## CREATING A SPELLSTITCHED CREATURE
-
-“Spellstitched” is an acquired template that can be added to any corporeal undead with a Wisdom score of 10 or higher (referred to hereafter as the base creature).
-
-A spellstitched creature uses all the base creature’s statistics and abilities except as noted here.
-
-Special Attacks: A spellstitched creature retains all the special attacks of the base creature and gains the following special attack.
+Ghoul Fever (Su): Disease—bite, Fortitude DC 15, incu-
 
 Spell-Like Abilities: A spellstitched creature can be imbued with spell-like abilities according to its Wisdom, as indicated on the table below. Any spells selected must be from the conjuration, evocation, or necromancy school. The number of spell-like abilities is cumulative; for example, a spellstitched undead with a Wisdom of 12 can cast two 2nd-level spells four times per day and two 1st-level spells four times per day. Caster level equals the creature’s Hit Dice.
 
-|  | Example | Spells | Times per |
-| --- | --- | --- | --- |
-| Wisdom | Undead | Imbued | Day |
-| 10 | Skeleton, zombie | Two 1st-level | 4 |
-| 11–12 | Bodak | Two 2nd-level | 4 |
-| 13–14 | Ghoul, ghast | Two 3rd-level | 2 |
-| 15–16 | Devourer | Two 4th-level | 2 |
-| 17–18 | Some liches | Two 5th-level | 2 |
-| 19 or higher | Nightshade | One 6th-level | 1 |
-| The creator<br>the spells known against the number of times per day spells<br>of each level can be cast, and once made, this determination<br>cannot be changed. For example, if a spellstitched skeleton<br>has cause fear usable once per day and shocking grasp usable<br>three times per day imbued as its 1st-level spell-like abili-<br>ties, its creator cannot later change either the spells or how<br>frequently each can be used (to two times per day each, for<br>example). | of a spellstitched creature | decides how | to allocate |
+Example Spells Times per
 
-Special Qualities: A spellstitched creature retains all the special qualities of the base creature and gains the following special qualities.
+|  | Wisdom |
+| --- | --- |
+| Paralysis (Ex): Anyone hit by a spellstitched ghast’s bite claw attack must succeed on a DC 15 Fortitude save or be for 1d4+1 rounds. Even elves are vulnerable to this The save DC is Charisma-based. | 13–14 15–16 17–18 19 |
+| Stench (Ex): The stink of death and corruption surround- a ghast is overwhelming, and living creatures within 10 must succeed on a DC 15 Fortitude save or be sickened 1d6+4 minutes. A creature that successfully saves cannot affected again by the same spellstitched ghast’s stench for hours. A delay poison or neutralize poison spell removes the from a sickened creature. Creatures with immunity poison are unaffected, and creatures resistant to poison their normal bonus on their saving throws. The save is Charisma-based. | The the of cannot has three ties, frequently example). |
+| Spell-Like Abilities: 3/day— darkness, magic missile; 1/ fl ame arrow, Melf’s acid arrow (+5 ranged touch) , obscuring vampiric touch (+5 melee touch) . Caster level 4th. A CREATURE is an acquired template that can be added to corporeal undead with a Wisdom score of 10 or higher to hereafter as the base creature). A spellstitched creature uses all the base creature’s statistics abilities except as noted here. HD damage more | special special tance resistance any). |
+| Special Attacks: A spellstitched creature retains all the attacks of the base creature and gains the following | all |
 
-Damage Reduction (Ex): Spellstitched creatures with 1–3 HD have no damage reduction, those with 4–11 HD have damage reduction 5/magic or silver, and those with 12 or more HD have damage reduction 5/magic and silver.
+bation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
 
-Spell Resistance (Ex): A spellstitched creature has spell resistance equal to 10 + the base creature’s Charisma modifier. Turn Resistance (Ex): A spellstitched creature gains +2 turn resistance (added to the base creature’s turn resistance, if any).
+or paralyzed paralysis.
 
-Saves: Spellstitched creatures get a +2 profane bonus on all saving throws.
+ing feet for be 24 effect to receive DC
+
+day— mist,
+
+## CREATING SPELLSTITCHED
+
+“Spellstitched” any (referred
+
+and
+
+special special attack.
+
+Undead Imbued Day 10 Skeleton, zombie Two 1st-level 4 11–12 Bodak Two 2nd-level 4
+
+Ghoul, ghast Two 3rd-level 2
+
+Devourer Two 4th-level 2
+
+Some liches Two 5th-level 2 or higher Nightshade One 6th-level 1
+
+creator of a spellstitched creature decides how to allocate spells known against the number of times per day spells each level can be cast, and once made, this determination be changed. For example, if a spellstitched skeleton cause fear usable once per day and shocking grasp usable times per day imbued as its 1st-level spell-like abiliits creator cannot later change either the spells or how each can be used (to two times per day each, for
+
+Special Qualities: A spellstitched creature retains all the qualities of the base creature and gains the following qualities. Damage Reduction (Ex): Spellstitched creatures with 1–3 have no damage reduction, those with 4–11 HD have reduction 5/magic or silver, and those with 12 or HD have damage reduction 5/magic and silver. Spell Resistance (Ex): A spellstitched creature has spell resisequal to 10 + the base creature’s Charisma modifier. Turn Resistance (Ex): A spellstitched creature gains +2 turn (added to the base creature’s turn resistance, if
+
+Saves: Spellstitched creatures get a +2 profane bonus on saving throws.
 
 Challenge Rating: Same as the base creature +1.
 
@@ -10993,31 +11062,7 @@ This feat has no effect on spells that don’t specifically deal a number of dic
 
 Epic Spell Focus Choose a school of magic, such as illusion. Your spells of that school are far more potent than normal.
 
-Prerequisites: Greater Spell Focus in the selected school, ability to cast at least one 9th-level spell of the selected school.
-
-Benefit: Add +1 to the DC of all saving throws against spells from the school of magic you select. This bonus stacks with the bonuses from Spell Focus and Greater Spell Focus.
-
-Special: You can gain this feat multiple times but its effects do not stack. Each time you take the feat, it applies to a different school of magic.
-
-Epic Spell Penetration Your spells are tremendously potent, breaking through spell resistance with ease.
-
-Prerequisite: Greater Spell Penetration.
-
-Benefit: You get a +2 bonus on caster level checks made to overcome a creature’s spell resistance. This bonus stacks with the bonuses from Spell Penetration and Greater Spell Penetration.
-
-Improved Combat Casting You heighten your ability to cast spells while threatened without fear of being attacked.
-
-Prerequisites: Combat Casting, Concentration 25 ranks.
-
-Benefit: You get a bonus equal to 1/2 your caster level on Concentration checks made to cast a spell or use a spell-like ability while on the defensive or while you are grappling or pinned.
-
-Master Staff You can activate a staff without using a charge.
-
-Prerequisites: Craft Staff, Spellcraft 30 ranks.
-
-Benefit: When you activate a staff, you can expend a spell slot instead of using a charge. The spell slot must be one you have not used for the day, though you can lose a prepared spell to emulate a staff charge (but you cannot lose prepared spells from a specialty school). The spell slot expended must be equal to or higher in level than the specific spell stored in the staff (including any level-increasing metamagic enhancements). You cannot emulate a charge for a staff power or ability that does not match a specific spell. For example, you can use this feat to lose a prepared 3rd-level spell to activate lightning bolt from a staff of power, but you can’t lose a spell to double the staff’s melee damage because that power doesn’t match a specific spell.
-
-Master Wand You can activate a wand without using a charge.
+Prerequisites: Greater Spell Focus in the selected school, Master Wand You can activate a wand without using a charge.
 
 Prerequisites: Craft Wand, Spellcraft 15 ranks.
 
@@ -11027,92 +11072,52 @@ Benefit: When you activate a wand, you can expend a spell slot instead of using 
 
 The prestige class sample characters and arcane monsters in this book are organized below by Challenge Rating.
 
-| CR | Character or Creature Page |
+|  | CR Character or Creature |
 | --- | --- |
-| 2 | Chaggrin (earth grue) 153 |
-| 2 | Harginn (fire grue) 154 |
-| 2 | Ildriss (air grue) 155 |
-| 2 | Pseudonatural hippogriff 160 |
-| 2 | Vardigg (water grue) 155 |
-| 4 | Spellstitched ghast 161 |
-| 6 | Dire lion effigy 152 |
-| 8 | Cotter Maggin, male human sorcerer 6/ 29<br>blood magus 2 |
-| 8 | Fenlun Herlendal, male gnome illusionist 7/ 31<br>effigy master 1 |
-| 8 | Sheris Liaday, female human monk 1/ 36<br>sorcerer 4/enlightened fist 3 |
-| 8 | Theogrin Raablek, male human barbarian 4/ 43<br>sorcerer 1/Green Star adept 3 |
-| 9 | Vorta Nehalem, male human warlock 6/ 20<br>acolyte of the skin 3 |
-| 9 | Turial Edemont, male human wizard 5/ 50<br>mage of the Arcane Order 4 |
+| t: Add +1 to the DC of all saving throws against spells school of magic you select. This bonus stacks with from Spell Focus and Greater Spell Focus. You can gain this feat multiple times but its not stack. Each time you take the feat, it applies to school of magic. Penetration are tremendously potent, breaking through spell with ease. Greater Spell Penetration. | 2 Harginn (fire grue) 2 Ildriss (air grue) 2 Pseudonatural hippogriff 2 Vardigg (water grue) 4 Spellstitched ghast 6 Dire lion effigy 8 Cotter Maggin, male human sorcerer 6/ blood magus 2 8 Fenlun Herlendal, male gnome illusionist 7/ effigy master 1 8 Sheris Liaday, female human monk 1/ sorcerer 4/enlightened fist 3 8 Theogrin Raablek, male human barbarian 4/ |
+| t: You get a +2 bonus on caster level checks made to a creature’s spell resistance. This bonus stacks with the Spell Penetration and Greater Spell Penetration. Combat Casting your ability to cast spells while threatened of being attacked. Combat Casting, Concentration 25 ranks. | sorcerer 1/Green Star adept 3 9 Vorta Nehalem, male human warlock 6/ acolyte of the skin 3 9 Turial Edemont, male human wizard 5/ mage of the Arcane Order 4 10 Kal Brandric, male halfling sorcerer 6/ mindbender 4 10 Kyevera Luerten, female elf warmage 6/ elemental savant 4 10 Raadi Weskil, male human sorcerer 8/ |
+| t: You get a bonus equal to 1/2 your caster level on checks made to cast a spell or use a spell-like on the defensive or while you are grappling or a staff without using a charge. Craft Staff, Spellcraft 30 ranks. | fatespinner 2 10 Trillia Lilleir, female human conjurer 5/ alienist 5 11 Cahlo Sheebrehl, male human fighter 7/ Suel arcanamach 4 11 Filas Lamean, male half-elf abjurer 6/ geometer 5 11 Iaryo Felunnda, female human abjurer 9/ Initiate of the Sevenfold Veil 2 11 Mekkhier Saadren, male human sorcerer 8/ |
+| t: When you activate a staff, you can expend a spell of using a charge. The spell slot must be one you | master transmogrifist 3 11 Revena Callordin, female half-elf sorcerer 5/ |
 
-<table>
-<tr>
-<td>10</td>
-<td>Kal Brandric, male halfling sorcerer 6/ 56<br>mindbender 4</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Kyevera Luerten, female elf warmage 6/ 34<br>elemental savant 4</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Raadi Weskil, male human sorcerer 8/ 38<br>fatespinner 2</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Trillia Lilleir, female human conjurer 5/ 23<br>alienist 5</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Cahlo Sheebrehl, male human fighter 7/ 65<br>Suel arcanamach 4</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Filas Lamean, male half-elf abjurer 6/ 40<br>geometer 5</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Iaryo Felunnda, female human abjurer 9/ 47<br>Initiate of the Sevenfold Veil 2</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Mekkhier Saadren, male human sorcerer 8/ 53<br>master transmogrifist 3</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Revena Callordin, female half-elf sorcerer 5/ 70<br>wild mage 6</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Erbera Anvilheart, female dwarf conjurer 9/ 66<br>wayfarer guide 3</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Faerjan Laughingsong Skoras, female gnome 62<br>bard 10/sublime chord 2</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Maralea Duskwood, female half-elf bard 10/ 59<br>seeker of the song 2</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Silveth Agreimal, female elf sorcerer 10/ 25<br>argent savant 2</td>
-</tr>
-<tr>
-<td>17</td>
-<td>Air monolith 156</td>
-</tr>
-<tr>
-<td>17</td>
-<td>Earth monolith 157</td>
-</tr>
-<tr>
-<td>17</td>
-<td>Fire monolith 158</td>
-</tr>
-<tr>
-<td>17</td>
-<td>Water monolith 158</td>
-</tr>
-</table>
+ability to cast at least one 9th-level spell of the selected school. Bene from the the bonuses
+
+|  | fi |
+| --- | --- |
+| Special: Spell spells | do |
+| Prerequisite: |  |
+| Bene heighten | fi from |
+| Prerequisites: |  |
+| Bene Staff can | fi while |
+| Prerequisites: |  |
+| Bene | fi |
+
+effects a different
+
+Epic Your resistance
+
+overcome bonuses
+
+Improved You without fear
+
+Concentration ability pinned.
+
+Master You activate
+
+slot instead have not used for the day, though you can lose a prepared spell to emulate a staff charge (but you cannot lose prepared spells from a specialty school). The spell slot expended must be equal to or higher in level than the specific spell stored in the staff (including any level-increasing metamagic enhancements). You cannot emulate a charge for a staff power or ability that does not match a specific spell. For example, you can use this feat to lose a prepared 3rd-level spell to activate lightning bolt from a staff of power, but you can’t lose a spell to double the staff’s melee damage because that power doesn’t match a specific spell.
+
+Page 2 Chaggrin (earth grue) 153
+
+wild mage 6
+
+| 12 Erbera Anvilheart, female dwarf conjurer 9/<br>wayfarer guide 3 | 66 |
+| --- | --- |
+| 12 Faerjan Laughingsong Skoras, female gnome<br>bard 10/sublime chord 2 | 62 |
+| 12 Maralea Duskwood, female half-elf bard 10/<br>seeker of the song 2 | 59 |
+| 12 Silveth Agreimal, female elf sorcerer 10/<br>argent savant 2 | 25 |
+| 17 Air monolith | 156 |
+| 17 Earth monolith | 157 |
+| 17 Fire monolith | 158 |
+| 17 Water monolith | 158 |
 
 # Arcane
 

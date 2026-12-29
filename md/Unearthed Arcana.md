@@ -1,3 +1,13 @@
+### Numbered Tables
+
+4–5: Natural Armor and Damage
+
+6–9: Short-Term Temporary Insanity
+
+6–10: Long-Term Temporary Insanity
+
+6–13: Alternative Experience Point
+
 # Introduction
 
 Warning: Get ready to drink from the fire hose.
@@ -1894,41 +1904,57 @@ Alignment: Any.
 
 Hit Die: d6.
 
-Class Skills The drow paragon’s class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Hide (Dex), Intimidate (Cha), Jump abilities (+30 ft.), light sensitivity +2)
+Class Skills The drow paragon’s class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Hide (Dex), Intimidate (Cha), Jump abilities +1 level of cleric or wizard (+30 ft.), light sensitivity — +2) +1 level of cleric or wizard
 
 (Str), Knowledge (all skills, taken individually) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Spellcraft (Int), Spot (Wis), Survival (Wis), and Swim (Str).
 
 Skill Points at Each Level: 4 + Int modifier.
 
-Class Features All of the following are class features of the drow paragon class.
+Class Features All of the following are class features of the drow paragon class. Weapon cient with all simple weapons, rapiers, longswords, and hand crossbows, and with light armor.
 
-Weapon and Armor Proficiency: Drow paragons are proficient with all simple weapons, rapiers, longswords, and hand crossbows, and with light armor.
+|  | and Armor |
+| --- | --- |
+| Spells per Day: new spells light being blinded or | At per day have gained This essentially the level wizard, level If in cleric, blindness by bright within the |
+| Ability Boost (Ex): increases for and magical paragons understanding already of Dwarf paragons take the | by 2 points. their skill punishment, dwarves exemplify proven their people are lead in |
+| Adventures: ready | Dwarf to defend |
 
-Spells per Day: At 1st and 3rd level, a female drow paragon gains new spells per day as if she had also gained a level in cleric. A male drow paragon instead gains new spells per day as if he had gained a level of wizard. The paragon does not, however, gain any other benefit a character of that class would have gained (bonus metamagic feats, and so on). This essentially means that the character adds the level of drow paragon to her level in cleric or wizard, then determines spells per day and caster level accordingly.
+1st and 3rd level, a female drow paragon gains male drow paragon instead gains new spells per day as if he had gained a level of wizard. The paragon does not, however, gain any other benefit a character of that class would
 
-If the drow paragon is female and has no levels in cleric, or is male and has no levels in wizard,
+of drow paragon to her level in cleric or then determines spells per day and caster accordingly. the drow paragon is female and has no levels
 
-like abilities.
+increases by 30 feet.
 
-Improved Darkvision (Ex): At 2nd level, a drow paragon’s darkvision range increases by 30 feet.
+Light Sensitivity (Ex): A 2nd-level drow paragon’s of light, she is merely dazzled in bright sunlight
 
-Light Sensitivity (Ex): A 2nd-level drow paragon’s light blindness is lessened to light sensitivity. Instead of being blinded by bright light, she is merely dazzled in bright sunlight or within the radius of a daylight spell.
-
-Ability Boost (Ex): At 3rd level, a drow paragon’s Dexterity score increases by 2 points.
+At 3rd level, a drow paragon’s Dexterity score
 
 # DWARF PARAGON
 
-Known for their skill in warfare, their ability to withstand physical and magical punishment, and their great love of stone and stonework, dwarves grow as strong as their mountain homes. Dwarf paragons exemplify this strength, gaining a deeper intuitive understanding of stone and stonework, building upon their already proven toughness, and promoting the crafts and strengths of their people whenever possible.
+Known in warfare, their ability to withstand physical and their great love of stone and stonework, grow as strong as their mountain homes. Dwarf this strength, gaining a deeper intuitive their toughness, and promoting the crafts and strengths doughty warriors, and powerful paragons often battles as well as diplomatic engagements. paragons stand at the forefront of their people, through word and deed. Although they are as disparate a group as the members of any character class, most dwarf paragons
 
-Dwarf paragons are doughty warriors, and powerful paragons often take the lead in battles as well as diplomatic engagements.
+Spells per Day
 
-Adventures: Dwarf paragons stand at the forefront of their people, ready to defend or promote the interests of their race through word and deed. Although they are as disparate a group as the members of any character class, most dwarf paragons
+Proficiency: Drow paragons are profi-
 
-Spells per Day +1 level of cleric or wizard — +1 level of cleric or wizard
+as if she had also gained a level in cleric. A
 
-this class feature has no effect.
+(bonus metamagic feats, and so on). means that the character adds
 
-Improved Spell-Like Abilities: At 1st level, a drow paragon gains one additional daily use of each of her innate spell-
+or is male and has no levels in wizard, this class feature has no effect.
+
+Improved Spell-Like Abilities: At 1st level, a drow paragon gains one additional daily use of each of her innate spelllike abilities.
+
+Improved Darkvision (Ex): At 2nd level, a drow paragon’s darkvision range
+
+is lessened to light sensitivity. Instead
+
+radius of a daylight spell.
+
+of stone and stonework, building upon
+
+whenever possible.
+
+or promote the interests of their race
 
 undertake adventure freely, as along as it does not threaten or endanger a dwarven community.
 
@@ -1973,31 +1999,32 @@ Base Fort Ref Will Level Attack Bonus Save Save Save Special
 
 Class Features All of the following are class features of the dwarf paragon class.
 
-Weapon and Armor Proficiency: Dwarf paragons are proficient with all simple and martial weapons, with light, medium, and heavy armor, and with shields (but not with tower shields).
+Weapon ciency: Dwarf paragons are proficient with all simple and martial weapons, with light, medium, and heavy armor, and with shields (but not with tower shields). dwarf paragon may add his class level metal
 
-Craft Expertise (Ex): A dwarf paragon may add his class level as a racial bonus on all Craft checks related to stone or metal items.
+|  | and Armor Profi |
+| --- | --- |
+| Craft Expertise (Ex): as a racial items. | A bonus on all |
+| Improved Stonecunning bonus to check increases in relation underground. | on Search checks +4. The range at for coming near to 20 feet. Also, to himself (as |
+| Improved Darkvision (Ex): | range increases by |
+| Save Bonus (Ex): saves against by | A 2nd-level poison and against 1. |
+| Ability Boost (Ex): score increases world at telling as warfare song, elves of their | At 3rd by 2 points. with both spell a pace removed champions and peopled the elf race can or combat, preferring and lore. With excel in numerous to an even greater race. |
+| Adventures: most form and with process that a great other | Elf paragons elves, seeing much shape of the world. other races, learning as they do about voluntary isolation danger to the lessens the pain and races, it leaves an and decline. |
+| Characteristics: to action, makes propensity paragon | Elf paragons deadly. They acute senses, allowing might expect. Their them excellent to take rogue levels accentuates |
+| Alignment: neutral | Elf paragons good. They see the |
 
-Improved Stonecunning (Ex): At 1st level, a dwarf paragon’s racial bonus on Search checks to notice unusual stonework increases to +4. The range at which he receives an automatic Search check for coming near an example of unusual stonework increases to 20 feet. Also, he can intuit where true north lies in relation to himself (as if he had 5 ranks in Survival) whenever underground.
+(Ex): At 1st level, a dwarf paragon’s racial increases Search work lies whenever
 
-Improved Darkvision (Ex): At 2nd level, a dwarf paragon’s darkvision range increases by 30 feet.
+darkvision
 
-Save Bonus (Ex): A 2nd-level dwarf paragon’s racial bonus on saves against poison and against spells and spell-like effects increases by 1.
+on spells and spell-like effects increases level, a dwarf paragon’s Constitution
 
-Ability Boost (Ex): At 3rd level, a dwarf paragon’s Constitution score increases by 2 points.
+Accomplished the Long-standing of good, the elf race is storied beyond mighty be, it is not often that elves turn to instead the paths of poetry, dance, talents, areas and classes, but a few exemplify degree the complex and powerful nature retreat from the world less readily than the They enjoy travel and interaction as much about themselves in the those they meet. Elf paragons are aware poses elven race—although such selfabsorption with stagnation
 
-# ELF PARAGON
-
-Accomplished with both spell and blade, elves move through the world at a pace removed from that of shorter-lived races. Long-standing champions of good, the elf race is storied beyond telling and peopled by heroes beyond counting. As mighty as the elf race can be, it is not often that elves turn to warfare or combat, preferring instead the paths of poetry, dance, song, and lore. With their long life spans and many talents, elves excel in numerous areas and classes, but a few exemplify to an even greater degree the complex and powerful nature of their race.
-
-Adventures: Elf paragons retreat from the world less readily than most elves, seeing much of the nature of the elf race in the form and shape of the world. They enjoy travel and interaction with other races, learning as much about themselves in the process as they do about those they meet. Elf paragons are aware that voluntary isolation from other good-aligned races poses a great danger to the elven race—although such selfabsorption lessens the pain and frustration involved in dealing with other races, it leaves an elven community vulnerable to stagnation and decline.
-
-Characteristics: Elf paragons are curious, patient, and, when roused to action, deadly. They are swift and stealthy and have amazingly acute senses, allowing them to react far faster than opponents might expect. Their aptitude in both stealth and weapons makes them excellent at attacking from ambush, and their propensity to take rogue and ranger levels in addition to their paragon levels accentuates these strengths.
-
-Alignment: Elf paragons can be of any alignment, but most are neutral good. They see the world as a place of harmony, a place
+roused amazingly them to react far faster than opponents aptitude in both stealth and weapons their their can be of any alignment, but most are world as a place of harmony, a place
 
 Table 1–10: The Elf Paragon
 
-Base Fort Ref Will Level Attack Bonus Save Save Save Special that can provide bounty to all those willing to live in peace—so long as society is not pushed to extremes of law or anarchy.
+Base Fort Level Attack Bonus Save Save Save Special that can provide bounty to all those willing to live in peace—so long as society is not pushed to extremes of law or anarchy.
 
 | 1st | +0 | +0 | +2 | +0 | Elfsight, resist |
 | --- | --- | --- | --- | --- | --- |
@@ -2027,6 +2054,32 @@ Class Skills The elf paragon’s class skills (and the key ability for each skil
 Skill Points at Each Level: 2 + Int modifier.
 
 Spells per Day
+
+Craft checks related to stone or
+
+to notice unusual stonework which he receives an automatic an example of unusual stonehe can intuit where true north if he had 5 ranks in Survival)
+
+At 2nd level, a dwarf paragon’s 30 feet. dwarf paragon’s racial bonus
+
+# ELF PARAGON
+
+and blade, elves move through from that of shorter-lived races.
+
+by heroes beyond counting. As
+
+their long life spans and many
+
+of the nature of the elf race in
+
+from other good-aligned races
+
+frustration involved in dealing elven community vulnerable to
+
+are curious, patient, and, when are swift and stealthy and have
+
+at attacking from ambush, and and ranger levels in addition to these strengths.
+
+Ref Will
 
 enchantments
 
@@ -2383,23 +2436,28 @@ Base Fort Ref Will Level Attack Bonus Save Save Save Special
 
 Class Features All of the following are class features of the halfling paragon class.
 
-Weapon and Armor Proficiency: Halfling paragons are proficient with all simple weapons and with light armor.
+Weapon ficient with all simple weapons and with light armor.
 
-Athletic Prowess (Ex): At 1st level, a halfling paragon’s racial bonus on Climb, Jump, and Move Silently checks improves to +3.
+|  | and Armor Profi |
+| --- | --- |
+| Athletic Prowess (Ex): bonus +3. | At on Climb, Jump, and |
+| Save Bonus (Ex): saving throws | A 1st-level increases by |
+| Thrown Weapon Mastery a +2 bonus a sling. | on damage |
+| Ability Boost (Ex): increases inventors, of knowledge turn their challenging have not among with | At 3rd by 2 points. HUMAN explorers, and experience adversity into opportunity skills, discovering entropy by yet mastered. Humans, them, balance intuition. |
+| Adventures: Whether almost the new Few, of themselves or see naturally the unusual they to be than Curiosity two most adventures, paragons themselves a quest duty. | Adventure occupies impulsive or carefully constantly and unex- however, as inventors. themselves curious, intelligent way in use their the norm an excep- and are easily common for under- but may on as a result or some other |
+| Characteristics: They | Human paragons are adaptable and |
 
-Save Bonus (Ex): A 1st-level halfling paragon’s racial bonus on all saving throws increases by 1.
+cial Move Silently checks improves to
 
-Thrown Weapon Mastery (Ex): At 2nd level, a halfling paragon gains a +2 bonus on damage rolls when using a thrown weapon or a sling.
+all
 
-Ability Boost (Ex): At 3rd level, a halfling paragon’s Dexterity score increases by 2 points.
+(Ex): At 2nd level, a halfling paragon gains or level, a halfling paragon’s Dexterity score
 
-# HUMAN PARAGON
+Human ies may become human paragons. They by finding new ways to apply and they and the paragons who rise from intellect
 
-Human inventors, explorers, and others who push the boundaries of knowledge and experience may become human paragons. They turn adversity into opportunity by finding new ways to apply their skills, discovering new techniques to solve problems, and challenging entropy by constantly seeking out ventures they have not yet mastered. Humans, and the paragons who rise from among them, balance strength with agility and temper intellect with intuition.
+time. studious, a human paragon searches for plored. think pioneers They as deeming and which skills rather tion. wanderlust the motivations taking human find adventures of necessary
 
-Adventures: Adventure occupies much of a human paragon’s time. Whether impulsive or carefully studious, a human paragon searches almost constantly for the new and unexplored. Few, however, think of themselves as pioneers or inventors. They see themselves as naturally curious, deeming the intelligent and unusual way in which they use their skills to be the norm rather than an exception. Curiosity and wanderlust are easily the two most common motivations for undertaking adventures, but human paragons may find themselves on adventures as a result of a quest or some other necessary duty.
-
-Characteristics: Human paragons are inventiveness personified. They are adaptable and capable of using their skills in a broad variety of situations. Perhaps because they are capable in such a wide range of situations, human paragons tend to dislike
+fied. broad variety of situations. Perhaps because they are capable in such a wide range of situations, human paragons tend to dislike
 
 Table 1–16: The Human Paragon repetition and crave variety. They seldom pass up a chance to indulge in a new experience, and a new challenge is much more likely to excite them than a lingering goal.
 
@@ -2425,6 +2483,26 @@ Races: Human paragons are open and accepting, embodying the best aspects of huma
 | Adaptive learning | — |
 | Bonus feat | +1 level of existing class |
 | Ability boost (+2) | +1 level of existing class |
+
+ciency: Halfling paragons are pro-
+
+1st level, a halfling paragon’s ra-
+
+halfling paragon’s racial bonus on 1.
+
+rolls when using a thrown weapon
+
+# PARAGON
+
+and others who push the boundar-
+
+new techniques to solve problems, constantly seeking out ventures
+
+strength with agility and temper
+
+much of a human paragon’s
+
+are inventiveness personicapable of using their skills in a
 
 Other Classes: Human paragons are widely accepting of other classes. They value the presence of fighters, rangers, and other skilled combatants, knowing that they are more likely to survive a battle when teamed with such characters. They also understand the value of knowledge, and they regard spellcasters with a bit of awe. Rogues and bards, closest in ability (if not in spirit) to human paragons, usually have skills that overlap the paragon’s in several areas, allowing the paragon to diversify his learning rather than become overly specialized.
 
@@ -3674,15 +3752,17 @@ The prestige bard’s class skills (and the key ability for each skill)
 
 All the following are class features of the prestige bard class.
 
-Weapon and Armor Proficiency: As the standard bard in the Player’s Handbook. A prestige bard can cast any arcane spells in light armor without the normal arcane spell failure chance.
+Weapon ciency: As the standard bard in the Player’s Handbook. A prestige bard can cast any arcane spells in light armor without the normal arcane spell failure chance. prestige bard level is gained (except spells gained to spells from the schools of divination, at +2 caster level. She casts arcane of evocation and necromancy at –2
 
-Spellcasting: When a new prestige bard level is gained (except at 1st, 3rd, 7th, and 13th level), the character gains new spells per day (and spells known, if applicable) as if she had also gained a level in whatever arcane spellcasting class she belonged to before she added the prestige class.
+|  | and Armor Profi |
+| --- | --- |
+| Spellcasting: at 1st, per day a level before she A prestige enchantment, spells caster level. | When a new 3rd, 7th, and 13th (and spells known, in whatever arcane added the prestige bard casts arcane and illusion from the schools |
+| Bardic Knowledge (Ex): name. |  |
+| Bardic Music: that | As the standard the minimum number |
 
-A prestige bard casts arcane spells from the schools of divination, enchantment, and illusion at +2 caster level. She casts arcane spells from the schools of evocation and necromancy at –2 caster level.
+As the standard bard ability of the same
 
-Bardic Knowledge (Ex): As the standard bard ability of the same name.
-
-Bardic Music: As the standard bard ability of the same name, except that the minimum number of ranks in Perform required is increased by 5 (8 ranks for countersong, fascinate, or inspire courage; 11 ranks for inspire competence, and so forth).
+except is increased by 5 (8 ranks for countersong, fascinate, or inspire courage; 11 ranks for inspire competence, and so forth).
 
 ## PRESTIGE PALADIN
 
@@ -3693,8 +3773,6 @@ Most prestige paladins are clerics or fighter/clerics, though rare cleric/monks 
 NPC prestige paladins usually belong to a holy order dedicated to a lawful good deity such as Heironeous. Some are lone wanderers, dealing out justice while walking the earth.
 
 Compared to the standard paladin, the prestige paladin gives up a small amount of combat prowess in exchange for a larger spell list and a higher top end of his spellcasting powers. Also, his class features aren’t quite as
-
-Prestige paladin
 
 Prestige bard powerful as the standard paladin’s as a result of his reduced paladin class level.
 
@@ -3725,6 +3803,12 @@ Weapon and Armor Proficiency: As the standard paladin in the Player’s Handbook
 Spells per Day: A prestige paladin’s training focuses on divine spellcasting. At every odd-numbered level reached, the prestige paladin gains new spells per day as if he had also gained a level in whatever divine spellcasting class he belonged to before he added the prestige class.
 
 Prestige ranger
+
+level), the character gains new if applicable) as if she had also spellcasting class she belonged class.
+
+bard ability of the same name, of ranks in Perform required
+
+Prestige paladin
 
 Table 2–5: The Prestige Paladin
 
@@ -3812,22 +3896,17 @@ Table 2–6: The Prestige Ranger
 | Skill | Points at Each | Level: 6 | + Int modifi | er. | take two classes | at every level, choosing the best aspects of each. |
 |  |  |  |  |  | The process is | similar to multiclassing, except that characters |
 | Class Features |  |  |  |  | gain the full | benefits of each class at each level. If the two classes |
+| All the | following are class | features | of the | prestige | ranger class. |  |
+| Weapon<br>the Player’s Handbook. |  |  | ciency: As | the standard | ranger in |  |
 
-All the following are class features of the prestige ranger class.
+|  | and Armor Profi |
+| --- | --- |
+| Animal Companion (Ex): animal of the If a prestige class, levels for | companion. This same name. ranger already the character’s prestige purposes of determining |
+| Favored Enemy (Ex): name. | As |
+| Wild Empathy (Ex): name. If a prestige class, class | As the ranger already the character’s levels when making |
+| Bonus Feat: or Improved | At 2nd level, a Two-Weapon |
 
-Weapon and Armor Proficiency: As the standard ranger in the Player’s Handbook.
-
-Animal Companion (Ex): At 1st level, a prestige ranger gains an animal companion. This is identical to the standard druid ability of the same name.
-
-If a prestige ranger already has an animal companion from another class, the character’s prestige ranger levels stack with those class levels for purposes of determining the companion’s abilities.
-
-Favored Enemy (Ex): As the standard ranger ability of the same name.
-
-Wild Empathy (Ex): As the standard ranger ability of the BUILDING A GESTALT CHARACTER same name.
-
-If a prestige ranger already has the wild empathy ability from another class, the character’s prestige ranger levels stack with those class levels when making animal empathy checks.
-
-Bonus Feat: At 2nd level, a prestige ranger gains either Many- Hit Dice: Choose the larger Hit Die. A monk/sorcerer would shot or Improved Two-Weapon Fighting as a bonus feat. She must have the Rapid Shot feat to select Manyshot as a bonus feat, and she must have Two-Weapon Fighting to select Improved Two-Weapon Base Attack Bonus: Choose the better progression from the Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected. Base Saving Throw Bonuses: For each save bonus, choose At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon you choose have aspects that overlap (such as Hit Dice, attack progression, saves, and class features common to more than one class), you choose the better aspect. The gestalt character retains all aspects that don’t overlap.
+At 1st level, a prestige ranger gains an is identical to the standard druid ability has an animal companion from another ranger levels stack with those class the companion’s abilities. the standard ranger ability of the same standard ranger ability of the BUILDING A GESTALT CHARACTER same has the wild empathy ability from another prestige ranger levels stack with those animal empathy checks. prestige ranger gains either Many- Hit Dice: Choose the larger Hit Die. A monk/sorcerer would shot Fighting as a bonus feat. She must have the Rapid Shot feat to select Manyshot as a bonus feat, and she must have Two-Weapon Fighting to select Improved Two-Weapon Base Attack Bonus: Choose the better progression from the Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected. Base Saving Throw Bonuses: For each save bonus, choose At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon you choose have aspects that overlap (such as Hit Dice, attack progression, saves, and class features common to more than one class), you choose the better aspect. The gestalt character retains all aspects that don’t overlap.
 
 The gestalt character variant is particularly effective if you have three or fewer players in your D&D group, or if your players enjoy multiclassing and want characters with truly prodigious powers. This variant works only if every PC in the campaign uses it, and it results in complicated characters who may overwhelm newer D&D players with an abundance of options.
 

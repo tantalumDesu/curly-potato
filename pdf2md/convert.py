@@ -192,12 +192,34 @@ def _page_words(page, opts: Options):
     height = float(page.height)
     if opts.strip_margins:
         # White text in the page margin is knocked out of a dark header band.
-        # It is not readable on paper, so it is running-header decoration.
+        # It is not readable on paper, so it is running-header decoration -
+        # except a contents/index heading: books print that on the dark band
+        # too (the Update Booklet's "Table of Contents"), and deleting it
+        # hides the anchor the contents-strip needs, leaving the entries to
+        # be read as a bogus digit table. A knockout line that opens with
+        # such a heading is kept.
         edge = opts.margin * height
+        band: dict[int, list] = {}
+        for w in raw:
+            if _is_white(w.get("non_stroking_color")) and (
+                w["top"] < edge or w["bottom"] > page.height - edge
+            ):
+                band.setdefault(round(w["top"] / 3.0), []).append(w)
+        keep: set[int] = set()
+        for group in band.values():
+            first = " ".join(
+                str(w["text"]).lower()
+                for w in sorted(group, key=lambda w: w["x0"])[:3]
+            )
+            if first in ("table of contents", "contents", "index"):
+                keep.update(id(w) for w in group)
         raw = [
             w for w in raw
-            if not (_is_white(w.get("non_stroking_color"))
-                    and (w["top"] < edge or w["bottom"] > page.height - edge))
+            if id(w) in keep
+            or not (
+                _is_white(w.get("non_stroking_color"))
+                and (w["top"] < edge or w["bottom"] > page.height - edge)
+            )
         ]
     words = []
     for w in raw:
