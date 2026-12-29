@@ -1,40 +1,48 @@
-# Introduction CORE MECHANIC
+# Introduction
 
-The book you hold in your hands is the definitive guide for how to play the 3.5 revision of the DUNGEONS & DRAGONS Roleplaying Game. Years in the making, it gathers resources from a wide variety of supplements, rules errata, and rules clarifications to provide an authoritative guide for playing the D&D game. It updates and elucidates the rules, as well as expanding on them in ways that make it more fun and ficulty Class (DC). easier to play. When a preexisting core book or supplement differs with the rules herein, Rules Compendium is meant to take precedence. If you have a question on how to play D&D at the table, this book is meant to answer that question.
+The book you hold in your hands is the definitive guide for how to play the 3.5 revision of the DUNGEONS & DRAGONS Roleplaying Game. Years in the making, it gathers resources from a wide variety of supplements, rules errata, and rules clarifications to provide an authoritative guide for playing the D&D game. It updates and elucidates the rules, as well as expanding on them in ways that make it more fun and easier to play. When a preexisting core book or supplement differs with the rules herein, Rules Compendium is meant to take precedence. If you have a question on how to play D&D at the table, this book is meant to answer that question.
 
-Rules Compendium isn’t just a compilation of the rules you need to play D&D. It’s also a celebration of the 3rd MATH Edition of the world’s most popular roleplaying game. Those who’ve worked on the game in past years have taken the time to comment on the rules and share experiences with you in these pages. You’ll find anecdotes, house Rounding Fractions rules, history, and more in these asides and essays. If the rules in this book don’t show you anything new, the designers, developers, and editors who commented here just might.
+Rules Compendium isn’t just a compilation of the rules you need to play D&D. It’s also a celebration of the 3rd Edition of the world’s most popular roleplaying game. Those who’ve worked on the game in past years have taken the time to comment on the rules and share experiences with you in these pages. You’ll find anecdotes, house rules, history, and more in these asides and essays. If the rules in this book don’t show you anything new, the designers, developers, and editors who commented here just might.
 
-RULES BASICS MultiplyingSometimes a special rule makes you multiply a number The D&D rules have some essential assumptions.
+# RULES BASICS
+
+The D&D rules have some essential assumptions.
 
 ## ADJUDICATION
 
 Essential to the D&D game is the Dungeon Master (DM). The DM is the referee and storyteller for the game, as well as the judge when the rules don’t cover a particular topic.
 
-Let’s face it: No set of rules can cover every possible circumstance in a game meant to mimic life in a fantasy world. The rules clear up as much as possible, assuming the DM can make a judgment in a situation that the rules don’t cover or that they don’t cover adequately. DMs are expected ORDER OF RULES APPLICATION to use knowledge of existing rules, common sense, realworld knowledge, and a sense of fun when dealing with such special cases. Knowledge of the existing rules is key, because the rules often do cover similar cases or combine to make such judgment calls unnecessary. It’s not always true, but you often can do or at least try something the rules fail to directly forbid, as long as the DM thinks doing so is reasonable. For example, the rules don’t come out and say that a Medium creature threatens all squares within 10 feet while wielding a reach weapon and wearing spiked gauntlets. However, it’s appropriate to assume the creature does just that.
+Let’s face it: No set of rules can cover every possible circumstance in a game meant to mimic life in a fantasy world. The rules clear up as much as possible, assuming the DM can make a judgment in a situation that the rules don’t cover or that they don’t cover adequately. DMs are expected to use knowledge of existing rules, common sense, realworld knowledge, and a sense of fun when dealing with such special cases. Knowledge of the existing rules is key, because the rules often do cover similar cases or combine to make such judgment calls unnecessary. It’s not always true, but you often can do or at least try something the rules fail to directly forbid, as long as the DM thinks doing so is reasonable. For example, the rules don’t come out and say that a Medium creature threatens all squares within 10 feet while wielding a reach weapon and wearing spiked gauntlets. However, it’s appropriate to assume the creature does just that.
 
-The DM is also there to keep the game moving. Doing so TIME might require expedient rulings that later prove troublesome or just plain incorrect. That’s okay. Players and DMs make mistakes, and these mistakes tend to average out over time. It’s better for everyone’s fun if the game just keeps going rather than devolving into a rules argument or going back to revisit the round in which a mistake was made.
+The DM is also there to keep the game moving. Doing so might require expedient rulings that later prove troublesome or just plain incorrect. That’s okay. Players and DMs make mistakes, and these mistakes tend to average out over time. It’s better for everyone’s fun if the game just keeps going rather than devolving into a rules argument or going back to revisit the round in which a mistake was made.
 
-Round than its value to the first multiple. Thus, a double (×2) and a double (×2) applied to the same number results in a triple (×3, because 2 + 1 = 3). Three doubles results in a quadruple (×4 because 2 + 1 + 1 = 4). When applying multipliers to what are considered real-world values (such as weight or distance), the normal rules of math apply instead.
-
-The D&D game assumes a specific order of rules application: General to specific to exception. A general rule is a basic guideline, but a more specific rule takes precedence when applied to the same activity. For instance, a monster description is more specific than any general rule about monsters, so the description takes precedence. An exception is a particular kind of specific rule that contradicts or breaks another rule (general or specific). The Improved Disarm feat, for instance, provides an exception to the rule that an attacker provokes an attack of opportunity from the defender he’s trying to disarm (see Disarm, page 45).
-
-Time works for characters in the imaginary world of D&D like it does in the real world. Minutes, hours, days, and months can pass as the characters explore and grow in power. Only during certain situations is the measure of time more precise. Then the round is used.
+## CORE MECHANIC
 
 Whenever your character attempts an act that has some chance of failure, you do this:
 
 - Roll a d20.
 - Add any relevant modifiers.
-- Compare the result to a target number known as a Dif-
+- Compare the result to a target number known as a Difficulty Class (DC).
 
 If the result equals or exceeds the DC, your character succeeds and garners the benefit of so doing. If the result is lower than the DC, your character fails and suffers the consequences of failure.
 
+## MATH
+
 When doing math in D&D, some conventions are in effect unless a specific rule or description says otherwise.
 
-If you wind up with a fraction, round down, even if the fraction is one-half or larger. As detailed elsewhere in this book, certain rolls, such as damage and hit points, have a minimum of 1.
+Rounding Fractions If you wind up with a fraction, round down, even if the fraction is one-half or larger. As detailed elsewhere in this book, certain rolls, such as damage and hit points, have a minimum of 1.
 
-or a die roll. When two or more multipliers apply to any abstract value such as die roll modifiers, combine them into a single multiple, with each extra multiple adding 1 less
+Multiplying Sometimes a special rule makes you multiply a number or a die roll. When two or more multipliers apply to any abstract value such as die roll modifiers, combine them into a single multiple, with each extra multiple adding 1 less than its value to the first multiple. Thus, a double (×2) and a double (×2) applied to the same number results in a triple (×3, because 2 + 1 = 3). Three doubles results in a quadruple (×4 because 2 + 1 + 1 = 4). When applying multipliers to what are considered real-world values (such as weight or distance), the normal rules of math apply instead.
 
-Combat is played in rounds. Each round represents 6 seconds in the game world, regardless of how long it takes to play out the round. A minute contains 10 rounds. See Initiative, page 70, for more on beginning combat.
+## ORDER OF RULES APPLICATION
+
+The D&D game assumes a specific order of rules application: General to specific to exception. A general rule is a basic guideline, but a more specific rule takes precedence when applied to the same activity. For instance, a monster description is more specific than any general rule about monsters, so the description takes precedence. An exception is a particular kind of specific rule that contradicts or breaks another rule (general or specific). The Improved Disarm feat, for instance, provides an exception to the rule that an attacker provokes an attack of opportunity from the defender he’s trying to disarm (see Disarm, page 45).
+
+## TIME
+
+Time works for characters in the imaginary world of D&D like it does in the real world. Minutes, hours, days, and months can pass as the characters explore and grow in power. Only during certain situations is the measure of time more precise. Then the round is used.
+
+Round Combat is played in rounds. Each round represents 6 seconds in the game world, regardless of how long it takes to play out the round. A minute contains 10 rounds. See Initiative, page 70, for more on beginning combat.
 
 # Ability Score Loss
 
@@ -85,7 +93,7 @@ Free, full-round, immediate, move, standard, and swift are action types. An acti
 
 See Movement, page 90, for more on movement. The Actions in Combat table, page 8, details many possible actions and their parameters.
 
-## SWIFT ACTION STANDARD ACTION
+## STANDARD ACTION
 
 A standard action allows you to perform an act that takes a substantial amount of time. The most common type of standard action is a single melee or ranged attack. Other common standard actions include casting a spell, concentrating to maintain an active spell, activating a magic item, and using a special ability.
 
@@ -99,33 +107,21 @@ If you move no actual distance in a round—commonly because you have swapped yo
 
 ## FULL-ROUND ACTION
 
-A full-round action consumes almost all your effort during a round. Before, during, or after a full-round action in which
+A full-round action consumes almost all your effort during a round. Before, during, or after a full-round action in which you don’t otherwise move, you can usually take a 5-foot step. The most common type of full-round action is a full attack, which allows you to make multiple melee or ranged attacks in a single round.
 
-## BIRTH OF NEW “FREE” ACTIONS
-
-Halfway into 3rd Edition, while designing Miniatures Handbook, we realized that free actions hid a potential smorgasbord of cool new mechanics. We subdivided the free actions into immediate actions (a free action you can take when it isn’t your turn), and swift actions (a free action you can take when it’s your turn). —Bruce R. Cordell, designer
-
-The most common type of full-round action is a full attack, which allows you to make multiple melee or ranged attacks in a single round.
-
-Some full-round actions don’t allow you to take a 5-foot step. Other full-round actions can be taken as standard actions in situations when you’re limited to performing only a standard action during your turn, such as during
-
-turn. Using an immediate action on your turn counts as your swift action for that turn. If you use an immediate action when it isn’t your turn, you can’t use another immediate action or a swift action until after your next turn. You can’t
-
-you don’t otherwise move, you can usually take a 5-foot step.
-
-a surprise round.
+Some full-round actions don’t allow you to take a 5-foot step. Other full-round actions can be taken as standard actions in situations when you’re limited to performing only a standard action during your turn, such as during a surprise round.
 
 ## FREE ACTION
 
 Free actions consume a very small amount of time and effort. Their impact is so minor that they’re considered free. You can perform one or more free actions during your turn. However, the DM can put reasonable limits on what you can really do for free.
 
+## SWIFT ACTION
+
 A swift action consumes a very small amount of time, but it represents a larger expenditure of effort than a free action. You can take a swift action any time during your turn, but you can perform only one swift action per turn.
 
 ## IMMEDIATE ACTION
 
-An immediate action consumes a tiny amount of time. However, unlike a swift action, an immediate action can be performed at any time during a round, even when it isn’t your
-
-use an immediate action when you’re flat-footed.
+An immediate action consumes a tiny amount of time. However, unlike a swift action, an immediate action can be performed at any time during a round, even when it isn’t your turn. Using an immediate action on your turn counts as your swift action for that turn. If you use an immediate action when it isn’t your turn, you can’t use another immediate action or a swift action until after your next turn. You can’t use an immediate action when you’re flat-footed.
 
 ## NOT AN ACTION
 
@@ -135,7 +131,13 @@ Some activities are so minor that they aren’t even considered free actions. Th
 
 A few situations make you unable to take a full round’s worth of actions. In such cases, you’re allowed to take only a single standard action or a single move action, along with allowed swift, immediate, and free actions. You can’t take a full-round action and finish that action, but you can start or complete a full-round action by using a standard action.
 
+## BIRTH OF NEW “FREE” ACTIONS
+
+Halfway into 3rd Edition, while designing Miniatures Handbook, we realized that free actions hid a potential smorgasbord of cool new mechanics. We subdivided the free actions into immediate actions (a free action you can take when it isn’t your turn), and swift actions (a free action you can take when it’s your turn).
+
 However, it wasn’t until Expanded Psionics Handbook’s development that the bulb fully brightened. The concept that swift and immediate actions could serve as one more resource available to a player opened up new vistas of possibility, expanding options in the game.
+
+—Bruce R. Cordell, designer
 
 # Actions in Combat
 
@@ -645,35 +647,37 @@ Specifying Damage Dealt You can specify that you are dealing lethal damage with 
 | Using an inappropriately sized weapon[^p17-9] | –2 | –2 |
 | Winner in duel of wills (Intimidate)[^p17-10] | +1 | +1 |
 
-# Attacks of Opportunity PROVOKING ATTACKS
+# Attacks of Opportunity
 
-The melee combat rules assume that combatants are actively OF OPPORTUNITY avoiding attacks. Sometimes combatants in a melee let their guard down. In such cases, other combatants nearby can take advantage of the lapse in defense to attack for free. These free attacks are called attacks of opportunity.
-
-Moving
+The melee combat rules assume that combatants are actively avoiding attacks. Sometimes combatants in a melee let their guard down. In such cases, other combatants nearby can take advantage of the lapse in defense to attack for free. These free attacks are called attacks of opportunity.
 
 ## THREATENED SQUARES
 
-If you’re considered armed, you threaten all squares into which you can make a melee attack, even when it isn’t your turn. That usually means everything in all squares adjacent to your space, including diagonally. An enemy that undertakes certain activities while in a threatened square provokes attacks of opportunity. If you’re considered unarmed, you don’t normally threaten any squares and thus can’t make attacks of opportunity. Certain conditions in combat, such Focused Act as concealment and cover, also affect your ability to make attacks of opportunity.
+If you’re considered armed, you threaten all squares into which you can make a melee attack, even when it isn’t your turn. That usually means everything in all squares adjacent to your space, including diagonally. An enemy that undertakes certain activities while in a threatened square provokes attacks of opportunity. If you’re considered unarmed, you don’t normally threaten any squares and thus can’t make attacks of opportunity. Certain conditions in combat, such as concealment and cover, also affect your ability to make attacks of opportunity.
 
-Reach Most creatures of Medium or smaller size have a reach of only 5 feet. This means that they can make melee attacks only against creatures up to 5 feet (1 square) away. However, Small and Medium creatures wielding reach weapons might threaten more squares than a typical creature. Creatures larger MAKING ATTACKS OF OPPORTUNITY than Medium have a natural reach of 10 feet or more, so they threaten all squares within that reach, including diagonal ones. Creatures smaller than Small typically have a natural reach of 0 feet, meaning they can’t reach into adjacent squares. Since they have no natural reach, such creatures don’t threaten the squares around them at all. See Size, page 116.
+Reach Most creatures of Medium or smaller size have a reach of only 5 feet. This means that they can make melee attacks only against creatures up to 5 feet (1 square) away. However, Small and Medium creatures wielding reach weapons might threaten more squares than a typical creature. Creatures larger than Medium have a natural reach of 10 feet or more, so they threaten all squares within that reach, including diagonal ones. Creatures smaller than Small typically have a natural reach of 0 feet, meaning they can’t reach into adjacent squares. Since they have no natural reach, such creatures don’t threaten the squares around them at all. See Size, page 116.
 
-of opportunity from any opponent who threatens that square. Two methods of movement allow you to avoid such an attack: 5-foot step and withdraw. See Movement, page 90.
-
-Moving out of more than one square threatened by the same opponent in the same round doesn’t count as more than one opportunity for that opponent.
-
-An attack of opportunity is a single melee attack you can make when you’re active in combat and an opportunity presents itself. If you’re flat-footed, you can’t make attacks of opportunity, and you don’t ever have to make an attack of opportunity if you don’t want to. Making an attack of opportunity isn’t
+## PROVOKING ATTACKS OF OPPORTUNITY
 
 Moving out of a threatened square can provoke attacks of opportunity, as can being in a threatened square while performing an act that requires focused attention.
 
-Moving out of a threatened square usually provokes an attack
+Moving Moving out of a threatened square usually provokes an attack of opportunity from any opponent who threatens that square. Two methods of movement allow you to avoid such an attack: 5-foot step and withdraw. See Movement, page 90.
 
-When you focus your attention on what you’re doing, you divert your attention from the battle. The Actions in Combat table, page 8, notes many activities that provoke attacks of opportunity for this reason. Some such actions allow you to make a Concentration check to avoid provoking (see Concentration, page 33). Even actions that normally provoke attacks of opportunity can have exceptions.
+Moving out of more than one square threatened by the same opponent in the same round doesn’t count as more than one opportunity for that opponent.
 
-considered an action, but you can make only one attack of
+Focused Act When you focus your attention on what you’re doing, you divert your attention from the battle. The Actions in Combat table, page 8, notes many activities that provoke attacks of opportunity for this reason. Some such actions allow you to make a Concentration check to avoid provoking (see Concentration, page 33). Even actions that normally provoke attacks of opportunity can have exceptions.
+
+## MAKING ATTACKS OF OPPORTUNITY
+
+An attack of opportunity is a single melee attack you can make when you’re active in combat and an opportunity presents itself. If you’re flat-footed, you can’t make attacks of opportunity, and you don’t ever have to make an attack of opportunity if you don’t want to. Making an attack of opportunity isn’t considered an action, but you can make only one attack of
 
 opportunity per round unless you have an attribute that allows you to make more (see below). If you have multiple attacks for some reason, you use your highest normal attack bonus when you make your attack of opportunity, even if you’ve already attacked during the round.
 
 An attack of opportunity interrupts the normal flow of actions in the round. If an attack of opportunity is taken, immediately resolve that attack of opportunity, then continue with whatever was happening when the attack of opportunity was provoked.
+
+## Multiple Attacks of Opportunity
+
+Some abilities allow you to make more than one attack of opportunity per round. Most such abilities, unless they say otherwise, don’t let you make more than one attack for a given opportunity. If the same opponent provokes two attacks of opportunity from you, however, you could make two separate attacks of opportunity. Each provoking act represents a different opportunity. Multiple attacks of opportunity otherwise follow the rules for normal attacks of opportunity.
 
 ## CLERICAL ERROR
 
@@ -681,17 +685,15 @@ Especially when you’ve got lots of hit points, it can be tempting to provoke a
 
 In a playtest a few years ago, we were fighting a frost giant jarl (not the CR 17 one in the Monster Manual), and we were hard pressed. One of us slipped out of the meeting room and grabbed a phone. Word soon went out over the building’s intercom: “Could a 7th-level cleric please report to Focus Group Room 2 immediately?”
 
-Enter Rob Heinsoo and his 7th-level cleric, possessed of both hit points and moxie in abundance. Seeing wounded comrades locked in melee with the frost giant jarl, he moved forward, —David Noonan, designer eager to drop a big cure spell on the fighter.
-
-## Multiple Attacks of Opportunity
-
-Some abilities allow you to make more than one attack of opportunity per round. Most such abilities, unless they say otherwise, don’t let you make more than one attack for a given opportunity. If the same opponent provokes two attacks of opportunity from you, however, you could make two separate attacks of opportunity. Each provoking act represents a different opportunity. Multiple attacks of opportunity otherwise follow the rules for normal attacks of opportunity.
+Enter Rob Heinsoo and his 7th-level cleric, possessed of both hit points and moxie in abundance. Seeing wounded comrades locked in melee with the frost giant jarl, he moved forward, eager to drop a big cure spell on the fighter.
 
 Because the giant had reach and some advantageous terrain, Rob’s cleric provoked an attack of opportunity just for moving nearby. It’s just an attack of opportunity, right? What’s the worst that could happen?
 
 One critical hit from a massive greataxe later, Rob’s cleric was dead on the icy floor. But the disaster didn’t end there. When Rob’s cleric fell, that triggered the jarl’s Cleave feat and killed the fighter, too.
 
 The final tally for Rob’s cleric: 15 feet moved, two PCs dead. That might be the shortest PC life span I’ve ever seen. And it’s worth noting that if Rob’s cleric hadn’t been there, the fighter would have survived until his next turn—and maybe beyond.
+
+—David Noonan, designer
 
 # Battle Grid
 
@@ -809,29 +811,33 @@ would drop at least one. My dice failed me, getting a 1 and a 2 on the attack ro
 
 You can make a bull rush as a standard action or as part of a charge. When you make a bull rush, you attempt to push an opponent straight back instead of damaging that foe. You can bull rush an opponent who is up to one size category larger than you, but not one larger than that.
 
-## BULL RUSH RESULTS INITIATING A BULL RUSH
+## INITIATING A BULL RUSH
 
-You move into the defender’s space, provoking an attack of opportunity from that defender. You also provoke attacks of opportunity as normal for your movement. Attacks of opportunity made by anyone other than the defender against you during a bull rush have a 25% chance of accidentally The defender provokes attacks of opportunity if it is targeting the defender instead, and attacks of opportunity by anyone other than you against the defender likewise have a 25% chance of accidentally targeting you. When someone makes an attack of opportunity, roll to see whether If you fail to beat the defender’s Strength check result, the attack went astray, then make the attack roll against the appropriate AC. moved into its space. If that space is occupied,
+You move into the defender’s space, provoking an attack of opportunity from that defender. You also provoke attacks of opportunity as normal for your movement. Attacks of opportunity made by anyone other than the defender against you during a bull rush have a 25% chance of accidentally targeting the defender instead, and attacks of opportunity by anyone other than you against the defender likewise have a 25% chance of accidentally targeting you. When someone makes an attack of opportunity, roll to see whether the attack went astray, then make the attack roll against the appropriate AC.
 
 ## RESOLVING A BULL RUSH
 
-You and the defender makeopposedStrength checks. A combatant
+You and the defender makeopposedStrength checks. A combatant receives a +4 bonus per size category it is larger than Medium or a –4 penalty per size category it is smaller than Medium. You get a +2 bonus if you’re charging. The defender gets a +4 bonus if it has more than two legs or is otherwise exceptionally stable.
 
-## ROAST RAKSHASA
-
-Using terrain to your advantage is an exciting, dynamic part of D&D. It makes for some memorable encounters. We had fought our way through any number of nasty opponents to get at the rakshasa mastermind. He laired deep underground, where we confronted him and his fiery minions in a large cavern that had pools of lava. Our warforged fighter focused on the rakshasa while the rest of the party dealt with his entourage. At last, the mastermind stood alone, his allies —Gwendolyn F. M. Kestrel, designer
-
-receives a +4 bonus per size category it is larger than Medium or a –4 penalty per size category it is smaller than Medium. You get a +2 bonus if you’re charging. The defender gets a +4 bonus if it has more than two legs or is otherwise exceptionally stable.
+## BULL RUSH RESULTS
 
 If you beat the defender’s Strength check result, you push the defender back 5 feet. If you wish to move with the defender, you can push it back an additional 5 feet for every 5 points by which your check result exceeds its result. You can’t, however, exceed your normal movement limit.
 
-moved. So do you if you move with it. The two of you don’t provoke attacks of opportunity from each other for this movement.
+The defender provokes attacks of opportunity if it is moved. So do you if you move with it. The two of you don’t provoke attacks of opportunity from each other for this movement.
 
-you move 5 feet straight back to where you were before you
+If you fail to beat the defender’s Strength check result, you move 5 feet straight back to where you were before you moved into its space. If that space is occupied, you fall prone in that space.
 
-you fall prone in that space.
+## ROAST RAKSHASA
 
-dead. Nevertheless, he was an impressive foe, resistant to most magic and weapon damage. We fought for several rounds, with him getting the better of us. At last, the player of the warforged looked up, a gleam in his eye. “I bull rush him!” Not even the rakshasa’s fiendish defenses could protect it from immersion in lava.
+Using terrain to your advantage is an exciting, dynamic part of D&D. It makes for some memorable encounters.
+
+We had fought our way through any number of nasty opponents to get at the rakshasa mastermind. He laired deep underground, where we confronted him and his fiery minions in a large cavern that had pools of lava. Our warforged fighter focused on the rakshasa while the rest of the party dealt with his entourage. At last, the mastermind stood alone, his allies dead. Nevertheless, he was an impressive foe, resistant to most magic and weapon damage. We fought for several rounds, with him getting the better of us.
+
+At last, the player of the warforged looked up, a gleam in his eye. “I bull rush him!”
+
+Not even the rakshasa’s fiendish defenses could protect it from immersion in lava.
+
+—Gwendolyn F. M. Kestrel, designer
 
 # Changing Forms
 
@@ -998,29 +1004,27 @@ At 18th level, a druid becomes able to assume elemental form twice per day, and 
 
 # Charge
 
-Charging is a special full-round action that allows you to move up to twice your speed and attack. Charging carries tight restrictions on how you can move. Flying during a Charge
+Charging is a special full-round action that allows you to move up to twice your speed and attack. Charging carries tight restrictions on how you can move.
 
 ## INITIATING A CHARGE
 
-If you don’t have line of sight to the opponent you want to charge at the start of your turn, you can’t charge that foe. To charge, you must move at least 10 feet (2 squares) and can move up to double your speed. You must be able to reach the closest Jumping during a Charge space from which you can attack the designated opponent. This movement must occur before your attack. If any line from your starting space to the ending space passes through a square that blocks movement, is difficult terrain, or contains a creature (not a helpless one), you can’t charge. You can’t charge if the Tumbling during a Charge ending space is occupied or blocked. Since you move to charge, you can’t take a 5-foot step during the same turn. You provoke attacks of opportunity as normal for your movement.
+If you don’t have line of sight to the opponent you want to charge at the start of your turn, you can’t charge that foe. To charge, you must move at least 10 feet (2 squares) and can move up to double your speed. You must be able to reach the closest space from which you can attack the designated opponent. This movement must occur before your attack. If any line from your starting space to the ending space passes through a square that blocks movement, is difficult terrain, or contains a creature (not a helpless one), you can’t charge. You can’t charge if the ending space is occupied or blocked. Since you move to charge, you can’t take a 5-foot step during the same turn. You provoke attacks of opportunity as normal for your movement.
 
-Restricted Activity RESOLVING A CHARGE If you’re unable to take a full round’s worth of actions on your turn, such as during a surprise round, you can charge as a standard action. In this case, you can move up to your speed rather than up to double your speed. All other rules for charging still apply.
+Restricted Activity If you’re unable to take a full round’s worth of actions on your turn, such as during a surprise round, you can charge as a standard action. In this case, you can move up to your speed rather than up to double your speed. All other rules for charging still apply.
 
-Balancing during a Charge You can make a Balance check to charge across a precarious surface, but you take a –5 penalty on the check for each multiple of your speed (or fraction thereof) that you charge. Weapons and Charges Charging in this way requires one Balance check for each multiple of your speed (or fraction thereof) that you charge. Any check that fails carries the normal ramifications for
+Balancing during a Charge You can make a Balance check to charge across a precarious surface, but you take a –5 penalty on the check for each multiple of your speed (or fraction thereof) that you charge. Charging in this way requires one Balance check for each multiple of your speed (or fraction thereof) that you charge. Any check that fails carries the normal ramifications for failing a Balance check (see page 90), likely ending your movement and preventing your charge.
 
-After moving, you can make a single melee attack. Only special abilities that specifically allow multiple attacks as part of a charge can give you more than one attack. Since you use the momentum of the charge in your favor, you receive a +2 bonus
+Flying during a Charge A creature that flies can make dive attacks. A dive attack works just like a charge, but the diving creature must move a minimum of 30 feet and descend at least 10 feet. It can make only claw or talon attacks, but these deal double damage.
 
-failing a Balance check (see page 90), likely ending your movement and preventing your charge.
+Jumping during a Charge You can make a long jump to avoid an obstacle as part of a charge, as long as you continue to meet all other criteria for making a charge before, during, and after the jump.
 
-A creature that flies can make dive attacks. A dive attack works just like a charge, but the diving creature must move a minimum of 30 feet and descend at least 10 feet. It can make only claw or talon attacks, but these deal double damage.
+Tumbling during a Charge You can tumble during a charge, as long as you continue to meet all other criteria for making a charge before, during, and after tumbling.
 
-You can make a long jump to avoid an obstacle as part of a charge, as long as you continue to meet all other criteria for making a charge before, during, and after the jump.
+## RESOLVING A CHARGE
 
-You can tumble during a charge, as long as you continue to meet all other criteria for making a charge before, during, and after tumbling.
+After moving, you can make a single melee attack. Only special abilities that specifically allow multiple attacks as part of a charge can give you more than one attack. Since you use the momentum of the charge in your favor, you receive a +2 bonus on any attack roll made during your turn when you charge. If your attack is a bull rush, you get a +2 bonus on the opposed Strength check. Because a charge is reckless, you take a –2 penalty to your AC until the start of your next turn.
 
-on any attack roll made during your turn when you charge. If your attack is a bull rush, you get a +2 bonus on the opposed Strength check. Because a charge is reckless, you take a –2 penalty to your AC until the start of your next turn.
-
-Certain weapons deal double damage when readied (set) and used against a charging creature. Other weapons deal double damage when used during a charge.
+Weapons and Charges Certain weapons deal double damage when readied (set) and used against a charging creature. Other weapons deal double damage when used during a charge.
 
 # Charm and Compulsion
 
@@ -1140,49 +1144,59 @@ The DM can also use a combination of an ability check and a skill check in an ap
 
 # CASTER LEVEL CHECKS
 
-When you try to accomplish certain tasks using magic, you must make a caster level check. To make such a check, roll a d20 and add your caster level for the spell or effect you’re casting or using (usually your level in the appropriate spellcasting class plus applicable modifiers or your Use Magic Device check result –20). Common caster level checks include the one required to overcome spell resistance, the dispel checks required when using dispel magic, and the one required to activate a scroll that CASTER LEVEL CHECKS contains a spell of too high a level for you to cast.
+When you try to accomplish certain tasks using magic, you must make a caster level check. To make such a check, roll a d20 and add your caster level for the spell or effect you’re casting or using (usually your level in the appropriate spellcasting class plus applicable modifiers or your Use Magic Device check result –20). Common caster level checks include the one required to overcome spell resistance, the dispel checks required when using dispel magic, and the one required to activate a scroll that contains a spell of too high a level for you to cast.
 
 # OPPOSED CHECKS
 
-An opposed check is a check whose success or failure is COMBINING EFFORT determined by comparing one check result to another check result. In an opposed check, the higher result succeeds, while the lower result fails. In case of a tie, the higher modifier wins. If the modifiers are the same, roll again to break the tie. INDIVIDUAL EVENTS
+An opposed check is a check whose success or failure is determined by comparing one check result to another check result. In an opposed check, the higher result succeeds, while the lower result fails. In case of a tie, the higher modifier wins. If the modifiers are the same, roll again to break the tie.
 
 # CHECKS WITHOUT ROLLS
 
-A check represents an attempt to accomplish some task, usually while under some sort of time pressure or distraction. If you have 5 or more ranks in a skill and are using that skill Sometimes, though, you can use a skill under more favorable conditions and eliminate the luck factor.
+A check represents an attempt to accomplish some task, usually while under some sort of time pressure or distraction. Sometimes, though, you can use a skill under more favorable conditions and eliminate the luck factor.
 
 ## TAKING 10
 
-When you aren’t being threatened or distracted, you can take 10. Instead of rolling 1d20 for the check, calculate your result as if you had rolled a 10. For many routine tasks, taking 10 makes them automatically successful. Distractions or threats (such as combat) make it impossible for you to take 10. In most cases, taking 10 is purely a safety measure—you expect an average roll to succeed but fear a poor roll might fail, so you elect to settle for the average roll. Taking 10 is especially useful in situations where a high roll doesn’t help. It can also speed up play in situ- AID ANOTHER ations where repeated rolls are necessary. Taking 10 is a good idea whenever you know the result will be a success.
+When you aren’t being threatened or distracted, you can take 10. Instead of rolling 1d20 for the check, calculate your result as if you had rolled a 10. For many routine tasks, taking 10 makes them automatically successful. Distractions or threats (such as combat) make it impossible for you to take 10. In most cases, taking 10 is purely a safety measure—you expect an average roll to succeed but fear a poor roll might fail, so you elect to settle for the average roll. Taking 10 is especially useful in situations where a high roll doesn’t help. It can also speed up play in situations where repeated rolls are necessary. Taking 10 is a good idea whenever you know the result will be a success.
 
 ## TAKING 20
 
-When you have plenty of time—2 minutes for a skill that can SKILL SYNERGY normally be checked in 1 round, one full-round action, or one standard action—you’re faced with no threats or distractions, and the skill being attempted carries no penalties for failure, you can take 20. In other words, you should roll a 20 on 1d20 if you roll enough times. Instead of rolling 1d20 for the check, just calculate your result as if you had rolled a 20.
+When you have plenty of time—2 minutes for a skill that can normally be checked in 1 round, one full-round action, or one standard action—you’re faced with no threats or distractions, and the skill being attempted carries no penalties for failure, you can take 20. In other words, you should roll a 20 on 1d20 if you roll enough times. Instead of rolling 1d20 for the check, just calculate your result as if you had rolled a 20.
 
 Taking 20 means you’re trying until you get it right, and it assumes that you fail many times before succeeding. Taking
 
+20 takes twenty times as long as making a single check would take.
+
 You can’t take 20 on any check that has consequences for failure. Since taking 20 assumes that you fail many times before succeeding, you would incur the consequences before completing the task if you did take 20. Common “take 20” skills include Escape Artist, Open Lock, and Search.
 
-a +5 circumstance bonus instead. To benefit, an ally must be within 30 feet of you, and you must be able to see and hear each other.
-
-Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, and Swim checks can be assisted in this way. The DM can rule other skills eligible in special circumstances.
-
-It’s possible for you to have two skills that work well together. Having 5 or more ranks in one skill gives you a +2 bonus on skill checks with each of its synergistic skills, as noted in the skill description. In some cases, this bonus applies only to specific uses of the skill in question, not to all checks. Some skills provide benefits on other checks, such as those required to use certain class features.
-
-20 takes twenty times as long as making a single check would take.
+## CASTER LEVEL CHECKS
 
 The normal take 10 and take 20 rules apply to skill and ability checks. Neither rule applies to caster level checks.
 
+# COMBINING EFFORT
+
 When multiple creatures try the same check at the same time for the same purpose, their efforts can overlap.
+
+## INDIVIDUAL EVENTS
 
 Often, several characters attempt some deed, and each succeeds or fails independently. For instance, the result of one character’s Climb check doesn’t influence the results of other characters’ Climb checks.
 
-in a task, you can accept a –4 penalty on your check to grant a +2 circumstance bonus on allies’ checks using the same skill to accomplish the same task. If you have 15 or more ranks in the skill, you can accept a –10 penalty on the check to grant
+If you have 5 or more ranks in a skill and are using that skill in a task, you can accept a –4 penalty on your check to grant a +2 circumstance bonus on allies’ checks using the same skill to accomplish the same task. If you have 15 or more ranks in the skill, you can accept a –10 penalty on the check to grant a +5 circumstance bonus instead. To benefit, an ally must be within 30 feet of you, and you must be able to see and hear each other.
+
+Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, and Swim checks can be assisted in this way. The DM can rule other skills eligible in special circumstances.
+
+## AID ANOTHER
 
 You can help another character achieve success on a check by making the same kind of check in a cooperative effort. See Aid Another, page 10.
 
-SCORE! to each skill modifier to come up with what I call a “skill score.” Getting players to take 10 can be like pulling teeth. John Saxon Wendell, a player in my campaign, wanted his elf cleric to climb down a narrow shaft in The Forge of Fury. So, with no prompting, he rolled . . . and failed. He complained that his heroic character shouldn’t have failed in that situation. He was right. He should’ve taken 10. In all fairness, though, he didn’t know he could—we were all new to 3rd Edition way back in early 2001. Listen and Spot checks too. Using them really speeds up play. I’ve made taking 10 easier in my games. Every player adds 10 —Chris Sims, editor
+## SKILL SYNERGY
 
-If the DC for a check in a nonstressful situation (and even some stressful situations) is below a PC’s score, that character succeeds without a check. This house rule is also useful for determining what a character knows readily—anything below the score in the relevant Knowledge skill. Information from DCs higher than the score require a normal check. Skill scores are useful for passive
+It’s possible for you to have two skills that work well together. Having 5 or more ranks in one skill gives you a +2 bonus on skill checks with each of its synergistic skills, as noted in the skill description. In some cases, this bonus applies only to specific uses of the skill in question, not to all checks. Some skills provide benefits on other checks, such as those required to use certain class features.
+
+## SCORE!
+
+Getting players to take 10 can be like pulling teeth. John Saxon Wendell, a player in my campaign, wanted his elf cleric to climb down a narrow shaft in The Forge of Fury. So, with no prompting, he rolled . . . and failed. He complained that his heroic character shouldn’t have failed in that situation. He was right. He should’ve taken 10. In all fairness, though, he didn’t know he could—we were all new to 3rd Edition way back in early 2001.
+
+I’ve made taking 10 easier in my games. Every player adds 10 to each skill modifier to come up with what I call a “skill score.” If the DC for a check in a nonstressful situation (and even some stressful situations) is below a PC’s score, that character succeeds without a check. This house rule is also useful for determining what a character knows readily—anything below the score in the relevant Knowledge skill. Information from DCs higher than the score require a normal check. Skill scores are useful for passive Listen and Spot checks too. Using them really speeds up play. —Chris Sims, editor
 
 # Concealment
 
@@ -1434,7 +1448,7 @@ Say it with me—D&D is a living game. It’s an exciting, vibrant, evolving, an
 
 Long live the living game! Long live D&D!
 
-## Cover EFFECTS OF COVER
+# Cover
 
 One of the best defenses available is cover. By taking cover, you can protect yourself from attacks, especially ranged attacks, and also from being spotted.
 
@@ -1442,23 +1456,27 @@ One of the best defenses available is cover. By taking cover, you can protect yo
 
 To determine whether your target has cover from your ranged attack, choose a corner of your square. If any line from this corner to any corner of the target’s square passes through a square or border that blocks line of effect or provides cover, or through a square occupied by a creature, the target has cover.
 
-When you make a melee attack against an adjacent target, Attacks of Opportunity your target has cover if any line from your square to the target’s square intersects a wall, including a low wall. When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining Hide Checks cover from ranged attacks.
+When you make a melee attack against an adjacent target, your target has cover if any line from your square to the target’s square intersects a wall, including a low wall. When making a melee attack against a target that isn’t adjacent to you (such as with a reach weapon), use the rules for determining cover from ranged attacks.
 
-Big Creatures Any creature that has a space larger than 5 feet (1 square) DIFFERENT FORMS OF COVER determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you. Improved Cover
+Big Creatures Any creature that has a space larger than 5 feet (1 square) determines cover against melee attacks slightly differently than smaller creatures do. Such a creature can choose any square that it occupies to determine if an opponent has cover against its melee attacks. Similarly, when making a melee attack against such a creature, you can pick any of the squares it occupies to determine if it has cover against you.
 
 Low Obstacles A low obstacle, such as a wall no higher than half your height, provides cover, but only to creatures within 30 feet (6 squares) of it. An attacker who is closer to the obstacle than the target is can ignore the cover.
 
-The DM can impose other penalties or restrictions on attacks, depending on the details of the cover. For example, to strike effectively through a narrow opening, you need to use a long piercing weapon, such as an arrow or a spear. A battleaxe just isn’t going to get through an arrow slit.
+## EFFECTS OF COVER
 
 Cover grants you a +4 bonus to AC, as well as a +2 bonus on Reflex saves against attacks that originate or burst out from a point on the other side of the cover from you. Spread effects extend around corners and thus negate this cover bonus (see Spread, page 134).
 
-You can’t make attacks of opportunity against an opponent with cover relative to you.
+The DM can impose other penalties or restrictions on attacks, depending on the details of the cover. For example, to strike effectively through a narrow opening, you need to use a long piercing weapon, such as an arrow or a spear. A battleaxe just isn’t going to get through an arrow slit.
 
-You can use cover to make a Hide check. Without cover, you usually need concealment to make a Hide check.
+Attacks of Opportunity You can’t make attacks of opportunity against an opponent with cover relative to you.
+
+Hide Checks You can use cover to make a Hide check. Without cover, you usually need concealment to make a Hide check.
+
+## DIFFERENT FORMS OF COVER
 
 Cover can be better or worse than described in Effects of Cover. Other forms of cover are detailed here. Regardless, multiple forms of cover don’t stack—only the best form of cover applies.
 
-In some cases, cover can provide a greater bonus to AC and Reflex saves. For instance, a creature peering around a corner or through an arrow slit has even better cover than a creature standing behind a low wall or an obstacle. In such situations, the DM can double the normal cover bonuses to AC and Reflex saves. A creature with this improved cover effectively
+Improved Cover In some cases, cover can provide a greater bonus to AC and Reflex saves. For instance, a creature peering around a corner or through an arrow slit has even better cover than a creature standing behind a low wall or an obstacle. In such situations, the DM can double the normal cover bonuses to AC and Reflex saves. A creature with this improved cover effectively
 
 gains improved evasion against any attack to which the Reflex save bonus applies. Furthermore, improved cover provides a +10 bonus on Hide checks.
 
@@ -1518,7 +1536,9 @@ A creature that has damage reduction (DR) ignores some of the hit point damage f
 
 Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as injury poison and injury disease. Attacks that deal no damage because of the target’s DR can’t distract a creature from concentrating.
 
-STACKING DAMAGE REDUCTION Ammunition fired from a projectile weapon that has an If a creature has damage reduction from more than one source, the two forms of damage reduction don’t stack. Instead, the creature gets the benefit of the best damage reduction that applies to a given situation.
+## STACKING DAMAGE REDUCTION
+
+If a creature has damage reduction from more than one source, the two forms of damage reduction don’t stack. Instead, the creature gets the benefit of the best damage reduction that applies to a given situation.
 
 ## OVERCOMING DAMAGE REDUCTION
 
@@ -1528,41 +1548,31 @@ Aligned Some damage reduction can be overcome by chaotic-, evil-, good-, or lawf
 
 Ammunition fired from a projectile weapon that has an alignment gains the alignment of that projectile weapon, in addition to any alignment the ammunition already has.
 
-Damage Type Bludgeoning, piercing, or slashing damage can overcome some damage reduction. A humble club, which deals blud- In these cases, the damage reduction is supernatural if geoning damage, overcomes DR such as 5/bludgeoning. This kind of damage reduction is extraordinary.
+Damage Type Bludgeoning, piercing, or slashing damage can overcome some damage reduction. A humble club, which deals bludgeoning damage, overcomes DR such as 5/bludgeoning. This kind of damage reduction is extraordinary.
 
-## EVOLUTION OF DR
+Epic Weapons that have a magical enhancement bonus of +6 or higher can overcome epic damage reduction. An “epic weapon” isn’t enough. This type of damage reduction is supernatural. If a creature has this kind of damage reduction, such as DR 5/epic, it also has the epic strike ability (see page 100).
 
-In prior editions of D&D, some monsters could only be hit by weapons with a certain magic bonus or better—anything less simply had no effect. It was a lot like a sign at an amusement park: “You must be at least this tall to fight this monster.” Damage reduction was a big improvement. It said you could hurt a monster with an inferior weapon, but you’d just do less damage. In practice, though, damage reduction values were so
+Ammunition fired from a projectile weapon that has an enhancement bonus of +6 or higher can overcome epic damage reduction.
 
-Weapons that have a magical enhancement bonus of +6 or higher can overcome epic damage reduction. An “epic weapon” isn’t enough. This type of damage reduction is supernatural. If a creature has this kind of damage reduction, such as DR 5/epic, it also has the epic strike ability (see page 100).
-
-Ammunition fired from a projectile weapon that has an enhancement bonus of +6 or higher can overcome epic
-
-A few kinds of damage reduction can be overcome by more than one factor. This kind of DR appears with the word “or” between qualities, such as DR 5/cold iron or good. A cold iron weapon or a good-aligned weapon can overcome such DR. Other forms of damage reduction can be overcome only by attacks that combine qualities. This kind of DR appears with the word “and” between qualities, such as DR 5/silver and good. A weapon that falls into one category
-
-In the 3.5 revision, we made damage reduction more flavorful and easier to overcome. With a variety of methods to overcome DR, special materials and weapon types became more important. And we lowered damage reduction numbers so you have a hope of dealing damage even without the right weapon.
-
-—James Wyatt, designer
-
-Epic
-
-damage reduction.
-
-Magic When magic can overcome a creature’s damage reduction, a weapon that has a +1 or higher magical enhancement bonus is required. If a creature has this kind of damage reduction, such as DR 5/magic, it also has the magic strike ability (see page 101). This kind of damage reduction is supernatural.
-
-enhancement bonus of +1 or higher is treated as magic for the purpose of overcoming damage reduction.
+Magic When magic can overcome a creature’s damage reduction, a weapon that has a +1 or higher magical enhancement bonus is required. If a creature has this kind of damage reduction, such as DR 5/magic, it also has the magic strike ability (see page 101). This kind of damage reduction is supernatural. Ammunition fired from a projectile weapon that has an enhancement bonus of +1 or higher is treated as magic for the purpose of overcoming damage reduction.
 
 Nothing When a DR entry has a dash after the slash, such as DR 5/—, no weapon can overcome it. Insurmountable damage reduction is extraordinary.
 
 Special Material A special material, such as adamantine, alchemical silver, or cold iron, is required to overcome other forms of damage reduction. For example, potent fey have DR that can be overcome only by cold iron. Damage reduction that can be overcome only by adamantine is extraordinary; DR that can be overcome only by cold iron or alchemical silver is supernatural.
 
-Special Situations
+Special Situations A few kinds of damage reduction can be overcome by more than one factor. This kind of DR appears with the word “or” between qualities, such as DR 5/cold iron or good. A cold iron weapon or a good-aligned weapon can overcome such DR. Other forms of damage reduction can be overcome only by attacks that combine qualities. This kind of DR appears with the word “and” between qualities, such as DR 5/silver and good. A weapon that falls into one category but not the other is of no help in overcoming such damage reduction—the weapon must have all the indicated qualities to be effective.
 
-but not the other is of no help in overcoming such damage reduction—the weapon must have all the indicated qualities to be effective.
+In these cases, the damage reduction is supernatural if any quality required to overcome it is considered part of a supernatural form of DR. Otherwise, the damage reduction is extraordinary.
 
-any quality required to overcome it is considered part of a supernatural form of DR. Otherwise, the damage reduction is extraordinary.
+## EVOLUTION OF DR
 
-high that it was very difficult to damage a monster without the right weapon.
+In prior editions of D&D, some monsters could only be hit by weapons with a certain magic bonus or better—anything less simply had no effect. It was a lot like a sign at an amusement park: “You must be at least this tall to fight this monster.”
+
+Damage reduction was a big improvement. It said you could hurt a monster with an inferior weapon, but you’d just do less damage. In practice, though, damage reduction values were so high that it was very difficult to damage a monster without the right weapon.
+
+In the 3.5 revision, we made damage reduction more flavorful and easier to overcome. With a variety of methods to overcome DR, special materials and weapon types became more important. And we lowered damage reduction numbers so you have a hope of dealing damage even without the right weapon.
+
+—James Wyatt, designer
 
 # Damage Types
 
@@ -1967,27 +1977,27 @@ The reason I do this is because making these checks isn’t any fun outside comb
 
 —Logan Bonner, editor
 
-# Etherealness SENSING
+# Etherealness
 
 Certain creatures can or do exist on the Ethereal Plane. While on the Ethereal Plane, a creature is called ethereal. Unlike incorporeal creatures, ethereal creatures aren’t present on the Material Plane.
 
-## HARMING TRAITS
+## TRAITS
 
-Ethereal creatures are invisible, inaudible, insubstantial, and scentless to creatures on the Material Plane. Most magical attacks have no effect on them. An ethereal creature can see and hear into the Material Plane in a 60-foot radius, though material objects block sight and sound as they would for a creature on the Material Plane. An ethereal creature inside an object on the Material Plane can’t see. Creatures and objects on the Material Plane look gray, indistinct, and ghostly to ENVIRONMENT a creature on the Ethereal Plane. An ethereal creature can’t affect the Material Plane, not even magically. An ethereal creature, however, interacts with other ethereal creatures and objects the way material creatures interact with material creatures and objects.
+Ethereal creatures are invisible, inaudible, insubstantial, and scentless to creatures on the Material Plane. Most magical attacks have no effect on them. An ethereal creature can see and hear into the Material Plane in a 60-foot radius, though material objects block sight and sound as they would for a creature on the Material Plane. An ethereal creature inside an object on the Material Plane can’t see. Creatures and objects on the Material Plane look gray, indistinct, and ghostly to a creature on the Ethereal Plane. An ethereal creature can’t affect the Material Plane, not even magically. An ethereal creature, however, interacts with other ethereal creatures and objects the way material creatures interact with material creatures and objects.
 
 Ghosts Ghosts have a power called manifestation that allows them to appear on the Material Plane as incorporeal creatures. Still, they’re on the Ethereal Plane, and another ethereal creature can interact normally with a manifesting ghost.
 
-the Ethereal Plane, so that a wall of force blocks an ethereal creature, and a magic missile can strike one, provided the spellcaster can see the ethereal target. Gaze attacks and abjurations also extend from the Material Plane to the Ethereal Plane. None of these effects extend from the Ethereal Plane
-
-Ethereal creatures move in any direction (including up or down) at will. They don’t need to walk on the ground, and material objects don’t block them. They pass through and operate in water as easily as air. Ethereal creatures can’t fall
+## SENSING
 
 See invisibility and true seeing reveal ethereal creatures. Even if a creature on the Material Plane can see an ethereal creature, the ethereal creature is on another plane.
 
-A force effect originating on the Material Plane extends onto
+## HARMING
 
-to the Material Plane.
+A force effect originating on the Material Plane extends onto the Ethereal Plane, so that a wall of force blocks an ethereal creature, and a magic missile can strike one, provided the spellcaster can see the ethereal target. Gaze attacks and abjurations also extend from the Material Plane to the Ethereal Plane. None of these effects extend from the Ethereal Plane to the Material Plane.
 
-or take falling damage.
+## ENVIRONMENT
+
+Ethereal creatures move in any direction (including up or down) at will. They don’t need to walk on the ground, and material objects don’t block them. They pass through and operate in water as easily as air. Ethereal creatures can’t fall or take falling damage.
 
 # Falling
 
@@ -2663,11 +2673,17 @@ An encounter can begin in one of three situations. When the DM decides it’s po
 
 ## SURPRISE ROUND
 
-If some but not all the combatants are aware of their opponents, a surprise round happens before regular rounds begin. Any combatants aware of the opponents can act during the surprise round, so they make initiative checks. In initiative order (highest to lowest), combatants who started the battle aware of their opponents can act. They’re restricted to a single standard action or move action during the surprise round. They can also take free actions during the surprise round, at the DM’s discretion. an action ahead of everyone else (because the encounter Combatants who are unaware at the start of battle don’t has already started), they go first to simulate their advanget to act during the surprise round. Unaware combatants tage. This happens whether the other sides are aware of are flat-footed. the newcomers or not. If no one or everyone is surprised, the surprise round doesn’t occur. means that those who had the highest initiative check
+If some but not all the combatants are aware of their opponents, a surprise round happens before regular rounds begin. Any combatants aware of the opponents can act during the surprise round, so they make initiative checks. In initiative order (highest to lowest), combatants who started the battle aware of their opponents can act. They’re restricted to a single standard action or move action during the surprise round. They can also take free actions during the surprise round, at the DM’s discretion.
 
-One Side Aware batants to have an opportunity to react to them. This is In this case, the DM determines how much time the aware an important advantage for those who have high places side has before the unaware side can react. Sometimes, the in the initiative order. unaware side has no time to do anything before the aware side gets a chance to act. The aware side gets a surprise NEWCOMERS UNAWARE round. After that, both sides make initiative checks to determine the order in which the combatants act. Other times, the aware side has a few rounds to prepare. The DM tracks time in rounds at this point to determine how much the aware combatants can accomplish. Once the two sides can interact, the aware combatants receive a surprise round.
+Combatants who are unaware at the start of battle don’t get to act during the surprise round. Unaware combatants are flat-footed.
 
-If the aware side alerts the unaware side before the two can interact, then both sides are treated as aware. SIMULTANEOUS ACTIVITY Some on Both Sides Aware In this case, only the combatants that are aware can act. These creatures receive a surprise round.
+If no one or everyone is surprised, the surprise round doesn’t occur.
+
+One Side Aware In this case, the DM determines how much time the aware side has before the unaware side can react. Sometimes, the unaware side has no time to do anything before the aware side gets a chance to act. The aware side gets a surprise round. After that, both sides make initiative checks to determine the order in which the combatants act. Other times, the aware side has a few rounds to prepare. The DM tracks time in rounds at this point to determine how much the aware combatants can accomplish. Once the two sides can interact, the aware combatants receive a surprise round.
+
+If the aware side alerts the unaware side before the two can interact, then both sides are treated as aware.
+
+Some on Both Sides Aware In this case, only the combatants that are aware can act. These creatures receive a surprise round.
 
 # NEW COMBATANTS
 
@@ -2675,24 +2691,26 @@ If, in the course of a battle between two sides, another group enters the battle
 
 ## NEWCOMERS AWARE
 
-If any (or all) of the newcomers are aware of one or both of the sides in a battle, they take their actions before anyone
+If any (or all) of the newcomers are aware of one or both of the sides in a battle, they take their actions before anyone else. In effect, they go first in the initiative sequence. Their initiative check result is considered to be 1 higher than the highest initiative check result among the original participants in the encounter. If differentiation is needed for the actions of the newcomers, they act in order of their Dexterity scores, highest to lowest. The reason for this rule is twofold.
 
-## FIXING INITIATIVE
+- Since they’re aware, but no way exists for them to take an action ahead of everyone else (because the encounter has already started), they go first to simulate their advantage. This happens whether the other sides are aware of the newcomers or not.
+- Placing the newcomers at the beginning of the round means that those who had the highest initiative check results prior to the newcomers’ arrival are the first combatants to have an opportunity to react to them. This is an important advantage for those who have high places in the initiative order.
 
-Fixing 2nd Edition’s initiative system was a priority for the 3rd Edition design team. 2nd Edition’s system effectively made you system such as the one that appeared in Player’s Option: go around the table two times per round. Each player had to Combat and Tactics, but ultimately Jonathan Tweet brought the first declare an intended action, and then resolve the declared winning solution with him when he joined the 3rd Edition design actions—many of which became impossible due to events in team. I wasn’t sure about it at first, but a couple of playtests the combat. Initiative modifiers for different weapons and spells quickly demonstrated the superiority of Jonathan’s cyclical caused this “first declare, then resolve” system. Plus, it was an initiative system. It’s twice as fast as the 2nd Edition system, it example of a “low is good” roll in the system, and we wanted saves a roll each round, and it’s absolutely fair. to get rid of those. —Rich Baker, designer
-
-else. In effect, they go first in the initiative sequence. Their initiative check result is considered to be 1 higher than the highest initiative check result among the original participants in the encounter. If differentiation is needed for the actions of the newcomers, they act in order of their Dexterity scores, highest to lowest. The reason for this rule is twofold.
-
-- Since they’re aware, but no way exists for them to take
-- Placing the newcomers at the beginning of the round
-
-results prior to the newcomers’ arrival are the first com-
+## NEWCOMERS UNAWARE
 
 If any or all of the newcomers aren’t aware of the other sides when they enter the encounter, the newcomers still come into play at the beginning of the round, but they make initiative checks normally. If one of the other combatants involved in the encounter has a higher initiative check result than one or more of the newcomers, that combatant can react to those newcomers before they can act.
 
+# SIMULTANEOUS ACTIVITY
+
 When playing out a combat scene or some other activity for which time is measured in rounds, remember that all the combatants’ actions occur simultaneously. The combatants’ acting in turn according to the initiative count is a situation necessary for order in game play, but it’s an abstraction. This sequential order of play can lead to situations when something significant happens to a combatant at the end of that creature’s turn but before other creatures have acted in the same round. It’s up to the DM whether other combatants who have yet to act during the round can react to an event that happens to another combatant in this way.
 
-We experimented briefly with using a “category” initiative
+## FIXING INITIATIVE
+
+Fixing 2nd Edition’s initiative system was a priority for the 3rd Edition design team. 2nd Edition’s system effectively made you go around the table two times per round. Each player had to first declare an intended action, and then resolve the declared actions—many of which became impossible due to events in the combat. Initiative modifiers for different weapons and spells caused this “first declare, then resolve” system. Plus, it was an example of a “low is good” roll in the system, and we wanted to get rid of those.
+
+We experimented briefly with using a “category” initiative system such as the one that appeared in Player’s Option: Combat and Tactics, but ultimately Jonathan Tweet brought the winning solution with him when he joined the 3rd Edition design team. I wasn’t sure about it at first, but a couple of playtests quickly demonstrated the superiority of Jonathan’s cyclical initiative system. It’s twice as fast as the 2nd Edition system, it saves a roll each round, and it’s absolutely fair.
+
+—Rich Baker, designer
 
 # Injury, Healing, and Death
 
@@ -2846,33 +2864,35 @@ Condition DC Modifier Per day since death +5
 
 ## REVIVING THE DEAD
 
-Bringing someone back from the dead usually means retrieving the soul and returning it to the body. Several spells have the power to restore slain creatures to life. Constructs, elementals, outsiders, and undead creatures can’t usually be returned to life. Magic can’t bring back a creature that has True resurrection, like resurrection, can be cast on a creature died of old age.
+Bringing someone back from the dead usually means retrieving the soul and returning it to the body. Several spells have the power to restore slain creatures to life. Constructs, elementals, outsiders, and undead creatures can’t usually be returned to life. Magic can’t bring back a creature that has died of old age.
 
 Raise dead has a number of limitations. The caster can raise only creatures that have been dead up to one day per caster level. Casting time is 1 minute. The spell leaves a creature with a number of hit points equal to its Hit Dice, but the body of the raised creature must be whole—raise dead doesn’t regenerate missing body parts. A creature that died with spells prepared has a 50% chance of losing any given spell upon being raised as if that spell had been cast. A spontaneous spellcaster has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell. Paying someone to cast raise dead costs 450 gp (assuming a 9th-level caster) plus 5,000 gp for diamonds.
 
-Revivify (Spell Compendium 176) brings back a dead creature if cast within 1 round of that creature’s death. Casting time is 1 standard action. It works like raise dead, with the same restrictions, except a creature suffers no level loss, no Con- This level loss or Constitution loss can’t be repaired by any stitution loss, and no loss of spells or spell slots. The raised creature returns to life at –1 hit point and stable. Diamonds worth 1,000 gp are required as material components.
+Revivify (Spell Compendium 176) brings back a dead creature if cast within 1 round of that creature’s death. Casting time is 1 standard action. It works like raise dead, with the same restrictions, except a creature suffers no level loss, no Constitution loss, and no loss of spells or spell slots. The raised creature returns to life at –1 hit point and stable. Diamonds worth 1,000 gp are required as material components.
 
 Reincarnate brings back creatures that have been dead one week or less—in entirely new bodies. Casting time is 10 minutes. The former body need not be whole, but the subject of the spell faces the normal consequences of revival (see below). Paying someone to cast reincarnate costs 280 gp (assuming a 7th-level caster) plus 1,000 gp for oils and unguents to be spread on the remains, making it the least expensive option. The drawback is that the player has no control over the form assumed, and the revived creature might no longer be welcome in civilized society.
 
-Resurrection must be cast within 10 years per caster level of the time of death. It works as long as some small portion of the creature’s body still exists. Casting time is 10 minutes. It heals the creature completely when cast, but the creature suffers the same level loss or Constitution
+Resurrection must be cast within 10 years per caster level of the time of death. It works as long as some small portion of the creature’s body still exists. Casting time is 10 minutes. It heals the creature completely when cast, but the creature suffers the same level loss or Constitution loss as with raise dead. Resurrection can resurrect someone who has been turned into an undead creature and then destroyed. Paying someone to cast resurrection costs 910 gp (assuming a 13th-level caster) plus 10,000 gp for diamonds and holy water.
 
-## DEATH PENALTY
-
-I’m a strong supporter of character death, provided it unfolds naturally and heroically. I don’t endorse the deliberate killing of player characters even when they deserve it, and I don’t derive much satisfaction from ignominious or nonheroic deaths, such as when a character blunders into a death trap or is murdered in his sleep by a wandering monster. D&D campaigns benefit from the stories that arise when characters perish in glorious battle or sacrifice themselves for a great cause. They add realism to the campaign without necessarily spelling the end of it. Sadly, death isn’t the worst thing that can happen to a character in the D&D game. (That distinction falls to level loss, which totally sucks and is best avoided at all costs.) At its best, death might inspire the player to create a new character. At its worst, it’s a costly inconvenience that keeps one player out of the game until his buddies spend the party’s gold to cast a true —Christopher Perkins, D&D Design Manager
-
-loss as with raise dead. Resurrection can resurrect someone who has been turned into an undead creature and then destroyed. Paying someone to cast resurrection costs 910 gp (assuming a 13th-level caster) plus 10,000 gp for diamonds and holy water.
-
-that has been dead for up to 10 years per caster level. No part of the deceased is required for the spell. Casting time is 10 minutes. True resurrection restores a creature completely, with no loss of level or Constitution. This spell can also resurrect elementals or outsiders, as well as someone who has been turned into an undead creature and then destroyed. Paying someone to cast true resurrection costs 1,530 gp (assuming a 17th-level caster) plus 25,000 gp for diamonds and holy water.
+True resurrection, like resurrection, can be cast on a creature that has been dead for up to 10 years per caster level. No part of the deceased is required for the spell. Casting time is 10 minutes. True resurrection restores a creature completely, with no loss of level or Constitution. This spell can also resurrect elementals or outsiders, as well as someone who has been turned into an undead creature and then destroyed. Paying someone to cast true resurrection costs 1,530 gp (assuming a 17th-level caster) plus 25,000 gp for diamonds and holy water.
 
 Consequences of Revival Any creature brought back to life usually loses one level of experience (or one Hit Die), unless brought back with true resurrection. If the creature was 1st level or had only one Hit Die at the time of death, it permanently loses 2 points of Constitution instead of losing a level.
 
-mortal means, even wish or miracle. To regain the lost level, a revived character can earn experience through further adventuring. The revived character can improve Constitution normally using level-based ability score increases (at 4th, 8th, 12th, 16th, and 20th level).
+This level loss or Constitution loss can’t be repaired by any mortal means, even wish or miracle. To regain the lost level, a revived character can earn experience through further adventuring. The revived character can improve Constitution normally using level-based ability score increases (at 4th, 8th, 12th, 16th, and 20th level).
 
 Preventing Revival Enemies can take steps to make it more difficult for a creature to be returned from the dead. Keeping the body prevents others from using raise dead or resurrection to restore the slain creature to life. Casting trap the soul prevents any sort of revivification unless the soul is first released.
 
 Refusing to Be Revived A soul can’t be returned to life if it doesn’t wish to be. A soul knows the name, alignment, and patron deity of the creature attempting to return it to its body. It can refuse to return on that basis.
 
-resurrection spell. (Raise dead and resurrection don’t cut it, folks. Save these spells for NPCs and cohorts.) In my opinion, character death became much more tolerable with the addition of the revivify spell, which first appeared in Miniatures Handbook and has since migrated to the Spell Compendium supplement. Any party that isn’t packing revivify scrolls is woefully underequipped. How does the spell work? When a character dies, the party cleric has 1 round to reach the corpse and cast this spell, restoring the character’s life with no long-term penalties. The spell gives DMs a license to build tough encounters without guilt while simultaneously arming players with the means to undo the effects of an unfortunate die roll or missed saving throw. It has made character death a fun and exciting occurrence in my D&D campaign.
+## DEATH PENALTY
+
+I’m a strong supporter of character death, provided it unfolds naturally and heroically. I don’t endorse the deliberate killing of player characters even when they deserve it, and I don’t derive much satisfaction from ignominious or nonheroic deaths, such as when a character blunders into a death trap or is murdered in his sleep by a wandering monster. D&D campaigns benefit from the stories that arise when characters perish in glorious battle or sacrifice themselves for a great cause. They add realism to the campaign without necessarily spelling the end of it.
+
+Sadly, death isn’t the worst thing that can happen to a character in the D&D game. (That distinction falls to level loss, which totally sucks and is best avoided at all costs.) At its best, death might inspire the player to create a new character. At its worst, it’s a costly inconvenience that keeps one player out of the game until his buddies spend the party’s gold to cast a true resurrection spell. (Raise dead and resurrection don’t cut it, folks. Save these spells for NPCs and cohorts.)
+
+In my opinion, character death became much more tolerable with the addition of the revivify spell, which first appeared in Miniatures Handbook and has since migrated to the Spell Compendium supplement. Any party that isn’t packing revivify scrolls is woefully underequipped. How does the spell work? When a character dies, the party cleric has 1 round to reach the corpse and cast this spell, restoring the character’s life with no long-term penalties. The spell gives DMs a license to build tough encounters without guilt while simultaneously arming players with the means to undo the effects of an unfortunate die roll or missed saving throw. It has made character death a fun and exciting occurrence in my D&D campaign.
+
+—Christopher Perkins, D&D Design Manager
 
 # Invisibility
 
@@ -2914,7 +2934,7 @@ If a creature tries to attack an invisible target whose location hasn’t been p
 
 An invisible attacker gains a +2 bonus on attack rolls against opponents that can’t see it. Opponents are denied
 
-their Dexterity bonuses to AC against an invisible attacker’s An invisible target in the water displaces water, revealing attacks.
+their Dexterity bonuses to AC against an invisible attacker’s attacks.
 
 Invisible creatures can’t use gaze attacks.
 
@@ -2926,25 +2946,25 @@ An invisible burning torch still gives off light, as does an invisible object th
 
 Invisible creatures leave tracks. They can be tracked normally. Footprints in sand, mud, or other soft surfaces can give enemies clues to an invisible creature’s location.
 
+An invisible target in the water displaces water, revealing its location. The invisible target is still hard to see and benefits from concealment.
+
+## OTHER CONSIDERATIONS
+
+A few creatures are invisible in combination with other factors. Ethereal creatures are invisible. Since ethereal creatures aren’t materially present, Spot checks, Listen checks, Scent, Blind-Fight, and blindsight don’t help locate them. Incorporeal creatures can be invisible. Blind-Fight, blindsight, and scent don’t help creatures find or attack invisible, incorporeal creatures, but Spot checks can help. Listen checks don’t help to locate an invisible, incorporeal creature unless that creature wants to be heard.
+
 ## GRELL FOOD
 
 Ah, invisibility! That secure haven. When you first gain access to it, you’re sure that no monster, no matter how foul, could possibly detect you under your warm safety blanket. Enter the grell.
 
 I was playing a rogue/fighter in a playtest of Return to the Temple of Elemental Evil, run by Dave Noonan. We had cleared the infamous moat house and reached the well room. For those who haven’t played this adventure, this room features a hole in the floor that descends into darkness. If you move through the story too slowly, which our group had, the rope for the well has been cut, although coils of it still remain at the top.
 
-The party’s decision, recommended by our wizard (played by Jesse Decker), was to cast spider climb and invisibility on my character, he being the sneakiest of our crew. I would then climb through the hole and scout out a bit. I was wary of this —Chris Thomasson, editor
-
-its location. The invisible target is still hard to see and benefits from concealment.
-
-## OTHER CONSIDERATIONS
-
-A few creatures are invisible in combination with other factors. Ethereal creatures are invisible. Since ethereal creatures aren’t materially present, Spot checks, Listen checks, Scent, Blind-Fight, and blindsight don’t help locate them. Incorporeal creatures can be invisible. Blind-Fight, blindsight, and scent don’t help creatures find or attack invisible, incorporeal creatures, but Spot checks can help. Listen checks don’t help to locate an invisible, incorporeal creature unless that creature wants to be heard.
-
-plan, since I knew the fate that often befalls “scouts” in D&D. Nevertheless, I agreed and proceeded downward.
+The party’s decision, recommended by our wizard (played by Jesse Decker), was to cast spider climb and invisibility on my character, he being the sneakiest of our crew. I would then climb through the hole and scout out a bit. I was wary of this plan, since I knew the fate that often befalls “scouts” in D&D. Nevertheless, I agreed and proceeded downward.
 
 I made it just far enough into the room to be more than one quick yank from safety when the grell struck. Of course, with its blindsight, it knew exactly where I was, invisibility or no. I think I made the first two saves, but failed the third. Up at the top of the well, the rope quivered, jerked once, then went slack.
 
 Who painted the big bull’s-eye on Grell Food’s back? Maybe he was doomed because he was Monkey Grip wielding a mercurial greatsword. Who knows? Mr. Noonan only smirks a bit whenever he hears this story retold—as does Jesse, now that I think about it. But the lesson I learned that day was that no matter how warm your blanket, or how well it covers you, there are things that will tear it right off you and devour you alive.
+
+—Chris Thomasson, editor
 
 # Language
 
@@ -3046,23 +3066,23 @@ Using Distant Illumination: Observers outside the illumination radius of a light
 
 # Line of Effect
 
-Line of effect tells you whether an effect, such as an explosion, can reach a particular target. A line of effect is a straight, unblocked path that indicates what an ability, effect, or spell can affect. A solid barrier cancels line of effect. Fog, darkness, and other factors that limit normal sight don’t block An otherwise solid barrier with a hole of at least 1 square line of effect.
+Line of effect tells you whether an effect, such as an explosion, can reach a particular target. A line of effect is a straight, unblocked path that indicates what an ability, effect, or spell can affect. A solid barrier cancels line of effect. Fog, darkness, and other factors that limit normal sight don’t block line of effect.
 
-You must have line of effect to any target that you cast a spell on or to any space in which you wish to create an effect. You must have line of effect to the point of origin of any spell you cast, such as the center of a fireball. A burst,
+You must have line of effect to any target that you cast a spell on or to any space in which you wish to create an effect. You must have line of effect to the point of origin of any spell you cast, such as the center of a fireball. A burst, cone, cylinder, or emanation spell affects only an area, creatures, or objects to which it has line of effect from its origin—a spherical burst’s center point, a cone-shaped burst’s starting point, a cylinder’s circle, or an emanation’s point of origin.
+
+An otherwise solid barrier with a hole of at least 1 square foot through it doesn’t block a spell’s line of effect. Such an opening means that the 5-foot length of wall containing the hole is no longer considered a barrier for the purpose of a spell’s line of effect.
 
 ## OUT OF SIGHT? NO PROBLEM!
 
-Line of effect is a rules-y term that is related to the line of sight concept. If you can draw a straight line between the origin point of an effect (usually a spell) and the target square, then the effect can occur. This means that the effect, whether it’s a magical effect or a ranged attack, can travel unimpeded from one point to another. One of the most important parts of understanding the line In many situations, line of effect is exactly like line of sight; however, there are exceptions. There’s a list of effects, such as darkness, invisibility, blindness, and similar effects that interfere with line of sight without breaking line of effect. Knowing the difference between line of effect being blocked and line of sight being blocked can matter hugely in certain situations. For example, moving into darkness will hinder most ranged attackers by imposing a 50% miss chance even if they guess the correct square to aim at. However, it will do nothing to prevent a fireball from affecting you.
+Line of effect is a rules-y term that is related to the line of sight concept. If you can draw a straight line between the origin point of an effect (usually a spell) and the target square, then the effect can occur. This means that the effect, whether it’s a magical effect or a ranged attack, can travel unimpeded from one point to another.
 
-There is also a small set of effects, usually magical, such as wall of force, that impair line of effect but not line of sight. These effects can generally be described as transparent barriers—they —Jesse Decker, D&D Development Manager
+In many situations, line of effect is exactly like line of sight; however, there are exceptions. There’s a list of effects, such as darkness, invisibility, blindness, and similar effects that interfere with line of sight without breaking line of effect. Knowing the difference between line of effect being blocked and line of sight being blocked can matter hugely in certain situations. For example, moving into darkness will hinder most ranged attackers by imposing a 50% miss chance even if they guess the correct square to aim at. However, it will do nothing to prevent a fireball from affecting you.
 
-cone, cylinder, or emanation spell affects only an area, creatures, or objects to which it has line of effect from its origin—a spherical burst’s center point, a cone-shaped burst’s starting point, a cylinder’s circle, or an emanation’s point of origin.
+There is also a small set of effects, usually magical, such as wall of force, that impair line of effect but not line of sight. These effects can generally be described as transparent barriers—they are not a barrier to sight, but physical objects and magical energy cannot pass through them. Even a simple glass window can block line of effect but still allow line of sight, although of course it might be relatively simple to disable such a fragile barrier and restore line of effect.
 
-foot through it doesn’t block a spell’s line of effect. Such an opening means that the 5-foot length of wall containing the hole is no longer considered a barrier for the purpose of a spell’s line of effect.
+One of the most important parts of understanding the line of effect rules, and therefore making correct decisions during combat encounters, is how to determine the point of origin of an effect. For ranged attacks and other effects that originate from a creature, the point of origin is any corner of any square that the creature occupies. For area effects, such as fireball, the line of effect originates from the corner of any square within the spell’s range. One of the most important implications of this rule is that many creatures can use well-placed area spells and abilities to effectively reach foes hidden around corners or behind total cover, because the area defined by the effect traces line of effect from its point of origin rather than from the creature itself.
 
-are not a barrier to sight, but physical objects and magical energy cannot pass through them. Even a simple glass window can block line of effect but still allow line of sight, although of course it might be relatively simple to disable such a fragile barrier and restore line of effect.
-
-of effect rules, and therefore making correct decisions during combat encounters, is how to determine the point of origin of an effect. For ranged attacks and other effects that originate from a creature, the point of origin is any corner of any square that the creature occupies. For area effects, such as fireball, the line of effect originates from the corner of any square within the spell’s range. One of the most important implications of this rule is that many creatures can use well-placed area spells and abilities to effectively reach foes hidden around corners or behind total cover, because the area defined by the effect traces line of effect from its point of origin rather than from the creature itself.
+—Jesse Decker, D&D Development Manager
 
 # Line of Sight
 
@@ -4295,7 +4315,7 @@ Hardness and Hit Points table.
 
 | Substance | Hardness | hp1 |
 | --- | --- | --- |
-| Paper or cloth<br>Rope | 0<br>0 | 2<br>2 |
+| Paper or cloth<br>the Rope | 0<br>0 | 2<br>2 |
 | Glass | 1 | 1 |
 | Ice | 0 | 3 |
 | Leather or hide | 2 | 5 |
@@ -4413,21 +4433,9 @@ Contact Merely touching this type of poison necessitates a saving throw. A weapo
 
 Ingested Ingested poisons are virtually impossible to utilize in a combat situation. One could administer a poison to an unconscious creature, or dupe someone into drinking or eating something poisoned. Assassins and other characters use ingested poisons outside combat.
 
-## POISONOUS SIMULATION
-
-In earlier editions of D&D, poison killed you outright or had a chance to kill you or deal you a lot of damage—even on a successful saving throw. In D&D’s 3rd Edition, poison became a subtler, scarier effect. It dealt ability damage, of which only half was likely to affect a victim during a particular battle. The idea to split up poison’s full effect grew out of the desire to model how a real-world poison works. Poison isn’t an all-or-nothing spike. It’s something you worry about the
-
-This type of poison must be delivered through a wound. If a creature has sufficient damage reduction to avoid taking any damage from the attack, the poison doesn’t affect it. Traps that cause damage from weapons, needles, and the like sometimes contain injury poisons.
-
-Someone can use the Heal skill to tend a single creature that is going to take more damage or suffer some other effect from being poisoned. Every time the poisoned creature makes a saving throw against the poison, the healer makes a Heal
-
-As a player who enjoys rogue characters, I’ve noticed I’ve become less and less interested in using poison. Why? Because poison in the hands of a player character plays differently than poison from a monster. When a PC poisons an opponent during a fight, the fight often concludes before the second part of the poison has a chance to affect that foe. So poison is really only half as effective for a player character. Ouch.
-
-—Bruce R. Cordell, designer
-
 Inhaled Inhaled poisons are usually contained in fragile containers. They can be thrown as a ranged attack with a range increment of 10 feet. When the container strikes a hard surface (or is struck hard), it releases its poison. One dose spreads to fill the volume of a 10-foot cube. Each creature within the area must make a saving throw. Holding one’s breath is ineffective against inhaled poisons; they affect the nasal membranes, tear ducts, and other parts of the body.
 
-Injury
+Injury This type of poison must be delivered through a wound. If a creature has sufficient damage reduction to avoid taking any damage from the attack, the poison doesn’t affect it. Traps that cause damage from weapons, needles, and the like sometimes contain injury poisons.
 
 ## BUYING POISON
 
@@ -4439,13 +4447,21 @@ Unless otherwise noted, a creature has a 5% chance of exposing itself to a poiso
 
 ## TREATING POISON
 
-check. The poisoned creature uses the Heal check result or a saving throw result, whichever is higher.
+Someone can use the Heal skill to tend a single creature that is going to take more damage or suffer some other effect from being poisoned. Every time the poisoned creature makes a saving throw against the poison, the healer makes a Heal check. The poisoned creature uses the Heal check result or a saving throw result, whichever is higher.
 
 ## POISON IMMUNITIES
 
 A creature that has a natural poison special attack is immune to its own poison and the poison of others of its kind. Other creatures can be immune to poison according to their description or type.
 
-whole time it’s around. “Hey, I feel sick—I think I’ve been poisoned!”
+## POISONOUS SIMULATION
+
+In earlier editions of D&D, poison killed you outright or had a chance to kill you or deal you a lot of damage—even on a successful saving throw. In D&D’s 3rd Edition, poison became a subtler, scarier effect. It dealt ability damage, of which only half was likely to affect a victim during a particular battle.
+
+The idea to split up poison’s full effect grew out of the desire to model how a real-world poison works. Poison isn’t an all-or-nothing spike. It’s something you worry about the whole time it’s around. “Hey, I feel sick—I think I’ve been poisoned!”
+
+As a player who enjoys rogue characters, I’ve noticed I’ve become less and less interested in using poison. Why? Because poison in the hands of a player character plays differently than poison from a monster. When a PC poisons an opponent during a fight, the fight often concludes before the second part of the poison has a chance to affect that foe. So poison is really only half as effective for a player character. Ouch.
+
+—Bruce R. Cordell, designer
 
 # Ready
 
@@ -4457,17 +4473,23 @@ Readying is a standard action that doesn’t provoke attacks of opportunity, tho
 
 You can ready a standard action, a move action, a swift action, or a free action. To do so, you must specify what you want to do and the conditions under which you will do so. Then, any time before your next turn, you can take the readied action in response to those conditions. The action occurs just before whatever triggers it. If the triggering condition is part of another creature’s activities, you interrupt that creature’s turn. Assuming the interrupted creature is still capable of doing so, it continues its turn once you complete your readied action.
 
-## READY WISELY
-
-If delay is about waiting for circumstances to determine your action, ready is about choosing the circumstances that trigger your action. But what if that circumstance doesn’t happen? Think of a ready action like a basic computer program: if this happens, then this occurs. As anyone who works with computers knows, the “garbage in, garbage out” rule always applies. If you’re not specific enough with your proposed ready action, then your result might not be exactly what you hoped for. And if you’re too specific, the condition might not be met and you’ve —Michele Carter, editor lost a round’s worth of actions.
-
 Movement and Readying You can take a 5-foot step as part of your readied action, but only if you don’t otherwise move any distance during the round.
 
 ## CONSEQUENCES OF READYING
 
 When you take your readied action, your new initiative count changes to the one on which you acted. You act immediately before any creature whose activities triggered your readied action. Your initiative count is lower for the rest of the combat if you acted later in the same round during which you decided to ready. If you take your readied action in the round after the one during which you chose to ready, but before your original initiative count comes up, your initiative count rises to the one on which you acted for the rest of the combat. You don’t get the turn that would have occurred on your original initiative count.
 
-Use ready sparingly, only when you’re certain that the triggering event will occur and that you’re willing to follow through on your readied action. If you’re not absolutely sure that the orc shaman you’re talking to is just waiting for the rest of his tribe to show up, maybe it’s best not to ready an attack until you’re certain about his intentions. But if you are, and you’re willing to take the consequences, ready away!
+## READY WISELY
+
+If delay is about waiting for circumstances to determine your action, ready is about choosing the circumstances that trigger your action. But what if that circumstance doesn’t happen?
+
+Think of a ready action like a basic computer program: if this happens, then this occurs. As anyone who works with computers knows, the “garbage in, garbage out” rule always applies. If you’re not specific enough with your proposed ready action, then your result might not be exactly what you hoped for. And if you’re too specific, the condition might not be met and you’ve lost a round’s worth of actions.
+
+Use ready sparingly, only when you’re certain that the triggering event will occur and that you’re willing to follow through on your readied action. If you’re not absolutely sure that the orc shaman you’re talking to is just waiting for the rest of his tribe to show up, maybe it’s best not to ready an attack until you’re certain about his intentions.
+
+But if you are, and you’re willing to take the consequences, ready away!
+
+—Michele Carter, editor
 
 # Abstraction or Simulation
 
@@ -4792,45 +4814,49 @@ when the dagger suddenly appears in your hand. For this technique to work, you m
 
 As part of casting a spell, you can make a Sleight of Hand check to make your verbal and somatic components less obtrusive, muttering magic words under your breath and making magic gestures surreptitiously. Your Sleight of Hand check is opposed by any observer’s Spot check. The observer’s success doesn’t prevent you from casting the spell, but it keeps you from doing it unnoticed.
 
-Special Abilities A spell-like ability usually has a limit on how often it can Many creatures can use special abilities that aren’t magical. These abilities are classified as extraordinary or natural. Some creatures can create magical effects without being Using a spell-like ability usually takes 1 standard action spellcasters. Characters using particular class features can also create magical effects. These effects come in two types, spell-like and supernatural.
+# Special Abilities
+
+Many creatures can use special abilities that aren’t magical. These abilities are classified as extraordinary or natural. Some creatures can create magical effects without being spellcasters. Characters using particular class features can also create magical effects. These effects come in two types, spell-like and supernatural.
 
 Using a special ability is often a standard action, but whether it’s a standard action, a full-round action, or not an action at all is defined by the ability’s description.
 
 ## EXTRAORDINARY ABILITIES
 
-Extraordinary abilities aren’t magical, though they might Spell-like abilities are subject to being dispelled by dispel break the laws of physics. These abilities can’t be disrupted in combat, as spells can, and they usually don’t provoke attacks of opportunity. Effects or areas that negate or disrupt magic have no effect on extraordinary abilities. They aren’t subject to dispelling, and they function normally in an antimagic field. Using an extraordinary ability is a free action unless For creatures that have spell-like abilities, a designated otherwise noted.
+Extraordinary abilities aren’t magical, though they might break the laws of physics. These abilities can’t be disrupted in combat, as spells can, and they usually don’t provoke attacks of opportunity. Effects or areas that negate or disrupt magic have no effect on extraordinary abilities. They aren’t subject to dispelling, and they function normally in an antimagic field. Using an extraordinary ability is a free action unless otherwise noted.
 
 Extraordinary ability saving throw DC = 10 + 1/2 the creature’s HD + the modifier for the ability score on which the ability is based + other modifiers (often racial)
 
 ## NATURAL ABILITIES
 
-This category includes abilities a creature has because of its physical nature, such as a bird’s ability to fly. Natural Some spell-like abilities duplicate spells that work differabilities are those not otherwise designated as extraordinary, supernatural, or spell-like. They’re rarely identified as natural—that’s assumed—and they rarely take a distinct action to use. A lion uses its claws as an attack, for instance; it doesn’t activate its claws and then attack.
+This category includes abilities a creature has because of its physical nature, such as a bird’s ability to fly. Natural abilities are those not otherwise designated as extraordinary, supernatural, or spell-like. They’re rarely identified as natural—that’s assumed—and they rarely take a distinct action to use. A lion uses its claws as an attack, for instance; it doesn’t activate its claws and then attack.
 
 ## SPELL-LIKE ABILITIES
 
 Usually, a spell-like ability works just like the spell of that name. A few spell-like abilities are unique; these are explained in the text where they’re described.
 
-No verbal, somatic, or material components are required Swift Spell-Like Abilities to use a spell-like ability, nor does using one require a focus or have an experience point cost. The user activates it mentally. Armor never affects a spell-like ability’s use, even if the ability resembles an arcane spell with a somatic component.
+No verbal, somatic, or material components are required to use a spell-like ability, nor does using one require a focus or have an experience point cost. The user activates it mentally. Armor never affects a spell-like ability’s use, even if the ability resembles an arcane spell with a somatic component.
 
-## NAME THAT SPECIAL ABILITY TYPE
+A spell-like ability usually has a limit on how often it can be used. If a spell-like ability can be used at will, it has no use limit.
 
-If you’re ever find yourself waiting for that last player to show up, here’s a quick game you can play. Grab a Monster Manual—it doesn’t matter which one. Open it up to a random spread, and do a quick scan of the special abilities on those two pages. Pick the monster you think has the hardest special ability type to guess, and read its name and the special ability aloud to your friends (leaving out the special ability type designator, of course). As a group, the other players must agree upon one of the special ability types for their answer. If they guess it right, everyone in the group gets the monster’s CR in points. If they don’t, you get the CR in points. Pass the book clockwise and —Stephen Radney-MacFarland, developer
+Using a spell-like ability usually takes 1 standard action and provokes attacks of opportunity unless otherwise noted. If the spell-like ability duplicates a spell that has a casting time of less than 1 standard action, the spell-like ability has that casting time. A spell-like ability can be disrupted just as a spell can be. It’s possible to use a spell-like ability defensively by making a Concentration check (DC 15 + spell level). If the check fails, the ability fails to go off, but the attempt counts against the ability’s use limit.
 
-be used. If a spell-like ability can be used at will, it has no use limit.
+Spell-like abilities are subject to being dispelled by dispel magic and to spell resistance if the spell the ability resembles or duplicates is subject to spell resistance. They don’t function in areas where magic is suppressed or negated, such as in an antimagic field. Spell-like abilities can’t be used to counterspell, nor can they be counterspelled.
 
-and provokes attacks of opportunity unless otherwise noted. If the spell-like ability duplicates a spell that has a casting time of less than 1 standard action, the spell-like ability has that casting time. A spell-like ability can be disrupted just as a spell can be. It’s possible to use a spell-like ability defensively by making a Concentration check (DC 15 + spell level). If the check fails, the ability fails to go off, but the attempt counts against the ability’s use limit.
+For creatures that have spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects. This caster level also defines any level-dependent variables, such as range and duration. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character must have to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s Hit Dice.
 
-magic and to spell resistance if the spell the ability resembles or duplicates is subject to spell resistance. They don’t function in areas where magic is suppressed or negated, such as in an antimagic field. Spell-like abilities can’t be used to counterspell, nor can they be counterspelled.
-
-caster level defines how difficult it is to dispel their spell-like effects. This caster level also defines any level-dependent variables, such as range and duration. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character must have to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s Hit Dice.
-
-ently when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question isn’t a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
+Some spell-like abilities duplicate spells that work differently when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question isn’t a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
 
 Spell-like ability saving throw DC = 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier + other modifiers (often racial)
 
-The addition of immediate actions and swift actions to the game means that using a quickened spell-like ability is now a swift action instead of a free action. (See Action Types, page 7, for more information.)
+Swift Spell-Like Abilities The addition of immediate actions and swift actions to the game means that using a quickened spell-like ability is now a swift action instead of a free action. (See Action Types, page 7, for more information.)
 
-repeat. Whoever has the most points after one circuit of the book wins. This game is just good geeky silliness. When you start playing it, you’ll get tripped up on things that seem strange at first glance (such as the beholder’s flight—extraordinary!), by effects that are extraordinary for a monster but magical for characters, or traditional spell effects that can be supernatural (such as the pixie’s greater invisibility). Silliness aside, it also increases your familiarity with the game and its exceptions—at least when it comes to monsters and their abilities.
+## NAME THAT SPECIAL ABILITY TYPE
+
+If you’re ever find yourself waiting for that last player to show up, here’s a quick game you can play. Grab a Monster Manual—it doesn’t matter which one. Open it up to a random spread, and do a quick scan of the special abilities on those two pages. Pick the monster you think has the hardest special ability type to guess, and read its name and the special ability aloud to your friends (leaving out the special ability type designator, of course). As a group, the other players must agree upon one of the special ability types for their answer. If they guess it right, everyone in the group gets the monster’s CR in points. If they don’t, you get the CR in points. Pass the book clockwise and repeat. Whoever has the most points after one circuit of the book wins.
+
+This game is just good geeky silliness. When you start playing it, you’ll get tripped up on things that seem strange at first glance (such as the beholder’s flight—extraordinary!), by effects that are extraordinary for a monster but magical for characters, or traditional spell effects that can be supernatural (such as the pixie’s greater invisibility). Silliness aside, it also increases your familiarity with the game and its exceptions—at least when it comes to monsters and their abilities.
+
+—Stephen Radney-MacFarland, developer
 
 ## SUPERNATURAL ABILITIES Dispel
 
@@ -4876,51 +4902,31 @@ If an abjuration creates a barrier that keeps certain types of creatures at bay,
 
 Each conjuration spell belongs to one of five subschools. Conjurations transport creatures from another plane of existence to your plane (calling); create objects or effects on the spot (creation); heal (healing); bring manifestations of objects, creatures, or some form of energy to you (summoning); or transport creatures or objects over great distances (teleportation).
 
-A creature or object brought into being or transported to your location by a conjuration spell can’t appear inside another creature or object, nor can it appear floating in an empty space. It must arrive in an open location on a surface capable of supporting it. The creature or object must appear within the spell’s range, but it doesn’t have to remain within the range. Teleportation is instantaneous travel through the Astral
+A creature or object brought into being or transported to your location by a conjuration spell can’t appear inside another creature or object, nor can it appear floating in an empty space. It must arrive in an open location on a surface capable of supporting it. The creature or object must appear within the spell’s range, but it doesn’t have to remain within the range.
 
-Calling A calling spell transports a creature from another plane to the plane you’re on. The spell grants the creature the one-time ability to return to its plane of origin, although the spell might limit the circumstances under which this is
+Calling A calling spell transports a creature from another plane to the plane you’re on. The spell grants the creature the one-time ability to return to its plane of origin, although the spell might limit the circumstances under which this is possible. Creatures that are called actually die when they’re killed—they don’t disappear and re-form, as do those brought by a summoning spell. The duration of a calling spell is instantaneous, which means that the called creature can’t be dispelled.
 
-## (SUB) SCHOOLED
-
-I was playing in David Noonan’s EBERRON game, and we triggered runes that conjured up some gulthirs (devils described in Monster Manual V). One of them swallowed our rogue and puked her back up, causing her to come under a dominate monster effect. Having our rogue flanking and sneak attacking us isn’t
-
-A creation spell manipulates matter to create an object or creature in the place the spellcaster designates, subject to the limits noted for all conjuration spells. If the spell has a duration other than instantaneous, magic holds the creation together, and when the spell ends, the conjured creature or object vanishes without a trace. If the spell has an instan-
-
-A summoning spell instantly brings a creature or object to a place you designate. When the spell ends or is dispelled, a summoned creature is instantly sent back to where it came from, but a summoned object isn’t sent back unless the spell’s description specifically indicates this. A summoned creature also goes away if it’s killed or if its hit points drop
-
-When the spell that summoned a creature ends and the creature disappears, all the spells it has cast end. A summoned creature can’t use any innate summoning abilities it might have. It refuses to use any abilities that cost it experience points or would cost experience points if they
-
-A teleportation spell transports one or more creatures or objects a great distance. The most powerful of these spells can cross planar boundaries. Unlike summoning spells, unless otherwise noted, the transportation is one-way and
-
-rest of our party, our archivist dropped magic circle against evil, which could have kept the gulthirs from eating us—if they’d been summoned instead of . . . called.
-
-—Logan Bonner, editor
-
-possible. Creatures that are called actually die when they’re killed—they don’t disappear and re-form, as do those brought by a summoning spell. The duration of a calling spell is instantaneous, which means that the called creature can’t be dispelled.
-
-Creation
-
-taneous duration, the created object or creature is merely assembled through magic. It lasts indefinitely and doesn’t depend on magic for its existence.
+Creation A creation spell manipulates matter to create an object or creature in the place the spellcaster designates, subject to the limits noted for all conjuration spells. If the spell has a duration other than instantaneous, magic holds the creation together, and when the spell ends, the conjured creature or object vanishes without a trace. If the spell has an instantaneous duration, the created object or creature is merely assembled through magic. It lasts indefinitely and doesn’t depend on magic for its existence.
 
 Healing Certain conjurations can heal creatures or bring them back to life.
 
-Summoning
+Summoning A summoning spell instantly brings a creature or object to a place you designate. When the spell ends or is dispelled, a summoned creature is instantly sent back to where it came from, but a summoned object isn’t sent back unless the spell’s description specifically indicates this. A summoned creature also goes away if it’s killed or if its hit points drop to 0 or lower. It isn’t really dead. It takes 24 hours for the creature to re-form, during which time it can’t be summoned again.
 
-to 0 or lower. It isn’t really dead. It takes 24 hours for the creature to re-form, during which time it can’t be summoned again.
+When the spell that summoned a creature ends and the creature disappears, all the spells it has cast end. A summoned creature can’t use any innate summoning abilities it might have. It refuses to use any abilities that cost it experience points or would cost experience points if they were spells.
 
-were spells.
+Teleportation A teleportation spell transports one or more creatures or objects a great distance. The most powerful of these spells can cross planar boundaries. Unlike summoning spells, unless otherwise noted, the transportation is one-way and not dispellable.
 
-Teleportation
-
-not dispellable.
-
-Plane. Anything that blocks astral travel also blocks teleportation.
+Teleportation is instantaneous travel through the Astral Plane. Anything that blocks astral travel also blocks teleportation.
 
 ## DIVINATION
 
 Divination spells enable you to learn secrets long forgotten, to predict the future, to find someone or something that has
 
-a top-tier strategy. Since we didn’t want that happening to the
+## (SUB) SCHOOLED
+
+I was playing in David Noonan’s EBERRON game, and we triggered runes that conjured up some gulthirs (devils described in Monster Manual V). One of them swallowed our rogue and puked her back up, causing her to come under a dominate monster effect. Having our rogue flanking and sneak attacking us isn’t a top-tier strategy. Since we didn’t want that happening to the rest of our party, our archivist dropped magic circle against evil, which could have kept the gulthirs from eating us—if they’d been summoned instead of . . . called.
+
+—Logan Bonner, editor
 
 been hidden, and to foil deceptive spells. Many divination spells have cone-shaped areas. These move with you and extend in the direction you look. The cone defines the area that you can sweep each round. If you study the same area for multiple rounds, you can often gain additional information, as noted in the spell’s description.
 
@@ -5310,23 +5316,17 @@ Spell resistance doesn’t stack. It overlaps. So, the strongest spell resistanc
 
 To affect a creature that has spell resistance, a spellcaster must make a caster level check (see page 31) at least equal to the creature’s spell resistance. If the caster fails the check, the spell doesn’t affect the target creature. The creature need not be aware of the threat for its spell resistance to operate.
 
-A creature can voluntarily lower its spell resistance. Doing so is a standard action that doesn’t provoke attacks of opportunity. Once a creature lowers its resistance, that resistance remains down until the creature’s next turn. At the beginning Check spell resistance only once for any particular casting of of the creature’s next turn, its spell resistance automatically returns unless it intentionally keeps its spell resistance down by using another standard action.
+A creature can voluntarily lower its spell resistance. Doing so is a standard action that doesn’t provoke attacks of opportunity. Once a creature lowers its resistance, that resistance remains down until the creature’s next turn. At the beginning of the creature’s next turn, its spell resistance automatically returns unless it intentionally keeps its spell resistance down by using another standard action.
 
 ## WHEN SPELL RESISTANCE APPLIES
 
 Each spell description includes a line that indicates whether spell resistance applies to the spell.
 
-The Spell Resistance line of a spell description might include Spell resistance has no effect unless the energy created or notations similar to saving throw notations. These include:
+The Spell Resistance line of a spell description might include notations similar to saving throw notations. These include:
 
 (harmless): The spell is usually beneficial, not harmful, but a targeted creature’s spell resistance still applies.
 
-(object): The spell can be cast on objects, but not necessarily only on objects. Some spells of this sort can be cast Spell resistance doesn’t apply if an effect fools the creature’s on creatures and/or objects. Objects receive spell resistance
-
-## EVOLUTION OF SPELL RESISTANCE
-
-Back in the old days of the original Advanced Dungeons & Dragons game, monsters had magic resistance, expressed as a percentage chance that a spell cast by an 11th-level wizard would fail against the monster. That chance went up or down by 5% for each level of difference between the caster and 11th level—or it did, if you played strictly by the rules. I’m not sure I ever did. One interesting aspect is that magic resistance was a percentage chance that meant a different thing for different levels of monsters. A low-level monster with 50% magic resistance was immune to the spells of a 1st-level caster, so 50% resistance was really bad for a low-level caster. A high-level monster with 50% magic resistance had no defense against a 21st-level caster, so the same percentage was really good for a high-level caster. The rules of Second Edition simplified magic resistance into a straight percentage chance that the monster could ignore a —James Wyatt, designer
-
-only if they’re magical or if a creature that has spell resistance attends (holds, wears, grasps) them. The object uses the higher of its or the attending creature’s spell resistance.
+(object): The spell can be cast on objects, but not necessarily only on objects. Some spells of this sort can be cast on creatures and/or objects. Objects receive spell resistance only if they’re magical or if a creature that has spell resistance attends (holds, wears, grasps) them. The object uses the higher of its or the attending creature’s spell resistance.
 
 Targeted Spells If a spell that affects one or more targets allows spell resistance, a creature’s spell resistance applies if the spell is targeted at the creature. Some individually targeted spells can be directed at several creatures simultaneously. In such cases, a creature’s spell resistance applies only to the portion of the spell actually targeted at that creature. If several different resistant creatures are subjected to such a spell, the caster checks to overcome each creature’s spell resistance separately.
 
@@ -5334,13 +5334,25 @@ Area Spells If a spell that affects an area allows spell resistance, a creature�
 
 Effect Spells Most effect spells summon or create something, and they aren’t subject to spell resistance. Sometimes, however, spell resistance applies to effect spells, usually to those that act upon a creature directly, such as web. Spell resistance can protect a creature from a spell that has already been cast. Check spell resistance when the creature is first affected by the spell.
 
-a spell or use of a spell-like ability. If a creature’s spell resistance fails the first time, it fails each time the creature encounters that same casting of the spell. Likewise, if spell resistance succeeds the first time, it always succeeds. If a creature has voluntarily lowered its spell resistance and is then subjected to a spell, the creature still has a single chance to resist that spell later, when its spell resistance is again functioning.
+Check spell resistance only once for any particular casting of a spell or use of a spell-like ability. If a creature’s spell resistance fails the first time, it fails each time the creature encounters that same casting of the spell. Likewise, if spell resistance succeeds the first time, it always succeeds. If a creature has voluntarily lowered its spell resistance and is then subjected to a spell, the creature still has a single chance to resist that spell later, when its spell resistance is again functioning.
 
-released by the spell actually goes to work on the resistant creature’s mind or body. If the spell acts on anything else and the creatureisaffectedasaconsequence,norollisrequired.Creatures can be harmed by a spell without being directly affected.
+Spell resistance has no effect unless the energy created or released by the spell actually goes to work on the resistant creature’s mind or body. If the spell acts on anything else and the creatureisaffectedasaconsequence,norollisrequired.Creatures can be harmed by a spell without being directly affected.
 
-senses or reveals something about the creature.
+Spell resistance doesn’t apply if an effect fools the creature’s senses or reveals something about the creature.
 
-spell. So 50% magic resistance negated half of all spells, without regard to the level of the spellcaster. It was just as good for a high-level monster as for a low-level monster. But if a high-level caster faced low-level monsters, his spells might still fail—this system didn’t respect the level of the caster at all. Spell resistance in 3e is a whole lot cleaner, while still having a lot in common with the First Edition system. If a CR 11 monster has SR 22, then a spell cast by an 11th-level wizard has a 50% chance of failing against that monster, because the caster needs to roll an 11 or better on 1d20 to affect the monster. But if the spellcaster is higher or lower level than the monster, that chance of failure goes up or down by 5%. This system respects the caster’s level, like the First Edition system. But it gives you a consistent numerical scale, like the Second Edition system. It’s the best of both worlds.
+## EVOLUTION OF SPELL RESISTANCE
+
+Back in the old days of the original Advanced Dungeons & Dragons game, monsters had magic resistance, expressed as a percentage chance that a spell cast by an 11th-level wizard would fail against the monster. That chance went up or down by 5% for each level of difference between the caster and 11th level—or it did, if you played strictly by the rules. I’m not sure I ever did.
+
+One interesting aspect is that magic resistance was a percentage chance that meant a different thing for different levels of monsters. A low-level monster with 50% magic resistance was immune to the spells of a 1st-level caster, so 50% resistance was really bad for a low-level caster. A high-level monster with 50% magic resistance had no defense against a 21st-level caster, so the same percentage was really good for a high-level caster.
+
+The rules of Second Edition simplified magic resistance into a straight percentage chance that the monster could ignore a spell. So 50% magic resistance negated half of all spells, without regard to the level of the spellcaster. It was just as good for a high-level monster as for a low-level monster. But if a high-level caster faced low-level monsters, his spells might still fail—this system didn’t respect the level of the caster at all.
+
+Spell resistance in 3e is a whole lot cleaner, while still having a lot in common with the First Edition system. If a CR 11 monster has SR 22, then a spell cast by an 11th-level wizard has a 50% chance of failing against that monster, because the caster needs to roll an 11 or better on 1d20 to affect the monster. But if the spellcaster is higher or lower level than the monster, that chance of failure goes up or down by 5%.
+
+This system respects the caster’s level, like the First Edition system. But it gives you a consistent numerical scale, like the Second Edition system. It’s the best of both worlds.
+
+—James Wyatt, designer
 
 Magic has to be working for spell resistance to apply. Spells that have instantaneous durations but lasting results aren’t subject to spell resistance unless the resistant creature is exposed to the spell the instant that spell is cast.
 
@@ -5688,17 +5700,7 @@ Each day, a spontaneous spellcaster must focus his mind on the task of casting h
 
 ## SPONTANEOUS METAMAGIC SPELLS
 
-Spontaneous spellcasters choose spells as they cast them, and they can choose whether to apply metamagic feats when they cast their spells. As with other spellcasters, the improved spell uses up a higher-level spell slot. Since spontaneous spellcasters don’t prepare metamagic spells in advance, they must apply a metamagic feat on the spot. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full-round action for a spontaneous spellcaster. This isn’t the same as a casting time of 1 full round—the spell takes effect during the same turn that the spellcaster begins casting it. Metamagic
-
-## GOING SPONTANEOUS
-
-I used to play a wizard. The meticulous research! The careful spell selection! The precision spellcasting! (So appealing to an editor.) And then, for a change, I tried out a sorcerer. I never looked back. Sure, it’s great having access to an infinite number of spells, but how many of those do you actually use, anyway? What happens if you’ve prepared the wrong spell selection for the day? Nothing is worse than realizing all you’ve got left is water breath- —Michele Carter, editor ing when you really, really need another fireball.
-
-A druid can spontaneously cast a summon nature’s ally spell in place of a prepared spell of the same level or higher. Such spontaneous casting follows special rules for spontaneous spellcasting, such as how metamagic feats interact with casting time, but otherwise functions as normal spellcasting. A multiclass spellcaster can’t cast a spontaneous spell from one class in place of one from
-
-Spontaneous spellcasters don’t have this problem. So you don’t know the whole roster of toolbox spells that might— possibly—be useful on every specific occasion? That’s what scrolls and wands are for. You don’t need to clutter up your brain with useful but dull spells when more exciting options are available. You’ve got panache—and a fireball whenever
-
-spells that have a longer casting time take an extra full-round action to cast spontaneously.
+Spontaneous spellcasters choose spells as they cast them, and they can choose whether to apply metamagic feats when they cast their spells. As with other spellcasters, the improved spell uses up a higher-level spell slot. Since spontaneous spellcasters don’t prepare metamagic spells in advance, they must apply a metamagic feat on the spot. If a spell’s normal casting time is 1 standard action, casting a metamagic version of the spell is a full-round action for a spontaneous spellcaster. This isn’t the same as a casting time of 1 full round—the spell takes effect during the same turn that the spellcaster begins casting it. Metamagic spells that have a longer casting time take an extra full-round action to cast spontaneously.
 
 ## RECENT CASTING LIMIT
 
@@ -5710,11 +5712,17 @@ Spontaneous casters gain spells by attaining levels in their class. They never g
 
 ## OTHER SPONTANEOUS CASTING
 
-Some spellcasters prepare spells, but they can cast certain spells spontaneously as detailed in their class description. A good-aligned cleric or a cleric of a good-aligned deity can spontaneously cast a cure spell in place of a prepared spell of the same level or higher, but not in place of a domain spell.
+Some spellcasters prepare spells, but they can cast certain spells spontaneously as detailed in their class description. A good-aligned cleric or a cleric of a good-aligned deity can spontaneously cast a cure spell in place of a prepared spell of the same level or higher, but not in place of a domain spell. A druid can spontaneously cast a summon nature’s ally spell in place of a prepared spell of the same level or higher. Such spontaneous casting follows special rules for spontaneous spellcasting, such as how metamagic feats interact with casting time, but otherwise functions as normal spellcasting. A multiclass spellcaster can’t cast a spontaneous spell from one class in place of one from another class.
 
-another class.
+## GOING SPONTANEOUS
 
-you want it.
+I used to play a wizard. The meticulous research! The careful spell selection! The precision spellcasting! (So appealing to an editor.) And then, for a change, I tried out a sorcerer. I never looked back.
+
+Sure, it’s great having access to an infinite number of spells, but how many of those do you actually use, anyway? What happens if you’ve prepared the wrong spell selection for the day? Nothing is worse than realizing all you’ve got left is water breathing when you really, really need another fireball.
+
+Spontaneous spellcasters don’t have this problem. So you don’t know the whole roster of toolbox spells that might— possibly—be useful on every specific occasion? That’s what scrolls and wands are for. You don’t need to clutter up your brain with useful but dull spells when more exciting options are available. You’ve got panache—and a fireball whenever you want it.
+
+—Michele Carter, editor
 
 # Starvation and Thirst
 
@@ -5777,7 +5785,7 @@ This realism can come as a surprise to players, particularly those of high-level
 
 # Sunder
 
-You can make a melee attack with a slashing or bludgeoning weapon to strike an object that a defender is holding. Rules for attacking objects that are being carried or worn on another creature’s body are covered here, along with If you fail the opposed check, you deal no damage. those for carried creatures. You can’t sunder armor worn by another creature.
+You can make a melee attack with a slashing or bludgeoning weapon to strike an object that a defender is holding. Rules for attacking objects that are being carried or worn on another creature’s body are covered here, along with those for carried creatures. You can’t sunder armor worn by another creature.
 
 ## INITIATING A SUNDER ATTEMPT
 
@@ -5787,13 +5795,11 @@ You attack an object held by a defender, using an aimed shot. For doing so, you 
 
 You and the defender make opposed attack rolls with your respective objects. The wielder of a two-handed weapon receives a +4 bonus on this roll, and the wielder of a light weapon takes a –4 penalty. If the combatants are of different sizes, the larger one receives a +4 bonus on its attack roll per size category larger it is. If the held object is not a weapon, the defender takes a –4 penalty on the attack roll.
 
-## PREPARING FOR SUNDERING
-
-If you DM a character who has the Improved Sunder feat, get into the habit of noting the hardness and hit points of bad guys’ weapons and shields, as well as their unarmed attack values. Doing this will get you used to the rules and reduce page-flipping during play. Also, find ways to challenge sundering without neutralizing it. Monsters that have both good weapon attacks —Stephen Radney-MacFarland, developer
-
 ## SUNDER RESULTS
 
 If you beat the defender, roll damage and deal it to the held object. See the tables on page 107 to determine how much damage you must deal to destroy the held object.
+
+If you fail the opposed check, you deal no damage.
 
 ## CARRIED OR WORN OBJECTS
 
@@ -5803,7 +5809,11 @@ When attacking an object that is being carried or worn, make an attack roll agai
 
 A Small or larger creature can carry a Tiny or smaller creature, which then shares the carrier’s space. If the carried creature is visible to an attacker, it can be attacked as if it were a carried object, including the benefit of the Improved Sunder feat. The carried creature uses the higher of its carrier’s or its own Dexterity modifier to determine its AC.
 
-and natural attacks make for formidable foes, while wizards armed with devastating wands are easy pickings for a sunderer (as long as you don’t mind breaking the wand) and giants can give a sundering PC a taste of her own medicine. Then, for a fun challenge, unleash the hydra!
+## PREPARING FOR SUNDERING
+
+If you DM a character who has the Improved Sunder feat, get into the habit of noting the hardness and hit points of bad guys’ weapons and shields, as well as their unarmed attack values. Doing this will get you used to the rules and reduce page-flipping during play. Also, find ways to challenge sundering without neutralizing it. Monsters that have both good weapon attacks and natural attacks make for formidable foes, while wizards armed with devastating wands are easy pickings for a sunderer (as long as you don’t mind breaking the wand) and giants can give a sundering PC a taste of her own medicine. Then, for a fun challenge, unleash the hydra!
+
+—Stephen Radney-MacFarland, developer
 
 # Throwing Splash Weapons
 
@@ -6039,7 +6049,9 @@ This advice might seem heavy on min-maxing, but the choices you make about these
 
 Land-based creatures can have considerable difficulty when fighting in water (or any other liquid).
 
-CREATURES WITH NO SWIM SPEED Since a creature that has a natural swim speed doesn’t need Certain penalties apply whenever a creature that doesn’t have a natural swim speed is swimming. These penalties also apply when a creature has firm footing but is largely beneath the surface of a liquid, such as when walking in chest-deep water, or walking along the bottom of a pool. Such a creature takes a –2 penalty on attack rolls and deals half damage, unless it’s using a piercing melee weapon or a natural weapon that strikes as a piercing weapon. The creature also makes grapple checks underwater at a –2 penalty, but deals damage normally when grappling. A freedom of movement effect allows a creature to ignore these penalties.
+## CREATURES WITH NO SWIM SPEED
+
+Certain penalties apply whenever a creature that doesn’t have a natural swim speed is swimming. These penalties also apply when a creature has firm footing but is largely beneath the surface of a liquid, such as when walking in chest-deep water, or walking along the bottom of a pool. Such a creature takes a –2 penalty on attack rolls and deals half damage, unless it’s using a piercing melee weapon or a natural weapon that strikes as a piercing weapon. The creature also makes grapple checks underwater at a –2 penalty, but deals damage normally when grappling. A freedom of movement effect allows a creature to ignore these penalties.
 
 Riding The resistance underwater imposes a –5 penalty on Ride checks.
 
@@ -6049,26 +6061,13 @@ Firm Footing Creatures have firm footing when walking along the bottom, braced a
 
 ## CREATURES WITH A SWIM SPEED
 
-Creatures that have a natural swim speed aren’t subject to the The surface of a body of water blocks line of effect for any penalties for fighting underwater when grappling or using constrict attacks, piercing attacks (including a bite), rake attacks, ram attacks, rend attacks, tail attacks, or tentacle
+Creatures that have a natural swim speed aren’t subject to the penalties for fighting underwater when grappling or using constrict attacks, piercing attacks (including a bite), rake attacks, ram attacks, rend attacks, tail attacks, or tentacle attacks. Slam attacks that represent full-body rams, such as a porpoise’s slam attack, don’t take the penalties. An elemental of the water subtype can use any of its natural attacks without penalty while underwater.
 
-## WATER SIMPLIFIED
-
-Ever since I read the First Edition module U3 The Final Enemy back in high school, I’ve loved the idea of underwater adventures. The problem is that terrestrial creatures suffer a multitude of drawbacks when underwater—enough to stop many underwater adventures in their tracks. Here are some house rules I use to get around these difficulties while making underwater combat feel different. in magic items that allow the PCs to breathe underwater.
-
-- All nonpiercing melee weapons and all ranged weapons except crossbows take a –2 penalty on attack rolls.
-- As a move action, make a Swim check and move up to the check’s result in feet. —Mike Mearls, developer
-
-Creatures swimming, floating, or treading water on the surface, or wading in water at least chest deep, have improved cover (+8 bonus to AC, +4 bonus on Reflex saves) from opponents on land. Landbound opponents that have freedom of movement effects ignore this cover when making melee attacks against targets in the water. A completely submerged
-
-Nonmagical fire (including alchemist’s fire) doesn’t burn underwater. Spells or spell-like effects that have the fire descriptor are ineffective underwater unless the caster makes a Spellcraft check (DC 20 + spell level). If the check succeeds, the spell creates a bubble of steam instead of its
-
-attacks. Slam attacks that represent full-body rams, such as a porpoise’s slam attack, don’t take the penalties. An elemental of the water subtype can use any of its natural attacks without penalty while underwater.
-
-to make Swim checks to move around, it’s never considered to be off balance.
+Since a creature that has a natural swim speed doesn’t need to make Swim checks to move around, it’s never considered to be off balance.
 
 ## ATTACKS FROM LAND
 
-creature has total cover against opponents on land unless those opponents have freedom of movement effects.
+Creatures swimming, floating, or treading water on the surface, or wading in water at least chest deep, have improved cover (+8 bonus to AC, +4 bonus on Reflex saves) from opponents on land. Landbound opponents that have freedom of movement effects ignore this cover when making melee attacks against targets in the water. A completely submerged creature has total cover against opponents on land unless those opponents have freedom of movement effects.
 
 ## RANGED ATTACKS
 
@@ -6080,16 +6079,22 @@ Magical effects are unaffected except for those that require attack rolls, which
 
 ## FIRE
 
-usual fiery effect, but the spell otherwise works as described. A supernatural fire effect is ineffective underwater unless its description says otherwise.
+Nonmagical fire (including alchemist’s fire) doesn’t burn underwater. Spells or spell-like effects that have the fire descriptor are ineffective underwater unless the caster makes a Spellcraft check (DC 20 + spell level). If the check succeeds, the spell creates a bubble of steam instead of its usual fiery effect, but the spell otherwise works as described. A supernatural fire effect is ineffective underwater unless its description says otherwise.
 
-fire spell. If the caster has made a Spellcraft check to make a fire spell usable underwater, the surface still blocks the spell’s line of effect.
+The surface of a body of water blocks line of effect for any fire spell. If the caster has made a Spellcraft check to make a fire spell usable underwater, the surface still blocks the spell’s line of effect.
 
+## WATER SIMPLIFIED
+
+Ever since I read the First Edition module U3 The Final Enemy back in high school, I’ve loved the idea of underwater adventures. The problem is that terrestrial creatures suffer a multitude of drawbacks when underwater—enough to stop many underwater adventures in their tracks. Here are some house rules I use to get around these difficulties while making underwater combat feel different.
+
+- All nonpiercing melee weapons and all ranged weapons except crossbows take a –2 penalty on attack rolls.
+- As a move action, make a Swim check and move up to the check’s result in feet.
 - Currents move you at the end of your turn. Moving against a current is at half speed.
 - Something must be used to indicate a swimmer’s relative depth in the water.
 
-Remember, since creatures can swim up and down, it pays to think in three dimensions. And don’t be afraid to throw
+Remember, since creatures can swim up and down, it pays to think in three dimensions. And don’t be afraid to throw in magic items that allow the PCs to breathe underwater. They’re essentially power neutral in an aquatic game—that is, they don’t increase the level of power at which the characters operate.
 
-They’re essentially power neutral in an aquatic game—that is, they don’t increase the level of power at which the characters operate.
+—Mike Mearls, developer
 
 # Weapons
 
@@ -6234,27 +6239,31 @@ by Mike Mearls, developer
 
 Removing a rule from D&D is no small task. Most people who play and love the game develop an attachment to all the bits and pieces that make D&D what it is. Each time a rule dies, we risk alienating people who really enjoyed using it. Change for the sake of change is bad, but equally bothersome is the notion that rules are immortal. Our understanding of D&D evolves with every year. Sometimes, a rule has to travel on to rule heaven. But when we kill a rule, we need a clear and compelling reason to do so.
 
-The best test to see if a rule needs to die is to try playing the game without it. If no one notices the rule is gone or, even more to the point, if the game plays better without it, Although not the most common, the most pressing case it’s time for that rule to hit the road.
+The best test to see if a rule needs to die is to try playing the game without it. If no one notices the rule is gone or, even more to the point, if the game plays better without it, it’s time for that rule to hit the road.
 
 In the majority of cases, a rule dies because it fails to deliver enough fun for the work required to use it. Rules that try too hard to simulate reality often fall into this trap. First Edition had a table that cross-referenced all the ACs in the game with every weapon in the game. If you punched an opponent wearing leather armor, you gained +2 on your attack. If that foe picked up a shield, it was time to pull out your two-handed sword (+3 against leather and shield) or halberd (+2). In theory, it was interesting and realistic for some weapons to excel against specific armors, but in practice, it slowed the game down dramatically.
 
-Rules must also promote fun, and the second leading cause Finally, sometimes rules die because we find a better way to of rule death is prevention of fun for insufficient payoff. Earlier versions of D&D placed limits on classes available to nonhumans and the maximum level they could attain. Human characters gained no special abilities compared to elves and dwarves, and such limits were supposed to balance them. In truth, the rule simply constrained what players could do with the game. The old rules restricted fun and imagination in the game for no clear benefit. At low levels, nonhumans were still stronger. At high levels, the DM either ended the campaign, or multiclassing (which As the game evolves and more rules retire to the great rules only nonhumans could use) kept nonhumans in the game. Humans in 3e instead have useful abilities to balance the field, and then the designers threw open the class and level gates. Today, people play dwarf paladins and halfling wizards. Nobody bats an eye.
+Rules must also promote fun, and the second leading cause of rule death is prevention of fun for insufficient payoff. Earlier versions of D&D placed limits on classes available to nonhumans and the maximum level they could attain. Human characters gained no special abilities compared to elves and dwarves, and such limits were supposed to balance them. In truth, the rule simply constrained what players could do with the game. The old rules restricted fun and imagination in the game for no clear benefit. At low levels, nonhumans were still stronger. At high levels, the DM either ended the campaign, or multiclassing (which only nonhumans could use) kept nonhumans in the game. Humans in 3e instead have useful abilities to balance the field, and then the designers threw open the class and level gates. Today, people play dwarf paladins and halfling wizards. Nobody bats an eye.
 
-Some rules die because they simply fail to meet their stated function. The racial limits on classes fall into this
+Some rules die because they simply fail to meet their stated function. The racial limits on classes fall into this category, as did the nonweapon proficiencies of earlier versions of the game. Before 3e’s skill system, you either had a nonweapon proficiency and could use it, or you didn’t and couldn’t. Determining if a hobgoblin could sneak past the fighter on watch duty was almost entirely a matter of DM fiat. The nonweapon proficiencies were supposed to act as a skill system, providing means to flesh out PCs’ nonclass features, but they rarely worked out that way. Instead, they were a hodgepodge of random elements shackled together under the same heading. They failed to adequately cover noncombat actions, and away they went. The current skill system, though more limited in the number of options it offers, is more comprehensive. It covers most situations that call for a die roll.
+
+Although not the most common, the most pressing case for a rule’s demise occurs when that rule simply breaks the game. Any DM whose players used polymorph to an abusive degree can understand the need to kill a rule that hurts the game as a whole. Polymorph was particularly egregious because it turned the various monster books into giant books of PC resources. A DM or adventure designer had no way to predict which critters a spellcaster might turn into. Even worse, monster designers never considered the effects of many of their creations when they were accessed by means of that spell. In this case, it’s better to fix the original source of the problem than go back and rewrite every monster in the game to prevent abuse.
+
+Finally, sometimes rules die because we find a better way to achieve the same effect. Prior versions of the game required players to subtract the target’s AC from their combat skill, THAC0, to determine the number needed on a d20 to score a hit. Third edition uses the simpler d20 roll plus attack bonus, with the total compared to AC. Subtraction is always a little trickier than addition, and the old system required players to subtract all their bonuses from their combat skill, since a lower skill meant a better chance to hit. In a game with +1 longswords, this was counterintuitive at best.
+
+As the game evolves and more rules retire to the great rules graveyard in the sky, there’s a chance that today’s polished, easy-to-use rule becomes tomorrow’s broken, inefficient, complex mess. There was a time when THAC0’s subtraction was a welcome relief from the constant table references required by earlier versions of the game. With each passing year, as we grow our design skills and understanding of the game, you can expect this cycle to continue.
 
 ## SYSTEM DAMAGE
 
-Rules can die spontaneously in individual games. D&D players interpret a troublesome rule as system damage and decide to get along without it. What’s a troublesome rule? It’s something that doesn’t add to long-term fun at the game table. I get paid to understand the D&D rules backward and forward, and I still have my Player’s Handbook open to certain rules when they come up. My players are absolute sharks, so we can run big complicated fights, consulting the text when we must. But a lot of D&D groups simply don’t bother. They’ve made the reasonable decision that some rules aren’t adding to their —David Noonan, designer
+Rules can die spontaneously in individual games. D&D players interpret a troublesome rule as system damage and decide to get along without it. What’s a troublesome rule? It’s something that doesn’t add to long-term fun at the game table.
 
-category, as did the nonweapon proficiencies of earlier versions of the game. Before 3e’s skill system, you either had a nonweapon proficiency and could use it, or you didn’t and couldn’t. Determining if a hobgoblin could sneak past the fighter on watch duty was almost entirely a matter of DM fiat. The nonweapon proficiencies were supposed to act as a skill system, providing means to flesh out PCs’ nonclass features, but they rarely worked out that way. Instead, they were a hodgepodge of random elements shackled together under the same heading. They failed to adequately cover noncombat actions, and away they went. The current skill system, though more limited in the number of options it offers, is more comprehensive. It covers most situations that call for a die roll.
+I get paid to understand the D&D rules backward and forward, and I still have my Player’s Handbook open to certain rules when they come up. My players are absolute sharks, so we can run big complicated fights, consulting the text when we must.
 
-for a rule’s demise occurs when that rule simply breaks the game. Any DM whose players used polymorph to an abusive degree can understand the need to kill a rule that hurts the game as a whole. Polymorph was particularly egregious because it turned the various monster books into giant books of PC resources. A DM or adventure designer had no way to predict which critters a spellcaster might turn into. Even worse, monster designers never considered the effects of many of their creations when they were accessed by means of that spell. In this case, it’s better to fix the original source of the problem than go back and rewrite every monster in the game to prevent abuse.
+But a lot of D&D groups simply don’t bother. They’ve made the reasonable decision that some rules aren’t adding to their fun, and their game has adapted so that it doesn’t use those rules. The aspect of this phenomenon that fascinates me is that it’s often entirely nonverbal. Players never have a “we should stop using this rule” discussion. Instead, they see their game grind to a halt while everyone puzzles out the rule—once.
 
-achieve the same effect. Prior versions of the game required players to subtract the target’s AC from their combat skill, THAC0, to determine the number needed on a d20 to score a hit. Third edition uses the simpler d20 roll plus attack bonus, with the total compared to AC. Subtraction is always a little trickier than addition, and the old system required players to subtract all their bonuses from their combat skill, since a lower skill meant a better chance to hit. In a game with +1 longswords, this was counterintuitive at best.
+Such players cooperatively make a decision that increases their fun at the table. The more D&D gets its players to cooperatively do beneficial things, the better the experience for everyone. Sure, I wish D&D were nothing but fun, easy-to-use rules, but that isn’t the game we have. So I’ll happily accept groups of players finding ways around stuff they don’t like.
 
-graveyard in the sky, there’s a chance that today’s polished, easy-to-use rule becomes tomorrow’s broken, inefficient, complex mess. There was a time when THAC0’s subtraction was a welcome relief from the constant table references required by earlier versions of the game. With each passing year, as we grow our design skills and understanding of the game, you can expect this cycle to continue.
-
-fun, and their game has adapted so that it doesn’t use those rules. The aspect of this phenomenon that fascinates me is that it’s often entirely nonverbal. Players never have a “we should stop using this rule” discussion. Instead, they see their game grind to a halt while everyone puzzles out the rule—once. Such players cooperatively make a decision that increases their fun at the table. The more D&D gets its players to cooperatively do beneficial things, the better the experience for everyone. Sure, I wish D&D were nothing but fun, easy-to-use rules, but that isn’t the game we have. So I’ll happily accept groups of players finding ways around stuff they don’t like.
+—David Noonan, designer
 
 # Weather
 
@@ -6297,7 +6306,7 @@ In the discussions that follow in this section, protection level refers to how w
 | 141˚ F to 180˚ F | Extreme heat |
 | 181˚ F to 210˚ F | Unearthly heat |
 | 211˚ F or higher | Burning heat |
-| Temperatures outside the moderate<br>damage. Those who take any damage from temperature expo-<br>sure become fatigued, becoming exhausted if they take more<br>damage from exposure (or if they gain the fatigued condition<br>from any other source). A creature rendered unconscious<br>by temperature takes all damage (lethal or nonlethal) in the<br>form of lethal damage. Exposure to heat can also result in<br>dehydration—see Thirst, page 140. | and warm bands |
+| Temperatures outside the moderate<br>damage. Those who take any damage from temperature expo-<br>sure become fatigued, becoming exhausted if they take more<br>damage from exposure (or if they gain the fatigued condition<br>from any other source). A creature rendered unconscious<br>by temperature takes all damage (lethal or nonlethal) in the<br>form of lethal damage. Exposure to heat can also result in<br>dehydration—see Thirst, page 140. | and warm bands can deal |
 
 Those wearing heavy clothing or any kind of armor take a –4 penalty on saves against heat-related damage. A wet creature takes a –10 penalty on saves against cold-related damage.
 
@@ -6454,12 +6463,14 @@ All flames are extinguished. All ranged weapon attacks are impossible (even with
 
 ### Wind Effects
 
-| Wind Force | Wind Speed | (Normal/Siege Weapons[^p157-1]) |
-| --- | --- | --- |
-| Light | 0–10 mph | —/— |
-| Moderate | 11–20 mph | —/— |
-| Strong | 21–30 mph | –2/— |
-| Severe | 31–50 mph | –4/— |
+| Wind Force | Wind Speed | (Normal/Siege Weapons[^p157-1]) | Effect on Creatures[^p157-2] | Fort Save DC |
+| --- | --- | --- | --- | --- |
+| Light | 0–10 mph | —/— | None | — |
+| Moderate | 11–20 mph | —/— | None | — |
+| Strong | 21–30 mph | –2/— | Tiny or smaller: Knocked down | 10 |
+|  |  |  | Small or larger: None |  |
+| Severe | 31–50 mph | –4/— |  |  |
+|  |  |  | Tiny: Blown away | 15 |
 
 Windstorm
 
@@ -6470,14 +6481,6 @@ Tornado uproots trees, destroys buildings, and causes other similar forms of maj
 # PRECIPITATION
 
 Roll d% to determine whether the precipitation is fog (01–30), rain/snow (31–90), or sleet/hail (91–00). Snow and sleet occur only when the temperature is 30˚ Fahrenheit or lower. Most precipitation lasts for 2d4 hours. Precipitation of any kind can produce ice if followed by a cold snap in which the temperature dips to freezing or below.
-
-| Effect on Creatures[^p157-2] | Fort Save DC |
-| --- | --- |
-| None | — |
-| None | — |
-| Tiny or smaller: Knocked down | 10 |
-| Small or larger: None |  |
-| Tiny: Blown away | 15 |
 
 Small: Knocked down Medium: Checked Large or larger: None Small or smaller: Blown away 18 Medium: Knocked down Large or Huge: Checked Gargantuan or Colossal: None Medium or smaller: Blown away 20 Large: Knocked down Huge: Checked Gargantuan or Colossal: None Large or smaller: Blown away 30 Huge: Knocked down Gargantuan or Colossal: Checked
 

@@ -2558,16 +2558,6 @@ You are the favored and most devoted disciple of beings far beyond mortal ken. S
 
 As long as you don't actively alienate other followers of your deity, you can fit into any organization that would welcome a cleric or similar character. If as is all too common among eldritch disciples you don't quite fit in with a large-scale church, you might belong to a small or obscure cult dedicated not to your deity but to the otherworldly agents (infernal, fey, or otherwise) responsible for your arcane talents. Far more likely, you engage in your religious practices on your own, considering them more personal than any shared experience in a church.
 
-Combat Your eldritch blast is still your most potent weapon, but your divine spells offer you a wider variety of options. Although you have access to powerful offensive spells, consider using your magic to increase your own, or your companions', Resources combat prowess. Don't neglect your ability to heal yourself or your allies, but don't burn through your spells early in an attempt to do so; make the most efficient use of your spells in battle, saving the healing until combat is over or it becomes absolutely necessary. Try to avoid standing on the front lines when possible, since you likely lack the defensive prowess
-
-## of a single-classed cleric. ELDRITCH DISCIPLES IN THE WORLD
-
-Advancement The belief of the eldritch disciple is an intensely personal one, and one that you did not acquire through any organized Jozan, cleric of Pelor faith or practice. You work now to increase your divine and eldritch powers both, and to make yourself as potent and skilled a servant of your patron as possible. You might seek to complete a specific goal laid out for you by your patron deity or other, more powerful emissaries thereof; more likely, you pursue your own objectives, knowing that as you advance you honor the entity who empowers you.
-
-Extra Turning is likely the single most valuable feat for you to select, since it gives you extra uses of your gifts. Beyond that, focus on feats that benefit both of your arcane classes (such as Spell Penetration). Choose invocations that don't tread too closely on your divine spellcasting as long as you have the option of versatility, you might as well use it. Investing additional ranks in Knowledge (religion) allows you to stay aware of the realities both of your own faith and of those around you, which can help your long-term
-
-TABLE 3–2: THE ELDRITCH DISCIPLE HIT DIE: D8
-
 | Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spellcasting |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +2 | +0 | +2 | Gift of the divine patron,<br>turn/rebuke undead | +1 level of existing invocation using class |
@@ -2581,15 +2571,27 @@ TABLE 3–2: THE ELDRITCH DISCIPLE HIT DIE: D8
 | 9th | +6 | +6 | +3 | +6 |  | +1 level of existing divine spellcasting class and<br>+1 level of existing invocation using class |
 | 10th | +7 | +7 | +3 | +7 | Gift of the divine patron,<br>timeless body | +1 level of existing divine spellcasting class and<br>+1 level of existing invocation using class |
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Diplomacy, Heal, Intimidate, Knowledge (arcana), Knowledge (nature), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft.
+Combat Your eldritch blast is still your most potent weapon, but your divine spells offer you a wider variety of options. Although you have access to powerful offensive spells, consider using your magic to increase your own, or your companions', combat prowess. Don't neglect your ability to heal yourself or your allies, but don't burn through your spells early in an attempt to do so; make the most efficient use of your spells in battle, saving the healing until combat is over or it becomes absolutely necessary. Try to avoid standing on the front lines when possible, since you likely lack the defensive prowess of a single-classed cleric.
 
-survival. Keep both your Wisdom and Charisma as high as you can the former for your divine spellcasting, the latter for your invocations and divine gifts.
+Advancement The belief of the eldritch disciple is an intensely personal one, and one that you did not acquire through any organized faith or practice. You work now to increase your divine and eldritch powers both, and to make yourself as potent and skilled a servant of your patron as possible. You might seek to complete a specific goal laid out for you by your patron deity or other, more powerful emissaries thereof; more likely, you pursue your own objectives, knowing that as you advance you honor the entity who empowers you.
 
-Eldritch disciples are normally loners in terms of their religious practices or, at best, are members of very small and often illicit cults. As such, they have few outside resources on which they can draw, other than those that they or their adventuring companions can acquire on their own.
+Extra Turning is likely the single most valuable feat for you to select, since it gives you extra uses of your gifts. Beyond that, focus on feats that benefit both of your arcane classes (such as Spell Penetration). Choose invocations that don't tread too closely on your divine spellcasting as long as you have the option of versatility, you might as well use it. Investing additional ranks in Knowledge (religion) allows you to stay aware of the realities both of your own faith and of those around you, which can help your long-term
+
+TABLE 3–2: THE ELDRITCH DISCIPLE HIT DIE: D8
+
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Knowledge (nature), Knowledge (religion), Knowledge (the planes), survival. Keep both your Wisdom and Charisma as high as you can the former for your divine spellcasting, the latter for your invocations and divine gifts.
+
+Resources Eldritch disciples are normally loners in terms of their religious practices or, at best, are members of very small and often illicit cults. As such, they have few outside resources on which they can draw, other than those that they or their adventuring companions can acquire on their own.
+
+## ELDRITCH DISCIPLES IN THE WORLD
 
 “Worshipers of hellish or unnatural beings, practitioners of illunderstood magic... I find these initiates to be deluded at best, and heretics of the vilest and most dangerous type at worst.”
 
+Jozan, cleric of Pelor
+
 Eldritch disciples represent the most devoted and most misunderstood servants of divine powers. They might wander alone or serve as leaders or operatives of underground cults, but they rarely hold positions of great prominence or power or at least, they rarely do so openly. As such, this prestige class is well suited to secret cabalists or religious conspirators who function behind the scenes. Members are, to the last one, religious zealots, so even those who do not have sinister agendas or dangerous secrets are likely treated by others as if they do. The eldritch disciple class allows players and DMs both to delve more thoroughly into the questions of what sorts of beings grant the power available to warlocks, and what sorts of individuals seek that power out.
+
+Diplomacy, Heal, Intimidate, Knowledge (arcana), Profession, Sense Motive, Spellcraft.
 
 Organization Although quite a few eldritch disciples join cults or similar organizations devoted to the power or patron whom they serve and often hold positions of high esteem in those organizations no orders specifically devoted to the eldritch disciple as a class exist.
 
@@ -2713,22 +2715,6 @@ Treat spellblast as a spell whose level is equal to the area spell placed upon t
 
 Eldritch Spellweave (Su): Beginning at 5th level, you can apply an eldritch essence invocation you know (other than greatreach blast or spellblast) to any arcane spell that affects a target or that requires a melee or ranged touch attack. The spell's level must be at least as high as the level of the eldritch essence (for example, you can apply hellrime blast only to a spell of 4th level or higher). If the essence requires a saving throw, use the normal save DC for that essence. If an eldritch essence invocation changes the damage of the spell, it can be applied only to a spell that deals damage (you can't add brimstone blast to charm monster).
 
-Using this ability increases the spell's casting time to 1 fullround action. A spell that has a normal casting time of 1 full round or longer takes an extra full-round action to cast.
-
-If the spell has more than one target or allows more than one attack, you choose one target to be affected by the invocation; all other targets take only the normal effect of the spell.
-
-You can use this ability a number of times per day equal to 3 + your Cha modifier (minimum 1). Combat
-
-Greatreach Blast (Sp): This invocation (Greater; 5th; Eldritch Essence) allows you to place an arcane spell with a range of touch upon your eldritch blast. If the eldritch blast hits its target, the spell takes effect on that target as if you had touched it. If the eldritch blast misses its target, the spell is lost with no effect.
-
-It takes a full-round action to cast the spell and fire the eldritch blast. Only a touch spell with a casting time no greater than 1 standard action can be placed upon your eldritch blast. Perhaps the only hard and fast rule is that you rarely, if ever, Only the first target of your eldritch blast is affected by the spell (for example, an eldritch greatreach chain delivers the touch spell on the initial target, not on any of the secondary targets). If your eldritch blast doesn't specify a target, you can't apply this invocation to the blast. Advancement Treat greatreach blast as a spell whose level is equal to the touch spell placed upon the eldritch blast (minimum 5th level).
-
-## PLAYING AN ELDRITCH THEURGE
-
-You are a master of multiple forms of magic, drawn from your inhuman heritage, your sheer determination, and your intellectual study or perhaps it's a product of the blood of dragons that might be part of your ancestry. Your combination of innate and learned abilities makes you a
-
-TABLE 3–3: THE ELDRITCH THEURGE HIT DIE: D4
-
 | Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spellcasting |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +0 | +0 | +2 | DR 1/cold iron | +1 level of existing arcane spellcasting class and<br>+1 level of existing invocation using class |
@@ -2742,15 +2728,35 @@ TABLE 3–3: THE ELDRITCH THEURGE HIT DIE: D4
 | 9th | +6 | +3 | +3 | +6 | Fiendish resilience 2 | +1 level of existing arcane spellcasting class and<br>+1 level of existing invocation using class |
 | 10th | +7 | +3 | +3 | +7 | DR 4/cold iron,<br>greatreach blast | +1 level of existing arcane spellcasting class and<br>+1 level of existing invocation using class |
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Intimidate, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use Magic Device.
+Using this ability increases the spell's casting time to 1 fullround action. A spell that has a normal casting time of 1 full round or longer takes an extra full-round action to cast.
 
-superior specimen. You might feel a responsibility because of this and work to defend others, or you might be arrogant and ambitious, determined to take your “rightful place” among the weaker peoples of the world. In either case, you are unquestionably proud of what you are and what you have accomplished; humility is a rare feature indeed among eldritch theurges.
+If the spell has more than one target or allows more than one attack, you choose one target to be affected by the invocation; all other targets take only the normal effect of the spell.
 
-Your options in combat are more varied than those of other spellcasters. Use your eldritch blast as a default weapon, picking off foes throughout the field until you can maneuver yourself into a position where your other, possibly more potent spells (or blast/spell combos) are effective. Because your combination of spells and invocations likely means that you can target both individuals and crowds, you can function equally well among a party of melee combatants, archers, or other spellcasters.
+You can use this ability a number of times per day equal to 3 + your Cha modifier (minimum 1).
 
-want to close to melee range. Only when menaced by blade or claw do your abilities potentially fail you, placing you in serious danger. Stay back and play to your strengths.
+Greatreach Blast (Sp): This invocation (Greater; 5th; Eldritch Essence) allows you to place an arcane spell with a range of touch upon your eldritch blast. If the eldritch blast hits its target, the spell takes effect on that target as if you had touched it. If the eldritch blast misses its target, the spell is lost with no effect.
 
-You might have been a warlock first, one who pursued the arcane arts as a means of better understanding magic in general, and your own powers in particular. Alternatively, you might have been a spellcaster who abruptly discovered your innate abilities. Whatever the case, you ultimately reached the only conclusion available to you: that there must be some means of combining these two forces that flow through your body and soul. You set out on a path of study and self-discovery and haven't looked back.
+It takes a full-round action to cast the spell and fire the eldritch blast. Only a touch spell with a casting time no greater than 1 standard action can be placed upon your eldritch blast.
+
+Only the first target of your eldritch blast is affected by the spell (for example, an eldritch greatreach chain delivers the touch spell on the initial target, not on any of the secondary targets). If your eldritch blast doesn't specify a target, you can't apply this invocation to the blast.
+
+Treat greatreach blast as a spell whose level is equal to the touch spell placed upon the eldritch blast (minimum 5th level).
+
+## PLAYING AN ELDRITCH THEURGE
+
+You are a master of multiple forms of magic, drawn from your inhuman heritage, your sheer determination, and your intellectual study or perhaps it's a product of the blood of dragons that might be part of your ancestry. Your combination of innate and learned abilities makes you a
+
+TABLE 3–3: THE ELDRITCH THEURGE HIT DIE: D4
+
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use superior specimen. You might feel a responsibility because of this and work to defend others, or you might be arrogant and ambitious, determined to take your “rightful place” among the weaker peoples of the world. In either case, you are unquestionably proud of what you are and what you have accomplished; humility is a rare feature indeed among eldritch theurges.
+
+Combat Your options in combat are more varied than those of other spellcasters. Use your eldritch blast as a default weapon, picking off foes throughout the field until you can maneuver yourself into a position where your other, possibly more potent spells (or blast/spell combos) are effective. Because your combination of spells and invocations likely means that you can target both individuals and crowds, you can function equally well among a party of melee combatants, archers, or other spellcasters.
+
+Perhaps the only hard and fast rule is that you rarely, if ever, want to close to melee range. Only when menaced by blade or claw do your abilities potentially fail you, placing you in serious danger. Stay back and play to your strengths.
+
+Advancement You might have been a warlock first, one who pursued the arcane arts as a means of better understanding magic in general, and your own powers in particular. Alternatively, you might have been a spellcaster who abruptly discovered your innate abilities. Whatever the case, you ultimately reached the only conclusion available to you: that there must be some means of combining these two forces that flow through your body and soul. You set out on a path of study and self-discovery and haven't looked back.
+
+Intimidate, Knowledge (arcana), Knowledge (religion), Magic Device.
 
 You constantly work to increase your understanding of both forms of magic. Adventuring is one way to do that, for few other careers offer the same opportunities to practice your arts, but you can also hire yourself out as a spellcaster or study writings and philosophy on magic, faith, and the planes. You have few places you can call home and fewer places you truly belong, but that's acceptable. You have your powers, far beyond those of other arcanists, and if lucky you have a few close friends you can trust as well.
 
@@ -3171,22 +3177,6 @@ At 6th level, you gain one additional 3rd- and one 4th-level spell known.
 
 At 9th level, you gain one additional 5th- and one 6th-level spell known.
 
-If you aren't currently capable of casting a certain level of spell, you gain access to the spell secret when that spell level becomes available to you.
-
-Sonic Might (Sp): Beginning at 5th level, you can expend a use of bardic music to add 1d6 points of sonic damage per spell level to any spell with the sonic descriptor. As you gain more experience as a lyric thaumaturge, be
-
-## PLAYING A LYRIC THAUMATURGE
-
-Music is more than an expression of emotion it is the life blood of the universe. Reality has a rhythm that forms the foundation for countless melodies, each of which is unique. Resources You have discovered how to combine the harmonics of music and magic so that they resonate together, granting you additional spell power and the ability to deal damage with your music.
-
-Combat Your combat tactics remain much the same as they were before you adopted this prestige class, but now you can deal damage with your songs as well as your weapons. Use your sonic might to soften up your foes, or apply the Captivating Melody feat to ensure that enemies fall prey to your targeted enchantments or illusions. If foes are still standing once you LYRIC THAUMATURGES have exhausted those options, drop back to a support role and IN THE WORLD use your remaining spells and your bardic music to boost your allies' combat prowess.
-
-Advancement Jendrak Lerin, theatre owner You first realized the harmonic relation of magic to music when you cast a spell while the notes of a song you had just played still hung in the air. On some inaudible level, the two merged, creating an incredibly beautiful chord that you could feel rather than hear. Thereafter, you continued to experiment with spells and songs, and you found even more such harmonizing combinations. Eventually, another bard heard your song at a performance hall in a large city Organization and joined in as though he too knew the harmonic chords. The audience called your joint performance magical, but you knew it was more.
-
-Your new friend suggested that you further your studies at the little-known bardic college called the Arcane Chord,
-
-TABLE 3–6: THE LYRIC THAUMATURGE HIT DIE: D6
-
 | Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spellcasting |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +0 | +2 | +2 | Bardic music, bonus spell | +1 level of bard spellcasting ability |
@@ -3200,21 +3190,39 @@ TABLE 3–6: THE LYRIC THAUMATURGE HIT DIE: D6
 | 9th | +6 | +3 | +6 | +6 | Spell secret | +1 level of bard spellcasting ability |
 | 10th | +7 | +3 | +7 | +7 | Bonus spell | +1 level of bard spellcasting ability |
 
-Class Skills (4 + Int modifier per level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Knowledge (all skills, taken individually), Perform, Profession, Sense Motive, Spellcraft, Use Magic Device.
+If you aren't currently capable of casting a certain level of spell, you gain access to the spell secret when that spell level becomes available to you.
 
-where he had honed his technique You applied and were accepted, and then your training began in earnest. You learned to use the resonating chords of magic to open your mind to new spells and to weave music and magic together to make your spellcasting more potent.
+Sonic Might (Sp): Beginning at 5th level, you can expend a use of bardic music to add 1d6 points of sonic damage per spell level to any spell with the sonic descriptor.
 
-maintains a store of magic items that alumni can borrow for adventuring. Borrowed items must be returned within one year. You must reimburse the college at full value for any items you can't return before the deadline.
+## PLAYING A LYRIC THAUMATURGE
+
+Music is more than an expression of emotion it is the life blood of the universe. Reality has a rhythm that forms the foundation for countless melodies, each of which is unique. You have discovered how to combine the harmonics of music and magic so that they resonate together, granting you additional spell power and the ability to deal damage with your music.
+
+Combat Your combat tactics remain much the same as they were before you adopted this prestige class, but now you can deal damage with your songs as well as your weapons. Use your sonic might to soften up your foes, or apply the Captivating Melody feat to ensure that enemies fall prey to your targeted enchantments or illusions. If foes are still standing once you have exhausted those options, drop back to a support role and use your remaining spells and your bardic music to boost your allies' combat prowess.
+
+Advancement You first realized the harmonic relation of magic to music when you cast a spell while the notes of a song you had just played still hung in the air. On some inaudible level, the two merged, creating an incredibly beautiful chord that you could feel rather than hear. Thereafter, you continued to experiment with spells and songs, and you found even more such harmonizing combinations. Eventually, another bard heard your song at a performance hall in a large city and joined in as though he too knew the harmonic chords. The audience called your joint performance magical, but you knew it was more.
+
+Your new friend suggested that you further your studies at the little-known bardic college called the Arcane Chord,
+
+TABLE 3–6: THE LYRIC THAUMATURGE HIT DIE: D6
+
+Class Skills (4 + Int modifier per level): Bluff, Concentration, Craft, individually), Perform, Profession, Sense Motive, Spellcraft, Use where he had honed his technique You applied and were accepted, and then your training began in earnest. You learned to use the resonating chords of magic to open your mind to new spells and to weave music and magic together to make your spellcasting more potent.
+
+As you gain more experience as a lyric thaumaturge, be sure to maximize your Perform ranks to keep all your options open. Any feats that improve your bardic music are appropriate options, as is Combat Casting.
+
+Resources The Arcane Chord bardic college can provide you with needed training and access to its music archives and library at any time. You can stay as long as you wish at the college, as long as you are willing to give at least one performance a day for the junior students. Once every two years, you are also asked to teach a six-week course at the school. The college maintains a store of magic items that alumni can borrow for adventuring. Borrowed items must be returned within one year. You must reimburse the college at full value for any items you can't return before the deadline.
+
+## LYRIC THAUMATURGES IN THE WORLD
+
+“I had never heard such a melody before. It seemed to reach inside me and resonate with my heartbeat. Had it continued longer, I think I might have died.”
+
+Jendrak Lerin, theatre owner
 
 Lyric thaumaturges make excellent allies for PC parties thanks to their wide spell selection and enhanced damagedealing capability. Alternatively, an evil lyric thaumaturge can prove a potent challenge for a PC party, especially if he has allies whose abilities he can boost with bardic music.
 
-The College of the Arcane Chord is quite small as bardic colleges go and has only one campus located in a remote part of the world. All the faculty members and most of the students live on campus throughout each three-month term. Alumni rotate in and out to serve as teachers and administrators, and
+Organization The College of the Arcane Chord is quite small as bardic colleges go and has only one campus located in a remote part of the world. All the faculty members and most of the students live on campus throughout each three-month term. Alumni rotate in and out to serve as teachers and administrators, and
 
-sure to maximize your Perform ranks to keep all your options open. Any feats that improve your bardic music are appropriate options, as is Combat Casting.
-
-The Arcane Chord bardic college can provide you with needed training and access to its music archives and library at any time. You can stay as long as you wish at the college, as long as you are willing to give at least one performance a day for the junior students. Once every two years, you are also asked to teach a six-week course at the school. The college
-
-“I had never heard such a melody before. It seemed to reach inside me and resonate with my heartbeat. Had it continued longer, I think I might have died.”
+Decipher Script, Diplomacy, Knowledge (all skills, taken Magic Device.
 
 they use their on-campus time to conduct their own research into arcane harmonies. Alumni are provided with meals at half the normal rate charged at an inn.
 
@@ -4088,7 +4096,7 @@ SUMMON SEELIE ALLY
 </tr>
 <tr>
 <td>Seelie:</td>
-<td>Pixie (can&#x27;t cast Otto&#x27;s irresistible dance; with<br>sleep arrows, but not memory loss arrows)</td>
+<td>Pixie (can't cast Otto's irresistible dance; with<br>sleep arrows, but not memory loss arrows)</td>
 </tr>
 <tr>
 <td></td>
@@ -4122,7 +4130,7 @@ SUMMON SEELIE ALLY
 </tr>
 <tr>
 <td></td>
-<td>Will o&#x27; wisp</td>
+<td>Will o' wisp</td>
 </tr>
 </table>
 
@@ -4382,74 +4390,80 @@ beings don't heal with rest.
 
 an area.
 
-## NEW DRUID SPELLS 5th Level
+## NEW DRUID SPELLS
 
-1st Level 10, use fire shield once.
+1st Level
 
-Climbing Tree: Temporarily grow a tall tree for use as a ladder. charm effects; bestow temporary hp once.
+Climbing Tree: Temporarily grow a tall tree for use as a ladder.
 
-2nd Level 6th Level
+2nd Level
 
-Blackrot: Deal damage to plant creatures, or use wooden weapon to sicken foes. movement, deals cold and fire damage.
+Blackrot: Deal damage to plant creatures, or use wooden weapon to sicken foes.
 
-Heart of Air: Gain +10 on Jump checks, +10 ft. to fly speed, feather fall once. 7th Level
+Heart of Air: Gain +10 on Jump checks, +10 ft. to fly speed, feather fall once.
 
-3rd Level attempts to swallow target.
+3rd Level
 
-Heart of Water: Gain swim speed, ability to breathe water, +5 on Escape Artist checks, freedom of movement once. based checks; use dimension door once.
+Heart of Water: Gain swim speed, ability to breathe water, +5 on Escape Artist checks, freedom of movement once.
 
-PricklingTorment: Targetissickened,takesdamagewhenever it acts. 8th Level
+PricklingTorment: Targetissickened,takesdamagewhenever it acts.
 
 Rusted Blade: Touched weapon delivers filth fever.
 
-Unicorn Horn: You grow a horn that functions as a natural sticks to creatures. weapon.
+Unicorn Horn: You grow a horn that functions as a natural weapon.
 
-9th Level 4th Level
+4th Level
 
-Heart of Earth: Gain temporary hit points; +8 to resist bull block ranged attacks, empower sonic or electricity rush, overrun, and trip; use stoneskin once. spells. ••••••••••••••••••••••••••
+Heart of Earth: Gain temporary hit points; +8 to resist bull rush, overrun, and trip; use stoneskin once.
+
+5th Level
+
+Heart of Fire: Gain +10 ft. to land speed, resistance to fire 10, use fire shield once.
+
+Unicorn Blood: Gain immunity to poison, compulsion, charm effects; bestow temporary hp once.
+
+6th Level
+
+Storm of Fire and Ice: Storm provides concealment, slows movement, deals cold and fire damage.
+
+7th Level
+
+Great Worm of the Earth: Enormous wormlike maw attempts to swallow target.
+
+Unicorn Heart: Gain speed 60 ft., +4 on Str-, Dex-, and Conbased checks; use dimension door once.
+
+8th Level
+
+Deadly Lahar: Create a wave of molten volcanic rock that sticks to creatures.
+
+9th Level
+
+Towering Thunderhead: Clouds provide concealment, block ranged attacks, empower sonic or electricity spells.
+
+••••••••••••••••••••••••••
 
 ## THE POLYMORPH SUBSCHOOL
 
-A feature introduced in Player's Handbook II and further devel Any gear worn or carried by the target melds into the new oped in this book is the polymorph subschool, which is defined and explained below.
+A feature introduced in Player's Handbook II and further devel oped in this book is the polymorph subschool, which is defined and explained below.
 
 A spell of the polymorph subschool changes the target's form from one shape to another. Unless stated otherwise in the spell's description, the target of a polymorph spell takes on all the statistics and special abilities of an average member of the new form in place of its own except as follows:
 
 - The target retains its own alignment (and personality, within the limits of the new form's ability scores).
 - The target retains its own hit points.
 - The target is treated has having its normal Hit Dice for purpose of adjudicating effects based on HD, such as the sleep spell, though it uses the new form's base attack bonus, base save bonuses, and all other statistics derived from Hit Dice.
-- The target retains the ability to understand the languages it If the target of a polymorph spell is slain or rendered uncon understands in its normal form. If the new form is normally capable of speech, the target retains the ability to speak these languages as well. It can write in the languages it under stands, but only if the new form is capable of writing in some manner (even a primitive manner, such as drawing in the dirt with a paw).
+- The target retains the ability to understand the languages it understands in its normal form. If the new form is normally capable of speech, the target retains the ability to speak these languages as well. It can write in the languages it under stands, but only if the new form is capable of writing in some manner (even a primitive manner, such as drawing in the dirt with a paw).
 
 In all other ways, the target's normal game statistics are effec tively replaced by those of the new form. The target loses all of the special abilities it has in its normal form, including its class features (even if the new form would normally be able to use these class features).
 
-If the new form's size is different from the target's normal size, its new space must share as much of the original form's space as possible, squeezing into the available space (PH 148) form and becomes nonfunctional. When the target reverts to its true form, any objects previously melded into the new form reappear in the same location on its body they previously occupied and are once again functional. Any new items worn in the assumed form fall off and land at the target's feet. The spellcaster can freely designate the new form's minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form's sig
+If the new form's size is different from the target's normal size, its new space must share as much of the original form's space as possible, squeezing into the available space (PH 148) if necessary. If insufficient space exists for the new form, the spell fails.
 
-scious, the spell ends. Any part of the body that is separated from the whole remains polymorphed until the effect ends.
+Any gear worn or carried by the target melds into the new form and becomes nonfunctional. When the target reverts to its true form, any objects previously melded into the new form reappear in the same location on its body they previously occupied and are once again functional. Any new items worn in the assumed form fall off and land at the target's feet. The spellcaster can freely designate the new form's minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form's sig nificant physical qualities (such as height, weight, and gender) are also under the spellcaster's control, but they must fall within the norms for the new form's kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
 
-Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type. A creature with the shapechanger subtype (such as a lycanthrope or doppelganger)
+If the target of a polymorph spell is slain or rendered uncon scious, the spell ends. Any part of the body that is separated from the whole remains polymorphed until the effect ends.
 
-For the purpose of adjudicating effects that apply to polymorph spells, any spell whose effect is based on either alter self or polymorph should be considered to have the polymorph sub school. However, note that the spells' existing rules text takes priority over that of the subschool. Alter self, for instance, does not change the target's ability scores (unlike normal for spells of the polymorph subschool).
+Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type. A creature with the shapechanger subtype (such as a lycanthrope or doppelganger) can revert to its natural form as a standard action.
 
-Heart of Fire: Gain +10 ft. to land speed, resistance to fire
-
-Unicorn Blood: Gain immunity to poison, compulsion,
-
-Storm of Fire and Ice: Storm provides concealment, slows
-
-Great Worm of the Earth: Enormous wormlike maw
-
-Unicorn Heart: Gain speed 60 ft., +4 on Str-, Dex-, and Con-
-
-Deadly Lahar: Create a wave of molten volcanic rock that
-
-Towering Thunderhead: Clouds provide concealment,
-
-if necessary. If insufficient space exists for the new form, the spell fails.
-
-nificant physical qualities (such as height, weight, and gender) are also under the spellcaster's control, but they must fall within the norms for the new form's kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
-
-can revert to its natural form as a standard action.
-
-SPELLS THAT HAVE COME BEFORE
+SPELLS THAT HAVE COME BEFORE For the purpose of adjudicating effects that apply to polymorph spells, any spell whose effect is based on either alter self or polymorph should be considered to have the polymorph sub school. However, note that the spells' existing rules text takes priority over that of the subschool. Alter self, for instance, does not change the target's ability scores (unlike normal for spells of the polymorph subschool).
 
 ••••••••••••••••••••••••••
 

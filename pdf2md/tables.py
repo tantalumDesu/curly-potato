@@ -21,7 +21,7 @@ import logging
 import math
 import re
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Callable, Optional
 
 from .footnotes import normalize_label
@@ -89,6 +89,7 @@ class TableBlock:
 class AlignedResult:
     table: TableBlock
     line_ids: set  # id() of every Line consumed by the table
+    caption: str = ""  # header bands the table's halves left on the page
 
 
 # ------------------------------------------------------------------ indexed tables
@@ -943,7 +944,16 @@ def _build(
         if id(w) in forced:
             cx = table_bbox[0] + 1.0  # a wrapped label line: its first column, whatever its extent
         if not _contains(table_bbox, cx, cy):
-            continue
+            # A ruled grid has drawn borders: a word outside them is not in it.
+            # A text-detected grid ends where its columns' ink does, so a word
+            # can belong to a row and still sit past the edge - a merged cell
+            # whose sentence is wider than the columns it spans. The word's own
+            # line was claimed as a table row, so keep it: clamp it into the box
+            # and let it join the nearest cell instead of vanishing.
+            if detector != "text":
+                continue
+            cx = min(max(cx, table_bbox[0] + 1.0), table_bbox[2] - 1.0)
+            cy = min(max(cy, table_bbox[1] + 1.0), table_bbox[3] - 1.0)
         target = next((c for c in cell_list if _contains(c.bbox, cx, cy)), None)
         if target is None:
             target = min(cell_list, key=lambda c: _distance(c.bbox, cx, cy))
@@ -1017,12 +1027,17 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
     plain = (
         tb.has_header
         and all(c.rowspan == 1 and c.colspan == 1 for c in tb.origins())
-        and all(cell is not None for row in tb.grid for cell in row)
     )
     if plain and tb.ncols >= 2:
         rows = []
         for r, row in enumerate(tb.grid):
-            cells = [_cell_markdown(cell, resolve).replace("|", "\\|") for cell in row]
+            # A position with no cell is a cell the page left blank: a stitched
+            # table's rows, or a grid whose columns are not filled on every row.
+            # GFM has room for that; HTML would shorten the row instead.
+            cells = [
+                _cell_markdown(cell, resolve).replace("|", "\\|") if cell else ""
+                for cell in row
+            ]
             rows.append("| " + " | ".join(cells) + " |")
             if r == 0:
                 rows.append("| " + " | ".join(["---"] * len(row)) + " |")
@@ -1041,7 +1056,7 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
             if cell.colspan > 1:
                 attrs += f' colspan="{cell.colspan}"'
             text = "<br>".join(
-                html.escape(render_line(ln, resolve, skip_hidden=True))
+                html.escape(render_line(ln, resolve, skip_hidden=True), quote=False)
                 for ln in cell.lines
                 if ln.words
             )
@@ -1049,3 +1064,245 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
         out.append("</tr>")
     out.append("</table>")
     return "\n".join(out)
+
+
+# ------------------------------------------------ straddling table halves
+
+STITCH_MIN_ROWS = 3  # fewest rows for two fragments to be halves of one table
+STITCH_ROW_TOL = 2.0  # how far a half's row baseline may sit from its twin's
+STITCH_BAND_EPS = 1.0  # points by which a half's ink must intrude on the gutter
+
+
+def _row_tops(tb: TableBlock) -> list[float]:
+    """The top of each grid row, from the cells that start it."""
+    tops = []
+    for row in tb.grid:
+        cells = [c for c in row if c is not None]
+        tops.append(min(c.bbox[1] for c in cells) if cells else float("inf"))
+    return tops
+
+
+def _straddles(ga, tb_a, gb, tb_b, lo, hi) -> bool:
+    """Is the left fragment the left half of the right fragment's table?"""
+    if ga[1] == gb[1]:  # the same column: two tables, not two halves
+        return False
+    left, right = (tb_a, tb_b) if tb_b.bbox[0] >= tb_a.bbox[0] else (tb_b, tb_a)
+    if min(left.nrows, right.nrows) < STITCH_MIN_ROWS:
+        return False
+    # Halves of one table are cut by a vertical line, so they overlap vertically;
+    # two tables stacked in one column do not (and belong in one group anyway).
+    if min(left.bbox[3], right.bbox[3]) - max(left.bbox[1], right.bbox[1]) <= 0:
+        return False
+    # The page gutter is the band the body's rows avoid. Two tables set side by
+    # side in the two columns respect it: the left one stops short of `lo` and
+    # the right one begins after `hi`. Halves of one page-width table do not -
+    # the boundary that cut them is inside the band.
+    if left.bbox[2] <= lo + STITCH_BAND_EPS and right.bbox[0] >= hi - STITCH_BAND_EPS:
+        return False  # both halves respect the band: two tables, not one
+    # Rows are paired by baseline, not by index: a half whose merged cell ran
+    # over into its header row has fewer rows than its twin, and the columns
+    # still belong to the same printed rows.
+    ta, tb = _row_tops(left), _row_tops(right)
+    paired = sum(1 for x in ta if any(abs(x - y) <= STITCH_ROW_TOL for y in tb))
+    return paired >= STITCH_MIN_ROWS and paired >= 0.6 * min(len(ta), len(tb))
+
+
+MAX_BAND_WORDS = 8  # a header band is a label, not a sentence
+RIGHT_SIDE = 1  # layout.RIGHT: the words of this line went to the right column
+BAND_PUNCT_RE = re.compile(r"[.!?,;:]")  # prose punctuation: not a column label
+
+
+def _shared_baselines(tb_a: TableBlock, tb_b: TableBlock) -> int:
+    """How many of one table's row baselines the other table also has."""
+    tb = _row_tops(tb_b)
+    return sum(1 for x in _row_tops(tb_a) if any(abs(x - y) <= STITCH_ROW_TOL for y in tb))
+
+
+def _header_bands(lines, top, other_side, mid, body):
+    """Header bands a table's other half left stranded in its own column.
+
+    A page-width table's column labels are printed above its columns, so the
+    cut leaves one label stranded in the right-hand column, above the table's
+    right half. Left where it is, it is read as prose and lands wherever the
+    right column flows - inside a bullet list, breaking its sentence - so it is
+    moved to the table's own side of the gutter and read with the caption.
+    """
+    out = []
+    for ln in lines:
+        if ln.side != other_side or not ln.words or len(ln.words) > MAX_BAND_WORDS:
+            continue
+        if ln.bottom > top + 0.5 * body or top - ln.bottom > 4.0 * body:
+            continue
+        if (ln.x0 + ln.x1) / 2.0 < mid:
+            continue  # the band belongs to the other column
+        if BAND_PUNCT_RE.search(" ".join(w.text for w in ln.words)):
+            continue
+        out.append(ln)
+    return out
+
+
+def stitch_straddle_halves(found, gutter, lines=(), body=9.0):
+    """Reunite the halves of a table that a page's column gutter cut in two.
+
+    A page is read column by column, so a table wider than one column - the
+    Player's Handbook's Table 1-1, whose twelve columns run the full text width -
+    is found as two fragments, one per column. Each is rendered as its own
+    table, and because the fragments sit in different columns they are emitted
+    wherever their halves happened to fall: the left half after the caption, the
+    right half in the middle of a bullet list, with the paragraph it was set
+    inside broken around it.
+
+    Two fragments are stitched when they sit in different columns, overlap
+    vertically, and share row baselines, and when at least one of them carries
+    ink inside the band that supposedly separates the page's columns - the sign
+    that the boundary between them is a table column gap and not a gutter. Two
+    tables set side by side in the two columns keep their distance from the band
+    and are left alone.
+
+    Returns the stitched fragment list and the identities of the header bands
+    that must follow the table back to its own column.
+    """
+    out: list[tuple] = []
+    taken: set[int] = set()
+    moved: set[int] = set()
+    for i, (ga, a) in enumerate(found):
+        if i in taken:
+            continue
+        pick, best = None, None
+        for j, (gb, b) in enumerate(found):
+            if j == i or j in taken:
+                continue
+            if gutter is None or not _straddles(ga, a.table, gb, b.table, *gutter):
+                continue
+            shared = _shared_baselines(a.table, b.table)
+            if best is None or shared > best:
+                pick, best = j, shared
+        if pick is None:
+            out.append((ga, a))
+            continue
+        gb, b = found[pick]
+        left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
+        mid = (gutter[0] + gutter[1]) / 2.0
+        bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
+        for ln in bands:
+            moved.add(id(ln))
+        taken.update({i, pick})
+        out.append((ga, _merge_halves(ga, left, right, bands)))
+    return out, moved
+
+
+def _merge_halves(ga, a, b, bands=()):
+    """One table from two halves: columns concatenated, rows paired by baseline.
+
+    Row counts can differ. A half whose merged cell overran its rows lost those
+    rows to that cell, so its remaining rows start further down the page; the
+    pairing follows the printed baselines and leaves the missing columns empty
+    rather than shifting a half onto the wrong rows. A row the other half does
+    not have keeps its own place in the page and gains empty columns beside it.
+
+    Every cell is copied with its origin rewritten to the merged grid: the
+    renderer prints a cell at its origin only, so cells left pointing at their
+    half's row and column numbers would be skipped as span continuations.
+    """
+    left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
+    lt, rt = left.table, right.table
+    lt_tops, rt_tops = _row_tops(lt), _row_tops(rt)
+
+    # One printed row of the left half per row of the right half, nearest first.
+    pair, taken_rows = {}, set()
+    for k, y in enumerate(rt_tops):
+        cand = [m for m, x in enumerate(lt_tops)
+                if m not in taken_rows and abs(x - y) <= STITCH_ROW_TOL]
+        if cand:
+            m = min(cand, key=lambda m: abs(lt_tops[m] - y))
+            pair[k] = m
+            taken_rows.add(m)
+
+    # Merged rows run down the page: the left half's, with any row only the
+    # right half has inserted at its own baseline.
+    merged = [(t, 0, m) for m, t in enumerate(lt_tops)]
+    merged += [(t, 1, k) for k, t in enumerate(rt_tops) if k not in pair]
+    merged.sort()
+    lpos = {m: i for i, (_t, side, m) in enumerate(merged) if side == 0}
+    rpos = {k: i for i, (_t, side, k) in enumerate(merged) if side == 1}
+    for k, m in pair.items():
+        rpos[k] = lpos[m]
+
+    grid: list[list] = [[None] * (lt.ncols + rt.ncols) for _ in merged]
+    copies: dict[int, Cell] = {}
+
+    def place(cell: Cell, at: tuple[int, int], origin: tuple[int, int]) -> None:
+        cp = copies.get(id(cell))
+        if cp is None:
+            cp = replace(cell, row=origin[0], col=origin[1])
+            copies[id(cell)] = cp
+        grid[at[0]][at[1]] = cp
+
+    for r, row in enumerate(lt.grid):
+        for c, cell in enumerate(row):
+            if cell is not None:
+                place(cell, (lpos[r], c), (lpos[cell.row], cell.col))
+    for r, row in enumerate(rt.grid):
+        for c, cell in enumerate(row):
+            if cell is not None:
+                place(cell, (rpos[r], lt.ncols + c), (rpos[cell.row], lt.ncols + cell.col))
+
+    grid = _spread_overflow(grid, lt.ncols, len(grid))
+    tb = TableBlock(
+        # (left, top, right, bottom)
+        bbox=(
+            min(lt.bbox[0], rt.bbox[0]),
+            min(lt.bbox[1], rt.bbox[1]),
+            max(lt.bbox[2], rt.bbox[2]),
+            max(lt.bbox[3], rt.bbox[3]),
+        ),
+        detector=lt.detector,
+        grid=grid,
+        has_header=lt.has_header and rt.has_header,
+    )
+    caption = "\n\n".join(
+        render_line(ln).strip() for ln in sorted(bands, key=lambda ln: ln.top) if ln.words
+    )
+    return AlignedResult(
+        table=tb,
+        line_ids=left.line_ids | right.line_ids | {id(ln) for ln in bands},
+        caption=caption,
+    )
+
+
+def _spread_overflow(rows, offset, nrows):
+    """Move duplicated cell lines down into the empty rows they were set over."""
+    out = [list(r) for r in rows]
+
+    def free(r, c):
+        cell = out[r][c]
+        return cell is None or (cell.empty and cell.row == r and cell.colspan == 1)
+
+    for r in range(min(nrows, len(out))):
+        for c in range(offset, len(out[r])):
+            if any(len(row) <= c for row in out):
+                break
+            cell = out[r][c]
+            if cell is None or cell.row != r or cell.col != c or len(cell.lines) < 2:
+                continue
+            texts = [" ".join(w.text for w in ln.words) for ln in cell.lines]
+            seen, extras = set(), []
+            for k, tx in enumerate(texts):
+                if tx in seen:
+                    extras.append(k)
+                else:
+                    seen.add(tx)
+            if not extras:
+                continue
+            keep = [ln for k, ln in enumerate(cell.lines) if k not in set(extras)]
+            for k in extras:
+                slot = next((m for m in range(r + 1, nrows) if free(m, c)), None)
+                if slot is None:
+                    keep.append(cell.lines[k])  # nowhere left: leave it in the cell
+                    continue
+                out[slot][c] = Cell(
+                    bbox=cell.bbox,
+                    row=slot, col=c, lines=[cell.lines[k]],
+                )
+            out[r][c] = replace(cell, lines=keep)
+    return out

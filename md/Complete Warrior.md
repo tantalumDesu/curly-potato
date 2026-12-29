@@ -60,10 +60,10 @@ Other Classes: Hexblades tend to get along best with other classes whose members
 
 Role: Though a capable melee combatant, the hexblade relies on opportunistic use of his spells and special abilities to augment this role in the group. A hexblade with the proper skill selection can make a fine leader for a group comfortable cial powers, including his spellcasting. Strength is important for him because of its role in combat. Dexterity and Constitution both contribute to the hexblade’s long-term survival.
 
-| with | his style. |  |  |  | be visible to the hexblade<br>a hexblade’s curse takes a | and<br>–2 | within<br>penalty on | 60 feet. | attacks, |
+| with | his style. |  |  |  | be visible to the hexblade<br>a hexblade’s curse takes a | and<br>–2 | within<br>penalty on | 60 feet. | The target of<br>attacks, saves, abil- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GAME | RULE | INFORMATION |  |  | ity checks, skill checks, and |  | weapon | damage | rolls |
-| Hexblades | have the following<br>Abilities: Charisma controls | game | statistics.<br>many of | the | thereafter. A successful Will<br>hexblade’s spe- class level + hexblade’s Cha | modifi | save (DC<br>er) | 10<br>negates | + 1/2<br>the |
+| GAME | RULE | INFORMATION |  |  | ity checks, skill checks, and |  | weapon | damage | rolls for 1 hour |
+| Hexblades | have the following<br>Abilities: Charisma controls | game | statistics.<br>many of | the | thereafter. A successful Will<br>hexblade’s spe- class level + hexblade’s Cha | modifi | save (DC<br>er) | 10<br>negates | + 1/2 hexblade’s<br>the effect. |
 | Table 1–1: | The Hexblade |  |  |  |  |  |  |  |  |
 |  | Base | Fort | Ref | Will |  | — | Spells per | Day | — |
 | Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
@@ -513,31 +513,56 @@ Mounted: These characters prefer to ride into and out of combat and often have a
 
 Nemesis: When a character chooses to fight a particular kind of foe in preference to any other, that enemy becomes a
 
-nemesis. These prestige classes heighten a character’s existing abilities, but at the expense of narrowing the character’s focus. Members of these classes are often very good at fighting a par- Most of these classes have combat-oriented requirements. ticular kind of foe, but they lose some of their general utility.
+nemesis. These prestige classes heighten a character’s existing abilities, but at the expense of narrowing the character’s focus. Members of these classes are often very good at fighting a particular kind of foe, but they lose some of their general utility.
 
-Ranged: Masters of archery, thrown weapons, or other ranged attacks fall into this category. While any fighter can become good with a bow or javelin, members of these prestige classes gain additional benefits, sometimes at the expense of other attributes. Ranged weapon users tend to be less concerned with Armor Class and hit points and more focused on increasing their number of attacks, precisions, If you choose to adjust the requirements for one of these and damage per shot.
+Ranged: Masters of archery, thrown weapons, or other ranged attacks fall into this category. While any fighter can become good with a bow or javelin, members of these prestige classes gain additional benefits, sometimes at the expense of other attributes. Ranged weapon users tend to be less concerned with Armor Class and hit points and more focused on increasing their number of attacks, precisions, and damage per shot.
 
-Spellcaster: Combat-oriented divine and arcane spellcasters fall into this group, as well as members of classes that don’t actually cast spells, but instead have a considerable number of spell-like abilities. Some are just dabblers, casting spells from a small list or gaining a few spell-like abilities; a few are hybrids that blend physical combat with mystic spells, and a few others are pure spellcasters that give up very little in The skill points gained at each level for each class were spellcasting to pick up a few combat-ready abilities.
+Spellcaster: Combat-oriented divine and arcane spellcasters fall into this group, as well as members of classes that don’t actually cast spells, but instead have a considerable number of spell-like abilities. Some are just dabblers, casting spells from a small list or gaining a few spell-like abilities; a few are hybrids that blend physical combat with mystic spells, and a few others are pure spellcasters that give up very little in spellcasting to pick up a few combat-ready abilities.
 
 Terrain: If a character spends most or all of his adventuring time in a particular environment, a terrain-oriented prestige class gives him an edge. The class’s features focus on improving the character’s abilities in that terrain, but don’t help him much when he leaves that terrain behind.
 
-Weapon Specialist: Members of these prestige classes usually pick one or two weapons (or sometimes a type of When you review the class features for each prestige class, weapon, usually one considered suboptimal) to truly focus their efforts on. They become very good at their chosen weapons and sometimes gain abilities beyond the norm. Sometimes this means sacrificing other abilities, but often it simply means a sacrifice of flexibility.
+Weapon Specialist: Members of these prestige classes usually pick one or two weapons (or sometimes a type of weapon, usually one considered suboptimal) to truly focus their efforts on. They become very good at their chosen weapons and sometimes gain abilities beyond the norm. Sometimes this means sacrificing other abilities, but often it simply means a sacrifice of flexibility.
 
 # THE MARTIAL PRESTIGE CLASSES
 
 These classes follow the format presented in the Dungeon Master’s Guide. Each class has a name and a description—both
 
-Table 2–1: Prestige Class Groupings Group Prestige Classes Bad guys cavalier, eye of Gruumsh[^p15-1], justiciar, kensai, ravager, Thayan knight[^p15-1] Good guys cavalier, darkwood stalker[^p15-1], hunter of the dead, justiciar, kensai, knight of the Chalice, knight protector, Purple Dragon knight Melee bear warrior, bladesinger[^p15-1], cavalier, dervish, drunken master, frenzied berserker, gnome giant-slayer[^p15-1], invisible blade, knight protector, nature’s warrior, ravager, reaping mauler, ronin, tattooed monk, warshaper Mounted cavalier, halfling outrider[^p15-1] Nemesis dark hunter, darkwood stalker[^p15-1], gnome giant-slayer[^p15-1], hunter of the dead, knight of the Chalice, occult slayer Ranged hulking hurler[^p15-2], master thrower, master of the unseen hand, Order of the Bow initiate Spellcaster bladesinger[^p15-1], knight of the Chalice, mindspy, rage mage, spellsword, stonelord, tattooed monk, war chanter Terrain dark hunter, stonelord[^p15-1] Weapon specialist bladesinger[^p15-1], cavalier, dervish, drunken master, exotic weapon master, hulking hurler[^p15-2], eye of Gruumsh[^p15-1], kensai, master thrower, Order of the Bow initiate, reaping mauler
+Table 2–1: Prestige Class Groupings of which can be modified to suit your own campaign without any serious impact to the class at all.
 
-of which can be modified to suit your own campaign without any serious impact to the class at all.
+| Group | Prestige Classes |
+| --- | --- |
+| Bad guys | cavalier, eye of Gruumsh[^p15-1], justiciar, kensai, |
+| Good guys | cavalier, darkwood stalker[^p15-1], hunter of the |
+|  | Purple Dragon knight |
+| Melee | bear warrior, bladesinger[^p15-1], cavalier, dervish,<br>invisible blade, knight protector, nature’s<br>warshaper |
+| Mounted | cavalier, halfling outrider[^p15-1] |
+| Nemesis | dark hunter, darkwood stalker[^p15-1], gnome |
 
-The fastest way into each of them usually involves picking up one or more levels in the fighter, paladin, ranger, barbarian, or monk class. More than a few have requirements that can most easily be met by dabbling in a few other classes, too—rogue levels often make skill requirements easier to meet, and spellcasting requirements are usually met by picking up a few levels in the wizard, sorcerer, druid, or cleric class.
+Most of these classes have combat-oriented requirements. The fastest way into each of them usually involves picking up one or more levels in the fighter, paladin, ranger, barbarian, or monk class. More than a few have requirements that can most easily be met by dabbling in a few other classes, too—rogue levels often make skill requirements easier to meet, and spellcasting requirements are usually met by picking up a few levels in the wizard, sorcerer, druid, or cleric class.
 
-martial classes, do so carefully. Each class has been balanced against projected levels of entry. The bear warrior, for example, has a base attack bonus requirement of +7, meaning that even the martial classes don’t meet that requirement until at least 7th level. This is because the bear warrior gains the ability to transform into a bear, an ability normally reserved for high-level spellcasters and druids.
+If you choose to adjust the requirements for one of these martial classes, do so carefully. Each class has been balanced against projected levels of entry. The bear warrior, for example, has a base attack bonus requirement of +7, meaning that even the martial classes don’t meet that requirement until at least 7th level. This is because the bear warrior gains the ability to transform into a bear, an ability normally reserved for high-level spellcasters and druids.
 
-determined based primarily on the class’s focus. A class whose strengths lie in many special abilities, learned feats, or spellcasting seldom has a high number of skill points. Those that need more skills, such as the master thrower, who values mobility, or the dark hunter, who needs skills to track his quarry, have more skill points per level. None of these classes are heavy skill-users, however; their focus is, again, on combat.
+The skill points gained at each level for each class were determined based primarily on the class’s focus. A class whose strengths lie in many special abilities, learned feats, or spellcasting seldom has a high number of skill points. Those that need more skills, such as the master thrower, who values mobility, or the dark hunter, who needs skills to track his quarry, have more skill points per level. None of these classes are heavy skill-users, however; their focus is, again, on combat.
 
-note that they all use either the best or near-best attack progression, but only a few have more than one good saving throw category. This is another balancing factor. Combatoriented characters need to be able to hit their opponents in combat, but sometimes a good offense means a poorer defense . . . at least as far as saving throws go. Since these are prestige classes, however, it’s quite likely that your character has above-average saving throws (after multiclassing) in at least two categories. Examine the requirements to determine which classes your character has to invest in and how the saving throws stack with each other.
+When you review the class features for each prestige class, note that they all use either the best or near-best attack progression, but only a few have more than one good saving throw category. This is another balancing factor. Combatoriented characters need to be able to hit their opponents in combat, but sometimes a good offense means a poorer defense . . . at least as far as saving throws go. Since these are prestige classes, however, it’s quite likely that your character has above-average saving throws (after multiclassing) in at least two categories. Examine the requirements to determine which classes your character has to invest in and how the saving throws stack with each other.
+
+ravager, Thayan knight[^p15-1] dead, justiciar, kensai, knight of the Chalice, knight protector,
+
+drunken master, frenzied berserker, gnome giant-slayer[^p15-1], warrior, ravager, reaping mauler, ronin, tattooed monk,
+
+1, hunter of the dead, knight of the Chalice, occult
+
+giant-slayer
+
+slayer the unseen hand, Order of the Bow initiate rage mage, spellsword, stonelord, tattooed monk, war
+
+| Ranged | hulking hurler[^p15-2], master thrower, master of |
+| --- | --- |
+| Spellcaster | bladesinger[^p15-1], knight of the Chalice, mindspy,<br>chanter |
+| Terrain | dark hunter, stonelord[^p15-1] |
+| Weapon specialist | bladesinger[^p15-1], cavalier, dervish, drunken<br>kensai, master thrower, Order of the Bow |
+
+master, exotic weapon master, hulking hurler[^p15-2], eye of Gruumsh[^p15-1], initiate, reaping mauler
 
 Every aspect of each prestige class is meant to balance with every other. You should not only be able to find a few prestige classes that appeal to you (as a player or as a DM), but combinations that work extraordinarily well together or in conjunction with the character classes from the Player’s Handbook or Chapter 1 of this book. The combination of classes that qualifies you for a prestige class at the lowest possible character level is not always the most effective one, though it is a place to start.
 
@@ -764,26 +789,34 @@ Class Features All of the following are class features of the cavalier prestige 
 
 Vilya may quicken a spell adjustment to the spell’s
 
-Table 2–4: The Cavalier
+Table 2–4: The Cavalier mounted weapon bonus (lance) +1, Ride bonus +2,
 
 | Level* | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +2 | Special mount, mounted<br>courtly knowledge |
-| 2nd | +2 | +3 | +0 | +3 | Deadly charge 1/day. |
+| 1st | +1 | +2 | +0 | +2 | Special mount,<br>courtly knowledge |
+| 2nd | +2 | +3 | +0 | +3 | Deadly charge |
 | 3rd | +3 | +3 | +1 | +3 | Burst of speed |
-| 4th | -4 | +4 | +1 | +4 | Deadly charge 2/day, |
-| 5th | +5 | +4 | +1 | +4 | Mounted weapon bonus |
-| 6th | +6 | +5 | +2 | +5 | Deadly charge 3/day, |
+| 4th | -4 | +4 | +1 | +4 | Deadly charge |
+| 5th | +5 | +4 | +1 | +4 | Mounted weapon |
+| 6th | +6 | +5 | +2 | +5 | Deadly charge |
 | 7th | +7 | +5 | +2 | +5 | Ride bonus +6 |
-| 8th | +8 | +6 | +2 | +6 | Deadly charge 4/day |
-| 9th | +9 | +6 | +3 | +6 | Mounted weapon bonus |
-| 10th | +10 | +7 | +3 | +7 | Unstoppable charge |
+| 8th | +8 | +6 | +2 | +6 | Deadly charge |
+| 9th | +9 | +6 | +3 | +6 | Mounted weapon |
+| 10th | +10 | +7 | +3 | +7 | Unstoppable |
 
-*Special: Cavalier class levels stack with paladin levels for determining
+1/day. mounted weapon bonus (sword) +1
+
+2/day, Ride bonus +4 bonus (lance) +2 3/day, full mounted attack, mounted weapon bonus (sword) +2
+
+4/day bonus (lance) +3, Ride bonus +8 charge 5/day, mounted weapon bonus (sword) +3
+
+determining
+
+*Special: Cavalier class levels stack with paladin levels for
 
 Weapon and Armor Proficiency: Cavaliers are proficient with all simple and martial weapons, all types of armor, and shields.
 
-Special (Sp): A cavalier’s class levels stack with any Sample paladin levels the character may have for determining the characteristics of a paladin’s mount.
+Special (Sp): A cavalier’s class levels stack with any paladin levels the character may have for determining the characteristics of a paladin’s mount.
 
 |  | Mount |
 | --- | --- |
@@ -805,33 +838,19 @@ Bonus (Ex): A cavalier gains a competence attack roll when using the indicated w
 
 (Ex): At 3rd level and higher, a cavalier can urge to greater than normal speed when charging. This the maximum distance the mount can travel a charge, up to four times its speed. This ability once per day without penalty to the mount. Each use of the ability in a single day requires the mount a DC 20 Will save immediately after the conclusion failure results in the mount taking 2d6 points
 
-Attack (Ex): At 6th level and higher, a mounted can make a full attack when his mount DARK moves 5 feet but no farther than a single move action it. The cavalier cannot combine this full attack
+Attack (Ex): At 6th level and higher, a mounted can make a full attack when his mount moves 5 feet but no farther than a single move action it. The cavalier cannot combine this full attack
 
 Charge (Ex): When making a deadly charge, a 10th-level deals quadruple damage with a melee weapon (or quintuple damage with a lance).
 
-20 ft. (25 ft. mounted); AC 24, touch 12, flat-footed 22; Base Atk +10; Grp +14; Atk +16 melee (1d8+6/19–20/×3, +1 lance) or +16 melee (1d8+6/19–20, +1 longsword); Full Atk +16/+11 melee (1d8+6/19–20/×3, +1 lance) or +16/+11 melee (1d8+6/19–20, +1 longsword); SQ deadly charge 1/day, mounted weapon bonus (lance) +1, mounted weapon bonus (sword) +1, Ride bonus +2; AL CN; SV Fort +10, Ref+4, Will +6; Str 19, Dex 14, Con 13, Int 10, Wis 12, Cha 8.
-
-Skills and Feats: Diplomacy +3, Handle Animal +4, Intimidate +10, Knowledge (nobility and royalty) +6, Ride +15; Improved Critical (lance), Improved Sunder, Mounted Combat, Power Attack, Ride-By Attack, Spirited Charge, Weapon Focus (lance), Weapon Specialization (lance), Weapon Focus (longsword), Weapon Specialization
-
-Dark hunters specialize in hunting down and eliminating creatures in the dark, twisting caves of the Underdark, often protecting underground communities or those people who make their living under the earth (such as miners or hunters). They use stealth, ambush, and
-
-weapon bonus (lance) +1, Ride bonus +2,
-
-mounted weapon bonus (sword) +1
-
-Ride bonus +4
-
-(lance) +2 full mounted attack, mounted weapon bonus (sword) +2
-
-(lance) +3, Ride bonus +8 5/day, mounted weapon bonus (sword) +3 the characteristics of a paladin’s mount.
+the characteristics of a paladin’s mount.
 
 Multiclass Note: A paladin who becomes a cavalier may continue advancing as a paladin.
 
-Cavalier
+Sample Cavalier
 
-Willem the Bold: Human fighter 8/cavalier 2; CR 10; Medium humanoid; HD 10d10+10; hp 65; Init +2; Spd
+Willem the Bold: Human fighter 8/cavalier 2; CR 10; Medium humanoid; HD 10d10+10; hp 65; Init +2; Spd 20 ft. (25 ft. mounted); AC 24, touch 12, flat-footed 22; Base Atk +10; Grp +14; Atk +16 melee (1d8+6/19–20/×3, +1 lance) or +16 melee (1d8+6/19–20, +1 longsword); Full Atk +16/+11 melee (1d8+6/19–20/×3, +1 lance) or +16/+11 melee (1d8+6/19–20, +1 longsword); SQ deadly charge 1/day, mounted weapon bonus (lance) +1, mounted weapon bonus (sword) +1, Ride bonus +2; AL CN; SV Fort +10, Ref+4, Will +6; Str 19, Dex 14, Con 13, Int 10, Wis 12, Cha 8.
 
-(longsword).
+Skills and Feats: Diplomacy +3, Handle Animal +4, Intimidate +10, Knowledge (nobility and royalty) +6, Ride +15; Improved Critical (lance), Improved Sunder, Mounted Combat, Power Attack, Ride-By Attack, Spirited Charge, Weapon Focus (lance), Weapon Specialization (lance), Weapon Focus (longsword), Weapon Specialization (longsword).
 
 Deadly Charge (Ex): When mounted and using the charge action, Willem can declare a deadly charge that deals triple damage with a melee weapon (or quadruple damage with a lance).
 
@@ -841,9 +860,9 @@ Mounted Weapon Bonus (Sword) (Ex): Willem gains a +1 competence bonus on attacks
 
 Possessions: +1 lance, +1 longsword, +1 full plate, +1 heavy shield, +1 full plate barding, gauntlets of ogre power +2, heavy warhorse.
 
-## HUNTER
+## DARK HUNTER
 
-deception to single out foes and remove them one by one. A
+Dark hunters specialize in hunting down and eliminating creatures in the dark, twisting caves of the Underdark, often protecting underground communities or those people who make their living under the earth (such as miners or hunters). They use stealth, ambush, and deception to single out foes and remove them one by one. A
 
 typical strategy is to locate the enemy, then hide against a nearby wall of earth or stone. The dark hunter then waits for her enemy to pass by, leaping out to attack when the target least expects it. A dark hunter uses her knowledge of underground terrain to find the best areas to create pits, cave-ins, and rockslides, often enabling her to eliminate the enemy without drawing her axe. If a dark hunter is outnumbered, she retreats into the darkness, hiding until she can pick off individual targets.
 
@@ -1971,28 +1990,31 @@ Init +0; Spd 20 ft.; AC 22, touch 10, flat-footed 22; Base Atk +13; Grp +18; Atk
 
 Table 2–15: The Hunter of the Dead
 
-| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | —<br>1st | Spells<br>2nd | per Day —<br>3rd | 4th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +0 | Detect undead | 0 | — | — | — |
-| 2nd | +2 | +3 | +0 | +0 | Smite undead 1/day | 1 | — | — | — |
-| 3rd | +3 | +3 | +1 | +1 | Spurn death’s touch | 1 | 0 | — | — |
-| 4th | +4 | +4 | +1 | +1 | — | 1 | 1 | — | — |
-| 5th | +5 | +4 | +1 | +1 | True death | 1 | 1 | 0 | — |
-| 6th | +6 | +5 | +2 | +2 | Extra Turning, Smite undead 2/day | 1 | 1 | 1 | — |
-| 7th | +7 | +5 | +2 | +2 | — | 2 | 1 | 1 | 0 |
-| 8th | +8 | +6 | +2 | +2 | Positive energy burst | 2 | 1 | 1 | 1 |
-| 9th | +9 | +6 | +3 | +3 | — | 2 | 2 | 1 | 1 |
-| 10th | +10 | +7 | +3 | +3 | Sealed life, Smite undead 3/day | 2 | 2 | 2 | 1 |
+— Spells per Day —
+
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | 1st | 2nd | 3rd | 4th |
+| 1st | +1 | +2 | +0 | +0 | Detect undead |  | 0 | — | — | — |
+| 2nd | +2 | +3 | +0 | +0 | Smite undead | 1/day<br>touch | 1 | —<br>0 | — | — |
+| 3rd | +3 | +3 | +1 | +1 | Spurn death’s |  | 1 |  | — | — |
+| 4th | +4 | +4 | +1 | +1 | — |  | 1 | 1 | — | — |
+| 5th | +5 | +4 | +1 | +1 | True death |  | 1 | 1 | 0 | — |
+| 6th | +6 | +5 | +2 | +2 | Extra Turning, | Smite undead 2/day | 1 | 1 | 1 | — |
+| 7th | +7 | +5 | +2 | +2 | — | burst | 2 | 1 | 1 | 0<br>1 |
+| 8th | +8 | +6 | +2 | +2 | Positive energy |  | 2 | 1 | 1 |  |
+| 9th | +9 | +6 | +3 | +3 | — |  | 2 | 2 | 1 | 1 |
+| 10th | +10 | +7 | +3 | +3 | Sealed life, | Smite undead 3/day<br>share spells and saving throws with it. She can call her mount<br>once per day for up to 10 hours as a full-round action. | 2 | 2 | 2 | 1 |
 
 +9/+4 ranged (1d8+5/×3, masterwork composite longbow [+5 Str bonus]); SA positive energy burst, smite evil 2/day, smite undead 1/day, turn undead 9/day; SQ aura of courage, aura of good, detect evil, detect undead, divine grace, divine health, lay on hands, special mount, spurn death’s touch, true death; AL LG; SV Fort +14, Ref +7, Will +9; Str 20, Dex 10, Con 14, Int 8, Wis 15, Cha 14.
 
 Skills and Feats: Jump +0, Knowledge (religion) +4, Ride +11; Divine Vengeance*, Extra TurningB, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (mace).
 
-*New feat described in Chapter 3 of this book. Paladin Spells Prepared (1; save DC 12 + spell level): 1st—bless
+*New feat described in Chapter 3 of this book.
 
-Positive Energy Burst (Su): By expending two turning attempts as a standard action, Torga can deal 8d6 points of Possessions: +2 ghost touch heavy mace, +1 full plate, +1 heavy damage to all undead within 100 feet (Reflex DC 18 half).
+Positive Energy Burst (Su): By expending two turning attempts as a standard action, Torga can deal 8d6 points of damage to all undead within 100 feet (Reflex DC 18 half).
 
-Smite Evil (Su): Torga may attempt to smite evil with one normal melee attack. She adds +2 to her attack roll and deals 5 extra points of damage. Smiting a creature that is not evil has no effect but counts as a use of the ability for that day. INVISIBLE BLADE
+Smite Evil (Su): Torga may attempt to smite evil with one normal melee attack. She adds +2 to her attack roll and deals 5 extra points of damage. Smiting a creature that is not evil has no effect but counts as a use of the ability for that day.
 
 Smite Undead (Su): As smite evil, but it functions against undead and provides a +2 bonus on the attack roll, and a +8 bonus on the damage roll. Torga can use smite evil and smite undead in a single attack (against an evil undead creature) if she wishes.
 
@@ -2002,7 +2024,7 @@ Aura of Courage (Su): Torga is immune to fear (magical or otherwise). Allies wit
 
 Aura of Good (Ex): Torga’s aura of good (see the detect good spell) is equal to that of a 5th-level cleric.
 
-Detect Evil (Sp): At will, as the spell of the same name. Invisible blades are deadly fighters who prefer to use
+Detect Evil (Sp): At will, as the spell of the same name.
 
 Detect Undead (Sp): At will, as the spell of the same name.
 
@@ -2012,25 +2034,23 @@ Divine Health (Ex): Torga is immune to all diseases, including magical diseases 
 
 Lay on Hands (Su): Torga can cure 10 hit points of wounds per day.
 
-Special Mount (Sp): Torga’s special mount is a heavy warhorse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Torga has an empathic link with the mount and can share spells and saving throws with it. She can call her mount once per day for up to 10 hours as a full-round action.
+Special Mount (Sp): Torga’s special mount is a heavy warhorse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Torga has an empathic link with the mount and can
 
 Spurn Death’s Touch (Ex): Torga gains a +2 bonus on saves against spells and effects from undead.
 
 True Death (Su): Undead slain by Torga in melee or with spells can never again rise as undead.
 
-Hunter of the Dead Spells Prepared (3/2/1/1; save DC 12 + spell level): 1st—cure light wounds, hide from undead, magic weapon; 2nd—cure moderate wounds, lesser restoration; 3rd—daylight;
+Hunter of the Dead Spells Prepared (3/2/1/1; save DC 12 + spell level): 1st—cure light wounds, hide from undead, magic weapon; 2nd—cure moderate wounds, lesser restoration; 3rd—daylight; 4th—death ward.
 
-Who is this fool who dares to challenge you in the arena? You brandish a greatsword, and he whips out a dagger. You unsheathe your longsword, and he throws off his armor. You advance menacingly, and he only smiles at you—a big, maniacal grin. Is he mad? Does he have a death wish? No, he is an invisible blade, and you have made the classic mistake of underestimating his prowess. As you fight, he seems almost relaxed, stepping lightly to the side, dodging your blows easily. His eyes note your every move, as though taking mental notes about your style. Then, in the split second when you lower your guard, he exploits your error, plunging his
+Paladin Spells Prepared (1; save DC 12 + spell level): 1st—bless weapon.
 
-daggers and related weapons in combat. Their training and techniques with these weapons make them just as lethal as any well-armed fighter. Invisible blades enjoy cultivating misconceptions about the level of danger they present, and they relish any chance to demonstrate that the most unimposing weapons can be the most lethal. Thus, invisible blades are rarely impressed by how mighty their opponents appear. An invisible blade specializes in fighting with the dagger, kukri, or punching dagger. He is not penalized for using other weapons with which he is proficient, but every class ability he possesses is tied into using one of these three weapons.
+Possessions: +2 ghost touch heavy mace, +1 full plate, +1 heavy steel shield, periapt of Wisdom +2, cloak of Charisma +2, gauntlets of ogre power +2, masterwork composite longbow (+5 Str bonus), 20 arrows.
 
-4th—death ward.
+## INVISIBLE BLADE
 
-weapon.
+Who is this fool who dares to challenge you in the arena? You brandish a greatsword, and he whips out a dagger. You unsheathe your longsword, and he throws off his armor. You advance menacingly, and he only smiles at you—a big, maniacal grin. Is he mad? Does he have a death wish? No, he is an invisible blade, and you have made the classic mistake of underestimating his prowess. As you fight, he seems almost relaxed, stepping lightly to the side, dodging your blows easily. His eyes note your every move, as though taking mental notes about your style. Then, in the split second when you lower your guard, he exploits your error, plunging his weapon into your heart.
 
-steel shield, periapt of Wisdom +2, cloak of Charisma +2, gauntlets of ogre power +2, masterwork composite longbow (+5 Str bonus), 20 arrows.
-
-weapon into your heart.
+Invisible blades are deadly fighters who prefer to use daggers and related weapons in combat. Their training and techniques with these weapons make them just as lethal as any well-armed fighter. Invisible blades enjoy cultivating misconceptions about the level of danger they present, and they relish any chance to demonstrate that the most unimposing weapons can be the most lethal. Thus, invisible blades are rarely impressed by how mighty their opponents appear. An invisible blade specializes in fighting with the dagger, kukri, or punching dagger. He is not penalized for using other weapons with which he is proficient, but every class ability he possesses is tied into using one of these three weapons.
 
 An invisible blade takes on a minotaur with his trusty pair of daggers.
 
@@ -2435,39 +2455,87 @@ Spells: Beginning at 1st level, a knight of the Chalice gains the ability to cas
 
 The knight of the Chalice’s spell list appears below; he has access to any spell on the list and can freely choose which to prepare. A knight of the Chalice prepares and casts spells just as a cleric does (though a knight cannot lose a spell to cast a cure spell in its place).
 
-Fiendslaying (Ex): Knights of the Chalice gain a number Consecrated Casting (Ex): When a knight reaches 4th of special benefits in combat with evil outsiders. A 1st-level knight of the Chalice gets a +1 competence bonus on attack rolls against evil outsiders. On a successful attack, she deals an extra 1d6 points of damage due to her expertise in combating these creatures. These bonuses increase as the knight advances in level, as shown on Table 2–19. Holy Aura (Su): A 10th-level knight of the Chalice has the A 1st-level knight of the Chalice’s +1 competence bonus also applies to Intimidate, Listen, Sense Motive, and Spot checks when she uses these skills against evil outsiders. She gets the same bonus on Will saving throws against attacks from evil outsiders, and on opposed ability checks she makes against evil outsiders. Multiclass Note: A paladin who becomes a knight of the These bonuses all stack with the knight’s favored enemy bonus (if any).
+Fiendslaying (Ex): Knights of the Chalice gain a number of special benefits in combat with evil outsiders. A 1st-level knight of the Chalice gets a +1 competence bonus on attack rolls against evil outsiders. On a successful attack, she deals an extra 1d6 points of damage due to her expertise in combating these creatures. These bonuses increase as the knight advances in level, as shown on Table 2–19.
 
-Censure Demons (Su): Knights of the Chalice can Knight of the Chalice Spell List
+A 1st-level knight of the Chalice’s +1 competence bonus also applies to Intimidate, Listen, Sense Motive, and Spot checks when she uses these skills against evil outsiders. She gets the same bonus on Will saving throws against attacks from evil outsiders, and on opposed ability checks she makes against evil outsiders.
 
-| censure demons,<br>channeling<br>energy from the | much<br>positive<br>celestial | as clerics<br>energy, a<br>planes | turn<br>knight of<br>of | undead.<br>the<br>lawful good. | Rather than Knights of the Chalice choose<br>Chalice channels ing list.<br>1st Level: bless water, bless | weapon, | their spells<br>detect | from<br>chaos, | the<br>detect |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| When a knight<br>within 30 feet<br>knight of the | of the<br>must<br>Chalice’s | Chalice<br>succeed on<br>class level | uses<br>a<br>+ the | this ability,<br>Will save<br>knight | any demon divine favor, doom, endure elements,<br>(DC 10 + the from evil, remove fear, summon<br>of the Chalice’s 2nd Level: aid, align weapon, | monster<br>bull’s | magic<br>I.<br>strength, | weapon,<br>consecrate, | protection |
-| Cha modifier) | or be | censured. |  |  | ance, resist elements, sound burst, |  | spiritual weapon, |  | summon |
-| A censured<br>than twice the<br>holy power for | demon<br>knight’s<br>1 round. | whose Hit<br>class level | Dice<br>is | are equal<br>stunned | to or greater ster II, undetectable alignment.<br>by the knight’s 3rd Level: dispel magic, invisibility<br>evil, magic vestment, prayer, protection |  | purge, magic<br>from elements, |  | circle<br>searing |
-| If a censured<br>knight’s class<br>second Will<br>plane as if it<br>one demon may dismissed in this way by any single censure<br>demons attempt; if more than one demon is required to make Sample Knight of the Chalice<br>this second Will | demon<br>level, it<br>save (same<br>had been<br>save, | has fewer<br>is stunned<br>DC) or<br>the subject<br>check for | Hit<br>and<br>be<br>of<br>the | Dice<br>must<br>sent back<br>a dismissal<br>demon | than twice the shout, summon monster III.<br>succeed on a 4th Level: dimensional anchor,<br>to its home evil, holy smite, greater magic<br>spell. Only lesser planar ally.<br>with the lowest Estrella Montenegro: Elf | weapon,<br>ranger | discern lies,<br>lesser<br>5/cleric | dismissal,<br>aspect of<br>4/knight | the<br>of |
-| HD first. |  |  |  |  | Chalice 6; CR 15; Medium | humanoid; | HD 5d8 | plus | 4d8 |
-| A knight may<br>every two class<br>Courage of<br>level or higher | attempt<br>levels<br>Heaven<br>is immune | to censure<br>she possesses.<br>(Su): A<br>to | knight<br>fear | demons<br>of the<br>effects cast | once per day for 6d10; hp 69; Init +1; Spd 20 ft., fl<br>footed 21; Base Atk +14; Grp +19;<br>Chalice of 2nd +1 evil outsider bane greatsword)<br>or created by composite longbow [+5 Str bonus]); | y<br>or | 40 ft.; AC 21,<br>Atk +21 melee<br>+17 ranged<br>Full Atk | touch<br>+21/+16/+11 | 10,<br>(2d6+8/19–20,<br>(1d8+6/×3, |
-| Table 2–19: The | Knight | of the | Chalice |  |  |  |  |  |  |
-|  | Base | Fort | Ref | Will |  |  | — Spells per | Day | — |
-| Level Attack | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
-| 1st | +1 | +2 | +0 | +0 | Fiendslaying +1/+1d6 | 0 | — | — | — |
-| 2nd | +2 | +3 | +0 | +0 | Censure demons, courage of heaven (fear) | 1 | — | — | — |
-| 3rd | +3 | +3 | +1 | +1 | Fiendslaying +2/+2d6 | 1 | 0 | — | — |
-| 4th | +4 | +4 | +1 | +1 | Consecrated casting | 1 | 1 | — | — |
-| 5th | +5 | +4 | +1 | +1 | Courage of heaven (enchantment) | 1 | 1 | 0 | — |
-| 6th | +6 | +5 | +2 | +2 | Fiendslaying +3/+3d6 | 1 | 1 | 1 | — |
-| 7th | +7 | +5 | +2 | +2 | — | 2 | 1 | 1 | 0 |
-| 8th | +8 | +6 | +2 | +2 | Courage of heaven (radius) | 2 | 1 | 1 | 1 |
-| 9th | +9 | +6 | +3 | +3 | Fiendslaying +4/+4d6 | 2 | 2 | 1 | 1 |
-| 10th | +10 | +7 | +3 | +3 | Holy aura 1/day |  |  |  |  |
+These bonuses all stack with the knight’s favored enemy bonus (if any).
 
-evil outsiders. At 5th level and higher, a knight of the Chalice is also immune to enchantment spells and effects cast or created by evil outsiders, including charms and suggestions. At 8th level and higher, these immunities extend to all allies within 20 feet of the knight of the Chalice.
+Censure Demons (Su): Knights of the Chalice can censure demons, much as clerics turn undead. Rather than channeling positive energy, a knight of the Chalice channels energy from the celestial planes of lawful good.
 
-level, spells cast by the character on evil outsiders become more difficult to resist. When the knight casts a spell that targets an evil outsider, add +2 to the knight’s caster level check to overcome the target’s spell resistance and +2 to the DC of any saving throw the spell allows.
+When a knight of the Chalice uses this ability, any demon within 30 feet must succeed on a Will save (DC 10 + the knight of the Chalice’s class level + the knight of the Chalice’s Cha modifier) or be censured.
 
-ability to create a holy aura once per day that affects herself only. The aura’s effect is as the spell cast by a 10th-level cleric, but it wards the knight against the attacks, spells, and mental influence of evil outsiders only, and only evil outsiders can be blinded if they strike the knight.
+A censured demon whose Hit Dice are equal to or greater than twice the knight’s class level is stunned by the knight’s holy power for 1 round.
 
-Chalice may continue advancing as a paladin.
+If a censured demon has fewer Hit Dice than twice the knight’s class level, it is stunned and must succeed on a second Will save (same DC) or be sent back to its home plane as if it had been the subject of a dismissal spell. Only one demon may dismissed in this way by any single censure demons attempt; if more than one demon is required to make this second Will save, check for the demon with the lowest HD first.
+
+A knight may attempt to censure demons once per day for every two class levels she possesses.
+
+Courage of Heaven (Su): A knight of the Chalice of 2nd level or higher is immune to fear effects cast or created by
+
+Table 2–19: The Knight of the Chalice evil outsiders. At 5th level and higher, a knight of the Chalice is also immune to enchantment spells and effects cast or created by evil outsiders, including charms and suggestions. At 8th level and higher, these immunities extend to all allies within 20 feet of the knight of the Chalice.
+
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +0 | Fiendslaying |
+| 2nd | +2 | +3 | +0 | +0 | Censure demons, |
+| 3rd | +3 | +3 | +1 | +1 | Fiendslaying |
+| 4th | +4 | +4 | +1 | +1 | Consecrated |
+
+1st 2nd 3rd 4th
+
++1/+1d6 0 — — —
+
+courage of heaven (fear) 1 — — —
+
++2/+2d6 1 0 — —
+
+casting 1 1 — —
+
+| 5th | +5 | +4 | +1 | +1 | Courage of | (enchantment) | 1 | 1 | 0 | — |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6th | +6 | +5 | +2 | +2 | Fiendslaying | +3/+3d6 | 1 | 1 | 1 | — |
+| 7th | +7 | +5 | +2 | +2 | — |  | 2 | 1 | 1 | 0 |
+
+Consecrated Casting (Ex): When a knight reaches 4th level, spells cast by the character on evil outsiders become more difficult to resist. When the knight casts a spell that targets an evil outsider, add +2 to the knight’s caster level check to overcome the target’s spell resistance and +2 to the DC of any saving throw the spell allows.
+
+Holy Aura (Su): A 10th-level knight of the Chalice has the ability to create a holy aura once per day that affects herself only. The aura’s effect is as the spell cast by a 10th-level cleric, but it wards the knight against the attacks, spells, and mental influence of evil outsiders only, and only evil outsiders can be blinded if they strike the knight.
+
+Multiclass Note: A paladin who becomes a knight of the Chalice may continue advancing as a paladin.
+
+Knight of the Chalice Spell List Knights of the Chalice choose their spells from the following list.
+
+1st Level: bless water, bless weapon, detect chaos, detect evil, divine favor, doom, endure elements, magic weapon, protection from evil, remove fear, summon monster I.
+
+2nd Level: aid, align weapon, bull’s strength, consecrate, endurance, resist elements, sound burst, spiritual weapon, summon monster II, undetectable alignment.
+
+3rd Level: dispel magic, invisibility purge, magic circle against evil, magic vestment, prayer, protection from elements, searing light, shout, summon monster III.
+
+4th Level: dimensional anchor, discern lies, dismissal, dispel evil, holy smite, greater magic weapon, lesser aspect of the deity, lesser planar ally.
+
+Sample Knight of the Chalice
+
+Estrella Montenegro: Elf ranger 5/cleric 4/knight of the Chalice 6; CR 15; Medium humanoid; HD 5d8 plus 4d8 plus 6d10; hp 69; Init +1; Spd 20 ft., fly 40 ft.; AC 21, touch 10, flatfooted 21; Base Atk +14; Grp +19; Atk +21 melee (2d6+8/19–20, +1 evil outsider bane greatsword) or +17 ranged (1d8+6/×3, +1 composite longbow [+5 Str bonus]); Full Atk +21/+16/+11 melee
+
+- Spells per Day —
+
+|  | 1st | 2nd | 3rd | 4th |
+| --- | --- | --- | --- | --- |
+| +1/+1d6<br>courage of heaven | 0<br>(fear) 1 | —<br>— | —<br>— | —<br>— |
+| +2/+2d6<br>casting | 1<br>1 | 0<br>1 | —<br>— | —<br>— |
+
+heaven
+
+| 8th | +8 | +6 | +2 | +2 | Courage of |
+| --- | --- | --- | --- | --- | --- |
+| 9th | +9 | +6 | +3 | +3 | Fiendslaying |
+| 10th | +10 | +7 | +3 | +3 | Holy aura 1/day |
+
+| (radius) | 2 | 1 | 1 | 1 |
+| --- | --- | --- | --- | --- |
+| +4/+4d6 | 2 | 2 | 1 | 1 |
+
+heaven
 
 (2d6+8/19–20, +1 evil outsider bane greatsword) or +17/+12/+7 ranged (1d8+6/×3, +1 composite longbow [+5 Str bonus]) or +15/+15/+10/+5 ranged (1d8+6/×3, +1 composite longbow [+5 Str bonus]); SA censure demons 3/day, fiendslaying +3/+3d6, turn undead 9/day; SQ animal companion, consecrated casting, courage of heaven (enchantment), courage of heaven (fear), elf traits, favored enemy evil outsiders +4, favored enemy undead +2, wild empathy; AL LG; SV Fort +16, Ref +11, Will +11; Str 20, Dex 12, Con 10, Int 10, Wis 13, Cha 14.
 
@@ -3316,51 +3384,82 @@ Oath of Wrath (Su): As a free action, Ardalis can swear to defeat a single oppon
 
 Rallying Cry (Su): As a free action, Ardalis gives each ally within 60 feet a +1 morale bonus on its next attack rolls and increases its speed by 5 feet until her next turn.
 
-Special Mount (Sp): Ardalis’s special mount is a heavy war- Class Skills horse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Ardalis has an empathic link with the mount and can share spells and saving throws with it. She can call her mount Skill Points at Each Level: 2 + Int modifier. once per day for up to 10 hours as a full-round action.
+Special Mount (Sp): Ardalis’s special mount is a heavy warhorse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Ardalis has an empathic link with the mount and can share spells and saving throws with it. She can call her mount once per day for up to 10 hours as a full-round action.
 
-Paladin Spells Prepared (1; save DC 12 + spell level): 1st—bless Class Features weapon.
+Paladin Spells Prepared (1; save DC 12 + spell level): 1st—bless weapon.
 
-Possessions: +1 longsword, +1 full plate, +1 heavy steel shield, masterwork composite longbow (+2 Str bonus), cloak of Charisma Weapon and Armor Proficiency: Rage mages gain no +2, periapt of Wisdom +2, ring of protection +1, 20 arrows.
+Possessions: +1 longsword, +1 full plate, +1 heavy steel shield, masterwork composite longbow (+2 Str bonus), cloak of Charisma +2, periapt of Wisdom +2, ring of protection +1, 20 arrows.
 
 ## RAGE MAGE
 
 At first, it seems like a contradiction—an arcane spellcaster that “loses herself” in a blind fury. Yet, the rage mage makes for an interesting case, since her approach to magic is based on the primal passion of magic more than the studious quasiscientific approach. The rage mage prestige class is sure to enliven any campaign, because it raises fascinating questions on the true nature of magic and magic use. But don’t ask the rage mage to answer those questions herself—she’s not interested in the “why,” only the results.
 
-A rage mage taps into the primal essence of magic, using her own natural anger and frenzy to channel the arcane power in flashy, flamboyant ways. Like the barbarian, the rage mage is often the product of a less civilized society. All rage mages must have at least some background as a barbarian (or if she had also gained a level in an arcane spellcasting class she belonged to before adding the prestige class. In no case, however, does she gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting (but see spell rage, below). If a character had more than one arcane spellcasting class before becoming a rage mage, she must decide to which class she adds the new level for purposes of determining spells per day.
+A rage mage taps into the primal essence of magic, using her own natural anger and frenzy to channel the arcane power in flashy, flamboyant ways. Like the barbarian, the rage mage is often the product of a less civilized society. All rage mages must have at least some background as a barbarian (or some other class that grants a rage or frenzy ability), as well as training as a wizard, sorcerer, or—very rarely—a bard.
 
-| some other<br>as training as | class that<br>a wizard, | grants a rage<br>sorcerer, | or<br>or—very | frenzy<br>rarely—a | ability), as well rage.<br>bard. While | in a spell rage, a rage mage becomes reckless and |
-| --- | --- | --- | --- | --- | --- | --- |
-| Rage mage<br>ians. They tend<br>avoid the colleges<br>gather. | NPCs<br>to shy<br>and | are usually<br>away from<br>guilds where | found<br>traditional<br>such | working<br>individuals | with barbar- loses her<br>spellcasters and ily takes a<br>usually centration<br>use any | some of her ability to defend herself. She temporar-<br>–2 penalty to Armor Class. She can attempt Con-<br>checks to avoid having a spell disrupted, but can’t<br>other Charisma-, Dexterity-, or Intelligence-based |
-| Hit Die: d8. |  |  |  |  | skills<br>Ride) while | (except for Balance, Escape Artist, Intimidate, and<br>in a spell rage. |
-| Requirements |  |  |  |  | A fit of | rage lasts for a number of rounds equal to 3 + the |
-| To qualify to<br>the following | become<br>criteria. | a rage mage, | a | character | must fulfill all character’s<br>rage | Constitution modifier. A rage mage can end her<br>voluntarily. At the end of the rage, the character is |
-| Alignment: | Any | nonlawful. |  |  | fatigued | (–2 Strength, –2 Dexterity, can’t charge or run) for |
-| Base Attack<br>Feat: Combat | Bonus:<br>Casting. | +4. |  |  | the duration<br>is 10th | of the current encounter (unless the rage mage<br>level, when this limitation no longer applies). A rage |
-| Spells: Able | to cast | 2nd-level | arcane | spells. | mage can | only fly into a rage once per encounter, and only |
-| Special: | Rage or | frenzy ability. |  |  | a certain | number of times per day (determined by level). |
-| Table 2–28: The | Rage | Mage |  |  |  |  |
-|  | Base | Fort | Ref | Will |  |  |
-| Level Attack | Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +0 | +2 | +0 | +0 | Spell rage 1/day | — |
-| 2nd | +1 | +3 | +0 | +0 | Overcome spell failure | +1 level of existing arcane spellcasting class |
-| 3rd | +2 | +3 | +1 | +1 | Rage +1 use/day | — |
-| 4th | +3 | +4 | +1 | +1 | — | +1 level of existing arcane spellcasting class |
-| 5th | +3 | +4 | +1 | +1 | Spell rage 2/day | — |
-| 6th | +4 | +5 | +2 | +2 | — | +1 level of existing arcane spellcasting class |
-| 7th | +5 | +5 | +2 | +2 | Spell fury | — |
-| 8th | +6 | +6 | +2 | +2 | Rage +1 use/day | +1 level of existing arcane spellcasting class |
-| 9th | +6 | +6 | +3 | +3 | Tireless rage | — |
-| 10th | +7 | +7 | +3 | +3 | Warrior cry, spell rage 3/day | +1 level of existing arcane spellcasting class |
+Rage mage NPCs are usually found working with barbarians. They tend to shy away from traditional spellcasters and avoid the colleges and guilds where such individuals usually gather.
 
-Spell Rage (Ex): A rage mage can cast spells while in a rage, as long as the spell’s casting time is no more than 1 full round. When she casts a spell of the abjuration, conjuration, evocation, necromancy, or transmutation school while in a rage, the rage mage uses her character level as her caster level. This ability only works when the rage mage is in a spell
+Hit Die: d8.
 
-The rage mage’s class skills (and the key ability for each skill) are Concentration (Con), Profession (Wis), Spellcraft (Int), and Survival (Wis).
+Requirements To qualify to become a rage mage, a character must fulfill all the following criteria.
 
-All of the following are class features of the rage mage prestige class.
+Alignment: Any nonlawful.
 
-proficiency with any weapon or armor.
+Base Attack Bonus: +4.
 
-Spells per Day: At every even-numbered level gained in the rage mage class, the character gains new spells per day as
+Feat: Combat Casting.
+
+Spells: Able to cast 2nd-level arcane spells.
+
+Special: Rage or frenzy ability.
+
+Table 2–28: The Rage Mage
+
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +2 | +0 | +0 | Spell rage 1/day |
+| 2nd | +1 | +3 | +0 | +0 | Overcome spell |
+| 3rd | +2 | +3 | +1 | +1 | Rage +1 use/day |
+| 4th | +3 | +4 | +1 | +1 | — |
+| 5th | +3 | +4 | +1 | +1 | Spell rage 2/day |
+| 6th | +4 | +5 | +2 | +2 | — |
+| 7th | +5 | +5 | +2 | +2 | Spell fury |
+| 8th | +6 | +6 | +2 | +2 | Rage +1 use/day |
+| 9th | +6 | +6 | +3 | +3 | Tireless rage |
+| 10th | +7 | +7 | +3 | +3 | Warrior cry, |
+
+Class Skills The rage mage’s class skills (and the key ability for each skill) are Concentration (Con), Profession (Wis), Spellcraft (Int), and Survival (Wis).
+
+Skill Points at Each Level: 2 + Int modifier.
+
+Class Features All of the following are class features of the rage mage prestige class.
+
+Weapon and Armor Proficiency: Rage mages gain no proficiency with any weapon or armor.
+
+Spells per Day: At every even-numbered level gained in the rage mage class, the character gains new spells per day as if she had also gained a level in an arcane spellcasting class she belonged to before adding the prestige class. In no case, however, does she gain any other benefit a character of that class would have gained, except for an increased effective level of spellcasting (but see spell rage, below). If a character had more than one arcane spellcasting class before becoming a rage mage, she must decide to which class she adds the new level for purposes of determining spells per day.
+
+Spell Rage (Ex): A rage mage can cast spells while in a rage, as long as the spell’s casting time is no more than 1 full round. When she casts a spell of the abjuration, conjuration, evocation, necromancy, or transmutation school while in a rage, the rage mage uses her character level as her caster level. This ability only works when the rage mage is in a spell rage.
+
+While in a spell rage, a rage mage becomes reckless and loses her some of her ability to defend herself. She temporarily takes a –2 penalty to Armor Class. She can attempt Concentration checks to avoid having a spell disrupted, but can’t use any other Charisma-, Dexterity-, or Intelligence-based skills (except for Balance, Escape Artist, Intimidate, and Ride) while in a spell rage.
+
+A fit of rage lasts for a number of rounds equal to 3 + the character’s Constitution modifier. A rage mage can end her rage voluntarily. At the end of the rage, the character is fatigued (–2 Strength, –2 Dexterity, can’t charge or run) for the duration of the current encounter (unless the rage mage is 10th level, when this limitation no longer applies). A rage mage can only fly into a rage once per encounter, and only a certain number of times per day (determined by level).
+
+Spells per Day
+
+— failure +1 level of existing arcane spellcasting class
+
+—
+
++1 level of existing arcane spellcasting class
+
+—
+
++1 level of existing arcane spellcasting class
+
+—
+
++1 level of existing arcane spellcasting class
+
+— spell rage 3/day +1 level of existing arcane spellcasting class
 
 Entering a rage takes no time itself, but a rage mage can only do it during her action, not in response to somebody else’s action.
 
@@ -3697,29 +3796,42 @@ Spells per Day: At every odd-numbered level, a spellsword gains new spells per d
 
 Table 2–32: The Spellsword
 
-Base Fort Ref Will Level Attack Bonus Save Save Save Special Spells per Day 1st +1 +2 +0 +2 Ignore spell failure 10% +1 level of existing arcane spellcasting class 2nd +2 +3 +0 +3 Bonus feat — 3rd +3 +3 +1 +3 Ignore spell failure 15% +1 level of existing arcane spellcasting class 4th +4 +4 +1 +4 Channel spell 3/day — 5th +5 +4 +1 +4 Ignore spell failure 20% +1 level of existing arcane spellcasting class 6th +6 +5 +2 +5 Channel spell 4/day — 7th +7 +5 +2 +5 Ignore spell failure 25% +1 level of existing arcane spellcasting class 8th +8 +6 +2 +6 Channel spell 5/day — 9th +9 +6 +3 +6 Ignore spell failure 30% +1 level of existing arcane spellcasting class 10th +10 +7 +3 +7 Multiple channel spell —
+Spells per Day
 
-class before becoming a spellsword, he must decide to which Sample Spellsword class he adds the new level for purposes of determining spells Roland Wanderson: Human fighter 1/wizard 6/spellper day.
+| Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +2 | Ignore spell | failure 10% | +1 level of existing arcane spellcasting class |
+| 2nd | +2 | +3 | +0 | +3 | Bonus feat | failure 15% | —<br>+1 level of existing arcane spellcasting class |
+| 3rd | +3 | +3 | +1 | +3 | Ignore spell |  |  |
+| 4th | +4 | +4 | +1 | +4 | Channel spell | 3/day<br>failure 20% | —<br>+1 level of existing arcane spellcasting class |
+| 5th | +5 | +4 | +1 | +4 | Ignore spell |  |  |
+| 6th | +6 | +5 | +2 | +5 | Channel spell | 4/day<br>failure 25% | —<br>+1 level of existing arcane spellcasting class |
+| 7th | +7 | +5 | +2 | +5 | Ignore spell |  |  |
+| 8th | +8 | +6 | +2 | +6 | Channel spell | 5/day<br>failure 30%<br>spell | —<br>+1 level of existing arcane spellcasting class |
+| 9th | +9 | +6 | +3 | +6 | Ignore spell |  | — |
+| 10th<br>class before becoming a spellsword, he must decide to which<br>class he adds the new level for purposes of determining spells<br>per day. | +10 | +7 | +3 | +7 | Multiple channel |  |  |
 
-Ignore Spell Failure (Ex): Beginning at 1st level, a spellsword’s hard work and practice at merging spellcraft with weaponplay starts to pay off. As an extraordinary ability, he ignores a portion of the arcane spell failure chance associated with using armor. This reduction starts at 10% and gradually increases to 30%, as shown on the class table. A spellsword subtracts the given percentage value from his Skills and Feats: Concentration +15, Decipher Script +12, total spell failure chance, if any. For instance, a character wearing scale mail and carrying a small shield normally has a spell failure chance of 30%, but this drops to only 20% for a 1st-level spellsword.
+Ignore Spell Failure (Ex): Beginning at 1st level, a spellsword’s hard work and practice at merging spellcraft with weaponplay starts to pay off. As an extraordinary ability, he ignores a portion of the arcane spell failure chance associated with using armor. This reduction starts at 10% and gradually increases to 30%, as shown on the class table. A spellsword subtracts the given percentage value from his total spell failure chance, if any. For instance, a character wearing scale mail and carrying a small shield normally has a spell failure chance of 30%, but this drops to only 20% for a 1st-level spellsword.
 
-Bonus Feat: At 2nd level, a spellsword advances his art, gaining a bonus feat. This bonus feat must be either a metamagic feat or one drawn from the list of bonus feats Channel Spell (Sp): As a move action, Roland can channel a allowed to a fighter (see Table 5–1 on page 90 of the Player’s Handbook).
+Bonus Feat: At 2nd level, a spellsword advances his art, gaining a bonus feat. This bonus feat must be either a metamagic feat or one drawn from the list of bonus feats allowed to a fighter (see Table 5–1 on page 90 of the Player’s Handbook).
 
-Channel Spell (Sp): At 4th level, a spellsword can channel any spell he can cast into his melee weapon. Using this ability requires a move action, and the spellsword uses up the prepared spell or spell slot just as if he had cast the spell. The Wizard Spells Prepared (4/6/6/4/3/2; save DC 16 + spell level): channeled spell affects the next target that the spellsword successfully attacks with his weapon (saving throws and spell resistance still apply). Even if the spell normally affects an area or is a ray, it affects only the target. The spell is discharged from the weapon, which can then hold another spell. A spellsword can channel his spells into only one weapon at Spellbook: 0—all; 1st—charm person, identify, mage armor, a time. Spells channeled into a weapon are lost if not used in 8 hours.
+Channel Spell (Sp): At 4th level, a spellsword can channel any spell he can cast into his melee weapon. Using this ability requires a move action, and the spellsword uses up the prepared spell or spell slot just as if he had cast the spell. The channeled spell affects the next target that the spellsword successfully attacks with his weapon (saving throws and spell resistance still apply). Even if the spell normally affects an area or is a ray, it affects only the target. The spell is discharged from the weapon, which can then hold another spell. A spellsword can channel his spells into only one weapon at a time. Spells channeled into a weapon are lost if not used in 8 hours.
 
-Multiple Channel Spell (Sp): A 10th-level spellsword can channel two spells into his melee weapon, using a move action to channel each one. Both channeled spells affect the next target the spellsword successfully attacks with his weapon, in the order the spells were placed into the weapon. As with the channel spell class feature, saving throws and spell resistance apply normally. Each time a spellsword uses multiple channel spell, two of his five channel spell uses per day are expended. Possessions: +2 greatsword, +1 mithral chainmail, headband of
+Multiple Channel Spell (Sp): A 10th-level spellsword can channel two spells into his melee weapon, using a move action to channel each one. Both channeled spells affect the next target the spellsword successfully attacks with his weapon, in the order the spells were placed into the weapon. As with the channel spell class feature, saving throws and spell resistance apply normally. Each time a spellsword uses multiple channel spell, two of his five channel spell uses per day are expended.
 
-sword 6; CR 13; Medium humanoid; HD 1d10+1 plus 6d4+6 plus 6d8+6; hp 61; Init +5; Spd 20 ft.; AC 17, touch 11, flatfooted 16; Base Atk +10; Grp +12; Atk +15 melee (2d6+5/ 19–20, +2 greatsword); Full Atk +15/+10 melee (2d6+5/19–20, +2 greatsword); SA channel spell 4/day; SQ ignore spell failure 20%; AL CG; SV Fort +10, Ref +5, Will +10; Str 14, Dex 13, Con 12, Int 22, Wis 10, Cha 8.
+Sample Spellsword
 
-Diplomacy +1, Intimidate +6, Knowledge (arcana) +20, Knowledge (nobility and royalty) +16, Knowledge (the planes) +18, Ride +5, Spellcraft +22; Craft Magic Arms and Armor, Combat Casting, Combat Expertise, Dodge, Improved Disarm, Improved Initiative, Scribe Scroll, Spell Penetration, Weapon Focus (greatsword).
+Roland Wanderson: Human fighter 1/wizard 6/spellsword 6; CR 13; Medium humanoid; HD 1d10+1 plus 6d4+6 plus 6d8+6; hp 61; Init +5; Spd 20 ft.; AC 17, touch 11, flatfooted 16; Base Atk +10; Grp +12; Atk +15 melee (2d6+5/ 19–20, +2 greatsword); Full Atk +15/+10 melee (2d6+5/19–20, +2 greatsword); SA channel spell 4/day; SQ ignore spell failure 20%; AL CG; SV Fort +10, Ref +5, Will +10; Str 14, Dex 13, Con 12, Int 22, Wis 10, Cha 8.
 
-spell he has prepared into his sword, thus using up the spell as if it had been cast. The next creature he successfully hits with the sword is affected by the spell (saving throw and spell resistance applies). Only the target is affected by the spell, even if it’s an area spell.
+Skills and Feats: Concentration +15, Decipher Script +12, Diplomacy +1, Intimidate +6, Knowledge (arcana) +20, Knowledge (nobility and royalty) +16, Knowledge (the planes) +18, Ride +5, Spellcraft +22; Craft Magic Arms and Armor, Combat Casting, Combat Expertise, Dodge, Improved Disarm, Improved Initiative, Scribe Scroll, Spell Penetration, Weapon Focus (greatsword).
 
-0—detect magic (2), light, message; 1st—charm person, protection from evil, shield (3); 2nd—bear’s endurance, bull’s strength, daze monster, ghoul touch, scorching ray, web; 3rd—fireball, fly, haste, vampiric touch; 4th—contagion, enervation, stoneskin; 5th—hold monster, teleport.
+Channel Spell (Sp): As a move action, Roland can channel a spell he has prepared into his sword, thus using up the spell as if it had been cast. The next creature he successfully hits with the sword is affected by the spell (saving throw and spell resistance applies). Only the target is affected by the spell, even if it’s an area spell.
 
-magic missile, magic weapon, protection from evil, shield, sleep; 2nd—bear’s endurance, bull’s strength, darkvision, daze monster, ghoul touch, invisibility, knock, Melf’s acid arrow, resist energy, scorching ray, see invisibility, web; 3rd—clairaudience/clairvoyance, deep slumber, dispel, fireball, fly, greater magic weapon, haste, hold person, invisibility sphere, lightning bolt, protection from energy, vampiric touch; 4th—confusion, contagion, dimensional anchor, enervation, ice storm, Otiluke’s resilient sphere, polymorph, scrying, stoneskin, wall of fire; 5th—baleful polymorph, cone of cold, hold monster, teleport, wall of force.
+Wizard Spells Prepared (4/6/6/4/3/2; save DC 16 + spell level): 0—detect magic (2), light, message; 1st—charm person, protection from evil, shield (3); 2nd—bear’s endurance, bull’s strength, daze monster, ghoul touch, scorching ray, web; 3rd—fireball, fly, haste, vampiric touch; 4th—contagion, enervation, stoneskin; 5th—hold monster, teleport.
 
-intellect +4, wand of magic missile (7th), spellbook, 250 gp of diamond dust.
+Spellbook: 0—all; 1st—charm person, identify, mage armor, magic missile, magic weapon, protection from evil, shield, sleep; 2nd—bear’s endurance, bull’s strength, darkvision, daze monster, ghoul touch, invisibility, knock, Melf’s acid arrow, resist energy, scorching ray, see invisibility, web; 3rd—clairaudience/clairvoyance, deep slumber, dispel, fireball, fly, greater magic weapon, haste, hold person, invisibility sphere, lightning bolt, protection from energy, vampiric touch; 4th—confusion, contagion, dimensional anchor, enervation, ice storm, Otiluke’s resilient sphere, polymorph, scrying, stoneskin, wall of fire; 5th—baleful polymorph, cone of cold, hold monster, teleport, wall of force.
+
+Possessions: +2 greatsword, +1 mithral chainmail, headband of intellect +4, wand of magic missile (7th), spellbook, 250 gp of diamond dust.
 
 ## STONELORD
 
@@ -4049,21 +4161,21 @@ A Thayan knight stands vigilant while protecting a
 
 Red Wizard in her charge.
 
-Weapon and Armor Proficiency: automatically fails any Thayan knights gain proficiency with saving throw against a tower shields. mind-affecting spell cast
+Weapon and Armor Proficiency: Thayan knights gain proficiency with tower shields.
 
-Horrors of Thay (Ex): Because of by a Red Wizard. When the tattoo is long exposure to the cruelty of her homeland, a Thayan visible, the knight gains a +2 morale knight gains a +2 morale bonus on saving throws against fear effects and a +1 morale bonus on saving throws against Zulkir’s Defender (Ex): A Thayan knight of 2nd level or charm effects. At 4th level, these bonuses increase to +4 and +2, respectively. None of these bonuses apply against attacks from Red Wizards.
+Horrors of Thay (Ex): Because of long exposure to the cruelty of her homeland, a Thayan knight gains a +2 morale bonus on saving throws against fear effects and a +1 morale bonus on saving throws against charm effects. At 4th level, these bonuses increase to +4 and +2, respectively. None of these bonuses apply against attacks from Red Wizards.
 
-Zulkir’s Favor (Su): At 1st level, a Thayan knight under- Fighter Feat: At 3rd level, a Thayan knight may choose goes a long and painful tattooing ritual. A magic tattoo, placed either on the back or the forehead, provides a +2 resistance bonus on Reflex saves. The tattoo also marks the knight as someone loyal to the Red Wizards. The knight
+Zulkir’s Favor (Su): At 1st level, a Thayan knight undergoes a long and painful tattooing ritual. A magic tattoo, placed either on the back or the forehead, provides a +2 resistance bonus on Reflex saves. The tattoo also marks the knight as someone loyal to the Red Wizards. The knight
+
+automatically fails any saving throw against a mind-affecting spell cast by a Red Wizard. When the tattoo is visible, the knight gains a +2 morale bonus on Intimidate checks as an extraordinary ability.
+
+Zulkir’s Defender (Ex): A Thayan knight of 2nd level or higher gains a +2 morale bonus on attack rolls and damage rolls against any creature that attacks her or that she has previously seen attack a Red Wizard.
+
+Fighter Feat: At 3rd level, a Thayan knight may choose any one feat except Weapon Specialization from the fighter bonus feat list (see Table 5–1, page 90 of the Player’s Handbook).
 
 BEHIND THE CURTAIN: WORLD-SPECIFIC PRESTIGE CLASSES Creating prestige classes specific to your campaign setting is an excellent way to give depth to the world and flavor to the prestige class. Virtually all the prestige classes in this book come from world-specific backgrounds but the designers made them more generic to the implicit world of the DUNGEONS & DRAGONS game so that you could fit them into your chosen campaign setting with as little difficulty as possible. Prestige classes such as the bear warrior and the tattooed monk, for example, were originally part of the Oriental Adventures campaign sourcebook but have been integrated into the core D&D experience.
 
 The Thayan knight, however, is an example of a world-specific prestige class the designers chose not to make generic. It is a prestige class taken from the FORGOTTEN REALMS Campaign
-
-bonus on Intimidate checks as an extraordinary ability.
-
-higher gains a +2 morale bonus on attack rolls and damage rolls against any creature that attacks her or that she has previously seen attack a Red Wizard.
-
-any one feat except Weapon Specialization from the fighter bonus feat list (see Table 5–1, page 90 of the Player’s Handbook).
 
 Setting and shows its roots clearly. The reason the designers chose not to strip out this world flavor is twofold. First, it provides an excellent example of how a prestige class can reflect the world and culture it belongs to; second, the Thayan knight represents a classic fantasy archetype—the warrior-henchman of a powerful wizardly cabal. Most D&D campaign settings have cultures or organizations similar to the Red Wizards of Thay, so even if you do not play in the FORGOTTEN REALMS setting, you should have no difficulty customizing the Thayan knight to your own game setting. To do so, look first at the requirements (the Red Wizards are xenophobic, hence the racial requirement) and then work your way down. While the Thayan knight’s special abilities have specific names, you should have no difficulty establishing equivalents in your own campaign world.
 
@@ -4694,31 +4806,31 @@ Prerequisites: Improved Unarmed Strike, Stunning Fist, base attack bonus +2.
 
 Benefit: Declare that you are using this feat before you make your attack roll (thus, a missed attack roll ruins the attempt). You deal an extra 1d6 points of damage when you make a successful unarmed attack. Each attempt counts as
 
-| one of your uses of the Stunning | Fist feat for the | day. | target must attempt a Fortitude saving<br>your character level + your Wis modifier). | throw<br>If |
+| one of your uses of the Stunning | Fist feat for the | day. | target must attempt a Fortitude saving<br>your character level + your Wis modifier). | throw (DC 10 + 1/2<br>If the target fails |
 | --- | --- | --- | --- | --- |
-| FLEET OF FOOT | [GENERAL] |  | this saving throw, it is paralyzed for | 1d4+1 |
-| You run nimbly, able to turn<br>tum. | corners without | losing momen- | attempt to paralyze an opponent counts as<br>of the Stunning Fist feat for the day. | Creatures |
+| FLEET OF FOOT | [GENERAL] |  | this saving throw, it is paralyzed for | 1d4+1 rounds. Each |
+| You run nimbly, able to turn<br>tum. | corners without | losing momen- | attempt to paralyze an opponent counts as<br>of the Stunning Fist feat for the day. | one of your uses<br>Creatures immune to |
 | Prerequisites: Dex 15, Run. |  |  | stunning cannot be paralyzed in this | manner. |
-| Benefit: When running or<br>single direction change of 90<br>this feat in medium or heavy armor, or if you’re carrying a<br>medium or heavier load. If you are charging, you must move GREATER KIAI SHOUT [GENERAL]<br>in a straight line for 10 feet (2<br>tain the charge. | charging, you<br>degrees or less.<br>squares) after the | can make a<br>You can’t use<br>turn to main- | Special: A fighter may select Freezing the<br>of his fighter bonus feats.<br>Your kiai shout can panic your opponents.<br>Prerequisites: Cha 13, Kiai Shout, base |  |
-| Normal: Without this feat you<br>straight line. | can run or charge | only in a | Benefit: When you make a kiai shout,<br>panicked for 2d6 rounds unless they succeed<br>(DC 10 + 1/2 your character level + your | your<br>Cha |
-| FLICK OF THE WRIST | [GENERAL] |  | kiai shout affects only opponents with | fewer |
+| Benefit: When running or<br>single direction change of 90<br>this feat in medium or heavy armor, or if you’re carrying a<br>medium or heavier load. If you are charging, you must move GREATER KIAI SHOUT [GENERAL]<br>in a straight line for 10 feet (2<br>tain the charge. | charging, you<br>degrees or less.<br>squares) after the | can make a<br>You can’t use<br>turn to main- | Special: A fighter may select Freezing the<br>of his fighter bonus feats.<br>Your kiai shout can panic your opponents.<br>Prerequisites: Cha 13, Kiai Shout, base | Lifeblood as one<br>attack bonus +9. |
+| Normal: Without this feat you<br>straight line. | can run or charge | only in a | Benefit: When you make a kiai shout,<br>panicked for 2d6 rounds unless they succeed<br>(DC 10 + 1/2 your character level + your | your opponents are<br>on Will saves<br>Cha modifier). The |
+| FLICK OF THE WRIST | [GENERAL] |  | kiai shout affects only opponents with | fewer Hit Dice or |
 | With a single motion, you can<br>a devastating attack. | draw a light weapon | and make | levels than you have. |  |
 | Prerequisites: Dex 17, Sleight | of Hand 5 ranks, | Quick Draw. | GREATER RESILIENCY | [GENERAL] |
-| Benefit: If you draw a light<br>attack with it in the same round,<br>flat-footed (for the purpose of<br>this feat only once per round and<br>any single combat encounter. | weapon and<br>you catch your<br>this attack only).<br>once per | make a melee<br>opponent<br>You may use<br>opponent during | Your extraordinary resilience to damage<br>Prerequisites: Damage reduction as<br>innate ability.<br>Benefit: Your damage reduction increases<br>normally rise thereafter with level, it does<br>rate, adding the +1 normally. For example, a | a |
-| FLYING KICK [GENERAL] |  |  | ian has damage reduction 3/–. By taking | this |
-| You literally leap into battle, | dealing devastating | damage. | it to 4/–. When he reaches 16th level, his |  |
-| Prerequisites: Str 13, Jump | 4 ranks, Improved | Unarmed | becomes 5/– and at 19th level, it becomes |  |
-| Strike, Power Attack. |  |  | take this feat more than once. This feat has |  |
-| Benefit: When fighting<br>action, you deal an extra 1d12<br>unarmed attack. | unarmed and using<br>points of damage | the charge<br>with your | type of weapon or damage that overcomes<br>reduction. If you have more than one form<br>tion, choose which to increase when you | of<br>take |
+| Benefit: If you draw a light<br>attack with it in the same round,<br>flat-footed (for the purpose of<br>this feat only once per round and<br>any single combat encounter. | weapon and<br>you catch your<br>this attack only).<br>once per | make a melee<br>opponent<br>You may use<br>opponent during | Your extraordinary resilience to damage<br>Prerequisites: Damage reduction as<br>innate ability.<br>Benefit: Your damage reduction increases<br>normally rise thereafter with level, it does<br>rate, adding the +1 normally. For example, a | increases.<br>a class feature or<br>by 1. If it would<br>so at its previous<br>13th-level barbar- |
+| FLYING KICK [GENERAL] |  |  | ian has damage reduction 3/–. By taking | this feat, he raises |
+| You literally leap into battle, | dealing devastating | damage. | it to 4/–. When he reaches 16th level, his | damage reduction |
+| Prerequisites: Str 13, Jump | 4 ranks, Improved | Unarmed | becomes 5/– and at 19th level, it becomes | 6/–. You may not |
+| Strike, Power Attack. |  |  | take this feat more than once. This feat has | no effect on the |
+| Benefit: When fighting<br>action, you deal an extra 1d12<br>unarmed attack. | unarmed and using<br>points of damage | the charge<br>with your | type of weapon or damage that overcomes<br>reduction. If you have more than one form<br>tion, choose which to increase when you | your damage<br>of damage reduc-<br>take this feat. |
 | Hit Points Recovered per Character | Level per | Day |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term |
-| With Faster | Healing | from a Successful | Heal Check Normal from a Successful |  |
+|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+| With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 1 | 2 | 0 | 0 |
 | Light activity | 1.5 | 3 | 1 | 2 |
 | Complete bed rest | 2 | 4 | 1.5 | 3 |
 | Ability Score Points Recovered | per Day |  |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term |
-| With Faster | Healing | from a Successful | Heal Check Normal from a Successful |  |
+|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+| With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 2 | 3 | 0 | 0 |
 | Light activity | 2 | 3 | 1 | 2 |
 
@@ -4803,7 +4915,7 @@ Arcane Spellcaster Base Attack
 | Hippogriff | Neutral | 7th | +7 |
 | Howler | Chaotic evil | 7th | +7 |
 | Winter wolf | Neutral evil | 7th | +7 |
-| Improved<br>pages 52 and 53 of the Player’s Handbook. | familiars otherwise use | the rules | presented |
+| Improved<br>pages 52 and 53 of the Player’s Handbook. | familiars otherwise use | the rules | presented on |
 
 Granted Abilities: In addition to their own special qualities, all familiars grant their masters the Alertness feat, the benefit of an empathic link, and the ability to share spells with the familiar.
 
@@ -4877,9 +4989,11 @@ Ambush!!!
 
 familiarity as a racial trait) to eliminate the nonproficiency penalty you take when wielding an exotic weapon associated with your race.
 
-Special: A fighter may select Improved Weapon Famil- KARMIC STRIKE [GENERAL] iarity as one of his fighter bonus feats.
+Special: A fighter may select Improved Weapon Familiarity as one of his fighter bonus feats.
 
-INSTANTANEOUS RAGE [GENERAL] Prerequisites: Dex 13, Combat Expertise, Dodge. You activate your rage instantly. Benefit: You can make an attack of opportunity against
+## INSTANTANEOUS RAGE [GENERAL]
+
+You activate your rage instantly.
 
 Prerequisites: Rage or frenzy ability.
 
@@ -4887,25 +5001,29 @@ Benefit: Your rage begins at any time you wish, even when it’s not your turn o
 
 Normal: You enter a rage only during your turn.
 
-## INTIMIDATING RAGE [GENERAL] KIAI SHOUT [GENERAL]
+## INTIMIDATING RAGE [GENERAL]
 
 Your rage engenders fear in your opponents.
 
 Prerequisites: Rage or frenzy ability.
 
-Benefit: While you are raging, you designate a single foe Prerequisites: Cha 13, base attack bonus +1. within 30 feet of you that you can attempt to demoralize as Benefit: Making a kiai shout is a standard action. Oppoa free action (see the Intimidate skill, page 76 of the Player’s Handbook). A foe that you successfully demoralize remains choose to take a -4 penalty to your Armor Class in exchange for the ability to make an attack of opportunity against any creature that makes a successful melee attack or melee touch attack against you. The opponent that hits you must be in your threatened area, and this feat does not grant you more attacks of opportunity than you are normally allowed in a round. You specify on your turn that you are activating this feat, and the change to your Armor Class and your ability
+Benefit: While you are raging, you designate a single foe within 30 feet of you that you can attempt to demoralize as a free action (see the Intimidate skill, page 76 of the Player’s Handbook). A foe that you successfully demoralize remains shaken for as long as you continue to rage. You may only use this feat against a single foe in any particular encounter.
 
-shaken for as long as you continue to rage. You may only use this feat against a single foe in any particular encounter.
+## KARMIC STRIKE [GENERAL]
 
 You have learned to strike when your opponent is most vulnerable—the same instant your opponent strikes you.
 
-an opponent that hits you in melee. On your action, you
+Prerequisites: Dex 13, Combat Expertise, Dodge.
 
-to make these special attacks of opportunity last until your next turn.
+Benefit: You can make an attack of opportunity against an opponent that hits you in melee. On your action, you choose to take a -4 penalty to your Armor Class in exchange for the ability to make an attack of opportunity against any creature that makes a successful melee attack or melee touch attack against you. The opponent that hits you must be in your threatened area, and this feat does not grant you more attacks of opportunity than you are normally allowed in a round. You specify on your turn that you are activating this feat, and the change to your Armor Class and your ability to make these special attacks of opportunity last until your next turn.
+
+## KIAI SHOUT [GENERAL]
 
 You can bellow forth a shout that strikes terror into your enemies.
 
-nents who can hear your shout and who are within 30 feet of you may become shaken for 1d6 rounds. The kiai shout
+Prerequisites: Cha 13, base attack bonus +1.
+
+Benefit: Making a kiai shout is a standard action. Opponents who can hear your shout and who are within 30 feet of you may become shaken for 1d6 rounds. The kiai shout
 
 affects only opponents with fewer Hit Dice or levels than you have. An opponent in the affected area can resist the effect with a successful Will save (DC 10 + 1/2 your character level + your Cha modifier). You can use the benefit of this feat three times per day.
 
@@ -5216,20 +5334,18 @@ Table 3–3: Tactical Feats
 
 | Feat | Prerequisites |
 | --- | --- |
-| Cavalry Charger1 | Mounted Combat, Spirited Charge, Trample, |
-| Combat Brute1 | Improved Sunder, Power Attack, base attack |
-| Elusive Target | Dodge, Mobility, base attack bonus +6 |
-| Formation Expert1 | Base attack bonus +6 |
-| Giantbane1 | Medium or smaller size, Tumble 5 ranks, |
-| Raptor School | Wis 13, Jump 5 ranks, base attack bonus |
-| Shock Trooper1 | Improved Bull Rush, Power Attack, base |
-| Sun School | Flurry of blows ability, base attack bonus |
-
-1 A fighter may select this feat as one of his fighter bonus feats.
+| Cavalry Charger[^p110-1] | Mounted Combat, Spirited Charge, |
+| Combat Brute[^p110-1] | Improved Sunder, Power Attack, base |
+| Elusive Target | Dodge, Mobility, base attack bonus |
+| Formation Expert[^p110-1] | Base attack bonus +6 |
+| Giantbane[^p110-1] | Medium or smaller size, Tumble 5 |
+| Raptor School | Wis 13, Jump 5 ranks, base attack |
+| Shock Trooper[^p110-1] | Improved Bull Rush, Power Attack, |
+| Sun School | Flurry of blows ability, base attack |
 
 make a free bull rush attempt. If the bull rush attempt succeeds, you move your foe normally, but his mount remains where it was.
 
-Leaping Charge: To use this maneuver, you must be mounted and charge a foe at least one size category smaller than your mount. Make a Ride check at the conclusion of the move portion of the charge action. Prior to making the roll, determine the DC of the check: either DC 10 for a chance to deal 2 extra points of damage or DC 20 for a chance to deal 4 extra points of damage. If you fail this Ride check, you miss your target (no attack roll) and if you fail this Ride check by 5 or more, you miss your target and fall off your mount, landing in a ELUSIVE square adjacent to the mount’s space.
+Leaping Charge: To use this maneuver, you must be mounted and charge a foe at least one size category smaller than your mount. Make a Ride check at the conclusion of the move portion of the charge action. Prior to making the roll, determine the DC of the check: either DC 10 for a chance to deal 2 extra points of damage or DC 20 for a chance to deal 4 extra points of damage. If you fail this Ride check, you miss your target (no attack roll) and if you fail this Ride check by 5 or more, you miss your target and fall off your mount, landing in a square adjacent to the mount’s space.
 
 Fell Trample: You can make mounted overrun attempts against more than one foe, resolving each attempt according to the rules on page 157 and 158 of the Player’s Handbook. Your mount gets a hoof attack against each foe you successfully overrun.
 
@@ -5245,35 +5361,21 @@ Benefit: The Combat Brute feat enables the use of three tactical maneuvers.
 
 Advancing Blows: To use this maneuver, you must make a successful bull rush attempt against a foe. During the next round, all your attacks against that foe gain a +1 bonus on attack and damage rolls for each square your bull rush moved that foe. For example, if you pushed an orc back 10 (2 squares) feet with a bull rush, you would gain a +2 bonus on attack and damage rolls against that orc on the following round.
 
-Sundering Cleave: To use this maneuver, you must destroy a foe’s weapon or shield with a successful sunder attempt (see page 158 of the Player’s Handbook). If you do so, you gain an FORMATION immediate additional melee attack against the foe. The additional attack is with the same weapon and at the same attack bonus as the attack that destroyed the weapon or shield.
+Sundering Cleave: To use this maneuver, you must destroy a foe’s weapon or shield with a successful sunder attempt (see page 158 of the Player’s Handbook). If you do so, you gain an immediate additional melee attack against the foe. The additional attack is with the same weapon and at the same attack bonus as the attack that destroyed the weapon or shield.
 
-Momentum Swing: To use this maneuver, you must charge a foe in the first round, and you must make an attack using your Power Attack feat in the second round. The penalty you take on your attack roll must be –5 or worse. Your attacks during the second round gain a bonus equal to your attack roll penalty × 1-1/2, or × 3 if you’re using a two-handed weapon or a one-handed weapon wielded in two hands. For instance, if you choose to take a –6 penalty on your attack roll, you can deal an extra 9 points of damage, or an extra 18 points if you’re using a two-handed weapon or a one-handed weapon wielded in two hands.
+Momentum Swing: To use this maneuver, you must charge a foe in the first round, and you must make an attack using your Power Attack feat in the second round. The penalty you
 
-Special: A fighter may select Combat Brute as one of his
+Benefit Trample, base attack bonus +6 See feat description attack bonus +6 See feat description +6 See feat description
 
-flanked and you must designate one of the flanking attackers to be affected by your Dodge feat. The first attack of the round from the designated attacker automatically misses you and may strike the other flanking foe instead; the attacking creature makes an attack roll normally, and its ally is considered flatfooted. If the designated attacker is making a full attack against you, its second and subsequent attacks function normally.
+See feat description ranks, base attack bonus +6 See feat description bonus +6 See feat description base attack bonus +6 See feat description bonus +4 See feat description
 
-Cause Overreach: To use this maneuver, you must provoke an attack of opportunity from a foe by moving out of a threatened square. If the foe misses you, you can make a free trip attempt against this foe, and the foe does not get a chance to trip you if your attempt fails.
+take on your attack roll must be –5 or worse. Your attacks during the second round gain a bonus equal to your attack roll penalty × 1-1/2, or × 3 if you’re using a two-handed weapon or a one-handed weapon wielded in two hands. For instance, if you choose to take a –6 penalty on your attack roll, you can deal an extra 9 points of damage, or an extra 18 points if you’re using a two-handed weapon or a one-handed weapon wielded in two hands.
 
-You are trained at fighting in ranks and files.
+Special: A fighter may select Combat Brute as one of his fighter bonus feats.
 
-Prerequisites: Base attack bonus +6.
+## ELUSIVE TARGET [TACTICAL]
 
-Benefit: The Formation Expert feat enables the use of three tactical maneuvers. You gain the benefit of the feat even if you are fighting in formation with allies that do not
-
-Benefit base attack bonus +6 See feat description bonus +6 See feat description
-
-See feat description
-
-See feat description base attack bonus +6 See feat description
-
-+6 See feat description attack bonus +6 See feat description
-
-+4 See feat description
-
-fighter bonus feats.
-
-TARGET [TACTICAL] Trying to land a blow against you can be a maddening experience.
+Trying to land a blow against you can be a maddening experience.
 
 Prerequisites: Dodge, Mobility, base attack bonus +6.
 
@@ -5281,11 +5383,17 @@ Benefit: The Elusive Target feat enables the use of three tactical maneuvers.
 
 Negate Power Attack: To use this maneuver, you must designate a specific foe to be affected by your Dodge feat. If that foe uses the Power Attack feat against you, the foe gains no bonus on the damage roll but still takes the corresponding penalty on the attack roll.
 
-Diverting Defense: To use this maneuver, you must be
+Diverting Defense: To use this maneuver, you must be flanked and you must designate one of the flanking attackers to be affected by your Dodge feat. The first attack of the round from the designated attacker automatically misses you and may strike the other flanking foe instead; the attacking creature makes an attack roll normally, and its ally is considered flatfooted. If the designated attacker is making a full attack against you, its second and subsequent attacks function normally.
 
-EXPERT [TACTICAL]
+Cause Overreach: To use this maneuver, you must provoke an attack of opportunity from a foe by moving out of a threatened square. If the foe misses you, you can make a free trip attempt against this foe, and the foe does not get a chance to trip you if your attempt fails.
 
-have this feat.
+## FORMATION EXPERT [TACTICAL]
+
+You are trained at fighting in ranks and files.
+
+Prerequisites: Base attack bonus +6.
+
+Benefit: The Formation Expert feat enables the use of three tactical maneuvers. You gain the benefit of the feat even if you are fighting in formation with allies that do not have this feat.
 
 Lock Shields: To use this maneuver, you must have a ready shield, and adjacent allies on opposite sides of you must have ready shields. You gain a +1 bonus to Armor Class.
 
@@ -6328,28 +6436,30 @@ PCs Fail to Reach HQ but Disrupt Enemy Rear: The enemy army wins the day, taking
 
 Table 4–1: Missions
 
-| d% | Orders |
-| --- | --- |
-| 01–05 | Seize and hold a terrain feature (such as a hill,<br>ford, or mountain pass). |
-| 06–10 | Drive off enemies holding a terrain feature. |
-| 11–15 | Reconnoiter a terrain feature. |
-| 16–20 | Defend a terrain feature. |
-| 21–25 | Seize and hold a defensive structure (such as a<br>wall, trench, or stronghold). |
-| 26–30 | Destroy a defensive structure. |
-| 31–35 | Reconnoiter a defensive structure. |
-| 36–40 | Defend a defensive structure. |
-| 41–45 | Disrupt enemy supply system (such as caravans<br>or armories). |
-| 46–50 | Guard friendly supply system. |
-| 51–55 | Deliver supplies to friendly unit. |
-| 56–60 | Attack enemy command structure (such as HQs,<br>officers, or communications). |
-| 61–65 | Guard friendly command structure. |
-| 66–70 | Deliver orders to friendly unit. |
-| 71–75 | Patrol specific area. |
-| 76–80 | Attack specific enemy unit. |
-| 81–85 | Rescue friendly unit in trouble. |
-| 86–90 | Provide distraction for another mission. |
-| 91–95 | Perform noncombat duty (train, recruit, provide<br>honor guard, and so on.). |
-| 96–100 | Redeploy to different part of the front. |
+| d% | Orders | d% | Complication |
+| --- | --- | --- | --- |
+| 01–05 | Seize and hold a terrain feature (such as a hill,<br>ford, or mountain pass). | 01–05 | Objective has moved to new location. |
+|  |  | 06–10 | Objective is hidden, possibly with magic. |
+| 06–10 | Drive off enemies holding a terrain feature. | 11–15 | Objective is heavily guarded. |
+| 11–15 | Reconnoiter a terrain feature. | 16–20 | It’s a trap! Enemy lies in wait around false<br>objective. |
+| 16–20 | Defend a terrain feature. |  |  |
+| 21–25 | Seize and hold a defensive structure (such as a<br>wall, trench, or stronghold). | 21–25 | Intelligence failure (map is wrong, objective<br>doesn’t exist, and so on). |
+| 26–30 | Destroy a defensive structure. | 26–30 | In mid-mission, friendly unit requests aid. |
+| 31–35 | Reconnoiter a defensive structure. | 31–35 | In mid-mission, commander issues new orders. |
+| 36–40 | Defend a defensive structure. | 36–40 | Tempting enemy target presents itself elsewhere. |
+| 41–45 | Disrupt enemy supply system (such as caravans<br>or armories). | 41–45 | Weather turns foul (see Table 3–23, page 94 of the<br>Dungeon Master’s Guide). |
+| 46–50 | Guard friendly supply system. | 46–50 | Friendly units engage in unrelated mission nearby. |
+| 51–55 | Deliver supplies to friendly unit. | 51–55 | Enemy units engage in unrelated mission nearby. |
+| 56–60 | Attack enemy command structure (such as HQs,<br>officers, or communications). | 56–60 | PCs caught in crossfire between friendly and<br>enemy units. |
+| 61–65 | Guard friendly command structure. | 61–65 | Objective overrun by main force of enemy army. |
+| 66–70 | Deliver orders to friendly unit. | 66–70 | Timetable of mission changed. |
+| 71–75 | Patrol specific area. | 71–75 | PCs’ support or relief never shows up. |
+| 76–80 | Attack specific enemy unit. | 76–80 | PCs receive conflicting or garbled orders. |
+| 81–85 | Rescue friendly unit in trouble. | 81–85 | Friendly army retreats, leaving PCs exposed. |
+| 86–90 | Provide distraction for another mission. | 86–90 | PCs face unusual enemy unit (such as monsters<br>or high-level NPCs). |
+| 91–95 | Perform noncombat duty (train, recruit, provide<br>honor guard, and so on.). |  |  |
+|  |  | 91–95 | Friendly unit mistakenly attacks PCs. |
+| 96–100 | Redeploy to different part of the front. | 96–100<br>even let players ask for specific items through the army’s req-<br>uisition system (which, depending on the army, could be any-<br>thing from an entire bureaucracy to Grizzlehook the dwarf<br>smith back at headquarters). They won’t always get exactly<br>what they want, of course, but the DM can ensure that they<br>get the gear they have earned on the battlefield. | Enemy forces counterattack PCs’ position. |
 
 PCs Fail to Reach Enemy Rear: The PCs’ army retreats by noon, and the enemy army captures or surrounds some units. The PCs might get orders to attempt a rescue.
 
@@ -6362,29 +6472,6 @@ Treasure or Gear: In a traditional dungeon-based campaign, characters get treasu
 The DM can make up for this deficiency by having the army issue the characters more and better gear as they attain higher levels. Superior equipment can also be supplied for particularly dangerous missions. In most cases, the DM can
 
 Table 4–2: Complications
-
-| d% | Complication |
-| --- | --- |
-| 01–05 | Objective has moved to new location. |
-| 06–10 | Objective is hidden, possibly with magic. |
-| 11–15 | Objective is heavily guarded. |
-| 16–20 | It’s a trap! Enemy lies in wait around false<br>objective. |
-| 21–25 | Intelligence failure (map is wrong, objective<br>doesn’t exist, and so on). |
-| 26–30 | In mid-mission, friendly unit requests aid. |
-| 31–35 | In mid-mission, commander issues new orders. |
-| 36–40 | Tempting enemy target presents itself elsewhere. |
-| 41–45 | Weather turns foul (see Table 3–23, page 94 of the<br>Dungeon Master’s Guide). |
-| 46–50 | Friendly units engage in unrelated mission nearby. |
-| 51–55 | Enemy units engage in unrelated mission nearby. |
-| 56–60 | PCs caught in crossfire between friendly and<br>enemy units. |
-| 61–65 | Objective overrun by main force of enemy army. |
-| 66–70 | Timetable of mission changed. |
-| 71–75 | PCs’ support or relief never shows up. |
-| 76–80 | PCs receive conflicting or garbled orders. |
-| 81–85 | Friendly army retreats, leaving PCs exposed. |
-| 86–90 | PCs face unusual enemy unit (such as monsters<br>or high-level NPCs). |
-| 91–95 | Friendly unit mistakenly attacks PCs. |
-| 96–100<br>even let players ask for specific items through the army’s req-<br>uisition system (which, depending on the army, could be any-<br>thing from an entire bureaucracy to Grizzlehook the dwarf<br>smith back at headquarters). They won’t always get exactly<br>what they want, of course, but the DM can ensure that they<br>get the gear they have earned on the battlefield. | Enemy forces counterattack PCs’ position. |
 
 Table 4–3: Support
 
@@ -6461,20 +6548,20 @@ Unless a particular gladiator is exceptionally well known, the crowd starts indi
 
 Table 4–4: Gladiator Crowd Reaction
 
-| Situation | Check | Consequence[^p132-1] |
-| --- | --- | --- |
-| Gladiator rolls natural 1 on attack roll | — | Attitude toward gladiator worsens |
-| Gladiator confirms critical hit | — | Attitude toward gladiator improves |
-| Successful feint in combat | Bluff vs. Sense Motive[^p132-2] | Attitude toward opponent worsens |
-| Successful demoralize opponent | Intimidate vs. level check[^p132-2] | Attitude toward opponent worsens |
-| Successful tumble through enemy square | DC 25 Tumble | Attitude toward you improves |
-| Successful Perform (weapon drill) check | DC 20 Perform | Attitude toward you improves |
-| Destroy opponent’s weapon | See sunder rules | Attitude toward you improves |
-| Trip opponent | See trip rules | Attitude toward you improves[^p132-3] |
-| Disarm opponent | See disarm rules | Attitude toward you improves[^p132-3] |
-| Pin an opponent | See grapple rules | Attitude toward you improves, attitude toward<br>opponent worsens |
-| Bull rush opponent 10 feet[^p132-4] | See bull rush rules | Attitude toward you improves |
-| Gladiator caught cheating | — | Attitude toward gladiator worsens by two steps |
+| Situation | Check |
+| --- | --- |
+| Gladiator rolls natural 1 on attack roll | — |
+| Gladiator confirms critical hit | — |
+| Successful feint in combat | Bluff vs. Sense |
+| Successful demoralize opponent | Intimidate vs. level |
+| Successful tumble through enemy square | DC 25 Tumble |
+| Successful Perform (weapon drill) check | DC 20 Perform |
+| Destroy opponent’s weapon | See sunder rules |
+| Trip opponent | See trip rules |
+| Disarm opponent | See disarm rules |
+| Pin an opponent | See grapple rules |
+| Bull rush opponent 10 feet[^p132-4] | See bull rush rules |
+| Gladiator caught cheating | — |
 
 In more exotic gladiatorial matches, there may be other ways to influence the crowd. In a match featuring gladiators on horseback, for example, being knocked from the saddle might worsen the crowd’s attitude toward you by one step. If the crowd is composed of mind flayers, a successful coup de grace that reveals your opponent’s brains may improve the crowd’s attitude by two steps.
 
@@ -6484,19 +6571,43 @@ It’s also commonplace for match organizers to add terrain elements to make a f
 
 To award experience for gladiator matches, calculate the Encounter Level for the match normally, but cut the experience point award by 25% to 50% if the match’s equipment or rules make it less lethal than a normal combat. If the match is deliberately unfair (which usually happens only when the match serves as punishment), increase the experience point award for the underdog by up to 25%.
 
-ARCHERY CONTESTS To award experience for an archery contest, treat it as an Whether they use a bow in warfare or for hunting, good archers relish the chance to test their mettle against their peers. Unlike jousts and gladiatorial matches, archery contests require very little in the way of extra equipment— although the archery tests favored by the nobility sometimes CONJURERS’ CHESS include elaborate mannequins as targets.
+## ARCHERY CONTESTS
 
-In the simplest form of archery contest, a round target divided into three concentric sections is placed 150 feet away. The outermost section of the target is Tiny (AC 7), the next section in is Diminutive (AC 9), and the inner bullseye is Fine (AC 13). Each archer gets five arrows, earning 4 points for every hit in the bullseye, 2 points for every hit in the outer circle, and 1 point for every arrow that hits the edge of the target. Compare the attack roll against each of the three Armor Classes in turn, from the bullseye outward. If two or more archers are tied with the most points once everyone has had a turn, the targets are moved to 250 feet away and the tied archers each shoot five arrows again. If they’re still tied, they each shoot five arrows at a target 350 feet away. If they’re still tied after that, contest organizers
+Whether they use a bow in warfare or for hunting, good archers relish the chance to test their mettle against their peers. Unlike jousts and gladiatorial matches, archery contests require very little in the way of extra equipment— although the archery tests favored by the nobility sometimes include elaborate mannequins as targets.
+
+In the simplest form of archery contest, a round target divided into three concentric sections is placed 150 feet
+
+Consequence[^p132-1]
+
+Attitude toward gladiator worsens
+
+Attitude toward gladiator improves Motive[^p132-2] Attitude toward opponent worsens check[^p132-2] Attitude toward opponent worsens
+
+Attitude toward you improves
+
+Attitude toward you improves
+
+Attitude toward you improves
+
+Attitude toward you improves[^p132-3]
+
+Attitude toward you improves[^p132-3]
+
+Attitude toward you improves, attitude toward opponent worsens
+
+Attitude toward you improves
+
+Attitude toward gladiator worsens by two steps unfriendly) unless otherwise noted. description in the Player’s Handbook. attitude toward you worsens. worsens.
+
+away. The outermost section of the target is Tiny (AC 7), the next section in is Diminutive (AC 9), and the inner bullseye is Fine (AC 13). Each archer gets five arrows, earning 4 points for every hit in the bullseye, 2 points for every hit in the outer circle, and 1 point for every arrow that hits the edge of the target. Compare the attack roll against each of the three Armor Classes in turn, from the bullseye outward. If two or more archers are tied with the most points once everyone has had a turn, the targets are moved to 250 feet away and the tied archers each shoot five arrows again. If they’re still tied, they each shoot five arrows at a target 350 feet away. If they’re still tied after that, contest organizers typically declare a tie or settle the matter with arrows fired at moving targets.
 
 It’s possible—but exceedingly difficult—to hit and split an arrow that’s already lodged in the bullseye. Such an arrow has an AC of 35.
 
-The most common variation is to arrange a moving target; mounting the target on a wagon or swinging it like a pendulum from a tree limb are two simple ways to increase the difficulty. Either technique increases the AC of the targets by 5. Elf archers play a game where one identifies a far-off Fine target, typically a fluttering leaf or swaying branch. Each other archer fires an arrow as quickly as possible, rolling initiative to see who goes first. The elves then walk over and examine the target, and whoever hit the target first or came the closest if they all missed (the highest attack roll) chooses
+The most common variation is to arrange a moving target; mounting the target on a wagon or swinging it like a pendulum from a tree limb are two simple ways to increase the difficulty. Either technique increases the AC of the targets by 5. Elf archers play a game where one identifies a far-off Fine target, typically a fluttering leaf or swaying branch. Each other archer fires an arrow as quickly as possible, rolling initiative to see who goes first. The elves then walk over and examine the target, and whoever hit the target first or came the closest if they all missed (the highest attack roll) chooses the next target. The drow play a similar game, but they use fleeing goblins as targets.
 
-typically declare a tie or settle the matter with arrows fired at moving targets.
+To award experience for an archery contest, treat it as an encounter with a creature of a CR equal to the best NPC archer, and cut the award by 50% to account for the lack of danger. Only the winner earns experience points.
 
-the next target. The drow play a similar game, but they use fleeing goblins as targets.
-
-encounter with a creature of a CR equal to the best NPC archer, and cut the award by 50% to account for the lack of danger. Only the winner earns experience points.
+## CONJURERS’ CHESS
 
 This elaborate contest pits two spellcasters against each other in a test of their ability to summon fighting creatures from other planes. It requires that the spellcasters be able to cast
 
@@ -6992,44 +7103,32 @@ Vecna (NE), like Boccob, has far more worshipers among magic-wielding characters
 
 Table 4–5: The Warrior Pantheon
 
-| Name | Alignment Domains |
-| --- | --- |
-| Altua (F) | Lawful good Good, Law, Nobility*, War |
-| Syreth (M) | Neutral good Good, Healing, Protection |
-| Valkar (M) | Chaotic good Chaos, Courage*, Good, Strength |
-| Halmyr (M) | Lawful neutral Law, Planning*, War |
-| Lyris (F) | Neutral Fate*, Luck, War |
-| Konkresh (M) | Chaotic neutral Chaos, Destruction, Strength |
-| Typhos (M) | Lawful evil Evil, Law, Tyranny*, War |
-| Sulerain (F) | Neutral evil Death, Destruction, Evil |
-| Nadirech (M) | Chaotic evil Chaos, Evil, Luck, Trickery |
-| *New domain | described in Chapter 3 of this book. |
-| Deities by Race | Deities by Class |
-| Race | Deities Class |
-| Human | By class and alignment Barbarian |
-| Dwarf | Altua or by class and Bard<br>alignment |
-| Elf | Valkar or by class and Cleric<br>alignment Druid |
-| Gnome | Halmyr, Syreth, or by class<br>and alignment Fighter |
-| Goblin | Nadirech or by class and Monk<br>alignment Paladin |
-| Half-elf | Valkar or by class and Ranger<br>alignment Rogue |
-| Halfling | Syreth, Valkar or by class and Sorcerer<br>alignment Wizard (any) |
-| Hobgoblin | Typhos or by class and Abjurer<br>alignment Diviner |
-| Kobold | Nadirech or by class and Enchanter<br>alignment Illusionist |
-| Orc or half-orc<br>ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | Konkresh or by class and Necromancer<br>alignment |
+| Name | Alignment Domains | Weapon | Portfolio |
+| --- | --- | --- | --- |
+| Altua (F) | Lawful good Good, Law, Nobility*, War | Longsword | Honor, nobility |
+| Syreth (M) | Neutral good Good, Healing, Protection | Heavy mace | Protection, community |
+| Valkar (M) | Chaotic good Chaos, Courage*, Good, Strength | Battle axe | Courage |
+| Halmyr (M) | Lawful neutral Law, Planning*, War | Rapier | Strategy, skill |
+| Lyris (F) | Neutral Fate*, Luck, War | Warhammer | Victory, fate |
+| Konkresh (M) | Chaotic neutral Chaos, Destruction, Strength | Greatclub | Brute force |
+| Typhos (M) | Lawful evil Evil, Law, Tyranny*, War | Greatsword | Tyranny |
+| Sulerain (F) | Neutral evil Death, Destruction, Evil | Greataxe | Slaughter |
+| Nadirech (M) | Chaotic evil Chaos, Evil, Luck, Trickery | Short sword | Cowardice, trickery |
+| *New domain | described in Chapter 3 of this book. |  |  |
+| Deities by Race | Deities by Class |  |  |
+| Race | Deities Class |  |  |
+| Human | By class and alignment Barbarian |  |  |
+| Dwarf | Altua or by class and Bard<br>alignment |  |  |
+| Elf | Valkar or by class and Cleric<br>alignment Druid |  |  |
+| Gnome | Halmyr, Syreth, or by class<br>and alignment Fighter |  |  |
+| Goblin | Nadirech or by class and Monk<br>alignment Paladin |  |  |
+| Half-elf | Valkar or by class and Ranger<br>alignment Rogue |  |  |
+| Halfling | Syreth, Valkar or by class and Sorcerer<br>alignment Wizard (any) |  |  |
+| Hobgoblin | Typhos or by class and Abjurer<br>alignment Diviner |  |  |
+| Kobold | Nadirech or by class and Enchanter<br>alignment Illusionist |  |  |
+| Orc or half-orc<br>ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | Konkresh or by class and Necromancer<br>alignment |  |  |
 
 Wee Jas (LN), another deity who oversees magic, doesn’t attract many fighters to her worship. Those few who select her as a patron are often strict taskmasters, typically belonging to a disciplined, hierarchical organization (such as a military force). They are obedient to superiors and demand similar attitudes of those beneath them. They often have high Charisma scores. Consider adding discipline to the portfolio of Wee Jas and the Planning or Tyranny domains (see Chapter 3) to the list of domains she grants access to to make her more appropriate for a fighter-oriented campaign. Gruumsh Race-Specific Deities orcs and Corellon Larethian (CG) is the patron deity of most elf fighters and rangers, but typically is revered by only a small number of nonelves. However, in a more racially integrated campaign, Corellon could easily become a common choice of rangers and fighters of many races, particularly those who favor the sword or the bow. Fighters who worship Corellon tend to be self-reliant, and often have high Dexterity scores. Consider adding swordplay and archery to Corellon’s port-
-
-| Weapon | Portfolio |
-| --- | --- |
-| Longsword | Honor, nobility |
-| Heavy mace | Protection, community |
-| Battle axe | Courage |
-| Rapier | Strategy, skill |
-| Warhammer | Victory, fate |
-| Greatclub | Brute force |
-| Greatsword | Tyranny |
-| Greataxe | Slaughter |
-| Short sword | Cowardice, trickery |
 
 Deities (Alignment)
 
@@ -7295,60 +7394,42 @@ Go with Your Heart: Some fighters with a bigger threat range (such as a longswor
 
 Table 4–6: New Exotic Weapons
 
-| Exotic Weapon | Cost |
-| --- | --- |
-| Light Melee Weapons |  |
-| Buckler-axe, dwarven | 20 gp |
-| Lightblade, elven | 50 gp |
-| Tortoise blade, gnome | 10 gp |
-| One-Handed Melee Weapons |  |
-| Maul | 15 gp |
-| Pick, dire | 30 gp |
-| Scourge | 20 gp |
-| Thinblade, elven | 100 gp |
-| Warmace | 25 gp |
-| Two-Handed Melee Weapons |  |
-| Greatspear[^p154-4] | 25 gp |
-| Hammer, double[^5] | 70 gp |
-| Lajatang[^5] | 90 gp |
-| Mancatcher[^p154-4] | 20 gp |
-| Poleaxe, heavy[^p154-4] | 20 gp |
-| Ranged Weapons |  |
-| Blowgun, greater | 15 gp |
-| Darts (10) | 1 gp |
-| Bolas, barbed | 10 gp |
-| Boomerang | 10 gp |
-| Greatbow | 150 gp |
-| Greatbow, composite | 200 gp |
+| Exotic Weapon | Cost | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight[^p154-1] | Type |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Light Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d4 | 1d6 | ×3 | — | 4 lb. | Slashing |
+| Buckler-axe, dwarven | 20 gp |  |  |  |  |  |  |
+| Lightblade, elven | 50 gp | 1d4 | 1d6 | 18–20/×2 | — | 1 lb. | Piercing |
+| Tortoise blade, gnome | 10 gp | 1d4 | 1d6 | 19–20/×2 | — | 3 lb. | Piercing |
+| One-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d8 | 1d10 | ×3 | — | 20 lb. | Bludgeoning |
+| Maul | 15 gp |  |  |  |  |  |  |
+| Pick, dire | 30 gp | 1d6 | 1d8 | ×4 | — | 12 lb. | Piercing |
+| Scourge | 20 gp | 1d6 | 1d8 | ×2 | — | 2 lb. | Slashing |
+| Thinblade, elven | 100 gp | 1d6 | 1d8 | 18–20/×2 | — | 3 lb. | Piercing |
+| Warmace | 25 gp | 1d10 | 1d12 | ×2 | — | 10 lb. | Bludgeoning |
+| Two-Handed Melee Weapons |  |  |  |  |  |  |  |
+|  |  | 1d10 | 2d6 | ×3 | 10 ft. | 9 lb. | Piercing |
+| Greatspear[^p154-4] | 25 gp |  |  |  |  |  |  |
+| Hammer, double[^5] | 70 gp | 1d6/1d6 | 1d8/1d8 | ×3 | — | 18 lb. | Bludgeoning |
+| Lajatang[^5] | 90 gp | 1d6/1d6 | 1d8/1d8 | ×2 | — | 7 lb. | Slashing |
+| Mancatcher[^p154-4] | 20 gp | 1d3[^p154-3] | 1d4[^p154-3] | ×2 | — | 8 lb. | Bludgeoning |
+| Poleaxe, heavy[^p154-4] | 20 gp | 1d10 | 2d6 | ×3 | — | 15 lb. | Piercing or<br>slashing[^p154-2] |
+| Ranged Weapons |  |  |  |  |  |  |  |
+|  |  | 1d2 | 1d3 | ×2 | 10 ft. | 2 lb. | Piercing |
+| Blowgun, greater | 15 gp |  |  |  |  |  |  |
+| Darts (10) | 1 gp | — | — | — | — | 1/2 lb. | — |
+| Bolas, barbed | 10 gp | 1d3 | 1d4 | ×2 | 10 ft. | 3 lb. | Piercing |
+| Boomerang | 10 gp | 1d3[^p154-3] | 1d4[^p154-3] | ×2 | 20 ft. | 2 lb. | Bludgeoning |
+| Greatbow | 150 gp | 1d8 | 1d10 | ×3 | 120 ft. | 6 lb. | Piercing |
+| Greatbow, composite | 200 gp | 1d8 | 1d10 | ×3 | 130 ft. | 6 lb. | Piercing |
+|  |  | A Small<br>or slashing damage (player’s choice at time of attack). | weapon weighs | half as much, | and a Large weapon | weighs | twice as much. |
 
 As stated above, a fighter’s choice of weapon says a great deal about his tactics and combat style. Those who use exotic weapons—whether a whip, dire flail, or one of the weapons described below—consciously differentiate themselves from the rank-and-file sword- and axe-swingers. The fighter swinging a spiked chain or lajatang says to his opponents, “I am different from others you have fought, and your previous experience did not prepare you for what I am capable of doing to you.” Sometimes, that’s all the edge you need.
 
 insist that a weapon Weapon Familiarity Some races are associated with specific exotic weapons, such as dwarves and the dwarven waraxe. The Player’s Handbook grants weapon familiarity to these races, allowing them to treat certain exotic weapons as martial weapons. With the limited number of race-specific exotic weapons in the Player’s Handbook, this doesn’t give any one race an unfair advantage. However, if you introduce more race-specific exotic weapons, such as the ones included in this book, the advantage increases in significance.
 
 To compensate, consider limiting the number of exotic weapons that a given character of that race can treat as familiar to no more than the number of weapons associated with the race in the Player’s Handbook (or in the Monster Manual for orcs). Thus, a given dwarf fighter might be able to treat
-
-| Dmg (S) | Dmg (M) | Critical | Range Increment | Weight[^p154-1] | Type |
-| --- | --- | --- | --- | --- | --- |
-| 1d4 | 1d6 | ×3 | — | 4 lb. | Slashing |
-| 1d4 | 1d6 | 18–20/×2 | — | 1 lb. | Piercing |
-| 1d4 | 1d6 | 19–20/×2 | — | 3 lb. | Piercing |
-| 1d8 | 1d10 | ×3 | — | 20 lb. | Bludgeoning |
-| 1d6 | 1d8 | ×4 | — | 12 lb. | Piercing |
-| 1d6 | 1d8 | ×2 | — | 2 lb. | Slashing |
-| 1d6 | 1d8 | 18–20/×2 | — | 3 lb. | Piercing |
-| 1d10 | 1d12 | ×2 | — | 10 lb. | Bludgeoning |
-| 1d10 | 2d6 | ×3 | 10 ft. | 9 lb. | Piercing |
-| 1d6/1d6 | 1d8/1d8 | ×3 | — | 18 lb. | Bludgeoning |
-| 1d6/1d6 | 1d8/1d8 | ×2 | — | 7 lb. | Slashing |
-| 1d3[^p154-3] | 1d4[^p154-3] | ×2 | — | 8 lb. | Bludgeoning |
-| 1d10 | 2d6 | ×3 | — | 15 lb. | Piercing or<br>slashing[^p154-2] |
-| 1d2 | 1d3 | ×2 | 10 ft. | 2 lb. | Piercing |
-| — | — | — | — | 1/2 lb. | — |
-| 1d3 | 1d4 | ×2 | 10 ft. | 3 lb. | Piercing |
-| 1d3[^p154-3] | 1d4[^p154-3] | ×2 | 20 ft. | 2 lb. | Bludgeoning |
-| 1d8 | 1d10 | ×3 | 120 ft. | 6 lb. | Piercing |
-| 1d8 | 1d10 | ×3 | 130 ft. | 6 lb. | Piercing |
-| Small<br>or slashing damage (player’s choice at time of attack). | weapon weighs | half as much, | and a Large weapon | weighs | twice as much. |
 
 rather
 
@@ -7888,10 +7969,11 @@ Darrin Drader was born in Pullman, Washington in 1973, and he attended Washingto
 [^p8-1]: Provided the hexblade has sufficient Charisma to have a bonus spell of this level.
 [^p15-1]: Race requirement.
 [^p15-2]: Size requirement.
-[^p132-1]: All attitude changes are one step (for example, indifferent to unfriendly) unless otherwise noted.
-[^p132-2]: Special modifiers apply to this check. See the appropriate skill description in the Player’s Handbook.
-[^p132-3]: If you are tripped or disarmed yourself in a failed attempt, the attitude toward you worsens.
-[^p132-4]: If you fall prone during a failed attempt, the attitude toward you worsens.
+[^p110-1]: A fighter may select this feat as one of his fighter bonus feats.
+[^p132-1]: All attitude changes are one step (for example, indifferent to
+[^p132-2]: Special modifiers apply to this check. See the appropriate skill
+[^p132-3]: If you are tripped or disarmed yourself in a failed attempt, the
+[^p132-4]: If you fall prone during a failed attempt, the attitude toward you
 [^p154-1]: Weight figures are for Medium weapons.
 [^p154-2]: The weapon deals either piercing damage
 [^p154-3]: The weapon deals nonlethal damage

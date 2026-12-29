@@ -19009,7 +19009,7 @@ Turning a spell changes the rod’s color, depending on the school of the spell 
 | Illusion | Violet |
 | Necromancy | Black |
 | Transmutation | Orange |
-| Relic Power: If you<br>the proper divine connection, a rod of<br>reversal instead reflects the next nine<br>levels of spells cast at you when it is acti-<br>vated. It also continuously grants you the | have |
+| Relic Power: If you<br>the proper divine connection, a rod of<br>reversal instead reflects the next nine<br>levels of spells cast at you when it is acti-<br>vated. It also continuously grants you the | have established |
 
 Improved Counterspell feat.
 
@@ -21361,17 +21361,18 @@ This small crystal bears a carved relief of an armored knight.
 
 Five Virtues Pieces and Abilities Body
 
-| Piece | Slot |
-| --- | --- |
-| Armband of confrontation | Arms |
-| Standard of valor | Shoulders |
-| Medal of steadfast honor | Throat |
-| Crystal of alacrity<br>Shield of vigor | — (armor<br>— (held) |
-| Five Virtues Collection | Benefits |
-| Pieces Worn | Benefit |
-| 2 pieces | +1 on Will |
-| 5 pieces | Adjacent allies |
-| When attached to medium<br>armor, this lesser augment crystal (see<br>page 221 for details) grants you a +5-foot<br>morale bonus to your land speed. | or heavy |
+| Piece | Slot | Price (Level) | Ability |
+| --- | --- | --- | --- |
+| Armband of confrontation | Arms | 1,400 gp (4th) | Fighting challenge lasts 3 extra rounds |
+| Standard of valor | Shoulders | 1,400 gp (5th) | Grant ally extra save against fear effect |
+| Medal of steadfast honor | Throat | 1,500 gp (5th) | Immediately stand if knocked prone |
+| Crystal of alacrity<br>Shield of vigor | — (armor<br>— (held) | 3,500 gp (8th) | +5 ft. speed crystal) |
+|  |  | 6,170 gp (10th) | +1 heavy shield grants fast healing 5 for 3 rounds |
+| Five Virtues Collection | Benefits |  |  |
+| Pieces Worn | Benefit |  |  |
+| 2 pieces | +1 on Will |  |  |
+| 5 pieces | Adjacent allies |  |  |
+| When attached to medium<br>armor, this lesser augment crystal (see<br>page 221 for details) grants you a +5-foot<br>morale bonus to your land speed. | or heavy |  |  |
 
 Prerequisites: Craft Magic Arms and Armor, longstrider, possession of a piece of the set.
 
@@ -21390,14 +21391,6 @@ Aura: Faint; (DC 17) transmutation
 Activation: Immediate (mental)
 
 Weight: — saves gain +1 AC
-
-| Price (Level) | Ability |
-| --- | --- |
-| 1,400 gp (4th) | Fighting challenge lasts 3 extra rounds |
-| 1,400 gp (5th) | Grant ally extra save against fear effect |
-| 1,500 gp (5th) | Immediately stand if knocked prone |
-| 3,500 gp (8th) | +5 ft. speed crystal) |
-| 6,170 gp (10th) | +1 heavy shield grants fast healing 5 for 3 rounds |
 
 This heavy gold medal is engraved with a grif- SHIELD OF VIGOR fon about to take flight.
 
@@ -21453,15 +21446,19 @@ Cost to Create: 700 gp, 56 XP, 2 days.
 
 Fleet Warrior’s Array Pieces and Body
 
-| Piece | Slot |
-| --- | --- |
-| Bracers of blinding strike | Arms |
-| Sandals of the light step | Feet |
-| Vest of free movement | Torso |
-| Fleet Warrior’s Array | Collection |
-| Pieces Worn | Benefit |
-| 2 pieces | +2 AC against |
-| 3 pieces | Dimension door |
+Abilities
+
+| Piece | Slot | Price (Level) | Ability |
+| --- | --- | --- | --- |
+| Bracers of blinding strike | Arms | 5,000 gp (9th) | +2 initiative; 3/day extra attack with full attack |
+| Sandals of the light step | Feet | 9,000 gp (12th) | +10 speed; pass without trace; not slowed by difficult terrain; |
+|  |  |  | 1/day water walk |
+| Vest of free movement | Torso |  |  |
+|  |  | 12,000 gp (13th) | 3/day freedom of movement for 3 rounds |
+| Fleet Warrior’s Array | Collection | Benefits<br>attacks of opportunity |  |
+| Pieces Worn | Benefit |  |  |
+| 2 pieces | +2 AC against |  |  |
+| 3 pieces | Dimension door |  |  |
 
 FLEET The warriors received pieces of the fleet
 
@@ -21476,16 +21473,6 @@ The fleet warrior’s array should appeal to virtually any character, though spe
 Characters who have ranks in Knowledge (arcana), or who have the bardic knowledge ability, can research the fleet warrior’s array to learn more about these items. When a character succeeds on a check, the following lore is revealed, including the information from lower DCs.
 
 DC 15: The fleet warrior’s array was created by an elf kingdom for a legion of warriors chosen for their speed and endurance. Called the Green Runners, these warriors received special training that built upon their talents. They were noted for tirelessly running long distances and for acting as expert scouts and commandos. The Green Runners were the kingdom’s elite fighting force, and bands of Green Runners were occasionally sent to aid the kingdom’s allies.
-
-Abilities
-
-| Price (Level) | Ability |
-| --- | --- |
-| 5,000 gp (9th) | +2 initiative; 3/day extra attack with full attack |
-| 9,000 gp (12th) | +10 speed; pass without trace; not slowed by difficult terrain; |
-|  | 1/day water walk |
-| 12,000 gp (13th) | 3/day freedom of movement for 3 rounds |
-| Benefits<br>attacks of opportunity |  |
 
 1/day
 
@@ -22960,15 +22947,16 @@ DC 20: The order, known as the Blades Against Death, still exists. Composed main
 
 Wraith’s Woe Pieces and Abilities Body
 
-| Piece | Slot |
-| --- | --- |
-| Choker of life protection | Throat |
-| Gauntlets of ghost fighting | Hands |
-| Shirt of wraith stalking | Torso |
-| Wraith’s Woe Collection | Benefits |
-| Pieces Worn | Benefit |
-| 2 pieces | Detect undead |
-| 3 pieces | 1/day cure all |
+| Piece | Slot | Price (Level) | Ability |
+| --- | --- | --- | --- |
+| Choker of life protection | Throat | 14,000 (14th) | +2 AC against undead; protection from 3 negative levels/day |
+| Gauntlets of ghost fighting | Hands | 4,000 (8th) | Ignore incorporeal miss chance; +1d6 melee damage against<br>incorporeal creatures |
+| Shirt of wraith stalking | Torso |  |  |
+|  |  | 6,000 (10th) | Hide from undead |
+| Wraith’s Woe Collection | Benefits |  |  |
+| Pieces Worn | Benefit |  |  |
+| 2 pieces | Detect undead |  |  |
+| 3 pieces | 1/day cure all |  |  |
 
 pieces of the wraith’s woe, much as the order’s founder rewarded the original members. Being a member has other benefits, since Blades Against Death has decades of experience confronting undead, and its members have learned much during that time that can aid those who share their cause.
 
@@ -22983,12 +22971,6 @@ Wearing two pieces of the wraith’s woe grants you the ability to know where un
 A character wearing all of the wraith’s woe takes on a haunted and pale appearance. “You look like you’ve seen a ghost” is commonly heard by those who regularly dress in all three pieces.
 
 2 Pieces: You can activate detect undead (CL 3rd) as a standard (mental) action at will.
-
-| Price (Level) | Ability |
-| --- | --- |
-| 14,000 (14th) | +2 AC against undead; protection from 3 negative levels/day |
-| 4,000 (8th) | Ignore incorporeal miss chance; +1d6 melee damage against<br>incorporeal creatures |
-| 6,000 (10th) | Hide from undead |
 
 your ability damage plus drain on one ability
 
@@ -23201,53 +23183,55 @@ Every magic item in this book has an Activation entry in its description that de
 
 Following the action type is a parenthetical descriptor that further describes the means of activation; these are described below.
 
-—: A dash on the activation line indicates that the item is always active so long as you wear, wield, or possess it in the proper manner. Simply wearing a cloak of resistance provides you with its bonus; you do not need to activate it. Similarly, a +2 flaming bat- Activating a spell completion item provokes attacks of opportleaxe grants the benefit of its magic on attacks you make with it without any special action on your part.
+—: A dash on the activation line indicates that the item is always active so long as you wear, wield, or possess it in the proper manner. Simply wearing a cloak of resistance provides you with its bonus; you do not need to activate it. Similarly, a +2 flaming battleaxe grants the benefit of its magic on attacks you make with it without any special action on your part.
 
 Using an item of this type does not provoke attacks of opportunity.
 
-[Action Type] (command): Command activation means that [Action Type] (spell trigger): Spell trigger activation is simia character speaks a command word and the item activates. No other special knowledge is needed.
+[Action Type] (command): Command activation means that a character speaks a command word and the item activates. No other special knowledge is needed.
 
 A command word is the key to the item’s lock, as it were. It can be a real word such as “Vibrant,” “Square,” or “Horse,” but when this is the case, the holder of the item runs the risk of activating the item accidentally by speaking the word in normal conversation. More often, the command word is a seemingly nonsensical word, or a word or phrase from an ancient language no longer in common use.
 
-Activating a command word magic item does not provoke attacks of opportunity. You cannot activate a command word Activating a spell trigger item does not provoke attacks of item in the area of a silence spell or if you are unable to speak.
+Activating a command word magic item does not provoke attacks of opportunity. You cannot activate a command word item in the area of a silence spell or if you are unable to speak.
 
-[Action Type] (manipulation): Activating this type of item — (ammunition): This type of item must be fired from a prorequires some physical manipulation of it, such as moving an immovable rod or pulling a patch from a robe of useful items. This movement is similar to the somatic component of a spell, in that you need a free hand to perform the action.
+[Action Type] (manipulation): Activating this type of item requires some physical manipulation of it, such as moving an immovable rod or pulling a patch from a robe of useful items. This movement is similar to the somatic component of a spell, in that you need a free hand to perform the action.
 
-Activating a manipulation item provokes attacks of opportunity. [Action Type] (thrown): This type of item must be thrown
+Activating a manipulation item provokes attacks of opportunity.
 
-[Action Type] (mental): This type of item merely requires that you will it to function. Activating the item is a purely mental action. You can use the item in the area of a silence spell, while Throwing an item is a ranged attack and provokes attacks of grappled, while paralyzed, and so on, as long as you have control of your own thoughts.
+[Action Type] (mental): This type of item merely requires that you will it to function. Activating the item is a purely mental action. You can use the item in the area of a silence spell, while grappled, while paralyzed, and so on, as long as you have control of your own thoughts.
 
-Activating such a magic item does not provoke attacks of opportunity. You cannot use a mentally activated item if you are RESOLVING THE EFFECT dominated, unconscious, sleeping, turned to stone, or otherwise incapable of conscious independent thought. (However, someone who dominates you could make you use a mentally activated item or give you free rein to use it within the bounds of his other instructions.)
+Activating such a magic item does not provoke attacks of opportunity. You cannot use a mentally activated item if you are dominated, unconscious, sleeping, turned to stone, or otherwise incapable of conscious independent thought. (However, someone who dominates you could make you use a mentally activated item or give you free rein to use it within the bounds of his other instructions.)
 
-[Action Type] (spell completion): This is the activation method for scrolls. A scroll is a spell that is mostly finished. The preparation is done for the caster, so no preparation time is needed beforehand as with normal spellcasting. All that’s left to do is SAVE DCS AND CASTER LEVELS perform the short, simple, finishing parts of the spellcasting (the final gestures, words, and so on). To use a spell completion item safely, a character must be of high enough level in the right class ×
+[Action Type] (spell completion): This is the activation method for scrolls. A scroll is a spell that is mostly finished. The preparation is done for the caster, so no preparation time is needed beforehand as with normal spellcasting. All that’s left to do is perform the short, simple, finishing parts of the spellcasting (the final gestures, words, and so on). To use a spell completion item safely, a character must be of high enough level in the right class to cast the spell already. If he can’t already cast the spell, there’s a chance he’ll make a mistake (see Scroll Mishaps, DMG 238, for possible consequences).
 
-## SWIFT AND IMMEDIATE ACTIONS
+Activating a spell completion item provokes attacks of opportunity exactly as casting a spell does. You cannot activate a spell completion item if you would normally be prevented from casting the spell (for instance, you’re in the area of a silence spell and the spell has a verbal component).
 
-These action types were introduced in previous supplements. larger expenditure of effort and energy than a free action. Unlike A description of how they work follows. a swift action, an immediate action can be performed at any
+[Action Type] (spell trigger): Spell trigger activation is similar to spell completion, but it’s even simpler. No gestures or spell finishing is needed, just a knowledge of spellcasting and a single word that must be spoken. This means that if a wizard picks up a spell trigger activation item (such as a wand or a staff) and that item stores a wizard spell, she knows how to use it. Specifically, anyone with a spell on his or her spell list knows how to use a spell trigger item that stores that spell. (This is the case even for a character who can’t actually cast spells, such as a 3rd-level paladin.) The user must still determine what spell is stored in the item before she can activate it.
 
-Swift Action: A swift action consumes a very small amount of time—even if it’s not your turn. time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn swift action, and it counts as your swift action for that turn. You without affecting your ability to perform other actions. In that cannot use another immediate action or a swift action until after regard, a swift action is like a free action. However, you can your next turn if you have used an immediate action when it is perform only a single swift action per turn, regardless of what not currently your turn (effectively, using an immediate action other actions you take. before your turn is equivalent to using your swift action for the
+Activating a spell trigger item does not provoke attacks of opportunity.
 
-Immediate Action: Much like a swift action, an immediate coming turn). You also cannot use an immediate action if you action consumes a very small amount of time, but represents a are currently flat-footed.
+- (ammunition): This type of item must be fired from a projectile weapon, such as a bow, crossbow, or sling. It activates in flight or upon reaching its target. Activating magic ammunition requires no special action; such items are activated as part of the action of firing the projectile weapon. Some kinds of magic ammunition can also be activated by throwing them (see below).
 
-to cast the spell already. If he can’t already cast the spell, there’s a chance he’ll make a mistake (see Scroll Mishaps, DMG 238, for possible consequences).
+[Action Type] (thrown): This type of item must be thrown and is activated upon impact or in flight. It has the same options for targeting as a splash weapon (PH 158).
 
-tunity exactly as casting a spell does. You cannot activate a spell completion item if you would normally be prevented from casting the spell (for instance, you’re in the area of a silence spell and the spell has a verbal component).
+Throwing an item is a ranged attack and provokes attacks of opportunity. Unless stated otherwise, a thrown item is destroyed after its effect is resolved, and it cannot then be reused.
 
-lar to spell completion, but it’s even simpler. No gestures or spell finishing is needed, just a knowledge of spellcasting and a single word that must be spoken. This means that if a wizard picks up a spell trigger activation item (such as a wand or a staff) and that item stores a wizard spell, she knows how to use it. Specifically, anyone with a spell on his or her spell list knows how to use a spell trigger item that stores that spell. (This is the case even for a character who can’t actually cast spells, such as a 3rd-level paladin.) The user must still determine what spell is stored in the item before she can activate it.
-
-opportunity.
-
-jectile weapon, such as a bow, crossbow, or sling. It activates in flight or upon reaching its target. Activating magic ammunition requires no special action; such items are activated as part of the action of firing the projectile weapon. Some kinds of magic ammunition can also be activated by throwing them (see below).
-
-and is activated upon impact or in flight. It has the same options for targeting as a splash weapon (PH 158).
-
-opportunity. Unless stated otherwise, a thrown item is destroyed after its effect is resolved, and it cannot then be reused.
+# RESOLVING THE EFFECT
 
 A magic item’s description either specifically details its effect when activated or refers you to a particular spell, power, class feature, or other entry to learn the effect. Don’t assume that just because a spell is a prerequisite that the item necessarily replicates that spell—in many cases, the spell is simply the closest reasonable effect to the item’s power.
 
-Most item descriptions indicate the save DC (if any) for the item’s powers. In cases where the save DC isn’t given, the DC is 10 + (1-1/2 the level of the spell or effect [rounded down]). (Effec-
+## SAVE DCS AND CASTER LEVELS
 
-Using an immediate action on your turn is the same as using a
+Most item descriptions indicate the save DC (if any) for the item’s powers. In cases where the save DC isn’t given, the DC is 10 + (1-1/2 × the level of the spell or effect [rounded down]). (Effec-
+
+## SWIFT AND IMMEDIATE ACTIONS
+
+These action types were introduced in previous supplements. A description of how they work follows.
+
+Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take.
+
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn.
+
+Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 tively, this assumes that the item has the minimum ability score required to cast the spell.)
 
@@ -23293,49 +23277,61 @@ Augment crystals offer characters a cheap method of improving weapons and armor.
 
 The “swappable” nature of augment crystals also allows a character to be prepared for more eventualities. Paying for the ghost touch weapon property is not only a significant investment in gold, but also feels like wasted space whenever the characters aren’t fighting shadows and wraiths. On the other hand, a lesser truedeath crystal (page 66) provides the same effect but can be swapped for another crystal when you don’t face incorporeal creatures. Even low-level characters can afford to carry a couple of least crystals, and high-level characters can easily afford to keep a few extras in a bag of holding for special situations.
 
-pinning the dragon to the ground. As his allies closed in, the proud dragon was forced to yield, and Brandor stood aside while the dragon was bound. Flexing his muscles once, he allowed himself a broad grin and casually hooked his thumbs into the belt of thick, gem-studded golden links that he wore. With a successful DC 20 Knowledge (religion) check, a charac-
+pinning the dragon to the ground. As his allies closed in, the proud dragon was forced to yield, and Brandor stood aside while the dragon was bound. Flexing his muscles once, he allowed himself a broad grin and casually hooked his thumbs into the belt of thick, gem-studded golden links that he wore.
 
-A relic is a magic item that provides its full function only for a character devoted to the deity to whom the relic is dedicated. The user must devote a measure of spiritual energy to maintain Furthermore, a character can improve an existing relic just as a divine connection between the relic he wields and his deity’s power. (Relics appear throughout Chapters 1 through 4.)
+A relic is a magic item that provides its full function only for a character devoted to the deity to whom the relic is dedicated. The user must devote a measure of spiritual energy to maintain a divine connection between the relic he wields and his deity’s power. (Relics appear throughout Chapters 1 through 4.)
 
 This divine connection can be opened in two ways.
 
 - A divine spellcaster devoted to the relevant deity can temporarily sacrifice a spell slot of the level specified in the relic’s description. He can’t use the spell slot anymore, but he can use the relic. Whenever the character prepares or readies his divine spells, he decides whether he wants to keep the divine connection to the relic active by sacrificing the spell slot.
-- Whether the character is a divine caster or not, he can wield a relic’s power if he has the True Believer feat (see sidebar) and a sufficiently high character level (measured by Hit Dice), as described in the item description. Typically, his character level must be high enough that he could cast spells of the level required for sacrifice if all his levels were in the cleric class. Putting Relics into Play
+- Whether the character is a divine caster or not, he can wield a relic’s power if he has the True Believer feat (see sidebar) and a sufficiently high character level (measured by Hit Dice), as described in the item description. Typically, his character level must be high enough that he could cast spells of the level required for sacrifice if all his levels were in the cleric class.
 
-For example, Jozan is a 9th-level cleric of Pelor who finds himself in possession of a dawnstar relic. At dawn (that is, when preparing his cleric spells), he can sacrifice a 4th-level spell slot to gain the full use of the dawnstar for the day. Alternatively, he can prepare all his 4th-level spells and choose not to use the magic of the dawnstar. Item descriptions provide market prices for each relic, but a If Alhandra the paladin has the True Believer feat and worships Pelor, she can use the dawnstar as long as she’s 7th level or higher, because that’s the level at which she would first have a 4th-level spell slot if she were a cleric. If Jozan had the True Believer feat, he could likewise use the dawnstar at 7th level or higher, and wouldn’t have to give up a spell slot to do so.
+For example, Jozan is a 9th-level cleric of Pelor who finds himself in possession of a dawnstar relic. At dawn (that is, when preparing his cleric spells), he can sacrifice a 4th-level spell slot to gain the full use of the dawnstar for the day. Alternatively, he can prepare all his 4th-level spells and choose not to use the magic of the dawnstar.
 
-Some relics have two or more tiers of relic powers, each requiring a different level of spell sacrifice (or character level, for those Here are a few ways a DM can put a relic into play. with the True Believer feat). Unless indicated otherwise, paying the second cost (or meeting the second level requirement) grants unknowingly—has acquired a holy relic dedicated to the the character all the relic powers of the item. character’s deity. You might send the PCs looking specifically All relics have a caster level of 20th, regardless of the creator’s for the relic or let them stumble across it accidentally. caster level.
+If Alhandra the paladin has the True Believer feat and worships Pelor, she can use the dawnstar as long as she’s 7th level or higher, because that’s the level at which she would first have a 4th-level spell slot if she were a cleric. If Jozan had the True Believer feat, he could likewise use the dawnstar at 7th level or higher, and wouldn’t have to give up a spell slot to do so.
 
-In addition to its relic power, each relic has a base effect or treasure hoard of the powerful monster (such as a dragon) that power available to any character whose alignment is within one caused the hero’s death many years (or decades or centuries) step of the associated deity’s. For example, the axe of ancestral virtue earlier. The characters might discover the relic unexpectedly functions as a +1 keen adamantine dwarven waraxe in the hands or (using Gather Information or divination magic) intentionof any character who is lawful good, lawful neutral, or neutral ally follow its trail.
+Some relics have two or more tiers of relic powers, each requiring a different level of spell sacrifice (or character level, for those with the True Believer feat). Unless indicated otherwise, paying the second cost (or meeting the second level requirement) grants the character all the relic powers of the item.
 
-## RELIC FEATS
+All relics have a caster level of 20th, regardless of the creator’s caster level.
 
-The following feats previously appeared in Complete Divine, and True Believer are reprinted here for convenience. Your deity rewards your unquestioning faith and devotion.
+In addition to its relic power, each relic has a base effect or power available to any character whose alignment is within one step of the associated deity’s. For example, the axe of ancestral virtue functions as a +1 keen adamantine dwarven waraxe in the hands of any character who is lawful good, lawful neutral, or neutral good (that is, within one step of Moradin’s LG alignment). In the hands of a character not of one of these alignments, the item has no magical abilities whatsoever and is simply an adamantine dwarven waraxe.
 
-Sanctify Relic [Item Creation] within one step of that deity’s alignment. You can create magic items that are imbued with a connection to your deity. throw, you can declare that you are using this feat to gain a +2
+With a successful DC 20 Knowledge (religion) check, a character can identify any relic on sight. You might consider granting a character a +5 bonus on checks made to identify a relic dedicated to his church.
 
-Prerequisite: Any other item creation feat. insight bonus on that saving throw.
+Furthermore, a character can improve an existing relic just as he could any other magic item. An axe of ancestral virtue has an effective enhancement bonus of +2 (+1 plus another +1 for the keen property), so improving it to a +2 keen adamantine dwarven waraxe would cost 10,000 gp, just as it would for any other weapon. In general, a character can add only to the item’s nonrelic powers; however, you might allow a particularly dedicated character to add a new relic power (with an appropriate cost). Any additions to a relic—whether relic powers or not—must fit the theme of the deity to which the item is dedicated. For example, adding the merciful weapon property to the morningstar of the many (a relic dedicated to the murderous god Erythnul) would be inappropriate. The DM is always the final arbiter of such decisions.
 
-Benefit: You can craft relics—magic items that rely on a divine connection to a specific deity to function. without sacrificing a spell slot.
-
-good (that is, within one step of Moradin’s LG alignment). In the hands of a character not of one of these alignments, the item has no magical abilities whatsoever and is simply an adamantine dwarven waraxe.
-
-ter can identify any relic on sight. You might consider granting a character a +5 bonus on checks made to identify a relic dedicated to his church.
-
-he could any other magic item. An axe of ancestral virtue has an effective enhancement bonus of +2 (+1 plus another +1 for the keen property), so improving it to a +2 keen adamantine dwarven waraxe would cost 10,000 gp, just as it would for any other weapon. In general, a character can add only to the item’s nonrelic powers; however, you might allow a particularly dedicated character to add a new relic power (with an appropriate cost). Any additions to a relic—whether relic powers or not—must fit the theme of the deity to which the item is dedicated. For example, adding the merciful weapon property to the morningstar of the many (a relic dedicated to the murderous god Erythnul) would be inappropriate. The DM is always the final arbiter of such decisions.
+### Putting Relics into Play
 
 Relics are generally not available for purchase, nor will a character trying to sell one automatically find a buyer. These items are rarer than other magic items; usually no more than a halfdozen copies of each relic exist. Secondly, they’re tied so tightly to worship of a particular deity that only a few characters can use them.
 
-PC will never find a price tag on a relic. Prices are given for relics to help the DM design appropriate treasure for the monsters or NPCs in the campaign. A church might offer a finder’s fee or gifts equivalent to half the market price if a party were to return a lost relic, but such a situation should be roleplayed, since the deal depends greatly on the relationship between the church and the PCs who acquired the relic.
+Item descriptions provide market prices for each relic, but a PC will never find a price tag on a relic. Prices are given for relics to help the DM design appropriate treasure for the monsters or NPCs in the campaign. A church might offer a finder’s fee or gifts equivalent to half the market price if a party were to return a lost relic, but such a situation should be roleplayed, since the deal depends greatly on the relationship between the church and the PCs who acquired the relic.
 
-- The traditional enemy of a PC’s church—knowingly or
-- A relic once wielded by a great hero might show up in the
+Here are a few ways a DM can put a relic into play.
 
-Prerequisite: Must choose a single deity to worship. Must be
+- The traditional enemy of a PC’s church—knowingly or unknowingly—has acquired a holy relic dedicated to the character’s deity. You might send the PCs looking specifically for the relic or let them stumble across it accidentally.
+- A relic once wielded by a great hero might show up in the treasure hoard of the powerful monster (such as a dragon) that caused the hero’s death many years (or decades or centuries) earlier. The characters might discover the relic unexpectedly or (using Gather Information or divination magic) intentionally follow its trail.
 
-Benefit: Once per day when you are about to attempt a saving
+## RELIC FEATS
 
-This feat also allows you to use a relic of the deity you worship
+The following feats previously appeared in Complete Divine, and are reprinted here for convenience.
+
+### Sanctify Relic [Item Creation]
+
+You can create magic items that are imbued with a connection to your deity.
+
+Prerequisite: Any other item creation feat.
+
+Benefit: You can craft relics—magic items that rely on a divine connection to a specific deity to function.
+
+### True Believer
+
+Your deity rewards your unquestioning faith and devotion.
+
+Prerequisite: Must choose a single deity to worship. Must be within one step of that deity’s alignment.
+
+Benefit: Once per day when you are about to attempt a saving throw, you can declare that you are using this feat to gain a +2 insight bonus on that saving throw.
+
+This feat also allows you to use a relic of the deity you worship without sacrificing a spell slot.
 
 - In exchange for a great service to the church, a PC could be awarded the use of a relic—perhaps in place of a monetary reward of similar value. This loan might be a reward for a task already completed, or a tool provided to accomplish a newly acquired quest.
 - The Sanctify Relic feat (see sidebar) allows a character to craft a relic for which he meets the requirements. While the prerequisite for this feat (any other item creation feat) is easy for any caster to meet, a DM could introduce story-based requirements or ramifications for a character who wants to craft such an item. Certainly, any local church dedicated to the same deity would take an interest in a character who suddenly appears with a shiny new relic.
@@ -23982,7 +23978,7 @@ The table also indicates the appropriate body slot (or each effect. For example,
 | S, To | resistance, CL 3 × bonus | 5,000 gp |
 | S, To | resistance, CL 3 × bonus | 7,000 gp |
 | S, To | resistance, CL 3 × bonus | 9,000 gp |
-| = Head; R = Ring;<br>the item creation feat appropriate for the item to which the effect is<br>a (nonmagical) armor or shield bonus to AC.<br>the price<br>per 1,000<br>to Example:<br>she wants to add a Dexterity bonus (rather than buying gloves of<br>for Dexterity).<br>to a stranger<br>body days later<br>Dexterity.<br>manages to<br>knows the cat’s gracespell) into performing the work. After spending<br>much eight 8-hour<br>must (likely<br>ing the +2 | S = Shoulders; Th = Throat; To = Torso;<br>and XP equal to 1/25 the price, and must<br>gp of the price.<br>Lidda has a pair of boots of striding and<br>Her friend Mialee isn’t around, so Lidda must<br>to do the work. She pays the wizard 4,000<br>her boots now also grant her a +2 enhancement<br>When Lidda later decides to improve the bonus<br>talk Mialee (who has the Craft Wondrous<br>days of work and expending 6,000 gp of<br>supplied by Lidda) and 480 XP, Mialee succeeds<br>enhancement bonus to Dexterity to +4. | W = Waist.<br>spend 1 day<br>springing, and<br>track down<br>gp, and four<br>bonus to<br>to +4, she<br>Item feat and<br>components<br>in increas- |
+| Hd = Head; R = Ring;<br>the item creation feat appropriate for the item to which the effect is<br>a (nonmagical) armor or shield bonus to AC.<br>presents the price<br>enhancement per 1,000<br>effect to Example:<br>she wants to add a Dexterity bonus (rather than buying gloves of<br>slots) for Dexterity).<br>bonus to a stranger<br>body days later<br>to deviate Dexterity.<br>combinations manages to<br>knows the cat’s gracespell) into performing the work. After spending<br>much eight 8-hour<br>must (likely<br>one-half ing the +2 | S = Shoulders; Th = Throat; To = Torso;<br>and XP equal to 1/25 the price, and must<br>gp of the price.<br>Lidda has a pair of boots of striding and<br>Her friend Mialee isn’t around, so Lidda must<br>to do the work. She pays the wizard 4,000<br>her boots now also grant her a +2 enhancement<br>When Lidda later decides to improve the bonus<br>talk Mialee (who has the Craft Wondrous<br>days of work and expending 6,000 gp of<br>supplied by Lidda) and 480 XP, Mialee succeeds<br>enhancement bonus to Dexterity to +4. | W = Waist.<br>spend 1 day<br>springing, and<br>track down<br>gp, and four<br>bonus to<br>to +4, she<br>Item feat and<br>components<br>in increas- |
 
 # Appendix 1: Magic Items by Price
 
@@ -24057,63 +24053,71 @@ with SP.
 
 Armor Properties (cont.) Page Item Name
 
-| M7 | Axeblock |
-| --- | --- |
-| M7 | Beastskin |
-| M9 | Blurring, greaterS |
-| M11 | Energy immunity |
-| M12 | Hammerblock |
-| M14 | Retaliation |
-| M14 | Soulbound, greaterS |
-| M14 | Spearblock |
-| D219 | Spell resistance (13) |
-| M15 | Woodwalk |
-| M12 | Magic-eating |
-| M7 | Balance, improvedS |
-| M10 | Deepdweller |
-| M7 | Bane blind |
-| M9 | Blinking |
-| M11 | Fearsome |
-| D219 | Shadow, improved |
-| D219 | Silent moves, improved |
-| D219 | Slick, improved |
-| D219 | Fortification, moderate |
-| D219 | Ghost touch |
-| D219 | Invulnerability |
-| M14 | Roaring |
-| D219 | Spell resistance (15) |
-| M15 | Vanishing |
-| D219 | Wild |
-| D217 | Acid resistance |
-| D218 | Cold resistance |
-| D218 | Electricity resistance |
-| D218 | Fire resistance |
-| D219 | Sonic resistance |
-| M7 | Balance, greaterS |
-| M6 | Aporter |
-| M12 | Healing, greaterS |
-| M13 | Radiant |
-| D219 | Spell resistance (17) |
-| M13 | Menacing |
-| D219 | Shadow, greater |
-| D219 | Silent moves, greater |
-| D219 | Slick, greater |
-| D219 | Fortification, heavy |
-| M11 | Freedom |
-| D219 | Spell resistance (19) |
-| M12 | Masking |
-| D217 | Acid resistance, improved |
-| D218 | Cold resistance, improved |
-| D218 | Electricity resistance, improved |
-| D219 | Fire resistance, improved |
-| D219 | Sonic resistance, improved |
-| D218 | Etherealness |
-| D219 | Undead controlling |
-| D218 | Acid resistance, greater |
-| D218 | Cold resistance, greater |
-| D218 | Electricity resistance, greater |
-| D219 | Fire resistance, greater |
-| D219 | Sonic resistance, greater |
+|  |  | Effect | Market Price |
+| --- | --- | --- | --- |
+| M7 | Axeblock | Damage reduction 5/bludgeoning or piercing | +2 bonus |
+| M7 | Beastskin | Armor effective in wild shape | +2 bonus |
+| M9 | Blurring, greaterS | As blur spell for 10 minutes, at will | +2 bonus |
+| M11 | Energy immunity | 1/day gain immunity to energy damage of choice for 1 minute | +2 bonus |
+| M12 | Hammerblock | Damage reduction 5/piercing or slashing | +2 bonus |
+| M14 | Retaliation | Deals damage when you are attacked | +2 bonus |
+| M14 | Soulbound, greaterS | Stores up to 4 points of essentia for enhancement bonuses | +2 bonus |
+| M14 | Spearblock | Damage reduction 5/bludgeoning or slashing | +2 bonus |
+| D219 | Spell resistance (13) | Spell resistance 13 | +2 bonus |
+| M15 | Woodwalk | 3/day tree stride for 1 round | +9,000 gp |
+| M12 | Magic-eating | Heal 1 point per spell level if you save against a spell | +10,000 gp |
+| M7 | Balance, improvedS | +10 competence bonus on Balance | +11,250 gp |
+| M10 | Deepdweller | Breathe and function in deep water, see twice as far underwater | +12,000 gp |
+| M7 | Bane blind | Imperceptible to specified creature type | +15,000 gp |
+| M9 | Blinking | 1/day blink | +15,000 gp |
+| M11 | Fearsome | 3/day panics creatures within 20 ft. for 1 round | +15,000 gp |
+| D219 | Shadow, improved | +10 on Hide | +15,000 gp |
+| D219 | Silent moves, improved | +10 on Move Silently | +15,000 gp |
+| D219 | Slick, improved | +10 on Escape Artist | +15,000 gp |
+| D219 | Fortification, moderate | 75% chance to negate critical hits, sneak attacks | +3 bonus |
+| D219 | Ghost touch | Effective against, can be used by incorporeal creatures | +3 bonus |
+| D219 | Invulnerability | DR 5/magic | +3 bonus |
+| M14 | Roaring | Reflects nonmagic projectiles, +4 on initiative | +3 bonus |
+| D219 | Spell resistance (15) | Spell resistance 15 | +3 bonus |
+| M15 | Vanishing | 2/day completely undetectable for up to 3 minutes | +3 bonus |
+| D219 | Wild | Bonuses apply while in wild shape | +3 bonus |
+| D217 | Acid resistance | Absorbs 10 points of acid damage per attack | +18,000 gp |
+| D218 | Cold resistance | Absorbs 10 points of cold damage per attack | +18,000 gp |
+| D218 | Electricity resistance | Absorbs 10 points of electricity damage per attack | +18,000 gp |
+| D218 | Fire resistance | Absorbs 10 points of fire damage per attack | +18,000 gp |
+| D219 | Sonic resistance | Absorbs 10 points of sonic damage per attack | +18,000 gp |
+| M7 | Balance, greaterS | +15 competence bonus on Balance | +18,750 gp |
+| M6 | Aporter | Transports you up to 800 ft. as dimension door | +20,000 gp |
+| M12 | Healing, greaterS | 2/day healed of 3d8+15 damage | +24,000 gp |
+| M13 | Radiant | Resistance 10 against all energy attacks; radiates light | +4 bonus |
+| D219 | Spell resistance (17) | Spell resistance 17 | +4 bonus |
+| M13 | Menacing | 3/day panics one creature within 30 ft. for 5 rounds | +30,000 gp |
+| D219 | Shadow, greater | +15 on Hide | +33,750 gp |
+| D219 | Silent moves, greater | +15 on Move Silently | +33,750 gp |
+| D219 | Slick, greater | +15 on Escape Artist | +33,750 gp |
+| D219 | Fortification, heavy | Always negates critical hits, sneak attacks | +5 bonus |
+| M11 | Freedom | Continual freedom of movement | +5 bonus |
+| D219 | Spell resistance (19) | Spell resistance 19 | +5 bonus |
+| M12 | Masking | Continual nondetection | +40,000 gp |
+| D217 | Acid resistance, improved | Absorbs 20 points of acid damage per attack | +42,000 gp |
+| D218 | Cold resistance, improved | Absorbs 20 points of cold damage per attack | +42,000 gp |
+| D218 | Electricity resistance, improved | Absorbs 20 points of electricity damage per attack | +42,000 gp |
+| D219 | Fire resistance, improved | Absorbs 20 points of fire damage per attack | +42,000 gp |
+| D219 | Sonic resistance, improved | Absorbs 20 points of sonic damage per attack | +42,000 gp |
+| D218 | Etherealness | 1/day can become ethereal | +49,000 gp |
+| D219 | Undead controlling | Control up to 26 HD of undead per day | +49,000 gp |
+| D218 | Acid resistance, greater | Absorbs 30 points of acid damage per attack | +66,000 gp |
+| D218 | Cold resistance, greater | Absorbs 30 points of cold damage per attack | +66,000 gp |
+| D218 | Electricity resistance, greater | Absorbs 30 points of electricity damage per attack | +66,000 gp |
+| D219 | Fire resistance, greater | Absorbs 30 points of fire damage per attack | +66,000 gp |
+| D219 | Sonic resistance, greater | Absorbs 30 points of sonic damage per attack | +66,000 gp |
+|  |  | Effect | Market Price |
+|  |  | Call shield to you on command | +2,000 gp |
+|  |  | +2 on Diplomacy, allies within 30 ft. gain +1 on Will saves and –5 on Hide | +2,000 gp |
+|  |  | 2/day gain 5 temporary hit points for 5 minutes | +2,000 gp |
+|  |  | Daylight for 30 minutes/day | +3,000 gp |
+|  |  | 3/day gain +3 on Will saves against mind-affecting spells and abilities | +3,000 gp |
+|  |  | Deals 2d4 points of acid damage/round on contact | +1 bonus |
 
 Shield Properties
 
@@ -24126,72 +24130,6 @@ Page Item Name
 | M9 | Daylight |
 | M13 | Mindarmor |
 | M6 | Acidic |
-
-| Effect | Market Price |
-| --- | --- |
-| Damage reduction 5/bludgeoning or piercing | +2 bonus |
-| Armor effective in wild shape | +2 bonus |
-| As blur spell for 10 minutes, at will | +2 bonus |
-| 1/day gain immunity to energy damage of choice for 1 minute | +2 bonus |
-| Damage reduction 5/piercing or slashing | +2 bonus |
-| Deals damage when you are attacked | +2 bonus |
-| Stores up to 4 points of essentia for enhancement bonuses | +2 bonus |
-| Damage reduction 5/bludgeoning or slashing | +2 bonus |
-| Spell resistance 13 | +2 bonus |
-| 3/day tree stride for 1 round | +9,000 gp |
-| Heal 1 point per spell level if you save against a spell | +10,000 gp |
-| +10 competence bonus on Balance | +11,250 gp |
-| Breathe and function in deep water, see twice as far underwater | +12,000 gp |
-| Imperceptible to specified creature type | +15,000 gp |
-| 1/day blink | +15,000 gp |
-| 3/day panics creatures within 20 ft. for 1 round | +15,000 gp |
-| +10 on Hide | +15,000 gp |
-| +10 on Move Silently | +15,000 gp |
-| +10 on Escape Artist | +15,000 gp |
-| 75% chance to negate critical hits, sneak attacks | +3 bonus |
-| Effective against, can be used by incorporeal creatures | +3 bonus |
-| DR 5/magic | +3 bonus |
-| Reflects nonmagic projectiles, +4 on initiative | +3 bonus |
-| Spell resistance 15 | +3 bonus |
-| 2/day completely undetectable for up to 3 minutes | +3 bonus |
-| Bonuses apply while in wild shape | +3 bonus |
-| Absorbs 10 points of acid damage per attack | +18,000 gp |
-| Absorbs 10 points of cold damage per attack | +18,000 gp |
-| Absorbs 10 points of electricity damage per attack | +18,000 gp |
-| Absorbs 10 points of fire damage per attack | +18,000 gp |
-| Absorbs 10 points of sonic damage per attack | +18,000 gp |
-| +15 competence bonus on Balance | +18,750 gp |
-| Transports you up to 800 ft. as dimension door | +20,000 gp |
-| 2/day healed of 3d8+15 damage | +24,000 gp |
-| Resistance 10 against all energy attacks; radiates light | +4 bonus |
-| Spell resistance 17 | +4 bonus |
-| 3/day panics one creature within 30 ft. for 5 rounds | +30,000 gp |
-| +15 on Hide | +33,750 gp |
-| +15 on Move Silently | +33,750 gp |
-| +15 on Escape Artist | +33,750 gp |
-| Always negates critical hits, sneak attacks | +5 bonus |
-| Continual freedom of movement | +5 bonus |
-| Spell resistance 19 | +5 bonus |
-| Continual nondetection | +40,000 gp |
-| Absorbs 20 points of acid damage per attack | +42,000 gp |
-| Absorbs 20 points of cold damage per attack | +42,000 gp |
-| Absorbs 20 points of electricity damage per attack | +42,000 gp |
-| Absorbs 20 points of fire damage per attack | +42,000 gp |
-| Absorbs 20 points of sonic damage per attack | +42,000 gp |
-| 1/day can become ethereal | +49,000 gp |
-| Control up to 26 HD of undead per day | +49,000 gp |
-| Absorbs 30 points of acid damage per attack | +66,000 gp |
-| Absorbs 30 points of cold damage per attack | +66,000 gp |
-| Absorbs 30 points of electricity damage per attack | +66,000 gp |
-| Absorbs 30 points of fire damage per attack | +66,000 gp |
-| Absorbs 30 points of sonic damage per attack | +66,000 gp |
-| Effect | Market Price |
-| Call shield to you on command | +2,000 gp |
-| +2 on Diplomacy, allies within 30 ft. gain +1 on Will saves and –5 on Hide | +2,000 gp |
-| 2/day gain 5 temporary hit points for 5 minutes | +2,000 gp |
-| Daylight for 30 minutes/day | +3,000 gp |
-| 3/day gain +3 on Will saves against mind-affecting spells and abilities | +3,000 gp |
-| Deals 2d4 points of acid damage/round on contact | +1 bonus |
 
 Shield Properties (cont).
 
@@ -25234,25 +25172,81 @@ Create various nature effects 101,250 +4 inherent bonus to Con 110,000 +4 inhere
 
 3/day cast a spell of up to 9th level as though affected by Chain Spell 121,500 3/day cast a spell of up to 9th level as though affected by Maximize Spell 121,500 +5 inherent bonus to Con 137,500
 
-Tools (cont.)
+Tools (cont. Page D262 D262 D268 D268
 
-Page Item Name Effect Market Price (gp) D262 Manual of gainful exercise +5 +5 inherent bonus to Str 137,500 D262 Manual of quickness in action +5 +5 inherent bonus to Dex 137,500 D268 Tome of clear thought +5 +5 inherent bonus to Int 137,500 D268 Tome of leadership and +5 inherent bonus to Cha 137,500 influence +5
+D268 D255 D244
 
-D268 Tome of understanding +5 +5 inherent bonus to Wis 137,500 D255 Efreeti bottle Contains imprisoned efreeti who (usually) serves character each time released 145,000 D244 Staff of life Create healing and resurrection effects 155,750 D252 Chaos diamond Create various chaos-themed spell effects 160,000 D254 Cubic gate Open a gate or transport self and those around you to one of six planes 164,000 D261 Iron flask 1/day capture extraplanar creature and force it to serve you for 1 hour 170,000 D236 Metamagic rod, Quicken, greater 3/day cast a spell of up to 9th level as though affected by Quicken Spell 170,000 D245 Staff of passage Create various transportation effects 170,500 D262 Mirror of mental prowess Create various divination spell effects, use as a transport portal 175,000 D262 Mirror of life trapping Extradimensionally imprisons up to fifteen creatures who look at it 200,000 1 Price of scroll does not include cost of expensive material components required for the given spell. Such a cost must be added to the listed price of the scroll, when necessary.
+| D252 Chaos diamond | Create various |
+| --- | --- |
+| D254 Cubic gate | Open a gate or transport |
 
-# Appendix 2: Random Treasure
+Market Price (gp)
 
-This appendix presents a new random treasure generation system HOW TO USE THE TABLES for DMs to use when creating random treasure hoards. It con- Using the tables involves four basic steps: tains all the items from Magic Item Compendium and the Dungeon
+| Str | 137,500 |
+| --- | --- |
+| Dex | 137,500 |
+| Int | 137,500 |
+| Cha | 137,500 |
+| Wis<br>efreeti who (usually) serves<br>resurrection effects | 137,500<br>character each time released 145,000<br>155,750 |
 
-Step 1: Roll on Table A–1: Treasure, using the monster’s CR to Master’s Guide. determine which row you will use.
+)
 
-Step 2: Roll the number of dice indicated and multiply as shown WHY NEW TABLES? to determine the number of coins. This new set of tables is designed to make random treasure generation quicker, easier, and more consistent. The DMG tables can produce powerful items even at low levels, which can be exciting, but the party can also end up with too little gold or items for their level. These tables are geared for keeping the party’s treasure in line with Table 3–3: Treasure Values per Encounter on page 51 of the DMG. It’s now far less likely that you will get hardly any gold, hardly any goods, and hardly any items. Each level’s entry has three tiers: low treasure, average treasure, and high treasure. Within each tier, the individual results are balanced toward more gold, more goods, or more items (and the top tier is high everything). Now you need to roll only once to get all three results.
+| Item Name | Effect |
+| --- | --- |
+| Manual of gainful exercise +5 | +5 inherent bonus to |
+| Manual of quickness in action +5 | +5 inherent bonus to |
+| Tome of clear thought +5 | +5 inherent bonus to |
+| Tome of leadership and<br>influence +5 | +5 inherent bonus to |
+| Tome of understanding +5 | +5 inherent bonus to |
+| Efreeti bottle | Contains imprisoned |
+| Staff of life | Create healing and |
+
+chaos-themed
+
+| D261 Iron flask | 1/day capture |
+| --- | --- |
+| D236 Metamagic rod, Quicken, greater | 3/day cast a spell of up |
+
+spell effects 160,000 self and those around you to one of six planes 164,000
+
+extraplanar
+
+| D245 Staff of passage | Create various |
+| --- | --- |
+| D262 Mirror of mental prowess | Create various divination |
+| D262 Mirror of life trapping | Extradimensionally |
+
+creature and force it to serve you for 1 hour 170,000 to 9th level as though affected by Quicken Spell 170,000
+
+transportation
+
+1 Price of scroll does not include cost of expensive material components listed price of the scroll, when necessary.
+
+effects 170,500 spell effects, use as a transport portal 175,000 imprisons up to fifteen creatures who look at it 200,000 required for the given spell. Such a cost must be added to the
+
+# Appendix
+
+This appendix presents a new random treasure generation system for DMs to use when creating random treasure hoards. It contains all the items from Magic Item Compendium and the Dungeon Master’s Guide.
+
+## WHY NEW TABLES?
+
+This new set of tables is designed to make random treasure generation quicker, easier, and more consistent. The DMG tables can produce powerful items even at low levels, which can be exciting, but the party can also end up with too little gold or items for their level. These tables are geared for keeping the party’s treasure in line with Table 3–3: Treasure Values per Encounter on page 51 of the DMG. It’s now far less likely that you will get hardly any gold, hardly any goods, and hardly any items. Each level’s entry has three tiers: low treasure, average treasure, and high treasure. Within each tier, the individual results are balanced toward more gold, more goods, or more items (and the top tier is high everything). Now you need to roll only once to get all three results.
 
 Goods are no longer separated into gems and art, and they are now coded with letters. An “A” indicates a gem or art piece worth 10 gp, a “B” corresponds to 50 gp, and so on. An expanded list of samples increases your choices.
 
 Magic items have been organized by item levels to make it easier to determine what is considered a reasonable item for a party to find. This arrangement streamlines the process, eliminating many of the rolls formerly needed to generate an item. These tables also collect all the items from both books in one place, increasing the variety of items you can generate. Because this book contains more useful items for low-level characters, hoards will have more interesting items if you use these tables.
 
-Page: The page number where the item can be found is indicated in this column, along with a letter code to describe the book it is in. Most entries begin either with “M” to indicate Magic Item Compendium or “D” for Dungeon Master’s Guide. Items that use individual spells (such as wands, scrolls, and potions) use “P” to reference spell descriptions in the Player’s Handbook or “S” for those in Spell Compendium. to generate these types of items. A guide to creating random armor, shields, and weapons can be found on page 282.
+Page: The page number where the item can be found is indicated in this column, along with a letter code to describe the book it is in. Most entries begin either with “M” to indicate Magic Item Compendium or “D” for Dungeon Master’s Guide. Items that use individual spells (such as wands, scrolls, and potions) use “P” to reference spell descriptions in the Player’s Handbook or “S” for those in Spell Compendium.
+
+# 2: Random Treasure
+
+## HOW TO USE THE TABLES
+
+Using the tables involves four basic steps:
+
+Step 1: Roll on Table A–1: Treasure, using the monster’s CR to determine which row you will use.
+
+Step 2: Roll the number of dice indicated and multiply as shown to determine the number of coins.
 
 Step 3: Use Table A–2: Goods to generate each piece using the letter codes provided. You can either roll dice to determine its value or use the given average value. Repeat if you have multiple goods. You might want to choose a type of gem or art from the sample goods list for a flavorful description.
 
@@ -25264,222 +25258,116 @@ The scrolls, potions, and wands on these tables are not a complete list of all p
 
 If you don’t like a particular item, feel free to substitute one of the same level or many items of a lower level (as described in Equipping a PC on page 228). Repeat this step if you have multiple items.
 
-Usually, that’s all you have to do to generate a complete treasure. However, random armor, shields, and weapons require more work. These entries refer you to the tables you will use
+Usually, that’s all you have to do to generate a complete treasure. However, random armor, shields, and weapons require more work. These entries refer you to the tables you will use to generate these types of items. A guide to creating random armor, shields, and weapons can be found on page 282.
 
 Table A–1: Treasure
 
-| CR | d% | Coins | Goods | Items |
-| --- | --- | --- | --- | --- |
-| 1 | 01–07 | — | — | — |
-|  | 08–10 | 1d3×1,000 cp | — | — |
-|  | 11–21 | 1d3×100 sp | — | 1/2 |
-|  | 22–44 | 3d6×100 sp | A | 1 |
-|  | 45–60 | 4d4×100 sp | B | 1 |
-|  | 61–78 | 2d8×10 gp | A | 1, 1/2 |
-|  | 79–83 | 2d4×100 gp | A | — |
-|  | 84–91 | 1d6×100 gp | B | 1 |
-|  | 92–99 | 2d4×100 gp | A | 1, 1/2 |
-|  | 100 | 1d12×10 pp | B | 1, 1/2 |
-| 2 | 01–07 | 2d12×1,000 cp | — | — |
-|  | 08–10 | 3d6×100 sp | A, A | — |
-|  | 11–21 | 2d4×100 sp | — | 1 |
-|  | 22–44 | 1d6×1,000 sp | — | 1, 1/2 |
-|  | 45–60 | 1d4×1,000 sp | A, B | 1, 1 |
-|  | 61–78 | 1d4×100 gp | B | 1, 1, 1/2 |
-|  | 79–83 | 1d10×100 gp | B | 1, 1/2 |
-|  | 84–91 | 1d10×100 gp | A, A | 1, 1 |
-|  | 92–99 | 1d12×100 gp | B | 2 |
-|  | 100 | 2d8×10 pp | B | 2 |
-| 3 | 01–07 | 1d4×1,000 sp | — | 1 |
-|  | 08–10 | 1d4×1,000 sp | B | 1 |
-|  | 11–21 | 1d4×1,000 sp | — | 2 |
-|  | 22–44 | 1d8×1,000 sp | C | 2 |
-|  | 45–60 | 1d6×1,000 sp | C, C | 2 |
-|  | 61–78 | 1d8×100 gp | B, B | 2, 1 |
-|  | 79–83 | 1d12×100 gp | C, C | 2, 1/2 |
-|  | 84–91 | 1d12×100 gp | C, C | 2, 1 |
-|  | 92–99 | 1d12×100 gp | C, B, B | 3 |
-|  | 100 | 1d12×10 pp | D, B | 3 |
-| 4 | 01–07 | 1d8×1,000 sp | — | 1, 1/2 |
-|  | 08–10 | 1d6×1,000 sp | C | 1, 1 |
-|  | 11–21 | 1d8×1,000 sp | — | 2, 1 |
-|  | 22–44 | 1d10×1,000 sp | B, C | 2, 1 |
-|  | 45–60 | 1d8×1,000 sp | B, D | 2, 1 |
-|  | 61–78 | 1d8×100 gp | B, C | 3 |
-|  | 79–83 | 1d12×100 gp | B, D | 2, 1 |
-|  | 84–91 | 1d12×100 gp | D | 3 |
-|  | 92–99 | 1d12×100 gp | C, C, C | 3, 1 |
-|  | 100 | 1d12×10 pp | C, D | 4 |
-| 5 | 01–07 | 1d12×1,000 sp | — | 2 |
-|  | 08–10 | 1d8×1,000 sp | D | 2 |
-|  | 11–21 | 1d10×1,000 sp | — | 3 |
-|  | 22–44 | 1d12×1,000 sp | B, D | 3 |
-|  | 45–60 | 1d6×1,000 sp | C, E | 3 |
-|  | 61–78 | 1d6×100 gp | B, D | 4 |
-|  | 79–83 | 1d12×100 gp | C, E | 3 |
-|  | 84–91 | 1d12×100 gp | B, C, D | 4 |
-|  | 92–99 | 1d6×100 gp | B, B, E | 5 |
-|  | 100 | 1d12×10 pp | C, E | 5 |
+| CR | d% | Coins | Goods | Items | CR | d% | Coins | Goods | Items |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 01–07 | — | — | — | 6 | 01–07 | 1d10×1,000 sp | — | 3 |
+|  | 08–10 | 1d3×1,000 cp | — | — |  | 08–10 | 1d8×1,000 sp | D, B | 3 |
+|  | 11–21 | 1d3×100 sp | — | 1/2 |  | 11–21 | 1d12×1,000 sp | C, C | 3, 1 |
+|  | 22–44 | 3d6×100 sp | A | 1 |  | 22–44 | 1d12×100 gp | C, D | 3, 1 |
+|  | 45–60 | 4d4×100 sp | B | 1 |  | 45–60 | 1d8×100 gp | B, D, E | 3, 1 |
+|  | 61–78 | 2d8×10 gp | A | 1, 1/2 |  | 61–78 | 2d6×100 gp | C, D | 4 |
+|  | 79–83 | 2d4×100 gp | A | — |  | 79–83 | 2d6×100 gp | E, F | 3, 1 |
+|  | 84–91 | 1d6×100 gp | B | 1 |  | 84–91 | 2d8×100 gp | D, E | 4, 2 |
+|  | 92–99 | 2d4×100 gp | A | 1, 1/2 |  | 92–99 | 1d12×100 gp | E, F | 5 |
+|  | 100 | 1d12×10 pp | B | 1, 1/2 |  | 100 | 1d12×10 pp | B, D, E | 6 |
+| 2 | 01–07 | 2d12×1,000 cp | — | — | 7 | 01–07 | 2d8×1,000 sp | — | 3 |
+|  | 08–10 | 3d6×100 sp | A, A | — |  | 08–10 | 2d6×1,000 sp | D, C | 3 |
+|  | 11–21 | 2d4×100 sp | — | 1 |  | 11–21 | 2d8×1,000 sp | D | 3, 1 |
+|  | 22–44 | 1d6×1,000 sp | — | 1, 1/2 |  | 22–44 | 2d8×100 gp | E | 4 |
+|  | 45–60 | 1d4×1,000 sp | A, B | 1, 1 |  | 45–60 | 3d4×100 gp | E, D, C | 4 |
+|  | 61–78 | 1d4×100 gp | B | 1, 1, 1/2 |  | 61–78 | 2d8×100 gp | E | 4, 2 |
+|  | 79–83 | 1d10×100 gp | B | 1, 1/2 |  | 79–83 | 2d8×100 gp | E, D | 4, 2 |
+|  | 84–91 | 1d10×100 gp | A, A | 1, 1 |  | 84–91 | 2d8×100 gp | E | 5, 1 |
+|  | 92–99 | 1d12×100 gp | B | 2 |  | 92–99 | 3d4×100 gp | E, D | 6 |
+|  | 100 | 2d8×10 pp | B | 2 |  | 100 | 2d8×10 pp | E, D | 7 |
+| 3 | 01–07 | 1d4×1,000 sp | — | 1 | 8 | 01–07 | 2d10×1,000 sp | D | 4 |
+|  | 08–10 | 1d4×1,000 sp | B | 1 |  | 08–10 | 2d8×1,000 sp | E | 4 |
+|  | 11–21 | 1d4×1,000 sp | — | 2 |  | 11–21 | 2d8×100 gp | D, C | 4, 1 |
+|  | 22–44 | 1d8×1,000 sp | C | 2 |  | 22–44 | 2d10×100 gp | E, C | 5 |
+|  | 45–60 | 1d6×1,000 sp | C, C | 2 |  | 45–60 | 4d4×100 gp | E, D, D | 5 |
+|  | 61–78 | 1d8×100 gp | B, B | 2, 1 |  | 61–78 | 4d4×100 gp | E, C | 6 |
+|  | 79–83 | 1d12×100 gp | C, C | 2, 1/2 |  | 79–83 | 4d4×100 gp | F, C | 6 |
+|  | 84–91 | 1d12×100 gp | C, C | 2, 1 |  | 84–91 | 2d10×100 gp | F | 6, 3 |
+|  | 92–99 | 1d12×100 gp | C, B, B | 3 |  | 92–99 | 2d10×10 pp | F, C | 7 |
+|  | 100 | 1d12×10 pp | D, B | 3 |  | 100 | 2d10×10 pp | F, C | 8 |
+| 4 | 01–07 | 1d8×1,000 sp | — | 1, 1/2 | 9 | 01–07 | 2d12×1,000 sp | D, C | 4 |
+|  | 08–10 | 1d6×1,000 sp | C | 1, 1 |  | 08–10 | 2d10×1,000 sp | E, C | 4, 1 |
+|  | 11–21 | 1d8×1,000 sp | — | 2, 1 |  | 11–21 | 2d10×100 gp | E | 5 |
+|  | 22–44 | 1d10×1,000 sp | B, C | 2, 1 |  | 22–44 | 4d6×100 gp | F | 5 |
+|  | 45–60 | 1d8×1,000 sp | B, D | 2, 1 |  | 45–60 | 2d12×100 gp | F, D | 6 |
+|  | 61–78 | 1d8×100 gp | B, C | 3 |  | 61–78 | 2d12×100 gp | F | 6, 3 |
+|  | 79–83 | 1d12×100 gp | B, D | 2, 1 |  | 79–83 | 3d10×100 gp | F, D | 6, 2 |
+|  | 84–91 | 1d12×100 gp | D | 3 |  | 84–91 | 3d10×100 gp | F | 7 |
+|  | 92–99 | 1d12×100 gp | C, C, C | 3, 1 |  | 92–99 | 4d6×10 pp | F, D | 8 |
+|  | 100 | 1d12×10 pp | C, D | 4 |  | 100 | 2d12×10 pp | F, D | 9 |
+| 5 | 01–07 | 1d12×1,000 sp | — | 2 | 10 | 01–07 | 3d8×1,000 sp | E | 5 |
+|  | 08–10 | 1d8×1,000 sp | D | 2 |  | 08–10 | 2d12×1,000 sp | F | 5 |
+|  | 11–21 | 1d10×1,000 sp | — | 3 |  | 11–21 | 3d8×100 gp | E, D | 6 |
+|  | 22–44 | 1d12×1,000 sp | B, D | 3 |  | 22–44 | 6d4×100 gp | F, E | 6, 1 |
+|  | 45–60 | 1d6×1,000 sp | C, E | 3 |  | 45–60 | 4d6×100 gp | F, F | 6, 2 |
+|  | 61–78 | 1d6×100 gp | B, D | 4 |  | 61–78 | 4d6×100 gp | F, E, D | 7 |
+|  | 79–83 | 1d12×100 gp | C, E | 3 |  | 79–83 | 3d10×100 gp | F, F, D | 7 |
+|  | 84–91 | 1d12×100 gp | B, C, D | 4 |  | 84–91 | 3d10×10 pp | F, F | 8 |
+|  | 92–99 | 1d6×100 gp | B, B, E | 5 |  | 92–99 | 6d4×10 pp | F, F, D | 9 |
+|  | 100 | 1d12×10 pp | C, E | 5 |  | 100 | 3d10×10 pp | F, F, D | 10 |
 
-| CR | d% | Coins | Goods | Items |
-| --- | --- | --- | --- | --- |
-| 6 | 01–07 | 1d10×1,000 sp | — | 3 |
-|  | 08–10 | 1d8×1,000 sp | D, B | 3 |
-|  | 11–21 | 1d12×1,000 sp | C, C | 3, 1 |
-|  | 22–44 | 1d12×100 gp | C, D | 3, 1 |
-|  | 45–60 | 1d8×100 gp | B, D, E | 3, 1 |
-|  | 61–78 | 2d6×100 gp | C, D | 4 |
-|  | 79–83 | 2d6×100 gp | E, F | 3, 1 |
-|  | 84–91 | 2d8×100 gp | D, E | 4, 2 |
-|  | 92–99 | 1d12×100 gp | E, F | 5 |
-|  | 100 | 1d12×10 pp | B, D, E | 6 |
-| 7 | 01–07 | 2d8×1,000 sp | — | 3 |
-|  | 08–10 | 2d6×1,000 sp | D, C | 3 |
-|  | 11–21 | 2d8×1,000 sp | D | 3, 1 |
-|  | 22–44 | 2d8×100 gp | E | 4 |
-|  | 45–60 | 3d4×100 gp | E, D, C | 4 |
-|  | 61–78 | 2d8×100 gp | E | 4, 2 |
-|  | 79–83 | 2d8×100 gp | E, D | 4, 2 |
-|  | 84–91 | 2d8×100 gp | E | 5, 1 |
-|  | 92–99 | 3d4×100 gp | E, D | 6 |
-|  | 100 | 2d8×10 pp | E, D | 7 |
-| 8 | 01–07 | 2d10×1,000 sp | D | 4 |
-|  | 08–10 | 2d8×1,000 sp | E | 4 |
-|  | 11–21 | 2d8×100 gp | D, C | 4, 1 |
-|  | 22–44 | 2d10×100 gp | E, C | 5 |
-|  | 45–60 | 4d4×100 gp | E, D, D | 5 |
-|  | 61–78 | 4d4×100 gp | E, C | 6 |
-|  | 79–83 | 4d4×100 gp | F, C | 6 |
-|  | 84–91 | 2d10×100 gp | F | 6, 3 |
-|  | 92–99 | 2d10×10 pp | F, C | 7 |
-|  | 100 | 2d10×10 pp | F, C | 8 |
-| 9 | 01–07 | 2d12×1,000 sp | D, C | 4 |
-|  | 08–10 | 2d10×1,000 sp | E, C | 4, 1 |
-|  | 11–21 | 2d10×100 gp | E | 5 |
-|  | 22–44 | 4d6×100 gp | F | 5 |
-|  | 45–60 | 2d12×100 gp | F, D | 6 |
-|  | 61–78 | 2d12×100 gp | F | 6, 3 |
-|  | 79–83 | 3d10×100 gp | F, D | 6, 2 |
-|  | 84–91 | 3d10×100 gp | F | 7 |
-|  | 92–99 | 4d6×10 pp | F, D | 8 |
-|  | 100 | 2d12×10 pp | F, D | 9 |
-| 10 | 01–07 | 3d8×1,000 sp | E | 5 |
-|  | 08–10 | 2d12×1,000 sp | F | 5 |
-|  | 11–21 | 3d8×100 gp | E, D | 6 |
-|  | 22–44 | 6d4×100 gp | F, E | 6, 1 |
-|  | 45–60 | 4d6×100 gp | F, F | 6, 2 |
-|  | 61–78 | 4d6×100 gp | F, E, D | 7 |
-|  | 79–83 | 3d10×100 gp | F, F, D | 7 |
-|  | 84–91 | 3d10×10 pp | F, F | 8 |
-|  | 92–99 | 6d4×10 pp | F, F, D | 9 |
-|  | 100 | 3d10×10 pp | F, F, D | 10 |
-
-| CR | d% | Coins | Goods | Items |
-| --- | --- | --- | --- | --- |
-| 11 | 01–07 | 6d4×1,000 sp | F | 6 |
-|  | 08–10 | 4d6×1,000 sp | F, E | 6 |
-|  | 11–21 | 4d6×100 gp | F | 7 |
-|  | 22–44 | 4d8×100 gp | F, F | 7 |
-|  | 45–60 | 6d4×100 gp | G | 7, 2 |
-|  | 61–78 | 6d4×100 gp | F, F, D | 8 |
-|  | 79–83 | 4d10×100 gp | G, F | 8 |
-|  | 84–91 | 4d10×10 pp | G, E | 9 |
-|  | 92–99 | 3d10×10 pp | G, F | 10 |
-|  | 100 | 4d10×10 pp | G, F | 11 |
-| 12 | 01–07 | 3d12×1,000 sp | F | 7 |
-|  | 08–10 | 4d8×1,000 sp | F, D, C | 7 |
-|  | 11–21 | 3d12×1,000 sp | F | 8 |
-|  | 22–44 | 3d12×100 gp | G | 8 |
-|  | 45–60 | 1d4×1,000 gp | G, E | 8 |
-|  | 61–78 | 1d4×1,000 gp | G | 9 |
-|  | 79–83 | 1d6×1,000 gp | H | 9 |
-|  | 84–91 | 1d6×100 pp | G, F, F | 10 |
-|  | 92–99 | 1d4×100 pp | H | 11 |
-|  | 100 | 1d6×100 pp | H | 12 |
-| 13 | 01–07 | 4d12×100 gp | F | 8 |
-|  | 08–10 | 1d4×1,000 gp | F, E, C | 8 |
-|  | 11–21 | 1d4×1,000 gp | F, C | 9 |
-|  | 22–44 | 1d8×1,000 gp | G, D | 9 |
-|  | 45–60 | 1d6×1,000 gp | G, F | 10 |
-|  | 61–78 | 1d6×1,000 gp | G, E | 10, 5 |
-|  | 79–83 | 1d8×1,000 gp | H, E | 11 |
-|  | 84–91 | 1d8×100 pp | H | 11, 5 |
-|  | 92–99 | 1d6×100 pp | H, F | 12 |
-|  | 100 | 1d8×100 pp | H, F | 13 |
-| 14 | 01–07 | 1d6×1,000 gp | F, D | 9 |
-|  | 08–10 | 1d6×1,000 gp | F, E | 9 |
-|  | 11–21 | 1d6×1,000 gp | F, D | 10 |
-|  | 22–44 | 2d4×1,000 gp | G, F | 10, 5 |
-|  | 45–60 | 1d8×1,000 gp | H | 11 |
-|  | 61–78 | 1d8×1,000 gp | G, F | 11, 6 |
-|  | 79–83 | 2d4×1,000 gp | H, F | 12 |
-|  | 84–91 | 2d4×100 pp | H | 12, 5 |
-|  | 92–99 | 1d8×100 pp | H, G | 13 |
-|  | 100 | 2d4×100 pp | H, G | 14 |
-| 15 | 01–07 | 2d4×1,000 gp | G | 10 |
-|  | 08–10 | 1d8×1,000 gp | G, F | 10 |
-|  | 11–21 | 1d8×1,000 gp | G, E | 11 |
-|  | 22–44 | 1d12×1,000 gp | H, F | 11 |
-|  | 45–60 | 1d10×1,000 gp | H, G | 12 |
-|  | 61–78 | 1d10×1,000 gp | H, F | 12, 8 |
-|  | 79–83 | 2d6×100 pp | H, G, E | 13 |
-|  | 84–91 | 2d6×100 pp | H, G | 13, 6 |
-|  | 92–99 | 1d12×100 pp | H, G, F | 14 |
-|  | 100 | 1d12×100 pp | H, G, F | 15 |
-
-| CR | d% | Coins | Goods | Items |
-| --- | --- | --- | --- | --- |
-| 16 | 01–07 | 1d12×1,000 gp | G, E | 11 |
-|  | 08–10 | 1d10×1,000 gp | H | 11 |
-|  | 11–21 | 1d10×1,000 gp | G, F | 12 |
-|  | 22–44 | 3d4×1,000 gp | H, G | 12, 6 |
-|  | 45–60 | 1d12×1,000 gp | I | 13 |
-|  | 61–78 | 1d12×1,000 gp | H, G | 13, 8 |
-|  | 79–83 | 3d4×100 pp | I, F, E | 14 |
-|  | 84–91 | 3d4×100 pp | I, E | 14, 8 |
-|  | 92–99 | 2d6×100 pp | I, F, E | 15 |
-|  | 100 | 3d4×100 pp | I, F, E | 16 |
-| 17 | 01–07 | 3d4×1,000 gp | H | 12 |
-|  | 08–10 | 1d12×1,000 gp | H, F, F | 12 |
-|  | 11–21 | 1d12×1,000 gp | H, F | 13 |
-|  | 22–44 | 2d8×1,000 gp | I | 13 |
-|  | 45–60 | 3d4×1,000 gp | I, G | 14 |
-|  | 61–78 | 3d4×1,000 gp | I | 14, 7 |
-|  | 79–83 | 2d8×1,000 gp | I, G | 15 |
-|  | 84–91 | 2d8×1,000 gp | I | 16 |
-|  | 92–99 | 3d4×1,000 gp | I, G | 17 |
-|  | 100 | 2d8×1,000 gp | I, G | 18 |
-| 18 | 01–07 | 2d8×1,000 gp | H, G | 13 |
-|  | 08–10 | 3d4×1,000 gp | I | 14 |
-|  | 11–21 | 3d4×1,000 gp | H, G | 14, 9 |
-|  | 22–44 | 4d4×1,000 gp | I | 15 |
-|  | 45–60 | 2d8×1,000 gp | I, H | 15 |
-|  | 61–78 | 2d8×1,000 gp | I, F | 16 |
-|  | 79–83 | 4d4×100 pp | I, G | 17 |
-|  | 84–91 | 4d4×100 pp | I, F | 18 |
-|  | 92–99 | 2d8×100 pp | I, G | 19 |
-|  | 100 | 4d4×100 pp | I, G | 20 |
-| 19 | 01–07 | 3d6×1,000 gp | I | 14 |
-|  | 08–10 | 2d8×1,000 gp | I, F | 15 |
-|  | 11–21 | 2d8×1,000 gp | I | 15, 7 |
-|  | 22–44 | 3d8×1,000 gp | I, F | 16 |
-|  | 45–60 | 2d10×1,000 gp | I, H | 16, 10 |
-|  | 61–78 | 2d10×100 pp | I, F | 17 |
-|  | 79–83 | 3d8×100 pp | I, H | 18 |
-|  | 84–91 | 3d8×100 pp | I, F | 19 |
-|  | 92–99 | 3d6×100 pp | I, H | 20 |
-|  | 100 | 3d8×100 pp | I, H | 21 |
-| 20 | 01–07 | 2d12×1,000 gp | I, F, F | 15 |
-|  | 08–10 | 2d10×1,000 gp | I, H | 16 |
-|  | 11–21 | 2d10×1,000 gp | I, F, F | 17 |
-|  | 22–44 | 4d6×1,000 gp | I, H | 18 |
-|  | 45–60 | 2d12×1,000 gp | I, H, G | 19 |
-|  | 61–78 | 2d12×100 pp | I, H | 20 |
-|  | 79–83 | 4d6×100 pp | I, H, G | 21 |
-|  | 84–91 | 4d6×100 pp | I, H | 22 |
-|  | 92–95 | 2d12×100 pp | I, H, G | 23 |
-|  | 96–99 | 2d12×100 pp | I, H, G | 24 |
-|  | 99–100 | 2d12×100 pp | I, I | 25 |
+| CR | d% | Coins | Goods | Items | CR | d% | Coins | Goods | Items |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | 01–07 | 6d4×1,000 sp | F | 6 | 16 | 01–07 | 1d12×1,000 gp | G, E | 11 |
+|  | 08–10 | 4d6×1,000 sp | F, E | 6 |  | 08–10 | 1d10×1,000 gp | H | 11 |
+|  | 11–21 | 4d6×100 gp | F | 7 |  | 11–21 | 1d10×1,000 gp | G, F | 12 |
+|  | 22–44 | 4d8×100 gp | F, F | 7 |  | 22–44 | 3d4×1,000 gp | H, G | 12, 6 |
+|  | 45–60 | 6d4×100 gp | G | 7, 2 |  | 45–60 | 1d12×1,000 gp | I | 13 |
+|  | 61–78 | 6d4×100 gp | F, F, D | 8 |  | 61–78 | 1d12×1,000 gp | H, G | 13, 8 |
+|  | 79–83 | 4d10×100 gp | G, F | 8 |  | 79–83 | 3d4×100 pp | I, F, E | 14 |
+|  | 84–91 | 4d10×10 pp | G, E | 9 |  | 84–91 | 3d4×100 pp | I, E | 14, 8 |
+|  | 92–99 | 3d10×10 pp | G, F | 10 |  | 92–99 | 2d6×100 pp | I, F, E | 15 |
+|  | 100 | 4d10×10 pp | G, F | 11 |  | 100 | 3d4×100 pp | I, F, E | 16 |
+| 12 | 01–07 | 3d12×1,000 sp | F | 7 | 17 | 01–07 | 3d4×1,000 gp | H | 12 |
+|  | 08–10 | 4d8×1,000 sp | F, D, C | 7 |  | 08–10 | 1d12×1,000 gp | H, F, F | 12 |
+|  | 11–21 | 3d12×1,000 sp | F | 8 |  | 11–21 | 1d12×1,000 gp | H, F | 13 |
+|  | 22–44 | 3d12×100 gp | G | 8 |  | 22–44 | 2d8×1,000 gp | I | 13 |
+|  | 45–60 | 1d4×1,000 gp | G, E | 8 |  | 45–60 | 3d4×1,000 gp | I, G | 14 |
+|  | 61–78 | 1d4×1,000 gp | G | 9 |  | 61–78 | 3d4×1,000 gp | I | 14, 7 |
+|  | 79–83 | 1d6×1,000 gp | H | 9 |  | 79–83 | 2d8×1,000 gp | I, G | 15 |
+|  | 84–91 | 1d6×100 pp | G, F, F | 10 |  | 84–91 | 2d8×1,000 gp | I | 16 |
+|  | 92–99 | 1d4×100 pp | H | 11 |  | 92–99 | 3d4×1,000 gp | I, G | 17 |
+|  | 100 | 1d6×100 pp | H | 12 |  | 100 | 2d8×1,000 gp | I, G | 18 |
+| 13 | 01–07 | 4d12×100 gp | F | 8 | 18 | 01–07 | 2d8×1,000 gp | H, G | 13 |
+|  | 08–10 | 1d4×1,000 gp | F, E, C | 8 |  | 08–10 | 3d4×1,000 gp | I | 14 |
+|  | 11–21 | 1d4×1,000 gp | F, C | 9 |  | 11–21 | 3d4×1,000 gp | H, G | 14, 9 |
+|  | 22–44 | 1d8×1,000 gp | G, D | 9 |  | 22–44 | 4d4×1,000 gp | I | 15 |
+|  | 45–60 | 1d6×1,000 gp | G, F | 10 |  | 45–60 | 2d8×1,000 gp | I, H | 15 |
+|  | 61–78 | 1d6×1,000 gp | G, E | 10, 5 |  | 61–78 | 2d8×1,000 gp | I, F | 16 |
+|  | 79–83 | 1d8×1,000 gp | H, E | 11 |  | 79–83 | 4d4×100 pp | I, G | 17 |
+|  | 84–91 | 1d8×100 pp | H | 11, 5 |  | 84–91 | 4d4×100 pp | I, F | 18 |
+|  | 92–99 | 1d6×100 pp | H, F | 12 |  | 92–99 | 2d8×100 pp | I, G | 19 |
+|  | 100 | 1d8×100 pp | H, F | 13 |  | 100 | 4d4×100 pp | I, G | 20 |
+| 14 | 01–07 | 1d6×1,000 gp | F, D | 9 | 19 | 01–07 | 3d6×1,000 gp | I | 14 |
+|  | 08–10 | 1d6×1,000 gp | F, E | 9 |  | 08–10 | 2d8×1,000 gp | I, F | 15 |
+|  | 11–21 | 1d6×1,000 gp | F, D | 10 |  | 11–21 | 2d8×1,000 gp | I | 15, 7 |
+|  | 22–44 | 2d4×1,000 gp | G, F | 10, 5 |  | 22–44 | 3d8×1,000 gp | I, F | 16 |
+|  | 45–60 | 1d8×1,000 gp | H | 11 |  | 45–60 | 2d10×1,000 gp | I, H | 16, 10 |
+|  | 61–78 | 1d8×1,000 gp | G, F | 11, 6 |  | 61–78 | 2d10×100 pp | I, F | 17 |
+|  | 79–83 | 2d4×1,000 gp | H, F | 12 |  | 79–83 | 3d8×100 pp | I, H | 18 |
+|  | 84–91 | 2d4×100 pp | H | 12, 5 |  | 84–91 | 3d8×100 pp | I, F | 19 |
+|  | 92–99 | 1d8×100 pp | H, G | 13 |  | 92–99 | 3d6×100 pp | I, H | 20 |
+|  | 100 | 2d4×100 pp | H, G | 14 |  | 100 | 3d8×100 pp | I, H | 21 |
+| 15 | 01–07 | 2d4×1,000 gp | G | 10 | 20 | 01–07 | 2d12×1,000 gp | I, F, F | 15 |
+|  | 08–10 | 1d8×1,000 gp | G, F | 10 |  | 08–10 | 2d10×1,000 gp | I, H | 16 |
+|  | 11–21 | 1d8×1,000 gp | G, E | 11 |  | 11–21 | 2d10×1,000 gp | I, F, F | 17 |
+|  | 22–44 | 1d12×1,000 gp | H, F | 11 |  | 22–44 | 4d6×1,000 gp | I, H | 18 |
+|  | 45–60 | 1d10×1,000 gp | H, G | 12 |  | 45–60 | 2d12×1,000 gp | I, H, G | 19 |
+|  | 61–78 | 1d10×1,000 gp | H, F | 12, 8 |  | 61–78 | 2d12×100 pp | I, H | 20 |
+|  | 79–83 | 2d6×100 pp | H, G, E | 13 |  | 79–83 | 4d6×100 pp | I, H, G | 21 |
+|  | 84–91 | 2d6×100 pp | H, G | 13, 6 |  | 84–91 | 4d6×100 pp | I, H | 22 |
+|  | 92–99 | 1d12×100 pp | H, G, F | 14 |  | 92–95 | 2d12×100 pp | I, H, G | 23 |
+|  | 100 | 1d12×100 pp | H, G, F | 15 |  | 96–99 | 2d12×100 pp | I, H, G | 24 |
+|  |  |  |  |  |  | 99–100 | 2d12×100 pp | I, I | 25 |
 
 Table A–2: Goods
 
@@ -25531,122 +25419,66 @@ Type I: Average Value 10,000 gp gold and ruby ring gold cup set with emeralds re
 
 1/2-Level Items
 
-| d% | Page | Item Name |
-| --- | --- | --- |
-| 01 | P128 | Acid |
-| 02–03 | P126 | Lantern, bullseye |
-| 04 | S42 | Scroll of caltropsSC (A) |
-| 05 | P215 | Scroll of create water (D) |
-| 06 | P216 | Scroll of dancing lights (A) |
-| 07 | S59 | Scroll of dawnSC (D) |
-| 08 | P219 | Scroll of detect magic (A or D) |
-| 09 | P248 | Scroll of light (A or D) |
-| 10 | P253 | Scroll of message (A) |
-| 11 | P267 | Scroll of purify food and drink (D) |
-| 12–13 | P128 | Alchemist’s fire |
-| 14–16 | P127 | Rope, silk (100 ft.) |
-| 17–18 | P128 | Smokesticks |
-| 19–20 | P130 | Holy symbol, silver |
-| 21–22 | P128 | Holy water |
-| 23 | S16 | Scroll of aspect of the wolfSC (D) |
-| 24 | S27 | Scroll of benign transpositionSC (A) |
-| 25 | S31 | Scroll of blessed aimSC (D) |
-| 26 | P212 | Scroll of comprehend languages (A or D) |
-| 27–28 | P215 | Scroll of cure light wounds (D) |
-| 29 | P222 | Scroll of disguise self (A) |
-| 30 | P226 | Scroll of endure elements (A or D) |
-| 31 | S108 | Scroll of hail of stoneSC (A) |
-| 32 | P256 | Scroll of mount (A) |
-| 33 | P266 | Scroll of protection from chaos (A or D) |
-| 34 | P266 | Scroll of protection from evil (A or D) |
-| 35 | P266 | Scroll of protection from good (A or D) |
-| 36 | P266 | Scroll of protection from law (A or D) |
-| 37 | P271 | Scroll of remove fear (A or D) |
-| 38 | S174 | Scroll of resurgenceSC (D) |
-| 39 | P274 | Scroll of sanctuary (D) |
-| 40 | S189 | Scroll of signSC (D) |
-| 41 | S193 | Scroll of snake’s swiftnessSC (D) |
-| 42 | P281 | Scroll of speak with animals (D) |
-| 43 | S229 | Scroll of lesser vigorSC (D) |
-| 44–45 | P129 | Thunderstone |
-| 46–47 | P128 | Antitoxin |
-| 48–49 | M152 | Blessed bandage (5) |
-| 50–51 | P130 | Disguise kit |
-| 52–53 | P130 | Healer’s kit |
-| 54–56 | P251 | Oil of magic weapon |
-| 57–65 | P215 | Potion of cure light wounds |
-| 66–68 | P226 | Potion of endure elements |
-| 69–71 | P226 | Potion of enlarge person |
-| 72–75 | P249 | Potion of mage armor |
-| 76–78 | P250 | Potion of magic fang |
-| 79–81 | P266 | Potion of protection from chaos/evil/<br>good/law |
-| 82–83 | P271 | Potion of remove fear |
-| 84–85 | P278 | Potion of shield of faith +2 |
-| 86–88 | S229 | Potion of lesser vigorSC |
-| 89–90 | D264 | Quaal’s feather token, anchor |
-| 91–92 | M185 | Skill shard |
-| 93–94 | P128 | Tanglefoot bag |
-| 95–98 | P130 | Thieves’ tools, masterwork |
-| 99–100 | D268 | Universal solvent |
-
 1st-Level Items
 
-| d% | Page | Item Name |
-| --- | --- | --- |
-| 01–04 | P219 | Wand of detect magic (10 charges) |
-| 05–07 | P248 | Wand of light (10 charges) |
-| 08–10 | P269 | Wand of read magic (10 charges) |
-| 11 | P130 | Climber’s kit |
-| 12–14 | P124 | Chain shirt |
-| 15 | M64 | Crystal of illumination, least |
-| 16 | D228 | Sleep arrow |
-| 17–18 | P205 | Oil of bless weapon |
-| 19 | P205 | Scroll of bless weapon (D) |
-| 20–21 | P128 | Everburning torch |
-| 22–25 | P243 | Scroll of identify (A) |
-| 26 | M156 | Daylight pellet |
-| 27 | D255 | Elixir of love |
-| 28 | S23 | Scroll of baleful transpositionSC (A) |
-| 29–30 | P203 | Scroll of bear’s endurance (A or D) |
-| 31–32 | P207 | Scroll of bull’s strength (A or D) |
-| 33–34 | P208 | Scroll of cat’s grace (A or D) |
-| 35–37 | P216 | Scroll of cure moderate wounds (D) |
-| 38 | P216 | Scroll of darkvision (A) |
-| 39 | P217 | Scroll of delay poison (D) |
-| 40 | S76 | Scroll of earthbindSC (A or D) |
-| 41 | P230 | Scroll of find traps (D) |
-| 42 | S102 | Scroll of ghost touch armorSC (A or D) |
-| 43 | P236 | Scroll of glitterdust (A) |
-| 44–45 | P245 | Scroll of invisibility (A) |
-| 46–49 | P246 | Scroll of knock (A) |
-| 50–52 | P271 | Scroll of remove paralysis (D) |
-| 53–55 | P272 | Scroll of resist energy (A or D) |
-| 56–57 | P272 | Scroll of lesser restoration (D) |
-| 58 | P275 | Scroll of see invisibility (A) |
-| 59 | P279 | Scroll of silence (D) |
-| 60 | D268 | Unguent of timelessness |
-| 61 | S27 | Wand of benign transpositionSC (10 charges) |
-| 62–63 | P205 | Wand of bless (10 charges) |
-| 64–71 | P215 | Wand of cure light wounds (10 charges) |
-| 72–73 | P226 | Wand of enlarge person (10 charges) |
-| 74 | S229 | Wand of lesser vigorSC (10 charges) |
-| 75–78 | P249 | Wand of mage armor (10 charges) |
-| 79–84 | P251 | Wand of magic missile (CL 1st, 10 charges) |
-| 85 | P269 | Wand of ray of enfeeblement (10 charges) |
-| 86 | S173 | Wand of repair light damageSC (10 charges) |
-| 87 | S174 | Wand of resurgenceSC (10 charges) |
-| 88–89 | P278 | Wand of shield (10 charges) |
-| 90 | S193 | Wand of snake’s swiftnessSC (10 charges) |
-| 91 | P125 | Light wooden shield, masterwork |
-| 92 | P125 | Heavy wooden shield, masterwork |
-| 93 | P125 | Light steel shield, masterwork |
-| 94 | P125 | Buckler, masterwork |
-| 95 | P125 | Leather, masterwork |
-| 96 | P125 | Hide armor, masterwork |
-| 97 | P125 | Heavy steel shield, masterwork |
-| 98 | P126 | Studded leather, masterwork |
-| 99 | P124 | Chainmail |
-| 100 | P125 | Tower shield, masterwork |
+| d% | Page | Item Name | d% | Page | Item Name |
+| --- | --- | --- | --- | --- | --- |
+| 01 | P128 | Acid | 01–04 | P219 | Wand of detect magic (10 charges) |
+| 02–03 | P126 | Lantern, bullseye | 05–07 | P248 | Wand of light (10 charges) |
+| 04 | S42 | Scroll of caltropsSC (A) | 08–10 | P269 | Wand of read magic (10 charges) |
+| 05 | P215 | Scroll of create water (D) | 11 | P130 | Climber’s kit |
+| 06 | P216 | Scroll of dancing lights (A) | 12–14 | P124 | Chain shirt |
+| 07 | S59 | Scroll of dawnSC (D) | 15 | M64 | Crystal of illumination, least |
+| 08 | P219 | Scroll of detect magic (A or D) | 16 | D228 | Sleep arrow |
+| 09 | P248 | Scroll of light (A or D) | 17–18 | P205 | Oil of bless weapon |
+| 10 | P253 | Scroll of message (A) | 19 | P205 | Scroll of bless weapon (D) |
+| 11 | P267 | Scroll of purify food and drink (D) | 20–21 | P128 | Everburning torch |
+| 12–13 | P128 | Alchemist’s fire | 22–25 | P243 | Scroll of identify (A) |
+| 14–16 | P127 | Rope, silk (100 ft.) | 26 | M156 | Daylight pellet |
+| 17–18 | P128 | Smokesticks | 27 | D255 | Elixir of love |
+| 19–20 | P130 | Holy symbol, silver | 28 | S23 | Scroll of baleful transpositionSC (A) |
+| 21–22 | P128 | Holy water | 29–30 | P203 | Scroll of bear’s endurance (A or D) |
+| 23 | S16 | Scroll of aspect of the wolfSC (D) | 31–32 | P207 | Scroll of bull’s strength (A or D) |
+| 24 | S27 | Scroll of benign transpositionSC (A) | 33–34 | P208 | Scroll of cat’s grace (A or D) |
+| 25 | S31 | Scroll of blessed aimSC (D) | 35–37 | P216 | Scroll of cure moderate wounds (D) |
+| 26 | P212 | Scroll of comprehend languages (A or D) | 38 | P216 | Scroll of darkvision (A) |
+| 27–28 | P215 | Scroll of cure light wounds (D) | 39 | P217 | Scroll of delay poison (D) |
+| 29 | P222 | Scroll of disguise self (A) | 40 | S76 | Scroll of earthbindSC (A or D) |
+| 30 | P226 | Scroll of endure elements (A or D) | 41 | P230 | Scroll of find traps (D) |
+| 31 | S108 | Scroll of hail of stoneSC (A) | 42 | S102 | Scroll of ghost touch armorSC (A or D) |
+| 32 | P256 | Scroll of mount (A) | 43 | P236 | Scroll of glitterdust (A) |
+| 33 | P266 | Scroll of protection from chaos (A or D) | 44–45 | P245 | Scroll of invisibility (A) |
+| 34 | P266 | Scroll of protection from evil (A or D) | 46–49 | P246 | Scroll of knock (A) |
+| 35 | P266 | Scroll of protection from good (A or D) | 50–52 | P271 | Scroll of remove paralysis (D) |
+| 36 | P266 | Scroll of protection from law (A or D) | 53–55 | P272 | Scroll of resist energy (A or D) |
+| 37 | P271 | Scroll of remove fear (A or D) | 56–57 | P272 | Scroll of lesser restoration (D) |
+| 38 | S174 | Scroll of resurgenceSC (D) | 58 | P275 | Scroll of see invisibility (A) |
+| 39 | P274 | Scroll of sanctuary (D) | 59 | P279 | Scroll of silence (D) |
+| 40 | S189 | Scroll of signSC (D) | 60 | D268 | Unguent of timelessness |
+| 41 | S193 | Scroll of snake’s swiftnessSC (D) | 61 | S27 | Wand of benign transpositionSC (10 charges) |
+| 42 | P281 | Scroll of speak with animals (D) | 62–63 | P205 | Wand of bless (10 charges) |
+| 43 | S229 | Scroll of lesser vigorSC (D) | 64–71 | P215 | Wand of cure light wounds (10 charges) |
+| 44–45 | P129 | Thunderstone | 72–73 | P226 | Wand of enlarge person (10 charges) |
+| 46–47 | P128 | Antitoxin | 74 | S229 | Wand of lesser vigorSC (10 charges) |
+| 48–49 | M152 | Blessed bandage (5) | 75–78 | P249 | Wand of mage armor (10 charges) |
+| 50–51 | P130 | Disguise kit | 79–84 | P251 | Wand of magic missile (CL 1st, 10 charges) |
+| 52–53 | P130 | Healer’s kit | 85 | P269 | Wand of ray of enfeeblement (10 charges) |
+| 54–56 | P251 | Oil of magic weapon | 86 | S173 | Wand of repair light damageSC (10 charges) |
+| 57–65 | P215 | Potion of cure light wounds | 87 | S174 | Wand of resurgenceSC (10 charges) |
+| 66–68 | P226 | Potion of endure elements | 88–89 | P278 | Wand of shield (10 charges) |
+| 69–71 | P226 | Potion of enlarge person | 90 | S193 | Wand of snake’s swiftnessSC (10 charges) |
+| 72–75 | P249 | Potion of mage armor | 91 | P125 | Light wooden shield, masterwork |
+| 76–78 | P250 | Potion of magic fang | 92 | P125 | Heavy wooden shield, masterwork |
+| 79–81 | P266 | Potion of protection from chaos/evil/<br>good/law | 93 | P125 | Light steel shield, masterwork |
+|  |  |  | 94 | P125 | Buckler, masterwork |
+| 82–83 | P271 | Potion of remove fear | 95 | P125 | Leather, masterwork |
+| 84–85 | P278 | Potion of shield of faith +2 | 96 | P125 | Hide armor, masterwork |
+| 86–88 | S229 | Potion of lesser vigorSC | 97 | P125 | Heavy steel shield, masterwork |
+| 89–90 | D264 | Quaal’s feather token, anchor | 98 | P126 | Studded leather, masterwork |
+| 91–92 | M185 | Skill shard | 99 | P124 | Chainmail |
+| 93–94 | P128 | Tanglefoot bag | 100 | P125 | Tower shield, masterwork |
+| 95–98 | P130 | Thieves’ tools, masterwork |  |  |  |
+| 99–100 | D268 | Universal solvent |  |  |  |
 
 2nd-Level Items d% Page Item Name 01 P200 Scroll of arcane lock (A) 02 M25 Crystal of lifekeeping, least 03 M160 Everfull mug 04 D264 Quaal’s feather token, fan 05 M185 Skill shard, greater 06 M188 Tanglepatch 07 P124 Chain shirt, masterwork 08 D221 Darkwood shield 09 D221 Darkwood buckler 10 M25 Crystal of aquatic action, least 11 D255 Dust of tracelessness 12 D255 Elixir of hiding 13 D255 Elixir of sneaking 14 D255 Elixir of swimming 15 D256 Elixir of vision 16 M162 Incense of concentration 17 M162 Jumping caltrops 18 M131 Safewing emblem 19 D266 Silversheen 20 M24 Crystal of adamant armor, least 21 M64 Crystal of adamant weaponry, least 22 M153 Blight stone 23 M65 Crystal of return, least 24 M65 Crystal of security, least 25 M26 Crystal of stamina, least 26 M159 Elixir of flaming fists 27 M52 Fountainhead arrow 28 P216 Oil of darkness 29 P203 Potion of barkskin +2 30 P203 Potion of bear’s endurance 31 P206 Potion of blur 32 P207 Potion of bull’s strength 33 P208 Potion of cat’s grace 34–37 P216 Potion of cure moderate wounds 38 P216 Potion of darkvision 39 P217 Potion of delay poison 40 P225 Potion of eagle’s splendor 41 P233 Potion of fox’s cunning 42 P245 Potion of invisibility 43–44 P272 Potion of lesser restoration 45 P248 Potion of levitate 46 P259 Potion of owl’s wisdom 47–48 P271 Potion of remove paralysis 49–50 P272 Potion of resist energy (type) 10 51 P278 Potion of shield of faith +3 52 P283 Potion of spider climb 53 D264 Quaal’s feather token, bird 54 M186 Stench stone 55 D227 Screaming bolt 56–58 M282 Masterwork weapon 59 D228 Silver dagger, masterwork 60 D227 Cold iron longsword, masterwork 61 P124 Breastplate, masterwork 62–63 M160 Everlasting rations 64 P214 Scroll of create food and water (D) 65–66 P216 Scroll of cure serious wounds (D) 67 P216 Scroll of daylight (A or D) 68 P223 Scroll of dispel magic (A or D) 69 P231 Scroll of fireball (A) 70 P232 Scroll of fly (A) 71 P239 Scroll of haste (A) 72 P245 Scroll of invisibility purge (D) 73 P248 Scroll of lightning bolt (A) 74 P249 Scroll of magic circle against chaos (A or D) 227700 75 P249 Scroll of magic circle against evil (A or D)
 
@@ -26132,139 +25964,83 @@ Type I: Average Value 10,000 gp gold and ruby ring gold cup set with emeralds re
 | 77 | D255 Elixir of fire breath |
 | 78 | P272 Potion of resist energy (type) 30 |
 
-| 79 | P207 | Scroll of break enchantment (A) |
-| --- | --- | --- |
-| 80 | P212 | Scroll of contact other plane (A) |
-| 81 | S64 | Scroll of greater dimension doorSC (A) |
-| 82 | P222 | Scroll of dismissal (A) |
-| 83 | P223 | Scroll of disrupting weapon (D) |
-| 84 | S92 | Scroll of fire shield, massSC (A) |
-| 85 | S96 | Scroll of mass flySC (A) |
-| 86 | P256 | Scroll of Mordenkainen’s private sanctum (A) |
-| 87 | P262 | Scroll of plane shift (D) |
-| 88 | P275 | Scroll of sending (A) |
-| 89 | P292 | Scroll of teleport (A) |
-| 90 | S229 | Scroll of vigorous circleSC (D) |
-| 91 | D264 | Pipes of the sewers |
-| 92 | M68 | Amber amulet of vermin, giant stag beetle |
-| 93 | M157 | Dragon’s draught, brass |
-| 94 | M157 | Dragon’s draught, white |
-| 95 | D255 | Dust of illusion |
-| 96 | P251 | Oil of greater magic weapon +2 |
-| 97 | P251 | Oil of magic vestment +2 |
-| 98 | P203 | Potion of barkskin +5 |
-| 99 | P250 | Potion of greater magic fang +2 |
-| 100 | D257 | Goggles of minute seeing |
-| 5th-Level<br>d% | Items<br>Page | Item Name |
-| 01 | M151 | Beetle elixir |
-| 02 | M161 | Fochlucan bandore |
-| 03 | M116 | Medal of gallantry |
-| 04 | M183 | Salve of minor spell resistance |
-| 05 | M184 | Scrying shard |
-| 06 | M136 | Snakeblood tooth |
-| 07 | P251 | Wand of magic missile (CL 9th, 10 charges) |
-| 08 | M148 | Wyrmfang amulet |
-| 09 | P296 | Scroll of true seeing (D) |
-| 10 | M24 | Crystal of adamant armor, lesser |
-| 11 | M64 | Crystal of adamant weaponry, lesser |
-| 12 | M71 | Anklet of translocation |
-| 13 | M150 | Arcane thieves’ tools |
-| 14 | M193 | Armband of confrontationSP |
-| 15 | M208 | Badge of valorSP |
-| 16 | M150 | Bag of boulders |
-| 17 | M75 | Blighter’s hex-eye |
-| 18 | M81 | Bracers of quick strike |
-| 19 | M87 | Cloak of predatory vigor |
-| 20 | M201 | Cobra strapsSP |
-| 21 | M158 | Ehlonna’s seed pouchR |
-| 22 | M215 | Lenses of revelationSP |
-| 23 | M174 | Rod of frost |
-| 24 | M175 | Rod of sliding |
-| 25–26 | M184 | Sending stones (pair) |
-| 27 | M186 | Spool of endless rope |
-| 28 | M197 | Standard of valorSP |
-| 29 | M138 | Steadfast boots |
-| 30 | M150 | Aroma of dreams |
-| 31 | M80 | Bracers of great collision |
-| 32 | D250 | Brooch of shielding |
-| 33 | M153 | Camouflage paint |
-| 34 | M24 | Clasp of energy protection, lesser |
-| 35 | M24 | Crystal of adaptation, lesser |
-| 36 | M64 | Crystal of life drinking, lesser |
-| 37 | M96 | Empowered spellshard, 1st-level spell |
-| 38 | M97 | Enduring amulet |
-| 39 | M160 | Exploding spike |
-| 40 | M161 | Hammersphere |
-| 41 | M113 | Inquisitor bracers |
-| 42 | D226 | Javelin of lightning |
-| 43 | M196 | Medal of steadfast honorSP |
-
-| 44 | M164 | Memento magica, 1st-level spell |
-| --- | --- | --- |
-| 45 | M72 | Artificer’s monocle |
-| 46 | M72 | Bear helm |
-| 47 | M74 | Belt of one mighty blow |
-| 48–49 | M77 | Boots of dragonstriding |
-| 50–51 | M78 | Boots of the mountain king |
-| 52–53 | M190 | Tome of worldly memory |
-| 54–55 | M110 | Headband of the lorebinder |
-| 56–57 | M173 | Rhino elixir |
-| 58–59 | P124 | Full plate, masterwork |
-| 60–61 | D263 | Necklace of fireballs type I |
-| 62 | P205 | Scroll of blade barrier (D) |
-| 63 | P208 | Scroll of chain lightning (A) |
-| 64 | S48 | Scroll of cloak of the seaSC (A) |
-| 65–67 | P222 | Scroll of disintegrate (A) |
-| 68–70 | P223 | Scroll of greater dispel magic (A or D) |
-| 71 | S80 | Scroll of energy immunitySC (D) |
-| 72–72 | P230 | Scroll of find the path (D) |
-| 73 | S103 | Scroll of ghost trapSC (D) |
-| 74–76 | P239 | Scroll of harm (D) |
-| 77–80 | P239 | Scroll of heal (D) |
-| 81 | P277 | Scroll of shadow walk (A) |
-| 82–83 | P285 | Scroll of stone to flesh (A) |
-| 84–85 | P302 | Scroll of wind walk (D) |
-| 86–87 | D255 | Dust of appearance |
-| 88 | M105 | Githborn talisman |
-| 89 | D258 | Hat of disguise |
-| 90–92 | P251 | Oil of greater magic weapon +3 |
-| 93–94 | P251 | Oil of magic vestment +3 |
-| 95 | D264 | Pipes of sounding |
-| 96–97 | P250 | Potion of greater magic fang +3 |
-| 98–99 | D265 | Quiver of Ehlonna |
-| 100 | M186 | Sphere of awakening |
-| 6th-Level<br>d% | Items<br>Page | Item Name |
-| 01 | M68 | Adamantine mind blade gauntlets |
-| 02 | D246 | Amulet of natural armor +1 |
-| 03 | M69 | Amulet of retributive healing |
-| 04 | M70 | Amulet of teamwork |
-| 05 | M74 | Belt of theft-healing |
-| 06 | M76 | Boots of the battle charger |
-| 07 | M80 | Bracers of the entangling blast |
-| 08 | M84 | Caduceus bracers |
-| 09 | M84 | Cape of the viper |
-| 10 | M212 | Caustic veilSP |
-| 11 | M64 | Crystal of arcane steel, lesser |
-| 12 | M93 | Devastation gauntlets |
-| 13 | M94 | Dimension stride boots |
-| 14 | M95 | Dragon spirit amulet |
-| 15 | M95 | Dragon spirit cincture |
-| 16 | M160 | Field provisions box |
-| 17 | M101 | Gauntlets of arrow reflection |
-| 18 | M103 | Gauntlets of extended range |
-| 19 | M103 | Gauntlets of giantfelling |
-| 20 | M104 | Gauntlets of throwing |
-| 21 | M105 | Gloves of fortunate striking |
-| 22 | M106 | Gloves of lightning |
-| 23 | M108 | Goggles of lifesight |
-| 24 | M108 | Goodberry bracelet |
-| 25 | M108 | Greatreach bracers |
-| 26 | M109 | Headband of conscious effort |
-| 27 | M111 | Helm of battle |
-| 28 | M208 | Helm of tacticsSP |
-| 29 | D259 | Heward’s handy haversack |
-| 30 | D259 | Horn of fog |
-| 31 | M26 | Iron ward diamond, lesser |
+| 79 | P207 | Scroll of break enchantment (A) | 44 | M164 | Memento magica, 1st-level spell |
+| --- | --- | --- | --- | --- | --- |
+| 80 | P212 | Scroll of contact other plane (A) | 45 | M72 | Artificer’s monocle |
+| 81 | S64 | Scroll of greater dimension doorSC (A) | 46 | M72 | Bear helm |
+| 82 | P222 | Scroll of dismissal (A) | 47 | M74 | Belt of one mighty blow |
+| 83 | P223 | Scroll of disrupting weapon (D) | 48–49 | M77 | Boots of dragonstriding |
+| 84 | S92 | Scroll of fire shield, massSC (A) | 50–51 | M78 | Boots of the mountain king |
+| 85 | S96 | Scroll of mass flySC (A) | 52–53 | M190 | Tome of worldly memory |
+| 86 | P256 | Scroll of Mordenkainen’s private sanctum (A) | 54–55 | M110 | Headband of the lorebinder |
+| 87 | P262 | Scroll of plane shift (D) | 56–57 | M173 | Rhino elixir |
+| 88 | P275 | Scroll of sending (A) | 58–59 | P124 | Full plate, masterwork |
+| 89 | P292 | Scroll of teleport (A) | 60–61 | D263 | Necklace of fireballs type I |
+| 90 | S229 | Scroll of vigorous circleSC (D) | 62 | P205 | Scroll of blade barrier (D) |
+| 91 | D264 | Pipes of the sewers | 63 | P208 | Scroll of chain lightning (A) |
+| 92 | M68 | Amber amulet of vermin, giant stag beetle | 64 | S48 | Scroll of cloak of the seaSC (A) |
+| 93 | M157 | Dragon’s draught, brass | 65–67 | P222 | Scroll of disintegrate (A) |
+| 94 | M157 | Dragon’s draught, white | 68–70 | P223 | Scroll of greater dispel magic (A or D) |
+| 95 | D255 | Dust of illusion | 71 | S80 | Scroll of energy immunitySC (D) |
+| 96 | P251 | Oil of greater magic weapon +2 | 72–72 | P230 | Scroll of find the path (D) |
+| 97 | P251 | Oil of magic vestment +2 | 73 | S103 | Scroll of ghost trapSC (D) |
+| 98 | P203 | Potion of barkskin +5 | 74–76 | P239 | Scroll of harm (D) |
+| 99 | P250 | Potion of greater magic fang +2 | 77–80 | P239 | Scroll of heal (D) |
+| 100 | D257 | Goggles of minute seeing | 81 | P277 | Scroll of shadow walk (A) |
+| 5th-Level<br>d% | Items<br>Page | Item Name | 82–83 | P285 | Scroll of stone to flesh (A) |
+|  |  |  | 84–85 | P302 | Scroll of wind walk (D) |
+|  |  |  | 86–87 | D255 | Dust of appearance |
+| 01 | M151 | Beetle elixir |  |  |  |
+|  |  |  | 88 | M105 | Githborn talisman |
+| 02 | M161 | Fochlucan bandore |  |  |  |
+|  |  |  | 89 | D258 | Hat of disguise |
+| 03 | M116 | Medal of gallantry |  |  |  |
+|  |  |  | 90–92 | P251 | Oil of greater magic weapon +3 |
+| 04 | M183 | Salve of minor spell resistance |  |  |  |
+|  |  |  | 93–94 | P251 | Oil of magic vestment +3 |
+| 05 | M184 | Scrying shard |  |  |  |
+|  |  |  | 95 | D264 | Pipes of sounding |
+| 06 | M136 | Snakeblood tooth |  |  |  |
+|  |  |  | 96–97 | P250 | Potion of greater magic fang +3 |
+| 07 | P251 | Wand of magic missile (CL 9th, 10 charges) |  |  |  |
+|  |  |  | 98–99 | D265 | Quiver of Ehlonna |
+| 08 | M148 | Wyrmfang amulet |  |  |  |
+|  |  |  | 100 | M186 | Sphere of awakening |
+| 09 | P296 | Scroll of true seeing (D) |  |  |  |
+|  |  |  | 6th-Level<br>d% | Items<br>Page | Item Name |
+| 10 | M24 | Crystal of adamant armor, lesser |  |  |  |
+| 11 | M64 | Crystal of adamant weaponry, lesser |  |  |  |
+| 12 | M71 | Anklet of translocation | 01 | M68 | Adamantine mind blade gauntlets |
+| 13 | M150 | Arcane thieves’ tools | 02 | D246 | Amulet of natural armor +1 |
+| 14 | M193 | Armband of confrontationSP | 03 | M69 | Amulet of retributive healing |
+| 15 | M208 | Badge of valorSP | 04 | M70 | Amulet of teamwork |
+| 16 | M150 | Bag of boulders | 05 | M74 | Belt of theft-healing |
+| 17 | M75 | Blighter’s hex-eye | 06 | M76 | Boots of the battle charger |
+| 18 | M81 | Bracers of quick strike | 07 | M80 | Bracers of the entangling blast |
+| 19 | M87 | Cloak of predatory vigor | 08 | M84 | Caduceus bracers |
+| 20 | M201 | Cobra strapsSP | 09 | M84 | Cape of the viper |
+| 21 | M158 | Ehlonna’s seed pouchR | 10 | M212 | Caustic veilSP |
+| 22 | M215 | Lenses of revelationSP | 11 | M64 | Crystal of arcane steel, lesser |
+| 23 | M174 | Rod of frost | 12 | M93 | Devastation gauntlets |
+| 24 | M175 | Rod of sliding | 13 | M94 | Dimension stride boots |
+| 25–26 | M184 | Sending stones (pair) | 14 | M95 | Dragon spirit amulet |
+| 27 | M186 | Spool of endless rope | 15 | M95 | Dragon spirit cincture |
+| 28 | M197 | Standard of valorSP | 16 | M160 | Field provisions box |
+| 29 | M138 | Steadfast boots | 17 | M101 | Gauntlets of arrow reflection |
+| 30 | M150 | Aroma of dreams | 18 | M103 | Gauntlets of extended range |
+| 31 | M80 | Bracers of great collision | 19 | M103 | Gauntlets of giantfelling |
+| 32 | D250 | Brooch of shielding | 20 | M104 | Gauntlets of throwing |
+| 33 | M153 | Camouflage paint | 21 | M105 | Gloves of fortunate striking |
+| 34 | M24 | Clasp of energy protection, lesser | 22 | M106 | Gloves of lightning |
+| 35 | M24 | Crystal of adaptation, lesser | 23 | M108 | Goggles of lifesight |
+| 36 | M64 | Crystal of life drinking, lesser | 24 | M108 | Goodberry bracelet |
+| 37 | M96 | Empowered spellshard, 1st-level spell | 25 | M108 | Greatreach bracers |
+| 38 | M97 | Enduring amulet | 26 | M109 | Headband of conscious effort |
+| 39 | M160 | Exploding spike | 27 | M111 | Helm of battle |
+| 40 | M161 | Hammersphere | 28 | M208 | Helm of tacticsSP |
+| 41 | M113 | Inquisitor bracers | 29 | D259 | Heward’s handy haversack |
+| 42 | D226 | Javelin of lightning | 30 | D259 | Horn of fog |
+| 43 | M196 | Medal of steadfast honorSP | 31 | M26 | Iron ward diamond, lesser |
 
 | 32 | M116 Mask of sweet air |
 | --- | --- |
@@ -26476,106 +26252,74 @@ Type I: Average Value 10,000 gp gold and ruby ring gold cup set with emeralds re
 
 9th-Level Items
 
-| d% | Page | Item Name |
-| --- | --- | --- |
-| 01 | D228 | Slaying arrow, greater |
-| 02 | M72 | Armbands of might |
-| 03 | M156 | Doss lute |
-| 04 | M49 | Crystal echoblade |
-| 05 | D220 | Elven chain |
-| 06 | M16 | Barricade buckler |
-| 07 | M87 | Circlet of wild surging |
-| 08–09 | P215 | Wand of cure critical wounds (10 charges) |
-| 10 | P217 | Wand of death ward (10 charges) |
-| 11 | P233 | Wand of freedom of movement (10 charges) |
-| 12 | P245 | Wand of greater invisibility (10 charges) |
-| 13 | P243 | Wand of ice storm (10 charges) |
-| 14 | S173 | Wand of repair critical damageSC (10 charges) |
-| 15 | M148 | White cloak of the spider |
-| 16 | D228 | Shatterspike |
-| 17 | M53 | Living chain |
-| 18 | D2263 | Necklace of fireballs type III |
-| 19 | M187 | Strand of lightning |
-| 20 | M183 | Sacred scabbard |
-| 21 | M188 | Thorn pouch |
-| 22 | P206 | Eternal wand of blur |
-| 23 | P216 | Eternal wand of cure moderate wounds |
-| 24 | P245 | Eternal wand of invisibility |
-| 25 | P254 | Eternal wand of mirror image |
-| 26 | S173 | Eternal wand of repair moderate damageSC |
-| 27 | P275 | Eternal wand of see invisibility |
-| 28 | S193 | Eternal wand of snake’s swiftnessSC |
-| 29 | P301 | Eternal wand of web |
-| 30 | P272 | Scroll of greater restoration (D) |
-| 31 | M150 | Aroma of curdled death |
-| 32 | M203 | Barbs of retributionSP |
-| 33 | M73 | Belt of the championR |
-| 34 | D252 | Circlet of persuasion |
-| 35 | M157 | Dragon’s draught, blue |
-| 36 | M157 | Dragon’s draught, silver |
-| 37 | M104 | Gem of the glitterdepthR |
-| 38 | M107 | Goggles of day |
-| 39 | M111 | Helm of the purple plumeR |
-| 40 | M115 | Mask of lies |
-| 41 | M128 | Ring of vengeance |
-| 42–43 | P223 | Wand of dispel magic (CL 10th, 10 charges) |
-| 44–45 | P231 | Wand of fireball (CL 10th, 10 charges) |
-| 46–47 | P248 | Wand of lightning bolt (CL 10th, 10 charges) |
-| 48 | P275 | Wand of searing light (CL 10th, 10 charges) |
-| 49 | M22 | Shield of the severed handR |
-| 50 | M48 | Bowstaff |
-| 51 | M168 | Personal oasis |
-| 52 | M47 | Bladed crossbow |
-| 53 | D266 | Slippers of spider climbing |
-| 54 | P293 | Scroll of teleportation circle (A) |
-| 55 | D260 | Incense of meditation |
-| 56 | M69 | Amulet of fortune prevailing |
-| 57 | D248 | Bag of holding type II |
-| 58 | M74 | Belt of hidden pouches |
-| 59 | M75 | Bolt shirt |
-| 60 | M78 | Boots of swift passage |
-| 61 | M79 | Boots of tremorsense |
-| 62 | M194 | Bracers of aerial combatSP |
-| 63 | D250 | Bracers of archery, lesser |
-| 64 | M198 | Bracers of blinding strikeSP |
-| 65 | M82 | Bracers of retaliation |
-| 66 | M86 | Circlet of mages |
-| 67 | M88 | Cloak of soulbound resistance |
-| 68 | M89 | Collar of healing |
-| 69 | M90 | Crimson dragonhide bracers |
-
-| 70 | M25 | Crystal of arrow deflection, greater |
-| --- | --- | --- |
-| 71 | M25 | Crystal of glancing blows, greater |
-| 72 | M25 | Crystal of lifekeeping, greater |
-| 73 | M66 | Truedeath crystal, lesser |
-| 74 | M93 | Deathstrike bracers |
-| 75 | M156 | Diamondskin decanter |
-| 76 | M95 | Dragonscale cloakR |
-| 77 | M65 | Fiendslayer crystal, greater |
-| 78 | M99 | Fiery tunic |
-| 79 | M102 | Gauntlets of eldritch energy |
-| 80 | M103 | Gauntlets of lassitude |
-| 81 | M104 | Ghost shroud |
-| 82 | M109 | Hand of the oak father |
-| 83 | M111 | Helm of gazes |
-| 84 | M208 | Horn of resilienceSP |
-| 85 | D235 | Immovable rod |
-| 86 | D260 | Ioun stone, dusty rose prism |
-| 87 | M113 | Ki straps |
-| 88 | M116 | Mask of silent trickery |
-| 89 | M166 | Noble pennon |
-| 90 | M167 | Orb of blinding |
-| 91 | M119 | Platinum helmR |
-| 92 | M169 | Portable foxhole |
-| 93 | M120 | Reciprocal bracers |
-| 94 | M66 | Revelation crystal, greater |
-| 95 | M122 | Ring of arming |
-| 96 | M125 | Ring of master artifice, lesser |
-| 97 | M60 | Spider fang |
-| 98 | M144 | Vampire torc |
-| 99 | M147 | Vestments of ebonsilkR |
-| 100 | M66 | Witchlight reservoir |
+|  |  |  | 70 | M25 | Crystal of arrow deflection, greater |
+| --- | --- | --- | --- | --- | --- |
+| d% | Page | Item Name | 71 | M25 | Crystal of glancing blows, greater |
+| 01 | D228 | Slaying arrow, greater | 72 | M25 | Crystal of lifekeeping, greater |
+| 02 | M72 | Armbands of might | 73 | M66 | Truedeath crystal, lesser |
+| 03 | M156 | Doss lute | 74 | M93 | Deathstrike bracers |
+| 04 | M49 | Crystal echoblade | 75 | M156 | Diamondskin decanter |
+| 05 | D220 | Elven chain | 76 | M95 | Dragonscale cloakR |
+| 06 | M16 | Barricade buckler | 77 | M65 | Fiendslayer crystal, greater |
+| 07 | M87 | Circlet of wild surging | 78 | M99 | Fiery tunic |
+| 08–09 | P215 | Wand of cure critical wounds (10 charges) | 79 | M102 | Gauntlets of eldritch energy |
+| 10 | P217 | Wand of death ward (10 charges) | 80 | M103 | Gauntlets of lassitude |
+| 11 | P233 | Wand of freedom of movement (10 charges) | 81 | M104 | Ghost shroud |
+| 12 | P245 | Wand of greater invisibility (10 charges) | 82 | M109 | Hand of the oak father |
+| 13 | P243 | Wand of ice storm (10 charges) | 83 | M111 | Helm of gazes |
+| 14 | S173 | Wand of repair critical damageSC (10 charges) | 84 | M208 | Horn of resilienceSP |
+| 15 | M148 | White cloak of the spider | 85 | D235 | Immovable rod |
+| 16 | D228 | Shatterspike | 86 | D260 | Ioun stone, dusty rose prism |
+| 17 | M53 | Living chain | 87 | M113 | Ki straps |
+| 18 | D2263 | Necklace of fireballs type III | 88 | M116 | Mask of silent trickery |
+| 19 | M187 | Strand of lightning | 89 | M166 | Noble pennon |
+| 20 | M183 | Sacred scabbard | 90 | M167 | Orb of blinding |
+| 21 | M188 | Thorn pouch | 91 | M119 | Platinum helmR |
+| 22 | P206 | Eternal wand of blur | 92 | M169 | Portable foxhole |
+| 23 | P216 | Eternal wand of cure moderate wounds | 93 | M120 | Reciprocal bracers |
+| 24 | P245 | Eternal wand of invisibility | 94 | M66 | Revelation crystal, greater |
+| 25 | P254 | Eternal wand of mirror image | 95 | M122 | Ring of arming |
+| 26 | S173 | Eternal wand of repair moderate damageSC | 96 | M125 | Ring of master artifice, lesser |
+| 27 | P275 | Eternal wand of see invisibility | 97 | M60 | Spider fang |
+| 28 | S193 | Eternal wand of snake’s swiftnessSC | 98 | M144 | Vampire torc |
+| 29 | P301 | Eternal wand of web | 99 | M147 | Vestments of ebonsilkR |
+| 30 | P272 | Scroll of greater restoration (D) | 100 | M66 | Witchlight reservoir |
+| 31 | M150 | Aroma of curdled death |  |  |  |
+| 32 | M203 | Barbs of retributionSP |  |  |  |
+| 33 | M73 | Belt of the championR |  |  |  |
+| 34 | D252 | Circlet of persuasion |  |  |  |
+| 35 | M157 | Dragon’s draught, blue |  |  |  |
+| 36 | M157 | Dragon’s draught, silver |  |  |  |
+| 37 | M104 | Gem of the glitterdepthR |  |  |  |
+| 38 | M107 | Goggles of day |  |  |  |
+| 39 | M111 | Helm of the purple plumeR |  |  |  |
+| 40 | M115 | Mask of lies |  |  |  |
+| 41 | M128 | Ring of vengeance |  |  |  |
+| 42–43 | P223 | Wand of dispel magic (CL 10th, 10 charges) |  |  |  |
+| 44–45 | P231 | Wand of fireball (CL 10th, 10 charges) |  |  |  |
+| 46–47 | P248 | Wand of lightning bolt (CL 10th, 10 charges) |  |  |  |
+| 48 | P275 | Wand of searing light (CL 10th, 10 charges) |  |  |  |
+| 49 | M22 | Shield of the severed handR |  |  |  |
+| 50 | M48 | Bowstaff |  |  |  |
+| 51 | M168 | Personal oasis |  |  |  |
+| 52 | M47 | Bladed crossbow |  |  |  |
+| 53 | D266 | Slippers of spider climbing |  |  |  |
+| 54 | P293 | Scroll of teleportation circle (A) |  |  |  |
+| 55 | D260 | Incense of meditation |  |  |  |
+| 56 | M69 | Amulet of fortune prevailing |  |  |  |
+| 57 | D248 | Bag of holding type II |  |  |  |
+| 58 | M74 | Belt of hidden pouches |  |  |  |
+| 59 | M75 | Bolt shirt |  |  |  |
+| 60 | M78 | Boots of swift passage |  |  |  |
+| 61 | M79 | Boots of tremorsense |  |  |  |
+| 62 | M194 | Bracers of aerial combatSP |  |  |  |
+| 63 | D250 | Bracers of archery, lesser |  |  |  |
+| 64 | M198 | Bracers of blinding strikeSP |  |  |  |
+| 65 | M82 | Bracers of retaliation |  |  |  |
+| 66 | M86 | Circlet of mages |  |  |  |
+| 67 | M88 | Cloak of soulbound resistance |  |  |  |
+| 68 | M89 | Collar of healing |  |  |  |
+| 69 | M90 | Crimson dragonhide bracers |  |  |  |
 
 10th-Level Items
 
@@ -26952,71 +26696,79 @@ D252 Circlet of blasting, minor M101 Gauntlet of infinite blades M108 Greater pi
 
 92 M139 Surge crystal 93–100 M282 +3 weapon 15th-Level Items
 
-| d% | Page | Item Name |
-| --- | --- | --- |
-| 01 | D226 | Assassin’s dagger |
-| 02 | M154 | Cli lyre |
-| 03 | M17 | Dragonrider armor |
-| 04 | M57 | Rod of enervating strike |
-| 05 | M57 | Rod of freedom |
-| 06 | D229 | Trident of fish command |
-| 07 | D220 | Banded mail of luck |
-| 08 | D250 | Bracelet of friends |
-| 09 | M180 | Runestaff of illusion |
-| 10 | M182 | Runestaff of transportation |
-| 11 | D237 | Viper rod |
-| 12 | M73 | Beholder crown |
-| 13 | M75 | Bone ring |
-| 14–15 | D252 | Carpet of flying, 5 ft. by 5 ft. |
-| 16–17 | M84 | Casting glove |
-| 18 | M91 | Crystal mask of insight |
-| 19 | M98 | Eyes of power leech, vampiric |
-| 20 | D259 | Horn of blasting |
-| 21–22 | D260 | Ioun stone, pale lavender ellipsoid |
-| 23–24 | D260 | Ioun stone, pearly white spindle |
-| 25 | M163 | Lens of the desert |
-| 26–27 | D264 | Portable hole |
-| 28 | M121 | Ring of arcane might |
-| 29 | D232 | Ring of invisibility |
-| 30 | D233 | Ring of wizardry I |
-| 31 | M180 | Runestaff of frost |
-| 32 | M132 | Scarab of stabilization |
-| 33 | D267 | Stone of good luck |
-| 34 | M63 | Water whip |
-| 35 | M50 | Dagger of denialR |
-| 36 | M58 | Ruby bladeR |
-| 37 | M49 | Cudgel that never forgetsR |
-| 38 | M48 | Chain of obeisanceR |
-| 39 | D226 | Flame tongue |
-| 40 | D256 | Figurine of wondrous power, ivory goats |
-| 41 | M109 | Gwaeron’s belt |
-| 42 | M129 | Robe of arcane might |
-| 43 | D266 | Rope of entanglement |
-| 44 | M177 | Runestaff of divination |
-| 45 | M18 | Exoskeleton armor |
-| 46 | M78 | Boots of the mountain king, greater |
-| 47 | M87 | Cloak of battle |
-| 48 | D258 | Golem manual, stone |
-| 49 | D262 | Mask of the skull |
-| 50 | M212 | Turquoise veilSP |
-| 51 | D227 | Luck blade (0 wishes) |
-| 52 | M53 | Lash of sands |
-| 53 | D228 | Sword of subtlety |
-| 54 | D228 | Sword of the planes |
-| 55 | D220 | Celestial armor |
-| 56 | M176 | Runestaff of the artisan |
-| 57 | D227 | Nine lives stealer |
-| 58 | D262 | Mattock of the titans |
-| 59 | D235 | Rod of enemy detection |
-| 60 | D252 | Circlet of blasting, major |
-| 61 | D246 | Amulet of mighty fists +2 |
-| 62 | D253 | Cloak of displacement, minor |
-| 63 | D259 | Helm of underwater action |
-| 64 | M164 | Memento magica, 4th-level spell |
-| 65 | M117 | Mind blade gauntlet |
-| 66 | M170 | Psychoactive skin of celestial embrace |
-| 67 | M170 | Psychoactive skin of fiendish embrace |
-| 68 | M178 | Runestaff of earth and stone |
+95 M182 Runestaff of transmutation
+
+96 M147 Vest of resistance +5
+
+97–100 M282 +5 armor/shield
+
+16th-Level Items
+
+| d% | Page | Item Name |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 01 | D226 | Assassin’s dagger |  |  |  |
+| 02 | M154 | Cli lyre |  |  |  |
+| 03 | M17 | Dragonrider armor |  |  |  |
+| 04 | M57 | Rod of enervating strike |  |  |  |
+| 05 | M57 | Rod of freedom |  |  |  |
+| 06 | D229 | Trident of fish command |  |  |  |
+| 07 | D220 | Banded mail of luck |  |  |  |
+| 08 | D250 | Bracelet of friends |  |  |  |
+| 09 | M180 | Runestaff of illusion |  |  |  |
+| 10 | M182 | Runestaff of transportation |  |  |  |
+| 11 | D237 | Viper rod |  |  |  |
+| 12 | M73 | Beholder crown |  |  |  |
+| 13 | M75 | Bone ring |  |  |  |
+| 14–15 | D252 | Carpet of flying, 5 ft. by 5 ft. |  |  |  |
+| 16–17 | M84 | Casting glove |  |  |  |
+| 18 | M91 | Crystal mask of insight |  |  |  |
+| 19 | M98 | Eyes of power leech, vampiric |  |  |  |
+| 20 | D259 | Horn of blasting |  |  |  |
+| 21–22 | D260 | Ioun stone, pale lavender ellipsoid |  |  |  |
+| 23–24 | D260 | Ioun stone, pearly white spindle |  |  |  |
+| 25 | M163 | Lens of the desert |  |  |  |
+| 26–27 | D264 | Portable hole |  |  |  |
+| 28 | M121 | Ring of arcane might |  |  |  |
+| 29 | D232 | Ring of invisibility |  |  |  |
+| 30 | D233 | Ring of wizardry I |  |  |  |
+| 31 | M180 | Runestaff of frost | d% | Page | Item Name |
+| 32 | M132 | Scarab of stabilization | 01 | D262 | Maul of the titans |
+| 33 | D267 | Stone of good luck | 02 | D220 | Breastplate of command |
+| 34 | M63 | Water whip | 03 | D227 | Oathbow |
+| 35 | M50 | Dagger of denialR | 04 | D228 | Sword of life stealing |
+| 36 | M58 | Ruby bladeR | 05 | M80 | Bracers of dawn |
+| 37 | M49 | Cudgel that never forgetsR | 06 | D252 | Cloak of the bat |
+| 38 | M48 | Chain of obeisanceR | 07 | M88 | Cloak of thorns |
+| 39 | D226 | Flame tongue | 08 | D261 | Iron bands of Bilarro |
+| 40 | D256 | Figurine of wondrous power, ivory goats | 09 | M127 | Ring of soulbound protection, greater |
+| 41 | M109 | Gwaeron’s belt | 10 | M177 | Runestaff of cacophony |
+| 42 | M129 | Robe of arcane might | 11 | M59 | Scourge of pain |
+| 43 | D266 | Rope of entanglement | 12 | D220 | Mithral full plate of speed |
+| 44 | M177 | Runestaff of divination | 13 | D253 | Cube of frost resistance |
+| 45 | M18 | Exoskeleton armor | 14 | D259 | Helm of telepathy |
+| 46 | M78 | Boots of the mountain king, greater | 15 | D263 | Periapt of proof against poison |
+| 47 | M87 | Cloak of battle | 16 | D230 | Ring of blinking |
+| 48 | D258 | Golem manual, stone | 17 | D265 | Robe of scintillating colors |
+| 49 | D262 | Mask of the skull | 18 | M177 | Runestaff of destruction |
+| 50 | M212 | Turquoise veilSP | 19–20 | D261 | Manual of bodily health +1 |
+| 51 | D227 | Luck blade (0 wishes) | 21–22 | D262 | Manual of gainful exercise +1 |
+| 52 | M53 | Lash of sands | 23–24 | D262 | Manual of quickness in action +1 |
+| 53 | D228 | Sword of subtlety | 25–26 | D268 | Tome of clear thought +1 |
+| 54 | D228 | Sword of the planes | 27–28 | D268 | Tome of leadership and influence +1 |
+| 55 | D220 | Celestial armor | 29–30 | D268 | Tome of understanding +1 |
+| 56 | M176 | Runestaff of the artisan | 31–32 | D244 | Staff of healing |
+| 57 | D227 | Nine lives stealer | 33 | D255 | Dimensional shackles |
+| 58 | D262 | Mattock of the titans | 34–35 | D232 | Ring of energy resistance, major |
+| 59 | D235 | Rod of enemy detection | 36 | D256 | Figurine of wondrous power, obsidian steed |
+| 60 | D252 | Circlet of blasting, major | 37–38 | D244 | Staff of fire |
+| 61 | D246 | Amulet of mighty fists +2 | 39–45 | P296 | Scroll of true resurrection (D) |
+| 62 | D253 | Cloak of displacement, minor | 46 | D245 | Staff of size alteration |
+| 63 | D259 | Helm of underwater action | 47 | D255 | Drums of panic |
+| 64 | M164 | Memento magica, 4th-level spell | 48–49 | D260 | Ioun stone, orange prism |
+| 65 | M117 | Mind blade gauntlet | 50–51 | D260 | Ioun stone, pale green prism |
+| 66 | M170 | Psychoactive skin of celestial embrace | 52–53 | D261 | Lantern of revealing |
+| 67 | M170 | Psychoactive skin of fiendish embrace | 54 | M128 | Ring of vanishing |
+| 68 | M178 | Runestaff of earth and stone | 55–56 | M128 | Rings of force armor (pair) |
 
 | 69 | M136 Shroud of scales |
 | --- | --- |
@@ -27047,48 +26799,6 @@ D252 Circlet of blasting, minor M101 Gauntlet of infinite blades M108 Greater pi
 | 95 | M182 Runestaff of transmutation |
 | 96 | M147 Vest of resistance +5 |
 | 97–100 | M282 +5 armor/shield |
-
-16th-Level Items
-
-| d% | Page | Item Name |
-| --- | --- | --- |
-| 01 | D262 | Maul of the titans |
-| 02 | D220 | Breastplate of command |
-| 03 | D227 | Oathbow |
-| 04 | D228 | Sword of life stealing |
-| 05 | M80 | Bracers of dawn |
-| 06 | D252 | Cloak of the bat |
-| 07 | M88 | Cloak of thorns |
-| 08 | D261 | Iron bands of Bilarro |
-| 09 | M127 | Ring of soulbound protection, greater |
-| 10 | M177 | Runestaff of cacophony |
-| 11 | M59 | Scourge of pain |
-| 12 | D220 | Mithral full plate of speed |
-| 13 | D253 | Cube of frost resistance |
-| 14 | D259 | Helm of telepathy |
-| 15 | D263 | Periapt of proof against poison |
-| 16 | D230 | Ring of blinking |
-| 17 | D265 | Robe of scintillating colors |
-| 18 | M177 | Runestaff of destruction |
-| 19–20 | D261 | Manual of bodily health +1 |
-| 21–22 | D262 | Manual of gainful exercise +1 |
-| 23–24 | D262 | Manual of quickness in action +1 |
-| 25–26 | D268 | Tome of clear thought +1 |
-| 27–28 | D268 | Tome of leadership and influence +1 |
-| 29–30 | D268 | Tome of understanding +1 |
-| 31–32 | D244 | Staff of healing |
-| 33 | D255 | Dimensional shackles |
-| 34–35 | D232 | Ring of energy resistance, major |
-| 36 | D256 | Figurine of wondrous power, obsidian steed |
-| 37–38 | D244 | Staff of fire |
-| 39–45 | P296 | Scroll of true resurrection (D) |
-| 46 | D245 | Staff of size alteration |
-| 47 | D255 | Drums of panic |
-| 48–49 | D260 | Ioun stone, orange prism |
-| 50–51 | D260 | Ioun stone, pale green prism |
-| 52–53 | D261 | Lantern of revealing |
-| 54 | M128 | Ring of vanishing |
-| 55–56 | M128 | Rings of force armor (pair) |
 
 | 57 | D265 Robe of blending |
 | --- | --- |
@@ -27216,38 +26926,46 @@ D252 Circlet of blasting, minor M101 Gauntlet of infinite blades M108 Greater pi
 
 20th-Level Items
 
-| d% | Page Item Name |
-| --- | --- |
-| 01–03 | D244 Staff of earth and stone |
-| 04–05 | M154 Cognizance crystal, 17 points |
-| 06–08 | D263 Pearl of power, 9th-level spell |
-| 09–14 | M282 +9 armor/shield |
-| 15 | D268 Well of many worlds |
-| 16–19 | D261 Manual of bodily health +3 |
-| 20–23 | D262 Manual of gainful exercise +3 |
-| 24–27 | D262 Manual of quickness in action +3 |
-| 28–31 | D268 Tome of clear thought +3 |
-| 32–35 | D268 Tome of leadership and influence +3 |
-| 36–39 | D268 Tome of understanding +3 |
-| 40–42 | D234 Rod of alertness |
-| 43 | D247 Apparatus of Kwalish |
-| 44–47 | D261 Mantle of spell resistance |
-| 48–49 | M172 Psychoactive skin of the psion |
-| 50–53 | D232 Ring of regeneration |
-| 54–55 | D262 Mirror of opposition |
-| 56–57 | D267 Strand of prayer beads, greater |
-| 58–59 | D246 Amulet of mighty fists +4 |
-| 60–61 | M164 Memento magica, 8th-level spell |
-| 62–65 | D233 Ring of three wishes |
-| 66–67 | D256 Eyes of petrification |
-| 68–82 | M282 +7 weapon |
-| 83–84 | D233 Ring of spell turning |
-| 85–86 | D250 Bowl of commanding water elementals |
-| 87–88 | D250 Brazier of commanding fire elementals |
-| 89–90 | D252 Censer of controlling air elementals |
-| 91–92 | D233 Ring of wizardry IV |
-| 93–94 | D267 Stone of controlling earth elementals |
-| 95–100 | M282 +10 armor/shield |
+44–63 D246 Amulet of mighty fists +5
+
+64–83 D244 Staff of life
+
+84–100 D252 Chaos diamond
+
+24th-Level Items
+
+| d% | Page Item Name |  |  |
+| --- | --- | --- | --- |
+| 01–03 | D244 Staff of earth and stone |  |  |
+| 04–05 | M154 Cognizance crystal, 17 points |  |  |
+| 06–08 | D263 Pearl of power, 9th-level spell |  |  |
+| 09–14 | M282 +9 armor/shield |  |  |
+| 15 | D268 Well of many worlds |  |  |
+| 16–19 | D261 Manual of bodily health +3 |  |  |
+| 20–23 | D262 Manual of gainful exercise +3 |  |  |
+| 24–27 | D262 Manual of quickness in action +3 |  |  |
+| 28–31 | D268 Tome of clear thought +3 | d% | Page Item Name |
+| 32–35 | D268 Tome of leadership and influence +3 | 01–30 | M282 +9 weapon |
+| 36–39 | D268 Tome of understanding +3 | 31–40 | D254 Cubic gate |
+| 40–42 | D234 Rod of alertness | 41–51 | D261 Iron flask |
+| 43 | D247 Apparatus of Kwalish | 52–61 | D236 Metamagic rod, Quicken, greater |
+| 44–47 | D261 Mantle of spell resistance | 62–73 | D245 Staff of passage |
+| 48–49 | M172 Psychoactive skin of the psion | 74–81 | D262 Mirror of mental prowess |
+| 50–53 | D232 Ring of regeneration | 82–100 | M128 Ring of universal energy resistance, greater |
+| 54–55 | D262 Mirror of opposition |  |  |
+| 56–57 | D267 Strand of prayer beads, greater |  |  |
+| 58–59 | D246 Amulet of mighty fists +4 |  |  |
+| 60–61 | M164 Memento magica, 8th-level spell |  |  |
+| 62–65 | D233 Ring of three wishes |  |  |
+| 66–67 | D256 Eyes of petrification |  |  |
+| 68–82 | M282 +7 weapon |  |  |
+| 83–84 | D233 Ring of spell turning |  |  |
+| 85–86 | D250 Bowl of commanding water elementals |  |  |
+| 87–88 | D250 Brazier of commanding fire elementals |  |  |
+| 89–90 | D252 Censer of controlling air elementals |  |  |
+| 91–92 | D233 Ring of wizardry IV |  |  |
+| 93–94 | D267 Stone of controlling earth elementals |  |  |
+| 95–100 | M282 +10 armor/shield |  |  |
 
 21st-Level Items
 
@@ -27294,18 +27012,6 @@ D252 Circlet of blasting, minor M101 Gauntlet of infinite blades M108 Greater pi
 | 44–63 | D246 Amulet of mighty fists +5 |
 | 64–83 | D244 Staff of life |
 | 84–100 | D252 Chaos diamond |
-
-24th-Level Items
-
-| d% | Page Item Name |
-| --- | --- |
-| 01–30 | M282 +9 weapon |
-| 31–40 | D254 Cubic gate |
-| 41–51 | D261 Iron flask |
-| 52–61 | D236 Metamagic rod, Quicken, greater |
-| 62–73 | D245 Staff of passage |
-| 74–81 | D262 Mirror of mental prowess |
-| 82–100 | M128 Ring of universal energy resistance, greater |
 
 25th-Level Items
 
@@ -27497,248 +27203,174 @@ Table A–5: Random Armor/Shield Properties +1 Property
 | 23–26 | 01–07 | M11 | Fearsome |
 | 27–31 | — | D219 | Shadow, improved |
 
-| 32–37 | — | D219 | Silent moves, improved |
-| --- | --- | --- | --- |
-| 38–42 | — | D219 | Slick, improved |
-| — | 08–14 | M7 | Averter |
-| 43–46 | — | M9 | Blurring, greaterS |
-| 47–51 | 15–22 | D219 | Fortification, moderate |
-| 52–55 | 23–30 | D219 | Ghost touch |
-| 56–59 | — | D219 | Invulnerability |
-| 60–62 | — | M14 | Roaring |
-| 63–64 | 31–33 | M14 | Soulbound, greaterS |
-| 65–69 | 34–42 | D219 | Spell resistance (15) |
-| 70–73 | 43–49 | M15 | Vanishing |
-| 74–76 | 50–54 | D219 | Wild |
-| 77–81 | 55–63 | D217 | Acid resistance |
-| 82–86 | 64–72 | D218 | Cold resistance |
-| 87–91 | 73–81 | D218 | Electricity resistance |
-| 92–96 | 82–90 | D218 | Fire resistance |
-| 97–99 | 91–98 | D219 | Sonic resistance |
-| 100 | 99–100 | — | +2 property, +1 property |
-| +4 Property |  |  |  |
-| Armor<br>d% | Shield<br>d% | Page | Item Name |
-| 01–07 | — | M13 | Radiant |
-| 08–19 | 01–37 | D219 | Spell resistance (17) |
-| 20–28 | — | M13 | Menacing |
-| 29–38 | — | M12 | Healing, greaterS |
-| 39–48 | — | M7 | Balance, greaterS |
-| 49–58 | — | D219 | Shadow, greater |
-| 59–69 | — | D219 | Silent moves, greater |
-| 70–78 | — | D219 | Slick, greater |
-| 79–89 | 38–62 | — | +3 property, +1 property |
-| 90–100 | 63–100 | — | two +2 properties |
-| +5 Property |  |  |  |
-| Armor<br>d% | Shield<br>d% | Page | Item Name |
-| 01–04 | 01–04 | D219 | Fortification, heavy |
-| 05–09 | — | M11 | Freedom |
-| — | 05–11 | D219 | Reflecting |
-| 10–15 | 12–18 | D219 | Spell resistance (19) |
-| — | 19–24 | M15 | Time buttress |
-| 16–19 | 25–28 | M6 | Aporter |
-| 20–24 | — | M12 | Masking |
-| 25–32 | 29–36 | D217 | Acid resistance, improved |
-| 33–40 | 37–44 | D218 | Cold resistance, improved |
-| 41–48 | 45–52 | D218 | Electricity resistance, improved |
-| 49–56 | 53–60 | D219 | Fire resistance, improved |
-| 57–63 | 61–67 | D219 | Sonic resistance, improved |
-| 64–68 | — | D218 | Etherealness |
-| 69–70 | 68–69 | D219 | Undead controlling |
-| 71–76 | 70–75 | D218 | Acid resistance, greater |
-| 77–82 | 76–81 | D218 | Cold resistance, greater |
-| 83–88 | 82–87 | D218 | Electricity resistance, greater |
-| 89–94 | 88–93 | D219 | Fire resistance, greater |
-| 95–98 | 94–98 | D219 | Sonic resistance, greater |
-| 99 | 99 | — | +4 property, +1 property |
-| 100 | 100 | — | +3 property, +2 property |
-| S Synergy<br>prerequisite properties. | items | include the | value of their synergy |
-| 1 Metal | armor only. |  |  |
-| 2 Light armor | only. |  |  |
-| 3 The DM | chooses | the type of | energy for this item. |
-| 4 Can’t be | applied to | tower | shields. |
++1 Bonus
 
-Table A–6: Random Weapon Properties +1 Bonus
+| 32–37 | — | D219 | Silent moves, improved |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 38–42 | — | D219 | Slick, improved |  |  |  |  |
+| — | 08–14 | M7 | Averter | Melee<br>d% | Ranged<br>d% | Page | Item Name |
+| 43–46 | — | M9 | Blurring, greaterS |  |  |  |  |
+| 47–51 | 15–22 | D219 | Fortification, moderate | 01 | 01 | M36 | Illuminating |
+| 52–55 | 23–30 | D219 | Ghost touch | 02 | 02 | M28 | Aquatic |
+| 56–59 | — | D219 | Invulnerability | 03–04 | — | M31 | Changeling1 |
+| 60–62 | — | M14 | Roaring | 05 | 03 | M34 | Everbright |
+| 63–64 | 31–33 | M14 | Soulbound, greaterS | 06 | 04–05 | M36 | Hideaway |
+| 65–69 | 34–42 | D219 | Spell resistance (15) | 07 | 06–07 | M43 | Shadowstrike |
+| 70–73 | 43–49 | M15 | Vanishing | 08–09 | 08–09 | M43 | Sizing |
+| 74–76 | 50–54 | D219 | Wild | 10–11 | 10–11 | M43 | Slow burst |
+| 77–81 | 55–63 | D217 | Acid resistance | — | 12–13 | M28 | Arcane might2 |
+| 82–86 | 64–72 | D218 | Cold resistance | 12–13 | 14–15 | D224 | Bane (roll on table in DMG) |
+| 87–91 | 73–81 | D218 | Electricity resistance | 14 | — | M29 | Berserker3 |
+| 92–96 | 82–90 | D218 | Fire resistance | 15 | 16 | M29 | Binding |
+| 97–99 | 91–98 | D219 | Sonic resistance | 16 | 17–18 | M29 | Blessed |
+| 100 | 99–100 | — | +2 property, +1 property | 17–18 | — | M29 | Bloodfeeding |
+| +4 Property |  |  |  | 19 | — | M29 | Bloodstone |
+|  |  |  |  | 20 | — | M30 | Brash |
+| Armor<br>d% | Shield<br>d% | Page | Item Name |  |  |  |  |
+|  |  |  |  | 21 | — | M30 | Brutal surge |
+|  |  |  |  | 22 | — | M31 | Chargebreaker |
+| 01–07 | — | M13 | Radiant |  |  |  |  |
+|  |  |  |  | 23 | — | M31 | Charging |
+| 08–19 | 01–37 | D219 | Spell resistance (17) |  |  |  |  |
+|  |  |  |  | 24–25 | 19–20 | M31 | Corrosive |
+| 20–28 | — | M13 | Menacing |  |  |  |  |
+|  |  |  |  | 26 | 21–22 | M32 | Deadly precision |
+| 29–38 | — | M12 | Healing, greaterS |  |  |  |  |
+|  |  |  |  | 27–28 | — | D224 | Defending |
+| 39–48 | — | M7 | Balance, greaterS |  |  |  |  |
+|  |  |  |  | 29 | — | M32 | Defensive surge |
+| 49–58 | — | D219 | Shadow, greater |  |  |  |  |
+|  |  |  |  | 30 | 23–24 | M32 | Dessicating |
+| 59–69 | — | D219 | Silent moves, greater |  |  |  |  |
+|  |  |  |  | 31–32 | 25 | M32 | Dislocator |
+| 70–78 | — | D219 | Slick, greater |  |  |  |  |
+|  |  |  |  | 33 | 26–27 | M33 | Dispelling |
+| 79–89 | 38–62 | — | +3 property, +1 property |  |  |  |  |
+|  |  |  |  | — | 28–29 | D224 | Distance |
+| 90–100 | 63–100 | — | two +2 properties |  |  |  |  |
+|  |  |  |  | 34 | 30–31 | M33 | Divine wrath |
+| +5 Property |  |  |  |  |  |  |  |
+|  |  |  |  | 35 | — | M33 | Dragondoom |
+| Armor<br>d% | Shield<br>d% | Page | Item Name | — | 32–33 | M33 | Dragonhunter |
+|  |  |  |  | 36–37 | — | M34 | Eager |
+| 01–04 | 01–04 | D219 | Fortification, heavy | 38–40 | 34–36 | D224 | Flaming |
+| 05–09 | — | M11 | Freedom | 41–43 | 37–39 | D224 | Frost |
+| — | 05–11 | D219 | Reflecting | 44–45 | — | D224 | Ghost touch |
+| 10–15 | 12–18 | D219 | Spell resistance (19) | 46 | — | M35 | Harmonizing |
+| — | 19–24 | M15 | Time buttress | 47–48 | 40–41 | M36 | Heavenly burst |
+| 16–19 | 25–28 | M6 | Aporter | 49 | 42–43 | M36 | Hunting |
+| 20–24 | — | M12 | Masking | 50 | 44–45 | M36 | Illusion bane |
+| 25–32 | 29–36 | D217 | Acid resistance, improved | 51–52 | 46–47 | M37 | Impact5 |
+| 33–40 | 37–44 | D218 | Cold resistance, improved | 53 | — | M37 | Impaling6 |
+| 41–48 | 45–52 | D218 | Electricity resistance, improved | 54–57 | — | D225 | Keen7 |
+| 49–56 | 53–60 | D219 | Fire resistance, improved | 58 | — | D225 | Ki focus |
+| 57–63 | 61–67 | D219 | Sonic resistance, improved | 59 | 48–49 | M38 | Knockback |
+| 64–68 | — | D218 | Etherealness | 60–61 | 50–51 | M38 | Lucky |
+| 69–70 | 68–69 | D219 | Undead controlling | 62 | 52–53 | M38 | Magebane |
+| 71–76 | 70–75 | D218 | Acid resistance, greater | 63 | 54–55 | M38 | Maiming |
+| 77–82 | 76–81 | D218 | Cold resistance, greater | 64 | 56 | D225 | Merciful |
+| 83–88 | 82–87 | D218 | Electricity resistance, greater | 65–66 | — | D225 | Mighty cleaving |
+| 89–94 | 88–93 | D219 | Fire resistance, greater | 67 | — | M39 | Mighty smiting |
+| 95–98 | 94–98 | D219 | Sonic resistance, greater | 68 | 57–58 | M39 | Mindfeeder |
+| 99 | 99 | — | +4 property, +1 property | 69–70 | 59–60 | M39 | Morphing8 |
+| 100 | 100 | — | +3 property, +2 property | 71 | — | M39 | Paralyzing |
+| S Synergy<br>prerequisite properties. | items | include the | value of their synergy | 72 | 61 | M40 | Power storing |
+|  |  |  |  | — | 62–64 | M40 | Precise |
+| 1 Metal | armor only. |  |  | 73 | 65–66 | M40 | Profane |
+| 2 Light armor | only. |  |  | 74 | 67–68 | M41 | Psychokinetic |
+| 3 The DM | chooses | the type of | energy for this item. | — | 69–71 | M41 | Quick loading9 |
+| 4 Can’t be | applied to | tower | shields. | 75 | — | M42 | Resounding |
+|  |  |  |  | — | 72–73 | D225 | Returning |
+|  |  |  |  | 76 | 74–75 | M42 | Revealing |
+|  |  |  |  | 77 | 76–77 | M42 | Sacred |
+|  |  |  |  | 78 | 78–79 | M42 | Screaming |
 
-| Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| --- | --- | --- | --- |
-| 01 | 01 | M36 | Illuminating |
-| 02 | 02 | M28 | Aquatic |
-| 03–04 | — | M31 | Changeling1 |
-| 05 | 03 | M34 | Everbright |
-| 06 | 04–05 | M36 | Hideaway |
-| 07 | 06–07 | M43 | Shadowstrike |
-| 08–09 | 08–09 | M43 | Sizing |
-| 10–11 | 10–11 | M43 | Slow burst |
-| — | 12–13 | M28 | Arcane might2 |
-| 12–13 | 14–15 | D224 | Bane (roll on table in DMG) |
-| 14 | — | M29 | Berserker3 |
-| 15 | 16 | M29 | Binding |
-| 16 | 17–18 | M29 | Blessed |
-| 17–18 | — | M29 | Bloodfeeding |
-| 19 | — | M29 | Bloodstone |
-| 20 | — | M30 | Brash |
-| 21 | — | M30 | Brutal surge |
-| 22 | — | M31 | Chargebreaker |
-| 23 | — | M31 | Charging |
-| 24–25 | 19–20 | M31 | Corrosive |
-| 26 | 21–22 | M32 | Deadly precision |
-| 27–28 | — | D224 | Defending |
-| 29 | — | M32 | Defensive surge |
-| 30 | 23–24 | M32 | Dessicating |
-| 31–32 | 25 | M32 | Dislocator |
-| 33 | 26–27 | M33 | Dispelling |
-| — | 28–29 | D224 | Distance |
-| 34 | 30–31 | M33 | Divine wrath |
-| 35 | — | M33 | Dragondoom |
-| — | 32–33 | M33 | Dragonhunter |
-| 36–37 | — | M34 | Eager |
-| 38–40 | 34–36 | D224 | Flaming |
-| 41–43 | 37–39 | D224 | Frost |
-| 44–45 | — | D224 | Ghost touch |
-| 46 | — | M35 | Harmonizing |
-| 47–48 | 40–41 | M36 | Heavenly burst |
-| 49 | 42–43 | M36 | Hunting |
-| 50 | 44–45 | M36 | Illusion bane |
-| 51–52 | 46–47 | M37 | Impact5 |
-| 53 | — | M37 | Impaling6 |
-| 54–57 | — | D225 | Keen7 |
-| 58 | — | D225 | Ki focus |
-| 59 | 48–49 | M38 | Knockback |
-| 60–61 | 50–51 | M38 | Lucky |
-| 62 | 52–53 | M38 | Magebane |
-| 63 | 54–55 | M38 | Maiming |
-| 64 | 56 | D225 | Merciful |
-| 65–66 | — | D225 | Mighty cleaving |
-| 67 | — | M39 | Mighty smiting |
-| 68 | 57–58 | M39 | Mindfeeder |
-| 69–70 | 59–60 | M39 | Morphing8 |
-| 71 | — | M39 | Paralyzing |
-| 72 | 61 | M40 | Power storing |
-| — | 62–64 | M40 | Precise |
-| 73 | 65–66 | M40 | Profane |
-| 74 | 67–68 | M41 | Psychokinetic |
-| — | 69–71 | M41 | Quick loading9 |
-| 75 | — | M42 | Resounding |
-| — | 72–73 | D225 | Returning |
-| 76 | 74–75 | M42 | Revealing |
-| 77 | 76–77 | M42 | Sacred |
-| 78 | 78–79 | M42 | Screaming |
+Table A–6: Random Weapon Properties
 
-| — | 80–81 | D225 | Seeking |
-| --- | --- | --- | --- |
-| 79 | 82–83 | M43 | Shattermantle |
-| 80 | — | M43 | Shielding10 |
-| 81–83 | 84–85 | D225 | Shock |
-| 84 | 86 | M43 | Soulbound |
-| 85–87 | — | D225 | Spell storing |
-| 88 | 87 | M44 | Spellstrike |
-| 89 | 88–89 | M44 | Stunning surge |
-| 90 | 90–91 | M44 | Stygian |
-| 91 | — | M44 | Sundering |
-| 92 | — | M44 | Sweeping |
-| 93 | — | D226 | Throwing |
-| 94 | 92–94 | D225 | Thundering |
-| 95 | 95–96 | M45 | Venomous |
-| 96–97 | — | D226 | Vicious |
-| 98 | 97–98 | M46 | Warning |
-| 99 | 99–100 | M46 | Weakening |
-| 100 | — | M46 | Whirling |
-| +2 Bonus |  |  |  |
-| Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 01 | — | M45 | Vanishing |
-| 02 | 01 | M38 | Manifester |
-| 03–04 | 02–04 | M28 | Acidic burstS |
-| 05–06 | 05–06 | D223 | Anarchic |
-| 07 | 07 | M28 | Aquan |
-| 08 | 08 | M28 | Auran |
-| 09–10 | 09–10 | D223 | Axiomatic |
-| 11–12 | 11–12 | M28 | Banishing |
-| 13–14 | 13–15 | M29 | Blindsighted |
-| 15–16 | — | M29 | Blurstrike |
-| 17–18 | 16–17 | M31 | Collision |
-| 19–20 | 18–19 | M31 | Consumptive |
-| 21–22 | 20–21 | M32 | Dessicating burstS |
-| 23 | 22–23 | M32 | Disarming |
-| 24–25 | 24–26 | M33 | Dislocator, greatS |
-| 26–27 | 27–28 | M33 | Dispelling, greaterS |
-| 28–29 | — | D224 | Disruption5 |
-| 30–31 | 29–30 | M33 | Domineering |
-| 32–33 | 31–33 | M33 | Doom burst |
-| 34–35 | 34–36 | M34 | Energy aura |
-| 36–37 | — | M34 | Energy surgeS,4 |
-| 38–39 | 37–38 | M34 | Enervating |
-| 40–41 | 39–40 | M35 | FiercebaneS |
-| 42–44 | 41–45 | D224 | Flaming burst |
-| 45–46 | — | M35 | Fleshgrinding7 |
-| — | 46–48 | M35 | Force |
-| 47–48 | — | M35 | Ghost strikeS |
-| 49–51 | 49–51 | D225 | Holy |
-| 52–54 | 52–56 | D225 | Icy burst |
-| 55 | 57 | M36 | Ignan |
-| 56–57 | 58–60 | M37 | Impedance |
-| 58–59 | — | M38 | Incorporeal bindingS |
-| 60–61 | 61–63 | M38 | Metalline |
-| 62–63 | 64–65 | M39 | Mindcrusher |
-| 64–65 | 66–67 | M39 | Paralytic burst |
-| 66–67 | 68–69 | M40 | Parrying |
-| 68–69 | 70–71 | M40 | Profane burstS |
-| 70–71 | 72–73 | M41 | Psibane |
-| 72–73 | 74–75 | M41 | Psychic |
-| 74–75 | 76–77 | M41 | Psychokinetic burstS |
-| 76–77 | 78–79 | M42 | Sacred burstS |
-| 78–79 | 80–82 | M42 | Screaming burstS |
-| 80–83 | 83–88 | D225 | Shocking burst |
-| 84–86 | 89–91 | M44 | StunningS |
-
-| 87–88 | 92 | M45 | Terran |
-| --- | --- | --- | --- |
-| 89–91 | 93–96 | M45 | Transmuting |
-| 92–93 | 97–98 | D226 | Unholy |
-| 94–95 | — | M45 | Vampiric |
-| 96–98 | — | D226 | Wounding |
-| 99–100 | 99–100 | — | two +1 properties |
-| +3 Bonus |  |  |  |
-| Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 01–09 | 01–12 | M40 | Prismatic burst |
-| 10–17 | 13–23 | M30 | Bodyfeeder |
-| 18–25 | 24–32 | M31 | Cursespewing |
-| 26–32 | — | M34 | Ethereal reaver |
-| 33–39 | — | M36 | Holy surgeS |
-| 40–47 | 33–45 | M37 | Implacable |
-| 48–54 | — | M39 | Necrotic focus |
-| 55–57 | 46–53 | M43 | Soulbound, greaterS |
-| 58–61 | 54–59 | M44 | SoulbreakerS |
-| 62–66 | 60–64 | M44 | SouldrinkingS |
-| 67–76 | 65–78 | D225 | Speed |
-| 77–84 | — | M45 | Unholy surgeS |
-| 85–92 | 79–89 | M37 | Illusion theftS |
-| 93–100 | 90–100 | — | +2 property, +1 property |
-| +4 Bonus |  |  |  |
-| Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 01–19 | 01–31 | D224 | Brilliant energy |
-| 20–41 | — | D224 | Dancing |
-| 42–64 | 32–61 | — | +3 property, +1 property |
-| 65–83 | 62–82 | — | +2 property, +2 property |
-| 84–100 | 83–100 | — | +2 property, two +1 properties |
-| +5 Bonus |  |  |  |
-| Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 01–20 | — | D226 | Vorpal11 |
-| 21–40 | 01–38 | — | +4 property, +1 property |
-| 41–60 | 39–71 | — | +3 property, +2 property |
-| 61–80 | 72–91 | — | two +2 properties, +1 property |
-| 81–100 | 92–100 | — | +2 property, three +1 properties |
-| S Synergy<br>prerequisite properties. | items include | the | value of their synergy |
-| 1 Spears, | shortspears, | or | longspears only. |
-| 2 Bows only | (not | crossbows). |  |
-| 3 Two-handed | weapons | only. |  |
-| 4 The DM | chooses | the type of | energy for this item. |
-| 5 Bludgeoning | weapons | only. |  |
-| 6 Piercing | weapons | only. |  |
-| 7 Piercing | or slashing | weapons | only. |
-| 8 Melee or | thrown | weapons | only. |
-| 9 Crossbows | only |  |  |
-| 10 Light | weapons | only. |  |
-| 11 Slashing | weapons | only. |  |
+| — | 80–81 | D225 | Seeking | 87–88 | 92 | M45 | Terran |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 79 | 82–83 | M43 | Shattermantle | 89–91 | 93–96 | M45 | Transmuting |
+| 80 | — | M43 | Shielding10 | 92–93 | 97–98 | D226 | Unholy |
+| 81–83 | 84–85 | D225 | Shock | 94–95 | — | M45 | Vampiric |
+| 84 | 86 | M43 | Soulbound | 96–98 | — | D226 | Wounding |
+| 85–87 | — | D225 | Spell storing | 99–100 | 99–100 | — | two +1 properties |
+| 88 | 87 | M44 | Spellstrike | +3 Bonus |  |  |  |
+| 89 | 88–89 | M44 | Stunning surge |  |  |  |  |
+|  |  |  |  | Melee<br>d% | Ranged<br>d% | Page | Item Name |
+| 90 | 90–91 | M44 | Stygian |  |  |  |  |
+| 91 | — | M44 | Sundering |  |  |  |  |
+|  |  |  |  | 01–09 | 01–12 | M40 | Prismatic burst |
+| 92 | — | M44 | Sweeping |  |  |  |  |
+|  |  |  |  | 10–17 | 13–23 | M30 | Bodyfeeder |
+| 93 | — | D226 | Throwing |  |  |  |  |
+|  |  |  |  | 18–25 | 24–32 | M31 | Cursespewing |
+| 94 | 92–94 | D225 | Thundering |  |  |  |  |
+|  |  |  |  | 26–32 | — | M34 | Ethereal reaver |
+| 95 | 95–96 | M45 | Venomous |  |  |  |  |
+|  |  |  |  | 33–39 | — | M36 | Holy surgeS |
+| 96–97 | — | D226 | Vicious |  |  |  |  |
+|  |  |  |  | 40–47 | 33–45 | M37 | Implacable |
+| 98 | 97–98 | M46 | Warning |  |  |  |  |
+|  |  |  |  | 48–54 | — | M39 | Necrotic focus |
+| 99 | 99–100 | M46 | Weakening |  |  |  |  |
+|  |  |  |  | 55–57 | 46–53 | M43 | Soulbound, greaterS |
+| 100 | — | M46 | Whirling |  |  |  |  |
+|  |  |  |  | 58–61 | 54–59 | M44 | SoulbreakerS |
+| +2 Bonus |  |  |  |  |  |  |  |
+|  |  |  |  | 62–66 | 60–64 | M44 | SouldrinkingS |
+| Melee<br>d% | Ranged<br>d% | Page | Item Name | 67–76 | 65–78 | D225 | Speed |
+|  |  |  |  | 77–84 | — | M45 | Unholy surgeS |
+| 01 | — | M45 | Vanishing | 85–92 | 79–89 | M37 | Illusion theftS |
+| 02 | 01 | M38 | Manifester | 93–100 | 90–100 | — | +2 property, +1 property |
+| 03–04 | 02–04 | M28 | Acidic burstS | +4 Bonus |  |  |  |
+| 05–06 | 05–06 | D223 | Anarchic |  |  |  |  |
+|  |  |  |  | Melee<br>d% | Ranged<br>d% | Page | Item Name |
+| 07 | 07 | M28 | Aquan |  |  |  |  |
+| 08 | 08 | M28 | Auran |  |  |  |  |
+|  |  |  |  | 01–19 | 01–31 | D224 | Brilliant energy |
+| 09–10 | 09–10 | D223 | Axiomatic |  |  |  |  |
+|  |  |  |  | 20–41 | — | D224 | Dancing |
+| 11–12 | 11–12 | M28 | Banishing |  |  |  |  |
+|  |  |  |  | 42–64 | 32–61 | — | +3 property, +1 property |
+| 13–14 | 13–15 | M29 | Blindsighted |  |  |  |  |
+|  |  |  |  | 65–83 | 62–82 | — | +2 property, +2 property |
+| 15–16 | — | M29 | Blurstrike |  |  |  |  |
+|  |  |  |  | 84–100 | 83–100 | — | +2 property, two +1 properties |
+| 17–18 | 16–17 | M31 | Collision |  |  |  |  |
+|  |  |  |  | +5 Bonus |  |  |  |
+| 19–20 | 18–19 | M31 | Consumptive |  |  |  |  |
+| 21–22 | 20–21 | M32 | Dessicating burstS | Melee<br>d% | Ranged<br>d% | Page | Item Name |
+| 23 | 22–23 | M32 | Disarming |  |  |  |  |
+| 24–25 | 24–26 | M33 | Dislocator, greatS | 01–20 | — | D226 | Vorpal11 |
+| 26–27 | 27–28 | M33 | Dispelling, greaterS | 21–40 | 01–38 | — | +4 property, +1 property |
+| 28–29 | — | D224 | Disruption5 | 41–60 | 39–71 | — | +3 property, +2 property |
+| 30–31 | 29–30 | M33 | Domineering | 61–80 | 72–91 | — | two +2 properties, +1 property |
+| 32–33 | 31–33 | M33 | Doom burst | 81–100 | 92–100 | — | +2 property, three +1 properties |
+| 34–35 | 34–36 | M34 | Energy aura | S Synergy<br>prerequisite properties. | items include | the | value of their synergy |
+| 36–37 | — | M34 | Energy surgeS,4 |  |  |  |  |
+| 38–39 | 37–38 | M34 | Enervating | 1 Spears, | shortspears, | or | longspears only. |
+| 40–41 | 39–40 | M35 | FiercebaneS | 2 Bows only | (not | crossbows). |  |
+| 42–44 | 41–45 | D224 | Flaming burst | 3 Two-handed | weapons | only. |  |
+| 45–46 | — | M35 | Fleshgrinding7 | 4 The DM | chooses | the type of | energy for this item. |
+| — | 46–48 | M35 | Force | 5 Bludgeoning | weapons | only. |  |
+| 47–48 | — | M35 | Ghost strikeS | 6 Piercing | weapons | only. |  |
+| 49–51 | 49–51 | D225 | Holy | 7 Piercing | or slashing | weapons | only. |
+| 52–54 | 52–56 | D225 | Icy burst | 8 Melee or | thrown | weapons | only. |
+| 55 | 57 | M36 | Ignan | 9 Crossbows | only |  |  |
+| 56–57 | 58–60 | M37 | Impedance | 10 Light | weapons | only. |  |
+| 58–59 | — | M38 | Incorporeal bindingS | 11 Slashing | weapons | only. |  |
+| 60–61 | 61–63 | M38 | Metalline |  |  |  |  |
+| 62–63 | 64–65 | M39 | Mindcrusher |  |  |  |  |
+| 64–65 | 66–67 | M39 | Paralytic burst |  |  |  |  |
+| 66–67 | 68–69 | M40 | Parrying |  |  |  |  |
+| 68–69 | 70–71 | M40 | Profane burstS |  |  |  |  |
+| 70–71 | 72–73 | M41 | Psibane |  |  |  |  |
+| 72–73 | 74–75 | M41 | Psychic |  |  |  |  |
+| 74–75 | 76–77 | M41 | Psychokinetic burstS |  |  |  |  |
+| 76–77 | 78–79 | M42 | Sacred burstS |  |  |  |  |
+| 78–79 | 80–82 | M42 | Screaming burstS |  |  |  |  |
+| 80–83 | 83–88 | D225 | Shocking burst |  |  |  |  |
+| 84–86 | 89–91 | M44 | StunningS |  |  |  |  |
 
 # M
 

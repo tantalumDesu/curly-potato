@@ -18,6 +18,16 @@ FULL = -1  # column value for lines that cross the gutter
 LEFT, RIGHT = 0, 1
 MIN_COLUMN_WORDS = 8  # words needed on each side before a gutter is believed
 
+# A fallback gutter search keyed on aligned row edges rather than on empty space.
+SEAM_EDGE_SHARE = 0.30  # share of rows whose edges must align at a seam
+SEAM_SIDE_SHARE = 0.25  # share of the page's words each side of a seam must hold
+SEAM_INK_WIDTH = 60.0  # points of text a side must average to count as a column
+SEAM_SPAN_SHARE = 0.40  # share of the page's height a seam must run down
+SEAM_SEGMENT_SHARE = 0.30  # share of rows allowed to be segmented beside a seam
+SEAM_MIN_WIDTH = 6.0  # narrowest gutter an edge pair can be; no 12pt floor
+SEAM_MAX_WIDTH = 40.0  # widest
+EDGE_JITTER = 1  # points two rows' same edge may differ by and still be one edge
+
 
 def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[float, float]]:
     """Return (left_edge, right_edge) of the page's column gutter, or None.
@@ -41,6 +51,10 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
     contiguous block of several spanning rows: a lone wide row is as likely
     to be a heading or a table row on a single-column page, whose own column
     gaps must never be taken for a gutter.
+
+    As a last resort ``_seam_gutter`` looks for a gutter in a different way, by
+    where the rows' edges align rather than where ink is absent, because a real
+    gutter can be broken into unbelievable fragments by a few overhanging lines.
     """
     if len(words) < 2 * MIN_COLUMN_WORDS:
         return None
@@ -48,23 +62,187 @@ def detect_gutter(words: list[Word], min_gap: float = 12.0) -> Optional[tuple[fl
         found = _find_gutter(words, min_gap, strict)
         if found is not None:
             return found
+    # A full-width banner defeats the search above, and a block of them defeats it
+    # repeatedly: retry with those rows ignored, since they band-split anyway.
     spanning = _mid_spanning_rows(words)
-    if not spanning or len(spanning) * 2 > len({_row_of(w) for w in words}):
+    if spanning and len(spanning) * 2 <= len({_row_of(w) for w in words}):
+        rows = sorted(spanning)
+        block = widest = 1
+        for a, b in zip(rows, rows[1:]):
+            block = block + 1 if b - a <= 12 else 1
+            widest = max(widest, block)
+        if widest >= 4:
+            rest = [w for w in words if _row_of(w) not in spanning]
+            for strict in (True, False):
+                found = _find_gutter(rest, min_gap, strict)
+                if found is not None:
+                    return found
+    # Nothing crossed a believable band. Try the edges of the ink instead.
+    return _seam_gutter(words)
+
+
+def _row_intervals(words: list[Word]) -> dict[int, list[tuple[float, float]]]:
+    """Merged x-intervals per text row, as ``_find_gutter`` groups them.
+
+    Words in one row merge into a run when they are within a point of each other,
+    so the runs are the pieces of a line that a gutter could fall between.
+    """
+    by_row: dict[int, list[Word]] = {}
+    for w in words:
+        by_row.setdefault(_row_of(w), []).append(w)
+    out: dict[int, list[tuple[float, float]]] = {}
+    for row, ws in by_row.items():
+        ws.sort(key=lambda w: w.x0)
+        merged: list[list[float]] = []
+        for w in ws:
+            if merged and w.x0 <= merged[-1][1] + 1:
+                merged[-1][1] = max(merged[-1][1], w.x1)
+            else:
+                merged.append([w.x0, w.x1])
+        out[row] = [(a, b) for a, b in merged]
+    return out
+
+
+def _edge_rows(intervals: dict[int, list[tuple[float, float]]], which: int) -> dict[int, set]:
+    """Rows whose interior gaps end (``which`` 0) or begin (1) at each x.
+
+    Only gaps of a plausible gutter width count, and each row is listed once per
+    nearby position so an edge that lands a fraction of a point off in some line
+    still piles up with the others.
+    """
+    out: dict[int, set] = {}
+    for row, iv in intervals.items():
+        for prev, nxt in zip(iv, iv[1:]):
+            if not SEAM_MIN_WIDTH <= nxt[0] - prev[1] <= SEAM_MAX_WIDTH:
+                continue
+            x = prev[1] if which == 0 else nxt[0]
+            bucket = round(x)
+            for pos in range(bucket - EDGE_JITTER, bucket + EDGE_JITTER + 1):
+                out.setdefault(pos, set()).add(row)
+    return out
+
+
+def _seam_gutter(words: list[Word]) -> Optional[tuple[float, float]]:
+    """Fallback column search: find where rows' edges align, not where ink is absent.
+
+    ``_find_gutter`` asks a page *where is there a band, ``min_gap`` wide, that
+    nothing crosses*, and a genuine gutter can fail that test. Complete Divine
+    page 27 has a clean 18 pt gutter whose right flank is overhung by the
+    small-caps sidebar headings REQUIREMENTS and CLASS SKILLS, beginning 10 pt
+    into it: that breaks the band into runs of 9 and 3 pt, neither believable, so
+    the page was never split. Its two prose columns were then read as one stream —
+    and the borderless-table reader took the column gap for a table column and
+    fabricated a header out of half a stat block and half a sidebar.
+
+    This asks a different question: a column boundary is where many rows *stop*
+    and many rows *begin* at the same place. Word spaces are interior gaps too,
+    but they land at a different x in every line, so they never pile up — and
+    because the evidence is alignment rather than width, the test does not care
+    how narrow the gutter is.
+
+    A pile-up alone is not enough: a contents page's dot leaders and a stat
+    block's label column both align, and cutting such a page in two would
+    interleave its rows. So both sides must also look like columns of text — a
+    substantial share of the page's words, of its ink width per row, running down
+    most of the page. Prose does; a page-number column, a label column or a
+    leader run does not.
+    """
+    if len(words) < 4 * MIN_COLUMN_WORDS:
         return None
-    rows = sorted(spanning)
-    block = 1
-    for a, b in zip(rows, rows[1:]):
-        block = block + 1 if b - a <= 12 else 1
-        if block >= 4:
-            break
-    else:
+    intervals = _row_intervals(words)
+    n_rows = len(intervals)
+    if n_rows < 8:
         return None
-    rest = [w for w in words if _row_of(w) not in spanning]
-    for strict in (True, False):
-        found = _find_gutter(rest, min_gap, strict)
-        if found is not None:
-            return found
-    return None
+    x0 = min(w.x0 for w in words)
+    x1 = max(w.x1 for w in words)
+    width = x1 - x0
+    if width <= 0:
+        return None
+    lo_mid, hi_mid = x0 + 0.3 * width, x0 + 0.7 * width
+    ends = _edge_rows(intervals, 0)
+    starts = _edge_rows(intervals, 1)
+    tops = {_row_of(w): w.top for w in words}
+
+    need = max(4, int(SEAM_EDGE_SHARE * n_rows))
+    best: Optional[tuple[int, float]] = None
+    seam: Optional[tuple[float, float]] = None
+    for a, left_rows in ends.items():
+        if len(left_rows) < need or not lo_mid - 1 <= a <= hi_mid + 1:
+            continue
+        for b in range(a + int(SEAM_MIN_WIDTH), min(a + int(SEAM_MAX_WIDTH) + 1, int(hi_mid) + 1)):
+            right_rows = starts.get(b)
+            if right_rows is None or len(right_rows) < need:
+                continue
+            if not _columns_beside(words, a, b):
+                continue
+            if not _sides_are_columns(intervals, a, b):
+                continue
+            if not _seam_runs_down_page(left_rows | right_rows, tops):
+                continue
+            align = min(len(left_rows), len(right_rows))
+            if best is None or (align, b - a) > best:
+                best = (align, float(b - a))
+                seam = (float(a), float(b))
+    return seam
+
+
+def _sides_are_columns(intervals: dict[int, list[tuple[float, float]]], a: float, b: float) -> bool:
+    """Is each side of the seam one column of text, rather than a run of cells?
+
+    A prose column carries almost no gap of gutter width inside itself: word spaces
+    are a few points, and only a line that ends a paragraph leaves a wide one. A row
+    of a table has a gap at every cell boundary, so on a page that is really one
+    wide table most rows are segmented several times over — and cutting there would
+    scatter each row's cells across two columns. Tome of Battle's class tables are
+    exactly that shape, and this is what keeps them whole.
+    """
+    if not intervals:
+        return False
+    segmented = 0
+    for iv in intervals.values():
+        gaps = sum(
+            1
+            for (_x1, y1), (x2, _y2) in zip(iv, iv[1:])
+            if x2 - y1 >= SEAM_MIN_WIDTH and (x2 <= a + 1 or y1 >= b - 1)
+        )
+        if gaps >= 2:
+            segmented += 1
+    return segmented <= SEAM_SEGMENT_SHARE * len(intervals)
+
+
+def _columns_beside(words: list[Word], a: float, b: float) -> bool:
+    """Do both sides of a candidate seam carry a column of text, not a strip?"""
+    left = [w for w in words if w.x1 <= a + 1]
+    right = [w for w in words if w.x0 >= b - 1]
+    if len(left) < SEAM_SIDE_SHARE * len(words) or len(right) < SEAM_SIDE_SHARE * len(words):
+        return False
+    return min(_mean_row_width(left), _mean_row_width(right)) >= SEAM_INK_WIDTH
+
+
+def _mean_row_width(words: list[Word]) -> float:
+    """Average horizontal ink a set of words lays down in the rows it occupies."""
+    spans: dict[int, list[float]] = {}
+    for w in words:
+        row = _row_of(w)
+        lo, hi = spans.get(row, (w.x0, w.x1))
+        spans[row] = (min(lo, w.x0), max(hi, w.x1))
+    if not spans:
+        return 0.0
+    return sum(hi - lo for lo, hi in spans.values()) / len(spans)
+
+
+def _seam_runs_down_page(rows: set, tops: dict[int, float]) -> bool:
+    """Is the seam there across the page's height, rather than in one block?
+
+    A table or a caption sitting in the middle of a page aligns its own rows and
+    nothing else; a column boundary holds from the first line to the last.
+    """
+    ys = [tops[r] for r in rows if r in tops]
+    if len(ys) < 4:
+        return False
+    all_y = sorted(tops.values())
+    extent = all_y[-1] - all_y[0] if all_y else 0.0
+    return extent <= 0 or (max(ys) - min(ys)) >= SEAM_SPAN_SHARE * extent
 
 
 def _row_of(w: Word) -> int:

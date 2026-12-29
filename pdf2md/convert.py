@@ -28,7 +28,7 @@ from pdfplumber.utils.exceptions import PdfminerException
 
 from .cleanup import is_front_matter, strip_contents, strip_front_toc_tail, strip_running_text
 from .footnotes import DEF_RE, OR_COMPARATIVE_RE, normalize_label
-from .layout import ReadingOrder, detect_gutter, group_columns, regroup_full_bands
+from .layout import LEFT, ReadingOrder, detect_gutter, group_columns, regroup_full_bands
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
 from .strips import read_strips
@@ -42,6 +42,7 @@ from .tables import (
     find_indexed_tables,
     find_ruled_tables,
     render_table,
+    stitch_straddle_halves,
 )
 from .text import (
     BULLET_RE,
@@ -132,6 +133,7 @@ class _Block:
     level: int = 0
     table: Optional[TableBlock] = None
     text: str = ""  # pre-rendered Markdown (kind == "markdown")
+    caption: str = ""  # lines to print directly above a table
     footnote_scope: Optional[tuple] = None  # source whose notes this block's markers cite first
 
 
@@ -779,6 +781,15 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
                 [ln for ln in grp if id(ln) not in fused], body
             ):
                 aligned.append((g, res))
+    # A table wider than one column is found as two fragments, one per column;
+    # reunite them before their notes and blocks are read, so the page carries
+    # one table where the book printed one.
+    aligned, stray_bands = stitch_straddle_halves(aligned, pr.gutter, text_lines, body)
+    if strays := [ln for ln in text_lines if id(ln) in stray_bands]:
+        # The bands were stranded in the half's column; read them with the table.
+        for ln in strays:
+            ln.side = LEFT
+        text_lines.sort(key=lambda ln: order.key_line(ln))
     consumed: set = set()
     for _, a in aligned:
         consumed |= a.line_ids
@@ -855,7 +866,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         tb = a.table
         key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])  # the column it was searched in
         blocks.append(_Block(kind="table", top=tb.bbox[1], bottom=tb.bbox[3], table=tb, order=key,
-                             footnote_scope=("table", id(tb))))
+                             caption=a.caption, footnote_scope=("table", id(tb))))
     blocks.extend(indexed_blocks)
     blocks.extend(sidebar_tables)
     for bbox, text in matrix_blocks:
@@ -1745,6 +1756,8 @@ def _assemble(layouts: list[_Layout], opts: Options) -> str:
                 rendered = render_table(
                     b.table, lambda marker, _r=resolve, _s=scopes: _r(marker, _s)
                 )
+                if b.caption:  # a header band the table's halves left on the page
+                    chunks.append(("para", b.caption))
                 chunks.append(("table", rendered))
             elif b.kind == "markdown":
                 text = b.text

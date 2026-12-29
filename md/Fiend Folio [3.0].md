@@ -3213,7 +3213,7 @@ The maurezhi can reach a maximum of 20 Hit Dice through advancement. Its damage 
 | 10–14 | 20/+2 | 21 | 11 |
 | 15–19 | 20/+2 | 22 | 12 |
 | 20 | 30/+3 | 23 | 13 |
-| Paralysis<br>or bite attack must succeed on a Fortitude save (DC 10 + | (Ex): Any | creature hit by a |  |
+| Paralysis<br>or bite attack must succeed on a Fortitude save (DC 10 + | (Ex): Any | creature hit by a | maurezhi’s claw |
 
 1/2 maurezhi’s HD + maurezhi’s Con modifier) or be paralyzed for 1d6+4 minutes.
 
@@ -4265,7 +4265,7 @@ Rock Catching (Ex): A normal fensir can catch Small, Medium-size, or Large rocks
 | Medium-size | 20 |
 | Large | 25 |
 | Huge | 30 |
-| Spell-Like Abilities:<br>will —transmute<br>mud to rock,<br>transmute<br>rock to |  |
+| Spell-Like Abilities:<br>will —transmute<br>mud to rock,<br>transmute<br>rock to | At |
 
 Rakka mud. Caster level 9th; save DC 8 (normal fensir) or 9 (rakka) + spell level.
 
@@ -6119,7 +6119,7 @@ Attacks and Damage: A huecuva retains all the attacks of the base creature and a
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Special Attacks:<br>attacks of the base creature. In addition, huecuvas expose | A |
+| Special Attacks:<br>attacks of the base creature. In addition, huecuvas expose | A huecuva retains all the special |
 
 any victims hit with a natural attack to a deadly disease known as huecuva blight.
 
@@ -7767,8 +7767,6 @@ Fast Healing (Ex): A maelephant regains lost hit points at the rate of 2 per rou
 
 Scent (Ex): A maelephant can detect approaching enemies, sniff out hidden foes, and track by sense of smell.
 
-MAUGS AND TOMEANDBLOOD that Tome and Blood introduces several sorcerer/wizard spells that that maugs should make use of: repair minor damage, repair light damage, your repair moderate damage, repair serious damage, and repair critical create damage. These spells work like the corresponding cure spells, except from
-
 # MAUG
 
 Large Construct (Extraplanar)
@@ -7825,7 +7823,7 @@ Maugs are tireless soldiers in search of battle. These constructs from Acheron a
 
 Maugs are hulking constructs of stone standing more than 9 feet tall and weighing almost 1,500 pounds. Their
 
-they are arcane spells that repair damage only to a construct has at least 1 hit point remaining. If you use Tome and Blood in campaign, there is no reason that maug spellcasters shouldn’t potions or wands with repair spells to facilitate their recovery damage.
+MAUGS AND TOMEANDBLOOD Tome and Blood introduces several sorcerer/wizard spells that maugs should make use of: repair minor damage, repair light damage, repair moderate damage, repair serious damage, and repair critical damage. These spells work like the corresponding cure spells, except that they are arcane spells that repair damage only to a construct that has at least 1 hit point remaining. If you use Tome and Blood in your campaign, there is no reason that maug spellcasters shouldn’t create potions or wands with repair spells to facilitate their recovery from damage.
 
 steel-gray bodies are cut from the pitiless stone of Acheron into massive, humanoid forms. Most maugs carry Huge two-bladed swords forged in the harsh foundries of their home plane and wear heavy iron breastplates of the same origin. A number of maugs are modified with grafts of stone and metal.
 
@@ -8545,11 +8543,7 @@ Steal Eyes (Ex): Once an opponent has been grappled for 1 round, an ocularon can
 
 All-Around Vision (Ex): An ocularon can see in all directions at once. Because of this, it has a +4 racial bonus on Search and Spot checks, and it cannot be flanked. An ocularon only benefits from this ability when it has eyes attached to its tendrils.
 
-Blindsight (Ex): An ocularon is effectively blind, but it maneuvers and fights as well as a sighted creature by using its other senses (mostly hearing and scent, but also by noticing vibration and other environmental clues). This ability enables it to discern objects and creatures within 80 feet. The ocularon usually does not need to make Spot or Listen checks to notice creatures within range of its blindsight. The ocularon relies on its blindsight only if it runs
-
-OPHIDIANS IN A FORGOTTEN REALMS Wyrms CAMPAIGN there Ophidians originated in the Forest of Wyrms, though they do not were live that close to human civilization anymore. According to yuan-ti only history, the ophidians descend from a human tribe from the Shining bites. Plains that devoted itself to a snake cult. Believing in the ultimate occasionally superiority of serpentkind, these humans entered the Forest of almost
-
-out of eyes attached to its tendrils, which negates its allaround vision.
+Blindsight (Ex): An ocularon is effectively blind, but it maneuvers and fights as well as a sighted creature by using its other senses (mostly hearing and scent, but also by noticing vibration and other environmental clues). This ability enables it to discern objects and creatures within 80 feet. The ocularon usually does not need to make Spot or Listen checks to notice creatures within range of its blindsight. The ocularon relies on its blindsight only if it runs out of eyes attached to its tendrils, which negates its allaround vision.
 
 Regeneration (Ex): An ocularon takes normal damage from silver and keen weapons. Attack forms that don’t deal hit point damage ignore regeneration, and an ocularon does not restore hit points lost from starvation, thirst, or suffocation.
 
@@ -8603,7 +8597,9 @@ Advancement: 4–5 HD (Medium-size); 6–9 HD (Large)
 
 Malicious but servile, ophidians are a reptilian race most commonly found as slaves of the yuan-ti. They look like large snakes with humanoid arms and hands, and they have tails that are short and stunted in proportion to their bodies. Their scales are typically mottled green and yellow, with brown, black, and red sometimes appearing in certain individuals. Their scales naturally change color to help the creatures blend into wooded or subterranean surroundings.
 
-in search of relics from the yuan-ti kingdom that flourished in ancient times. Unleashing a powerful artifact, these humans transformed into serpent people and passed the curse on—not to their children, but also to the unfortunate victims of their They are now found primarily in the Serpent Hills, but they appear anywhere snakes are found—which is to say anywhere.
+OPHIDIANS IN A FORGOTTEN REALMS CAMPAIGN Ophidians originated in the Forest of Wyrms, though they do not live that close to human civilization anymore. According to yuan-ti history, the ophidians descend from a human tribe from the Shining Plains that devoted itself to a snake cult. Believing in the ultimate superiority of serpentkind, these humans entered the Forest of
+
+Wyrms in search of relics from the yuan-ti kingdom that flourished there in ancient times. Unleashing a powerful artifact, these humans were transformed into serpent people and passed the curse on—not only to their children, but also to the unfortunate victims of their bites. They are now found primarily in the Serpent Hills, but they occasionally appear anywhere snakes are found—which is to say almost anywhere.
 
 Ophidians speak Common and Yuan-Ti, and some learn Draconic as well.
 
@@ -13234,17 +13230,13 @@ Invulnerability (Ex): A zodar is impervious to all attacks except those from blu
 
 Wish (Su): Once per year, a zodar can alter reality as if it had just cast a wish spell as a sorcerer of the same level as its Hit Dice. None has ever been known to actually use this ability more than once in a century. Even when the effect of the wish is of great importance, it is likely to be subtle and largely unrecognized as the work of the zodar.
 
-APPENDIX 1: CLASS SKILLS
+# APPENDIX 1: PRESTIGE CLASSES
 
-# PRESTIGE CLASSES
-
-This appendix showcases a variety of fiend-focused prestige classes. They present interesting and diverse opportunities for outsiders with the evil subtype. Skill Points at Each Level: 2 + Int modifier.
-
-CLASS FEATURES
+This appendix showcases a variety of fiend-focused prestige classes. They present interesting and diverse opportunities for outsiders with the evil subtype.
 
 # FIEND OF BLASPHEMY
 
-Mortal creatures seem to have an innate drive to offer worship to deities and form associations of a religious nature. Weapon and Armor Proficiency: Fiends of blasphemy The fiend of blasphemy is a master of the infernal art of perverting this natural desire and turning it toward the corrupt veneration of fiendish masters. Adept at exploiting mortal weaknesses, a fiend of blasphemy forms a diabolical cult whose members are hopelessly bound to the fiend, to the eventual damnation of their souls.
+Mortal creatures seem to have an innate drive to offer worship to deities and form associations of a religious nature. The fiend of blasphemy is a master of the infernal art of perverting this natural desire and turning it toward the corrupt veneration of fiendish masters. Adept at exploiting mortal weaknesses, a fiend of blasphemy forms a diabolical cult whose members are hopelessly bound to the fiend, to the eventual damnation of their souls.
 
 As the name suggests, only fiends can acquire and advance in the fiend of blasphemy prestige class. Some can qualify without any levels in other classes at all, while others gain levels, usually as clerics, before joining the prestige class. Some fiendish sorcerers and bards, and occasionally wizards as well, use powers of illusion and enchantment to help them deceive mortals and lure them into blasphemous cults. Martial-minded fiends, with levels as fighters, rangers, or barbarians, occasionally form cults made up of brigands, pirates, or mercenaries.
 
@@ -13252,7 +13244,7 @@ Fiends of blasphemy almost always work alone. Their ultimate purpose is to drive
 
 Hit Die: d8.
 
-REQUIREMENTS To qualify to become a fiend of blasphemy, a character must fulfill the following criteria. Blood Oath (Su): A fiend of blasphemy has the ability to
+REQUIREMENTS To qualify to become a fiend of blasphemy, a character must fulfill the following criteria.
 
 Race: Outsider with the evil subtype.
 
@@ -13264,29 +13256,43 @@ Feats: Leadership.
 
 Special: Must have at least one spell-like ability that duplicates a spell effect of 4th level or higher.
 
-Table A1–1: The Fiend of Blasphemy gain no proficiency with any weapons, armor, or shields.
+Table A1–1: The Fiend of Blasphemy
 
-| Class | Base | Fort | Ref | Will |  |  | ——— Spells | per | Day ——— |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th | 5th |
-| 1st | +0 | +2 | +2 | +2 | Blood oath, locate cultist,<br>undetectable alignment | 0+1 | — | — | — | — |
-| 2nd | +1 | +3 | +3 | +3 | Transfer spell-like ability | 1+1 | 0+1 | — | — | — |
-| 3rd | +2 | +3 | +3 | +3 | Sponsor worshiper | 1+1 | 1+1 | 0+1 | — | — |
-| 4th | +3 | +4 | +4 | +4 | Scry on cultist, torture cultist | 1+1 | 1+1 | 1+1 | 0+1 | — |
-| 5th | +3 | +4 | +4 | +4 | Mind shielding | 2+1 | 1+1 | 1+1 | 1+1 | 0+1 |
-| 6th | +4 | +5 | +5 | +5 | Kill cultist | 2+1 | 2+1 | 1+1 | 1+1 | 1+1 |
+| Class | Base | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +0 | +2 | +2 | +2 | Blood oath,<br>undetectable |
+| 2nd | +1 | +3 | +3 | +3 | Transfer |
+| 3rd | +2 | +3 | +3 | +3 | Sponsor |
+| 4th | +3 | +4 | +4 | +4 | Scry on |
+
+| 5th | +3 | +4 | +4 | +4 | Mind |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +5 | +5 | +5 | Kill cultist |
+
+CLASS SKILLS The fiend of blasphemy’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Diplomacy (Cha), Disguise (Cha), Knowledge (religion) (Int), Listen (Wis), Search (Int), Sense Motive (Wis), Spellcraft (Int), and Spot (Wis).
+
+Skill Points at Each Level: 2 + Int modifier.
+
+CLASS FEATURES The following are class features of the fiend of blasphemy prestige class.
+
+Weapon and Armor Proficiency: Fiends of blasphemy gain no proficiency with any weapons, armor, or shields.
 
 Spells: Beginning at 1st level, a fiend of blasphemy gains the ability to cast a small number of divine spells. To cast a spell, the fiend of blasphemy must have a Wisdom score of at least 10 + the spell’s level, so a fiend of blasphemy with a Wisdom of 10 or lower cannot cast these spells. Fiend of blasphemy bonus spells are based on Wisdom, and saving throws against these spells have a DC of 10 + spell level + the fiend’s Wisdom modifier (if any). When the fiend gets 0 spells of a given level, such as 0 1stlevel spells at 1st level, the fiend of blasphemy gets only bonus spells (in addition to a domain spell slot, which it receives at every spell level). A fiend of blasphemy without a bonus spell for that level cannot yet cast a spell of that level except for its domain spell. The fiend of blasphemy’s spell list appears below. A fiend of blasphemy prepares and casts spells just as a cleric does.
 
-A fiend of blasphemy gains access to two of its patron deity’s domains. A fiend of blasphemy can choose prestige
+A fiend of blasphemy gains access to two of its patron deity’s domains. A fiend of blasphemy can choose prestige domains (described in Defenders of the Faith) offered by its deity. As with a cleric, each domain gives the fiend access to a domain spell at each spell level as well as a granted power. The fiend prepares one or the other of the available domain spells at each spell level each day.
 
-The fiend of blasphemy’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Diplomacy (Cha), Disguise (Cha), Knowledge (religion) (Int), Listen (Wis), Search (Int), Sense Motive (Wis), Spellcraft (Int), and Spot (Wis).
+Blood Oath (Su): A fiend of blasphemy has the ability to perform a ritual of initiation that binds cult members to the fiend’s service. The ritual forges a magical, mental bond between the fiend and those mortals who participate. It requires one day of preparation, during which time the fiend must meditate and ready a room in which the ritual will take place. The ritual itself lasts for 2 hours, plus an additional 10 minutes per mortal initiate. If either the preparation or the ritual is interrupted, the process is ruined and the fiend must start again.
 
-The following are class features of the fiend of blasphemy prestige class.
+——— Spells per Day ———
 
-domains (described in Defenders of the Faith) offered by its deity. As with a cleric, each domain gives the fiend access to a domain spell at each spell level as well as a granted power. The fiend prepares one or the other of the available domain spells at each spell level each day.
+1st 2nd 3rd 4th 5th locate cultist, 0+1 — — — — alignment spell-like ability 1+1 0+1 — — — worshiper 1+1 1+1 0+1 — — cultist, torture cultist 1+1 1+1 1+1 0+1 —
 
-perform a ritual of initiation that binds cult members to the fiend’s service. The ritual forges a magical, mental bond between the fiend and those mortals who participate. It requires one day of preparation, during which time the fiend must meditate and ready a room in which the ritual will take place. The ritual itself lasts for 2 hours, plus an additional 10 minutes per mortal initiate. If either the preparation or the ritual is interrupted, the process is ruined and the fiend must start again.
+| 2+1 | 1+1 | 1+1 | 1+1 | 0+1 |
+| --- | --- | --- | --- | --- |
+| 2+1 | 2+1 | 1+1 | 1+1 | 1+1 |
+
+shielding
 
 All creatures in the room (and no more than 60 feet away from the fiend of blasphemy) when the ritual begins or that enter that area during the ritual must make a Will save (DC 10 + fiend’s class level + fiend’s Cha modifier) or be affected as if by an enthrall spell. Willing participants in the ritual receive a –4 penalty on this saving throw, while hostile onlookers receive a +4 bonus.
 
@@ -13495,31 +13501,35 @@ Possess Noncontinuous Object (Su): At 5th level, a fiend of possession can use i
 
 Control Creature (Su): At 6th level, a fiend of possession gains the ability to exert direct control over a creature it is possessing. Attempting to establish control is a standard action for the fiend. The victim must make a Will
 
-saving throw each round until the fiend abandons the attempt, or the victim fails a saving throw and the fiend gains control, or the victim makes three consecutive successful saves, indicating that the fiend cannot control the victim that day (though it remains in possession of the victim). Each round of struggle, the victim can take only a AND SYMBIONTS single move or attack action. Once the fiend gains control, it automatically maintains it for a number of rounds equal to its class level (6) + its Charisma modifier, + 1 for each previous occasion on which it has controlled this host. When this time elapses, the fiend can attempt to reassert control or not, as it chooses.
+saving throw each round until the fiend abandons the attempt, or the victim fails a saving throw and the fiend gains control, or the victim makes three consecutive successful saves, indicating that the fiend cannot control the victim that day (though it remains in possession of the victim). Each round of struggle, the victim can take only a single move or attack action. Once the fiend gains control, it automatically maintains it for a number of rounds equal to its class level (6) + its Charisma modifier, + 1 for each previous occasion on which it has controlled this host. When this time elapses, the fiend can attempt to reassert control or not, as it chooses.
 
-While in control of a victim, the fiend of possession has access to all the creature’s abilities, skills, feats, and spell knowledge. The fiend now acts as though it is the creature in all respects, until it loses or relinquishes control. The fiend uses its own Intelligence, Wisdom, and Charisma GRAFTS scores, but adopts all of the possessed creature’s physical ability scores. It can make use of its own spell-like abilities as well. The fiend retains the creature’s type, and is affected by spells and other effects as if it were the possessed creature except in regard to its alignment. For instance, a cornugon possessing the body of a wolf is subject to spells that affect animals, even though it is far more intelligent than a normal wolf. A balor possessing the body of a paladin is not subject to unholy blight, however, but is fully affected by holy smite. Grafts are not magic items, but in game terms they func- The fiend can choose whether the possessed creature retains awareness of its body’s senses and actions, in which case it can mentally communicate with the fiend, or simply blacks out for the duration of the control.
+While in control of a victim, the fiend of possession has access to all the creature’s abilities, skills, feats, and spell knowledge. The fiend now acts as though it is the creature in all respects, until it loses or relinquishes control. The fiend uses its own Intelligence, Wisdom, and Charisma scores, but adopts all of the possessed creature’s physical ability scores. It can make use of its own spell-like abilities as well. The fiend retains the creature’s type, and is affected by spells and other effects as if it were the possessed creature except in regard to its alignment. For instance, a cornugon possessing the body of a wolf is subject to spells that affect animals, even though it is far more intelligent than a normal wolf. A balor possessing the body of a paladin is not subject to unholy blight, however, but is fully affected by holy smite.
 
-Ending Possession: Spells such as dismissal and banishment are among the only effects that can target a fiend of possession separately from the object or creature it inhabits. When these spells are directed against a fiend of possession, the spell effect is resolved as if the fiend were in its normal, corporeal form, using its own Hit Dice, saving If spells are involved in the prerequisites for making the throws, ability scores, and so on. If successful, these spells drive the fiend out of the victim and back to its home plane. Holy word and similar spells can also drive out a possessing fiend and send it back to its home plane, but a fiend can hide its presence to escape the effects of such spells. Certain other special abilities (such as the granted power of the Exorcism prestige domain described in Defenders of the
+The fiend can choose whether the possessed creature retains awareness of its body’s senses and actions, in which case it can mentally communicate with the fiend, or simply blacks out for the duration of the control.
+
+Ending Possession: Spells such as dismissal and banishment are among the only effects that can target a fiend of possession separately from the object or creature it inhabits. When these spells are directed against a fiend of possession, the spell effect is resolved as if the fiend were in its normal, corporeal form, using its own Hit Dice, saving throws, ability scores, and so on. If successful, these spells drive the fiend out of the victim and back to its home plane. Holy word and similar spells can also drive out a possessing fiend and send it back to its home plane, but a fiend can hide its presence to escape the effects of such spells. Certain other special abilities (such as the granted power of the Exorcism prestige domain described in Defenders of the
+
+Faith) can force a fiend of possession out of a victim and back into its ethereal form.
+
+# APPENDIX 2: GRAFTS AND SYMBIONTS
+
+Grafts and symbionts are not complete monsters in themselves. Rather, they are monstrous body parts or even sentient beings (in the case of symbionts) that merge with existing creatures to enhance them. Grafts are nonsentient body parts—arms, legs, wings, and the like—while symbionts have minds of their own and attach to their hosts in a variety of ways.
+
+# GRAFTS
+
+Grafts have no statistics of their own. A graft might enhance some ability or characteristic of the creature it’s attached to, or grant the creature some new ability. For example, a fiendish arm might grant the creature longer reach or an improved natural attack. Some grafts are capable of independent action—this usually means that the creature with the graft gains an extra single move or attack action each round, usually of a specific kind (a natural attack with a fiendish clawed arm, for example).
+
+Grafts are not magic items, but in game terms they function very much like magic items. A character with the Graft Flesh feat (see the sidebar) can create and apply grafts. The creator must be in a quiet and comfortable setting, usually an alchemical laboratory but in some cases an evil temple or similar locale. He needs a supply of materials, which usually involve flesh taken from another creature of the appropriate type. The cost for the materials is subsumed in the cost for creating the graft. Creating a graft costs half the given market price.
+
+If spells are involved in the prerequisites for making the graft, the creator must have prepared the spells to be cast, must know the spells (in the case of a sorcerer or bard), or must have access to spell-like abilities that duplicate the spells. The creator need not provide any material components or focuses the spells require, nor are any XP costs inherent in a prerequisite spell incurred in the creation of the graft. The act of working on the graft expends the spells
 
 GRAFT FLESH [ITEM CREATION] You can apply a certain type of grafts to other living creatures or to yourself.
 
 Prerequisite: Heal 10 ranks.
 
-Benefit: Choose a type of graft: aboleth, beholder, fiendish, illithid, undead, or yuan-ti. You must be an aboleth to choose aboleth grafts. You must be a fiend to choose fiendish grafts. You must be an illithid to choose illithid grafts. You must be a yuan-ti to choose yuan-ti
+Benefit: Choose a type of graft: aboleth, beholder, fiendish, illithid, undead, or yuan-ti. You must be an aboleth to choose aboleth grafts. You must be a fiend to choose fiendish grafts. You must be an illithid to choose illithid grafts. You must be a yuan-ti to choose yuan-ti grafts. There are no additional requirements for choosing beholder or undead grafts.
 
-Faith) can force a fiend of possession out of a victim and back into its ethereal form.
-
-# APPENDIX 2: GRAFTS
-
-Grafts and symbionts are not complete monsters in themselves. Rather, they are monstrous body parts or even sentient beings (in the case of symbionts) that merge with existing creatures to enhance them. Grafts are nonsentient body parts—arms, legs, wings, and the like—while symbionts have minds of their own and attach to their hosts in a variety of ways.
-
-Grafts have no statistics of their own. A graft might enhance some ability or characteristic of the creature it’s attached to, or grant the creature some new ability. For example, a fiendish arm might grant the creature longer reach or an improved natural attack. Some grafts are capable of independent action—this usually means that the creature with the graft gains an extra single move or attack action each round, usually of a specific kind (a natural attack with a fiendish clawed arm, for example).
-
-tion very much like magic items. A character with the Graft Flesh feat (see the sidebar) can create and apply grafts. The creator must be in a quiet and comfortable setting, usually an alchemical laboratory but in some cases an evil temple or similar locale. He needs a supply of materials, which usually involve flesh taken from another creature of the appropriate type. The cost for the materials is subsumed in the cost for creating the graft. Creating a graft costs half the given market price.
-
-graft, the creator must have prepared the spells to be cast, must know the spells (in the case of a sorcerer or bard), or must have access to spell-like abilities that duplicate the spells. The creator need not provide any material components or focuses the spells require, nor are any XP costs inherent in a prerequisite spell incurred in the creation of the graft. The act of working on the graft expends the spells
-
-grafts. There are no additional requirements for choosing beholder or undead grafts. You can create grafts of your chosen type and apply them to other living creatures or to yourself. Creating a graft takes one day for each 1,000 gp in its price. To create a graft, you must spend 1/25 of the graft’s price in XP and use up raw materials costing half of this price.
+You can create grafts of your chosen type and apply them to other living creatures or to yourself. Creating a graft takes one day for each 1,000 gp in its price. To create a graft, you must spend 1/25 of the graft’s price in XP and use up raw materials costing half of this price.
 
 from the creator’s currently prepared spells, just as if they had been cast.
 
@@ -14331,12 +14341,58 @@ Skills: A ghostly visage has a +4 racial bonus on Bluff and Intimidate checks.
 
 # APPENDIX 3:
 
-| Cerebral symbiont,<br>mind leech ........................1/8 | Crypt thing................................3<br>Dark creeper.............................3 |
-| --- | --- |
-| Cerebral symbiont,<br>psionic sinew....................1/8 | Imp, bloodbag..........................3<br>Imp, euphoric...........................3 |
-| Fiendish symbiont,<br>fiendish familiar................1/8 | Khaasta.....................................3<br>Maug.........................................3 |
-| Fiendish symbiont,<br>gutworm............................1/8 | Nerra, kalareem........................3<br>Senmurv....................................3 |
-| Fiendish symbiont,<br>soul tick.............................1/8 | Spriggan....................................3<br>Swarm, vipers...........................3 |
+RANKED BY
+
+CHALLENGE RATING
+
+| Cerebral symbiont,<br>mind leech ........................1/8 | Crypt thing................................3<br>Dark creeper.............................3 | Fensir, rakka..............................8 | Ocularon.................................12 |
+| --- | --- | --- | --- |
+|  |  | Formian, armadon....................8 | Rilmani, cuprilach ..................12 |
+| Cerebral symbiont,<br>psionic sinew....................1/8 | Imp, bloodbag..........................3<br>Imp, euphoric...........................3 | Golem, blood golem<br>of Hextor...............................8 | Skybleeder...............................12 |
+| Fiendish symbiont,<br>fiendish familiar................1/8 | Khaasta.....................................3<br>Maug.........................................3 | Jackal lord.................................8 | Demodand, kelubar................13 |
+|  |  | Megatherium............................8 | Ethergaunt, white...................13 |
+| Fiendish symbiont,<br>gutworm............................1/8 | Nerra, kalareem........................3<br>Senmurv....................................3 | Swarm, bloodfiend locust........8 | Ironmaw..................................13 |
+|  |  |  | Living holocaust.....................13 |
+| Fiendish symbiont,<br>soul tick.............................1/8 | Spriggan....................................3<br>Swarm, vipers...........................3 | Bhut ..........................................9 | Sarkrith, spelleater .................13 |
+|  |  | Canomorph, vultivor 5th-level<br>rogue.........................................9 | Steel predator.........................13 |
+|  |  | Chwidencha..............................9 | Demon, alkilith.......................14 |
+|  |  | Demon, maurezhi ....................9 | Demon, blood fiend...............14 |
+|  |  | Deva, movanic..........................9 | Sunwyrm.................................14 |
+|  |  | Dire rhinoceros.........................9 |  |
+|  |  | Ethergaunt, red.........................9 | Aoa, sphere.............................15 |
+|  |  | Fhorge.......................................9 | Hullathoin...............................15 |
+|  |  | Half-troll barbazu<br>(template).............................9 | Sea drake ................................15<br>Tunnel terror...........................15 |
+|  |  | Indricothere..............................9 |  |
+|  |  | Kelp angler................................9 | Demodand, shator.................16 |
+|  |  | Rilmani, ferrumach...................9 | Flame snake, greater..............16 |
+|  |  | Rukanyr.....................................9 | Swarm, ant, abyssal ...............16 |
+|  |  | Yugoloth, piscoloth ..................9 | Zodar ......................................16 |
+|  |  | Abyssal ghoul .........................10 | Demon, wastrilith...................17 |
+|  |  | Darkweaver.............................10 | Disenchanter ..........................17 |
+|  |  | Ethereal ooze..........................10 | Ethergaunt, black....................17 |
+|  |  | Gathra.....................................10 | Golem, hellfire........................17 |
+|  |  | Golem, brain...........................10 | Inevitable, quarut ...................17 |
+|  |  | Kelpie ......................................10 | Lucent worm...........................17 |
+|  |  | Maelephant.............................10 | Maulgoth ................................17 |
+|  |  | Shedu......................................10 | Rilmani, aurumach.................17 |
+|  |  | Sporebat..................................10 | Spectral lurker ........................17 |
+|  |  | Swarm, scarab beetle.............10 |  |
+|  |  | Varrangoin, rager....................10 | Blackstone gigant...................18 |
+|  |  |  | Devil, xerfilstyx........................18 |
+|  |  | Canomorph, shadurakul | Giant, shadow ........................18 |
+|  |  | 6th-level fighter...................11 | Golem, demonflesh................18 |
+|  |  | Demodand, farastu ................11 | Inevitable, varakhut................18 |
+|  |  | Formian, observer ..................11 | Yuan-ti, anathema ..................18 |
+|  |  | Phiuhl......................................11 |  |
+|  |  | Sarkrith, thane........................11 | Century worm.........................19 |
+|  |  | Spirit of the air........................11 | Chronotyryn............................19 |
+|  |  | Swarm, cranium rat,<br>greater pack........................11 | Crawling head.........................20 |
+|  |  | Ulgurstasta .............................11 |  |
+|  |  | Varrangoin, arcanist...............11 | Demon, myrmyxicus ..............21 |
+|  |  | Wicker man.............................11 | Thunder worm........................21 |
+|  |  | Bonespear...............................12 | Devil, paeliryoth......................22 |
+|  |  | Deva, monadic .......................12 |  |
+|  |  | Octopus tree...........................12 | Demon, klurichir ....................25 |
 
 Yugoloth, skeroloth ..................3 Mongrelfolk...........................1/3 Dark stalker...............................4
 
@@ -14377,57 +14433,6 @@ Yugoloth, skeroloth ..................3 Mongrelfolk...........................1/
 |  | Slasrath.....................................7 |
 | Aoa, droplet..............................3 | Swordwraith, 5th-level |
 | Bloodthorn................................3 | human fighter.......................7 |
-
-# RANKED BY CHALLENGE RATING
-
-| Fensir, rakka..............................8 | Ocularon.................................12 |
-| --- | --- |
-| Formian, armadon....................8 | Rilmani, cuprilach ..................12 |
-| Golem, blood golem<br>of Hextor...............................8 | Skybleeder...............................12 |
-| Jackal lord.................................8 | Demodand, kelubar................13 |
-| Megatherium............................8 | Ethergaunt, white...................13 |
-| Swarm, bloodfiend locust........8 | Ironmaw..................................13 |
-|  | Living holocaust.....................13 |
-| Bhut ..........................................9 | Sarkrith, spelleater .................13 |
-| Canomorph, vultivor 5th-level<br>rogue.........................................9 | Steel predator.........................13 |
-| Chwidencha..............................9 | Demon, alkilith.......................14 |
-| Demon, maurezhi ....................9 | Demon, blood fiend...............14 |
-| Deva, movanic..........................9 | Sunwyrm.................................14 |
-| Dire rhinoceros.........................9 |  |
-| Ethergaunt, red.........................9 | Aoa, sphere.............................15 |
-| Fhorge.......................................9 | Hullathoin...............................15 |
-| Half-troll barbazu<br>(template).............................9 | Sea drake ................................15<br>Tunnel terror...........................15 |
-| Indricothere..............................9 |  |
-| Kelp angler................................9 | Demodand, shator.................16 |
-| Rilmani, ferrumach...................9 | Flame snake, greater..............16 |
-| Rukanyr.....................................9 | Swarm, ant, abyssal ...............16 |
-| Yugoloth, piscoloth ..................9 | Zodar ......................................16 |
-| Abyssal ghoul .........................10 | Demon, wastrilith...................17 |
-| Darkweaver.............................10 | Disenchanter ..........................17 |
-| Ethereal ooze..........................10 | Ethergaunt, black....................17 |
-| Gathra.....................................10 | Golem, hellfire........................17 |
-| Golem, brain...........................10 | Inevitable, quarut ...................17 |
-| Kelpie ......................................10 | Lucent worm...........................17 |
-| Maelephant.............................10 | Maulgoth ................................17 |
-| Shedu......................................10 | Rilmani, aurumach.................17 |
-| Sporebat..................................10 | Spectral lurker ........................17 |
-| Swarm, scarab beetle.............10 |  |
-| Varrangoin, rager....................10 | Blackstone gigant...................18 |
-|  | Devil, xerfilstyx........................18 |
-| Canomorph, shadurakul | Giant, shadow ........................18 |
-| 6th-level fighter...................11 | Golem, demonflesh................18 |
-| Demodand, farastu ................11 | Inevitable, varakhut................18 |
-| Formian, observer ..................11 | Yuan-ti, anathema ..................18 |
-| Phiuhl......................................11 |  |
-| Sarkrith, thane........................11 | Century worm.........................19 |
-| Spirit of the air........................11 | Chronotyryn............................19 |
-| Swarm, cranium rat,<br>greater pack........................11 | Crawling head.........................20 |
-| Ulgurstasta .............................11 |  |
-| Varrangoin, arcanist...............11 | Demon, myrmyxicus ..............21 |
-| Wicker man.............................11 | Thunder worm........................21 |
-| Bonespear...............................12 | Devil, paeliryoth......................22 |
-| Deva, monadic .......................12 |  |
-| Octopus tree...........................12 | Demon, klurichir ....................25 |
 
 # FIENDISH FUN
 
@@ -14551,31 +14556,25 @@ Fiend of Blasphemy Spells Prepared (5/4/3/3; save DC 15 + spell level): 1st—ca
 
 Possessions: +4 full plate armor, +3 unholy morningstar, +2 heavy crossbow, 20 bolts, periapt of Wisdom +4, belt of giant strength +4, ring of protection +3, dust of disappearance.
 
-AGELLUS: WASTRILITH FIEND OF BLASPHEMY Agellus also worships Erythnul, but his cults are made up of seafarers—pirates, for the most part. He handpicks pirate crews from among his cultists and provides Breath Weapon (Su): Once every 1d4 rounds, them with ships purchased with the income from past expeditions. All his ships fly the flag of the famous (and fictional) Jovar, but in reality there is no such person. Agellus has carefully nurtured the legend of Jovar and Spell-Like Abilities: At will—blasphemy, control ensured that he received the credit (or blame) for the most vicious pirate attacks in all the seas. In Jovar’s name, he and his cultists burn and wreck ships of every nation, just for the fun of it. Though Agellus travels with his ships occasionally, he never reveals his presence except to the captains and other trusted members of the crew. Agellus is a canny operator; he plans to control the seas through his cults, bringing terror to the shipping lanes and extorting money not only from human cities, but also from undersea dwellers who fear his cultists. Blood Oath (Su): Agellus can perform a ritual of He prefers to collect his protection money and treasure in the form of statues and jewelry that he gleefully melts down to misshapen lumps of metal for the sheer joy of destroying a beautiful object.
+AGELLUS: WASTRILITH FIEND OF BLASPHEMY Agellus also worships Erythnul, but his cults are made up of seafarers—pirates, for the most part. He handpicks pirate crews from among his cultists and provides them with ships purchased with the income from past expeditions. All his ships fly the flag of the famous (and fictional) Jovar, but in reality there is no such person. Agellus has carefully nurtured the legend of Jovar and ensured that he received the credit (or blame) for the most vicious pirate attacks in all the seas. In Jovar’s name, he and his cultists burn and wreck ships of every nation, just for the fun of it. Though Agellus travels with his ships occasionally, he never reveals his presence except to the captains and other trusted members of the crew. Agellus is a canny operator; he plans to control the seas through his cults, bringing terror to the shipping lanes and extorting money not only from human cities, but also from undersea dwellers who fear his cultists. He prefers to collect his protection money and treasure in the form of statues and jewelry that he gleefully melts down to misshapen lumps of metal for the sheer joy of destroying a beautiful object.
 
 Agellus is presently based on an island in a chain just off the coast of a large continent. Several coastal cities provide him with more than enough shipping to raid. He has been careful thus far not to raid any one merchant’s shipping so much that the merchant goes out of business; that would be detrimental to his plans.
 
-Agellus: Male wastrilith Rog 3/Fiend of Blasphemy 2; CR 22; Huge outsider (aquatic, chaotic, evil, extraplanar); HD 15d8+60 plus 3d6+12 plus 2d8+8; hp 166; Init +9; Spd 30 ft., swim 80 ft.; AC 20, touch 13, flatfooted 20; Atk +25 melee (2d6+9, bite) and +20 melee (2d4+4, 2 claws), or +28/+23/+18/+13 melee (2d8+16/19–20, Huge +3 vorpal longsword) and +20 melee (2d6+4, bite), or +24 ranged (2d8+3/19–20, Huge +3 distance heavy crossbow); Face/Reach 15 ft./15 ft.; SA breath weapon (cone of boiling water), rebuke undead 7/day, sneak attack +2d6, spell-like abilities; SQ blood oath, break summoning, evasion, fire vulnerability, immunities (cold, water), locate cultist, outsider traits,
+Agellus: Male wastrilith Rog 3/Fiend of Blasphemy 2; CR 22; Huge outsider (aquatic, chaotic, evil, extraplanar); HD 15d8+60 plus 3d6+12 plus 2d8+8; hp 166; Init +9; Spd 30 ft., swim 80 ft.; AC 20, touch 13, flatfooted 20; Atk +25 melee (2d6+9, bite) and +20 melee (2d4+4, 2 claws), or +28/+23/+18/+13 melee (2d8+16/19–20, Huge +3 vorpal longsword) and +20 melee (2d6+4, bite), or +24 ranged (2d8+3/19–20, Huge +3 distance heavy crossbow); Face/Reach 15 ft./15 ft.; SA breath weapon (cone of boiling water), rebuke undead 7/day, sneak attack +2d6, spell-like abilities; SQ blood oath, break summoning, evasion, fire vulnerability, immunities (cold, water), locate cultist, outsider traits, SR 20, telepathy, transfer spell-like ability, traps, uncanny dodge (Dex bonus to AC), undetectable alignment, water mastery; AL CE; SV Fort +21, Ref +26, Will +21; Str 29, Dex 20, Con 19, Int 14, Wis 14, Cha 19.
 
-dodge (Dex bonus to AC), undetectable alignment, water mastery; AL CE; SV Fort +21, Ref +26, Will +21; Str 29, Dex 20, Con 19, Int 14, Wis 14, Cha 19.
+Skills and Feats: Balance +12, Bluff +18, Concentration +26, Diplomacy +20, Disguise +4 (+6 when acting), Escape Artist +19, Hide +11, Intimidate +28, Jump +11, Knowledge (arcana) +15, Knowledge (religion) +12, Knowledge (the planes) +15, Listen +16, Move Silently +19, Spellcraft +18, Spot +16, Survival +2 (+4 on other planes), Swim +31, Tumble +10; Combat Reflexes, Dodge, Improved Initiative, Iron Will, Leadership, Lightning Reflexes, Mobility.
 
-Skills and Feats: Balance +12, Bluff +18, Concentration +26, Diplomacy +20, Disguise +4 (+6 when acting), Escape Artist +19, Hide +11, Intimidate +28, Jump +11,
+Breath Weapon (Su): Once every 1d4 rounds, Agellus can breathe a 60-foot cone of boiling water. Every creature in the area takes 3d10 points of damage (Reflex DC 21 half).
 
-SR 20, telepathy, transfer spell-like ability, traps, uncanny
+Spell-Like Abilities: At will—blasphemy, control water, deeper darkness, desecrate, detect good, detect law, fear, greater dispelling, read magic, suggestion, telekinesis, teleport without error (self plus 50 pounds of objects only), tongues (self only), unhallow, unholy blight, wall of ice; 3/day—symbol (any), unholy aura. Caster level 15th; save DC 14 + spell level. Three times per day, a wastrilith can use summon monster IX. Caster level 17th. It can only summon aquatic and water-based creatures, such as fiendish sharks or squids and water elementals.
 
-Knowledge (arcana) +15, Knowledge (religion) +12, Knowledge (the planes) +15, Listen +16, Move Silently +19, Spellcraft +18, Spot +16, Survival +2 (+4 on other planes), Swim +31, Tumble +10; Combat Reflexes, Dodge, Improved Initiative, Iron Will, Leadership, Lightning Reflexes, Mobility.
+Blood Oath (Su): Agellus can perform a ritual of initiation that binds cult members to his service. The ritual forges a magical, mental bond between Agellus and those mortals who participate. It requires one day of preparation, during which time Agellus must meditate and ready a room in which the ritual will take place. The ritual itself lasts for 2 hours, plus an
 
-Agellus can breathe a 60-foot cone of boiling water. Every creature in the area takes 3d10 points of damage (Reflex DC 21 half).
+additional 10 minutes per mortal initiate. If either the preparation or the ritual is interrupted, the process is ruined and Agellus must start again. Every creature in the room (and no more than 60 feet away from Agellus) when the ritual begins or that enters that area during the ritual must make a Will save (DC 21) or be affected as if by an enthrall spell. A willing participant in the ritual takes a –4 penalty on this saving throw, while a hostile onlooker receives a +4 bonus. After the first 2 hours of the ritual, each initiate receives Agellus’s individual attention for 10 minutes, during which time the bond between the two is formed, and the creature becomes one of Agellus’s cultists. An initiate who wishes to resist the bond can attempt a Will saving throw (DC 21). Willing participants may voluntarily fail their saving throws. If an initiate makes a successful saving throw, Agellus is aware that the bond was not properly formed, but this does not interrupt the ritual.
 
-water, deeper darkness, desecrate, detect good, detect law, fear, greater dispelling, read magic, suggestion, telekinesis, teleport without error (self plus 50 pounds of objects only), tongues (self only), unhallow, unholy blight, wall of ice; 3/day—symbol (any), unholy aura. Caster level 15th; save DC 14 + spell level. Three times per day, a wastrilith can use summon monster IX. Caster level 17th. It can only summon aquatic and water-based creatures, such as fiendish sharks or squids and water elementals.
+Break Summoning (Ex): If summoned via a summon monster spell, a wastrilith can make an opposed Wisdom check to break free of the summoning. If it succeeds, it then goes on a rampage, attacking the summoner.
 
-initiation that binds cult members to his service. The ritual forges a magical, mental bond between Agellus and those mortals who participate. It requires one day of preparation, during which time Agellus must meditate and ready a room in which the ritual will take place. The ritual itself lasts for 2 hours, plus an
-
-additional 10 minutes per mortal initiate. If either the preparation or the ritual is interrupted, the process is ruined and Agellus must start again. Every creature in the room (and no more than 60 feet away from Agellus) when the ritual begins or that enters that area during the ritual must make a Will save (DC 21) or be affected as if by an enthrall spell. A willing participant in the ritual takes a –4 penalty on this saving throw, while a hostile onlooker receives a +4 bonus. After the first 2 hours of the ritual, each initiate receives Agellus’s individual attention for 10 minutes, during which time the bond between the two is formed, and the creature Undetectable Alignment (Su): Agellus’s alignbecomes one of Agellus’s cultists. An initiate who wishes to resist the bond can attempt a Will saving throw (DC 21). Willing participants may voluntarily Water Mastery (Ex): A wastrilith gains a +1 fail their saving throws. If an initiate makes a successful saving throw, Agellus is aware that the bond was not properly formed, but this does not interrupt the ritual. Fiend of Blasphemy Spells Prepared (3/2;
-
-Break Summoning (Ex): If summoned via a summon monster spell, a wastrilith can make an opposed Wisdom check to break free of the summon- *Domain spell. Deity: Erythnul. Domains: Chaos ing. If it succeeds, it then goes on a rampage, attacking the summoner.
-
-Evasion (Ex): If exposed to any effect that nor- Possessions: Bracers of armor +7, +3 vorpal mally allows a character to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw.
+Evasion (Ex): If exposed to any effect that normally allows a character to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw.
 
 Locate Cultist (Su): Agellus has a telepathic bond with each of his cultists. At will, he can generate an effect identical to that of a locate creature spell to sense the location of any creature that has sworn a blood oath with him.
 
@@ -14583,19 +14582,17 @@ Outsider Traits: Agellus has darkvision (60-foot range). He cannot be raised or 
 
 Telepathy (Su): Wastriliths can communicate telepathically with any creature within 100 feet that has a language.
 
-TransferSSpell-LikeAAbility (Sp): Agellus can grant his cultists access to his spell-like abilities as though using the imbue with spell-like ability spell. He can give one creature that has sworn him a blood oath access to as many of his own spell-like abilities as he desires. The Once her victims are involved with her, she subtly cultist can use each such ability once per day, with all variable characteristics (including caster level and save DC) determined as if Agellus himself were using the ability. When he transfers a spell-like ability, Agellus cannot use that ability as often as usual. He can use an ability normally available at will only 4 times per day, Delorath has also been known to take the role of a and he loses one use per day from more limited abilities. Agellus can bestow the same ability on multiple
+TransferSSpell-LikeAAbility (Sp): Agellus can grant his cultists access to his spell-like abilities as though using the imbue with spell-like ability spell. He can give one creature that has sworn him a blood oath access to as many of his own spell-like abilities as he desires. The cultist can use each such ability once per day, with all variable characteristics (including caster level and save DC) determined as if Agellus himself were using the ability. When he transfers a spell-like ability, Agellus cannot use that ability as often as usual. He can use an ability normally available at will only 4 times per day, and he loses one use per day from more limited abilities. Agellus can bestow the same ability on multiple cultists or allow cultists to use the ability more than once per day, but in doing so he loses more of his own daily uses of the ability. For example, Agellus can grant two of his cultists the ability to use dispel magic once per day, or grant a single cultist the ability to dispel magic twice per day, but he himself can then use dispel magic only three times per day (instead of at will) as long as the cultists retain their ability. Agellus can revoke the transfer at any time as a free action. If the cultist had already used the ability during the current day, it counts as if Agellus had used it that day as well.
 
-cultists or allow cultists to use the ability more than once per day, but in doing so he loses more of his own daily uses of the ability. For example, Agellus can grant two of his cultists the ability to use dispel magic once per day, or grant a single cultist the ability to dispel magic twice per day, but he himself can then use dispel magic only three times per day (instead of at will) as long as the cultists retain their ability. Agellus can revoke the transfer at any time as a free action. If the cultist had already used the ability during the current day, it counts as if Agellus had used it that day as well.
+Undetectable Alignment (Su): Agellus’s alignment is constantly concealed from all forms of divination as though with the undetectable alignment spell.
 
-ment is constantly concealed from all forms of divination as though with the undetectable alignment spell.
+Water Mastery (Ex): A wastrilith gains a +1 bonus on its attack and damage rolls if its opponent is touching water.
 
-bonus on its attack and damage rolls if its opponent is touching water.
+Fiend of Blasphemy Spells Prepared (3/2; save DC 12 + spell level): 1st—bane, cause fear, protection from good*; 2nd—hold person, shatter*.
 
-save DC 12 + spell level): 1st—bane, cause fear, protection from good*; 2nd—hold person, shatter*.
+*Domain spell. Deity: Erythnul. Domains: Chaos (cast chaos spells at +1 caster level), Evil (cast evil spells at +1 caster level).
 
-(cast chaos spells at +1 caster level), Evil (cast evil spells at +1 caster level).
-
-longsword, +3 distance heavy crossbow, cloak of resistance +4, gloves of Dexterity +2, potion of Wisdom.
+Possessions: Bracers of armor +7, +3 vorpal longsword, +3 distance heavy crossbow, cloak of resistance +4, gloves of Dexterity +2, potion of Wisdom.
 
 # FIENDS OF CORRUPTION
 
@@ -14603,9 +14600,7 @@ Fiends of corruption specialize in tempting mortals to evil. They use their powe
 
 DELORATH: ERINYES FIEND OF CORRUPTION Delorath has been plying her fiendish trade on the Material Plane for several decades. Her specialty is the corruption of young male aristocrats and the occasional adventurer. She often poses as a young noble or widow in search of excitement to create an illicit and dangerous atmosphere for her seductions.
 
-encourages them to take risks and commit crimes on her behalf. When they do so, she acts surprised and begins hinting that she might tell on them. This leverage allows her to steer her victims toward even more outrageous acts to keep her favor and avoid discovery.
-
-taciturn adventurer, most often a rogue or fighter, who resists advances from men. By playing “hard to get,” she
+Once her victims are involved with her, she subtly encourages them to take risks and commit crimes on her behalf. When they do so, she acts surprised and begins hinting that she might tell on them. This leverage allows her to steer her victims toward even more outrageous acts to keep her favor and avoid discovery. Delorath has also been known to take the role of a taciturn adventurer, most often a rogue or fighter, who resists advances from men. By playing “hard to get,” she
 
 gains the attention of male adventurers who like a challenge. She often uses her geas power to send them on quests that will take them further into the path of temptation. In particularly difficult cases, she even impersonates the wives of important men and leads them down the path of iniquity.
 
@@ -14617,9 +14612,7 @@ Geas(Sp): Delorath can use geas/quest once per day. MarkoofJJustice(Sp): Delorat
 
 Rope Entangle (Ex): Delorath carries a stout rope some 50 feet long that entangles opponents of any size as an animate rope spell (caster level 16th). She can hurl the rope 30 feet with no range penalty.
 
-Spell-Like Abilities: At will—animate dead, charm monster, desecrate, invisibility (self only), magic circle
-
-against good (self only), major image, polymorph self, produce flame, see invisibility, suggestion, unholy blight. Caster level 8th; save DC 16 + spell level. At will—teleport without error (self plus 50 pounds of objects only). Caster level 12th.
+Spell-Like Abilities: At will—animate dead, charm monster, desecrate, invisibility (self only), magic circle against good (self only), major image, polymorph self, produce flame, see invisibility, suggestion, unholy blight. Caster level 8th; save DC 16 + spell level. At will—teleport without error (self plus 50 pounds of objects only). Caster level 12th.
 
 Suggestion (Sp): Delorath can use suggestion (caster level 6th; save DC 21) three times per day. A target that is currently under the influence of Delorath’s charm monster or dominate person takes a –2 penalty on the saving throw.
 
@@ -14659,43 +14652,43 @@ nation will inhibit the cause of freedom in the land for years to come.
 
 paeliryon Fiend of Blasphemy 2; CR 24; Huge outsider (evil, extraplanar, lawful); HD 18d8+90 plus 2d6+10; hp 188; Init +3; Spd 40 ft., burrow 20 ft., fly 100 ft. (poor); AC 36, touch 16, flat-footed 33; Atk +27 melee
 
-seem to strike at the heart of her foes’ insecurities. This is a mind-affecting effect that originates from Shaanyra and extends outward in a 60-foot cone. Each opponent within the cone must make a successful Will save (DC 24) or be stunned for 1 round. Anyone who succeeds Augmented Critical (Ex): Shaanyra’s fingeron the save but remains within the cone must continue to save each round that Shaanyra continues to belittle. After being stunned, an opponent becomes shaken for 3d4 rounds, though he or she cannot be stunned again by Shaanyra for one day. Fiend’s Favor (Su): Once per day, Shaanyra can
+seem to strike at the heart of her foes’ insecurities. This is a mind-affecting effect that originates from Shaanyra and extends outward in a 60-foot cone. Each opponent within the cone must make a successful Will save (DC 24) or be stunned for 1 round. Anyone who succeeds on the save but remains within the cone must continue to save each round that Shaanyra continues to belittle. After being stunned, an opponent becomes shaken for 3d4 rounds, though he or she cannot be stunned again by Shaanyra for one day.
 
 Deform (Su): Shaanyra can twist and deform victims struck by her fingernails. Anyone so struck must make a Fortitude save (DC 24). Success indicates that the victim takes only normal fingernail damage. Failure indicates that the victim takes 1d4 points of temporary Charisma damage in addition to normal damage.
 
-Fingernails (Ex): Shaanyra’s fingernails are her Mind Shielding (Su): Shaanyra is completely deadliest weapon. She can extend them from her hands, which enables her to attack foes up to 30 feet away with them as if she had 30-foot reach. Those Outsider Traits: Shaanyra has darkvision (60- struck by Shaanyra’s fingernails may fall prey to her deform special attack, as well as take normal damage. Shaanyra can extend or retract her fingernails at will as Scent (Ex): A paeliryon can detect approaching a free action.
+Fingernails (Ex): Shaanyra’s fingernails are her deadliest weapon. She can extend them from her hands, which enables her to attack foes up to 30 feet away with them as if she had 30-foot reach. Those struck by Shaanyra’s fingernails may fall prey to her deform special attack, as well as take normal damage. Shaanyra can extend or retract her fingernails at will as a free action.
 
-Intoxicating Scent (Su): Any creature that comes within 30 feet of Shaanyra must make a success- See in Darkness: Shaanyra sees perfectly in ful Will save (DC 24) or be intoxicated by her pernicious aura. This ability works like a mind fog spell (caster level 20th); its effects persist as long as the victim remains See Invisibility (Su): Shaanyra continually uses within 30 feet of Shaanyra, plus an additional 2d6 rounds. A creature that succeeds on its Will save remains SummonBBaatezu(Sp): Once per day, Shaanyra can immune to Shaanyra’s intoxicating scent for one day.
+Intoxicating Scent (Su): Any creature that comes within 30 feet of Shaanyra must make a successful Will save (DC 24) or be intoxicated by her pernicious aura. This ability works like a mind fog spell (caster level 20th); its effects persist as long as the victim remains within 30 feet of Shaanyra, plus an additional 2d6 rounds. A creature that succeeds on its Will save remains immune to Shaanyra’s intoxicating scent for one day.
 
-Spell-Like Abilities: At will—animate dead, antilife shell, blasphemy, charm person, create undead, desecrate, detect chaos, detect good, detect magic, fireball, greater Telepathy: Shaanyra can communicate telepathidispelling, hold monster, improved invisibility, magic circle against good, major image, mind blank, produce flame, polymorph self, suggestion, teleport without error (self plus maxi- Tongues (Su): Shaanyra can speak with any creamum load of objects only), unhallow, unholy aura, wall of fire; 3/day—blasphemy, enervation, meteor swarm (any), permanent image, screen, shadow walk, symbol (any), vam- Possessions: Cloak of displacement (major), belt of piric touch; 1/day—dictum, dispel good, forbiddance, greater command, implosion, imprisonment, soul bind, word of recall. Caster level 20th; save DC 15 + spell level.
+Spell-Like Abilities: At will—animate dead, antilife shell, blasphemy, charm person, create undead, desecrate, detect chaos, detect good, detect magic, fireball, greater dispelling, hold monster, improved invisibility, magic circle against good, major image, mind blank, produce flame, polymorph self, suggestion, teleport without error (self plus maximum load of objects only), unhallow, unholy aura, wall of fire; 3/day—blasphemy, enervation, meteor swarm (any), permanent image, screen, shadow walk, symbol (any), vampiric touch; 1/day—dictum, dispel good, forbiddance, greater command, implosion, imprisonment, soul bind, word of recall. Caster level 20th; save DC 15 + spell level.
 
-Suggestion(Sp): Shaanyra can use suggestion (caster FIENDS OF POSSESSION level 2nd; save DC 20) three times per day. A target that is currently under the influence of Shaanyra’s charm person takes a –2 penalty on the saving throw.
+Suggestion(Sp): Shaanyra can use suggestion (caster level 2nd; save DC 20) three times per day. A target that is currently under the influence of Shaanyra’s charm person takes a –2 penalty on the saving throw.
 
-Alternate Form (Su): Shaanyra can assume any humanoid form of Small to Large size as a standard
+Alternate Form (Su): Shaanyra can assume any humanoid form of Small to Large size as a standard action. This ability is similar to the polymorph self spell but allows only humanoid forms. While using this ability, she gains a +10 circumstance bonus on Disguise checks.
 
-action. This ability is similar to the polymorph self spell but allows only humanoid forms. While using this ability, she gains a +10 circumstance bonus on Disguise checks.
+Augmented Critical (Ex): Shaanyra’s fingernails threaten a critical hit on a natural attack roll of 17–20 because of her augmented critical ability and her Improved Critical feat. On a successful critical hit with her fingernails, Shaanyra deals triple damage.
 
-nails threaten a critical hit on a natural attack roll of 17–20 because of her augmented critical ability and her Improved Critical feat. On a successful critical hit with her fingernails, Shaanyra deals triple damage.
+Fiend’s Favor (Su): Once per day, Shaanyra can grant a touched creature a +3 bonus to one of its ability scores. This bonus stacks with any other bonus the creature may already have and lasts for one day. When the effect expires, the creature takes a –3 penalty to the same ability score for the next day. Another application of fiend’s favor not only negates the penalty, but restores the full bonus.
 
-grant a touched creature a +3 bonus to one of its ability scores. This bonus stacks with any other bonus the creature may already have and lasts for one day. When the effect expires, the creature takes a –3 penalty to the same ability score for the next day. Another application of fiend’s favor not only negates the penalty, but restores the full bonus.
+Mind Shielding (Su): Shaanyra is completely immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
 
-immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
+Outsider Traits: Shaanyra has darkvision (60- foot range). She cannot be raised or resurrected (though a wish or miracle spell can restore life).
 
-foot range). She cannot be raised or resurrected (though a wish or miracle spell can restore life).
+Scent (Ex): A paeliryon can detect approaching enemies, sniff out hidden foes, and track by sense of smell.
 
-enemies, sniff out hidden foes, and track by sense of smell.
+See in Darkness: Shaanyra sees perfectly in darkness of any kind, even that created by deeper darkness spells.
 
-darkness of any kind, even that created by deeper darkness spells.
+See Invisibility (Su): Shaanyra continually uses see invisibility as the spell (caster level 20th).
 
-see invisibility as the spell (caster level 20th).
+SummonBBaatezu(Sp): Once per day, Shaanyra can automatically summon 4 lemures, 4 osyluths, 4 barbazu, 2 erinyes, 2 cornugons, or 2 gelugons (her choice).
 
-automatically summon 4 lemures, 4 osyluths, 4 barbazu, 2 erinyes, 2 cornugons, or 2 gelugons (her choice).
+Telepathy: Shaanyra can communicate telepathically with any creature within 100 feet that has a language.
 
-cally with any creature within 100 feet that has a language.
+Tongues (Su): Shaanyra can speak with any creature that has a language, as though using a tongues spell (caster level 20th). This ability is always active.
 
-ture that has a language, as though using a tongues spell (caster level 20th). This ability is always active.
+Possessions: Cloak of displacement (major), belt of giant strength +4, eyes of charming, crystal ball with true seeing, portable hole, Keoghtom’s ointment.
 
-giant strength +4, eyes of charming, crystal ball with true seeing, portable hole, Keoghtom’s ointment.
+# FIENDS OF POSSESSION
 
 Fiends of possession do their best work incognito. They possess creatures or objects and use them to wreak havoc, then depart. Often no one is the wiser once the damage is done.
 
@@ -14707,9 +14700,7 @@ D’keb: Male alkilith Sor 2/Fiend of Possession 6; CR 14; Medium-size outsider 
 
 Skills and Feats: Bluff +23, Concentration +17, Diplomacy +27, Disguise +3, Escape Artist +21, Hide +27, Intimidate +19, Knowledge (arcana) +8, Listen +19, Move Silently +21, Sense Motive +23, Spellcraft +6, Spot +19, Survival +3, Use Rope +7; Alertness, Combat Casting, Combat Reflexes, Expertise, Iron Will, Weapon Finesse, Weapon Focus (slam).
 
-Acid (Su): Anyone struck by D’keb’s pseudopod must make a Fortitude save (DC 18) or take an
-
-additional 1d6 points of acid damage in the current round and each of the next 1d6 rounds. Additionally, each time a creature fails a Fortitude save against this attack, one of its items is put at danger as if it had rolled a natural 1 on its saving throw (see Items Surviving after a Saving Throw in Chapter 10 of the Player’s Handbook).
+Acid (Su): Anyone struck by D’keb’s pseudopod must make a Fortitude save (DC 18) or take an additional 1d6 points of acid damage in the current round and each of the next 1d6 rounds. Additionally, each time a creature fails a Fortitude save against this attack, one of its items is put at danger as if it had rolled a natural 1 on its saving throw (see Items Surviving after a Saving Throw in Chapter 10 of the Player’s Handbook).
 
 Animate Object (Su): D’keb can force an object with no inherent moving parts to animate, effectively animating it as though with the animate objects spell. See the description of animated objects in the Monster Manual. He can also possess (and animate) Colossal objects.
 
@@ -14717,53 +14708,45 @@ Cloudkill Form (Su): As a full-round action, D’keb can assume the form of a cl
 
 Control Creature (Su): D’keb can exert direct control over a creature he is possessing. Attempting to establish control is a standard action. The victim must make a Will saving throw (DC 19) each round until D’keb abandons the attempt, or the victim fails a saving throw and D’keb gains control, or the victim makes three consecutive successful saves, indicating that D’keb cannot control the victim that day (though he remains in possession of the victim). Each round of struggle, the victim can take only a single move or attack action. Once D’keb gains control, he automatically maintains it for a number of rounds equal to 9 + 1 for each previous occasion on which he has controlled this host. When this time elapses, D’keb can attempt to reassert control or not, as he chooses. While in control of a victim, D’keb has access to all the creature’s abilities, skills, feats, and spell knowledge. He now acts as though he is the creature in all respects, until he loses or relinquishes control. D’keb uses his own Intelligence, Wisdom, and Charisma scores but adopts all of the possessed creature’s physical ability scores. He can make use of his own spell-like abilities as well. D’keb retains the creature’s type and is affected by spells and other effects as if he were the possessed creature except in regard to his alignment. D’keb can choose whether the possessed creature retains awareness of its body’s senses and actions, in which case it can mentally communicate with D’keb, or whether it simply blacks out for the duration of the control. Spells such as dismissal and banishment are among the only effects that can target D’keb separately from the object or creature he inhabits. When these spells are directed
 
-against D’keb, the spell effect is resolved as if he were in throw (DC 19). An evil creature takes a –2 penalty on his normal, corporeal form, using his own Hit Dice, this saving throw, as does any creature that is engaged in saving throws, ability scores, and so on. If successful, an evil act at the time the possession attempt occurs (at these spells drive D’keb out of the victim and back to his the DM’s discretion). If the saving throw is successful, home plane. Holy word and similar spells can also drive that creature is immune to D’keb’s possession attempts D’keb out and send him back to his home plane, but he for one day. If the saving throw is failed, the creature is can hide his presence to escape the effects of such spells. possessed, though it is not necessarily aware of this fact. Certain other special abilities (such as the granted power D’keb becomes a part of the possessed victim, so he is no of the Exorcism prestige domain described in Defenders of longer ethereal. He cannot be targeted by spells or the Faith) can force D’keb out of a victim and back into attacks separately from the victim, including attacks his ethereal form. from ethereal creatures. Damage taken by the possessed
+against D’keb, the spell effect is resolved as if he were in his normal, corporeal form, using his own Hit Dice, saving throws, ability scores, and so on. If successful, these spells drive D’keb out of the victim and back to his home plane. Holy word and similar spells can also drive D’keb out and send him back to his home plane, but he can hide his presence to escape the effects of such spells. Certain other special abilities (such as the granted power of the Exorcism prestige domain described in Defenders of the Faith) can force D’keb out of a victim and back into his ethereal form.
 
-Control Object (Su): When creature has no effect on D’keb. If possessing an object with some the victim dies, D’keb is forced inherent mobility, D’keb can back into his ethereal form. control the object’s movement. He can sense anything He can cause a vehicle or similar object to move at a speed up to 40 feet. Other moving efits of blindsight parts—such as a clock’s hands or a crossbow’s firing mecha- victim may have. At nism—are under his control. Exerting control is itself the victim telea free action, though pathically, actually moving an projecting object requires words in any a move action. language the Curse victim under-
+Control Object (Su): When possessing an object with some inherent mobility, D’keb can control the object’s movement. He can cause a vehicle or similar object to move at a speed up to 40 feet. Other moving parts—such as a clock’s hands or a crossbow’s firing mechanism—are under his control. Exerting control is itself a free action, though actually moving an object requires a move action.
 
-(Su): D’keb stands directly can make a into its thoughts. possessed D’keb is conitem radiate stantly aware of a corrupt and befoul- thoughts. He can also ing nature. choose to probe the crea- Anyone touching the object must make a Will save (DC 19) (DC 19). If this saving or fall under the effect of a bestow curse spell. The throw is successful, D’keb cannot probe that creature’s affected creature does not know that the curse came thoughts for one day. from the item, and in fact might not know right away that it is affected by a curse. Nothing about the object’s appearance suggests that it is possessed. The curse lasts until it is removed, even if D’keb vacates the object he had possessed. Possess Object (Su): While in ethereal form,
+Curse
 
-Possess Creature (Su): D’keb can possess creatures as well as objects. He must be in ethereal form and adjacent to his target, and he must use a standard action to attempt possession. A protection from evil spell or similar magic wards a creature against being possessed in this manner. An unprotected target must make a Will saving
+(Su): D’keb can make a possessed item radiate a corrupt and befouling nature. Anyone touching the object must make a Will save (DC 19) or fall under the effect of a bestow curse spell. The affected creature does not know that the curse came from the item, and in fact might not know right away that it is affected by a curse. Nothing about the object’s appearance suggests that it is possessed. The curse lasts until it is removed, even if D’keb vacates the object he had possessed.
+
+Possess Creature (Su): D’keb can possess creatures as well as objects. He must be in ethereal form and adjacent to his target, and he must use a standard action to attempt possession. A protection from evil spell or similar magic wards a creature against being possessed in this manner. An unprotected target must make a Will saving throw (DC 19). An evil creature takes a –2 penalty on this saving throw, as does any creature that is engaged in an evil act at the time the possession attempt occurs (at the DM’s discretion). If the saving throw is successful, that creature is immune to D’keb’s possession attempts for one day. If the saving throw is failed, the creature is possessed, though it is not necessarily aware of this fact. D’keb becomes a part of the possessed victim, so he is no longer ethereal. He cannot be targeted by spells or attacks separately from the victim, including attacks from ethereal creatures. Damage taken by the possessed creature has no effect on D’keb. If the victim dies, D’keb is forced back into his ethereal form. He can sense anything the victim can, even including the benefits of blindsight or other exceptional senses the victim may have. At any time, D’keb can communicate with the victim telepathically, projecting words in any language the victim understands directly into its thoughts. D’keb is constantly aware of the victim’s current thoughts. He can also choose to probe the creature’s memories as well, but the victim is allowed a Will save (DC 19). If this saving throw is successful, D’keb cannot probe that creature’s thoughts for one day.
 
 Possess Noncontinuous Object (Su): D’keb can use his possess object ability to take control of a loosely defined “object,” such as a pool of water, a cloud of dust, or a section of wall or floor.
 
-D’keb can possess an object on the Material Plane. The object must be at least Tiny and no larger than Huge. Magic items and attended items receive Will saving throws (DC 19). Unattended nonmagic items are automatically possessed. D’keb becomes part of the object he possesses, so he is no longer ethereal. He is aware of
-
-the victim can, even including the ben-
-
-or other exceptional senses the
-
-any time, D’keb can communicate with
-
-the victim’s current
-
-ture’s memories as well, but the victim is allowed a Will save
+Possess Object (Su): While in ethereal form, D’keb can possess an object on the Material Plane. The object must be at least Tiny and no larger than Huge. Magic items and attended items receive Will saving throws (DC 19). Unattended nonmagic items are automatically possessed. D’keb becomes part of the object he possesses, so he is no longer ethereal. He is aware of
 
 what is going on around the object—he can see and hear up to 60 feet away as if using his normal senses (he does not gain blindsight). In any round in which he takes no other action (such as using a spell-like ability), he extends his senses to twice their normal range (120 feet). D’keb is vulnerable to spells that specifically affect outsiders or creatures of his alignment (such as holy word and holy smite, as well as chaos hammer or order’s wrath) and mind-affecting spells or effects, but he is unaffected by physical attacks or standard magical effects (such as fireball). Harming the object does not harm D’keb, although if the object is destroyed, he is forced back into his ethereal form. While possessing an object, D’keb can use any ability he has that requires no physical action, such as using a spell-like ability or telepathy.
 
-Spell-Like Abilities: At will—contagion, desecrate, detect magic, dispel magic, enervation, hold monster, Magic Item (Su): D’keb can make a possessed magic circle against good, stinking cloud, teleport without error (self plus maximum load of objects only), wall of ice; 3/day—cone of cold, unholy blight. Caster level 11th; save DC 17 + spell level.
+Spell-Like Abilities: At will—contagion, desecrate, detect magic, dispel magic, enervation, hold monster, magic circle against good, stinking cloud, teleport without error (self plus maximum load of objects only), wall of ice; 3/day—cone of cold, unholy blight. Caster level 11th; save DC 17 + spell level.
 
-Ally or Enemy (Su): D’keb can reward or punish a creature he is possessing. If the possessed creature is aware of his presence and willing to host him, D’keb can bestow a +4 profane bonus on any of the creature’s ability scores. This bonus lasts as long as D’keb wants it to; he can retract it as a free action at any time, particularly if the possessed creature starts acting contrary to his wishes. Similarly, D’keb can bestow a –4 profane penalty on any of the possessed creature’s ability scores, usually when attempts to control the creature have failed or the creature contradicts D’keb’s wishes. As with the bonus, D’keb can remove Outsider Traits: D’keb has darkvision (60-foot this penalty at any time, as a free action. Bestowing either a bonus or a penalty is a free action for D’keb.
+Ally or Enemy (Su): D’keb can reward or punish a creature he is possessing. If the possessed creature is aware of his presence and willing to host him, D’keb can bestow a +4 profane bonus on any of the creature’s ability scores. This bonus lasts as long as D’keb wants it to; he can retract it as a free action at any time, particularly if the possessed creature starts acting contrary to his wishes. Similarly, D’keb can bestow a –4 profane penalty on any of the possessed creature’s ability scores, usually when attempts to control the creature have failed or the creature contradicts D’keb’s wishes. As with the bonus, D’keb can remove this penalty at any time, as a free action. Bestowing either a bonus or a penalty is a free action for D’keb.
 
-Amorphous (Ex): D’keb is not subject to flank- SummonTTanar’ri (Sp): Once per day, D’keb may ing or critical hits. He is immune to poison, sleep, paralysis, stunning, and polymorphing. Telepathy (Su): D’keb can communicate tele- CommandOOoze(Sp): D’keb can control the actions of any ooze within 60 feet as a free action. The ooze is allowed a Will save (DC 18) to resist. Sorcerer Spells Known (6/5; save DC 13 + spell
+Amorphous (Ex): D’keb is not subject to flanking or critical hits. He is immune to poison, sleep, paralysis, stunning, and polymorphing.
 
-Ethereal Form (Su): At will, D’keb can become ethereal, as though using etherealness (caster level 19th). Possessing an object or creature effectively ends a Possessions: Wand of fireball (caster level 8th), use of this ability, so time spent in another body or object does not count against the duration of this ability.
+CommandOOoze(Sp): D’keb can control the actions of any ooze within 60 feet as a free action. The ooze is allowed a Will save (DC 18) to resist.
 
-Hide Presence (Ex): When D’keb is in possession of an object or creature, he can attempt to hide his presence by making a special Hide check. This “mental” Hide check uses his Intelligence modifier instead of his Dexterity modifier. A successful check allows D’keb to avoid virtually anything that would betray his presence in the
+Ethereal Form (Su): At will, D’keb can become ethereal, as though using etherealness (caster level 19th). Possessing an object or creature effectively ends a use of this ability, so time spent in another body or object does not count against the duration of this ability.
 
-possessed creature or object. The creature can pass through a magic circle against evil, enter a temple warded by forbiddance, or escape detection via detect evil. The DC for this Hide check is the same as the saving throw DC for the spell D’keb is trying to avoid. He gains a +4 circumstance bonus on this check if he is not controlling the possessed creature or object at the time of the check. When possessing a creature, D’keb can make this Hide check to protect the possessed creature from the full effects of alignment-based spells such as holy smite. If he makes a successful Hide check against the save DC of the spell, the possessed creature takes damage appropriate to its actual alignment, but if he fails the Hide check, the possessed creature is affected as if it were D’keb. Making this check is not an action; D’keb can do it in response to another creature’s action (such as casting detect evil).
+Hide Presence (Ex): When D’keb is in possession of an object or creature, he can attempt to hide his presence by making a special Hide check. This “mental” Hide check uses his Intelligence modifier instead of his Dexterity modifier. A successful check allows D’keb to avoid virtually anything that would betray his presence in the possessed creature or object. The creature can pass through a magic circle against evil, enter a temple warded by forbiddance, or escape detection via detect evil. The DC for this Hide check is the same as the saving throw DC for the spell D’keb is trying to avoid. He gains a +4 circumstance bonus on this check if he is not controlling the possessed creature or object at the time of the check. When possessing a creature, D’keb can make this Hide check to protect the possessed creature from the full effects of alignment-based spells such as holy smite. If he makes a successful Hide check against the save DC of the spell, the possessed creature takes damage appropriate to its actual alignment, but if he fails the Hide check, the possessed creature is affected as if it were D’keb. Making this check is not an action; D’keb can do it in response to another creature’s action (such as casting detect evil).
 
-weapon or armor function as a magic item. He can bestow powers on the item with a value equivalent to an enhancement bonus of up to +6. If the possessed item is already magical, D’keb can increase the powers on it by the same amount. When he uses this power on a nonmagic item, the possessed item does not actually become magical. Detect magic does not reveal an aura on the item, though detect evil does. If while possessing an item D’keb attempts to possess a creature that uses the item or keeps it on its person, the target’s save DC increases by 1 for each day the possessed item has been on its person or in its use, to a maximum of +10. A character who makes a Search check (DC 25) while examining the possessed item can tell that there is “something strange” about it.
+Magic Item (Su): D’keb can make a possessed weapon or armor function as a magic item. He can bestow powers on the item with a value equivalent to an enhancement bonus of up to +6. If the possessed item is already magical, D’keb can increase the powers on it by the same amount. When he uses this power on a nonmagic item, the possessed item does not actually become magical. Detect magic does not reveal an aura on the item, though detect evil does. If while possessing an item D’keb attempts to possess a creature that uses the item or keeps it on its person, the target’s save DC increases by 1 for each day the possessed item has been on its person or in its use, to a maximum of +10. A character who makes a Search check (DC 25) while examining the possessed item can tell that there is “something strange” about it.
 
-range). He cannot be raised or resurrected (though a wish or miracle spell can restore life).
+Outsider Traits: D’keb has darkvision (60-foot range). He cannot be raised or resurrected (though a wish or miracle spell can restore life).
 
-attempt to summon 1 hezrou with a 50% chance of success.
+SummonTTanar’ri (Sp): Once per day, D’keb may attempt to summon 1 hezrou with a 50% chance of success.
 
-pathically with any creature within 100 feet that has a language.
+Telepathy (Su): D’keb can communicate telepathically with any creature within 100 feet that has a language.
 
-level): 0—detect magic, mage hand, ray of frost, read magic, resistance; 1st—change self, true strike.
+Sorcerer Spells Known (6/5; save DC 13 + spell level): 0—detect magic, mage hand, ray of frost, read magic, resistance; 1st—change self, true strike.
 
-dimensional shackles, amulet of the planes, helm of underwater action, ioun stone (pale lavender ellipsoid), bead of force.
+Possessions: Wand of fireball (caster level 8th), dimensional shackles, amulet of the planes, helm of underwater action, ioun stone (pale lavender ellipsoid), bead of force.
 
 BELSHAZAR: PIT FIEND FIEND OF POSSESSION Belshazar is far more subtle than most of his fellow pit fiends, but he is an expert when it comes to causing trouble on the Material Plane. His ability to possess and
 
@@ -14793,29 +14776,29 @@ Poison (Ex): Belshazar delivers his poison (Fortitude DC 21) with each successfu
 
 Possess Object (Su): While in ethereal form, Belshazar can possess an object on the Material Plane. The object must be at least Tiny and no larger than Huge. A magic item or attended item receives a Will saving throw (DC 16). Unattended nonmagic items are automatically possessed. Belshazar becomes part of the object he possesses, so he is no longer ethereal. He is
 
-aware of what is going on around the object—he can see and hear up to 60 feet away as if using his normal senses (he does not gain blindsight). In any round in which he takes no other action (such as using a spelllike ability), he extends his senses to twice their normal Magic Item (Su): Belshazar can make a possessed range (120 feet). Belshazar is vulnerable to spells that specifically affect outsiders or creatures of his alignment (such as holy word and holy smite, as well as chaos hammer or order’s wrath) and mind-affecting spells or effects, but he is unaffected by physical attacks or standard magical effects (such as fireball). Harming the object does not harm Belshazar, although if the object is destroyed, he is forced back into his ethereal form. While possessing an object, Belshazar can use any ability he has that requires no physical action, such as using a spell-like ability or telepathy.
+aware of what is going on around the object—he can see and hear up to 60 feet away as if using his normal senses (he does not gain blindsight). In any round in which he takes no other action (such as using a spelllike ability), he extends his senses to twice their normal range (120 feet). Belshazar is vulnerable to spells that specifically affect outsiders or creatures of his alignment (such as holy word and holy smite, as well as chaos hammer or order’s wrath) and mind-affecting spells or effects, but he is unaffected by physical attacks or standard magical effects (such as fireball). Harming the object does not harm Belshazar, although if the object is destroyed, he is forced back into his ethereal form. While possessing an object, Belshazar can use any ability he has that requires no physical action, such as using a spell-like ability or telepathy.
 
-Spell-Like Abilities: At will—animate dead, blas- Outsider Traits: Belshazar has darkvision (60- phemy, charm person, create undead, desecrate, detect good, detect magic, fireball, greater dispelling, hold person, improved invisibility, magic circle against good, major image, produce Regeneration (Ex): Belshazar takes normal flame, polymorph self, power word blind, power word kill, power word stun, pyrotechnics, suggestion, teleport without error (self plus 50 pounds of objects only), unholy aura, unhallow, wall of fire; 1/day—meteor swarm. Caster level See in Darkness (Su): Belshazar can see per- 17th; save DC 13 + spell level. 1/year—wish. Caster level 20th.
+Spell-Like Abilities: At will—animate dead, blasphemy, charm person, create undead, desecrate, detect good, detect magic, fireball, greater dispelling, hold person, improved invisibility, magic circle against good, major image, produce flame, polymorph self, power word blind, power word kill, power word stun, pyrotechnics, suggestion, teleport without error (self plus 50 pounds of objects only), unholy aura, unhallow, wall of fire; 1/day—meteor swarm. Caster level 17th; save DC 13 + spell level. 1/year—wish. Caster level 20th.
 
-Ethereal Form (Su): At will, Belshazar can SummonBBaatezu(Sp): Twice per day, Belshazar can become ethereal, as though using etherealness (caster level 16th). Possessing an object or creature effectively ends a use of this ability, so time spent in another body Telepathy (Su): Belshazar can communicate teleor object does not count against the duration of this ability.
+Ethereal Form (Su): At will, Belshazar can become ethereal, as though using etherealness (caster level 16th). Possessing an object or creature effectively ends a use of this ability, so time spent in another body or object does not count against the duration of this ability.
 
-Hide Presence (Ex): When Belshazar is in posses- Possessions: Bracers of armor +5, belt of giant sion of an object or creature, he can attempt to hide his presence by making a special Hide check. This “mental” Hide check uses his Intelligence modifier instead of his Dexterity modifier. A successful check allows Belshazar ABOUT THE AUTHOR to avoid virtually anything that would betray his presence in the possessed creature or object. The creature can pass through a magic circle against evil, enter a temple warded by forbiddance, or escape detection via detect evil. The DC for this Hide check is the same as the saving throw DC for the spell Belshazar is trying to avoid. He gains a +4 circumstance bonus on this check if he is not controlling the possessed creature or object at the time of the check. When possessing a creature, Belshazar can make this Hide check to protect the possessed creature from the full effects of alignment-based spells such as holy smite. If he makes a successful Hide check against the save DC of the spell, the possessed creature takes damage appropriate to its actual alignment, but if he
+Hide Presence (Ex): When Belshazar is in possession of an object or creature, he can attempt to hide his presence by making a special Hide check. This “mental” Hide check uses his Intelligence modifier instead of his Dexterity modifier. A successful check allows Belshazar to avoid virtually anything that would betray his presence in the possessed creature or object. The creature can pass through a magic circle against evil, enter a temple warded by forbiddance, or escape detection via detect evil. The DC for this Hide check is the same as the saving throw DC for the spell Belshazar is trying to avoid. He gains a +4 circumstance bonus on this check if he is not controlling the possessed creature or object at the time of the check. When possessing a creature, Belshazar can make this Hide check to protect the possessed creature from the full effects of alignment-based spells such as holy smite. If he makes a successful Hide check against the save DC of the spell, the possessed creature takes damage appropriate to its actual alignment, but if he fails the Hide check, the possessed creature is affected as if it were Belshazar. Making this check is not an action; Belshazar can do it in response to another creature’s action (such as casting detect evil).
 
-fails the Hide check, the possessed creature is affected as if it were Belshazar. Making this check is not an action; Belshazar can do it in response to another creature’s action (such as casting detect evil).
+Magic Item (Su): Belshazar can make a possessed weapon or armor function as a magic item. He can bestow powers on the item with a value equivalent to an enhancement bonus of up to +6. If the possessed item is already magical, Belshazar can increase the powers on it by the same amount. When he uses this power on a nonmagic item, the possessed item does not actually become magical. Detect magic does not reveal an aura on the item, though detect evil does. A character who makes a Search check (DC 25) while examining the possessed item can tell that there is “something strange” about it.
 
-weapon or armor function as a magic item. He can bestow powers on the item with a value equivalent to an enhancement bonus of up to +6. If the possessed item is already magical, Belshazar can increase the powers on it by the same amount. When he uses this power on a nonmagic item, the possessed item does not actually become magical. Detect magic does not reveal an aura on the item, though detect evil does. A character who makes a Search check (DC 25) while examining the possessed item can tell that there is “something strange” about it.
+Outsider Traits: Belshazar has darkvision (60- foot range). He cannot be raised or resurrected (though a wish or miracle spell can restore life).
 
-foot range). He cannot be raised or resurrected (though a wish or miracle spell can restore life).
+Regeneration (Ex): Belshazar takes normal damage from holy and blessed weapons of at least +3 magical enhancement, and from attacks that deal holy damage.
 
-damage from holy and blessed weapons of at least +3 magical enhancement, and from attacks that deal holy damage.
+See in Darkness (Su): Belshazar can see perfectly in darkness of any kind, even that created by a deeper darkness spell.
 
-fectly in darkness of any kind, even that created by a deeper darkness spell.
+SummonBBaatezu(Sp): Twice per day, Belshazar can automatically summon 2 lemures, osyluths, or barbezu, or 1 erinyes, cornugon, or gelugon.
 
-automatically summon 2 lemures, osyluths, or barbezu, or 1 erinyes, cornugon, or gelugon.
+Telepathy (Su): Belshazar can communicate telepathically with any other creature within 100 feet that has a language.
 
-pathically with any other creature within 100 feet that has a language.
+Possessions: Bracers of armor +5, belt of giant strength +4, maul of the titans, cloak of resistance +3, ring of protection +1.
 
-strength +4, maul of the titans, cloak of resistance +3, ring of protection +1.
+# ABOUT THE AUTHOR
 
 Penny Williams joined the roleplaying game industry as Game Questions Expert for TSR, Inc. In the 1980s. Since then, she has served as RPGA™ Network Coordinator, POLYHEDRON™ Newszine editor, and Senior Editor and Coordinating Editor for the RPG R&D Department at Wizards of the Coast, Inc. Now a busy freelancer, Penny edits for several game companies and runs the online playtesting program for Wizards products. When not enhancing the cruelty of the deaths PCs will suffer at the hands of designers, Penny puts up jam, works jigsaw puzzles, and tutors students in math and science.
 

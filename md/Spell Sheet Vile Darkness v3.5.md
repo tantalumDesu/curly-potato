@@ -5,80 +5,60 @@
 </tr>
 </table>
 
-| Spell | Description Schl Comp | Time Range |
-| --- | --- | --- |
-| £ No Light | Creates an area of darkness Trans V,S | 1 a Close |
-| £ Preserve Organ | Preserves an organ in its current state Necro V,S,DF | 10 min Touch |
-| £ Slash Tongue | -1 Att, saves, skills, abilities, 1 dmg Trans V,S | 1 a Close |
+| Spell | Description Schl Comp | Time Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ No Light | Creates an area of darkness Trans V,S | 1 a Close | 20-ft radius | 1 min/lvl | - | No 100 |
+| £ Preserve Organ | Preserves an organ in its current state Necro V,S,DF | 10 min Touch | One organ | 24 hours | Fort neg | Yes 101 |
+| £ Slash Tongue | -1 Att, saves, skills, abilities, 1 dmg Trans V,S | 1 a Close | One living creature | 1 rnd | Fort neg | Yes 103 |
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close |
-| £ Drug Resistance | Immune to addiction to drugs | Ench V,M | 1 a | Touch |
-| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch |
-| £ Heartache | Target is incapacitated | Ench V,S,DF | 1 a | Close |
-| £ Sacrificial Skill | +5 Knowledge religion | Ench V,S,M | 1 a | Self |
-| £ Slow Consumption | Caster heals twice rate, tgt 1 Con dmg | Necro V,S,Loc | 10 min | Touch |
-| £ Sorrow | -3 morale on Att, saves, ability, skills | Ench V,S,M | 1 a | Close |
-| £ Spider Hand | Hand can travel 20-ft/lvl away | Trans V,S | 1 a | Self |
-| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch |
-| £ Suspend Disease | Halts effect of disease in target | Abj V,S,M | 1 a | Touch |
-| £ Tongue of Baalzebul | +2 Bluff, diplomacy, gather information | Trans V,S,M,Drug | Round | Self |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close | One living creature | 1 min/lvl | Fort neg | Yes | 85 |
+| £ Drug Resistance | Immune to addiction to drugs | Ench V,M | 1 a | Touch | One living creature | 1 hr/lvl | Fort neg | Yes | 93 |
+| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch | One drug dose | Permanent | - | - | 94 |
+| £ Heartache | Target is incapacitated | Ench V,S,DF | 1 a | Close | One creature | 1 rnd | Will neg | Yes | 97 |
+| £ Sacrificial Skill | +5 Knowledge religion | Ench V,S,M | 1 a | Self | Caster | 1 min/lvl | - | - | 103 |
+| £ Slow Consumption | Caster heals twice rate, tgt 1 Con dmg | Necro V,S,Loc | 10 min | Touch | One living creature | Permanent | Fort neg | Yes | 103 |
+| £ Sorrow | -3 morale on Att, saves, ability, skills | Ench V,S,M | 1 a | Close | One living creature | 1 rnd/lvl | Will neg | Yes | 104 |
+| £ Spider Hand | Hand can travel 20-ft/lvl away | Trans V,S | 1 a | Self | Caster's hand | Conc to 1 min/lvl | - | - | 104 |
+| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch | One helpless creature | 1 hr/lvl | Fort neg | Yes | 106 |
+| £ Suspend Disease | Halts effect of disease in target | Abj V,S,M | 1 a | Touch | One creature | 24 hours | Fort neg | Yes | 106 |
+| £ Tongue of Baalzebul | +2 Bluff, diplomacy, gather information | Trans V,S,M,Drug | Round | Self | Caster | 1 hr/lvl | - | - | 107 |
 
 Spell £ Addiction £ Boneblast £ Dance of Ruin £ Darkbolt £ Sap Strength £ Spider Legs £ Spores of the Vrock £ Wave of Grief £ Wither Limb
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Boneblade | +1 Att, Dmg/5lvls, +1d6 Living, Good | Necro V,S,F,Und | 1 a | Touch |
-| £ Circle of Nausea | -2 Att, saves, skills (except caster) | Evoc V,S,F | 1 a | Self |
-| £ Clutch of Orcus | Paralyzes target, 1d3 dmg/rnd | Necro V,S | 1 a | Medium |
-| £ Devil's Eye | See in magical darkness 30-ft | Div V,S | 1 a | Self |
-| £ Eyes of the Zombie | See via zombie's eyes, control actions | Div V,S,F | 30 min | Self |
-| £ Flesh Ripper | Flying claw 1d8/lvl (10), criticals bleed | Evoc V,S,Und,Fiend | 1 a | Close |
-| £ Masochism | +1/10 dmg taken to Att, saves, skills | Ench V,S,M | 1 a | Self |
-| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M | 1 a | Self |
-| £ Shriveling | Target takes 1d4/lvl (10) | Necro V,S,Dis | 1 a | Close |
-| £ Unliving Weapon | Undead explodes for 1d6/lvl (10) | Necro V,S,M | Round | Touch |
-| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc V,S,M/DF | 1 a | Touch |
-| £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Boneblade | +1 Att, Dmg/5lvls, +1d6 Living, Good | Necro V,S,F,Und | 1 a | Touch | One bone | 10 min/lvl | - | - | 86 |
+| £ Circle of Nausea | -2 Att, saves, skills (except caster) | Evoc V,S,F | 1 a | Self | 22-ft radius | 1 min/lvl | Fort neg | Yes | 88 |
+| £ Clutch of Orcus | Paralyzes target, 1d3 dmg/rnd | Necro V,S | 1 a | Medium | One humanoid | Concentration | Will neg | No | 88 |
+| £ Devil's Eye | See in magical darkness 30-ft | Div V,S | 1 a | Self | Caster | 1 min/lvl | - | - | 92 |
+| £ Eyes of the Zombie | See via zombie's eyes, control actions | Div V,S,F | 30 min | Self | Caster and zombie | 1 hr/lvl (D) | - | Yes | 94 |
+| £ Flesh Ripper | Flying claw 1d8/lvl (10), criticals bleed | Evoc V,S,Und,Fiend | 1 a | Close | One living creature | Instantaneous | - | Yes | 96 |
+| £ Masochism | +1/10 dmg taken to Att, saves, skills | Ench V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - | 99 |
+| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - | 103 |
+| £ Shriveling | Target takes 1d4/lvl (10) | Necro V,S,Dis | 1 a | Close | One living creature | Instantaneous | Ref half | Yes | 103 |
+| £ Unliving Weapon | Undead explodes for 1d6/lvl (10) | Necro V,S,M | Round | Touch | One undead creature | 1 hr/lvl | Will neg | Yes | 108 |
+| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc V,S,M/DF | 1 a | Touch | One shortspear | 10 min/lvl | - | - | 108 |
+| £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close | One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
 
-| Spell | Description Schl Comp Time | Range |
-| --- | --- | --- |
-| £ Abyssal Might | +2 Str, Con, Dex and SR Conj V,S,M,Dem 1 a | Self |
-| £ Claws of the Savage | Claw dmg, +2 Att, dmg Trans V,S 1 a | Touch |
-| £ Damning Darkness | Darkness, Good 2d6 dmg/rnd, Ntrl half Evoc V,M/DF 1 a | Touch |
-| £ Hell's Power | +2 deflection AC, DR -/+1 Conj V,S,M,Dev 1 a | Self |
-| £ Identify Transgressor | 70+1%/lvl correct answer, who did...? Div V,S,Drug,Loc 10 min | Self |
-| £ Psychic Poison | Div, mind affecting spellcaster poisoned Abj V,S,M/DF 10 min | Close |
-| £ Stop Heart | Heart Attack, Target drops to -8 hps Necro S,Drug 1 a<br>and loses 1 hp/rnd | Touch |
+| Spell | Description Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Abyssal Might | +2 Str, Con, Dex and SR Conj V,S,M,Dem 1 a | Self | Caster | 10 min/lvl | - | - | 84 |
+| £ Claws of the Savage | Claw dmg, +2 Att, dmg Trans V,S 1 a | Touch | One creature | 10 min/lvl | - | - | 88 |
+| £ Damning Darkness | Darkness, Good 2d6 dmg/rnd, Ntrl half Evoc V,M/DF 1 a | Touch | One item | 10 min/lvl (D) | - | No | 89 |
+| £ Hell's Power | +2 deflection AC, DR -/+1 Conj V,S,M,Dev 1 a | Self | Caster | 10 min/lvl | - | - | 97 |
+| £ Identify Transgressor | 70+1%/lvl correct answer, who did...? Div V,S,Drug,Loc 10 min | Self | Caster | Instantaneous | - | - | 97 |
+| £ Psychic Poison | Div, mind affecting spellcaster poisoned Abj V,S,M/DF 10 min | Close | 50-ft radius | 1 hr/lvl | - | - | 101 |
+| £ Stop Heart | Heart Attack, Target drops to -8 hps Necro S,Drug 1 a<br>and loses 1 hp/rnd | Touch | One living<br>humanoid/animal | Instantaneous | Fort neg | Yes | 106 |
 
-| Spell | Description | Schl Comp Time Range |
-| --- | --- | --- |
-| £ Charnel Fire | Corpse is completely consumed | Necro V,S 1 min Touch |
-| £ False Sending | False message from a false sender | Ill V,S,M/DF 10 min Special |
-| £ Heartclutch | Save or die else 3d6+1/lvl dmg | Trans V,S,Dis 1 a Close |
-| £ Morality Undone | Target becomes evil | Ench V,S,M/DF 1 a Close |
-| £ Resonating Resistance | Reroll spell resistance | Trans V,Fiend 1 a Self |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| 20-ft radius | 1 min/lvl | - | No 100 |
-| One organ | 24 hours | Fort neg | Yes 101 |
-| One living creature | 1 rnd | Fort neg | Yes 103 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One living creature | 1 min/lvl | Fort neg | Yes | 85 |
-| One living creature | 1 hr/lvl | Fort neg | Yes | 93 |
-| One drug dose | Permanent | - | - | 94 |
-| One creature | 1 rnd | Will neg | Yes | 97 |
-| Caster | 1 min/lvl | - | - | 103 |
-| One living creature | Permanent | Fort neg | Yes | 103 |
-| One living creature | 1 rnd/lvl | Will neg | Yes | 104 |
-| Caster's hand | Conc to 1 min/lvl | - | - | 104 |
-| One helpless creature | 1 hr/lvl | Fort neg | Yes | 106 |
-| One creature | 24 hours | Fort neg | Yes | 106 |
-| Caster | 1 hr/lvl | - | - | 107 |
+| Spell | Description | Schl Comp Time Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ Charnel Fire | Corpse is completely consumed | Necro V,S 1 min Touch | One corpse | Instantaneous | - | No 87 |
+| £ False Sending | False message from a false sender | Ill V,S,M/DF 10 min Special | One creature | 1 rnd | Will neg | Yes 95 |
+| £ Heartclutch | Save or die else 3d6+1/lvl dmg | Trans V,S,Dis 1 a Close | Creature's heart | Instantaneous | Fort part | Yes 97 |
+| £ Morality Undone | Target becomes evil | Ench V,S,M/DF 1 a Close | One non-evil creature | 10 min/lvl | Will neg | Yes 99 |
+| £ Resonating Resistance | Reroll spell resistance | Trans V,Fiend 1 a Self | Caster | 1 min/lvl | - | - 102 |
 
 | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- |
@@ -91,39 +71,6 @@ Spell £ Addiction £ Boneblast £ Dance of Ruin £ Darkbolt £ Sap Strength £ 
 | 5-ft radius | Instantaneous | Fort neg | Yes 105 |
 | Cone | 1 rnd/lvl | Will neg | Yes 109 |
 | One humanoid | 1 rnd/lvl | Fort neg | Yes 110 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One bone | 10 min/lvl | - | - | 86 |
-| 22-ft radius | 1 min/lvl | Fort neg | Yes | 88 |
-| One humanoid | Concentration | Will neg | No | 88 |
-| Caster | 1 min/lvl | - | - | 92 |
-| Caster and zombie | 1 hr/lvl (D) | - | Yes | 94 |
-| One living creature | Instantaneous | - | Yes | 96 |
-| Caster | 1 rnd/lvl | - | - | 99 |
-| Caster | 1 rnd/lvl | - | - | 103 |
-| One living creature | Instantaneous | Ref half | Yes | 103 |
-| One undead creature | 1 hr/lvl | Will neg | Yes | 108 |
-| One shortspear | 10 min/lvl | - | - | 108 |
-| One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| Caster | 10 min/lvl | - | - | 84 |
-| One creature | 10 min/lvl | - | - | 88 |
-| One item | 10 min/lvl (D) | - | No | 89 |
-| Caster | 10 min/lvl | - | - | 97 |
-| Caster | Instantaneous | - | - | 97 |
-| 50-ft radius | 1 hr/lvl | - | - | 101 |
-| One living<br>humanoid/animal | Instantaneous | Fort neg | Yes | 106 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One corpse | Instantaneous | - | No 87 |
-| One creature | 1 rnd | Will neg | Yes 95 |
-| Creature's heart | Instantaneous | Fort part | Yes 97 |
-| One non-evil creature | 10 min/lvl | Will neg | Yes 99 |
-| Caster | 1 min/lvl | - | - 102 |
 
 LEVEL 0
 
@@ -276,51 +223,33 @@ Diabolic Domain
 
 Greed Domain
 
-| 1 £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self |
-| --- | --- | --- | --- | --- |
-| 2 £ Entice Gift | Target gives caster what it is holding | Ench V,S | 1 a | Close |
-| 3 £ Knock | Open locked or magic sealed doors | Trans V | 1 a | Medium |
-| 4 £ |  |  |  |  |
-| 5 £ Fabricate | Transform raw material into items | Trans V,S,M | Special | Close |
-| 6 £ Guards and Wards | Magical effects protect area | Abjur V,S,M,F | 30 min | Special |
-| 7 £ |  |  |  |  |
-| 8 £ Phantasmal Thief | Phantasm steals item from creature | Conj V,S,M | 1 a | Close |
-| 9 £ Sympathy | Attracts certain type of creatures | Ench V,S,M | 1 hr | Close |
+| 1 £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self | Caster | 1 min/lvl or till used | - | No | 87 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 £ Entice Gift | Target gives caster what it is holding | Ench V,S | 1 a | Close | One creature | 1 rnd | Will neg | Yes | 93 |
+| 3 £ Knock | Open locked or magic sealed doors | Trans V | 1 a | Medium | Up to 10 sq ft/lvl | Instantaneous | - | - | 246 |
+| 4 £ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | Up to 10 cu ft/lvl | Instantaneous | - | - | 229 |
+| 5 £ Fabricate | Transform raw material into items | Trans V,S,M | Special | Close |  |  |  |  |  |
+| 6 £ Guards and Wards | Magical effects protect area | Abjur V,S,M,F | 30 min | Special | Up to 200 sq ft/lvl | 2 hr/lvl (D) | - | - | 237 |
+| 7 £ |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | One item | 1 rnd/lvl | - | No | 100 |
+| 8 £ Phantasmal Thief | Phantasm steals item from creature | Conj V,S,M | 1 a | Close |  |  |  |  |  |
+| 9 £ Sympathy | Attracts certain type of creatures | Ench V,S,M | 1 hr | Close | Location or item | 2 hr/lvl (D) | Will negs | Yes | 292 |
 
 Pain Domain
 
-| 1 £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close |
-| --- | --- | --- | --- | --- |
-| 2 £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M | 1 a | Self |
-| 3 £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close |
-| 4 £ Liquid Pain | Physical manifestation of pain | Necro V,S,F | 1 day | Touch |
-| 5 £ Thousand Needles | 2d6 dmg, -4 Att, saves, skills, abilities | Conj V,S,M | 1 a | Medium |
-| 6 £ Pox | 1d4 Con dmg | Necro V,S,DF | 1 a | Close |
-| 7 £ Wave of Pain | All living creatures are stunned | Necro S,M | 1 a | Close |
-| 8 £ Symbol of Pain | Suffer -4 att, skill & ability checks | Necro V,S,M | 10 min | 0-ft |
-| 9 £ Eternity of Torture | Target helpless, -1 all stats each day,<br>save 5d6 dmg, -4 circumstance bonus | Necro V,S,DF | 1 a | Close |
+| 1 £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close | One living creature | 1 min/lvl | Fort neg | Yes 85 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - 103 |
+| 3 £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close | One humanoid | 1 rnd/lvl | Fort neg | Yes 110 |
+| 4 £ Liquid Pain | Physical manifestation of pain | Necro V,S,F | 1 day | Touch | One living creature | Permanent | Fort neg | Yes 98 |
+| 5 £ Thousand Needles | 2d6 dmg, -4 Att, saves, skills, abilities | Conj V,S,M | 1 a | Medium | One living creature | 1 min/lvl | Fort part | Yes 106 |
+| 6 £ Pox | 1d4 Con dmg | Necro V,S,DF | 1 a | Close | One living creature/lvl | Instantaneous | Fort neg | Yes 101 |
+| 7 £ Wave of Pain | All living creatures are stunned | Necro S,M | 1 a | Close | Cone | 1 rnd/2lvls | Fort neg | Yes 109 |
+| 8 £ Symbol of Pain | Suffer -4 att, skill & ability checks | Necro V,S,M | 10 min | 0-ft | 60-ft radius | Special | Fort negs | Yes 290 |
+| 9 £ Eternity of Torture | Target helpless, -1 all stats each day,<br>save 5d6 dmg, -4 circumstance bonus | Necro V,S,DF | 1 a | Close | One creature | Permanent | Fort part | Yes 93 |
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells
-
-| Caster | 1 min/lvl or till used | - | No | 87 |
-| --- | --- | --- | --- | --- |
-| One creature | 1 rnd | Will neg | Yes | 93 |
-| Up to 10 sq ft/lvl | Instantaneous | - | - | 246 |
-| Up to 10 cu ft/lvl | Instantaneous | - | - | 229 |
-| Up to 200 sq ft/lvl | 2 hr/lvl (D) | - | - | 237 |
-| One item | 1 rnd/lvl | - | No | 100 |
-| Location or item | 2 hr/lvl (D) | Will negs | Yes | 292 |
-
-| One living creature | 1 min/lvl | Fort neg | Yes 85 |
-| --- | --- | --- | --- |
-| Caster | 1 rnd/lvl | - | - 103 |
-| One humanoid | 1 rnd/lvl | Fort neg | Yes 110 |
-| One living creature | Permanent | Fort neg | Yes 98 |
-| One living creature | 1 min/lvl | Fort part | Yes 106 |
-| One living creature/lvl | Instantaneous | Fort neg | Yes 101 |
-| Cone | 1 rnd/2lvls | Fort neg | Yes 109 |
-| 60-ft radius | Special | Fort negs | Yes 290 |
-| One creature | Permanent | Fort part | Yes 93 |
 
 March 10, 2004
 
@@ -339,23 +268,24 @@ LEVEL 1
 
 LEVEL 2
 
-| Spell Description Schl Comp | Time | Range |
-| --- | --- | --- |
-| £ Devil's Tongue Tongue makes grapple attacks to 15-ft Trans S,Cor | 1 a | Self |
-| £ Fangs of the Vampire King +10 Bite Att, 1d6+Str dmg, 1 Con dmg Trans S,Cor | 1 a | Self |
-| £ Lahm's Finger Darts 1d4 Dex dmg, 1@1st, 2@4th, 3@7th Trans V,S,Cor | 1 a | Medium |
+| Spell Description Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Devil's Tongue Tongue makes grapple attacks to 15-ft Trans S,Cor | 1 a | Self | Caster | 1 min/lvl | - | - | 92 |
+| £ Fangs of the Vampire King +10 Bite Att, 1d6+Str dmg, 1 Con dmg Trans S,Cor | 1 a | Self | Caster | 1 min/lvl | - | - | 95 |
+| £ Lahm's Finger Darts 1d4 Dex dmg, 1@1st, 2@4th, 3@7th Trans V,S,Cor | 1 a | Medium | Up to five creatures | Instantaneous | - | Yes | 98 |
 
 LEVEL 3
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Absorb Mind | 25% chance to recall target's memories | Div V,S,F,Cor | 1 a | Self |
-| £ Love's Pain | Touch attack, lover takes 1d6/2lvls (10) | Evoc V,S,Cor | 1 a | Medium |
-| £ Red Fester | Target takes 1d6 Str, 1d4 Cha dmg | Necro V,S,Cor | 1 a | Touch |
-| £ Rotting Curse of Urfestra | 1d6 Con dmg/hour | Trans V,S,Cor | 1 a | Touch |
-| £ Serpents of Theggeron | Serpent arms, 10-ft reach, +10 Att, | Trans S,Cor | 1 a | Self |
-|  | 1d8 bite dmg, poison dmg 1d6 Str |  |  |  |
-| £ Touch of Juiblex | Target turns into green slime in 4 rnds | Trans V,S,Cor | 1 a | Touch |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Absorb Mind | 25% chance to recall target's memories | Div V,S,F,Cor | 1 a | Self | Caster | 1 min/lvl | - | - 84 |
+| £ Love's Pain | Touch attack, lover takes 1d6/2lvls (10) | Evoc V,S,Cor | 1 a | Medium | One living creature | Instantaneous | - | Yes 98 |
+| £ Red Fester | Target takes 1d6 Str, 1d4 Cha dmg | Necro V,S,Cor | 1 a | Touch | One creature | Instantaneous | Fort neg | Yes 102 |
+| £ Rotting Curse of Urfestra | 1d6 Con dmg/hour | Trans V,S,Cor | 1 a | Touch | One living creature | Instantaneous | Fort neg | Yes 102 |
+| £ Serpents of Theggeron | Serpent arms, 10-ft reach, +10 Att, | Trans S,Cor | 1 a | Self | Caster | 1 min/lvl | - | - 103 |
+|  | 1d8 bite dmg, poison dmg 1d6 Str |  |  |  |  |  |  |  |
+|  |  |  |  |  | One creature | Instantaneous | Fort neg | Yes 107 |
+| £ Touch of Juiblex | Target turns into green slime in 4 rnds | Trans V,S,Cor | 1 a | Touch |  |  |  |  |
 
 LEVEL 4
 
@@ -365,11 +295,11 @@ LEVEL 4
 
 LEVEL 5
 
-| Spell | Description Schl Comp | Time Range |
-| --- | --- | --- |
-| £ Claws of the Bebilith | Claw dmg and rips away tgt's armour Trans V,S,Cor | 1 a Self |
-| £ Forbidden Speech | Target cannot talk about specific topic Ench V,S,Cor | 1 min Touch |
-| £ Power Leech | Target loses 1 stat/rnd, caster gains Necro V,S,Cor | 1 a Medium |
+| Spell | Description Schl Comp | Time Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ Claws of the Bebilith | Claw dmg and rips away tgt's armour Trans V,S,Cor | 1 a Self | Caster | 10 min/lvl | - | - 88 |
+| £ Forbidden Speech | Target cannot talk about specific topic Ench V,S,Cor | 1 min Touch | One living creature | Permanent | Will neg | Yes 96 |
+| £ Power Leech | Target loses 1 stat/rnd, caster gains Necro V,S,Cor | 1 a Medium | One living creature | 1 rnd/lvl | Will neg | Yes 101 |
 
 LEVEL 6
 
@@ -379,17 +309,17 @@ LEVEL 6
 
 LEVEL 7
 
-| Spell | Description Schl Comp | Time | Range |
-| --- | --- | --- | --- |
-| £ Death by Thorns | Incapacitated 1d4 rnds, 1d6/rnd, & die Conj V,S,Cor | 1 a | Touch |
-| £ Rapture of Rupture | 6d6 dmg, 1 rnd stun, 1d6/rnd till heal Trans V,S,Cor | 1 a | Touch |
+| Spell | Description Schl Comp | Time | Range | Target, Effect, Area Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ Death by Thorns | Incapacitated 1d4 rnds, 1d6/rnd, & die Conj V,S,Cor | 1 a | Touch | Up to three creatures Instantaneous | Fort part | Yes 91 |
+| £ Rapture of Rupture | 6d6 dmg, 1 rnd stun, 1d6/rnd till heal Trans V,S,Cor | 1 a | Touch | One living creature/lvl Instantaneous | Fort half | Yes 101 |
 
 LEVEL 8
 
-| Spell | Description Schl Comp Time | Range |
-| --- | --- | --- |
-| £ Evil Weather | Caster conjures a type of evil weather Conj V,S,M,XP,Cor 1 hr | Self |
-| £ Plague of Nightmares | No natural healing, 1d4 Cha dmg/night Ench V,S,F,Cor 1 a | Touch |
+| Spell | Description Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ Evil Weather | Caster conjures a type of evil weather Conj V,S,M,XP,Cor 1 hr | Self | 1-mile/lvl radius | 3d6 min | - | No 94 |
+| £ Plague of Nightmares | No natural healing, 1d4 Cha dmg/night Ench V,S,F,Cor 1 a | Touch | One living creature | Instantaneous | Fort neg | Yes 100 |
 
 LEVEL 9
 
@@ -403,44 +333,13 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 | --- | --- | --- | --- |
 | One creature | Instantaneous | Fort neg | Yes 103 |
 
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| Caster | 1 min/lvl | - | - | 92 |
-| Caster | 1 min/lvl | - | - | 95 |
-| Up to five creatures | Instantaneous | - | Yes | 98 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| Caster | 1 min/lvl | - | - 84 |
-| One living creature | Instantaneous | - | Yes 98 |
-| One creature | Instantaneous | Fort neg | Yes 102 |
-| One living creature | Instantaneous | Fort neg | Yes 102 |
-| Caster | 1 min/lvl | - | - 103 |
-| One creature | Instantaneous | Fort neg | Yes 107 |
-
 | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- |
 | Caster | 10 min/lvl | - | - 84 |
 
 | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- |
-| Caster | 10 min/lvl | - | - 88 |
-| One living creature | Permanent | Will neg | Yes 96 |
-| One living creature | 1 rnd/lvl | Will neg | Yes 101 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
 | Caster | Permanent | - | - 89 |
-
-| Target, Effect, Area Duration | Save | SR Pge |
-| --- | --- | --- |
-| Up to three creatures Instantaneous | Fort part | Yes 91 |
-| One living creature/lvl Instantaneous | Fort half | Yes 101 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| 1-mile/lvl radius | 3d6 min | - | No 94 |
-| One living creature | Instantaneous | Fort neg | Yes 100 |
 
 | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- |
@@ -457,59 +356,36 @@ March 10, 2004
 
 LEVEL 1
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug | 1 a | Touch |
-| £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close |
-| £ Black Bag | Bag of holding for evil items | Conj V,S,M | 1 a | Touch |
-| £ Death Grimace | Magical signature on corpse | Necro S | 1 a | Touch |
-| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug | 1 a | Touch | One living creature | Instantaneous | Fort neg | Yes 84 |
+| £ Angry Ache | -2 Att/4lvls | Necro V,S | 1 a | Close | One living creature | 1 min/lvl | Fort neg | Yes 85 |
+| £ Black Bag | Bag of holding for evil items | Conj V,S,M | 1 a | Touch | Black leather bag | 24 hours | - | No 86 |
+| £ Death Grimace | Magical signature on corpse | Necro S | 1 a | Touch | Corpse | Permanent | - | No 91 |
+| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch | One helpless creature | 1 hr/lvl | Fort neg | Yes 106 |
 
 LEVEL 2
 
-| Spell | Description Schl Comp | Time | Range |
-| --- | --- | --- | --- |
-| £ Darklight | 5-ft radius darkness sphere, see within Evoc V,S | 1 a | Touch |
-| £ Sacrificial Skill | +5 Knowledge religion Ench V,S,M | 1 a | Self |
+| Spell | Description Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Darklight | 5-ft radius darkness sphere, see within Evoc V,S | 1 a | Touch | One creature | 1 min/lvl | - | No 91 |
+| £ Sacrificial Skill | +5 Knowledge religion Ench V,S,M | 1 a | Self | Caster | 1 min/lvl | - | - 103 |
 
 LEVEL 3
 
-| Spell | Description Schl Comp | Time | Range |
-| --- | --- | --- | --- |
-| £ Masochism | +1/10 dmg taken to Att, saves, skills Ench V,S,M | 1 a | Self |
-| £ Sadism | +1/10 dmg inflicted to Att, saves, skills Ench V,S,M | 1 a | Self |
+| Spell | Description Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Masochism | +1/10 dmg taken to Att, saves, skills Ench V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - | 99 |
+| £ Sadism | +1/10 dmg inflicted to Att, saves, skills Ench V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - | 103 |
 
 LEVEL 4
 
-| Spell | Description | Schl | Comp | Time | Range |
-| --- | --- | --- | --- | --- | --- |
-| £ Flesh Armour | DR 10/+1, absorbs max 5/lvl hps | Abj | V,S,M,F | 1 a | Self |
-| £ Stop Heart | Heart Attack, Target drops to -8 hps<br>and loses 1 hp/rnd | Necro | S,Drug | 1 a | Touch |
+| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Flesh Armour | DR 10/+1, absorbs max 5/lvl hps | Abj | V,S,M,F | 1 a | Self | Caster | 10 min/lvl till used - | - 96 |
+| £ Stop Heart | Heart Attack, Target drops to -8 hps<br>and loses 1 hp/rnd | Necro | S,Drug | 1 a | Touch | One living<br>humanoid/animal | Instantaneous Fort neg | Yes 106 |
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One living creature | Instantaneous | Fort neg | Yes 84 |
-| One living creature | 1 min/lvl | Fort neg | Yes 85 |
-| Black leather bag | 24 hours | - | No 86 |
-| Corpse | Permanent | - | No 91 |
-| One helpless creature | 1 hr/lvl | Fort neg | Yes 106 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One creature | 1 min/lvl | - | No 91 |
-| Caster | 1 min/lvl | - | - 103 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| Caster | 1 rnd/lvl | - | - | 99 |
-| Caster | 1 rnd/lvl | - | - | 103 |
-
-| Target, Effect, Area | Duration Save | SR Pge |
-| --- | --- | --- |
-| Caster | 10 min/lvl till used - | - 96 |
-| One living<br>humanoid/animal | Instantaneous Fort neg | Yes 106 |
 
 March 10, 2004
 
@@ -522,30 +398,30 @@ March 10, 2004
 
 LEVEL 1
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self |
-| £ Distort Weapon | Automatically confirm critical vs good | Trans V,S | 1 a | Touch |
-| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch |
-| £ No Light | Creates an area of darkness | Trans V,S | 1 a | Close |
-| £ Sorrow | -3 morale on Att, saves, ability, skills | Ench V,S,M | 1 a | Close |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self | Caster | 1 min/lvl or till used | - | No 87 |
+| £ Distort Weapon | Automatically confirm critical vs good | Trans V,S | 1 a | Touch | Weapon | 1 min/lvl | - | No 92 |
+| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch | One drug dose | Permanent | - | - 94 |
+| £ No Light | Creates an area of darkness | Trans V,S | 1 a | Close | 20-ft radius | 1 min/lvl | - | No 100 |
+| £ Sorrow | -3 morale on Att, saves, ability, skills | Ench V,S,M | 1 a | Close | One living creature | 1 rnd/lvl | Will neg | Yes 104 |
 
 LEVEL 2
 
-| Spell | Description | Schl Comp Time Range |
-| --- | --- | --- |
-| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug 1 a Touch |
-| £ Dance of Ruin | All non-demons take 2d20 dmg | Necro V,S Round Close |
-| £ Song of Festering Death | Perform 20, fail save, 2d6/rnd dmg | Evoc V 1 a Close |
-| £ Wave of Grief | -3 morale to Att, saves, ability, skills | Ench S,M 1 a Close |
+| Spell | Description | Schl Comp Time Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- |
+| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug 1 a Touch | One living creature | Instantaneous | Fort neg | Yes 84 |
+| £ Dance of Ruin | All non-demons take 2d20 dmg | Necro V,S Round Close | All non-demons | Instantaneous | Ref half | Yes 90 |
+| £ Song of Festering Death | Perform 20, fail save, 2d6/rnd dmg | Evoc V 1 a Close | One living creature | Concentration | Fort neg | Yes 104 |
+| £ Wave of Grief | -3 morale to Att, saves, ability, skills | Ench S,M 1 a Close | Cone | 1 rnd/lvl | Will neg | Yes 109 |
 
 LEVEL 3
 
-| Spell | Description | Schl | Comp | Time | Range |
-| --- | --- | --- | --- | --- | --- |
-| £ Curse of the Putrid Husk | Dazed 1 round then unconscious | Ill | V,S,M | 1 a | Close |
-| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench | V,S,M | 1 a | Self |
-| £ Stunning Screech | Stunned for 1 round | Evoc | V,S,M,Drug | 1 a | 30-ft |
+| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Curse of the Putrid Husk | Dazed 1 round then unconscious | Ill | V,S,M | 1 a | Close | One creature | 1 rnd + 1d10 min | Will neg | Yes 89 |
+| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench | V,S,M | 1 a | Self | Caster | 1 rnd/lvl | - | - 103 |
+| £ Stunning Screech | Stunned for 1 round | Evoc | V,S,M,Drug | 1 a | 30-ft | All creatures | 1 rnd | Fort neg | Yes 106 |
 
 LEVEL 4
 
@@ -553,52 +429,21 @@ Spell Description Schl Comp Time Range
 
 LEVEL 5
 
-| Spell | Description | Schl Comp Time | Range |
-| --- | --- | --- | --- |
-| £ Morality Undone | Target becomes evil | Ench V,S,M/DF 1 a | Close |
-| £ Soul Shackles | Imprisons soul and can question it | Necro V,S,F,Loc 1 a | Close |
+| Spell | Description | Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Morality Undone | Target becomes evil | Ench V,S,M/DF 1 a | Close | One non-evil creature | 10 min/lvl | Will neg | Yes 99 |
+| £ Soul Shackles | Imprisons soul and can question it | Necro V,S,F,Loc 1 a | Close | One dead creature | Instantaneous | - | Yes 104 |
 
 LEVEL 6
 
-| Spell | Description Schl Comp | Time | Range |
-| --- | --- | --- | --- |
-| £ Bestow Greater Curse | Various effects, one ability reduced to 1 Trans V,S | 1 a | Touch |
-| £ Wave of Pain | All living creatures are stunned Necro S,M | 1 a | Close |
+| Spell | Description Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Bestow Greater Curse | Various effects, one ability reduced to 1 Trans V,S | 1 a | Touch | One creature | Permanent | Will neg | Yes 85 |
+| £ Wave of Pain | All living creatures are stunned Necro S,M | 1 a | Close | Cone | 1 rnd/2lvls | Fort neg | Yes 109 |
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells
 
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| Caster | 1 min/lvl or till used | - | No 87 |
-| Weapon | 1 min/lvl | - | No 92 |
-| One drug dose | Permanent | - | - 94 |
-| 20-ft radius | 1 min/lvl | - | No 100 |
-| One living creature | 1 rnd/lvl | Will neg | Yes 104 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One living creature | Instantaneous | Fort neg | Yes 84 |
-| All non-demons | Instantaneous | Ref half | Yes 90 |
-| One living creature | Concentration | Fort neg | Yes 104 |
-| Cone | 1 rnd/lvl | Will neg | Yes 109 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One creature | 1 rnd + 1d10 min | Will neg | Yes 89 |
-| Caster | 1 rnd/lvl | - | - 103 |
-| All creatures | 1 rnd | Fort neg | Yes 106 |
-
 Target, Effect, Area Duration Save SR Pge
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One non-evil creature | 10 min/lvl | Will neg | Yes 99 |
-| One dead creature | Instantaneous | - | Yes 104 |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One creature | Permanent | Will neg | Yes 85 |
-| Cone | 1 rnd/2lvls | Fort neg | Yes 109 |
 
 March 10, 2004
 
@@ -611,61 +456,37 @@ March 10, 2004
 
 LEVEL 1
 
-| Spell | Description | Schl Comp Time | Range |
-| --- | --- | --- | --- |
-| £ Boneblast | Breaks targets bone, 1d3 Con dmg | Necro V,S,M,Und 1 a | Touch |
-| £ Death Grimace | Magical signature on corpse | Necro S 1 a | Touch |
-| £ Demonflesh | +1 natural AC/5lvls | Trans V,S 1 a | Self |
+| Spell | Description | Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Boneblast | Breaks targets bone, 1d3 Con dmg | Necro V,S,M,Und 1 a | Touch | One boned creature | Instantaneous | Fort neg | Yes 86 |
+| £ Death Grimace | Magical signature on corpse | Necro S 1 a | Touch | Corpse | Permanent | - | No 91 |
+| £ Demonflesh | +1 natural AC/5lvls | Trans V,S 1 a | Self | Caster | 1 min/lvl | - | - 92 |
 
 LEVEL 2
 
-| Spell | Description | Schl | Comp | Time | Range |
-| --- | --- | --- | --- | --- | --- |
-| £ Boneblade | +1 Att, Dmg/5lvls, +1d6 Living, Good | Necro | V,S,F,Und | 1 a | Touch |
-| £ Demoncall | +10 Knowledge arcana, planes, religion | Div | V,S,M | 1 a | Self |
-| £ Devil's Eye | See in magical darkness 30-ft | Div | V,S | 1 a | Self |
+| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Boneblade | +1 Att, Dmg/5lvls, +1d6 Living, Good | Necro | V,S,F,Und | 1 a | Touch | One bone | 10 min/lvl | - | - | 86 |
+| £ Demoncall | +10 Knowledge arcana, planes, religion | Div | V,S,M | 1 a | Self | Caster | Instantaneous | - | - | 91 |
+| £ Devil's Eye | See in magical darkness 30-ft | Div | V,S | 1 a | Self | Caster | 1 min/lvl | - | - | 92 |
 
 LEVEL 3
 
-| Spell | Description Schl Comp Time | Range |
-| --- | --- | --- |
-| £ Abyssal Might | +2 Str, Con, Dex and SR Conj V,S,M,Dem 1 a | Self |
-| £ Demon Wings | Caster sprouts wings, fly normal speed Trans V,S 1 a | Self |
-| £ Hell's Power | +2 deflection AC, DR -/+1 Conj V,S,M,Dev 1 a | Self |
-| £ Masochism | +1/10 dmg taken to Att, saves, skills Ench V,S,M 1 a | Self |
+| Spell | Description Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Abyssal Might | +2 Str, Con, Dex and SR Conj V,S,M,Dem 1 a | Self | Caster | 10 min/lvl | - | - | 84 |
+| £ Demon Wings | Caster sprouts wings, fly normal speed Trans V,S 1 a | Self | Caster | 10 min/lvl | - | - | 91 |
+| £ Hell's Power | +2 deflection AC, DR -/+1 Conj V,S,M,Dev 1 a | Self | Caster | 10 min/lvl | - | - | 97 |
+| £ Masochism | +1/10 dmg taken to Att, saves, skills Ench V,S,M 1 a | Self | Caster | 1 rnd/lvl | - | - | 99 |
 
 LEVEL 4
 
-| Spell | Description | Schl Comp Time | Range |
-| --- | --- | --- | --- |
-| £ Claws of the Savage | Claw dmg, +2 Att, dmg | Trans V,S 1 a | Touch |
-| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc V,S,M/DF 1 a | Touch |
+| Spell | Description | Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Claws of the Savage | Claw dmg, +2 Att, dmg | Trans V,S 1 a | Touch | One creature | 10 min/lvl | - | - | 88 |
+| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc V,S,M/DF 1 a | Touch | One shortspear | 10 min/lvl | - | - | 108 |
 
 http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darkness Spells
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| One boned creature | Instantaneous | Fort neg | Yes 86 |
-| Corpse | Permanent | - | No 91 |
-| Caster | 1 min/lvl | - | - 92 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One bone | 10 min/lvl | - | - | 86 |
-| Caster | Instantaneous | - | - | 91 |
-| Caster | 1 min/lvl | - | - | 92 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| Caster | 10 min/lvl | - | - | 84 |
-| Caster | 10 min/lvl | - | - | 91 |
-| Caster | 10 min/lvl | - | - | 97 |
-| Caster | 1 rnd/lvl | - | - | 99 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One creature | 10 min/lvl | - | - | 88 |
-| One shortspear | 10 min/lvl | - | - | 108 |
 
 March 10, 2004
 
@@ -678,147 +499,80 @@ March 10, 2004
 
 LEVEL 0
 
-| Spell | Description | Schl | Comp | Time | Range |
-| --- | --- | --- | --- | --- | --- |
-| £ No Light | Creates an area of darkness | Trans | V,S | 1 a | Close |
-| £ Preserve Organ | Preserves an organ in its current state | Necro | V,S,DF | 10 min | Touch |
-| £ Slash Tongue | -1 Att, saves, skills, abilities, 1 dmg | Trans | V,S | 1 a | Close |
-| £ Unnerving Gaze | -1 morale on Att | Ill | V,S | 1 a | Close |
+| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ No Light | Creates an area of darkness | Trans | V,S | 1 a | Close | 20-ft radius | 1 min/lvl | - | No 100 |
+| £ Preserve Organ | Preserves an organ in its current state | Necro | V,S,DF | 10 min | Touch | One organ | 24 hours | Fort neg | Yes 101 |
+| £ Slash Tongue | -1 Att, saves, skills, abilities, 1 dmg | Trans | V,S | 1 a | Close | One living creature | 1 rnd | Fort neg | Yes 103 |
+| £ Unnerving Gaze | -1 morale on Att | Ill | V,S | 1 a | Close | One humanoid | 1 rnd/lvl | Will neg | Yes 108 |
 
 LEVEL 1
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Aberrate | +1 natural AC/4lvls becomes aberration | Trans V,S,Fiend | 1 a | Touch |
-| £ Bestow Wound | Take caster's wounds, 1 dmg/lvl | Trans V,S,M | 1 a | Touch |
-| £ Black Bag | Bag of holding for evil items | Conj V,S,M | 1 a | Touch |
-| £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self |
-| £ Darklight | 5-ft radius darkness sphere, see within | Evoc V,S | 1 a | Touch |
-| £ Death Grimace | Magical signature on corpse | Necro S | 1 a | Touch |
-| £ Drug Resistance | Immune to addiction to drugs | Ench V,M | 1 a | Touch |
-| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch |
-| £ Nether Trail | Compelled to follow trail to trail's end | Conj S,M | 1 a | Touch |
-| £ Sacrificial Skill | +5 Knowledge religion | Ench V,S,M | 1 a | Self |
-| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch |
-| £ Suspend Disease | Halts effect of disease in target | Abj V,S,M | 1 a | Touch |
-| £ Tongue Tendrils | Tongue becomes one tendril/4lvls | Trans V,S,M | 1 a | Self |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Aberrate | +1 natural AC/4lvls becomes aberration | Trans V,S,Fiend | 1 a | Touch | One living creature | 10 min/lvl Fort neg | Yes 84 |
+| £ Bestow Wound | Take caster's wounds, 1 dmg/lvl | Trans V,S,M | 1 a | Touch | One living creature | Instantaneous Fort neg | Yes 85 |
+| £ Black Bag | Bag of holding for evil items | Conj V,S,M | 1 a | Touch | Black leather bag | 24 hours - | No 86 |
+| £ Cheat | Reroll in game of chance, dice, cards | Trans V,S,F | 1 a | Self | Caster | 1 min/lvl or till used - | No 87 |
+| £ Darklight | 5-ft radius darkness sphere, see within | Evoc V,S | 1 a | Touch | One creature | 1 min/lvl - | No 91 |
+| £ Death Grimace | Magical signature on corpse | Necro S | 1 a | Touch | Corpse | Permanent - | No 91 |
+| £ Drug Resistance | Immune to addiction to drugs | Ench V,M | 1 a | Touch | One living creature | 1 hr/lvl Fort neg | Yes 93 |
+| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch | One drug dose | Permanent - | - 94 |
+| £ Nether Trail | Compelled to follow trail to trail's end | Conj S,M | 1 a | Touch | Trail 20-ft/lvl | 10 min/lvl Will neg | No 99 |
+| £ Sacrificial Skill | +5 Knowledge religion | Ench V,S,M | 1 a | Self | Caster | 1 min/lvl - | - 103 |
+| £ Stupor | Target enters a stupor | Ench S,M | 1 min | Touch | One helpless creature | 1 hr/lvl Fort neg | Yes 106 |
+| £ Suspend Disease | Halts effect of disease in target | Abj V,S,M | 1 a | Touch | One creature | 24 hours Fort neg | Yes 106 |
+| £ Tongue Tendrils | Tongue becomes one tendril/4lvls | Trans V,S,M | 1 a | Self | Caster | 1 hr/lvl or till used - | - 107 |
 
 LEVEL 2
 
-| Spell | Description | Schl Comp Time | Range |
-| --- | --- | --- | --- |
-| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug 1 a | Touch |
-| £ Dance of Ruin | All non-demons take 2d20 dmg | Necro V,S Round | Close |
-| £ Darkbolt | Ranged touch attack 1d8/2lvls (5), stun | Evoc V,S 1 a | Close |
-| £ Entice Gift | Target gives caster what it is holding | Ench V,S 1 a | Close |
-| £ Graz'zt's Long Grasp | Hand detaches and flies at 20-ft/rnd | Trans V,S 1 a | Self |
-| £ Masochism | +1/10 dmg taken to Att, saves, skills | Ench V,S,M 1 a | Self |
-| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M 1 a | Self |
-| £ Sap Strength | Target becomes exhausted | Ench V,S,M 1 a | Touch |
-| £ Shriveling | Target takes 1d4/lvl (10) | Necro V,S,Dis 1 a | Close |
-| £ Slow Consumption | Caster heals twice rate, tgt 1 Con dmg | Necro V,S,Loc 10 min | Touch |
-| £ Unheavened | +4 spell saves vs good outsiders | Abj V,S,Drug 1 a | Touch |
-| £ Wither Limb | Arms or legs wither for spell's duration | Necro V,S 1 a | Close |
+| Spell | Description | Schl Comp Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Addiction | Target becomes addicted to a drug | Ench V,S,Drug 1 a | Touch | One living creature | Instantaneous | Fort neg | Yes | 84 |
+| £ Dance of Ruin | All non-demons take 2d20 dmg | Necro V,S Round | Close | All non-demons | Instantaneous | Ref half | Yes | 90 |
+| £ Darkbolt | Ranged touch attack 1d8/2lvls (5), stun | Evoc V,S 1 a | Close | One creature | Instantaneous | Fort part | Yes | 90 |
+| £ Entice Gift | Target gives caster what it is holding | Ench V,S 1 a | Close | One creature | 1 rnd | Will neg | Yes | 93 |
+| £ Graz'zt's Long Grasp | Hand detaches and flies at 20-ft/rnd | Trans V,S 1 a | Self | Caster | 10 min/lvl | - | - | 96 |
+| £ Masochism | +1/10 dmg taken to Att, saves, skills | Ench V,S,M 1 a | Self | Caster | 1 rnd/lvl | - | - | 99 |
+| £ Sadism | +1/10 dmg inflicted to Att, saves, skills | Ench V,S,M 1 a | Self | Caster | 1 rnd/lvl | - | - | 103 |
+| £ Sap Strength | Target becomes exhausted | Ench V,S,M 1 a | Touch | One living creature | Instantaneous | Fort neg | Yes | 103 |
+| £ Shriveling | Target takes 1d4/lvl (10) | Necro V,S,Dis 1 a | Close | One living creature | Instantaneous | Ref half | Yes | 103 |
+| £ Slow Consumption | Caster heals twice rate, tgt 1 Con dmg | Necro V,S,Loc 10 min | Touch | One living creature | Permanent | Fort neg | Yes | 103 |
+| £ Unheavened | +4 spell saves vs good outsiders | Abj V,S,Drug 1 a | Touch | One creature | 10 min/lvl | Will neg | Yes | 107 |
+| £ Wither Limb | Arms or legs wither for spell's duration | Necro V,S 1 a | Close | One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
 
 LEVEL 3
 
-| Spell | Description | Schl | Comp | Time | Range |
-| --- | --- | --- | --- | --- | --- |
-| £ Cruel Disappointment | Next die roll action fails, poss -4 morale | Ill | V,S | 1 a | Medium |
-| £ Curse of the Putrid Husk | Dazed 1 round then unconscious | Ill | V,S,M | 1 a | Close |
-| £ Devil's Eye | See in magical darkness 30-ft | Div | V,S | 1 a | Self |
-| £ Dread Word | 1d3 Cha dmg | Evoc | V | 1 a | Close |
-| £ Drown | Begin drowning, -2 circumstance bonus | Conj | V | 1 a | Medium |
-| £ Evil Eye | -4 luck on attacks, saves and checks | Ench | S | 1 a | Close |
-| £ Eyes of the Zombie | See via zombie's eyes, control actions | Div | V,S,F | 30 min | Self |
-| £ Glimpse of Truth | Correct answer 75% of time | Div | V,S,Drug | 1 a | Self |
-| £ Reality Blind | Blinded and stunned, nightmares | Ill | V,S,M | 1 a | Close |
-| £ Tongue Serpents | Tongue becomes one small viper/4lvls | Trans | V,S,M | 1 a | Self |
-| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc | V,S,M/DF | 1 a | Touch |
-| £ Wall of Chains | 20 hps/inch, hardness 10 | Conj | V,S,M | 1 a | Medium |
+| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Cruel Disappointment | Next die roll action fails, poss -4 morale | Ill | V,S | 1 a | Medium | One living creature | Instantaneous | Will neg | Yes | 89 |
+| £ Curse of the Putrid Husk | Dazed 1 round then unconscious | Ill | V,S,M | 1 a | Close | One creature | 1 rnd + 1d10 min | Will neg | Yes | 89 |
+| £ Devil's Eye | See in magical darkness 30-ft | Div | V,S | 1 a | Self | Caster | 1 min/lvl | - | - | 92 |
+| £ Dread Word | 1d3 Cha dmg | Evoc | V | 1 a | Close | One good creature | Instantaneous | Fort neg | Yes | 93 |
+| £ Drown | Begin drowning, -2 circumstance bonus | Conj | V | 1 a | Medium | One humanoid | Instantaneous | Fort neg | Yes | 93 |
+| £ Evil Eye | -4 luck on attacks, saves and checks | Ench | S | 1 a | Close | One creature | Instantaneous | Will neg | Yes | 94 |
+| £ Eyes of the Zombie | See via zombie's eyes, control actions | Div | V,S,F | 30 min | Self | Caster and zombie | 1 hr/lvl (D) | - | Yes | 94 |
+| £ Glimpse of Truth | Correct answer 75% of time | Div | V,S,Drug | 1 a | Self | Caster | 1 hour | - | - | 96 |
+| £ Reality Blind | Blinded and stunned, nightmares | Ill | V,S,M | 1 a | Close | One creature | Concentration | Will neg | Yes | 101 |
+| £ Tongue Serpents | Tongue becomes one small viper/4lvls | Trans | V,S,M | 1 a | Self | Caster | 1 hr/lvl or till used | - | - | 107 |
+| £ Vile Lance | +2 Shortspear doing vile dmg | Evoc | V,S,M/DF | 1 a | Touch | One shortspear | 10 min/lvl | - | - | 108 |
+| £ Wall of Chains | 20 hps/inch, hardness 10 | Conj | V,S,M | 1 a | Medium | Wall 5x5-ft/lvl | 1 min/lvl | - | No | 108 |
 
 LEVEL 4
 
-| Spell | Description | Schl Comp | Time | Range |
-| --- | --- | --- | --- | --- |
-| £ Abyssal Might | +2 Str, Con, Dex and SR | Conj V,S,M,Dem | 1 a | Self |
-| £ Damning Darkness | Darkness, Good 2d6 dmg/rnd, Ntrl half | Evoc V,M/DF | 1 a | Touch |
-| £ Dancing Chains | Chains attack as spiked chains | Trans V,S | 1 a | Close |
-| £ Distort Summons | Summoned creatures are evil only | Trans V,S | 1 a | Medium |
-| £ Grim Revenge | Tgt hand detaches 6d6 dmg, wight att | Necro V,S,Und | 1 a | Medium |
-| £ Hell's Power | +2 deflection AC, DR -/+1 | Conj V,S,M,Dev | 1 a | Self |
-| £ Liquid Pain | Physical manifestation of pain | Necro V,S,F | 1 day | Touch |
-| £ Mirror Sending | Convey message through mirrors | Evoc V,S,F | Special | Special |
-| £ Psychic Poison | Div, mind affecting spellcaster poisoned | Abj V,S,M/DF | 10 min | Close |
-| £ Wall of Deadly Chains | Wall of Chains, strikes 5-ft, 3d6 dmg | Conj V,S,M | 1 a | Medium |
-| £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close |
-
-| Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- |
-| 20-ft radius | 1 min/lvl | - | No 100 |
-| One organ | 24 hours | Fort neg | Yes 101 |
-| One living creature | 1 rnd | Fort neg | Yes 103 |
-| One humanoid | 1 rnd/lvl | Will neg | Yes 108 |
-
-| Target, Effect, Area | Duration Save | SR Pge |
-| --- | --- | --- |
-| One living creature | 10 min/lvl Fort neg | Yes 84 |
-| One living creature | Instantaneous Fort neg | Yes 85 |
-| Black leather bag | 24 hours - | No 86 |
-| Caster | 1 min/lvl or till used - | No 87 |
-| One creature | 1 min/lvl - | No 91 |
-| Corpse | Permanent - | No 91 |
-| One living creature | 1 hr/lvl Fort neg | Yes 93 |
-| One drug dose | Permanent - | - 94 |
-| Trail 20-ft/lvl | 10 min/lvl Will neg | No 99 |
-| Caster | 1 min/lvl - | - 103 |
-| One helpless creature | 1 hr/lvl Fort neg | Yes 106 |
-| One creature | 24 hours Fort neg | Yes 106 |
-| Caster | 1 hr/lvl or till used - | - 107 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One living creature | Instantaneous | Fort neg | Yes | 84 |
-| All non-demons | Instantaneous | Ref half | Yes | 90 |
-| One creature | Instantaneous | Fort part | Yes | 90 |
-| One creature | 1 rnd | Will neg | Yes | 93 |
-| Caster | 10 min/lvl | - | - | 96 |
-| Caster | 1 rnd/lvl | - | - | 99 |
-| Caster | 1 rnd/lvl | - | - | 103 |
-| One living creature | Instantaneous | Fort neg | Yes | 103 |
-| One living creature | Instantaneous | Ref half | Yes | 103 |
-| One living creature | Permanent | Fort neg | Yes | 103 |
-| One creature | 10 min/lvl | Will neg | Yes | 107 |
-| One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| One living creature | Instantaneous | Will neg | Yes | 89 |
-| One creature | 1 rnd + 1d10 min | Will neg | Yes | 89 |
-| Caster | 1 min/lvl | - | - | 92 |
-| One good creature | Instantaneous | Fort neg | Yes | 93 |
-| One humanoid | Instantaneous | Fort neg | Yes | 93 |
-| One creature | Instantaneous | Will neg | Yes | 94 |
-| Caster and zombie | 1 hr/lvl (D) | - | Yes | 94 |
-| Caster | 1 hour | - | - | 96 |
-| One creature | Concentration | Will neg | Yes | 101 |
-| Caster | 1 hr/lvl or till used | - | - | 107 |
-| One shortspear | 10 min/lvl | - | - | 108 |
-| Wall 5x5-ft/lvl | 1 min/lvl | - | No | 108 |
-
-| Target, Effect, Area | Duration | Save | SR | Pge |
-| --- | --- | --- | --- | --- |
-| Caster | 10 min/lvl | - | - | 84 |
-| One item | 10 min/lvl (D) | - | No | 89 |
-| One chain/lvl | 1 min/lvl | - | No | 90 |
-| 50-ft radius | 1 hr/lvl | - | - | 92 |
-| One living humanoid | Instantaneous | Fort neg | Yes | 97 |
-| Caster | 10 min/lvl | - | - | 97 |
-| One living creature | Permanent | Fort neg | Yes | 98 |
-| One living creature | Instantaneous | - | Yes | 99 |
-| 50-ft radius | 1 hr/lvl | - | - | 101 |
-| Wall 5x5-ft/lvl | 1 min/lvl | Ref half | No | 108 |
-| One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Abyssal Might | +2 Str, Con, Dex and SR | Conj V,S,M,Dem | 1 a | Self | Caster | 10 min/lvl | - | - | 84 |
+| £ Damning Darkness | Darkness, Good 2d6 dmg/rnd, Ntrl half | Evoc V,M/DF | 1 a | Touch | One item | 10 min/lvl (D) | - | No | 89 |
+| £ Dancing Chains | Chains attack as spiked chains | Trans V,S | 1 a | Close | One chain/lvl | 1 min/lvl | - | No | 90 |
+| £ Distort Summons | Summoned creatures are evil only | Trans V,S | 1 a | Medium | 50-ft radius | 1 hr/lvl | - | - | 92 |
+| £ Grim Revenge | Tgt hand detaches 6d6 dmg, wight att | Necro V,S,Und | 1 a | Medium | One living humanoid | Instantaneous | Fort neg | Yes | 97 |
+| £ Hell's Power | +2 deflection AC, DR -/+1 | Conj V,S,M,Dev | 1 a | Self | Caster | 10 min/lvl | - | - | 97 |
+| £ Liquid Pain | Physical manifestation of pain | Necro V,S,F | 1 day | Touch | One living creature | Permanent | Fort neg | Yes | 98 |
+| £ Mirror Sending | Convey message through mirrors | Evoc V,S,F | Special | Special | One living creature | Instantaneous | - | Yes | 99 |
+| £ Psychic Poison | Div, mind affecting spellcaster poisoned | Abj V,S,M/DF | 10 min | Close | 50-ft radius | 1 hr/lvl | - | - | 101 |
+| £ Wall of Deadly Chains | Wall of Chains, strikes 5-ft, 3d6 dmg | Conj V,S,M | 1 a | Medium | Wall 5x5-ft/lvl | 1 min/lvl | Ref half | No | 108 |
+| £ Wrack | Target is blind and helpless | Necro V,S | 1 a | Close | One humanoid | 1 rnd/lvl | Fort neg | Yes | 110 |
 
 | Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,11 +637,13 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Vile Darknes
 | --- | --- |
 | £ Preserve Organ | Preserves an organ in its current state |
 
-| Spell | Description |
-| --- | --- |
-| £ Extract Drug | Drug is created |
-| £ Spider Hand | Hand can travel 20-ft/lvl away |
-| £ Suspend Disease | Halts effect of disease in target |
+LEVEL 1
+
+| Spell | Description | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £ Extract Drug | Drug is created | Conj V,S,F | 1 min | Touch | One drug dose | Permanent | - | - 94 |
+| £ Spider Hand | Hand can travel 20-ft/lvl away | Trans V,S | 1 a | Self | Caster's hand | Conc to 1 min/lvl | - | - 104 |
+| £ Suspend Disease | Halts effect of disease in target | Abj V,S,M | 1 a | Touch | One creature | 24 hours | Fort neg | Yes 106 |
 
 | Spell | Description |
 | --- | --- |
@@ -922,14 +678,6 @@ LEVEL 0
 | Schl Comp | Time Range | Target, Effect, Area | Duration | Save | SR Pge |
 | --- | --- | --- | --- | --- | --- |
 | Necro V,S,DF | 10 min Touch | One organ | 24 hours | Fort neg | Yes 101 |
-
-LEVEL 1
-
-| Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR Pge |
-| --- | --- | --- | --- | --- | --- | --- |
-| Conj V,S,F | 1 min | Touch | One drug dose | Permanent | - | - 94 |
-| Trans V,S | 1 a | Self | Caster's hand | Conc to 1 min/lvl | - | - 104 |
-| Abj V,S,M | 1 a | Touch | One creature | 24 hours | Fort neg | Yes 106 |
 
 LEVEL 2
 

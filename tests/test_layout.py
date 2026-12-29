@@ -115,3 +115,97 @@ def test_reading_order_box_columns():
     order2 = ReadingOrder([], None)
     assert order2.box_col(100, 520) == LEFT
     assert order2.column(100, 520) == LEFT
+
+
+# ------------------------------------------------- the edge-seam fallback
+#
+# detect_gutter normally trusts a wide band nothing crosses. These cover the
+# fallback for pages where that band does not exist, and the guards that stop the
+# fallback from cutting a page that is not two text columns.
+
+
+def _justified_row(x0, x1, top, n, size=9.0, gap=3.0):
+    """n words laid from x0 to x1: the row ends exactly at x1, gaps stay below gutter width."""
+    step = (x1 - x0) / n
+    return [
+        Word(
+            text=f"w{i}",
+            x0=x0 + i * step,
+            x1=x0 + (i + 1) * step - gap,
+            top=top,
+            bottom=top + size,
+            size=size,
+        )
+        for i in range(n)
+    ]
+
+
+def _prose_page(rows=16, left=(60.0, 250.0), right=(268.0, 460.0), words_per_row=8):
+    """Two justified prose columns: every row ends at the left edge, begins at the right."""
+    out = []
+    for r in range(rows):
+        top = 100.0 + r * 13.0
+        out += _justified_row(*left, top, words_per_row)
+        out += _justified_row(*right, top, words_per_row)
+    return out
+
+
+def test_seam_fallback_finds_a_gutter_broken_by_overhanging_headings():
+    """A gutter too narrow to trust is still found when the rows' edges align.
+
+    Complete Divine page 27: an 18 pt gutter whose right flank is overhung by
+    small-caps sidebar headings, leaving runs of 9 and 3 pt for the band search,
+    so the page was never split and its two prose columns were read as one stream.
+    """
+    words = _prose_page()
+    for r in (4, 9):  # headings that begin 6 pt inside the gutter
+        words += _justified_row(256.0, 460.0, 100.0 + r * 13.0, 6)
+    found = detect_gutter(words)
+    assert found is not None, "the fallback should still see the columns"
+    lo, hi = found
+    assert 244 <= lo <= 251 and 264 <= hi <= 272, f"gutter {lo}-{hi} misses the column edges"
+
+
+def test_seam_fallback_refuses_a_page_of_table_cells():
+    """Aligned cell boundaries are not a column gutter.
+
+    A wide table has a gap at every cell boundary, so its rows pile up edges just
+    as two prose columns do, and its gutters can be narrower than min_gap. Cutting
+    there would scatter each row's cells across two columns, so the fallback
+    refuses a seam whose own sides are segmented.
+    """
+    words = []
+    cells = ("1st", "+2", "0", "3", "10", "d8")
+    for r in range(16):
+        top = 100.0 + r * 13.0
+        x = 60.0
+        for cell in cells:
+            n = len(cell)
+            width = 6.0 * n
+            words += _justified_row(x, x + width, top, 1)
+            x += width + 6.0  # 9pt between columns: below min_gap, above the seam floor
+    assert detect_gutter(words) is None
+
+
+def test_seam_fallback_refuses_a_leader_strip():
+    """A contents page's page-number strip is not a column.
+
+    Dot leaders end at one x and the numbers begin at another, which is an edge
+    pair; but the right side is a strip of numerals, not a column of text, and
+    splitting the page there would interleave titles with numbers.
+    """
+    words = []
+    for r in range(16):
+        top = 100.0 + r * 13.0
+        title = 60.0 + (r % 5) * 20.0
+        words += _justified_row(60.0, title, top, 3)
+        words.append(
+            Word(text="dot", x0=title + 4, x1=420.0, top=top, bottom=top + 9.0, size=9.0)
+        )
+        words += _justified_row(430.0, 452.0, top, 1)
+    assert detect_gutter(words) is None
+
+
+def test_seam_fallback_still_needs_two_sides():
+    """The fallback cannot invent a column out of a single justified block."""
+    assert detect_gutter([w for w in _prose_page(rows=14) if w.x1 <= 252]) is None

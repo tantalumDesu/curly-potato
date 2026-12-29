@@ -67,9 +67,9 @@ AS
 
 ture has 1 Hit Die or a fractional Hit Die, the first Hit Die it gains in an actual character class replaces its racial Hit Die or portion thereof, and the character functions as any other member of its class.
 
-Kind: Each entry in the Monster Manual describes a kind On the blank character sheet shown here, steps 1 through of monster. “Bulette” and “bugbear” are both kinds of monsters.
+Kind: Each entry in the Monster Manual describes a kind of monster. “Bulette” and “bugbear” are both kinds of monsters.
 
-Level Adjustment: Some monster kinds are far more powerful than other creatures that have the same Hit Dice. STEP 0. CHECK WITH YOUR DM Such an extra-powerful monster is assigned a level adjustment—a number that, when added to its Hit Dice and class levels, determines the level of character to which it would be equivalent as a PC. A level adjustment provides a numeric comparison with the seven standard races from the Player’s Handbook, showing how much “better” that kind of monster is than one of the standard races. Level adjustment 1. CHOOSE BASE CREATURE takes into account a monster’s special abilities, so it does not adequately reflect the character’s effectiveness in adventuring the way base save and base attack bonuses do. Instead, it lets the DM know how much more challenging an encounter must be than a character’s character level, in order to provide an adequate challenge.
+Level Adjustment: Some monster kinds are far more powerful than other creatures that have the same Hit Dice. Such an extra-powerful monster is assigned a level adjustment—a number that, when added to its Hit Dice and class levels, determines the level of character to which it would be equivalent as a PC. A level adjustment provides a numeric comparison with the seven standard races from the Player’s Handbook, showing how much “better” that kind of monster is than one of the standard races. Level adjustment takes into account a monster’s special abilities, so it does not adequately reflect the character’s effectiveness in adventuring the way base save and base attack bonuses do. Instead, it lets the DM know how much more challenging an encounter must be than a character’s character level, in order to provide an adequate challenge.
 
 Monster Character: A character created using some kind of creature other than the seven standard races from the Player’s Handbook is called a monster character.
 
@@ -79,27 +79,25 @@ Starting ECL: A monster’s starting ECL is defined as:
 
 Base creature’s Hit Dice + level adjustment.
 
-A monster character’s starting ECL should be equal to or less than the party’s average character level. In the latter case, 2. ABILITY SCORES add class levels to the monster character until its ECL equals the party’s average character level.
+A monster character’s starting ECL should be equal to or less than the party’s average character level. In the latter case, add class levels to the monster character until its ECL equals the party’s average character level.
 
 # BASICS OF MONSTER CHARACTERS
 
-This section gives an outline of the process for building a monster character, beginning with a creature from the Monster Manual and adding class levels to it. You can build
+This section gives an outline of the process for building a monster character, beginning with a creature from the Monster Manual and adding class levels to it. You can build a monster character using just this outline and Appendix 2: Compiled Tables when you are comfortable with the rules in Savage Species. Until then, use the information in Chapter 2: Building Monster Characters as well.
 
-CHALLENGE RATING VERSUS EFFECTIVE CHARACTER LEVEL Challenge Rating and effective character level measure two different things. CR measures the threat level of a monster, and ECL measures its relative effectiveness compared to a character of one of the standard races, as given in the Player’s Handbook. The factors that go into making a good challenge and a good character are so different that CR is no help in the latter case. A monster is only “on the scene” for a very short while, usually just a few rounds. A player character, on the other hand, is present for almost every scene of the adventure. For example, it makes little difference to a monster’s CR if a
+On the blank character sheet shown here, steps 1 through 12 are keyed to the places on the sheet where the information for that step is recorded.
 
-a monster character using just this outline and Appendix 2: Compiled Tables when you are comfortable with the rules in Savage Species. Until then, use the information in Chapter 2: Building Monster Characters as well.
+STEP 0. CHECK WITH YOUR DM If you do not already have permission to play a monster character, ask your Dungeon Master if such characters are allowed in the campaign. Because monster characters are so varied, the DM may choose to allow only those created from certain kinds of monsters.
 
-12 are keyed to the places on the sheet where the information for that step is recorded.
+1. CHOOSE BASE CREATURE The instructions in the Player’s Handbook apply equally here, with one exception. The DM helps you select a creature from the level adjustment lists provided in Appendix 2: Compiled Tables. Your DM knows what complexity of monster (see Chapter 2: Building Monster Characters) he or she is willing to allow in the game. Pick a monster with a starting ECL equal to or less than the average character level of the rest of the party. (In step 3, you will add class levels until the ECL equals the party’s average character level.) Be aware that creatures with ability scores below 3 may be unplayable. In particular, any creature with an Intelligence below 3 is not a playable character, since 3 is the minimum Intelligence score for a player character according to the Player’s Handbook. See the Awakened Characters sidebar in Chapter 2: Building Monster Characters for guidelines on playing awakened animals and plants. Put the name of your base creature in the space for “Race” on your character sheet.
 
-If you do not already have permission to play a monster character, ask your Dungeon Master if such characters are allowed in the campaign. Because monster characters are so varied, the DM may choose to allow only those created from certain kinds of monsters.
-
-The instructions in the Player’s Handbook apply equally here, with one exception. The DM helps you select a creature from the level adjustment lists provided in Appendix 2: Compiled Tables. Your DM knows what complexity of monster (see Chapter 2: Building Monster Characters) he or she is willing to allow in the game. Pick a monster with a starting ECL equal to or less than the average character level of the rest of the party. (In step 3, you will add class levels until the ECL equals the party’s average character level.) Be aware that creatures with ability scores below 3 may be unplayable. In particular, any creature with an Intelligence below 3 is not a playable character, since 3 is the minimum Intelligence score for a player character according to the Player’s Handbook. See the Awakened Characters sidebar in Chapter 2: Building Monster Characters for guidelines on playing awakened animals and plants. Put the name of your base creature in the space for “Race” on your character sheet.
-
-The three methods for determining monster ability scores are described below. Use one of them to generate a set of six numbers, and make a note of these numbers on a piece of scratch paper.
+2. ABILITY SCORES The three methods for determining monster ability scores are described below. Use one of them to generate a set of six numbers, and make a note of these numbers on a piece of scratch paper.
 
 A. Use the Base Creature’s Scores: You can copy the ability scores of the base creature from the Monster Manual if you wish. This technique sounds simple, but it has one major drawback. Each of a monster’s ability scores, as given in the Monster Manual, is 10 or 11, adjusted by racial modi-
 
-spell-like ability is usable at will or once per day. It probably won’t live long enough for the frequency of use to make a difference. But the distinction makes a huge difference to a PC, who could potentially use the ability in every encounter. Further, if a powerful creature (such as a balor) has access to a plethora of spell-like abilities, that fact doesn’t affect its CR too heavily, because it only gets to use three or four of them in a given encounter. Again, however, that kind of flexibility matters a lot to a PC. As illustrated by these examples, CR and ECL measure two different things, so both are necessary. Never assume that CR and ECL are equivalent, or even related.
+CHALLENGE RATING VERSUS EFFECTIVE CHARACTER LEVEL Challenge Rating and effective character level measure two different things. CR measures the threat level of a monster, and ECL measures its relative effectiveness compared to a character of one of the standard races, as given in the Player’s Handbook. The factors that go into making a good challenge and a good character are so different that CR is no help in the latter case. A monster is only “on the scene” for a very short while, usually just a few rounds. A player character, on the other hand, is present for almost every scene of the adventure. For example, it makes little difference to a monster’s CR if a spell-like ability is usable at will or once per day. It probably won’t live long enough for the frequency of use to make a difference. But the distinction makes a huge difference to a PC, who could potentially use the ability in every encounter. Further, if a powerful creature (such as a balor) has access to a plethora of spell-like abilities, that fact doesn’t affect its CR too heavily, because it only gets to use three or four of them in a given encounter. Again, however, that kind of flexibility matters a lot to a PC.
+
+As illustrated by these examples, CR and ECL measure two different things, so both are necessary. Never assume that CR and ECL are equivalent, or even related.
 
 fiers. You can do better than that. 12
 
@@ -264,39 +262,42 @@ Natural Weapons: If a monster gains multiple attacks in a single round before a 
 
 Table 2–2: Introductory Monster Races
 
-Hit
+|  |  |  | Level | Starting | Skill Points of |
+| --- | --- | --- | --- | --- | --- |
+| Monster | Type | Dice | Adjustment | ECL | Base Creature 1 |
+| Bugbear | Humanoid | 3 | +1 | 4 | (2 + Int mod) × 6 |
+| Centaur | Monstrous humanoid | 4 | +2 | 6 | (2 + Int mod) × 7 |
+| Elf |  |  |  |  |  |
+|  |  |  | +0 | 1 | As class |
+| Aquatic | Humanoid | 1 |  |  |  |
+| Drow | Humanoid | 1 | +2 | 3 | As class |
+| Gray | Humanoid | 1 | +0 | 1 | As class |
+| High | Humanoid | 1 | +0 | 1 | As class |
+| Wild | Humanoid | 1 | +0 | 1 | As class |
+| Wood | Humanoid | 1 | +0 | 1 | As class |
+| Gnoll | Humanoid | 2 | +1 | 3 | (2 + Int mod) × 5 |
+| Goblin | Humanoid | 1 | +0 | 1 | As class |
+| Grimlock | Monstrous humanoid | 2 | +2 | 4 | (2 + Int mod) × 5 |
+| Hobgoblin | Humanoid | 1 | +1 | 2 | As class |
+| Kobold | Humanoid | 1/2 | +0 | 1 | As class |
+| Kuo-toa | Monstrous humanoid | 2 | +2 | 4 | (2 + Int mod) × 5 |
+| Lizardfolk | Humanoid | 2 | +1 | 3 | (2 + Int mod) × 5 |
+| Locathah | Humanoid | 2 | +1 | 3 | (2 + Int mod) × 5 |
+| Merfolk | Humanoid | 1 | +1 | 2 | As class |
+| Minotaur | Monstrous humanoid | 6 | +2 | 8 | (2 + Int mod) × 9 |
+| Ogre | Giant | 4 | +2 | 6 | (2 + Int mod) × 7 |
+| Merrow | Giant | 4 | +2 | 6 | (2 + Int mod) × 7 |
+| Orc | Humanoid | 1 | +0 | 1 | As class |
+| Planetouched |  |  |  |  |  |
+|  |  |  | +1 | 2 | As class |
+| Aasimar | Outsider | 1 |  |  |  |
+| Tiefling | Outsider | 1 | +1 | 2 | As class |
+| Sahuagin | Humanoid | 2 | +2 | 4 | (2 + Int mod) × 5 |
+| Sahuagin (4 arms) | Humanoid | 2 | +3 | 5 | (2 + Int mod) × 5 |
+| Skum | Aberration | 2 | +3 | 5 | (2 + Int mod) × 5 |
+| Troglodyte | Humanoid | 2 | +2<br>class levels normally. | 4 | (2 + Int mod) × 5 |
 
-| Monster | Type | Dice |
-| --- | --- | --- |
-| Bugbear | Humanoid | 3 |
-| Centaur | Monstrous humanoid | 4 |
-| Elf |  |  |
-| Aquatic | Humanoid | 1 |
-| Drow | Humanoid | 1 |
-| Gray | Humanoid | 1 |
-| High | Humanoid | 1 |
-| Wild | Humanoid | 1 |
-| Wood | Humanoid | 1 |
-| Gnoll | Humanoid | 2 |
-| Goblin | Humanoid | 1 |
-| Grimlock | Monstrous humanoid | 2 |
-| Hobgoblin | Humanoid | 1 |
-| Kobold | Humanoid | 1/2 |
-| Kuo-toa | Monstrous humanoid | 2 |
-| Lizardfolk | Humanoid | 2 |
-| Locathah | Humanoid | 2 |
-| Merfolk | Humanoid | 1 |
-| Minotaur | Monstrous humanoid | 6 |
-| Ogre | Giant | 4 |
-| Merrow | Giant | 4 |
-| Orc | Humanoid | 1 |
-| Planetouched |  |  |
-| Aasimar | Outsider | 1 |
-| Tiefling | Outsider | 1 |
-| Sahuagin | Humanoid | 2 |
-| Sahuagin (4 arms) | Humanoid | 2 |
-| Skum | Aberration | 2 |
-| Troglodyte | Humanoid | 2 |
+Hit
 
 1 As your character advances in level, it gains skill points from
 
@@ -305,37 +306,6 @@ damage than a simple or martial weapon it could wield in one hand, the monster g
 Reach: Beyond 5 feet, every additional 5 feet of reach is worth an additional +1 level adjustment. A monster with a 10-foot reach gets a +1 level adjustment, and a monster with a 15-foot reach gets a +2 level adjustment.
 
 Skills and Feats: A base creature with three or more racial bonuses on skill checks gets a +1 level adjustment.
-
-| Level | Starting | Skill Points of |
-| --- | --- | --- |
-| Adjustment | ECL | Base Creature 1 |
-| +1 | 4 | (2 + Int mod) × 6 |
-| +2 | 6 | (2 + Int mod) × 7 |
-| +0 | 1 | As class |
-| +2 | 3 | As class |
-| +0 | 1 | As class |
-| +0 | 1 | As class |
-| +0 | 1 | As class |
-| +0 | 1 | As class |
-| +1 | 3 | (2 + Int mod) × 5 |
-| +0 | 1 | As class |
-| +2 | 4 | (2 + Int mod) × 5 |
-| +1 | 2 | As class |
-| +0 | 1 | As class |
-| +2 | 4 | (2 + Int mod) × 5 |
-| +1 | 3 | (2 + Int mod) × 5 |
-| +1 | 3 | (2 + Int mod) × 5 |
-| +1 | 2 | As class |
-| +2 | 8 | (2 + Int mod) × 9 |
-| +2 | 6 | (2 + Int mod) × 7 |
-| +2 | 6 | (2 + Int mod) × 7 |
-| +0 | 1 | As class |
-| +1 | 2 | As class |
-| +1 | 2 | As class |
-| +2 | 4 | (2 + Int mod) × 5 |
-| +3 | 5 | (2 + Int mod) × 5 |
-| +3 | 5 | (2 + Int mod) × 5 |
-| +2<br>class levels normally. | 4 | (2 + Int mod) × 5 |
 
 Likewise, two or more bonus feats because of race gain the creature a +1 level adjustment.
 
@@ -349,11 +319,13 @@ If you do choose to copy a monster out of the Monster Manual, fill out a charact
 
 standard races can often achieve the same result through their class features, magic items, or spells. In general, a special attack or special quality that a character of a standard race cannot duplicate is worth a +1 level adjustment. Below are several specific examples to illustrate how to assign level adjustments to creatures in the introductory category.
 
-Ability Score Damage: This special attack is worth a +1 level adjustment unless the affected ability score is Constitution, in which case the level adjustment rises to +2. Level Adjustment Examples Blindsight: This special quality is worth a +1 level adjustment.
+Ability Score Damage: This special attack is worth a +1 level adjustment unless the affected ability score is Constitution, in which case the level adjustment rises to +2.
+
+Blindsight: This special quality is worth a +1 level adjustment.
 
 Poison: This special attack is worth a +1 level adjustment unless the affected ability score is Constitution, in which case the level adjustment rises to +2.
 
-Scent: This special quality is worth a +1 level adjustment. Level Spell-Like Abilities: Since characters of the standard races generally have access to spells, spell-like abilities are worth a level adjustment only when those abilities exceed what a spellcasting character of a level equal to the creature’s CR could do. If the creature can use any spell-like ability at will, it gains a +1 level adjustment.
+Scent: This special quality is worth a +1 level adjustment. Spell-Like Abilities: Since characters of the standard races generally have access to spells, spell-like abilities are worth a level adjustment only when those abilities exceed what a spellcasting character of a level equal to the creature’s CR could do. If the creature can use any spell-like ability at will, it gains a +1 level adjustment.
 
 Spellcasting Ability: Since characters of the standard races can generally duplicate this ability, it is worth a level adjustment only when the monster’s spellcasting ability exceeds what a character of a level equal to the creature’s CR could do. If the creature can cast spells at a caster level higher than its Hit Dice, it gains a +1 level adjustment.
 
@@ -361,21 +333,29 @@ Spell Resistance: This special quality is worth a +1 level adjustment, regardles
 
 Resistance to Energy: This special ability is worth a level adjustment of +1/2 per energy type (rounded up). Therefore, electricity resistance 10 by itself is worth a +1 level adjustment; but electricity resistance 10, fire resistance 10, and sonic resistance 10 together are worth a +2 level adjustment. Each resistance greater than 20 is worth an additional +1 level adjustment, so electricity resistance 10, fire resistance 20, and sonic resistance 10 together are worth a +3 level adjustment.
 
-THE ACID TEST Test your level adjustments. To do so, look at the monster’s highest ability scores. Assign it one level of the class
+THE ACID TEST Test your level adjustments. To do so, look at the monster’s highest ability scores. Assign it one level of the class that benefits most from those scores. Then ask yourself: Would you rather play a monster character at that ECL, or a standard character of that level? If you would obviously rather play the monster character, then your level adjustment is too low. If you would obviously rather play the standard character, then your level adjustment is too high.
 
-1 HIT DIE CREATURES A creature with a single Hit Die, like all standard-race characters, gives up that Hit Die when it gains its first class level. This makes such a creature somewhat different from other monster characters. In general, it is most advantageous for a 1 Hit Die creature with a +0 level adjustment to abandon its monster Hit Die and take class levels. While this chapter has detailed rules for each step of character creation, this sidebar collects the important information for dealing with 1 Hit Die creatures. When building a monster character from a 1 Hit Die creature, determine its ability scores and the racial modifiers to those scores normally. Upon taking a level in a class, the creature gains that class’s base save bonuses and base attack bonus and loses the base save bonuses and base attack bonus it had as a monster. The new monster character gains skill
+Level Adjustment Examples As an example of this process, let’s review the level adjustment determination for an ogre (a 4 HD creature) from the Monster Manual. The table below gives the level adjustments for each of its applicable abilities.
 
-that benefits most from those scores. Then ask yourself: Would you rather play a monster character at that ECL, or a standard character of that level? If you would obviously rather play the monster character, then your level adjustment is too low. If you would obviously rather play the standard character, then your level adjustment is too high.
+Level
 
-As an example of this process, let’s review the level adjustment determination for an ogre (a 4 HD creature) from the Monster Manual. The table below gives the level adjustments for each of its applicable abilities.
+| Ability | Adjustment |
+| --- | --- |
+| Natural armor | +1 |
+| 10-foot reach | +1 |
+| Unbalanced ability score adjustments (+10 Str, | +1 |
 
-Ability Adjustment Natural armor +1 10-foot reach +1 Unbalanced ability score adjustments (+10 Str, +1 –2 Dex, +4 Con, –4 Int, –4 Cha)
+–2 Dex, +4 Con, –4 Int, –4 Cha)
 
 An ogre’s starting ECL calculates as 7 (4 HD +3 level adjustment) using the system above. His highest ability score is Strength. Would you rather play an ogre with a level of fighter (ECL 8), or an 8th-level fighter? To play the ogre, you give up the fighter’s three (larger) Hit Dice, three bonus feats, and two ability score increases to gain +10 Strength, 10-foot reach, and natural armor. The fighter seems clearly better. If you substitute barbarian for fighter, the ogre seems clearly inferior, since the barbarian has 8d12 (plus Constitution modifier) for Hit Dice and can rage three times per day, and the ogre only has 4d8 + 1d12 (plus Constitution modifier) for Hit Dice and can rage only once per day. If you lower the ogre’s level adjustment to +2, and compare a 7thlevel fighter to an ECL 7 ogre fighter, the choice is no longer clearly in favor of either one. Thus, the level adjustment becomes +2 for the ogre.
 
 Let’s review the process again, this time for a kuo-toa (a 2 HD monster). This creature’s level adjustment factors are detailed in the table below.
 
-points only from class levels, losing any that it had as a result of its monster Hit Die, but any racial bonuses on skill checks that the base creature was entitled to are retained. Multiply the skill points for the character’s first class level by 4, just as you would for any standard-race character. A 1 Hit Die creature may choose one feat, just like any other 1st-level character, and it also gains any additional feats granted by its class level. It retains any racial bonus feats of the base creature. On the other hand, you may wish to keep that one monster Hit Die. If you do so, the character gets the skill points shown on Table 2–1 or Table 2–5 (and in Appendix 2: Compiled Tables) regardless of its Intelligence score. But in that case, you do not multiply the skill points gained from the character’s first class level by 4, because it is not a 1st-level character. The character gets the same number of feats as the base creature.
+1 HIT DIE CREATURES A creature with a single Hit Die, like all standard-race characters, gives up that Hit Die when it gains its first class level. This makes such a creature somewhat different from other monster characters. In general, it is most advantageous for a 1 Hit Die creature with a +0 level adjustment to abandon its monster Hit Die and take class levels. While this chapter has detailed rules for each step of character creation, this sidebar collects the important information for dealing with 1 Hit Die creatures.
+
+When building a monster character from a 1 Hit Die creature, determine its ability scores and the racial modifiers to those scores normally. Upon taking a level in a class, the creature gains that class’s base save bonuses and base attack bonus and loses the base save bonuses and base attack bonus it had as a monster. The new monster character gains skill points only from class levels, losing any that it had as a result of its monster Hit Die, but any racial bonuses on skill checks that the base creature was entitled to are retained. Multiply the skill points for the character’s first class level by 4, just as you would for any standard-race character. A 1 Hit Die creature may choose one feat, just like any other 1st-level character, and it also gains any additional feats granted by its class level. It retains any racial bonus feats of the base creature.
+
+On the other hand, you may wish to keep that one monster Hit Die. If you do so, the character gets the skill points shown on Table 2–1 or Table 2–5 (and in Appendix 2: Compiled Tables) regardless of its Intelligence score. But in that case, you do not multiply the skill points gained from the character’s first class level by 4, because it is not a 1st-level character. The character gets the same number of feats as the base creature.
 
 Level Ability Adjustment Natural armor bonus +1 Swim speed +1 (or +0, depending on campaign) Special attack (lightning bolt) +0 Bonus feat (Weapon Proficiency [pincer staff]) +0 Special qualities (adhesive, amphibious, +0 immunities, keen sight, slippery) Electricity resistance 30 +2 Unbalanced ability score adjustments (+2 Str, +1
 
@@ -407,7 +387,7 @@ Table 2–3: Elite Orc Examples
 | Rogue | 13 | 14 | 11 | 13 | 10 | 10 |
 | Sorcerer | 13 | 10 | 13 | 13 | 10 | 12 |
 | Wizard | 13 | 14 | 13 | 13 | 8 | 10 |
-| Applying<br>shows that orcs are clearly best suited as fighters. Barbarian<br>would also seem to be a wise class choice, for the same rea-<br>sons that the fighter is. | the | modifers | to best | advantage | for | each |
+| Applying<br>shows that orcs are clearly best suited as fighters. Barbarian<br>would also seem to be a wise class choice, for the same rea-<br>sons that the fighter is. | the | modifers | to best | advantage | for | each class |
 
 MONSTER FEATURES A monster character keeps some of the base creature’s features and loses others. The table below lists what the character retains from the base creature.
 
@@ -485,80 +465,52 @@ Size: Tiny and smaller monsters trade being harder to hit for lower Strength sco
 
 Table 2–6: Intermediate Monster Races
 
-|  |  | Hit | Level |
-| --- | --- | --- | --- |
-| Monster | Type | Dice | Adjustment |
-| Azer | Outsider | 2 | +4 |
-| Ettin | Giant | 10 | +5 |
-| Gargoyle | Magical beast | 4 | +5 |
-| Giant |  |  |  |
-| Hill giant | Giant | 12 | +4 |
-| Hag |  |  |  |
-| Sea hag | Monstrous humanoid | 3 | +5 |
-| Lamia | Magical beast | 9 | +4 |
-| Medusa | Monstrous humanoid | 6 | +4 |
-| Mephit |  |  |  |
-| Air | Outsider | 3 | +3 |
-| Dust | Outsider | 3 | +3 |
-| Earth | Outsider | 3 | +3 |
-| Fire | Outsider | 3 | +3 |
-| Ice | Outsider | 3 | +3 |
-| Magma | Outsider | 3 | +3 |
-| Ooze | Outsider | 3 | +3 |
-| Salt | Outsider | 3 | +3 |
-| Steam | Outsider | 3 | +3 |
-| Water | Outsider | 3 | +3 |
-| Ogre mage | Giant | 5 | +7 |
-| Salamander |  |  |  |
-| Flamebrother | Outsider | 3 | +4 |
-| Satyr | Fey | 5 | +2 |
-| Slaad |  |  |  |
-| Blue | Outsider | 8 | +6 |
-| Gray | Outsider | 10 | +6 |
-| Green | Outsider | 9 | +7 |
-| Red | Outsider | 7 | +6 |
-| Sprite |  |  |  |
-| Grig | Fey | 1/2 | +3 |
-| Nixie | Fey | 1 | +3 |
-| Pixie | Fey | 1 | +4 |
-| Triton | Outsider | 3 | +2 |
-| Troll | Giant | 6 | +5 |
-| Scrag<br>the same –1 level | Giant<br>adjustment as a Small creature does. | 6 | +5<br>higher the |
-| Breath Weapon:<br>adjustment, at minimum. | A breath weapon is worth a<br>The greater the blast area | +1 level<br>and the | ment. See the<br>bar for more |
-
-| Starting | Skill Points for |
-| --- | --- |
-| ECL | Base Creature |
-| 6 | (8 + Int mod) × 5 |
-| 15 | (2 + Int mod) × 13 |
-| 9 | (2 + Int mod) × 7 |
-| 16 | (2 + Int mod) × 15 |
-| 8 | (2 + Int mod) × 6 |
-| 13 | (2 + Int mod) × 12 |
-| 10 | (2 + Int mod) × 9 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 6 | (8 + Int mod) × 6 |
-| 12 | (2 + Int mod) × 8 |
-| 7 | (8 + Int mod) × 6 |
-| 7 | (6 + Int mod) × 8 |
-| 14 | (8 + Int mod) × 11 |
-| 16 | (8 + Int mod) × 13 |
-| 16 | (8 + Int mod) × 12 |
-| 13 | (8 + Int mod) × 10 |
-| 4 | As class |
-| 4 | As class |
-| 5 | As class |
-| 5 | (8 + Int mod) × 6 |
-| 11 | (2 + Int mod) × 9 |
-| 11<br>damage potential, the higher the level adjust- | (2 + Int mod) × 9 |
+|  |  | Hit | Level | Starting | Skill Points for |
+| --- | --- | --- | --- | --- | --- |
+| Monster | Type | Dice | Adjustment | ECL | Base Creature |
+| Azer | Outsider | 2 | +4 | 6 | (8 + Int mod) × 5 |
+| Ettin | Giant | 10 | +5 | 15 | (2 + Int mod) × 13 |
+| Gargoyle | Magical beast | 4 | +5 | 9 | (2 + Int mod) × 7 |
+| Giant |  |  |  |  |  |
+|  |  |  |  | 16 | (2 + Int mod) × 15 |
+| Hill giant | Giant | 12 | +4 |  |  |
+| Hag |  |  |  |  |  |
+|  |  |  |  | 8 | (2 + Int mod) × 6 |
+| Sea hag | Monstrous humanoid | 3 | +5 |  |  |
+| Lamia | Magical beast | 9 | +4 | 13 | (2 + Int mod) × 12 |
+| Medusa | Monstrous humanoid | 6 | +4 | 10 | (2 + Int mod) × 9 |
+| Mephit |  |  |  |  |  |
+|  |  |  |  | 6 | (8 + Int mod) × 6 |
+| Air | Outsider | 3 | +3 |  |  |
+| Dust | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Earth | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Fire | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Ice | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Magma | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Ooze | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Salt | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Steam | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Water | Outsider | 3 | +3 | 6 | (8 + Int mod) × 6 |
+| Ogre mage | Giant | 5 | +7 | 12 | (2 + Int mod) × 8 |
+| Salamander |  |  |  |  |  |
+|  |  |  |  | 7 | (8 + Int mod) × 6 |
+| Flamebrother | Outsider | 3 | +4 |  |  |
+| Satyr | Fey | 5 | +2 | 7 | (6 + Int mod) × 8 |
+| Slaad |  |  |  |  |  |
+|  |  |  |  | 14 | (8 + Int mod) × 11 |
+| Blue | Outsider | 8 | +6 |  |  |
+| Gray | Outsider | 10 | +6 | 16 | (8 + Int mod) × 13 |
+| Green | Outsider | 9 | +7 | 16 | (8 + Int mod) × 12 |
+| Red | Outsider | 7 | +6 | 13 | (8 + Int mod) × 10 |
+| Sprite |  |  |  |  |  |
+|  |  |  |  | 4 | As class |
+| Grig | Fey | 1/2 | +3 |  |  |
+| Nixie | Fey | 1 | +3 | 4 | As class |
+| Pixie | Fey | 1 | +4 | 5 | As class |
+| Triton | Outsider | 3 | +2 | 5 | (8 + Int mod) × 6 |
+| Troll | Giant | 6 | +5 | 11 | (2 + Int mod) × 9 |
+| Scrag<br>the same –1 level | Giant<br>adjustment as a Small creature does. | 6 | +5<br>higher the | 11<br>damage potential, the higher the level adjust- | (2 + Int mod) × 9 |
+| Breath Weapon:<br>adjustment, at minimum. | A breath weapon is worth a<br>The greater the blast area | +1 level<br>and the | ment. See the<br>bar for more |  |  |
 
 Breath Weapons and Level Adjustments sideinformation.
 
@@ -712,93 +664,61 @@ MAXIMUM LEVELS Some monsters in this section have very high level adjustments. M
 
 Table 2–8: Advanced Monster Races
 
-Hit
+|  |  |  | Level | Starting | Skill Points for |
+| --- | --- | --- | --- | --- | --- |
+| Monster | Type | Dice | Adjustment | ECL | Base Creature |
+| Aranea | Magical beast | 3 | +4 | 7 | (2 + Int mod) × 6 |
+| Athach | Aberration | 14 | +5 | 19 | (2 + Int mod) × 17 |
+| Barghest |  |  |  |  |  |
+|  |  |  | +6 | 12 | (8 + Int mod) × 9 |
+| Barghest | Outsider | 6 |  |  |  |
+| Greater barghest | Outsider | 9 | +7 | 16 | (8 + Int mod) × 12 |
+| Belker | Elemental | 7 | +5 | 12 | (2 + Int mod) × 10 |
+| Celestial |  |  |  |  |  |
+|  |  |  | +5 | 11 | (8 + Int mod) × 9 |
+| Hound archon | Outsider | 6 |  |  |  |
+| Avoral (guardinal) | Outsider | 7 | +7 | 14 | (8 + Int mod) × 10 |
+| Ghaele (eladrin) | Outsider | 10 | +10 | 20 | (8 + Int mod) × 13 |
+| Trumpet archon | Outsider | 12 | +8 | 20 | (8 + Int mod) × 15 |
+| Astral deva | Outsider | 12 | +8 | 20 | (8 + Int mod) × 15 |
+| Demon |  |  |  |  |  |
+|  |  |  | +3 | 5 | (8 + Int mod) × 5 |
+| Dretch | Outsider | 2 |  |  |  |
+| Quasit | Outsider | 3 | +5 | 8 | (8 + Int mod) × 6 |
+| Succubus | Outsider | 6 | +6 | 12 | (8 + Int mod) × 9 |
+| Vrock | Outsider | 8 | +8 | 16 | (8 + Int mod) × 11 |
+| Devil |  |  |  |  |  |
+|  |  |  | +4 | 7 | (8 + Int mod) × 6 |
+| Imp | Outsider | 3 |  |  |  |
+| Osyluth | Outsider | 5 | +7 | 12 | (8 + Int mod) × 8 |
+| Kyton | Outsider | 8 | +6 | 14 | (8 + Int mod) × 11 |
+| Barbazu | Outsider | 6 | +6 | 12 | (8 + Int mod) × 9 |
+| Erinyes | Outsider | 6 | +7 | 13 | (8 + Int mod) × 9 |
+| Hamatula | Outsider | 9 | +5 | 14 | (8 + Int mod) × 12 |
+| Doppelganger | Monstrous humanoid | 4 | +4 | 8 | (2 + Int mod) × 7 |
+| Drider | Aberration | 6 | +4 | 10 | (2 + Int mod) × 9 |
+| Elemental |  |  |  |  |  |
+|  |  |  | +4 | 6 | (2 + Int mod) × 5 |
+| Air, small | Elemental | 2 |  |  |  |
+| Air, medium | Elemental | 4 | +4 | 8 | (2 + Int mod) × 7 |
+| Air, large | Elemental | 8 | +6 | 14 | (2 + Int mod) × 11 |
+| Earth, small | Elemental | 2 | +4 | 6 | (2 + Int mod) × 5 |
+| Earth, medium | Elemental | 4 | +4 | 8 | (2 + Int mod) × 7 |
+| Earth, large | Elemental | 8 | +5 | 13 | (2 + Int mod) × 11 |
+| Fire, small | Elemental | 2 | +4 | 6 | (2 + Int mod) × 5 |
+| Fire, medium | Elemental | 4 | +4 | 8 | (2 + Int mod) × 7 |
+| Fire, large | Elemental | 8 | +6 | 14 | (2 + Int mod) × 11 |
+| Water, small | Elemental | 2 | +4 | 6 | (2 + Int mod) × 5 |
+| Water, medium | Elemental | 4 | +4 | 8 | (2 + Int mod) × 7 |
+| Water, large | Elemental | 8 | +5<br>devil). A DM may also rule that demons and devils can<br>choose not to answer a player character’s summons if the PC<br>is engaged in an activity that doesn’t aid their side of the | 13 | (2 + Int mod) × 11 |
 
-| Monster | Type | Dice |
-| --- | --- | --- |
-| Aranea | Magical beast | 3 |
-| Athach | Aberration | 14 |
-| Barghest |  |  |
-| Barghest | Outsider | 6 |
-| Greater barghest | Outsider | 9 |
-| Belker | Elemental | 7 |
-| Celestial |  |  |
-| Hound archon | Outsider | 6 |
-| Avoral (guardinal) | Outsider | 7 |
-| Ghaele (eladrin) | Outsider | 10 |
-| Trumpet archon | Outsider | 12 |
-| Astral deva | Outsider | 12 |
-| Demon |  |  |
-| Dretch | Outsider | 2 |
-| Quasit | Outsider | 3 |
-| Succubus | Outsider | 6 |
-| Vrock | Outsider | 8 |
-| Devil |  |  |
-| Imp | Outsider | 3 |
-| Osyluth | Outsider | 5 |
-| Kyton | Outsider | 8 |
-| Barbazu | Outsider | 6 |
-| Erinyes | Outsider | 6 |
-| Hamatula | Outsider | 9 |
-| Doppelganger | Monstrous humanoid | 4 |
-| Drider | Aberration | 6 |
-| Elemental |  |  |
-| Air, small | Elemental | 2 |
-| Air, medium | Elemental | 4 |
-| Air, large | Elemental | 8 |
-| Earth, small | Elemental | 2 |
-| Earth, medium | Elemental | 4 |
-| Earth, large | Elemental | 8 |
-| Fire, small | Elemental | 2 |
-| Fire, medium | Elemental | 4 |
-| Fire, large | Elemental | 8 |
-| Water, small | Elemental | 2 |
-| Water, medium | Elemental | 4 |
-| Water, large | Elemental | 8 |
+Hit
 
 SPECIAL NOTES Special considerations apply when using some of the base creatures on Table 2–8 to build monster characters. Refer to the appropriate section below.
 
 Constructs A construct usually has no Intelligence score, which makes it unsuitable as a character. See the awaken construct spell and the incarnate construct spell in Chapter 6 for ways of granting an Intelligence score to a construct.
 
 Demons, Devils, and Summoning A demon or devil has a chance to summon others of its kind, or sometimes even fiends of a different kind. However, any summoned creature vanishes before it can summon another of its ilk (the duration of the summoning is less than 1 hour, and a summoned tanar’ri or baatezu cannot use its own summon ability for 1 hour after arrival). The DM may rule that summoning fails when used by a character with an alignment opposed to the creature it is trying to summon (a lawful or good demon, for example, or a chaotic or good
-
-| Level | Starting | Skill Points for |
-| --- | --- | --- |
-| Adjustment | ECL | Base Creature |
-| +4 | 7 | (2 + Int mod) × 6 |
-| +5 | 19 | (2 + Int mod) × 17 |
-| +6 | 12 | (8 + Int mod) × 9 |
-| +7 | 16 | (8 + Int mod) × 12 |
-| +5 | 12 | (2 + Int mod) × 10 |
-| +5 | 11 | (8 + Int mod) × 9 |
-| +7 | 14 | (8 + Int mod) × 10 |
-| +10 | 20 | (8 + Int mod) × 13 |
-| +8 | 20 | (8 + Int mod) × 15 |
-| +8 | 20 | (8 + Int mod) × 15 |
-| +3 | 5 | (8 + Int mod) × 5 |
-| +5 | 8 | (8 + Int mod) × 6 |
-| +6 | 12 | (8 + Int mod) × 9 |
-| +8 | 16 | (8 + Int mod) × 11 |
-| +4 | 7 | (8 + Int mod) × 6 |
-| +7 | 12 | (8 + Int mod) × 8 |
-| +6 | 14 | (8 + Int mod) × 11 |
-| +6 | 12 | (8 + Int mod) × 9 |
-| +7 | 13 | (8 + Int mod) × 9 |
-| +5 | 14 | (8 + Int mod) × 12 |
-| +4 | 8 | (2 + Int mod) × 7 |
-| +4 | 10 | (2 + Int mod) × 9 |
-| +4 | 6 | (2 + Int mod) × 5 |
-| +4 | 8 | (2 + Int mod) × 7 |
-| +6 | 14 | (2 + Int mod) × 11 |
-| +4 | 6 | (2 + Int mod) × 5 |
-| +4 | 8 | (2 + Int mod) × 7 |
-| +5 | 13 | (2 + Int mod) × 11 |
-| +4 | 6 | (2 + Int mod) × 5 |
-| +4 | 8 | (2 + Int mod) × 7 |
-| +6 | 14 | (2 + Int mod) × 11 |
-| +4 | 6 | (2 + Int mod) × 5 |
-| +4 | 8 | (2 + Int mod) × 7 |
-| +5<br>devil). A DM may also rule that demons and devils can<br>choose not to answer a player character’s summons if the PC<br>is engaged in an activity that doesn’t aid their side of the | 13 | (2 + Int mod) × 11 |
 
 Blood War, or doesn’t further their agendas. For instance, a lawful evil tanar’ri player character summoning another tanar’ri to invade the stronghold of someone allied to the forces of the Abyss should not get any aid.
 
@@ -810,113 +730,75 @@ Ghosts, Liches, and Vampires Because these monsters are so difficult to kill per
 
 Table 2–8: Advanced Monster Races (continued)
 
-|  |  | Hit | Level |
-| --- | --- | --- | --- |
-| Monster | Type | Dice | Adjustment |
-| Ettercap | Aberration | 5 | +4 |
-| Genie |  |  |  |
-| Djinni | Outsider | 7 | +6 |
-| Djinni noble | Outsider | 10 | +10 |
-| Efreeti | Outsider | 10 | +9 |
-| Janni | Outsider | 6 | +5 |
-| Ghast | Undead | 4 | +3 |
-| Ghoul | Undead | 2 | +3 |
-| Giant |  |  |  |
-| Stone | Giant | 14 | +4 |
-| Stone (elder) | Giant | 14 | +6 |
-| Frost | Giant | 14 | +4 |
-| Fire | Giant | 15 | +4 |
-| Golem |  |  |  |
-| Flesh | Giant | 9 | +6 |
-| Clay | Giant | 11 | +8 |
-| Stone | Giant | 14 | +6 |
-| Gray render | Magical beast | 10 | +5 |
-| Griffon | Magical beast | 7 | +3 |
-| Hag |  |  |  |
-| Annis | Monstrous humanoid | 7 | +5 |
-| Green hag | Monstrous humanoid | 9 | +5 |
-| Harpy | Monstrous humanoid | 7 | +3 |
-| Homunculus | Humanoid | 2 | +3 |
-| Lillend | Outsider | 7 | +6 |
-| Magmin | Elemental | 2 | +4 |
-| Mind flayer | Aberration | 8 | +7 |
-| Mummy | Undead | 8 | +5 |
-| Phasm | Aberration (shapechanger) | 5 | +7 |
-| Rakshasa | Outsider | 7 | +7 |
-| Shadow | Undead | 3 | +7 |
-| Shambling mound | Plant | 8 | +6 |
-| Treant | Plant | 7 | +5 |
-| Umber hulk | Aberration | 8 | +6 |
-| Yuan-ti |  |  |  |
-| Pureblood | Monstrous humanoid | 6 | +5 |
-| Halfblood | Monstrous humanoid | 7 | +5 |
-| Abomination | Monstrous humanoid | 9 | +7 |
-| ACID TEST: | ADVANCED MONSTERS |  | Ability |
-| Let’s continue the acid | test examples with a monster | from | Natural armor |
-| Table 2–8. In this<br>level adjustments | table, many of the base creatures<br>greater than their Hit Dice. | have<br>The | Huge weapons<br>Rock throwing |
-| homunculus, for<br>adjustment is +3. | instance, only has 2 Hit Dice, but its | level | 10-foot reach<br>Spell-like abilities<br>Unbalanced ability |
-| As an example of<br>adjustment determination for an elder stone giant (a 14<br>HD creature) from<br>gives the level<br>abilities. | this process, let’s review the<br>the Monster Manual. The table<br>adjustments for each of its applicable | level<br>below | +4 Dex, +8 Con,<br>The stone giant<br>ment than any<br>level adjustment. |
+|  |  | Hit | Level | Starting | Skill Points for |
+| --- | --- | --- | --- | --- | --- |
+| Monster | Type | Dice | Adjustment | ECL | Base Creature |
+| Ettercap | Aberration | 5 | +4 | 9 | (2 + Int mod) × 8 |
+| Genie |  |  |  |  |  |
+|  |  |  |  | 13 | (8 + Int mod) × 10 |
+| Djinni | Outsider | 7 | +6 |  |  |
+| Djinni noble | Outsider | 10 | +10 | 20 | (8 + Int mod) × 13 |
+| Efreeti | Outsider | 10 | +9 | 19 | (8 + Int mod) × 13 |
+| Janni | Outsider | 6 | +5 | 11 | (8 + Int mod) × 9 |
+| Ghast | Undead | 4 | +3 | 7 | (4 + Int mod) × 7 |
+| Ghoul | Undead | 2 | +3 | 5 | (4 + Int mod) × 5 |
+| Giant |  |  |  |  |  |
+|  |  |  |  | 18 | (2 + Int mod) × 17 |
+| Stone | Giant | 14 | +4 |  |  |
+| Stone (elder) | Giant | 14 | +6 | 20 | (2 + Int mod) × 17 |
+| Frost | Giant | 14 | +4 | 18 | (2 + Int mod) × 17 |
+| Fire | Giant | 15 | +4 | 19 | (2 + Int mod) × 18 |
+| Golem |  |  |  |  |  |
+|  |  |  |  | 15 | (2 + Int mod) × 12 |
+| Flesh | Giant | 9 | +6 |  |  |
+| Clay | Giant | 11 | +8 | 19 | (2 + Int mod) × 14 |
+| Stone | Giant | 14 | +6 | 20 | (2 + Int mod) × 17 |
+| Gray render | Magical beast | 10 | +5 | 15 | (2 + Int mod) × 13 |
+| Griffon | Magical beast | 7 | +3 | 10 | (2 + Int mod) × 14 |
+| Hag |  |  |  |  |  |
+|  |  |  |  | 12 | (2 + Int mod) × 10 |
+| Annis | Monstrous humanoid | 7 | +5 |  |  |
+| Green hag | Monstrous humanoid | 9 | +5 | 14 | (2 + Int mod) × 12 |
+| Harpy | Monstrous humanoid | 7 | +3 | 10 | (2 + Int mod) × 10 |
+| Homunculus | Humanoid | 2 | +3 | 5 | (2 + Int mod) × 5 |
+| Lillend | Outsider | 7 | +6 | 13 | (8 + Int mod) × 10 |
+| Magmin | Elemental | 2 | +4 | 6 | (2 + Int mod) × 5 |
+| Mind flayer | Aberration | 8 | +7 | 15 | (2 + Int mod) × 11 |
+| Mummy | Undead | 8 | +5 | 13 | (4 + Int mod) × 11 |
+| Phasm | Aberration (shapechanger) | 5 | +7 | 12 | (2 + Int mod) × 8 |
+| Rakshasa | Outsider | 7 | +7 | 14 | (8 + Int mod) × 10 |
+| Shadow | Undead | 3 | +7 | 10 | (4 + Int mod) × 6 |
+| Shambling mound | Plant | 8 | +6 | 14 | (2 + Int mod) × 11 |
+| Treant | Plant | 7 | +5 | 12 | (2 + Int mod) × 10 |
+| Umber hulk | Aberration | 8 | +6 | 14 | (2 + Int mod) × 11 |
+| Yuan-ti |  |  |  |  |  |
+|  |  |  |  | 11 | (2 + Int mod) × 9 |
+| Pureblood | Monstrous humanoid | 6 | +5 |  |  |
+| Halfblood | Monstrous humanoid | 7 | +5 | 12 | (2 + Int mod) × 10 |
+| Abomination | Monstrous humanoid | 9 | +7 | 16 | (2 + Int mod) × 12 |
+| ACID TEST: | ADVANCED MONSTERS |  | Ability |  |  |
+| Let’s continue the acid | test examples with a monster | from | Natural armor |  |  |
+| Table 2–8. In this<br>level adjustments | table, many of the base creatures<br>greater than their Hit Dice. | have<br>The | Huge weapons<br>Rock throwing |  |  |
+| homunculus, for<br>adjustment is +3. | instance, only has 2 Hit Dice, but its | level | 10-foot reach<br>Spell-like abilities<br>Unbalanced ability |  |  |
+| As an example of<br>adjustment determination for an elder stone giant (a 14<br>HD creature) from<br>gives the level<br>abilities. | this process, let’s review the<br>the Monster Manual. The table<br>adjustments for each of its applicable | level<br>below | +4 Dex, +8 Con,<br>The stone giant<br>ment than any<br>level adjustment. |  |  |
 
 Table 2–9: Advanced Monster Templates
 
-|  |  | Hit | Level |
-| --- | --- | --- | --- |
-| Template | Type | Dice | Adjustment |
-| Ghost | Undead 1 | As base | +5 |
-| Lich | Undead 1 | As base | +4 |
-| Lycanthrope | Humanoid (shapechanger) | As base | +3 |
-| Vampire | Undead 1 | As base | +5 |
+The abilities detailed on the table above
+
+|  |  | Hit | Level | Starting | Skill Points for |
+| --- | --- | --- | --- | --- | --- |
+| Template | Type | Dice | Adjustment | ECL | Base Creature |
+| Ghost | Undead 1 | As base | +5 | Varies | As base |
+| Lich | Undead 1 | As base | +4 | Varies | As base |
+| Lycanthrope | Humanoid (shapechanger) | As base | +3 | Varies | As base |
+| Vampire | Undead 1 | As base | +5 | Varies | As base |
 
 1 These templates change all Hit Dice previously acquired to d12s, regardless of
 
-| Starting | Skill Points for |
-| --- | --- |
-| ECL | Base Creature |
-| 9 | (2 + Int mod) × 8 |
-| 13 | (8 + Int mod) × 10 |
-| 20 | (8 + Int mod) × 13 |
-| 19 | (8 + Int mod) × 13 |
-| 11 | (8 + Int mod) × 9 |
-| 7 | (4 + Int mod) × 7 |
-| 5 | (4 + Int mod) × 5 |
-| 18 | (2 + Int mod) × 17 |
-| 20 | (2 + Int mod) × 17 |
-| 18 | (2 + Int mod) × 17 |
-| 19 | (2 + Int mod) × 18 |
-| 15 | (2 + Int mod) × 12 |
-| 19 | (2 + Int mod) × 14 |
-| 20 | (2 + Int mod) × 17 |
-| 15 | (2 + Int mod) × 13 |
-| 10 | (2 + Int mod) × 14 |
-| 12 | (2 + Int mod) × 10 |
-| 14 | (2 + Int mod) × 12 |
-| 10 | (2 + Int mod) × 10 |
-| 5 | (2 + Int mod) × 5 |
-| 13 | (8 + Int mod) × 10 |
-| 6 | (2 + Int mod) × 5 |
-| 15 | (2 + Int mod) × 11 |
-| 13 | (4 + Int mod) × 11 |
-| 12 | (2 + Int mod) × 8 |
-| 14 | (8 + Int mod) × 10 |
-| 10 | (4 + Int mod) × 6 |
-| 14 | (2 + Int mod) × 11 |
-| 12 | (2 + Int mod) × 10 |
-| 14 | (2 + Int mod) × 11 |
-| 11 | (2 + Int mod) × 9 |
-| 12 | (2 + Int mod) × 10 |
-| 16 | (2 + Int mod) × 12 |
-
 Level Adjustment bonus +1 +1 +1 +1 +1 score adjustments (+16 Str, +2 +4 Cha)
 
-elder’s thrown rock has a better range incre- Player’s Handbook weapon, so it is worth a +1 The abilities detailed on the table above
-
-| Starting | Skill Points for |
-| --- | --- |
-| ECL | Base Creature |
-| Varies | As base |
-| Varies | As base |
-| Varies | As base |
-| Varies | As base |
+elder’s thrown rock has a better range incre- Player’s Handbook weapon, so it is worth a +1
 
 monster
 
@@ -926,90 +808,52 @@ type or class. Class levels add d12s, not
 
 Table 2–10: Dragons
 
-Hit
+|  |  |  |  | Level | Starting | Skill Points for |
+| --- | --- | --- | --- | --- | --- | --- |
+| Color | Age | Size | Dice | Adjustment | ECL | Base Creature |
+| Black | Wyrmling | Tiny | 4 | +3 | 7 | (6 + Int mod) × 7 |
+|  | Very young | Small | 7 | +3 | 10 | (6 + Int mod) × 10 |
+|  | Young | Med. | 10 | +3 | 13 | (6 + Int mod) × 13 |
+|  | Juvenile | Med. | 13 | +4 | 17 | (6 + Int mod) × 17 |
+| Blue | Wyrmling | Small | 6 | +4 | 10 | (6 + Int mod) × 9 |
+|  | Very young | Med. | 9 | +4 | 13 | (6 + Int mod) × 12 |
+|  | Young | Med. | 12 | +5 | 17 | (6 + Int mod) × 15 |
+| Green | Wyrmling | Small | 5 | +5 | 10 | (6 + Int mod) × 8 |
+|  | Very young | Med. | 8 | +5 | 13 | (6 + Int mod) × 11 |
+|  | Young | Med. | 11 | +5 | 16 | (6 + Int mod) × 14 |
+|  | Juvenile | Large | 14 | +6 | 20 | (6 + Int mod) × 17 |
+| Red | Wyrmling | Med. | 7 | +4 | 11 | (6 + Int mod) × 10 |
+|  | Very young | Large | 10 | +5 | 15 | (6 + Int mod) × 13 |
+|  | Young | Large | 13 | +6 | 19 | (6 + Int mod) × 16 |
+| White | Wyrmling | Tiny | 3 | +2 | 5 | (6 + Int mod) × 6 |
+|  | Very young | Small | 6 | +3 | 9 | (6 + Int mod) × 9 |
+|  | Young | Med. | 9 | +3 | 12 | (6 + Int mod) × 12 |
+|  | Juvenile | Med. | 12 | +5 | 17 | (6 + Int mod) × 15 |
+| Brass | Wyrmling | Tiny | 4 | +2 | 6 | (6 + Int mod) × 7 |
+|  | Very young | Small | 7 | +3 | 10 | (6 + Int mod) × 10 |
+|  | Young | Med. | 10 | +4 | 14 | (6 + Int mod) × 13 |
+|  | Juvenile | Med. | 13 | +4 | 17 | (6 + Int mod) × 16 |
+| Bronze | Wyrmling | Small | 6 | +4 | 10 | (6 + Int mod) × 9 |
+|  | Very young | Med. | 9 | +4 | 13 | (6 + Int mod) × 12 |
+|  | Young | Med. | 12 | +6 | 18 | (6 + Int mod) × 15 |
+| Copper | Wyrmling | Tiny | 5 | +2 | 7 | (6 + Int mod) × 8 |
+|  | Very young | Small | 8 | +3 | 11 | (6 + Int mod) × 11 |
+|  | Young | Med. | 11 | +4 | 15 | (6 + Int mod) × 14 |
+|  | Juvenile | Med. | 14 | +4 | 18 | (6 + Int mod) × 17 |
+| Gold | Wyrmling | Med. | 8 | +4 | 12 | (6 + Int mod) × 11 |
+|  | Very young | Large | 11 | +5 | 16 | (6 + Int mod) × 14 |
+|  | Young | Large | 14 | +6 | 20 | (6 + Int mod) × 17 |
+| Silver | Wyrmling | Small | 7 | +4 | 11 | (6 + Int mod) × 10 |
+|  | Very young | Med. | 10 | +4 | 14 | (6 + Int mod) × 13 |
+|  | Young | Med. | 13 | +5 | 18 | (6 + Int mod) × 16 |
 
-| Color | Age | Size | Dice |
-| --- | --- | --- | --- |
-| Black | Wyrmling | Tiny | 4 |
-|  | Very young | Small | 7 |
-|  | Young | Med. | 10 |
-|  | Juvenile | Med. | 13 |
-| Blue | Wyrmling | Small | 6 |
-|  | Very young | Med. | 9 |
-|  | Young | Med. | 12 |
-| Green | Wyrmling | Small | 5 |
-|  | Very young | Med. | 8 |
-|  | Young | Med. | 11 |
-|  | Juvenile | Large | 14 |
-| Red | Wyrmling | Med. | 7 |
-|  | Very young | Large | 10 |
-|  | Young | Large | 13 |
-| White | Wyrmling | Tiny | 3 |
-|  | Very young | Small | 6 |
-|  | Young | Med. | 9 |
-|  | Juvenile | Med. | 12 |
-| Brass | Wyrmling | Tiny | 4 |
-|  | Very young | Small | 7 |
-|  | Young | Med. | 10 |
-|  | Juvenile | Med. | 13 |
-| Bronze | Wyrmling | Small | 6 |
-|  | Very young | Med. | 9 |
-|  | Young | Med. | 12 |
-| Copper | Wyrmling | Tiny | 5 |
-|  | Very young | Small | 8 |
-|  | Young | Med. | 11 |
-|  | Juvenile | Med. | 14 |
-| Gold | Wyrmling | Med. | 8 |
-|  | Very young | Large | 11 |
-|  | Young | Large | 14 |
-| Silver | Wyrmling | Small | 7 |
-|  | Very young | Med. | 10 |
-|  | Young | Med. | 13 |
+Hit
 
 give a +6 level adjustment, making its ECL 20 without class levels. Given magic items appropriate for a 20th-level character, a stone giant elder could be a perfectly viable member of a 20th-level party.
 
 ## DRAGONS
 
 Because of the variation available within dragonkind, these creatures get their own set of level adjustments (see Table 2–9). Despite this fact, they are no more difficult to include in your game than any of the monsters on Table 2–8.
-
-| Level | Starting | Skill Points for |
-| --- | --- | --- |
-| Adjustment | ECL | Base Creature |
-| +3 | 7 | (6 + Int mod) × 7 |
-| +3 | 10 | (6 + Int mod) × 10 |
-| +3 | 13 | (6 + Int mod) × 13 |
-| +4 | 17 | (6 + Int mod) × 17 |
-| +4 | 10 | (6 + Int mod) × 9 |
-| +4 | 13 | (6 + Int mod) × 12 |
-| +5 | 17 | (6 + Int mod) × 15 |
-| +5 | 10 | (6 + Int mod) × 8 |
-| +5 | 13 | (6 + Int mod) × 11 |
-| +5 | 16 | (6 + Int mod) × 14 |
-| +6 | 20 | (6 + Int mod) × 17 |
-| +4 | 11 | (6 + Int mod) × 10 |
-| +5 | 15 | (6 + Int mod) × 13 |
-| +6 | 19 | (6 + Int mod) × 16 |
-| +2 | 5 | (6 + Int mod) × 6 |
-| +3 | 9 | (6 + Int mod) × 9 |
-| +3 | 12 | (6 + Int mod) × 12 |
-| +5 | 17 | (6 + Int mod) × 15 |
-| +2 | 6 | (6 + Int mod) × 7 |
-| +3 | 10 | (6 + Int mod) × 10 |
-| +4 | 14 | (6 + Int mod) × 13 |
-| +4 | 17 | (6 + Int mod) × 16 |
-| +4 | 10 | (6 + Int mod) × 9 |
-| +4 | 13 | (6 + Int mod) × 12 |
-| +6 | 18 | (6 + Int mod) × 15 |
-| +2 | 7 | (6 + Int mod) × 8 |
-| +3 | 11 | (6 + Int mod) × 11 |
-| +4 | 15 | (6 + Int mod) × 14 |
-| +4 | 18 | (6 + Int mod) × 17 |
-| +4 | 12 | (6 + Int mod) × 11 |
-| +5 | 16 | (6 + Int mod) × 14 |
-| +6 | 20 | (6 + Int mod) × 17 |
-| +4 | 11 | (6 + Int mod) × 10 |
-| +4 | 14 | (6 + Int mod) × 13 |
-| +5 | 18 | (6 + Int mod) × 16 |
 
 # DIFFICULT MONSTERS
 
@@ -1021,15 +865,23 @@ AWAKENED CHARACTERS Awaken is a 5th-level druid spell that gives a tree or anima
 
 An awakened plant has a score of 3d6 for its Intelligence, Wisdom, and Charisma (generate these normally by rolling 4d6 and discarding the lowest result). An awakened animal has an Intelligence score of 3d6 (generated normally by rolling 4d6 and discarding the lowest result), +1d3 Charisma, and +2 HD.
 
-Lack of Life: Constructs and unintelligent undead nor- Lack of Communication: No one wants to sit at a game mally have no natural healing ability. A construct is destroyed when it reaches 0 hit points. An undead can be turned, destroyed, rebuked, or commanded. In general, living creatures make better player characters than nonliving ones.
+Lack of Life: Constructs and unintelligent undead normally have no natural healing ability. A construct is destroyed when it reaches 0 hit points. An undead can be turned, destroyed, rebuked, or commanded. In general, living creatures make better player characters than nonliving ones.
 
-Lack of Independence: Many kinds of creatures are subjects of the creature that created them. Vampire spawn, shadows, and zombies created by mohrgs all fall into this category. Unlike contracts or oaths of fealty, these bonds give the master creature complete control over the activities of its spawn. This control may make the master an interesting character, but it makes for an unfulfilling play experi- MONSTER CHARACTER ence when a player character is a spawn.
+Lack of Independence: Many kinds of creatures are subjects of the creature that created them. Vampire spawn, shadows, and zombies created by mohrgs all fall into this category. Unlike contracts or oaths of fealty, these bonds give the master creature complete control over the activities of its spawn. This control may make the master an interesting character, but it makes for an unfulfilling play experience when a player character is a spawn.
 
-Lack of Intelligence: Players who want to play some BUILDING EXAMPLE kind of construct, undead, animal or plant face this obstacle. An animal or plant can overcome this lack with the awaken spell (see the Awakened Characters sidebar), The awaken construct and awaken undead spells, in this book, do the same for creatures of those types. The incarnate construct spell, in this book, provides yet another way for constructs to gain Intelligence scores and other abilities. A creature may also circumvent its lack of Intelligence with a magic item that boosts Intelligence, such as a headband of intellect. Items that raise Intelligence temporarily (such as a potion of Intelligence) do not remove this obstacle.
+Lack of Intelligence: Players who want to play some kind of construct, undead, animal or plant face this obstacle. An animal or plant can overcome this lack with the awaken spell (see the Awakened Characters sidebar), The awaken construct and awaken undead spells, in this book, do the same for creatures of those types. The incarnate construct spell, in this book, provides yet another way for constructs to gain Intelligence scores and other abilities. A creature may also circumvent its lack of Intelligence with a magic item that boosts Intelligence, such as a headband of intellect. Items that raise Intelligence temporarily (such as a potion of Intelligence) do not remove this obstacle.
 
-When the Intelligence of an animal permanently rises above 3, the creature becomes a magical beast. When this The next step is choosing a class. Peter decides that Gnarsht occurs, it is no longer vulnerable to spells and effects that affect its previous type, though its Hit Die size, base attack bonus, base save bonuses, and other attributes do not change. DMs may allow awakened animal or plant characters, but He then assigns Gnarsht’s ability scores as follows: players are advised to consider using anthropomorphic animals in Appendix 3 of this book instead.
+When the Intelligence of an animal permanently rises above 3, the creature becomes a magical beast. When this occurs, it is no longer vulnerable to spells and effects that affect its previous type, though its Hit Die size, base attack bonus, base save bonuses, and other attributes do not change. DMs may allow awakened animal or plant characters, but players are advised to consider using anthropomorphic animals in Appendix 3 of this book instead.
 
 Lack of Anatomy: A creature in this category may have no thumbs or, like a beholder, have no limbs at all. While it is possible for such creatures to wear and use some magic items (a wolf could wear a magic ring in its ear, for instance), they cannot use many weapons and tools common to adventurers. DMs may soon tire of asking, “How are you holding that?”
+
+Lack of Communication: No one wants to sit at a game session with a strip of duct tape over his mouth and communicate solely through gestures. But this is just what may happen when playing a character who can’t talk, doesn’t share a language with the other characters, and doesn’t have telepathy. The DM may choose to rule that the player of such a character cannot talk during a game session. A griffon is a powerful and intelligent magical beast, but it lacks the power of speech. Anyone wishing to play a griffon character is advised to keep this in mind.
+
+# MONSTER CHARACTER BUILDING EXAMPLE
+
+Suppose Peter joins a group of players who all have 5th-level characters. He gets permission from his DM to create a bugbear character (starting ECL 4) named Gnarsht Redeye. Following the Character Creation Basics (see Chapter 1 of this book), he must first decide how to arrive at Gnarsht’s ability scores. The DM reserves elite ability scores for his NPCs, and Peter is sure he can roll better than the bugbear’s standard 11, 10, 11, 10, 10, 11. So he rolls 4d6 and discards the lowest number for each score. He gets 15, 14, 13, 12, 10, and 8. Some quick math and a Monster Manual tell Peter that Gnarsht has the following racial ability modifiers:_+4 Strength, +2 Dexterity, +2 Constitution, and –2 Charisma. The next step is choosing a class. Peter decides that Gnarsht would make a good barbarian. Adding one class level of barbarian to a Gnarsht’s starting ECL of 4 gives him an ECL of 5, making him the equivalent of a 5th-level character.
+
+He then assigns Gnarsht’s ability scores as follows: Strength 15 (final score 19), Dexterity 10 (final score 12), Constitution 14 (final score 16), Intelligence 13, Wisdom 8, and Charisma 12 (final score 10). Then, Peter refers to Table 2–5. Adding Gnarsht’s HD (3) to his new barbarian class level (1), he determines that Gnarsht’s character level is 4— and at 4th character level, Gnarsht is entitled to an ability increase. He chooses to add to Gnarsht’s Strength, giving his bugbear a total Strength of 20.
 
 BENEATH THE WAVES Many adventures happen near, or on, bodies of water large enough to submerge characters. This book allows players to create aquatic characters that are more at home under the water than any character aided by spells or items. Several considerations apply when adventuring underwater; some pertain to aquatic creatures, some to nonaquatic creatures, and some to both types of creatures.
 
@@ -1039,17 +891,7 @@ General Hazards: Covered under Water Dangers in Chapter 3 of the DUNGEON MASTER�
 
 Movement: When wading or walking underwater, creatures move at half speed, or at their swim speed if they have one. Creatures benefiting from a freedom of movement effect can wade or walk on the bottom at their normal speed.
 
-Combat: Creatures without a swim speed (or the benefit of a
-
-session with a strip of duct tape over his mouth and communicate solely through gestures. But this is just what may happen when playing a character who can’t talk, doesn’t share a language with the other characters, and doesn’t have telepathy. The DM may choose to rule that the player of such a character cannot talk during a game session. A griffon is a powerful and intelligent magical beast, but it lacks the power of speech. Anyone wishing to play a griffon character is advised to keep this in mind.
-
-Suppose Peter joins a group of players who all have 5th-level characters. He gets permission from his DM to create a bugbear character (starting ECL 4) named Gnarsht Redeye. Following the Character Creation Basics (see Chapter 1 of this book), he must first decide how to arrive at Gnarsht’s ability scores. The DM reserves elite ability scores for his NPCs, and Peter is sure he can roll better than the bugbear’s standard 11, 10, 11, 10, 10, 11. So he rolls 4d6 and discards the lowest number for each score. He gets 15, 14, 13, 12, 10, and 8. Some quick math and a Monster Manual tell Peter that Gnarsht has the following racial ability modifiers:_+4 Strength, +2 Dexterity, +2 Constitution, and –2 Charisma.
-
-would make a good barbarian. Adding one class level of barbarian to a Gnarsht’s starting ECL of 4 gives him an ECL of 5, making him the equivalent of a 5th-level character.
-
-Strength 15 (final score 19), Dexterity 10 (final score 12), Constitution 14 (final score 16), Intelligence 13, Wisdom 8, and Charisma 12 (final score 10). Then, Peter refers to Table 2–5. Adding Gnarsht’s HD (3) to his new barbarian class level (1), he determines that Gnarsht’s character level is 4— and at 4th character level, Gnarsht is entitled to an ability increase. He chooses to add to Gnarsht’s Strength, giving his bugbear a total Strength of 20.
-
-freedom of movement spell or similar effect) take a –2 penalty on attack and damage rolls underwater. Slashing weapons, blunt weapons, claws, and tail attacks deal half damage (after applying the –2 penalty, divide the remainder by 2, rounding down), with a minimum of 1 point of damage dealt. The freedom of movement spell negates this penalty. Even creatures with a swim speed deal half damage with slashing or blunt weapons (but not with claws or tail attacks) unless they have a freedom of movement effect.
+Combat: Creatures without a swim speed (or the benefit of a freedom of movement spell or similar effect) take a –2 penalty on attack and damage rolls underwater. Slashing weapons, blunt weapons, claws, and tail attacks deal half damage (after applying the –2 penalty, divide the remainder by 2, rounding down), with a minimum of 1 point of damage dealt. The freedom of movement spell negates this penalty. Even creatures with a swim speed deal half damage with slashing or blunt weapons (but not with claws or tail attacks) unless they have a freedom of movement effect.
 
 Fire: Fire attacks are ineffective underwater unless their descriptions specifically say otherwise.
 
@@ -1279,7 +1121,7 @@ Benefit: You can use your great size and strength to pick up a heavy object and 
 | Huge | 1d8 |
 | Gargantuan | 2d6 |
 | Colossal | 2d8 |
-| Though it can deal significant<br>awkward and unbalancing. You incur a –2 penalty to your |  |
+| Though it can deal significant<br>awkward and unbalancing. You incur a –2 penalty to your | damage, this form of attack is |
 
 Armor Class and on Reflex saves until your next action.
 
@@ -1312,7 +1154,7 @@ Benefit: As an attack action, you can use your breath to affect all creatures in
 | Huge | Strong |
 | Gargantuan | Severe |
 | Colossal | Windstorm |
-| If you have a breath weapon, you<br>your breath weapon at the same time. | cannot use |
+| If you have a breath weapon, you<br>your breath weapon at the same time. | cannot use this feat and |
 
 BONUS BREATH [MONSTROUS] You can use your breath weapon one more time per day than you normally could.
 
@@ -2051,19 +1893,19 @@ However, this process does not grant these magic items the
 
 Table 5–1: Damage for Larger Weapons
 
-| Original | First | Second | Third |
-| --- | --- | --- | --- |
-| Damage | Increase | Increase | Increase |
-| 1 | 1d2 | 1d3 | 1d4 |
-| 1d2 | 1d3 | 1d4 | 1d6 |
-| 1d3 | 1d4 | 1d6 | 1d8 |
-| 1d4 | 1d6 | 1d8 | 2d6 |
-| 1d6 | 1d8 | 2d6 | 3d6 |
-| 2d4 | 2d6 | 3d6 | 4d6 |
-| 1d8 | 2d6 | 3d6 | 4d6 |
-| 1d10 | 2d8 | 3d8 | 4d8 |
-| 1d12 | 3d6 | 4d6 | 6d6 |
-| 1d20<br>creatures to hold and use items. Ghost touch items appear<br>misty and translucent. Ghost touch armor and shields can<br>be picked up, moved, and worn by incorporeal creatures. | 4d6 | 6d6 | 8d6 |
+| Original | First | Second | Third | Fourth | Fifth | Sixth |
+| --- | --- | --- | --- | --- | --- | --- |
+| Damage | Increase | Increase | Increase | Increase | Increase | Increase |
+| 1 | 1d2 | 1d3 | 1d4 | 1d6 | 1d8 | 2d6 |
+| 1d2 | 1d3 | 1d4 | 1d6 | 1d8 | 2d6 | 3d6 |
+| 1d3 | 1d4 | 1d6 | 1d8 | 2d6 | 3d6 | 4d6 |
+| 1d4 | 1d6 | 1d8 | 2d6 | 3d6 | 4d6 | 6d6 |
+| 1d6 | 1d8 | 2d6 | 3d6 | 4d6 | 6d6 | 8d6 |
+| 2d4 | 2d6 | 3d6 | 4d6 | 6d6 | 8d6 | 12d6 |
+| 1d8 | 2d6 | 3d6 | 4d6 | 6d6 | 8d6 | 12d6 |
+| 1d10 | 2d8 | 3d8 | 4d8 | 6d8 | 8d8 | 12d8 |
+| 1d12 | 3d6 | 4d6 | 6d6 | 8d6 | 10d6 | 16d6 |
+| 1d20<br>creatures to hold and use items. Ghost touch items appear<br>misty and translucent. Ghost touch armor and shields can<br>be picked up, moved, and worn by incorporeal creatures. | 4d6 | 6d6 | 8d6 | 12d6<br>case, you can only strike at an adjacent opponent. | 16d6 | 24d6 |
 
 Incorporeal creatures gain the armor or shield’s enhancement bonus against both corporeal and incorporeal attacks, and they can still pass freely through solid objects. Ghost touch weapons deal damage normally against incorporeal creatures, regardless of their bonuses (an incorporeal creature’s 50% chance to avoid damage does not apply to ghost touch weapons). Further, they can be picked up and moved by incorporeal creatures at any time. Essentially, ghost touch weapons, armor, and shields count as either corporeal or incorporeal at any given time, whichever is more beneficial to the wielder.
 
@@ -2077,38 +1919,30 @@ The chain lash can be used either as a double weapon or as a reach weapon. You c
 
 Table 5–2: Damage for Smaller Weapons
 
-| Original | First | Second | Third |
-| --- | --- | --- | --- |
-| Damage | Decrease | Decrease | Decrease |
-| 1d2 | 1 | — | — |
-| 1d3 | 1d2 | 1 | — |
-| 1d4 | 1d3 | 1d2 | 1 |
-| 1d6 | 1d4 | 1d3 | 1d2 |
-| 2d4 | 1d6 | 1d4 | 1d3 |
-| 1d8 | 1d6 | 1d4 | 1d3 |
-| 1d10 | 1d8 | 1d6 | 1d4 |
-| 1d12 | 1d10 | 1d8 | 1d6 |
+| Original | First | Second | Third | Fourth | Fifth | Sixth |
+| --- | --- | --- | --- | --- | --- | --- |
+| Damage | Decrease | Decrease | Decrease | Decrease | Decrease | Decrease |
+| 1d2 | 1 | — | — | — | — | — |
+| 1d3 | 1d2 | 1 | — | — | — | — |
+| 1d4 | 1d3 | 1d2 | 1 | — | — | — |
+| 1d6 | 1d4 | 1d3 | 1d2 | 1 | — | — |
+| 2d4 | 1d6 | 1d4 | 1d3 | 1d2 | 1 | — |
+| 1d8 | 1d6 | 1d4 | 1d3 | 1d2 | 1 | — |
+| 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 | 1 |
+| 1d12 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 |
 
 Table 5–3: Damage for Larger and Smaller Crossbows ————————————————————
 
-| Crossbow Type | Fine | Diminutive | Tiny | Small |
-| --- | --- | --- | --- | --- |
-| Light | 1d2 | 1d3 | 1d4 | 1d6 |
-| Heavy | 1d3 | 1d4 | 1d6 | 1d8 |
+1d3 1d2 1
 
-| Fourth | Fifth | Sixth |
-| --- | --- | --- |
-| Increase | Increase | Increase |
-| 1d6 | 1d8 | 2d6 |
-| 1d8 | 2d6 | 3d6 |
-| 2d6 | 3d6 | 4d6 |
-| 3d6 | 4d6 | 6d6 |
-| 4d6 | 6d6 | 8d6 |
-| 6d6 | 8d6 | 12d6 |
-| 6d6 | 8d6 | 12d6 |
-| 6d8 | 8d8 | 12d8 |
-| 8d6 | 10d6 | 16d6 |
-| 12d6<br>case, you can only strike at an adjacent opponent. | 16d6 | 24d6 |
+1d4 1d3 1d2
+
+Weapon Size ————————————————————
+
+| Crossbow Type | Fine | Diminutive | Tiny | Small |  | Large | Huge | Gargantuan | Colossal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Light | 1d2 | 1d3 | 1d4 | 1d6 | 1d8 | 2d6 | 3d6 | 4d6 | 6d6 |
+| Heavy | 1d3 | 1d4 | 1d6 | 1d8 | 1d10 | 2d8 | 3d8 | 4d8 | 6d8 |
 
 If you use the chain lash as a reach weapon, you can strike opponents 10 feet away with it. In addition, unlike other weapons with reach, you can use it against an adjacent foe. In this case, you can only use one end of the chain effectively; you cannot use it as a double weapon.
 
@@ -2123,25 +1957,6 @@ Chatkcha: A chatkcha is a heavy crystalline throwing wedge favored by thri-kreen
 Chuul Lasher: Some chuul manufacture these lashes to extend the reach of their own paralyzing tentacles. Using a lasher, a chuul can substitute a whip attack for one of its claw attacks. A successful strike with the whip attack does normal whip damage (1d2 points of subdual damage), and forces a Fortitude save against the chuul’s paralysis ability.
 
 Gythka: A gythka is a double-weapon favored by thrikreen (see Monster Manual II). It is a pole arm with a blade at each end. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, as if
-
-| Fourth | Fifth | Sixth |
-| --- | --- | --- |
-| Decrease | Decrease | Decrease |
-| — | — | — |
-| — | — | — |
-| — | — | — |
-| 1 | — | — |
-| 1d2 | 1 | — |
-| 1d2 | 1 | — |
-| 1d3 | 1d2 | 1 |
-| 1d4 | 1d3 | 1d2 |
-
-Weapon Size ————————————————————
-
-|  | Large | Huge | Gargantuan | Colossal |
-| --- | --- | --- | --- | --- |
-| 1d8 | 2d6 | 3d6 | 4d6 | 6d6 |
-| 1d10 | 2d8 | 3d8 | 4d8 | 6d8 |
 
 Medium-Size
 
@@ -4231,39 +4046,47 @@ Designing Abilities: Every level of a monster prestige class should include some
 
 SAMPLE CHARACTERS AND EQUIPMENT The sample characters provided for the prestige classes in this chapter have possessions appropriate for NPCs of their ECL. If you wish to use these characters as player characters, they each need thousands of gold pieces worth of additional equipment. Compare PC and NPC equipment using Table 2–24: Starting Equipment for PCs above 1st Level and Table 2–44: NPC Gear Value in the DUNGEON MASTER’s Guide.
 
-and so prestige classes aimed at casters must be particularly attractive. The first ability or abilities gained should be matched to the minimum level that a character could possibly qualify for the class. Thus, if a ranger can qualify for the class at 5th level, the benefits of 1st level in the prestige class Entry into a prestige class might come with strings should be roughly equivalent to the benefits a ranger gains for attaining 6th level.
+and so prestige classes aimed at casters must be particularly attractive. The first ability or abilities gained should be matched to the minimum level that a character could possibly qualify for the class. Thus, if a ranger can qualify for the class at 5th level, the benefits of 1st level in the prestige class should be roughly equivalent to the benefits a ranger gains for attaining 6th level.
 
-Much of the trick of balancing prestige class levels is involved in the small issues: base attack bonus increases, Hit Die size, and even weapon and armor proficiency can be strong enticements in taking a level in the prestige class. Remember that gaining proficiency in weapons or armor is EMANCIPATED SPAWN like gaining free feats.
+Much of the trick of balancing prestige class levels is involved in the small issues: base attack bonus increases, Hit Die size, and even weapon and armor proficiency can be strong enticements in taking a level in the prestige class. Remember that gaining proficiency in weapons or armor is like gaining free feats.
 
-Major abilities, particularly brand-new powers, should be carefully considered. They should never be more powerful or useful than the types of abilities that other monsters have. Look at existing class abilities, feats, and the prestige classes in the DUNGEON MASTER’s Guide for ideas. It is okay to borrow directly from the abilities of other classes when designing a prestige class. The unlife of an emancipated spawn is a lonely one. Few Monster prestige classes should never duplicate the supernatural abilities of other kinds of monsters. For instance, when designing a prestige class for centaurs, do not use a petrifying gaze as a feature of that class. The petrifying gaze is a hallmark of creatures such as the medusa and basilisk, and should be reserved for those creatures only. Hit Die: d12.
+Major abilities, particularly brand-new powers, should be carefully considered. They should never be more powerful or useful than the types of abilities that other monsters have. Look at existing class abilities, feats, and the prestige classes in the DUNGEON MASTER’s Guide for ideas. It is okay to borrow directly from the abilities of other classes when designing a prestige class.
 
-Spells and Spell Lists: A spellcasting prestige class may have its own spell list. Choose spells appropriate to the REQUIREMENTS class, and perhaps even make up some new, signature spells. However, keep the spell list relatively short. It should have the spells appropriate for the class and no Race: Intelligent undead created by another undead more—for a wide variety of spells, a character can pick up a level of wizard or cleric. It is equally acceptable to allow Base Attack Bonus: +3. spellcasters to continue advancing as their original type of Special: Must have been created as a spawn by an undead spellcaster.
+Monster prestige classes should never duplicate the supernatural abilities of other kinds of monsters. For instance, when designing a prestige class for centaurs, do not use a petrifying gaze as a feature of that class. The petrifying gaze is a hallmark of creatures such as the medusa and basilisk, and should be reserved for those creatures only.
 
-Occasionally, if a spell is a signature spell of a prestige class, you can lower the level of the spell by one for that CLASS SKILLS class. For example, for a flame mage prestige class, wall of fire might be considered a 3rd-level rather than a 4th-level spell. This technique should be used sparingly—only once or twice for a given class, if at all.
+Spells and Spell Lists: A spellcasting prestige class may have its own spell list. Choose spells appropriate to the class, and perhaps even make up some new, signature spells. However, keep the spell list relatively short. It should have the spells appropriate for the class and no more—for a wide variety of spells, a character can pick up a level of wizard or cleric. It is equally acceptable to allow spellcasters to continue advancing as their original type of spellcaster.
 
-Special Considerations: Prestige classes tied to organizations might have ongoing requirements. These can include assignments, dues, personal sacrifices of wealth, or Skill Points at Each Level: 2 + Int modifier.
+Occasionally, if a spell is a signature spell of a prestige class, you can lower the level of the spell by one for that class. For example, for a flame mage prestige class, wall of fire might be considered a 3rd-level rather than a 4th-level spell. This technique should be used sparingly—only once or twice for a given class, if at all.
 
-FREED SPAWN If an undead spawn’s creator is destroyed, the spawn is no longer controlled by that creature. If the freed spawn was a player character when alive, it can now adventure like a character with an ECL equivalent to the creator’s. For instance, a freed ghoul spawn has an ECL of 5, and a freed shadow spawn’s ECL is 10.
+Special Considerations: Prestige classes tied to organizations might have ongoing requirements. These can include assignments, dues, personal sacrifices of wealth, or obedience. Becoming or remaining a member of a prestige class might involve being an apprentice for a time to another member or eventually taking on a prospective member as an apprentice.
 
-When the mental link that binds it to its creator is broken, a freed spawn is instantly aware of that fact. It can choose to revert to the alignment the character had when he or she was alive. Whether it does this or retains its current alignment as
+Entry into a prestige class might come with strings attached. Powerful enemies may seek out members of the class, or those among the group’s ranks must face the prejudices of the local folk. Membership in some prestige classes might even be illegal in certain parts of the world.
 
-obedience. Becoming or remaining a member of a prestige class might involve being an apprentice for a time to another member or eventually taking on a prospective member as an apprentice.
-
-attached. Powerful enemies may seek out members of the class, or those among the group’s ranks must face the prejudices of the local folk. Membership in some prestige classes might even be illegal in certain parts of the world.
+# EMANCIPATED SPAWN
 
 Wretched slaves of undead, bonded eternally by unnatural death, various kinds of spawn haunt the night. Once in a great while, one of these unfortunates finds herself freed when the undead creature that created it is destroyed. Now, though still cursed with undeath, the emancipated spawn begins to recall her former life and perhaps finds some measure of redemption.
 
-creatures she meets are likely to perceive that she is searching for old memories and simply try to destroy her as quickly as possible. An emancipated spawn might be found in the company of her former adventuring friends (who may even have been her liberators), who are unwilling to abandon their former companion.
+The unlife of an emancipated spawn is a lonely one. Few creatures she meets are likely to perceive that she is searching for old memories and simply try to destroy her as quickly as possible. An emancipated spawn might be found in the company of her former adventuring friends (who may even have been her liberators), who are unwilling to abandon their former companion.
 
-To qualify to become an emancipated spawn, a character must fulfill all the following criteria.
+Hit Die: d12.
 
-using its create spawn ability.
+REQUIREMENTS To qualify to become an emancipated spawn, a character must fulfill all the following criteria.
 
-creature that has since been destroyed.
+Race: Intelligent undead created by another undead using its create spawn ability.
 
-The emancipated spawn’s class skills (and the key ability for each skill) are Bluff (Cha), Climb (Str), Disguise (Cha), Hide (Dex), Intimidate (Cha), Jump (Str), Listen (Wis), Move Silently (Dex), Search (Int), Sense Motive (Wis), and Spot (Wis).
+Base Attack Bonus: +3.
 
-an undead creature, a freed spawn has basic memories of its past (what sort of character it was in life, who his or her friends were, and so forth). These basic memories can help the freed spawn find and rejoin its old adventuring party, if that’s what the character wants to do. A freed spawn can gain experience points through adventuring, adding them to the XP total the character had when alive. When it becomes eligible to advance a level, it can add class levels as normal or pursue the emancipated spawn prestige class, which eventually enables the spawn to recall all the abilities it had before it became an undead.
+Special: Must have been created as a spawn by an undead creature that has since been destroyed.
+
+CLASS SKILLS The emancipated spawn’s class skills (and the key ability for each skill) are Bluff (Cha), Climb (Str), Disguise (Cha), Hide (Dex), Intimidate (Cha), Jump (Str), Listen (Wis), Move Silently (Dex), Search (Int), Sense Motive (Wis), and Spot (Wis).
+
+Skill Points at Each Level: 2 + Int modifier.
+
+FREED SPAWN If an undead spawn’s creator is destroyed, the spawn is no longer controlled by that creature. If the freed spawn was a player character when alive, it can now adventure like a character with an ECL equivalent to the creator’s. For instance, a freed ghoul spawn has an ECL of 5, and a freed shadow spawn’s ECL is 10.
+
+When the mental link that binds it to its creator is broken, a freed spawn is instantly aware of that fact. It can choose to revert to the alignment the character had when he or she was alive. Whether it does this or retains its current alignment as an undead creature, a freed spawn has basic memories of its past (what sort of character it was in life, who his or her friends were, and so forth). These basic memories can help the freed spawn find and rejoin its old adventuring party, if that’s what the character wants to do.
+
+A freed spawn can gain experience points through adventuring, adding them to the XP total the character had when alive. When it becomes eligible to advance a level, it can add class levels as normal or pursue the emancipated spawn prestige class, which eventually enables the spawn to recall all the abilities it had before it became an undead.
 
 CLASS FEATURES All of the following are class features of the emancipated spawn prestige class.
 
@@ -4963,37 +4786,47 @@ Special Divine insight Reclusive insight Riddle: Conundrum Lesser geas, mysterio
 
 Lesser Geas (Sp): At 4th level, a sybil can use lesser geas once per day as a divine spell cast by a cleric of her class level (include any cleric levels).
 
-Mysterious Lore (Ex): At 4th level, a sybil gains access to a special lore check much like that of bards and lore- Geas/Quest (Sp): At 6th level, a sybil can use geas/quest masters, but she is restricted in how it can use this ability. She adds her insight score (see Divine Insight, above) to
+Mysterious Lore (Ex): At 4th level, a sybil gains access to a special lore check much like that of bards and loremasters, but she is restricted in how it can use this ability. She adds her insight score (see Divine Insight, above) to the die roll, which stacks with any levels in bard or loremaster, but on a failure she loses the benefit of her reclusive insight ability until she can spend another 24 hours in solitude.
 
-HANDLING RIDDLES One of the most difficult tasks in roleplaying, whether as DM or player, is using riddles effectively. Too often, a riddle is either childishly easy—or worse, a hoary cliché—or so obscure as to be incomprehensible to any but the creator. Here are some Koan: Now things are getting tricky. The best source for inspiideas on how to present effective, challenging riddles that are appropriate to the situation’s difficulty.
+Geas/Quest (Sp): At 6th level, a sybil can use geas/quest once per day as a divine spell cast by a cleric of her class level (include any cleric levels).
+
+HANDLING RIDDLES One of the most difficult tasks in roleplaying, whether as DM or player, is using riddles effectively. Too often, a riddle is either childishly easy—or worse, a hoary cliché—or so obscure as to be incomprehensible to any but the creator. Here are some ideas on how to present effective, challenging riddles that are appropriate to the situation’s difficulty.
 
 Look to examples from myth, folklore, and even popular entertainment. (Don’t forget the challenge of the Keeper at the Bridge of Death in Monty Python and the Holy Grail!)
 
-The sphinx’s riddle is well known and therefore unsuitable, but consider lesser known sources, such as pronouncements by the Oracle of Delphi. An example is the Oracle’s answer to the Athenians who came seeking advice against the Persian conqueror Xerxes: “The wooden wall will save you and your children.” The statement is ambiguous, but the solution Enigma: Such posers ought to be very difficult to answer, and Athens came up with—building a fleet that ultimately turned the Persians back—fulfilled one interpretation of it. A riddle need not have only one answer, and the way it is interpreted can be the foundation for adventure.
+The sphinx’s riddle is well known and therefore unsuitable, but consider lesser known sources, such as pronouncements by the Oracle of Delphi. An example is the Oracle’s answer to the Athenians who came seeking advice against the Persian conqueror Xerxes: “The wooden wall will save you and your children.” The statement is ambiguous, but the solution Athens came up with—building a fleet that ultimately turned the Persians back—fulfilled one interpretation of it. A riddle need not have only one answer, and the way it is interpreted can be the foundation for adventure.
 
-In the divination spell, the Player’s Handbook contains useful advice on prophecy that can help you cast a riddle or oracular pronouncement in an appropriate way. The Defenders of the Faith class book for clerics and paladins supplements this, and Behind the Altai and Khangai Mountains can be helpful (if you have the book). There are a hundred thousand horses, they say. Fairy tales are a wonderful source of inspiration for riddles There is a group of seven loners, they say. and prophecies. Often the hero is required to answer a ques- There is a group of six which flock together, they say. tion or solve a mystery, which makes a great adventure theme There is a group of three which form a file, they say. to place in the mouth of a sybil. You can find numerous folktale There are two which set black and white apart, they say. resources on the Web, including many non-European tales There is one left behind, they say. (which are likely to be less well known to American or (The “hundred thousand” is a reference to all the stars in the European players). Riddles are often a topic of interest for mathematicians; for example, the works of Douglas Hofstaedter (Gödel, Escher, Bach: An Eternal Golden Braid), Lewis Carroll (The Universe in a Handkerchief), and Martin Gardner (various) contain many useful conundrums.
+In the divination spell, the Player’s Handbook contains useful advice on prophecy that can help you cast a riddle or oracular pronouncement in an appropriate way. The Defenders of the Faith class book for clerics and paladins supplements this, and can be helpful (if you have the book).
 
-Finally, collections of riddles and puzzles (often aimed at Apocrypha: A “nearly impossible” riddle is even trickier to children, but not necessarily) are available in bookstores, online, and in libraries. They are a good place to start when constructing a riddle of your own, and a great source of simpler questions. accepted the question and tried to answer, thereby validating Examples of Riddle Types
+Fairy tales are a wonderful source of inspiration for riddles and prophecies. Often the hero is required to answer a question or solve a mystery, which makes a great adventure theme to place in the mouth of a sybil. You can find numerous folktale resources on the Web, including many non-European tales (which are likely to be less well known to American or European players). Riddles are often a topic of interest for mathematicians; for example, the works of Douglas Hofstaedter (Gödel, Escher, Bach: An Eternal Golden Braid), Lewis Carroll (The Universe in a Handkerchief), and Martin Gardner (various) contain many useful conundrums.
+
+Finally, collections of riddles and puzzles (often aimed at children, but not necessarily) are available in bookstores, online, and in libraries. They are a good place to start when constructing a riddle of your own, and a great source of simpler questions.
+
+Examples of Riddle Types
 
 Conundrum: This is an easy riddle, and a “chestnut” can do well here. For example, this is a traditional Haitian riddle: “They serve it food, it stands on four feet, but it can’t eat.” The answer: a table. This riddle could be used to drop a hint to the party about an altar.
 
-Mystery: A somewhat more difficult form, examples of mysteries can be found in folklore and literature. One of the
+Mystery: A somewhat more difficult form, examples of mysteries can be found in folklore and literature. One of the riddles told to Bilbo by Gollum in J.R.R. Tolkein’s The Hobbit is: “What has roots as nobody sees,/ Is taller than trees,/ Up, up it goes,/ And yet never grows?” The answer: a mountain. This might lead a party to a lost dwarven city or a dragon’s lair.
 
-the die roll, which stacks with any levels in bard or loremaster, but on a failure she loses the benefit of her reclusive insight ability until she can spend another 24 hours in solitude.
+Koan: Now things are getting tricky. The best source for inspiration for this riddle type, not surprisingly, is a collection of Zen fables or real-life koans. As an example: Draw a line and tell the questioner to make the line shorter without touching any part of it. (The usual answer is to draw a second, longer line.) A lateral thinking puzzle works just as well, though, such as this classic: “A woman has a brother who was born at the same time on the same day in the same year. Yet they are not twins. How is this possible?” Answer: They are two of a set of triplets. These puzzles should ideally force the listener to think in an unaccustomed way and can help present an offbeat sort of adventure. Enigma: Such posers ought to be very difficult to answer, and a good one requires some thought and research. Philosophical and religious riddles are good models for enigmas, since they are intended to lead the solver to a higher awareness. Here is a Mongol example, which refers to particular stars in the sky and might hint at a cross-planar expedition. (In this case you would probably replace the specific real-world references with equivalents found in the game world.)
 
-once per day as a divine spell cast by a cleric of her class level (include any cleric levels).
+Behind the Altai and Khangai Mountains
 
-riddles told to Bilbo by Gollum in J.R.R. Tolkein’s The Hobbit is: “What has roots as nobody sees,/ Is taller than trees,/ Up, up it goes,/ And yet never grows?” The answer: a mountain. This might lead a party to a lost dwarven city or a dragon’s lair.
+There are a hundred thousand horses, they say.
 
-ration for this riddle type, not surprisingly, is a collection of Zen fables or real-life koans. As an example: Draw a line and tell the questioner to make the line shorter without touching any part of it. (The usual answer is to draw a second, longer line.) A lateral thinking puzzle works just as well, though, such as this classic: “A woman has a brother who was born at the same time on the same day in the same year. Yet they are not twins. How is this possible?” Answer: They are two of a set of triplets. These puzzles should ideally force the listener to think in an unaccustomed way and can help present an offbeat sort of adventure.
+There is a group of seven loners, they say.
 
-a good one requires some thought and research. Philosophical and religious riddles are good models for enigmas, since they are intended to lead the solver to a higher awareness. Here is a Mongol example, which refers to particular stars in the sky and might hint at a cross-planar expedition. (In this case you would probably replace the specific real-world references with equivalents found in the game world.)
+There is a group of six which flock together, they say.
 
-sky. The “seven loners” are the stars that make up the constellation Ursa Major, or the Big Dipper. The number of stars is reduced in each line of the riddle. The “one left behind” is the North Star, which can be found in the night sky by extending one side of the Ursa Major trapezoid.)
+There is a group of three which form a file, they say.
 
-construct than to solve! One way around the problem is to present a riddle that is no riddle at all, such as Bilbo’s famous stumper to Gollum in The Hobbit: “What have I got in my pocket?” By all standards, Bilbo cheated—but Gollum
+There are two which set black and white apart, they say.
 
-the challenge. Similarly, the challenge of Rumplestiltskin to name him is virtually impossible, perhaps not really a riddle at all—but with immense reward. If you don’t feel like breaking the rules, try referring to unusual items or an unfamiliar culture, perhaps adapting a real-world riddle to subjects found in the game world. This is a great way to begin a search for an artifact or a piece of ancient, lost lore—something to build a whole campaign around.
+There is one left behind, they say.
+
+(The “hundred thousand” is a reference to all the stars in the sky. The “seven loners” are the stars that make up the constellation Ursa Major, or the Big Dipper. The number of stars is reduced in each line of the riddle. The “one left behind” is the North Star, which can be found in the night sky by extending one side of the Ursa Major trapezoid.)
+
+Apocrypha: A “nearly impossible” riddle is even trickier to construct than to solve! One way around the problem is to present a riddle that is no riddle at all, such as Bilbo’s famous stumper to Gollum in The Hobbit: “What have I got in my pocket?” By all standards, Bilbo cheated—but Gollum accepted the question and tried to answer, thereby validating the challenge. Similarly, the challenge of Rumplestiltskin to name him is virtually impossible, perhaps not really a riddle at all—but with immense reward. If you don’t feel like breaking the rules, try referring to unusual items or an unfamiliar culture, perhaps adapting a real-world riddle to subjects found in the game world. This is a great way to begin a search for an artifact or a piece of ancient, lost lore—something to build a whole campaign around.
 
 Limited Wish (Sp): At 9th level, a sybil can use limited wish once per year as a divine spell cast by a cleric of its class level (include any cleric levels).
 
@@ -5312,53 +5145,47 @@ Second Circle: At 5th level, a yuan-ti cultist advances to a senior rank in serv
 
 In addition, if the cultist is a halfblood, he undergoes a painful, night-long ritual that transforms him into a humanheaded abomination (abominations form the leadership within the temple hierarchy). If he is already an abomina-
 
-tion but does not have a human head, this ceremony transforms him into that form. This ceremony requires the participation of at least six abominations of the Inner Circle. Finally, at this level the cultist learns the secret of trans- Command Reptiles (Su): At 8th level, a yuan-ti cultist is forming a tainted one into a pureblood yuan-ti. This involves brewing a more potent version of the infusion that transforms humans into tainted ones (Craft [alchemy] DC 30, raw materials cost 100 gp). In addition, at least three Psionics: Chant of Agony (Sp): At 8th level, a yuan-ti yuan-ti cultists of the Second Circle must preside over the ceremony, which lasts 1 hour. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he lapses into a coma and dies within 1 hour unless revived with a delay poison or neutralize poison spell.
+tion but does not have a human head, this ceremony transforms him into that form. This ceremony requires the participation of at least six abominations of the Inner Circle. Finally, at this level the cultist learns the secret of transforming a tainted one into a pureblood yuan-ti. This involves brewing a more potent version of the infusion that transforms humans into tainted ones (Craft [alchemy] DC 30, raw materials cost 100 gp). In addition, at least three yuan-ti cultists of the Second Circle must preside over the ceremony, which lasts 1 hour. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he lapses into a coma and dies within 1 hour unless revived with a delay poison or neutralize poison spell.
 
-Greater Psionic Focus (Su): At 6th level, a yuan-ti cultist Inner Circle: At 9th level, a yuan-ti cultist ascends to the further refines his psionic abilities. He adds +4 to the DC for all saving throws against his innate psionic powers. This overlaps (does not stack with) the bonus granted by the psionic focus ability.
+Greater Psionic Focus (Su): At 6th level, a yuan-ti cultist further refines his psionic abilities. He adds +4 to the DC for all saving throws against his innate psionic powers. This overlaps (does not stack with) the bonus granted by the psionic focus ability.
 
-Psionics: Chant of Agony (Sp): At 6th level, a yuan-ti In addition, the cultist’s poison becomes even more dancultist becomes a master of pain. Three times per day as a full-round action, he can dance and chant to deal 9d6 points Finally, at this level the cultist learns the secret of transof damage to one living creature within 60 feet. A successful Will save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Wis modifier) halves the damage. This ability has no effect on beings that are immune to mind-affecting effects, such as oozes and plants.
+Psionics: Chant of Agony (Sp): At 6th level, a yuan-ti cultist becomes a master of pain. Three times per day as a full-round action, he can dance and chant to deal 9d6 points of damage to one living creature within 60 feet. A successful Will save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Wis modifier) halves the damage. This ability has no effect on beings that are immune to mind-affecting effects, such as oozes and plants.
 
 First Circle: At 7th level, a yuan-ti cultist advances to a more senior rank within the cult. The circumstance bonus on Diplomacy and Intimidate checks when dealing with other yuan-ti and on Knowledge (religion) checks rises to +8.
 
-In addition, the cultist’s poison becomes more virulent. Unholy Aura (Su): At 9th level, a yuan-ti cultist can use He gains Virulent Poison as a bonus feat.
+In addition, the cultist’s poison becomes more virulent. He gains Virulent Poison as a bonus feat.
 
-Finally, at this rank the cultist learns the secret of transforming a pureblood yuan-ti into a halfblood. This involves Voice of Merrshaulk: On reaching 10th level, a yuan-ti brewing a more potent version of the infusion that transforms humans into tainted ones (Craft [alchemy] DC 35, raw materials cost 500 gp). In addition, at least three yuan-ti cultists of the Inner Circle must preside over the ceremony, which lasts 6 hours. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + In addition, the Voice of Merrshaulk gains the supernatyuan-ti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he lapses into a coma and dies in 1 hour unless revived with a delay poison or neutralize poison spell.
+Finally, at this rank the cultist learns the secret of transforming a pureblood yuan-ti into a halfblood. This involves brewing a more potent version of the infusion that transforms humans into tainted ones (Craft [alchemy] DC 35, raw materials cost 500 gp). In addition, at least three yuan-ti cultists of the Inner Circle must preside over the ceremony, which lasts 6 hours. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he lapses into a coma and dies in 1 hour unless revived with a delay poison or neutralize poison spell.
 
-Unhallow (Sp): At 7th level, a yuan-ti cultist gains the ability to use unhallow once per week as the spell cast by a cleric of his class level (including cleric levels). He does not
+Unhallow (Sp): At 7th level, a yuan-ti cultist gains the ability to use unhallow once per week as the spell cast by a cleric of his class level (including cleric levels). He does not require the normal material components to use this ability, but he must still expend herbs, oils, and incense worth 500 gp per level of any spells tied to the unhallow area.
+
+Command Reptiles (Su): At 8th level, a yuan-ti cultist is able to mentally command all snakes and reptilian animals within 30 feet at will. This resembles dominate animal cast by a cleric of his class level (including cleric levels).
+
+Psionics: Chant of Agony (Sp): At 8th level, a yuan-ti cultist can perform a ritual of sacrifice to Merrshaulk. Once per day as a full-round action, he can dance and chant to slay one living creature within 60 feet. With a successful Will save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Wis modifier), the creature instead takes 6d6 points of damage. This ability has no effect on beings that are immune to mind-affecting effects, such as oozes and plants.
+
+Inner Circle: At 9th level, a yuan-ti cultist ascends to the highest tier of mortal power within the cult. The circumstance bonus on Diplomacy and Intimidate checks when dealing with other yuan-ti and on Knowledge (religion) checks rises to +10.
+
+In addition, the cultist’s poison becomes even more dangerous. He gains Deadly Poison as a bonus feat.
+
+Finally, at this level the cultist learns the secret of transforming a halfblood yuan-ti into an abomination. He must join at least five other cultists of the Inner Circle to perform the day-long ceremony. One cultist casts polymorph other on the creature to be transformed, while the others chant and pray. The creature must receive six doses of the tincture that transforms a pureblood into a halfblood, one every 4 hours. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + yuanti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he dies instantly.
+
+Unholy Aura (Su): At 9th level, a yuan-ti cultist can use unholy aura once per day, as the spell cast by a cleric of his class level (including cleric levels).
+
+Voice of Merrshaulk: On reaching 10th level, a yuan-ti cultist attains the pinnacle of his career, transcending his mortal essence to become an emissary of Merrshaulk. His type changes to outsider, but he can be raised from the dead if willing. He gains spell resistance equal to 20 + his Wisdom modifier.
+
+In addition, the Voice of Merrshaulk gains the supernatural ability to communicate telepathically with any other creature within 100 feet that has a language. He can also command other yuan-ti at will, as dominate monster cast as a divine spell by a cleric of the cultist’s class level (including cleric levels). This is a spell-like, mind-affecting compulsion effect.
 
 SUFFERING PRESTIGE DOMAIN
 
 Granted Power: You can use a pain touch once per day. Make a melee touch attack against a living creature, which bestows on that creature a –2 enhancement penalty to Strength and Dexterity for 1 minute on a successful attack. This spell-like ability does not affect creatures immune to critical hits.
 
-require the normal material components to use this ability, but he must still expend herbs, oils, and incense worth 500 gp per level of any spells tied to the unhallow area.
-
-able to mentally command all snakes and reptilian animals within 30 feet at will. This resembles dominate animal cast by a cleric of his class level (including cleric levels).
-
-cultist can perform a ritual of sacrifice to Merrshaulk. Once per day as a full-round action, he can dance and chant to slay one living creature within 60 feet. With a successful Will save (DC 10 + yuan-ti cultist’s class level + yuan-ti cultist’s Wis modifier), the creature instead takes 6d6 points of damage. This ability has no effect on beings that are immune to mind-affecting effects, such as oozes and plants.
-
-highest tier of mortal power within the cult. The circumstance bonus on Diplomacy and Intimidate checks when dealing with other yuan-ti and on Knowledge (religion) checks rises to +10.
-
-gerous. He gains Deadly Poison as a bonus feat.
-
-forming a halfblood yuan-ti into an abomination. He must join at least five other cultists of the Inner Circle to perform the day-long ceremony. One cultist casts polymorph other on the creature to be transformed, while the others chant and pray. The creature must receive six doses of the tincture that transforms a pureblood into a halfblood, one every 4 hours. If the creature does not desire the transformation, he must succeed on a Fortitude save (DC 10 + yuanti cultist’s class level + yuan-ti cultist’s Con modifier). On a failure, he dies instantly.
-
-unholy aura once per day, as the spell cast by a cleric of his class level (including cleric levels).
-
-cultist attains the pinnacle of his career, transcending his mortal essence to become an emissary of Merrshaulk. His type changes to outsider, but he can be raised from the dead if willing. He gains spell resistance equal to 20 + his Wisdom modifier.
-
-ural ability to communicate telepathically with any other creature within 100 feet that has a language. He can also command other yuan-ti at will, as dominate monster cast as a divine spell by a cleric of the cultist’s class level (including cleric levels). This is a spell-like, mind-affecting compulsion effect.
-
 Suffering Domain Spells
 
-1 Bane 6 Harm
-
-2 Endurance 7 Eyebite (sicken effect only)
-
-3 Bestow curse 8 Symbol (pain effect only)
-
-4 Enervation 9 Horrid wilting
-
-5 Feeblemind
+| 1 Bane | 6 Harm |
+| --- | --- |
+| 2 Endurance | 7 Eyebite (sicken effect only) |
+| 3 Bestow curse | 8 Symbol (pain effect only) |
+| 4 Enervation | 9 Horrid wilting |
 
 SAMPLE YUAN-TI CULTIST Through cleverness and guile, Shauganttha rose to a position of power through capturing many orcs and humans in raids, preparing for the yuan-ti village elders to transform them into tainted ones. After his settlement of yuan-ti was raided by a band of adventurers and dispersed, Shauganttha moved to a large yuan-ti city located beneath a large human metropolis and began advising a high priest in the temple of Merrshaulk.
 
@@ -5546,7 +5373,7 @@ Table 9–1: CR Estimation
 | 23–25 | 8 | 57 | 19 |
 | 26–28 | 9 | per 2 EHD | +1 |
 | 29–31 | 10 |  |  |
-| Next, for each<br>combat, add 1 to the base CR. If the monster can use only<br>one ability at a time, add 1 for each ability it can activate and | special ability | that the monster | can use |
+| Next, for each<br>combat, add 1 to the base CR. If the monster can use only<br>one ability at a time, add 1 for each ability it can activate and | special ability | that the monster | can use in |
 
 “leave on” (one that has a duration other than instantaneous or concentration). If the ability is useful before combat, such as invisibility, it should also add to the total. Otherwise, abilities used outside combat do not add to CR.
 
@@ -6087,7 +5914,7 @@ Damage: Gelatinous creatures have slam attacks. If the base creature did not hav
 | Tiny | 1d3 | Gargantuan | 2d8 |
 | Small | 1d4 | Colossal | 4d6 |
 | Medium-size | 1d6 |  |  |
-| Special<br>attack. If the gelatinous creature hits with any of its natural<br>attacks, it deals an additional amount of acid damage as set<br>out in the table below. | Attacks: A | gelatinous creature | gains an |
+| Special<br>attack. If the gelatinous creature hits with any of its natural<br>attacks, it deals an additional amount of acid damage as set<br>out in the table below. | Attacks: A | gelatinous creature | gains an acid |
 
 | Damage | Size | Damage |
 | --- | --- | --- |
@@ -7059,7 +6886,7 @@ Damage: The damage for a spectral creature’s incorporeal touch attack is as gi
 | Tiny | 1d4 | Gargantuan | 4d6 |
 | Small | 1d6 | Colossal | 4d8 |
 | Medium-size | 1d8 |  |  |
-| Special<br>ture’s special attacks and gains energy drain, described<br>below. | Attacks: A spectral | creature loses | the base |
+| Special<br>ture’s special attacks and gains energy drain, described<br>below. | Attacks: A spectral | creature loses | the base crea- |
 
 Energy Drain (Su): Any living creature struck by a spectral creature’s incorporeal touch attack must succeed on a Fortitude saving throw (DC 10 + 1/2 spectral creature’s HD + spectral creature’s Cha modifier) or gain two negative levels. For each negative level it bestows, the spectral creature heals 5 points of damage. If the amount of healing is more than the damage the creature has taken, it gains any excess as temporary hit points. If the negative level has not been removed (by a spell such as restoration) before 24 hours have passed, the afflicted opponent must succeed on a Fortitude save to remove it. Failure means the opponent’s level (or Hit Dice) is reduced by one.
 
@@ -7392,7 +7219,7 @@ Strength Damage (Su): The touch of an umbral creature deals 1d6 points of Streng
 | Tiny | 1d3 | Gargantuan | 2d8 |
 | Small | 1d4 | Colossal | 4d6 |
 | Medium-size | 1d6 |  |  |
-| Special<br>special qualities described below. | Qualities: An | umbral creature | gains the |
+| Special<br>special qualities described below. | Qualities: An | umbral creature | gains the four |
 
 Create Spawn (Su): Any aberration, animal, dragon, giant, humanoid, magical beast, or monstrous humanoid reduced to Strength 0 by an umbral creature rises as an umbral creature in 1d4 rounds. Such a spawn is under the command of the umbral creature that created it and remains enslaved until its master’s death. The spawn does not possess any of the abilities it had in life but gains the umbral creature template.
 
@@ -7713,7 +7540,7 @@ Damage: The base damage for the wraith’s incorporeal touch attack depends on t
 | Tiny | 1d2 | Gargantuan | 2d6 |
 | Small | 1d3 | Colossal | 2d8 |
 | Medium-size | 1d4 |  |  |
-| Special<br>cial attacks and gains Constitution drain. | Attacks: A wraith | loses the base | creature’s |
+| Special<br>cial attacks and gains Constitution drain. | Attacks: A wraith | loses the base | creature’s spe- |
 
 Constitution Drain (Su): Any living creature hit by a wraith’s incorporeal touch attack must succeed on a Fortitude save (DC 10 + 1/2 wraith’s HD + wraith’s Cha modifier) or take 1d6 points of Constitution drain.
 
@@ -7955,45 +7782,47 @@ Half-Dragon: Creatures with this template retain their wings if another template
 
 TYPE VERSUS SUBTYPE The pyramid applies to creature types, not subtypes. A creature generally only has one type, and the pyramid helps determine which type a creature has. A creature may have many subtypes. In general, a creature may have one humanoid subtype such as goblinoid or dwarf (if it is humanoid), two alignment subtypes (either law or chaos and either good or evil), one elemental subtype, one energy subtype, and any number of other subtypes such as reptilian, aquatic, or incorporeal.
 
-species, such as a half-red black dragon. A creature that is Mummified: One of the few intelligent, corporeal one-quarter dragon and one-quarter celestial or fiendish has the wings of its outsider heritage.
+species, such as a half-red black dragon. A creature that is one-quarter dragon and one-quarter celestial or fiendish has the wings of its outsider heritage.
 
-Half-Fiendish: Creatures with this template retain their wings if, somehow, another template is layered on top of it. Reptilian: If combined with a template that lives prima- If that template has wings also, the creature’s wings look like those of the half-fiend. As with fiendish, half-fiendish can be added to outsiders in order to create a half-fiendish chaos beast, for example.
+Half-Fiendish: Creatures with this template retain their wings if, somehow, another template is layered on top of it. If that template has wings also, the creature’s wings look like those of the half-fiend. As with fiendish, half-fiendish can be added to outsiders in order to create a half-fiendish chaos beast, for example.
 
-Incarnate Construct: This is a very specific template Spectral: Spectral creatures are not the spawn of spectres intended to turn some constructs, such as stone golems, into humanoids or giants. The primary benefit of this template is that it provides a way for golems to become player characters. Symbiotic: It is entirely possible that this template
+Incarnate Construct: This is a very specific template intended to turn some constructs, such as stone golems, into humanoids or giants. The primary benefit of this template is that it provides a way for golems to become player characters.
 
 Insectile: No special notes.
 
 Lich: When a character becomes a lich, all its Hit Dice become d12s. Any dice earned afterward for class levels are also d12s, regardless of the class.
 
-Lycanthrope: The template list shows that several templates (celestial, fiendish, gelatinous, ghost, ghost brute, half- Tauric: While the centaur and the drider are good visual celestial, half-dragon, half-fiendish, multiheaded, spectral, and umbral) apply to humanoids as well as creatures of other types. Lycanthrope, however, only applies to humanoids. If a template changes the base creature’s type to something other Umbral: Umbral creatures are not the spawn of shadows than humanoid, a lycanthrope with that template must be a natural lycanthrope rather than an afflicted one. A halfdragon, for instance, is immune to the curse of lycanthropy because you cannot layer the lycanthrope template on crea- Vampire: When a character becomes a vampire, all its tures with the dragon type. However, a lycanthrope and a dragon can produce a half-dragon lycanthrope. Any other template besides lycanthrope only affects the lycanthrope’s Wight: Like mummies, wights are corporeal undead. humanoid (true) form. When it changes shape, a lycanthrope follows the rules for polymorph self.
+Lycanthrope: The template list shows that several templates (celestial, fiendish, gelatinous, ghost, ghost brute, halfcelestial, half-dragon, half-fiendish, multiheaded, spectral, and umbral) apply to humanoids as well as creatures of other types. Lycanthrope, however, only applies to humanoids. If a template changes the base creature’s type to something other than humanoid, a lycanthrope with that template must be a natural lycanthrope rather than an afflicted one. A halfdragon, for instance, is immune to the curse of lycanthropy because you cannot layer the lycanthrope template on creatures with the dragon type. However, a lycanthrope and a dragon can produce a half-dragon lycanthrope. Any other template besides lycanthrope only affects the lycanthrope’s humanoid (true) form. When it changes shape, a lycanthrope follows the rules for polymorph self.
 
-Monstrous Beast: This template lets you grant some Winged: No special notes. exotic abilities to animals or vermin, in case being undead, Wraith: Wraith creatures are not the spawn of wraiths draconic, or multiheaded is not exotic enough! Such magical beasts are very appropriate for DUNGEONS & DRAGONS games.
+Monstrous Beast: This template lets you grant some exotic abilities to animals or vermin, in case being undead, draconic, or multiheaded is not exotic enough! Such magical beasts are very appropriate for DUNGEONS & DRAGONS games.
 
-Multiheaded Creature: If you add additional templates, Yuan-ti: No special notes. the creature retains its multiple heads.
+Multiheaded Creature: If you add additional templates, the creature retains its multiple heads.
+
+Mummified: One of the few intelligent, corporeal undead, mummies retain many of the physical features they had in life. For instance, a mummified eagle still has wings and can still fly.
+
+Reptilian: If combined with a template that lives primarily in the desert, give the reptilian a burrow speed equal to half its land speed and drop the swim speed. If combined with a template that lives primarily in cold conditions, the reptilian’s Climate/Terrain entry takes precedence.
+
+Spectral: Spectral creatures are not the spawn of spectres unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
+
+Symbiotic: It is entirely possible that this template raises the Intelligence score of the guest, since the minimum Intelligence of the resulting template is 3, and animals, plants, and vermin all have Intelligences scores lower than 3. In most cases, the resulting aberration is significantly less intelligent than the humanoid host.
+
+Tauric: While the centaur and the drider are good visual examples of tauric creatures, they follow their own rules as specific monsters. When building your own tauric monsters, follow the rules of the template.
+
+Umbral: Umbral creatures are not the spawn of shadows unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
+
+Vampire: When a character becomes a vampire, all its Hit Dice become d12s. Any dice earned afterward for class levels are also d12s, regardless of class.
+
+Wight: Like mummies, wights are corporeal undead. They retain many of the physical features they had in life. For instance, a wight troglodyte retains its stench ability.
+
+Winged: No special notes.
+
+Wraith: Wraith creatures are not the spawn of wraiths unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
+
+Yuan-ti: No special notes.
 
 BREAKING THE RULES If you want to take some risks and venture into territory not covered by the rules, you can combine templates in any way you like and apply them to whatever creatures you like. You gain a monster unique to your campaign at the expense of a few extra decisions.
 
-Suppose you want to create a ghost barghest. Normally the ghost template does not apply to outsiders, so the resulting creature breaks the rules. The template does not change the creature’s size, but it does change the type. Undead and outsider are both at the top of the pyramid, so the creature’s type depends on which is more advantageous. If your adventures occur on an Outer Plane, you might want to leave it as an outsider. If so, Hit Dice should probably stay the same, and the ghost barghest should have a Constitution score and vulnerability to most effects requiring Fortitudes saves. It could still
-
-undead, mummies retain many of the physical features they had in life. For instance, a mummified eagle still has wings and can still fly.
-
-rily in the desert, give the reptilian a burrow speed equal to half its land speed and drop the swim speed. If combined with a template that lives primarily in cold conditions, the reptilian’s Climate/Terrain entry takes precedence.
-
-unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
-
-raises the Intelligence score of the guest, since the minimum Intelligence of the resulting template is 3, and animals, plants, and vermin all have Intelligences scores lower than 3. In most cases, the resulting aberration is significantly less intelligent than the humanoid host.
-
-examples of tauric creatures, they follow their own rules as specific monsters. When building your own tauric monsters, follow the rules of the template.
-
-unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
-
-Hit Dice become d12s. Any dice earned afterward for class levels are also d12s, regardless of class.
-
-They retain many of the physical features they had in life. For instance, a wight troglodyte retains its stench ability.
-
-unless the base creature is humanoid. Instead, they are independent forms of incorporeal undead. See Ghost for notes.
-
-gain the incorporeal subtype. The undead type possesses some significant advantages, so for this example we change the type to undead and the Hit Dice to d12s. The ghost barghest loses its Constitution score but gains immunity to any effect that requires a Fortitude save, unless it affects objects. The ghost barghest now has Charisma 18. It now has 39 hit points, a small gain despite losing its Constitution bonus. Its Fortitude save drops to +5, since it loses its Constitution bonus. It has no Constitution-based skills. Its Bluff and Intimidate skill modifiers increase to +13 because of its increased Charisma. The new Charisma score also increases the DC for its spell-like abilities to 14 + spell level, and the ghost barghest must manifest to affect targets on the Material Plane. Otherwise, the special attacks and special qualities of a ghost apply just as well to this creature as to any normally covered by the template.
+Suppose you want to create a ghost barghest. Normally the ghost template does not apply to outsiders, so the resulting creature breaks the rules. The template does not change the creature’s size, but it does change the type. Undead and outsider are both at the top of the pyramid, so the creature’s type depends on which is more advantageous. If your adventures occur on an Outer Plane, you might want to leave it as an outsider. If so, Hit Dice should probably stay the same, and the ghost barghest should have a Constitution score and vulnerability to most effects requiring Fortitudes saves. It could still gain the incorporeal subtype. The undead type possesses some significant advantages, so for this example we change the type to undead and the Hit Dice to d12s. The ghost barghest loses its Constitution score but gains immunity to any effect that requires a Fortitude save, unless it affects objects. The ghost barghest now has Charisma 18. It now has 39 hit points, a small gain despite losing its Constitution bonus. Its Fortitude save drops to +5, since it loses its Constitution bonus. It has no Constitution-based skills. Its Bluff and Intimidate skill modifiers increase to +13 because of its increased Charisma. The new Charisma score also increases the DC for its spell-like abilities to 14 + spell level, and the ghost barghest must manifest to affect targets on the Material Plane. Otherwise, the special attacks and special qualities of a ghost apply just as well to this creature as to any normally covered by the template.
 
 f you are a DM, chances are your players will want to build new characters when they see this book. Some, however, will want to transform their existing characters into monsters. This chapter provides information to use when that happens.
 
@@ -8106,7 +7935,7 @@ This ritual imbues a character with an elemental (air, earth, fire, water) or en
 | Earth | Acid | Electricity |
 | Fire | Fire | Cold |
 | Water | Cold | Fire |
-| This ritual<br>ate element or energy type as one of his domains. | requires a 9th-level cleric who | has the |
+| This ritual<br>ate element or energy type as one of his domains. | requires a 9th-level cleric who | has the appropri- |
 
 Ritual Cost: This ritual costs the subject 36,000 gold pieces and 1,440 XP.
 
@@ -8114,43 +7943,45 @@ Level Adjustment: +1.
 
 Ritual of Gills This ritual gives a character the aquatic subtype. The benefit of this ritual is that while the character can still breathe air, he also possesses gills and can breathe water indefinitely.
 
-This obvious physical change increases the DC for Disguise checks by +5. The character does not gain a Swim speed or any racial bonus on Swim checks. The character must specify whether he can breathe salt water or fresh water. The ritual can provide either, and a second performance of the The three major rituals are the ritual of unlearning, the ritual allows the character to breathe both.
+This obvious physical change increases the DC for Disguise checks by +5. The character does not gain a Swim speed or any racial bonus on Swim checks. The character must specify whether he can breathe salt water or fresh water. The ritual can provide either, and a second performance of the ritual allows the character to breathe both.
 
-This ritual requires a 7th-level transmuter who knows polymorph other. Ritual Cost: A ritualist requires a number of gold pieces Ritual Cost: This ritual costs the subject 56,000 gold pieces and 2,240 XP.
+This ritual requires a 7th-level transmuter who knows polymorph other.
+
+Ritual Cost: This ritual costs the subject 56,000 gold pieces and 2,240 XP.
 
 Level Adjustment: +0, or +1 if playing in a maritime or aquatic campaign.
 
-Ritual of Transfiguration This ritual makes a character incorporeal. On completion of Ritual Time: Major rituals can require a great deal more the ritual, the character no longer has a physical body. She can be harmed only by other incorporeal creatures, +1 or better magic weapons, and spells, spell-like abilities, or supernatural abilities. She is immune to all nonmagical attack forms. Even when hit by spells or magic weapons, she has a 50% chance to ignore any damage from a corporeal source (except for force effects, such as magic missile, or attacks made with ghost touch Missing one of these periodic activities ruins the ritual, weapons). An incorporeal creature has no natural armor but has a deflection bonus equal to its Charisma modifier (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
+Ritual of Transfiguration This ritual makes a character incorporeal. On completion of the ritual, the character no longer has a physical body. She can be harmed only by other incorporeal creatures, +1 or better magic weapons, and spells, spell-like abilities, or supernatural abilities. She is immune to all nonmagical attack forms. Even when hit by spells or magic weapons, she has a 50% chance to ignore any damage from a corporeal source (except for force effects, such as magic missile, or attacks made with ghost touch weapons). An incorporeal creature has no natural armor but has a deflection bonus equal to its Charisma modifier (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
 
-An incorporeal character can pass through solid objects at will, but not force effects. Her attack passes through (ignores) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against it. An incorporeal character moves silently and cannot be heard with Listen checks if she does not wish Ritual Caster Level: The caster level for a major ritual is to be. She has no Strength score, so her Dexterity modifier applies to both her melee and her ranged attacks.
+An incorporeal character can pass through solid objects at will, but not force effects. Her attack passes through (ignores) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against it. An incorporeal character moves silently and cannot be heard with Listen checks if she does not wish to be. She has no Strength score, so her Dexterity modifier applies to both her melee and her ranged attacks.
 
-Lacking a physical body, an incorporeal character cannot manipulate physical objects unless they have the ghost touch property. Ritual of Unlearning This ritual requires a 17th-level cleric with the Animal domain as one of his domains.
+Lacking a physical body, an incorporeal character cannot manipulate physical objects unless they have the ghost touch property.
 
-Ritual Cost: This ritual costs the subject 306,000 gold Ritual Time: Ritual activities are separated by a number of pieces and 12,240 XP.
+This ritual requires a 17th-level cleric with the Animal domain as one of his domains.
+
+Ritual Cost: This ritual costs the subject 306,000 gold pieces and 12,240 XP.
 
 Level Adjustment: +2.
 
-MAJOR RITUALS Some of these rituals are performed by members of cults devoted to particular monster types, such as dragon cults. Others are performed by arcane or divine orders. Arcane
+MAJOR RITUALS Some of these rituals are performed by members of cults devoted to particular monster types, such as dragon cults. Others are performed by arcane or divine orders. Arcane archers in your campaign might hold the knowledge of how to transform potential candidates into elves, or the clergy of Gruumsh might know how to transform worthy devotees into orcs.
+
+The three major rituals are the ritual of unlearning, the ritual of vitality, and casting wish. The DM decides which major rituals are available in the campaign.
+
+Ritual Cost: A ritualist requires a number of gold pieces equal to 1,000 × caster level × the starting ECL of the goal creature. Alternatively, most orders accept payment in service. The transformed character may go on quests, recruit other candidates, or join in worship. The DM should enforce these requirements and use them to spawn new adventures.
+
+Ritual Time: Major rituals can require a great deal more time than minor rituals. During that time, the character must participate in periodic ritual activities. These activities may occur daily, weekly, or monthly depending on the ritual. Each periodic activity requires at least eight consecutive hours of participation, during which the character can do nothing other than conduct the ritual, rest, eat, sleep, or talk. Missing one of these periodic activities ruins the ritual, which must be started over. A character undergoing the ritual of unlearning (see below) who is interrupted must start earning levels again. If a character is interrupted while undergoing the ritual of vitality, the experience points are not lost. If a chcracter is interrupted during the ritual of casting wish, any price paid to cast the spell, and the experience points spent for the spell, are lost. The ritualist naturally insists on another payment, and more time to prepare, before casting the spell again.
+
+Ritual Caster Level: The caster level for a major ritual is the starting ECL of the goal creature (minimum 7th) or the minimum caster level of the required spell, whichever is higher.
+
+Ritual of Unlearning This major ritual trades levels for the starting ECL of the goal creature.
+
+Ritual Time: Ritual activities are separated by a number of days equal to the starting ECL of the goal creature. They continue until the character earns sufficient levels to transform. Ritual Cost: A number of class levels equal to the starting ECL of the goal creature, minimum 1. As with any major ritual, the subject character also pays the ritualist a number of gold pieces equal to 1,000 × caster level × the starting ECL of the goal creature. In this case, the DM should allow a
 
 ECL OF THE GOAL CREATURE When transforming an existing character into a new race or creature type by means of a major ritual, the goal creature is what the character wishes to become. If a human wants to become an ogre, the goal creature is ogre. The cost to transform a character using a major ritual is based on the starting ECL of the goal creature (the HD of the base creature plus level adjustment; see Appendix 2: Compiled Tables). The more powerful the goal creature, the more expensive the ritual is.
 
-archers in your campaign might hold the knowledge of how to transform potential candidates into elves, or the clergy of Gruumsh might know how to transform worthy devotees into orcs.
+Conversely, the less powerful the goal creature, the less expensive the ritual is.
 
-ritual of vitality, and casting wish. The DM decides which major rituals are available in the campaign.
-
-equal to 1,000 × caster level × the starting ECL of the goal creature. Alternatively, most orders accept payment in service. The transformed character may go on quests, recruit other candidates, or join in worship. The DM should enforce these requirements and use them to spawn new adventures.
-
-time than minor rituals. During that time, the character must participate in periodic ritual activities. These activities may occur daily, weekly, or monthly depending on the ritual. Each periodic activity requires at least eight consecutive hours of participation, during which the character can do nothing other than conduct the ritual, rest, eat, sleep, or talk.
-
-which must be started over. A character undergoing the ritual of unlearning (see below) who is interrupted must start earning levels again. If a character is interrupted while undergoing the ritual of vitality, the experience points are not lost. If a chcracter is interrupted during the ritual of casting wish, any price paid to cast the spell, and the experience points spent for the spell, are lost. The ritualist naturally insists on another payment, and more time to prepare, before casting the spell again.
-
-the starting ECL of the goal creature (minimum 7th) or the minimum caster level of the required spell, whichever is higher.
-
-This major ritual trades levels for the starting ECL of the goal creature.
-
-days equal to the starting ECL of the goal creature. They continue until the character earns sufficient levels to transform. Ritual Cost: A number of class levels equal to the starting ECL of the goal creature, minimum 1. As with any major ritual, the subject character also pays the ritualist a number of gold pieces equal to 1,000 × caster level × the starting ECL of the goal creature. In this case, the DM should allow a
-
-Conversely, the less powerful the goal creature, the less expensive the ritual is. It is possible to use the information in Chapter 3: Classes in conjunction with major rituals. A character may become a monster at a level lower than its starting ECL by using the guidelines in that chapter. Doing this reduces the time and cost of any major ritual the character undergoes. The character advances as that monster until reaching its starting ECL, and then may resume gaining class levels normally.
+It is possible to use the information in Chapter 3: Classes in conjunction with major rituals. A character may become a monster at a level lower than its starting ECL by using the guidelines in that chapter. Doing this reduces the time and cost of any major ritual the character undergoes. The character advances as that monster until reaching its starting ECL, and then may resume gaining class levels normally.
 
 character to pay this amount in stages—a number of gold pieces equal to 1,000 × caster level each time he gains a level until the character pays the entire fee.
 
@@ -8220,55 +8051,61 @@ If he found a 17th-level wizard willing to cast wish, it would cost him 26,530 g
 
 Whatever ritual he chooses, the result is that he becomes a Medium-size creature. He loses his size penalty to Armor Class and attack rolls. He loses his +5 natural armor bonus. He loses his natural reach. He loses his monster Hit Dice. He gains average elf Strength, Dexterity, and Constitution scores. That increases his initiative modifier, but does not entirely make up for other losses. He swaps darkvision for low-light vision. He gains immunity to magic sleep spells and effects, a racial bonus on Will saves against enchantment spells or effects, and a +2 bonus on Search, Spot, and Listen checks. If he merely passes within 5 feet of a secret or concealed door, he is entitled to a Search check as though actively looking for it. Becoming an elf makes it necessary for him to find a lower-level party with which to adventure, but the ogre is really tired of the prejudices against him. He chooses to spend the XP and undergo the ritual of vitality.
 
-Appendix 1: Sample Racial• StartingTraitsAbility Score Adjustments: +4 Dex, –4 Int. Air Monster Classes elementals are as fast as the wind but do not have much On the pages that follow are monster classes designed to scores increase as they gain levels. be compatible with the corresponding monsters in the Monster Manual. They were built with the same method- bonus to Armor Class, a +1 size bonus on attack rolls, and ology used for the minotaur class described in Chapter 3 a +4 size bonus on Hide checks, but they must use smaller of this book. Each class has a number of levels equal to weapons than Medium-size creatures do, and their lifting the monster’s starting ECL. As a monster attains new and carrying limits are three-quarters of those of levels in its class, it becomes gradually more powerful Medium-size characters. (just as a member of any other class does) until it attains the maximum level in its class and thereby gains all the abilities of the creature as described in the Monster Manual.
+# Appendix 1: Sample Monster Classes
 
-A monster character may not multiclass until it com- paralysis, and stunning,; they are not subject to critical hits. pletes the full progression in its monster class. This rule keeps characters from gaining the benefits of a monster’s choices for an air elemental are barbarian, rogue, fighter, type and then quickly switching to a standard class. and ranger.
+On the pages that follow are monster classes designed to be compatible with the corresponding monsters in the Monster Manual. They were built with the same methodology used for the minotaur class described in Chapter 3 of this book. Each class has a number of levels equal to the monster’s starting ECL. As a monster attains new levels in its class, it becomes gradually more powerful (just as a member of any other class does) until it attains the maximum level in its class and thereby gains all the abilities of the creature as described in the Monster Manual.
 
-AIR ELEMENTAL, LARGE Class Skills Elemental (Air) Fast and gifted with flight from the moment of their creation, air elementals are supreme in the air. They have a natural weapon, special abilities that complement their On reaching Medium-size, an air elemental loses its +4 ability to fly, and favorable ability modifiers. They make excellent scouts and melee combatants but are less effec- On reaching Large size, an air elemental takes a –4 size tive at just about anything else. Air elementals are recognizably alien and have a hard time fitting in with creatures native to the Material Plane. Class Features The greatest advantage of an air elemental is its ability to fly with great speed and precision. Even a typical specimen can easily carry a gnome or halfling (making it a Weapon and Armor Proficiency: Air elementals are mobile aerial attack platform), and a high Dexterity score makes up for poor natural armor and difficulty in wearing crafted armor. This monster class follows the progression for the various elemental sizes, starting at Small, passing through Medium-size, and finally reaching Large at the apex of the class. Over the course of the class’s levels, the elemental’s ability scores and slam damage increase. Its high Constitution modifier helps compensate for its reduced Hit Dice compared to its ECL.
+A monster character may not multiclass until it completes the full progression in its monster class. This rule keeps characters from gaining the benefits of a monster’s type and then quickly switching to a standard class.
 
-Table A–1: The Air Elemental not proficient with any weapons, armor, or shields.
+AIR ELEMENTAL, LARGE Elemental (Air) Fast and gifted with flight from the moment of their creation, air elementals are supreme in the air. They have a natural weapon, special abilities that complement their ability to fly, and favorable ability modifiers. They make excellent scouts and melee combatants but are less effective at just about anything else. Air elementals are recognizably alien and have a hard time fitting in with creatures native to the Material Plane.
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +0 | +0 | +2 | +0 | (2 + Int mod) × | 4 1 Air subtype, feat, slam 1d4, +3 natural armor, |
-|  |  |  |  |  |  |  | Flyby Attack, Improved Initiative |
-| 2nd | 2d8 | +1 | +0 | +3 | +0 | 2 + Int mod | 1 +2 Dex, air mastery, whirlwind, Weapon Finesse (slam) |
-| 3rd | 3d8 | +2 | +1 | +3 | +1 | 2 + Int mod | 1 +2 Con, feat |
-| 4th | 4d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 2 Medium-size, +2 Str |
-| 5th | 4d8 | +3 | +1 | +4 | +1 | — | 2 Slam 1d6, +2 Con |
-| 6th | 4d8 | +3 | +1 | +4 | +1 | — | 2 +2 Dex |
-| 7th | 5d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 3 +2 Con |
-| 8th | 5d8 | +3 | +1 | +4 | +1 | — | 3 +2 Dex |
-| 9th | 6d8 | +4 | +2 | +5 | +2 | 2 + Int mod | 3 Slam 1d8, DR 5/+1, feat |
-| 10th | 6d8 | +4 | +2 | +5 | +2 | — | 4 +2 Str, +2 Dex |
-| 11th | 7d8 | +5 | +2 | +5 | +2 | 2 + Int mod | 4 +4 natural armor |
-| 12th | 7d8 | +5 | +2 | +5 | +2 | — | 4 +2 Dex |
-| 13th | 8d8 | +6/+1 | +2 | +6 | +2 | 2 + Int mod | 5 Large, reach 10 ft. |
-| 14th | 8d8 | +6/+1 | +2 | +6 | +2 | — | 5 Slam 2d6 |
+The greatest advantage of an air elemental is its ability to fly with great speed and precision. Even a typical specimen can easily carry a gnome or halfling (making it a mobile aerial attack platform), and a high Dexterity score makes up for poor natural armor and difficulty in wearing crafted armor. This monster class follows the progression for the various elemental sizes, starting at Small, passing through Medium-size, and finally reaching Large at the apex of the class. Over the course of the class’s levels, the elemental’s ability scores and slam damage increase. Its high Constitution modifier helps compensate for its reduced Hit Dice compared to its ECL.
 
-Air Mastery (Ex): Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
+Table A–1: The Air Elemental
 
-Feats: An air elemental receives one feat at 1st level. It gains Flyby Attack and Improved Initiative as bonus feats at 1st level and Weapon Finesse (slam) as a bonus feat at 2nd level. It gains additional feats at 3rd level and 9th level. After 14th level, it gains feats normally according to its
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +0 | +0 | +2 | +0 | (2 + Int mod) | × 4 1 | Air subtype, feat, slam 1d4, +3 natural armor, |
+|  |  |  |  |  |  |  |  | Flyby Attack, Improved Initiative |
+| 2nd | 2d8 | +1 | +0 | +3 | +0 | 2 + Int mod |  |  |
+|  |  |  |  |  |  |  | 1 | +2 Dex, air mastery, whirlwind, Weapon Finesse (slam) |
+| 3rd | 3d8 | +2 | +1 | +3 | +1 | 2 + Int mod | 1 | +2 Con, feat |
+| 4th | 4d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 2 | Medium-size, +2 Str |
+| 5th | 4d8 | +3 | +1 | +4 | +1 | — | 2 | Slam 1d6, +2 Con |
+| 6th | 4d8 | +3 | +1 | +4 | +1 | — | 2 | +2 Dex |
+| 7th | 5d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 3 | +2 Con |
+| 8th | 5d8 | +3 | +1 | +4 | +1 | — | 3 | +2 Dex |
+| 9th | 6d8 | +4 | +2 | +5 | +2 | 2 + Int mod | 3 | Slam 1d8, DR 5/+1, feat |
+| 10th | 6d8 | +4 | +2 | +5 | +2 | — | 4 | +2 Str, +2 Dex |
+| 11th | 7d8 | +5 | +2 | +5 | +2 | 2 + Int mod | 4 | +4 natural armor |
+| 12th | 7d8 | +5 | +2 | +5 | +2 | — | 4 | +2 Dex |
+| 13th | 8d8 | +6/+1 | +2 | +6 | +2 | 2 + Int mod | 5 | Large, reach 10 ft. |
+| 14th | 8d8 | +6/+1 | +2 | +6 | +2 | — | 5 | Slam 2d6 |
 
-in terms of brains. Their Dexterity and Constitution
+Racial Traits
 
-- Small: As Small creatures, air elementals gain a +1 size
+- Starting Ability Score Adjustments: +4 Dex, –4 Int. Air elementals are as fast as the wind but do not have much in terms of brains. Their Dexterity and Constitution scores increase as they gain levels.
+- Small: As Small creatures, air elementals gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and carrying limits are three-quarters of those of Medium-size characters.
 - Speed: Air elementals fly at a speed of 100 feet (perfect).
 - Darkvision: Air elementals can see in the dark up to 60 feet.
 - Automatic Languages: Auran.
-- Elemental: Air elementals are immune to poison, sleep,
-- Favored Class: Air elemental. The best multiclassing
+- Elemental: Air elementals are immune to poison, sleep, paralysis, and stunning,; they are not subject to critical hits.
+- Favored Class: Air elemental. The best multiclassing choices for an air elemental are barbarian, rogue, fighter, and ranger.
 
-The air elemental’s class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
+Class Skills The air elemental’s class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
 
-size bonus on Hide checks.
+On reaching Medium-size, an air elemental loses its +4 size bonus on Hide checks.
 
-penalty on Hide checks.
+On reaching Large size, an air elemental takes a –4 size penalty on Hide checks.
 
-All of the following are class features of the air elemental air elemental class.
+Class Features All of the following are class features of the air elemental air elemental class.
 
-character level as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Weapon and Armor Proficiency: Air elementals are not proficient with any weapons, armor, or shields.
+
+Air Mastery (Ex): Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
+
+Feats: An air elemental receives one feat at 1st level. It gains Flyby Attack and Improved Initiative as bonus feats at 1st level and Weapon Finesse (slam) as a bonus feat at 2nd level. It gains additional feats at 3rd level and 9th level. After 14th level, it gains feats normally according to its character level as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
 Slam: The elemental has a slam attack that is a natural weapon dealing the indicated damage plus 1 1/2 times the creature’s Strength bonus.
 
@@ -8290,21 +8127,21 @@ Class Skills The annis hag’s class skills (and the key ability for each skill)
 
 Table A–2: The Annis Hag
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) |
-| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int mod |
-| 3rd | 2d8 | +2 | +0 | +3 | +3 | — |
-| 4th | 3d8 | +3 | +1 | +3 | +3 | 2 + Int mod |
-| 5th | 3d8 | +3 | +1 | +3 | +3 | — |
-| 6th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int mod |
-| 7th | 4d8 | +4 | +1 | +4 | +4 | — |
-| 8th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int mod |
-| 9th | 5d8 | +5 | +1 | +4 | +4 | — |
-| 10th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int mod |
-| 11th | 6d8 | +6/+1 | +2 | +5 | +5 | — |
-| 12th | 7d8 | +7/+2 | +2 | +5 | +5 | 2 + Int mod |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) | × 4 1 | Feat, steely skin, 2 claws 1d4, +4 natural armor |
+| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int mod | 1 | +2 Str, bite 1d4, change self 1/day |
+| 3rd | 2d8 | +2 | +0 | +3 | +3 | — | 2 | +2 Str, +2 Dex |
+| 4th | 3d8 | +3 | +1 | +3 | +3 | 2 + Int mod | 2 | +2 Str, +6 natural armor, feat |
+| 5th | 3d8 | +3 | +1 | +3 | +3 | — | 3 | +2 Str, +2 Wis, spell resistance |
+| 6th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int mod | 3 | +2 Str, claws 1d6, fog cloud 1/day |
+| 7th | 4d8 | +4 | +1 | +4 | +4 | — | 3 | +2 Str, +2 Con, +8 natural armor |
+| 8th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int mod | 3 | +2 Con, Large size, reach 10 ft. |
+| 9th | 5d8 | +5 | +1 | +4 | +4 | — | 4 | Bite 1d6, speed 40 ft. |
+| 10th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int mod | 4 | Improved grab, +10 natural armor, feat |
+| 11th | 6d8 | +6/+1 | +2 | +5 | +5 | — | 4 | Rend, change self 3/day |
+| 12th | 7d8 | +7/+2 | +2 | +5 | +5 | 2 + Int mod | 4 | Tear, Int +2, fog cloud 3/day |
 
 On reaching Large size, an annis hag takes a –4 size penalty on Hide checks.
 
@@ -8329,21 +8166,6 @@ Improved Grab (Ex): Starting at 10th level, if an annis hits a creature of its s
 Rend (Ex): Beginning at 11th level, an annis hag that hits with both claw attacks latches onto the opponent’s body and automatically tears the flesh, dealing additional damage equal to two claw attacks.
 
 Tear (Ex): When it attains 12th level, an annis automatically hits a held opponent with all its melee attacks each round it maintains the hold.
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, steely skin, 2 claws 1d4, +4 natural armor |
-| 1 | +2 Str, bite 1d4, change self 1/day |
-| 2 | +2 Str, +2 Dex |
-| 2 | +2 Str, +6 natural armor, feat |
-| 3 | +2 Str, +2 Wis, spell resistance |
-| 3 | +2 Str, claws 1d6, fog cloud 1/day |
-| 3 | +2 Str, +2 Con, +8 natural armor |
-| 3 | +2 Con, Large size, reach 10 ft. |
-| 4 | Bite 1d6, speed 40 ft. |
-| 4 | Improved grab, +10 natural armor, feat |
-| 4 | Rend, change self 3/day |
-| 4 | Tear, Int +2, fog cloud 3/day |
 
 ARANEA Magical Beast (Shapechanger) Araneas are intelligent shapechanging spiderfolk, less exploitative than doppelgangers and usually not evil despite most preconceptions about spiders. They have many skills, can assume the form of a humanoid, cast webs and spells, and even have a poisonous bite. Araneas make moderate melee combatants or rogues, but their natural shapechanging and spellcasting ability make them excellent spies and sorcerers, and they are reasonably good divine spellcasters. A beginning aranea character can assume its hybrid form for a limited time each day, making it possible to pass among humanoids for short periods. Araneas have several good ability score modifiers and no penalties. An aranea can cast spells, and it has a natural bite attack, poison, a fast land speed, and the ability to throw a sticky web. It has a generous number of skill points, and it starts play with three feats plus bonuses to Dexterity and Charisma. Initially the aranea can use its natural form (a Medium-size spider) and can assume its hybrid form as well, and it eventually perfects its alternate form to create a perfect likeness of one humanoid that it can retain indefinitely. The monster’s poison starts out weak (good enough to allow an aranea to catch small prey) but later becomes strong enough to debilitate an average human. An aranea’s spellcasting ability appears at 2nd level and increases to a moderate level over time. The web spinnerets mature at 5th level and reach their full potential at 7th level. Over time, an aranea’s Dexterity, Constitution, Intelligence, Wisdom, and Charisma increase. The main disadvantage to playing an aranea is its low Hit Dice compared to its ECL—a fully grown aranea has 4 HD fewer than a normal character of its ECL.
 
@@ -8643,41 +8465,114 @@ Claws: Beginning at 3rd level, an avoral has two claw attacks that are natural w
 
 Lesser Avoral Powers (Sp): Beginning at 2nd level, an avoral can use the following spell-like abilities once per day: aid, blur (self only), command, detect magic, light, magic missile,
 
-and see invisibility. At 6th level it can use these abilities three wise identical with fear as cast by an 8th-level sorcerer (save times per day, and at 9th level it can use them at will. The DC 14 + Cha modifier). avoral’s caster level is equal to its Hit Dice from the avoral class (DC 10 + spell level + avoral’s Cha modifier). AZER
+and see invisibility. At 6th level it can use these abilities three times per day, and at 9th level it can use them at will. The avoral’s caster level is equal to its Hit Dice from the avoral class (DC 10 + spell level + avoral’s Cha modifier).
 
 True Seeing (Su): Starting at 3rd level, an avoral can focus its sight, requiring 1 round of concentration but allowing it to see as if it were under the effect of a true seeing spell cast by a 14th-level cleric. At first this ability lasts only up to 1 minute, but at 8th level the avoral can use it for up to 10 minutes per day. Each minute used or fraction thereof counts as 1 minute of use. At 12th level, there is no limit to the number of times per day an avoral can use this ability. The avoral must maintain concentration to use this ability.
 
 Lay on Hands (Su): This ability, gained at 4th level, works like the paladin ability, except that an avoral can heal as much damage per day as its own full normal hit point total.
 
-Animal Telepathy (Su): Beginning at 4th level, an avoral can mentally communicate with animals as a free action. This works like speak with animals but does not require
+Animal Telepathy (Su): Beginning at 4th level, an avoral can mentally communicate with animals as a free action. This works like speak with animals but does not require speech. The avoral’s caster level for this effect is its Hit Dice from avoral class levels + 1.
 
-| speech.<br>from | The<br>avoral class | avoral’s caster level<br>levels + 1. | for | this effect | is its | Hit Dice | Racial Traits<br>• Starting Ability Score Adjustments: +2 Con, –2 Cha. |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Tongues<br>with<br>level for | (Su):<br>any creature<br>this | Beginning at<br>that has a<br>effect is its Hit Dice | 4th<br>language. | level, an<br>The<br>from | avoral<br>avoral’s<br>avoral class | can speak<br>caster<br>levels × | Azers are much like their dwarven kin.<br>• Speed: Azer land speed is 30 feet.<br>• Darkvision: Azers can see in the dark up to 60 feet. |
-| 2. This<br>disable<br>avoral | ability is<br>it as a free<br>can create | always active<br>action. The<br>it again on its | unless<br>effect<br>next | the<br>can be<br>turn | avoral<br>dispelled,<br>as a free | chooses to<br>but the<br>action. | • Automatic Languages: Common and Ignan.<br>• Favored Class: Azer. The best multiclassing choices for an<br>azer are fighter and cleric. |
-| Avoral<br>can use<br>dimension<br>bolt, and<br>use any<br>and at 14th level it can use any of them except dimension<br>door at | Powers<br>the<br>door,<br>magic<br>of these<br>will. | (Sp): Beginning<br>following spell-like<br>dispel magic, gust<br>circle against evil<br>except dimension | of wind,<br>(self | at 5th<br>abilities<br>hold<br>only).<br>door three | level,<br>once<br>person,<br>At 9th<br>times | an avoral<br>per day:<br>lightning<br>level it can<br>per day, | Class Skills<br>The azer’s class skills (and the key ability for each skill) are<br>Climb (Str), Craft (Int), Listen (Wis), Profession (Wis),<br>Search (Int), and Spot (Wis).<br>Class Features |
-| Fear<br>an aura | Aura<br>of fear | (Su): Starting at 7th<br>in a 20-foot radius |  | level, an<br>once per | avoral<br>day. It | can create<br>is other- | All of the following are class features of the azer monster<br>class. |
-| Table A–6: | The | Avoral |  |  |  |  |  |
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +1 | +2 | +2 | +2 | (8 + Int mod) × | 4 1 Good subtype, feat, resistances (acid 5, cold 5,<br>electricity 5), +2 natural armor |
-| 2nd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod | 2 Fly 40 ft. (average), 2 wings 1d8,<br>lesser avoral powers 1/day |
-| 3rd | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod | 3 Feat, +2 Dex, +3 natural armor, 2 claws 1d6,<br>true seeing (1 minute/day) |
-| 4th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod | 4 +2 Str, lay on hands, animal telepathy, tongues |
-| 5th | 4d8 | +4 | +4 | +4 | +4 | — | 5 +2 Int, +4 natural armor, avoral powers 1/day |
-| 6th | 4d8 | +4 | +4 | +4 | +4 | — | 6 +2 Wis, DR 5/+1, wings 2d6, fly 90 ft. (average),<br>lesser avoral powers 3/day |
-| 7th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod | 6 +2 Cha, +4 natural armor, claws 1d8, fear aura |
-| 8th | 5d8 | +5 | +4 | +4 | +4 | — | 7 Immunities (electricity, petrification), +2 Con,<br>true seeing (10 minutes/day) |
-| 9th | 5d8 | +5 | +4 | +4 | +4 | — | 7 +2 Dex, resistances (acid 10, cold 10), +6 natural<br>armor, lesser avoral powers at will,<br>avoral powers 1/day or 3/day |
-| 10th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod | 8 Feat, +2 Str, DR 10/+1, fly 90 ft. (good) |
-| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 8 +2 Int, wings 2d8, +7 natural armor |
-| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 9 +2 Wis, claws 2d6, true seeing (unlimited) |
-| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod | 9 +2 Cha, +8 natural armor |
-| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — | 9 Avoral powers 1/day or at will |
+Tongues (Su): Beginning at 4th level, an avoral can speak with any creature that has a language. The avoral’s caster level for this effect is its Hit Dice from avoral class levels × 2. This ability is always active unless the avoral chooses to disable it as a free action. The effect can be dispelled, but the avoral can create it again on its next turn as a free action.
 
-Outsider (Fire, Lawful) As dwarves native to the Elemental Plane of Fire, azers have many of the appealing traits of the dwarf race as well as a touch of the exotic for players who like to run unusual characters. Strong, smart, intuitive, quick, immune to fire, and with a respectable amount of natural armor, azers excel at any class except those that rely on Charisma.
+Avoral Powers (Sp): Beginning at 5th level, an avoral can use the following spell-like abilities once per day: dimension door, dispel magic, gust of wind, hold person, lightning bolt, and magic circle against evil (self only). At 9th level it can use any of these except dimension door three times per day, and at 14th level it can use any of them except dimension door at will.
+
+Fear Aura (Su): Starting at 7th level, an avoral can create an aura of fear in a 20-foot radius once per day. It is other-
+
+Table A–6: The Avoral wise identical with fear as cast by an 8th-level sorcerer (save DC 14 + Cha modifier).
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d8 | +1 | +2 | +2 | +2 | (8 + Int mod) |
+| 2nd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |
+| 3rd | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod |
+| 4th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod |
+| 5th | 4d8 | +4 | +4 | +4 | +4 | — |
+| 6th | 4d8 | +4 | +4 | +4 | +4 | — |
+| 7th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod |
+| 8th | 5d8 | +5 | +4 | +4 | +4 | — |
+| 9th | 5d8 | +5 | +4 | +4 | +4 | — |
+
+| 10th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | — |
+| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — |
+| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod |
+| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — |
+
+AZER Outsider (Fire, Lawful) As dwarves native to the Elemental Plane of Fire, azers have many of the appealing traits of the dwarf race as well as a touch of the exotic for players who like to run unusual characters. Strong, smart, intuitive, quick, immune to fire, and with a respectable amount of natural armor, azers excel at any class except those that rely on Charisma.
 
 A young azer begins play immune to fire but vulnerable to cold, with three good saving throws and some natural armor to boot, making it a reasonable counterpart to a fighter despite having a d8 Hit Die instead of a d10. In just a few short levels an azer’s increased natural armor, other ability score bonuses, natural heat, and spell resistance kick in, giving it an impressive list of qualities. The only drawback is the azer’s 2 Hit Dice compared to the final ECL of 6.
+
+Racial Traits
+
+- Starting Ability Score Adjustments: +2 Con, –2 Cha. Azers are much like their dwarven kin.
+- Speed: Azer land speed is 30 feet.
+- Darkvision: Azers can see in the dark up to 60 feet.
+- Automatic Languages: Common and Ignan.
+- Favored Class: Azer. The best multiclassing choices for an azer are fighter and cleric.
+
+Class Skills The azer’s class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Listen (Wis), Profession (Wis), Search (Int), and Spot (Wis).
+
+Class Features All of the following are class features of the azer monster class.
+
+CR Special × 4 1 Good subtype, feat, resistances (acid 5, cold 5, electricity 5), +2 natural armor
+
+<table>
+<tr>
+<td>2</td>
+<td>Fly 40 ft. (average), 2 wings 1d8,<br>lesser avoral powers 1/day</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Feat, +2 Dex, +3 natural armor, 2 claws 1d6,<br>true seeing (1 minute/day)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+2 Str, lay on hands, animal telepathy, tongues</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+2 Int, +4 natural armor, avoral powers 1/day</td>
+</tr>
+<tr>
+<td>6</td>
+<td>+2 Wis, DR 5/+1, wings 2d6, fly 90 ft. (average),<br>lesser avoral powers 3/day</td>
+</tr>
+<tr>
+<td>6</td>
+<td>+2 Cha, +4 natural armor, claws 1d8, fear aura</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Immunities (electricity, petrification), +2 Con,<br>true seeing (10 minutes/day)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>+2 Dex, resistances (acid 10, cold 10), +6 natural<br>armor, lesser avoral powers at will,<br>avoral powers 1/day or 3/day</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Feat, +2 Str, DR 10/+1, fly 90 ft. (good)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>+2 Int, wings 2d8, +7 natural armor</td>
+</tr>
+<tr>
+<td>9</td>
+<td>+2 Wis, claws 2d6, true seeing (unlimited)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>+2 Cha, +8 natural armor</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Avoral powers 1/day or at will</td>
+</tr>
+</table>
 
 Table A–7: The Azer
 
@@ -9152,44 +9047,65 @@ CR Special × 4 1 Feat, spells, +2 natural armor, spells (as Clr 1, Sor 1, or Wi
 </tr>
 </table>
 
-| higher<br>icant ability<br>tal does<br>nantly<br>and increases | portion<br>and<br>not have.<br>ability<br>to | of the class<br>is something that<br>The rest of the<br>score increases,<br>the elemental’s | progression<br>the<br>class<br>natural<br>slam | features<br>armor<br>damage. | because it<br>Medium-size<br>are | is a signif-<br>elemen-<br>predomi-<br>improvements, | on Table 2–5: Experience and Level-Dependent Benefits.<br>Slam: The earth elemental has a slam attack that is a nat-<br>ural weapon dealing the indicated damage plus 1 1/2 times<br>its Strength bonus.<br>Earth Mastery: An earth elemental gains a +1 bonus<br>on attacks and damage if both it and its foe touch the |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Racial Traits |  |  |  |  |  |  | ground. If an opponent is airborne or waterborne, the |
-| • Starting | Ability | Score Adjustments: |  | +4 | Str, –2 | Dex, –4 Int. | earth elemental takes a –4 penalty on attack and damage |
-| Earth<br>in action | elementals<br>and | are immensely<br>thought. |  | strong, | but | ponderous | rolls.<br>Push: An earth elemental can start a bull rush maneuver |
-| • Small:<br>bonus<br>a +4 size<br>ler weapons than Medium-size creatures do, and their<br>lifting | As Small<br>to Armor<br>bonus<br>and | creatures, earth<br>Class, a +1 size<br>on Hide checks,<br>carrying limits are | bonus<br>but | elementals<br>on<br>they<br>three-quarters | gain<br>attack<br>must<br>of | a +1 size<br>rolls, and<br>use smal-<br>those of | without provoking an attack of opportunity. The combat<br>modifiers from the earth mastery ability also apply to its<br>opposed Strength checks.<br>EFREETI (GENIE) |
-| Medium-size |  | characters. |  |  |  |  | Outsider (Evil, Fire) |
-| • Speed: | Earth | elemental land | speed | is 20 | feet. |  | Like their cousins the djinn, efreet have all of the mys- |
-| • Darkvision:<br>feet. |  | Earth elementals | can see | in | the dark | up to 60 | tique of the lands of swirling sands and flying carpets, plus<br>a treasure chest of magical powers and physical ability. |
-| • Elemental:<br>sleep,<br>critical | paralysis,<br>hits. | Earth elementals<br>and stunning, | are<br>and | they | immune to<br>are not | poison,<br>subject to | Efreet make excellent fighters, rogues, sorcerers, and wiz-<br>ards. Efreet are appealing character choices to players who<br>like to be devastating in melee combat and still have a few |
-| • Automatic |  | Languages: Terran. |  |  |  |  | magical abilities for use in situations where sheer brawn is |
-| • Favored<br>choices | Class:<br>for an | Earth elemental.<br>earth elemental | The<br>are | barbarian | best<br>and | multiclassing<br>fighter. | insufficient.<br>Efreet are strong and powerful with several spell-like<br>abilities. Building the monster class involves spacing out |
-| Class Skills |  |  |  |  |  |  | the availability and use of the spell-like abilities and distrib- |
-| The earth<br>each skill)<br>and Spot | are<br>(Wis). | elemental’s class skills<br>Craft (Int), Listen | (and<br>(Wis), | the | key<br>Profession | ability for<br>(Wis), | uting the ability score increases across all the class’s levels.<br>By far the class’s most powerful ability is wish, which does<br>not become available until an efreeti reaches 18th level and |
-| On<br>size bonus | reaching<br>on | Medium-size, an<br>Hide checks. | earth |  | elemental | loses its +4 | initially at a smaller number of uses per day than a wizard of<br>the same level. |
-| On<br>penalty | reaching<br>on Hide | Large size, an<br>checks. | earth | elemental | takes | a –4 size | Racial Traits |
-|  |  |  |  |  |  |  | • Starting Ability Score Adjustments: +2 Str, +2 Con. |
-| Class | Features |  |  |  |  |  | Sometimes said to be made of bronze and flame, efreet |
-| All of the<br>monster | following<br>class. | are class | features | of the | earth | elemental | are built physically tough to withstand the harsh envi-<br>ronment of their home plane. |
-| Weapon<br>not proficient | and | Armor Proficiency:<br>with any weapons, | armor, | Earth | or shields. | elementals are | • Speed: Efreeti land speed is 20 feet.<br>• Darkvision: Efreet can see in the dark up to 60 feet. |
-| Feats:<br>and | An<br>additional | earth elemental<br>ones at 3rd and | receives<br>8th | one<br>level. | feat at<br>It gains | 1st level<br>Power | • Automatic Languages: Auran, Common, Ignan, and<br>Infernal. |
-| Attack as<br>feats | a bonus<br>normally | feat at 1st level.<br>according to its | After<br>character |  | 13th level<br>level, | it gains<br>as shown | • Favored Class: Efreeti. The best multiclassing choices for<br>an efreeti are barbarian, fighter, sorcerer, and wizard. |
-| Table A–13: | The | Earth Elemental |  |  |  |  |  |
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +0 | +2 | +0 | +0 | (2 + Int mod) × | 4 1 Earth subtype, feat, slam 1d6, earth mastery, earth<br>movement, +3 natural armor, Power Attack |
-| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int mod | 1 Push, +2 Str |
-| 3rd | 3d8 | +2 | +3 | +1 | +1 | 2 + Int mod | 2 Feat, +2 Con |
-| 4th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int mod | 2 Medium-size, +2 Str, +5 natural armor |
-| 5th | 4d8 | +3 | +4 | +1 | +1 | — | 2 +2 Con, slam 1d8 |
-| 6th | 5d8 | +3 | +4 | +1 | +1 | 2 + Int mod | 3 +2 Str |
-| 7th | 5d8 | +3 | +4 | +1 | +1 | — | 3 +2 Con, +7 natural armor |
-| 8th | 6d8 | +4 | +5 | +2 | +2 | 2 + Int mod | 3 Feat, +2 Str |
-| 9th | 6d8 | +4 | +5 | +2 | +2 | — | 4 DR 5/+1, slam 2d6 |
-| 10th | 7d8 | +5 | +5 | +2 | +2 | 2 + Int mod | 4 +2 Str, +9 natural armor |
-| 11th | 7d8 | +5 | +5 | +2 | +2 | — | 4 +2 Con |
-| 12th | 8d8 | +6/+1 | +6 | +2 | +2 | 2 + Int mod | 5 Large size, reach 10 ft. DR 10/+1 |
-| 13th | 8d8 | +6/+1 | +6 | +2 | +2 | — | 5 Slam 2d8, +10 natural armor |
+higher portion of the class progression because it is a significant ability and is something that the Medium-size elemental does not have. The rest of the class features are predominantly ability score increases, natural armor improvements, and increases to the elemental’s slam damage.
+
+Racial Traits
+
+- Starting Ability Score Adjustments: +4 Str, –2 Dex, –4 Int. Earth elementals are immensely strong, but ponderous in action and thought.
+- Small: As Small creatures, earth elementals gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and carrying limits are three-quarters of those of Medium-size characters.
+- Speed: Earth elemental land speed is 20 feet.
+- Darkvision: Earth elementals can see in the dark up to 60 feet.
+- Elemental: Earth elementals are immune to poison, sleep, paralysis, and stunning, and they are not subject to critical hits.
+- Automatic Languages: Terran.
+- Favored Class: Earth elemental. The best multiclassing choices for an earth elemental are barbarian and fighter.
+
+Class Skills The earth elemental’s class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
+
+On reaching Medium-size, an earth elemental loses its +4 size bonus on Hide checks.
+
+On reaching Large size, an earth elemental takes a –4 size penalty on Hide checks.
+
+Class Features All of the following are class features of the earth elemental monster class.
+
+Weapon and Armor Proficiency: Earth elementals are not proficient with any weapons, armor, or shields.
+
+Feats: An earth elemental receives one feat at 1st level and additional ones at 3rd and 8th level. It gains Power Attack as a bonus feat at 1st level. After 13th level it gains feats normally according to its character level, as shown Table A–13: The Earth Elemental on Table 2–5: Experience and Level-Dependent Benefits.
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +0 | +2 | +0 | +0 | (2 + Int mod) | × 4 1 | Earth subtype, feat, slam 1d6, earth mastery, earth<br>movement, +3 natural armor, Power Attack |
+| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int mod |  |  |
+|  |  |  |  |  |  |  | 1 | Push, +2 Str |
+| 3rd | 3d8 | +2 | +3 | +1 | +1 | 2 + Int mod | 2 | Feat, +2 Con |
+| 4th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int mod | 2 | Medium-size, +2 Str, +5 natural armor |
+| 5th | 4d8 | +3 | +4 | +1 | +1 | — | 2 | +2 Con, slam 1d8 |
+| 6th | 5d8 | +3 | +4 | +1 | +1 | 2 + Int mod | 3 | +2 Str |
+| 7th | 5d8 | +3 | +4 | +1 | +1 | — | 3 | +2 Con, +7 natural armor |
+| 8th | 6d8 | +4 | +5 | +2 | +2 | 2 + Int mod | 3 | Feat, +2 Str |
+| 9th | 6d8 | +4 | +5 | +2 | +2 | — | 4 | DR 5/+1, slam 2d6 |
+| 10th | 7d8 | +5 | +5 | +2 | +2 | 2 + Int mod | 4 | +2 Str, +9 natural armor |
+| 11th | 7d8 | +5 | +5 | +2 | +2 | — | 4 | +2 Con |
+| 12th | 8d8 | +6/+1 | +6 | +2 | +2 | 2 + Int mod | 5 | Large size, reach 10 ft. DR 10/+1 |
+| 13th | 8d8 | +6/+1 | +6 | +2 | +2 | — | 5 | Slam 2d8, +10 natural armor |
+
+Slam: The earth elemental has a slam attack that is a natural weapon dealing the indicated damage plus 1 1/2 times its Strength bonus.
+
+Earth Mastery: An earth elemental gains a +1 bonus on attacks and damage if both it and its foe touch the ground. If an opponent is airborne or waterborne, the earth elemental takes a –4 penalty on attack and damage rolls.
+
+Push: An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers from the earth mastery ability also apply to its opposed Strength checks.
+
+EFREETI (GENIE) Outsider (Evil, Fire) Like their cousins the djinn, efreet have all of the mystique of the lands of swirling sands and flying carpets, plus a treasure chest of magical powers and physical ability. Efreet make excellent fighters, rogues, sorcerers, and wizards. Efreet are appealing character choices to players who like to be devastating in melee combat and still have a few magical abilities for use in situations where sheer brawn is insufficient.
+
+Efreet are strong and powerful with several spell-like abilities. Building the monster class involves spacing out the availability and use of the spell-like abilities and distributing the ability score increases across all the class’s levels. By far the class’s most powerful ability is wish, which does not become available until an efreeti reaches 18th level and initially at a smaller number of uses per day than a wizard of the same level.
+
+Racial Traits
+
+- Starting Ability Score Adjustments: +2 Str, +2 Con. Sometimes said to be made of bronze and flame, efreet are built physically tough to withstand the harsh environment of their home plane.
+- Speed: Efreeti land speed is 20 feet.
+- Darkvision: Efreet can see in the dark up to 60 feet.
+- Automatic Languages: Auran, Common, Ignan, and Infernal.
+- Favored Class: Efreeti. The best multiclassing choices for an efreeti are barbarian, fighter, sorcerer, and wizard.
 
 Class Skills The efreeti’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Craft (Int), Escape Plane Shift (Sp): Starting at 5th level, an efreeti can use Artist (Dex), Intimidate (Cha), Listen (Wis), Move Silently (Dex), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), and Spot (Wis).
 
@@ -9284,65 +9200,64 @@ CR Special
 
 4 Web 8/day
 
-group that does not mind some reckless action and collat- Class Features eral damage, a fire elemental can be a valuable party member. The fire elemental class begins with a Small elemental that eventually progresses to Large size. Weapon and Armor Proficiency: Fire elementals are Creating the fire elemental monster class is centered on the creature’s attack ability. While its slam does a respectable amount of damage, it is the additional fire damage and potential for igniting the target that really make the elemental’s attacks dangerous. The fire elemental also has favorable ability score modifiers that must accrue over several levels, and at the highest levels in the class it gains enough damage reduction to negate most attacks Slam: The elemental has a slam attack that is a natural from weak creatures.
+group that does not mind some reckless action and collateral damage, a fire elemental can be a valuable party member. The fire elemental class begins with a Small elemental that eventually progresses to Large size.
+
+Creating the fire elemental monster class is centered on the creature’s attack ability. While its slam does a respectable amount of damage, it is the additional fire damage and potential for igniting the target that really make the elemental’s attacks dangerous. The fire elemental also has favorable ability score modifiers that must accrue over several levels, and at the highest levels in the class it gains enough damage reduction to negate most attacks from weak creatures.
 
 Racial Traits
 
-- Starting Ability Score Adjustments: +4 Dex, –4 Int. Fire elementals are remarkably nimble but can be as mindless Fire Subtype (Ex): A fire elemental is immune to fire as normal fires.
+- Starting Ability Score Adjustments: +4 Dex, –4 Int. Fire elementals are remarkably nimble but can be as mindless as normal fires.
 - Small: As Small creatures, fire elementals gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and carrying limits are three-quarters of those of Medium-size characters.
 - Speed: Fire elemental land speed is 50 feet.
 - Darkvision: Fire elementals can see in the dark up to 60 feet.
 - Automatic Languages: Ignan.
-- Elemental: Fire elementals are immune to poison, sleep, paralysis, and stunning, and they are not subject to criti- Water Avoidance: A fire elemental cannot enter water cal hits.
+- Elemental: Fire elementals are immune to poison, sleep, paralysis, and stunning, and they are not subject to critical hits.
 - Favored Class: Fire elemental. The best multiclassing choices for a fire elemental are fighter, barbarian, and rogue.
 
-FIRE GIANT Class Skills The fire elemental’s class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
+Class Skills The fire elemental’s class skills (and the key ability for each skill) are Craft (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
 
 On reaching Medium-size, a fire elemental loses its +4 size bonus on Hide checks.
 
 On reaching Large size, a fire elemental takes a –4 size penalty on Hide checks.
 
-Table A–16: The Fire Elemental not proficient with any weapons, armor, or shields.
+Table A–16: The Fire Elemental
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +0 | +0 | +2 | +0 | (2 + Int mod) × | 4 1 Fire subtype, feat, water avoidance, slam 1d4 plus 1d4<br>fire, +3 natural armor, Improved Initiative |
-| 2nd | 2d8 | +1 | +0 | +3 | +0 | 2 + Int mod | 1 Burn, Weapon Finesse (slam), +2 Dex |
-| 3rd | 3d8 | +2 | +1 | +3 | +1 | 2 + Int mod | 1 Feat, +2 Con |
-| 4th | 4d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 2 +2 Str |
-| 5th | 4d8 | +3 | +1 | +4 | +1 | — | 2 Medium-size, +2 Con |
-| 6th | 4d8 | +3 | +1 | +4 | +1 | — | 2 Slam 1d6 plus 1d6 fire, +2 Dex |
-| 7th | 5d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 3 +2 Con |
-| 8th | 5d8 | +3 | +1 | +4 | +1 | — | 3 +2 Dex |
-| 9th | 6d8 | +4 | +2 | +5 | +2 | 2 + Int mod | 3 Feat, slam 1d8 plus 1d8 fire |
-| 10th | 6d8 | +4 | +2 | +5 | +2 | — | 4 +2 Str |
-| 11th | 7d8 | +5 | +2 | +5 | +2 | 2 + Int mod | 4 +4 natural armor |
-| 12th | 7d8 | +5 | +2 | +5 | +2 | — | 4 Slam 2d6 plus 2d6 fire |
-| 13th | 8d8 | +6/+1 | +2 | +6 | +2 | 2 + Int mod | 5 Large size, reach 10 ft. |
-| 14th | 8d8 | +6/+1 | +2 | +6 | +2 | — | 5 DR 5/+1 |
+can withstand ballista bolts and powerful fireballs without
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +0 | +0 | +2 | +0 | (2 + Int mod) | × 4 1 | Fire subtype, feat, water avoidance, slam 1d4 plus 1d4<br>fire, +3 natural armor, Improved Initiative |
+| 2nd | 2d8 | +1 | +0 | +3 | +0 | 2 + Int mod |  |  |
+|  |  |  |  |  |  |  | 1 | Burn, Weapon Finesse (slam), +2 Dex |
+| 3rd | 3d8 | +2 | +1 | +3 | +1 | 2 + Int mod | 1 | Feat, +2 Con |
+| 4th | 4d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 2 | +2 Str |
+| 5th | 4d8 | +3 | +1 | +4 | +1 | — | 2 | Medium-size, +2 Con |
+| 6th | 4d8 | +3 | +1 | +4 | +1 | — | 2 | Slam 1d6 plus 1d6 fire, +2 Dex |
+| 7th | 5d8 | +3 | +1 | +4 | +1 | 2 + Int mod | 3 | +2 Con |
+| 8th | 5d8 | +3 | +1 | +4 | +1 | — | 3 | +2 Dex |
+| 9th | 6d8 | +4 | +2 | +5 | +2 | 2 + Int mod | 3 | Feat, slam 1d8 plus 1d8 fire |
+| 10th | 6d8 | +4 | +2 | +5 | +2 | — | 4 | +2 Str |
+| 11th | 7d8 | +5 | +2 | +5 | +2 | 2 + Int mod | 4 | +4 natural armor |
+| 12th | 7d8 | +5 | +2 | +5 | +2 | — | 4 | Slam 2d6 plus 2d6 fire |
+| 13th | 8d8 | +6/+1 | +2 | +6 | +2 | 2 + Int mod | 5 | Large size, reach 10 ft. |
+| 14th | 8d8 | +6/+1 | +2 | +6 | +2 | — | 5 | DR 5/+1 |
+
+Class Features All of the following are class features of the fire elemental monster class.
+
+Weapon and Armor Proficiency: Fire elementals are not proficient with any weapons, armor, or shields.
 
 Feats: A fire elemental receives one feat at 1st level and additional ones at 3rd and 9th level. It gains Improved Initiative as a bonus feat at 1st level and Weapon Finesse (slam) as a bonus feat at 2nd level. After 14th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
-attacks. If a cold attack does not allow a saving throw, the creature takes double damage instead.
+Slam: The elemental has a slam attack that is a natural weapon dealing the indicated damage plus 1 1/2 times its Strength bonus to the normal (nonfire) damage. For example, a 1st-level fire elemental with 12 Strength deals 1d4+1 points of damage plus 1d4 points of fire damage with a slam.
 
-Burn (Ex): When a fire elemental reaches 2nd level, a creature hit by its slam attack must succeed on a Reflex saving throw (DC 10 + 1/2 fire elemental’s HD from class
+Fire Subtype (Ex): A fire elemental is immune to fire damage and takes a –10 penalty on saves against cold attacks. If a cold attack does not allow a saving throw, the creature takes double damage instead.
 
-Of great size and physical strength, fire giants are the most military-minded of all evil giants and the most likely to use quality weapons and armor. Raised in a strict hierarchy of family and clan status, fire giants are used to taking orders and can fit in quite well with a group of adventurers once they have established their place in the pecking order. Fire giants
+Burn (Ex): When a fire elemental reaches 2nd level, a creature hit by its slam attack must succeed on a Reflex saving throw (DC 10 + 1/2 fire elemental’s HD from class levels + fire elemental’s Con modifier) or catch on fire. A burning creature can take a move-equivalent action to put out the flames. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental’s attack, and also catch fire unless they succeed on a Reflex save.
 
-All of the following are class features of the fire elemental monster class.
+Water Avoidance: A fire elemental cannot enter water or any other nonflammable liquid. A body of water is an impassible barrier unless the elemental can step or jump over it.
 
-weapon dealing the indicated damage plus 1 1/2 times its Strength bonus to the normal (nonfire) damage. For example, a 1st-level fire elemental with 12 Strength deals 1d4+1 points of damage plus 1d4 points of fire damage with a slam.
-
-damage and takes a –10 penalty on saves against cold
-
-levels + fire elemental’s Con modifier) or catch on fire. A burning creature can take a move-equivalent action to put out the flames. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental’s attack, and also catch fire unless they succeed on a Reflex save.
-
-or any other nonflammable liquid. A body of water is an impassible barrier unless the elemental can step or jump over it.
-
-Giant (Fire)
-
-can withstand ballista bolts and powerful fireballs without
+FIRE GIANT Giant (Fire) Of great size and physical strength, fire giants are the most military-minded of all evil giants and the most likely to use quality weapons and armor. Raised in a strict hierarchy of family and clan status, fire giants are used to taking orders and can fit in quite well with a group of adventurers once they have established their place in the pecking order. Fire giants
 
 Table A–17: The Fire Giant
 
@@ -9430,16 +9345,17 @@ Heat (Ex): A flamebrother’s body generates so much heat that its natural attac
 
 Table A–18: The Flamebrother
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d8 | +1 | +2 | +2 | +2 | (8 + Int mod) |
-| 2nd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |
-| 3rd | 2d8 | +2 | +3 | +3 | +3 | — |
-| 4th | 2d8 | +2 | +3 | +3 | +3 | — |
-| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod |
-| 6th | 3d8 | +3 | +3 | +3 | +3 | — |
-| 7th | 3d8 | +3 | +3 | +3 | +3 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +1 | +2 | +2 | +2 | (8 + Int mod) | × 4 1 | Fire subtype, feat, +3 natural armor, tail slap 1d4,<br>heat 1d2, weapon familiarity |
+| 2nd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |  |  |
+|  |  |  |  |  |  |  | 1 | Heat 1d4, +2 Str |
+| 3rd | 2d8 | +2 | +3 | +3 | +3 | — | 1 | +5 natural armor, +2 Cha |
+| 4th | 2d8 | +2 | +3 | +3 | +3 | — | 2 | Constrict, +2 Dex |
+| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod | 2 | Feat, +7 natural armor, +2 Int |
+| 6th | 3d8 | +3 | +3 | +3 | +3 | — | 2 | +2 Con |
+| 7th | 3d8 | +3 | +3 | +3 | +3 | — | 2 | Heat 1d6, +2 Wis |
 
 Constrict (Ex): A flamebrother deals automatic tail slap damage (including fire damage) with a successful grapple check against creatures of up to Medium-size.
 
@@ -9452,72 +9368,86 @@ Racial Traits
 - Starting Ability Score Adjustments: –2 Dex, –6 Int, Con —, Cha 1. Flesh golems are dead flesh given a semblance of life through magic, but are not as fast or smart as truly living things. As a construct, a flesh golem does not have a Constitution score. The flesh golem’s Charisma score of 1 is permanent. It cannot be increased by any means.
 - Construct: A flesh golem is immune to mind-affecting effects, poison, disease, and similar effects. It is not subject to critical hits, subdual damage, ability damage, energy drain, or death from massive damage. While constructs do not heal damage naturally through rest, a flesh golem character can. A flesh golem is immune to any effect that requires a Fortitude save unless it affects objects. When a flesh golem is reduced to 0 hit points, it is immediately destroyed. A destroyed golem can be reanimated with a limited wish, wish, or miracle spell (the first spell causes the golem to lose a level; the latter two do not).
 
-| CR | Special |
-| --- | --- |
-| × 4 1 | Fire subtype, feat, +3 natural armor, tail slap 1d4,<br>heat 1d2, weapon familiarity |
-| 1 | Heat 1d4, +2 Str |
-| 1 | +5 natural armor, +2 Cha |
-| 2 | Constrict, +2 Dex |
-| 2 | Feat, +7 natural armor, +2 Int |
-| 2 | +2 Con |
-| 2 | Heat 1d6, +2 Wis |
-
 Table A–19: The Flesh Golem
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d10 | +0 | +0 | +0 | +0 | (2 + Int mod) × | 4 1 Feat, 2 slams 1d4, +3 natural armor,<br>energy vulnerability, berserk |
-| 2nd | 2d10 | +1 | +0 | +0 | +0 | 2 + Int mod | 2 +2 Str, spell resistance |
-| 3rd | 3d10 | +2 | +1 | +1 | +1 | 2 + Int mod | 2 Feat, 2 slams 1d6, +4 natural armor |
-| 4th | 4d10 | +3 | +1 | +1 | +1 | 2 + Int mod | 3 — |
-| 5th | 4d10 | +3 | +1 | +1 | +1 | — | 3 +2 Str, +5 natural armor |
-| 6th | 5d10 | +3 | +1 | +1 | +1 | 2 + Int mod | 3 DR 5/+1 |
-| 7th | 5d10 | +3 | +1 | +1 | +1 | — | 4 2 slams 1d8, +6 natural armor |
-| 8th | 6d10 | +4 | +2 | +2 | +2 | 2 + Int mod | 4 Feat, +2 Str, +2 Int |
-| 9th | 6d10 | +4 | +2 | +2 | +2 | — | 5 Magic immunity, +7 natural armor |
-| 10th | 7d10 | +5 | +2 | +2 | +2 | 2 + Int mod | 5 2 slams 1d10 |
-| 11th | 7d10 | +5 | +2 | +2 | +2 | — | 6 +2 Str, +8 natural armor |
-| 12th | 8d10 | +6/+1 | +2 | +2 | +2 | 2 + Int mod | 6 2 slams 2d6, +2 Int |
-| 13th | 8d10 | +6/+1 | +2 | +2 | +2 | — | 6 +9 natural armor |
-| 14th | 9d10 | +6/+1 | +3 | +3 | +3 | 2 + Int mod | 7 Feat, +2 Str, 2 slams 2d8, Large size, reach 10 ft. |
-| 15th | 9d10 | +6/+1 | +3 | +3 | +3 | — | 7 +10 natural armor |
-| • Energy<br>acid, cold, electricity, fire, or sonic attacks. However,<br>certain energy attacks can affect it (see below). | Immunity: | A flesh | golem | takes no |  | damage from |  |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d10 | +0 | +0 | +0 | +0 | (2 + Int mod) |
+| 2nd | 2d10 | +1 | +0 | +0 | +0 | 2 + Int mod |
+| 3rd | 3d10 | +2 | +1 | +1 | +1 | 2 + Int mod |
+| 4th | 4d10 | +3 | +1 | +1 | +1 | 2 + Int mod |
+| 5th | 4d10 | +3 | +1 | +1 | +1 | — |
+| 6th | 5d10 | +3 | +1 | +1 | +1 | 2 + Int mod |
+| 7th | 5d10 | +3 | +1 | +1 | +1 | — |
+| 8th | 6d10 | +4 | +2 | +2 | +2 | 2 + Int mod |
+| 9th | 6d10 | +4 | +2 | +2 | +2 | — |
+| 10th | 7d10 | +5 | +2 | +2 | +2 | 2 + Int mod |
+| 11th | 7d10 | +5 | +2 | +2 | +2 | — |
+| 12th | 8d10 | +6/+1 | +2 | +2 | +2 | 2 + Int mod |
+| 13th | 8d10 | +6/+1 | +2 | +2 | +2 | — |
+| 14th | 9d10 | +6/+1 | +3 | +3 | +3 | 2 + Int mod |
+| 15th | 9d10 | +6/+1 | +3 | +3 | +3 | — |
+| • Energy<br>acid, cold, electricity, fire, or sonic attacks. However,<br>certain energy attacks can affect it (see below). | Immunity: | A flesh | golem | takes no |  | damage from |
 
 - Speed: Flesh golem land speed is 30 feet. Golems cannot run.
 - Darkvision: Flesh golems can see in the dark up to 60 feet.
 - Automatic Languages: Common.
 - Favored Class: Flesh golem. The best multiclassing choice for a flesh golem is fighter.
 
-Class Skills As a construct, the flesh golem receives no class skills or skill points. Once a flesh golem multiclasses after 15th Spell Resistance (Ex): Starting at 2nd level, a flesh level, it receives skill points normally for its other classes. On reaching Large size, a flesh golem takes a –4 size Magic Immunity (Su): At 9th level, a flesh golem penalty on Hide checks.
+Class Skills As a construct, the flesh golem receives no class skills or skill points. Once a flesh golem multiclasses after 15th level, it receives skill points normally for its other classes. On reaching Large size, a flesh golem takes a –4 size penalty on Hide checks.
 
 Class Features All of the following are class features of the flesh golem monster class.
 
-Weapon and Armor Proficiency: A flesh golem has no FROST GIANT proficiency with weapons, armor, or shields.
+Weapon and Armor Proficiency: A flesh golem has no proficiency with weapons, armor, or shields.
 
 Feats: A flesh golem receives one feat at 1st level and additional ones at 3rd, 8th, and 14th level. After 15th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
 Slam: A flesh golem has two slam attacks that are natural weapons, dealing the indicated damage plus Strength bonus.
 
-Energy Vulnerability (Ex): While flesh golems are not damaged by any energy attack, certain energy attacks from a magical source affect them in strange ways. Spells, Frost giants have few special abilities. Their cold immuspell-like abilities, and supernatural abilities that create cold or fire cause them to slow (as the spell) for 2d6 rounds. Those that create electricity heal a flesh golem 1 hit point for every 3 points of damage the electricity would otherwise deal. For example, a flesh golem hit by a lightning bolt for 18 points of damage would instead heal 6 hit points. Flesh golems never roll saving throws against electricity effects.
+Energy Vulnerability (Ex): While flesh golems are not damaged by any energy attack, certain energy attacks from a magical source affect them in strange ways. Spells, spell-like abilities, and supernatural abilities that create cold or fire cause them to slow (as the spell) for 2d6 rounds. Those that create electricity heal a flesh golem 1 hit point for every 3 points of damage the electricity would otherwise deal. For example, a flesh golem hit by a lightning bolt for 18 points of damage would instead heal 6 hit points. Flesh golems never roll saving throws against electricity effects.
 
-Berserk (Ex): When a flesh golem enters combat, there is a cumulative 1% chance each round that the spirit that gives it a semblance of life goes berserk. The uncontrolled golem goes on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to spread more destruction. A golem stops berserking when it has no creatures or appropriate objects within its line of sight. The golem’s creator, if within 60 feet, can try to regain control by
+Berserk (Ex): When a flesh golem enters combat, there
 
-Like fire giants, frost giants are big, strong, and mean. Unlike fire giants, they are reckless and wantonly destructive, more likely to fight as a loose horde than in strict military formation. Their rebellious nature makes it likely for individual giants to strike out on their own to escape a tribal rival and come into contact with groups of adventurers. Frost giants are good choices for players who like barbarian characters or Vikings and want something a little more out
+CR Special × 4 1 Feat, 2 slams 1d4, +3 natural armor, energy vulnerability, berserk
 
-nity takes effect early, leaving only reach and the ability to throw rocks as ranged weapons, neither of which is particularly unusual for a creature of their size and Hit Dice. The Hit Dice and ability scores increase from 1st level to the final ECL of 18. Frost giants are so powerful that they have an ability score increase at almost every level, which makes a frost giant attractive even though it
+2 +2 Str, spell resistance
 
-speaking firmly and persuasively to the golem, which requires a successful Charisma check (DC 19) and can be attempted every round. It takes 1 minute of rest by the golem to reset the golem’s berserk chance to 0%.
+2 Feat, 2 slams 1d6, +4 natural armor
 
-golem gains spell resistance equal to its class level + 10.
+3 —
 
-becomes immune to all spells, spell-like abilities, and supernatural abilities (except fire, cold, and electricity effects, as described in the Energy Vulnerability entry). This ability supersedes the golem’s spell resistance ability.
+3 +2 Str, +5 natural armor
 
-Giant (Cold)
+3 DR 5/+1
 
-of the ordinary.
+4 2 slams 1d8, +6 natural armor
 
-doesn’t gain the feats or special abilities of a fighter or other martial class.
+4 Feat, +2 Str, +2 Int
+
+5 Magic immunity, +7 natural armor
+
+5 2 slams 1d10
+
+6 +2 Str, +8 natural armor
+
+6 2 slams 2d6, +2 Int
+
+6 +9 natural armor
+
+7 Feat, +2 Str, 2 slams 2d8, Large size, reach 10 ft.
+
+7 +10 natural armor
+
+is a cumulative 1% chance each round that the spirit that gives it a semblance of life goes berserk. The uncontrolled golem goes on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to spread more destruction. A golem stops berserking when it has no creatures or appropriate objects within its line of sight. The golem’s creator, if within 60 feet, can try to regain control by speaking firmly and persuasively to the golem, which requires a successful Charisma check (DC 19) and can be attempted every round. It takes 1 minute of rest by the golem to reset the golem’s berserk chance to 0%.
+
+Spell Resistance (Ex): Starting at 2nd level, a flesh golem gains spell resistance equal to its class level + 10.
+
+Magic Immunity (Su): At 9th level, a flesh golem becomes immune to all spells, spell-like abilities, and supernatural abilities (except fire, cold, and electricity effects, as described in the Energy Vulnerability entry). This ability supersedes the golem’s spell resistance ability.
+
+FROST GIANT Giant (Cold) Like fire giants, frost giants are big, strong, and mean. Unlike fire giants, they are reckless and wantonly destructive, more likely to fight as a loose horde than in strict military formation. Their rebellious nature makes it likely for individual giants to strike out on their own to escape a tribal rival and come into contact with groups of adventurers. Frost giants are good choices for players who like barbarian characters or Vikings and want something a little more out of the ordinary.
+
+Frost giants have few special abilities. Their cold immunity takes effect early, leaving only reach and the ability to throw rocks as ranged weapons, neither of which is particularly unusual for a creature of their size and Hit Dice. The Hit Dice and ability scores increase from 1st level to the final ECL of 18. Frost giants are so powerful that they have an ability score increase at almost every level, which makes a frost giant attractive even though it doesn’t gain the feats or special abilities of a fighter or other martial class.
 
 Racial Traits
 
@@ -9688,14 +9618,14 @@ Most of a ghoul’s power comes from the fact that it is undead. On top of the s
 
 Table A–22: The Ghoul
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) |
-| 2nd | 1d12 | +0 | +0 | +0 | +2 | — |
-| 3rd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
-| 4th | 2d12 | +1 | +0 | +0 | +3 | — |
-| 5th | 2d12 | +1 | +0 | +0 | +3 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) | × 4 1 | Feat, +1 natural armor, bite 1d4, +2 turn resistance |
+| 2nd | 1d12 | +0 | +0 | +0 | +2 | — | 1 | 2 claws 1d3, paralysis (1 minute), +2 Dex, +2 Cha |
+| 3rd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod | 1 | +2 natural armor, +2 Int, +2 Wis |
+| 4th | 2d12 | +1 | +0 | +0 | +3 | — | 1 | Bite 1d6, paralysis (1d6+2 minutes), +2 Cha |
+| 5th | 2d12 | +1 | +0 | +0 | +3 | — | 1 | Create spawn, +2 Dex, +2 Wis |
 
 Racial Traits
 
@@ -9724,51 +9654,117 @@ Create Spawn (Su): Any humanoid slain by a 5th-level ghoul rises as a 5th-level 
 
 A ghoul can control a number of spawn equal to its HD × 2. If it creates a spawn that causes it to exceed this limit, the spawn longest under its control is released.
 
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, +1 natural armor, bite 1d4, +2 turn resistance |
-| 1 | 2 claws 1d3, paralysis (1 minute), +2 Dex, +2 Cha |
-| 1 | +2 natural armor, +2 Int, +2 Wis |
-| 1 | Bite 1d6, paralysis (1d6+2 minutes), +2 Cha |
-| 1 | Create spawn, +2 Dex, +2 Wis |
+GREEN HAG Monstrous Humanoid (Aquatic) Smaller than (but of comparable power to) the annis hag, the green hag prefers swampy, wet environments where it can take advantage of its ability to breathe water. Green hags, too, can blend in with humanoid civilizations, and they may join an adventuring party in disguise to further their own goals. Slightly weaker than an annis in terms of melee ability, a green hag still is a formidable combatant and has even more magic than its larger cousin. Green hags are good choices for players who want a monstrous witch character that eventually multiclasses into a spellcasting class.
 
-| GREEN | HAG |  |  |  |  |  | Knowledge (any one, chosen at 1st level) (Int), Listen (Wis), |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Monstrous |  | Humanoid (Aquatic) |  |  |  |  | Profession (Wis), and Spot (Wis). |
-| Smaller<br>green hag<br>take<br>too, can<br>join an<br>goals.<br>ity, a green<br>more<br>choices<br>that | than (but<br>prefers<br>advantage<br>blend in<br>adventuring<br>Slightly<br>hag<br>magic than<br>for players<br>eventually | of comparable<br>swampy, wet<br>of its ability to<br>with humanoid<br>party in<br>weaker than an<br>still is a formidable<br>its larger<br>who want a<br>multiclasses into | power<br>breathe<br>disguise<br>annis<br>cousin.<br>a | to) the<br>environments<br>water.<br>civilizations,<br>to<br>in terms<br>combatant<br>Green<br>monstrous<br>spellcasting | annis<br>and<br>further<br>of<br>and<br>hags<br>witch<br>class. | hag, the<br>where it can<br>Green hags,<br>they may<br>their own<br>melee abil-<br>has even<br>are good<br>character | Class Features<br>All of the following are class features of the green hag mon-<br>ster class.<br>Weapon and Armor Proficiency: Green hags are profi-<br>cient with all simple weapons but not with armor or<br>shields.<br>Aquatic Subtype: Green hags can breathe water or air<br>equally well.<br>Feats: A green hag receives one feat at 1st level and addi- |
-| The<br>melee attacks, low natural armor, and access to its weakest<br>spell-like abilities. Over time the attacks grow more power-<br>ful, the natural armor increases, and greater spell-like abili-<br>ties are gained. In the middle of the level progression, a<br>green hag<br>inducing<br>score | green hag<br>gains<br>ability.<br>increases, | monster class<br>limited spell<br>The highest<br>boost natural | starts<br>resistance<br>levels<br>armor, | with<br>and<br>round<br>and | relatively<br>its<br>out<br>grant its | weak<br>weakness-<br>its ability<br>last feat. | bonus.<br>Lesser Green Hag Powers (Sp): A green hag can use the<br>following abilities the indicated number of times per day:<br>change self, dancing lights, ghost sound, and pass without trace. A |
-| Racial Traits |  |  |  |  |  |  | green hag’s caster level is equal to its Hit Dice from class |
-| • Starting<br>hags are | Ability<br>smart | Score Adjustments:<br>and cunning. |  | +2 Int, | +2 | Wis. Green | levels.<br>Greater Green Hag Powers (Sp): Beginning at 3rd level, |
-| • Speed:<br>feet.<br>move | Green<br>Like any<br>through | hag land speed<br>creature with a<br>the water at | is<br>swim<br>that | 30 feet,<br>speed,<br>speed | swim<br>green<br>without | speed 30<br>hags can<br>making | a green hag can use the following abilities the indicated<br>number of times per day: invisibility, tongues, and water<br>breathing. A green hag’s caster level is equal to its Hit Dice |
-| Swim<br>checks<br>and can<br>can use<br>swim | checks,<br>to<br>always<br>the<br>in a | they have a<br>perform some special<br>take 10 when<br>run action while<br>straight line. | +8<br>making | racial<br>action or<br>Swim<br>swimming, | bonus<br>avoid<br>provided | on Swim<br>a hazard,<br>checks. They<br>they | from class levels.<br>Weakness (Su): Starting at 4th level, a green hag can<br>weaken a foe by making a melee touch attack. The affected<br>opponent must succeed on a Fortitude save (DC 10 + 1/2<br>green hag’s HD from class levels + green hag’s Cha modi- |
-| • Darkvision: |  | Green hags can | see in | the dark | up | to 90 feet. | fier) or take the indicated amount of Strength damage. |
-| • Mimicry:<br>any | Green<br>animal | hags can<br>found near their | imitate<br>lairs. | the | sounds | of almost | Spell Resistance (Ex): A green hag of 7th level or higher<br>has spell resistance equal to 4 + its class level. |
-| • Automatic |  | Languages: Common |  | and Giant. |  |  |  |
-| • Favored<br>for a | Class:<br>green hag | Green hag. The<br>are fighter, | best<br>cleric, | and wizard. | multiclassing | choices | GRIFFON<br>Magical Beast |
-|  |  |  |  |  |  |  | Griffons fly. They bear riders. They fight well, with all the |
-| Class Skills |  |  |  |  |  |  | advantages of an eagle and the ferocity of a lion. It takes an |
-| The green<br>skill) are | hag’s | class skills (and<br>Concentration (Con), | the | key<br>Craft (Int), | ability<br>Hide | for each<br>(Dex), | unusual player to accept a lesser role as a steed, exceptional<br>though a griffon may be. It takes an even more determined |
-| Table A–23: | The | Green Hag |  |  |  |  |  |
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) × | 4 1 Feat, aquatic subtype, 2 claws 1d3, +2 natural armor,<br>lesser green hag powers 1/day |
-| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int mod | 1 +2 Str’ |
-| 3rd | 3d8 | +3 | +1 | +3 | +3 | 2 + Int mod | 2 Feat, lesser green hag powers at will,<br>greater green hag powers 1/day |
-| 4th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int mod | 2 Weakness (1d4 Str) |
-| 5th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int mod | 2 +2 Str |
-| 6th | 5d8 | +5 | +1 | +4 | +4 | — | 2 +5 natural armor, greater green hag powers at will |
-| 7th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int mod | 3 Feat, weakness (1d6 Str), spell resistance |
-| 8th | 6d8 | +6/+1 | +2 | +5 | +5 | — | 3 Claws 1d4, +2 Str |
-| 9th | 7d8 | +7/+2 | +2 | +5 | +5 | 2 + Int mod | 3 +8 natural armor |
-| 10th | 7d8 | +7/+2 | +2 | +5 | +5 | — | 4 Weakness (2d4 Str) |
-| 11th | 8d8 | +8/+3 | +2 | +6 | +6 | 2 + Int mod | 4 +2 Str |
-| 12th | 8d8 | +8/+3 | +2 | +6 | +6 | — | 4 +2 Dex, +11 natural armor |
-| 13th | 9d8 | +9/+4 | +3 | +6 | +6 | 2 + Int mod | 5 Feat |
-| 14th | 9d8 | +9/+4 | +3 | +6 | +6 | — | 5 +2 Con |
+The green hag monster class starts with relatively weak melee attacks, low natural armor, and access to its weakest spell-like abilities. Over time the attacks grow more powerful, the natural armor increases, and greater spell-like abilities are gained. In the middle of the level progression, a green hag gains limited spell resistance and its weaknessinducing ability. The highest levels round out its ability score increases, boost natural armor, and grant its last feat.
 
-tional ones at 3rd, 7th, and 13th level. After 14th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Racial Traits
 
-Claws: The green hag has two claw attacks that are natural weapons dealing the indicated damage plus Strength
+- Starting Ability Score Adjustments: +2 Int, +2 Wis. Green hags are smart and cunning.
+- Speed: Green hag land speed is 30 feet, swim speed 30 feet. Like any creature with a swim speed, green hags can move through the water at that speed without making Swim checks, they have a +8 racial bonus on Swim checks to perform some special action or avoid a hazard, and can always take 10 when making Swim checks. They can use the run action while swimming, provided they swim in a straight line.
+- Darkvision: Green hags can see in the dark up to 90 feet.
+- Mimicry: Green hags can imitate the sounds of almost any animal found near their lairs.
+- Automatic Languages: Common and Giant.
+- Favored Class: Green hag. The best multiclassing choices for a green hag are fighter, cleric, and wizard.
+
+Class Skills The green hag’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Hide (Dex), Table A–23: The Green Hag
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) |
+| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int mod |
+| 3rd | 3d8 | +3 | +1 | +3 | +3 | 2 + Int mod |
+| 4th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int mod |
+| 5th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int mod |
+| 6th | 5d8 | +5 | +1 | +4 | +4 | — |
+| 7th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int mod |
+| 8th | 6d8 | +6/+1 | +2 | +5 | +5 | — |
+| 9th | 7d8 | +7/+2 | +2 | +5 | +5 | 2 + Int mod |
+| 10th | 7d8 | +7/+2 | +2 | +5 | +5 | — |
+| 11th | 8d8 | +8/+3 | +2 | +6 | +6 | 2 + Int mod |
+| 12th | 8d8 | +8/+3 | +2 | +6 | +6 | — |
+| 13th | 9d8 | +9/+4 | +3 | +6 | +6 | 2 + Int mod |
+| 14th | 9d8 | +9/+4 | +3 | +6 | +6 | — |
+
+Knowledge (any one, chosen at 1st level) (Int), Listen (Wis), Profession (Wis), and Spot (Wis).
+
+Class Features All of the following are class features of the green hag monster class.
+
+Weapon and Armor Proficiency: Green hags are proficient with all simple weapons but not with armor or shields.
+
+Aquatic Subtype: Green hags can breathe water or air equally well.
+
+Feats: A green hag receives one feat at 1st level and additional ones at 3rd, 7th, and 13th level. After 14th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+
+Claws: The green hag has two claw attacks that are natural weapons dealing the indicated damage plus Strength bonus.
+
+Lesser Green Hag Powers (Sp): A green hag can use the following abilities the indicated number of times per day: change self, dancing lights, ghost sound, and pass without trace. A green hag’s caster level is equal to its Hit Dice from class levels.
+
+Greater Green Hag Powers (Sp): Beginning at 3rd level, a green hag can use the following abilities the indicated number of times per day: invisibility, tongues, and water breathing. A green hag’s caster level is equal to its Hit Dice from class levels.
+
+Weakness (Su): Starting at 4th level, a green hag can weaken a foe by making a melee touch attack. The affected opponent must succeed on a Fortitude save (DC 10 + 1/2 green hag’s HD from class levels + green hag’s Cha modifier) or take the indicated amount of Strength damage.
+
+Spell Resistance (Ex): A green hag of 7th level or higher has spell resistance equal to 4 + its class level.
+
+GRIFFON Magical Beast Griffons fly. They bear riders. They fight well, with all the advantages of an eagle and the ferocity of a lion. It takes an unusual player to accept a lesser role as a steed, exceptional though a griffon may be. It takes an even more determined
+
+CR Special × 4 1 Feat, aquatic subtype, 2 claws 1d3, +2 natural armor, lesser green hag powers 1/day
+
+<table>
+<tr>
+<td>1</td>
+<td>+2 Str’</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Feat, lesser green hag powers at will,<br>greater green hag powers 1/day</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Weakness (1d4 Str)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>+2 Str</td>
+</tr>
+<tr>
+<td>2</td>
+<td>+5 natural armor, greater green hag powers at will</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Feat, weakness (1d6 Str), spell resistance</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Claws 1d4, +2 Str</td>
+</tr>
+<tr>
+<td>3</td>
+<td>+8 natural armor</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Weakness (2d4 Str)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+2 Str</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+2 Dex, +11 natural armor</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Feat</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+2 Con</td>
+</tr>
+</table>
 
 character to break that mold and form more equal relationships, yet still befriend, and sometimes serve as a steed for, another character.
 
@@ -9797,19 +9793,21 @@ Feats: A griffon receives one feat at 1st level and addi-
 
 Table A–24: The Griffon tional ones at 3rd and 7th level. After 10th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d10 | +1 | +2 | +2 | +0 | (2 + Int mod) |
-| 2nd | 2d10 | +2 | +3 | +3 | +0 | 2 + Int mod |
-| 3rd | 3d10 | +3 | +3 | +3 | +1 | 2 + Int mod |
-| 4th | 4d10 | +4 | +4 | +4 | +1 | 2 + Int mod |
-| 5th | 5d10 | +5 | +4 | +4 | +1 | 2 + Int mod |
-| 6th | 5d10 | +5 | +4 | +4 | +1 | — |
-| 7th | 6d10 | +6 | +5 | +5 | +2 | 2 + Int mod |
-| 8th | 6d10 | +6 | +5 | +5 | +2 | — |
-| 9th | 7d10 | +7 | +5 | +5 | +2 | 2 + Int mod |
-| 10th | 7d10 | +7 | +5 | +5 | +2 | — |
+carrying limits are one-half of those of Medium-size
+
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d10 | +1 | +2 | +2 | +0 | (2 + Int mod) | × 4 1 | Feat, bite 1d6, +2 natural armor, scent 10 ft. |
+| 2nd | 2d10 | +2 | +3 | +3 | +0 | 2 + Int mod | 1 | +2 Str, +2 Dex, +3 natural armor |
+| 3rd | 3d10 | +3 | +3 | +3 | +1 | 2 + Int mod | 2 | Feat, fly 50 ft. (average), 2 claws 1d4 |
+| 4th | 4d10 | +4 | +4 | +4 | +1 | 2 + Int mod | 2 | +2 Str, +2 Con, +4 natural armor, pounce |
+| 5th | 5d10 | +5 | +4 | +4 | +1 | 2 + Int mod | 3 | +2 Wis, scent 20 ft., bite 1d8 |
+| 6th | 5d10 | +5 | +4 | +4 | +1 | — | 3 | +2 Str, +2 Con, rake |
+| 7th | 6d10 | +6 | +5 | +5 | +2 | 2 + Int mod | 3 | Feat,+5 natural armor |
+| 8th | 6d10 | +6 | +5 | +5 | +2 | — | 4 | +2 Str, +2 Dex, bite 2d6 |
+| 9th | 7d10 | +7 | +5 | +5 | +2 | 2 + Int mod | 4 | Scent 30 ft., fly 80 ft. (average) |
+| 10th | 7d10 | +7 | +5 | +5 | +2 | — | 4 | Large size (face 10 ft.), +2 Con, +6 natural armor |
 
 Bite: The griffon has a bite attack that is a natural weapon dealing the indicated damage plus Strength bonus.
 
@@ -9826,30 +9824,17 @@ The greatest disadvantage to playing grigs is their low Hit Dice. Even a 4th-lev
 Racial Traits
 
 - Starting Ability Score Adjustments: –6 Str, +6 Dex. Grigs are physically weak but incredibly agile.
-- Tiny: As Tiny creatures, grigs gain a +2 size bonus to Armor Class, a +2 size bonus on attack rolls, and a +8 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and carrying limits are one-half of those of Medium-size
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, bite 1d6, +2 natural armor, scent 10 ft. |
-| 1 | +2 Str, +2 Dex, +3 natural armor |
-| 2 | Feat, fly 50 ft. (average), 2 claws 1d4 |
-| 2 | +2 Str, +2 Con, +4 natural armor, pounce |
-| 3 | +2 Wis, scent 20 ft., bite 1d8 |
-| 3 | +2 Str, +2 Con, rake |
-| 3 | Feat,+5 natural armor |
-| 4 | +2 Str, +2 Dex, bite 2d6 |
-| 4 | Scent 30 ft., fly 80 ft. (average) |
-| 4 | Large size (face 10 ft.), +2 Con, +6 natural armor |
+- Tiny: As Tiny creatures, grigs gain a +2 size bonus to Armor Class, a +2 size bonus on attack rolls, and a +8 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and
 
 Table A–25: The Grig
 
-|  | Hit Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- |
-| Level | Dice Bonus | Save | Save | Save | Points |
-| 1st | 1/2 d6 +0 | +0 | +2 | +2 (6 | + Int mod) |
-| 2nd | 1/2 d6 +0 | +0 | +2 | +2 | — |
-| 3rd | 1/2 d6 +0 | +0 | +2 | +2 | — |
-| 4th<br>characters. Grigs have a face of 2 1/2 feet by 2 1/2 feet and<br>a reach of 0 feet, which means they must enter an oppo-<br>nent’s square to attack in melee combat and draw an<br>attack of opportunity when doing so. | 1/2 d6 +0 | +0 | +2 | +2 | — |
+|  | Hit Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1/2 d6 +0 | +0 | +2 | +2 (6 | + Int mod) | × 4 1 | Feat, spell-like abilities 1/day, spell resistance |
+| 2nd | 1/2 d6 +0 | +0 | +2 | +2 | — | 1 | Fly 40 ft. (poor), +2 Wis, Dodge |
+| 3rd | 1/2 d6 +0 | +0 | +2 | +2 | — | 1 | +1 natural armor, +2 Dex, +2 Con |
+| 4th<br>characters. Grigs have a face of 2 1/2 feet by 2 1/2 feet and<br>a reach of 0 feet, which means they must enter an oppo-<br>nent’s square to attack in melee combat and draw an<br>attack of opportunity when doing so. | 1/2 d6 +0 | +0 | +2 | +2 | — | 1 | +2 Cha, +2 natural armor, spell-like abilities 3/day,<br>attune fiddle |
 
 - Speed: Grig land speed is 20 feet, fly speed 20 feet (poor).
 - Low-Light Vision: Grigs can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.
@@ -9870,13 +9855,6 @@ Spell-Like Abilities: A grig can use these spell-like abilities the indicated nu
 Spell Resistance (Ex): A grig has spell resistance equal to its class level + 13.
 
 Attune Fiddle (Su): Using a process similar to crafting a magic item, a 4th-level grig with a fiddle appropriate to its size can spend one day attuning that instrument to itself and its natural magic. Once the fiddle is attuned, the grig may invoke a special magic. When the fiddler plays, any nonsprite within 30 feet of the instrument must succeed on a Will save (DC 15) or be affected as though by Otto’s irresistible dance as long as the playing continues. The fiddle cannot be used in this manner by anyone else, and if separated from the grig for more than a week, it must undergo the attunement process again. Only grigs who have chosen “fiddle” as a type of performance with the Perform skill can attune a fiddle in this manner.
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, spell-like abilities 1/day, spell resistance |
-| 1 | Fly 40 ft. (poor), +2 Wis, Dodge |
-| 1 | +1 natural armor, +2 Dex, +2 Con |
-| 1 | +2 Cha, +2 natural armor, spell-like abilities 3/day,<br>attune fiddle |
 
 HAMATULA (DEVIL) Outsider (Evil, Lawful) Hamatulas, sometimes called barbed devils, are tough and strong. Gifted with many spell-like abilities and powerful melee attacks, they are used as guardians and patrol troops by the most powerful devils. Roughly humanoid in appearance, they can disguise themselves as unusually large humans, half-orcs, or tieflings. Hamatulas make good fighters and clerics, and are a good choice for players who want to play a character resembling the traditional form of a devil. Most of this monster’s abilities are physical, so the monster class is based on an advancement of its attack and defensive abilities, flavored with its more unusual powers at levels where comparable spells become available to standard-race classes. Its level adjustment is only +5, so it does not suffer greatly compared to fighters, particularly when taking into account its strong ability score modifiers, unusual attack forms, and defenses such as damage reduction. The capstone of this class is the ability to use teleport without error at will, making the hamatula a good scout, spy, or hit-and-run fighter.
 
@@ -10456,12 +10434,13 @@ MAGMIN Elemental (Fire) Made from molten rock, magmins are mischievous elemental
 
 Table A–33: The Magmin
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d8 | +0 | +0 | +2 | +0 (2 | + Int mod) |
-| 2nd | 1d8 | +0 | +0 | +2 | +0 | — |
-| 3rd | 1d8 | +0 | +0 | +2 | +0 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +0 | +0 | +2 | +0 (2 | + Int mod) | × 4 1 | Feat, fire subtype, +2 natural armor,<br>burning touch 1d4 fire |
+| 2nd | 1d8 | +0 | +0 | +2 | +0 | — |  |  |
+|  |  |  |  |  |  |  | 2 | Fiery aura (5 ft., 1 point), melt weapons |
+| 3rd | 1d8 | +0 | +0 | +2 | +0 | — | 2 | Burning touch 1d6 fire, combustion, DR 5/+1 |
 
 | 4th | 2d8 | +1 | +0 | +3 | +0 | 2 + Int |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10490,12 +10469,6 @@ Class Skills The magmin’s class skills (and the key ability for each skill) ar
 Class Features All of the following are class features of the magmin monster class.
 
 Weapon and Armor Proficiency: Magmins are not proficient with any weapons, armor, or shields.
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, fire subtype, +2 natural armor,<br>burning touch 1d4 fire |
-| 2 | Fiery aura (5 ft., 1 point), melt weapons |
-| 2 | Burning touch 1d6 fire, combustion, DR 5/+1 |
 
 | 3 | Fiery aura (10 ft., 1d3 fire) |
 | --- | --- |
@@ -10536,85 +10509,171 @@ SW
 
 Table A–34: The Medusa
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) × | 4 1 Feat, snakes 1d4, poison (1 Str, 2 Str) |
-| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int mod | 1 +2 Int, +1 natural armor |
-| 3rd | 2d8 | +2 | +0 | +3 | +3 | — | 1 +2 Con |
-| 4th | 3d8 | +3 | +1 | +3 | +3 | 2 + Int mod | 2 Feat, snakes 1d4, poison (1d4 Str, 2d4 Str) |
-| 5th | 3d8 | +3 | +1 | +3 | +3 | — | 2 +2 Dex, +2 natural armor |
-| 6th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int mod | 3 Petrifying gaze (1/day, active, 10 feet) |
-| 7th | 4d8 | +4 | +1 | +4 | +4 | — | 4 +2 Wis, +3 natural armor |
-| 8th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int mod | 5 Petrifying gaze (3/day, active, 30 feet) |
-| 9th | 5d8 | +5 | +1 | +4 | +4 | — | 6 +2 Cha, poison (1d6 Str, 2d6 Str) |
-| 10th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int mod | 7 Feat, petrifying gaze (unlimited, standard, 30 feet) |
-| Class Skills |  |  |  |  |  | the | mind flayer character is a match for the standard mind |
-| The medusa’s<br>are Bluff<br>(Dex), | class<br>(Cha),<br>Profession | skills (and the<br>Craft (Int), Disguise<br>(Wis), and Spot | key<br>(Wis). | ability for<br>(Cha), | each<br>Move | skills)<br>Silently that | flayer. A mind flayer has a number of abilities to disperse to<br>point, but its mind blast is a trademark ability that is<br>introduced as soon as possible. The ability first appears at |
-|  |  |  |  |  |  | 4th | level, but is limited in its uses per day, with a lower save |
-| Class Features |  |  |  |  |  | DC, | and affecting only a single target. One by one, those |
-| All of the<br>ster class. | following | are class | features | of the | medusa | mon- |  |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d8 | +1 | +0 | +2 | +2 | (2 + Int mod) |
+| 2nd | 2d8 | +2 | +0 | +3 | +3 | 2 + Int |
+| 3rd | 2d8 | +2 | +0 | +3 | +3 | — |
+| 4th | 3d8 | +3 | +1 | +3 | +3 | 2 + Int |
+| 5th | 3d8 | +3 | +1 | +3 | +3 | — |
+| 6th | 4d8 | +4 | +1 | +4 | +4 | 2 + Int |
+| 7th | 4d8 | +4 | +1 | +4 | +4 | — |
+| 8th | 5d8 | +5 | +1 | +4 | +4 | 2 + Int |
+| 9th | 5d8 | +5 | +1 | +4 | +4 | — |
+| 10th | 6d8 | +6/+1 | +2 | +5 | +5 | 2 + Int |
+
+Class Skills The medusa’s class skills (and the key ability for each skills) are Bluff (Cha), Craft (Int), Disguise (Cha), Move Silently (Dex), Profession (Wis), and Spot (Wis).
+
+Class Features All of the following are class features of the medusa monster class.
 
 Weapon and Armor Proficiency: Medusas are proficient with all simple weapons and with shortbows but not with armor or shields.
 
 Feats: A medusa receives two feats at 1st level and additional ones at 4th and 10th level. After 10th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
-Snakes: The medusa has a snake-hair attack that is a natural weapon dealing the indicated damage plus 1/2 Strength bonus. The snakes always attack as one unit (the medusa cannot direct half of its snakes to attack one crea- Racial Traits ture and half another).
+Snakes: The medusa has a snake-hair attack that is a natural weapon dealing the indicated damage plus 1/2 Strength bonus. The snakes always attack as one unit (the medusa cannot direct half of its snakes to attack one creature and half another).
 
-Poison (Ex): A medusa’s snake attack injects the target are intelligent creatures, albeit with an alien mindset. with poison (Fort DC 10 + 1/2 medusa’s HD from class levels + medusa’s Con modifier). The poison deals the indicated primary and secondary damage.
+Poison (Ex): A medusa’s snake attack injects the target with poison (Fort DC 10 + 1/2 medusa’s HD from class levels + medusa’s Con modifier). The poison deals the indicated primary and secondary damage.
 
-Petrifying Gaze (Su): Beginning at 6th level, a medusa flayers prefer to communicate telepathically. gains the ability to petrify targets with its gaze. Unlike a fully developed gaze attack, a young medusa can use this choices for a mind flayer are wizard and sorcerer. ability only once per day and can only use it as an active attack against a single target within 10 feet. At 8th level its Class Skills range extends to 30 feet, and the medusa can use its gaze in this manner up to three times per day. At 10th level its gaze attack fully matures, and it can use it at will. Targets of the gaze may resist with a Fortitude save (DC 10 + 1/2 medusa’s HD from class levels + medusa’s Cha modifier).
+Petrifying Gaze (Su): Beginning at 6th level, a medusa gains the ability to petrify targets with its gaze. Unlike a fully developed gaze attack, a young medusa can use this ability only once per day and can only use it as an active attack against a single target within 10 feet. At 8th level its range extends to 30 feet, and the medusa can use its gaze in this manner up to three times per day. At 10th level its gaze attack fully matures, and it can use it at will. Targets of the gaze may resist with a Fortitude save (DC 10 + 1/2 medusa’s HD from class levels + medusa’s Cha modifier).
 
-MIND FLAYER Class Features Aberration Mind flayers, like drow and driders, have a long history of terrorizing adventurers and heroes who dare to intrude Weapon and Armor Proficiency: A mind flayer has no within the deep reaches of the underworld. These aberrations rip the brains from their foes. As if that were not Feats: A mind flayer receives one feat at 1st level and enough, the mind flayer triply earns its name with psionic powers and with mind blasts that can reduce foes to quivering inactivity.
+MIND FLAYER Aberration Mind flayers, like drow and driders, have a long history of terrorizing adventurers and heroes who dare to intrude within the deep reaches of the underworld. These aberrations rip the brains from their foes. As if that were not enough, the mind flayer triply earns its name with psionic powers and with mind blasts that can reduce foes to quivering inactivity.
 
-The mind flayer’s level adjustment is very high (+7), so Tentacles: A mind flayer uses its four facial tentacles for most of the monster class involves reaching a point where restraints fall away until the character deals its 3d4 rounds of stunning, in a cone, at will. The rest of the mind flayer’s spell-like psionic powers appear in order of their spell levels from lowest to highest.
+The mind flayer’s level adjustment is very high (+7), so most of the monster class involves reaching a point where
+
+CR Special × 4 1 Feat, snakes 1d4, poison (1 Str, 2 Str) mod
+
+mod
+
+mod
+
+mod
+
+mod
+
+the mind flayer character is a match for the standard mind flayer. A mind flayer has a number of abilities to disperse to that point, but its mind blast is a trademark ability that is introduced as soon as possible. The ability first appears at 4th level, but is limited in its uses per day, with a lower save DC, and affecting only a single target. One by one, those restraints fall away until the character deals its 3d4 rounds of stunning, in a cone, at will. The rest of the mind flayer’s spell-like psionic powers appear in order of their spell levels from lowest to highest.
 
 The choice for mind flayer advancement is mostly moot, unless the campaign extends itself to epic levels beyond 20th. In that case, the old mind flayer tradition of wizardry is the best path for most mind flayers to pursue. With a +8 bonus to Intelligence, a mind flayer character given time and experience to develop its abilities can make a formidable archmage, and its spells would be very difficult to resist.
 
-The mind flayer’s class skills (and the key ability for each skills) are Bluff (Cha), Concentration (Con), Craft (Int), Intimidate (Cha), Knowledge (any two, chosen at 1st level) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis),
+Racial Traits
 
-- Starting Ability Score Adjustments: +2 Int. Mind flayers
+- Starting Ability Score Adjustments: +2 Int. Mind flayers are intelligent creatures, albeit with an alien mindset.
 - Speed: Mind flayer land speed is 30 feet.
 - Darkvision: Mind flayers can see in the dark up to 60 feet.
-- Automatic Languages: Undercommon. However, mind
-- Favored Class: Mind flayer. The best multiclassing
+- Automatic Languages: Undercommon. However, mind flayers prefer to communicate telepathically.
+- Favored Class: Mind flayer. The best multiclassing choices for a mind flayer are wizard and sorcerer.
 
-and Spot (Wis).
+Class Skills The mind flayer’s class skills (and the key ability for each skills) are Bluff (Cha), Concentration (Con), Craft (Int), Intimidate (Cha), Knowledge (any two, chosen at 1st level) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), and Spot (Wis).
 
-All of the following are class features of the mind flayer monster class.
+Class Features All of the following are class features of the mind flayer monster class.
 
-proficiency with weapons, armor, or shields.
+Weapon and Armor Proficiency: A mind flayer has no proficiency with weapons, armor, or shields.
 
-additional ones at 5th and 11th level. After 15th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Feats: A mind flayer receives one feat at 1st level and additional ones at 5th and 11th level. After 15th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
-eating, but it also becomes adept at using them to attack
+Tentacles: A mind flayer uses its four facial tentacles for eating, but it also becomes adept at using them to attack
+
+1 +2 Int, +1 natural armor 1 +2 Con 2 Feat, snakes 1d4, poison (1d4 Str, 2d4 Str) 2 +2 Dex, +2 natural armor 3 Petrifying gaze (1/day, active, 10 feet) 4 +2 Wis, +3 natural armor 5 Petrifying gaze (3/day, active, 30 feet) 6 +2 Cha, poison (1d6 Str, 2d6 Str) 7 Feat, petrifying gaze (unlimited, standard, 30 feet)
 
 Table A–35: The Mind Flayer
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points | CR Special |
-| 1st | 1d8 | +0 | +0 | +0 | +2 | (2 + Int mod) × | 4 1 Feat, 2 tentacles 1d4, +1 natural armor |
-| 2nd | 1d8 | +0 | +0 | +0 | +2 | — | 1 +2 Str, telepathy 10 ft. |
-| 3rd | 2d8 | +1 | +0 | +0 | +3 | 2 + Int mod | 2 +2 Wis, psionics (detect thoughts, levitate) |
-| 4th | 2d8 | +1 | +0 | +0 | +3 | — | 2 +2 Con, mind blast 1/day (1 creature, 1d4 rounds) |
-| 5th | 3d8 | +2 | +1 | +1 | +3 | 2 + Int mod | 3 +2 Int, 3 tentacles 1d4, psionics (suggestion),<br>telepathy 60 ft., feat |
-| 6th | 3d8 | +2 | +1 | +1 | +3 | — | 3 +2 Dex, spell resistance, +2 natural armor |
-| 7th | 4d8 | +3 | +1 | +1 | +4 | 2 + Int mod | 4 +2 Cha, psionics (charm monster) |
-| 8th | 4d8 | +3 | +1 | +1 | +4 | — | 4 Improved grab, mind blast 3/day (10-ft. cone,<br>1d4 rounds) |
-| 9th | 5d8 | +3 | +1 | +1 | +4 | 2 + Int mod | 5 +2 Int, 4 tentacles 1d4, telepathy 100 ft. |
-| 10th | 5d8 | +3 | +1 | +1 | +4 | — | 5 +2 Wis, +3 natural armor |
-| 11th | 6d8 | +4 | +2 | +2 | +5 | 2 + Int mod | 6 Feat, +2 Cha, mind blast 3/day (30-ft. cone,<br>1d4 rounds) |
-| 12th | 6d8 | +4 | +2 | +2 | +5 | — | 6 Extract, psionics (plane shift 1/day),<br>mind blast 3/day (30-ft. cone, 2d4 rounds) |
-| 13th | 7d8 | +5 | +2 | +2 | +5 | 2 + Int mod | 7 +2 Int, +2 Dex |
-| 14th | 7d8 | +5 | +2 | +2 | +5 | — | 7 +2 Wis, mind blast at will (60-ft. cone, 3d4 rounds) |
-| 15th<br>creatures<br>weapons<br>modifier.<br>tacles<br>combat | 8d8<br>in<br>and<br>A mind<br>in combat<br>situation. | +6/+1<br>combat. Its<br>deal the indicated<br>flayer that<br>is still able to | +2<br>tentacles<br>cannot<br>use | +2<br>are<br>damage<br>use<br>them | +6<br>natural<br>plus<br>all four<br>to eat | 2 + Int mod<br>melee<br>Strength<br>of its ten-<br>in a non- | 8 +2 Cha, psionics (astral projection, plane shift)<br>Extract (Ex): A mind flayer of 12th level or higher that<br>begins its turn with all four tentacles attached and makes a<br>successful grapple check automatically extracts the oppo-<br>nent’s brain, instantly killing that creature (unless it has<br>multiple brains or can function without its brain). |
-| must hit<br>tacle<br>head).<br>flayer<br>single<br>with a<br>bonus<br>the first | Improved<br>a Small,<br>attack (or<br>If the grab<br>may attempt<br>grapple<br>single<br>to oppose<br>that is | Grab (Ex): To use<br>Medium-size,<br>a Huge creature<br>is successful,<br>to attach its<br>check. The target<br>grapple check, but<br>this check for<br>attached to the | this<br>or<br>if it<br>on its<br>can<br>the<br>each<br>target. | ability,<br>Large<br>can<br>next<br>remaining<br>escape<br>mind<br>of its | a mind<br>creature<br>reach the<br>action<br>tentacles<br>all the<br>flayer<br>tentacles | flayer<br>with a ten-<br>creature’s<br>the mind<br>with a<br>tentacles<br>gets a +2<br>beyond | MUMMY<br>Undead<br>Undead monsters can be tough to adapt to a setting, but the<br>story that they bring with them often makes it worth the<br>extra effort. What could bring a mummy to abandon its<br>eternal vigilance and take up the career of a traveling<br>adventurer? The mummy character must answer that ques-<br>tion. Is it vengeance, the pursuit of a grave robber or dese- |
-| telepathy<br>pathically | Telepathy<br>at the<br>with | (Su): Starting at<br>indicated range.<br>any creature in | 2nd<br>It<br>range | level, a<br>may<br>that | mind<br>communicate<br>has a | flayer gains<br>tele-<br>language. | crator of the dead? Is it the suddenly recovered memory of<br>the life long past? Alternatively, does this creature of the<br>dead, of all of the things that prowl the night, seek to ends |
-| acquires<br>abilities<br>these<br>class<br>level + | Psionics (Sp):<br>psionic<br>may be<br>abilities<br>levels. The<br>mind | Beginning<br>abilities. Unless<br>used at will. The<br>is equal to the<br>save DC for<br>flayer’s Charisma | at 3rd<br>mind<br>psionics<br>modifier. | level,<br>otherwise<br>effective<br>flayer’s | a mind<br>sorcerer<br>Hit<br>effects is | flayer<br>indicated, the<br>level for<br>Dice from<br>10 + spell | its years of service to negative powers? Does it long to be<br>human once more, or simply to end its suffering in pursuit<br>of something more noble?<br>The mummy has in its repertoire despair, mummy rot,<br>improved ability scores, natural armor, and its very status as<br>an undead creature. The undead status comes first, and |
-| Mind<br>create<br>mind | Blast (Sp):<br>a blast of<br>blast can | Beginning at<br>mental energy.<br>attempt a Will | 4th<br>A<br>save | level, a<br>creature<br>(DC 10 | mind<br>attacked<br>+ 1/2 | flayer can<br>by a<br>medusa’s | because of this type advantage, the mummy must wait for<br>several levels to acquire any special abilities. What is fre-<br>quently the most feared aspect of an encounter with a hos- |
-| HD<br>being<br>against<br>effect<br>level, its<br>out from<br>and the<br>mind<br>tures in<br>stunned | from class<br>stunned.<br>only one<br>lasts for<br>mind<br>the<br>duration<br>flayer can<br>a 60-foot<br>for 3d4 | levels + medusa’s<br>Initially this<br>creature within<br>1d4 rounds. As<br>blast affects all<br>mind flayer, the<br>of the effect<br>use its mind blast<br>cone, and<br>rounds. | ability<br>10<br>a<br>creatures<br>ability<br>at<br>those | Cha<br>is usable<br>feet,<br>mind<br>in a<br>is<br>lengthens.<br>will.<br>that fail | modifier)<br>once<br>and the<br>flayer<br>cone<br>usable more<br>At 14th<br>It affects<br>their | to avoid<br>per day<br>stunned<br>advances in<br>extending<br>often,<br>level, a<br>all crea-<br>saves are | tile mummy, its supernatural rotting disease, does not play<br>much into the effectiveness of a player character mummy.<br>While PCs must deal with long-term consequences such as<br>diseases and curses, the typical monster won’t be alive long<br>enough for the disease to matter—or if it is, it’s only be-<br>cause the player characters have met an untimely end. The<br>mummy’s despair, on the other hand, is much more useful,<br>even if it is troublesome for companions to deal with its par-<br>alyzing visage each morning.<br>The mummy’s ability scores encourage it down the path |
-| Spell<br>flayer | Resistance<br>gains spell | (Ex):<br>resistance equal | Beginning<br>to | at<br>10 + its | 6th level,<br>class | a mind<br>level. | of any character class that does not rely on Dexterity or<br>Intelligence. Sorcerer, cleric, and fighter are the most likely |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
+| --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d8 | +0 | +0 | +0 | +2 | (2 + Int mod) |
+| 2nd | 1d8 | +0 | +0 | +0 | +2 | — |
+| 3rd | 2d8 | +1 | +0 | +0 | +3 | 2 + Int mod |
+| 4th | 2d8 | +1 | +0 | +0 | +3 | — |
+| 5th | 3d8 | +2 | +1 | +1 | +3 | 2 + Int mod |
+| 6th | 3d8 | +2 | +1 | +1 | +3 | — |
+| 7th | 4d8 | +3 | +1 | +1 | +4 | 2 + Int mod |
+| 8th | 4d8 | +3 | +1 | +1 | +4 | — |
+| 9th | 5d8 | +3 | +1 | +1 | +4 | 2 + Int mod |
+| 10th | 5d8 | +3 | +1 | +1 | +4 | — |
+| 11th | 6d8 | +4 | +2 | +2 | +5 | 2 + Int mod |
+| 12th | 6d8 | +4 | +2 | +2 | +5 | — |
+| 13th | 7d8 | +5 | +2 | +2 | +5 | 2 + Int mod |
+| 14th | 7d8 | +5 | +2 | +2 | +5 | — |
+| 15th<br>creatures in combat. Its tentacles are natural melee<br>weapons and deal the indicated damage plus Strength<br>modifier. A mind flayer that cannot use all four of its ten-<br>tacles in combat is still able to use them to eat in a non-<br>combat situation. | 8d8 | +6/+1 | +2 | +2 | +6 | 2 + Int mod |
+
+Improved Grab (Ex): To use this ability, a mind flayer must hit a Small, Medium-size, or Large creature with a tentacle attack (or a Huge creature if it can reach the creature’s head). If the grab is successful, on its next action the mind flayer may attempt to attach its remaining tentacles with a single grapple check. The target can escape all the tentacles with a single grapple check, but the mind flayer gets a +2 bonus to oppose this check for each of its tentacles beyond the first that is attached to the target.
+
+Telepathy (Su): Starting at 2nd level, a mind flayer gains telepathy at the indicated range. It may communicate telepathically with any creature in range that has a language.
+
+Psionics (Sp): Beginning at 3rd level, a mind flayer acquires psionic abilities. Unless otherwise indicated, the abilities may be used at will. The effective sorcerer level for these abilities is equal to the mind flayer’s Hit Dice from class levels. The save DC for psionics effects is 10 + spell level + mind flayer’s Charisma modifier.
+
+Mind Blast (Sp): Beginning at 4th level, a mind flayer can create a blast of mental energy. A creature attacked by a mind blast can attempt a Will save (DC 10 + 1/2 medusa’s HD from class levels + medusa’s Cha modifier) to avoid being stunned. Initially this ability is usable once per day against only one creature within 10 feet, and the stunned effect lasts for 1d4 rounds. As a mind flayer advances in level, its mind blast affects all creatures in a cone extending out from the mind flayer, the ability is usable more often, and the duration of the effect lengthens. At 14th level, a mind flayer can use its mind blast at will. It affects all creatures in a 60-foot cone, and those that fail their saves are stunned for 3d4 rounds.
+
+Spell Resistance (Ex): Beginning at 6th level, a mind flayer gains spell resistance equal to 10 + its class level.
+
+CR Special × 4 1 Feat, 2 tentacles 1d4, +1 natural armor
+
+<table>
+<tr>
+<td>1</td>
+<td>+2 Str, telepathy 10 ft.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>+2 Wis, psionics (detect thoughts, levitate)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>+2 Con, mind blast 1/day (1 creature, 1d4 rounds)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>+2 Int, 3 tentacles 1d4, psionics (suggestion),<br>telepathy 60 ft., feat</td>
+</tr>
+<tr>
+<td>3</td>
+<td>+2 Dex, spell resistance, +2 natural armor</td>
+</tr>
+<tr>
+<td>4</td>
+<td>+2 Cha, psionics (charm monster)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Improved grab, mind blast 3/day (10-ft. cone,<br>1d4 rounds)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+2 Int, 4 tentacles 1d4, telepathy 100 ft.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+2 Wis, +3 natural armor</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Feat, +2 Cha, mind blast 3/day (30-ft. cone,<br>1d4 rounds)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Extract, psionics (plane shift 1/day),<br>mind blast 3/day (30-ft. cone, 2d4 rounds)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>+2 Int, +2 Dex</td>
+</tr>
+<tr>
+<td>7</td>
+<td>+2 Wis, mind blast at will (60-ft. cone, 3d4 rounds)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>+2 Cha, psionics (astral projection, plane shift)</td>
+</tr>
+</table>
+
+Extract (Ex): A mind flayer of 12th level or higher that begins its turn with all four tentacles attached and makes a successful grapple check automatically extracts the opponent’s brain, instantly killing that creature (unless it has multiple brains or can function without its brain).
+
+MUMMY Undead Undead monsters can be tough to adapt to a setting, but the story that they bring with them often makes it worth the extra effort. What could bring a mummy to abandon its eternal vigilance and take up the career of a traveling adventurer? The mummy character must answer that question. Is it vengeance, the pursuit of a grave robber or desecrator of the dead? Is it the suddenly recovered memory of the life long past? Alternatively, does this creature of the dead, of all of the things that prowl the night, seek to ends its years of service to negative powers? Does it long to be human once more, or simply to end its suffering in pursuit of something more noble?
+
+The mummy has in its repertoire despair, mummy rot, improved ability scores, natural armor, and its very status as an undead creature. The undead status comes first, and because of this type advantage, the mummy must wait for several levels to acquire any special abilities. What is frequently the most feared aspect of an encounter with a hostile mummy, its supernatural rotting disease, does not play much into the effectiveness of a player character mummy. While PCs must deal with long-term consequences such as diseases and curses, the typical monster won’t be alive long enough for the disease to matter—or if it is, it’s only because the player characters have met an untimely end. The mummy’s despair, on the other hand, is much more useful, even if it is troublesome for companions to deal with its paralyzing visage each morning.
+
+The mummy’s ability scores encourage it down the path of any character class that does not rely on Dexterity or Intelligence. Sorcerer, cleric, and fighter are the most likely
 
 Table A–36: The Mummy
 
@@ -10679,13 +10738,13 @@ The advantage of beginning play as a fey creature lies mostly in the number of s
 
 Table A–37: The Nixie
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d6 | +0 | +0 | +2 | +2 (6 | + Int mod) |
-| 2nd | 1d6 | +0 | +0 | +2 | +2 | — |
-| 3rd | 1d6 | +0 | +0 | +2 | +2 | — |
-| 4th | 1d6 | +0 | +0 | +2 | +2 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d6 | +0 | +0 | +2 | +2 (6 | + Int mod) | × 4 1 | Spell-like abilities (water breathing 1/day), feat |
+| 2nd | 1d6 | +0 | +0 | +2 | +2 | — | 1 | Int +2, Dex +2, spell-like abilities (charm person 1/day) |
+| 3rd | 1d6 | +0 | +0 | +2 | +2 | — | 1 | Wis +2, Dodge |
+| 4th | 1d6 | +0 | +0 | +2 | +2 | — | 1 | Cha +2, spell-like abilities (charm person 3/day), SR 16 |
 
 Racial Traits
 
@@ -10708,24 +10767,17 @@ Feats: A nixie receives one feat at 1st level. It gains Dodge as a bonus feat at
 
 Spell-Like Abilities: A nixie can use the indicated spelllike abilities the indicated number of times per day. Its caster level for water breathing is its class level +2. All other spell-like abilities have a caster level of the nixie’s class level.
 
-| CR | Special |
-| --- | --- |
-| × 4 1 | Spell-like abilities (water breathing 1/day), feat |
-| 1 | Int +2, Dex +2, spell-like abilities (charm person 1/day) |
-| 1 | Wis +2, Dodge |
-| 1 | Cha +2, spell-like abilities (charm person 3/day), SR 16 |
-
 Table A–38: The Ogre
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d8 | +0 | +2 | +0 | +0 | (2 + Int mod) |
-| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int mod |
-| 3rd | 3d8 | +2 | +3 | +1 | +1 | 2 + Int mod |
-| 4th | 3d8 | +2 | +3 | +1 | +1 | — |
-| 5th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int mod |
-| 6th | 4d8 | +3 | +4 | +1 | +1 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d8 | +0 | +2 | +0 | +0 | (2 + Int mod) | × 4 1 | Feat, +3 natural armor |
+| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int mod | 1 | +2 Str, +2 Con |
+| 3rd | 3d8 | +2 | +3 | +1 | +1 | 2 + Int mod | 1 | Feat, +4 natural armor |
+| 4th | 3d8 | +2 | +3 | +1 | +1 | — | 1 | +2 Str, +2 Con |
+| 5th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int mod | 2 | Large size, reach 10 ft., +2 Str, –2 Dex |
+| 6th | 4d8 | +3 | +4 | +1 | +1 | — | 2 | +2 Str, +5 natural armor |
 
 OGRE Giant Ogres stand out as physically powerful combatants, even if they lack sophistication. Yet style and grace are something that an ogre character seldom needs. The ogre proves its worth in single combat and to a party of adventurers in almost every encounter, dealing out terrible punishment to its enemies—and that’s in addition to its naturally repellent odor.
 
@@ -10743,15 +10795,6 @@ Cha. An ogre is physically powerful but dumb as a post, and severely lacking in 
 - Favored Class: Ogre. The best multiclassing choices for an ogre are fighter and barbarian. Training in more than a single additional class is difficult for their uncomplicated minds to accept.
 
 MERROW Merrow (aquatic ogres) live in freshwater lakes and rivers. Merrow use all information from the ogre class, with the following changes: They have a swim speed of 40 feet, can breathe water as well as air, and are proficient with the longspear instead of the greatclub.
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, +3 natural armor |
-| 1 | +2 Str, +2 Con |
-| 1 | Feat, +4 natural armor |
-| 1 | +2 Str, +2 Con |
-| 2 | Large size, reach 10 ft., +2 Str, –2 Dex |
-| 2 | +2 Str, +5 natural armor |
 
 Class Skills The ogre’s class skills (and the key ability for each skills) are Climb (Str), Craft (Int), Listen (Wis), Profession (Int), and Spot (Wis).
 
@@ -10947,41 +10990,26 @@ ing chaos, detect good, detect evil, detect law, entangle, and invisibil- Table 
 | Level | Dice | Bonus Save Save Save Points |
 | 1st | 1d8 | +1 +2 +2 +2 (8 + Int mod) |
 
-| 2nd | 1d8 | +1 | +2 | +2 | +2 | — |
-| --- | --- | --- | --- | --- | --- | --- |
-| 3rd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |
-| 4th | 2d8 | +2 | +3 | +3 | +3 | — |
-| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod |
-| 6th | 3d8 | +3 | +3 | +3 | +3 | — |
-| 7th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod |
-| 8th | 4d8 | +4 | +4 | +4 | +4 | — |
-| 9th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod |
-| 10th | 5d8 | +5 | +4 | +4 | +4 | — |
-| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod |
-| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — |
-| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod |
-| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — |
+|  |  |  |  |  |  |  | CR | Special |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | × 4 1 | Feat, subtypes (evil, lawful), 2 claws 1d4,<br>alternate form 1/day (1 hour), vulnerable to blessed<br>crossbow bolts |
+| 2nd | 1d8 | +1 | +2 | +2 | +2 | — | 2 | Spells, bite 1d6, +2 Int |
+| 3rd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod | 2 | +2 Str, detect thoughts 1/day |
+| 4th | 2d8 | +2 | +3 | +3 | +3 | — | 3 | Alternate form 3/day (2 hours), spell immunity (1st) |
+| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod | 4 | Feat, +2 Dex |
+| 6th | 3d8 | +3 | +3 | +3 | +3 | — | 5 | Detect thoughts 3/day, spell immunity (2nd) |
+| 7th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod | 5 | +2 Con, +2 Wis |
+| 8th | 4d8 | +4 | +4 | +4 | +4 | — | 6 | DR 10/+2, alternate form at will, spell immunity (3rd) |
+| 9th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod | 6 | +2 Cha, detect thoughts at will |
+| 10th | 5d8 | +5 | +4 | +4 | +4 | — | 7 | +2 Dex, spell immunity (4th) |
+| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod | 7 | Feat, spell immunity (5th) |
+| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 8 | +2 Con, spell immunity (6th) |
+| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod | 8 | +2 Cha, spell immunity (7th) |
+| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — | 9 | DR 15/+3, spell immunity (8th) |
 
 Said to be the very embodiment of evil, rakshasas are malevolent and manipulative. They are the masterminds of
 
 make up for that. The class’s most significant ability is its
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, subtypes (evil, lawful), 2 claws 1d4,<br>alternate form 1/day (1 hour), vulnerable to blessed<br>crossbow bolts |
-| 2 | Spells, bite 1d6, +2 Int |
-| 2 | +2 Str, detect thoughts 1/day |
-| 3 | Alternate form 3/day (2 hours), spell immunity (1st) |
-| 4 | Feat, +2 Dex |
-| 5 | Detect thoughts 3/day, spell immunity (2nd) |
-| 5 | +2 Con, +2 Wis |
-| 6 | DR 10/+2, alternate form at will, spell immunity (3rd) |
-| 6 | +2 Cha, detect thoughts at will |
-| 7 | +2 Dex, spell immunity (4th) |
-| 7 | Feat, spell immunity (5th) |
-| 8 | +2 Con, spell immunity (6th) |
-| 8 | +2 Cha, spell immunity (7th) |
-| 9 | DR 15/+3, spell immunity (8th) |
 
 immunity to most spells, which starts out at very low power but climbs rapidly in the highest levels of the class.
 
@@ -11172,19 +11200,19 @@ Racial Traits
 
 Table A–44: The Shadow magic missile, or damage dealt by a ghost touch weapon. Incorporeal creatures move in any direction (including up or down) at will. They do not need to walk on the ground. Incorporeal creatures can pass through solid objects at will, although they cannot see when their eyes are within solid matter. The physical attacks of incorporeal creatures ignore material armor, even magic armor, unless it is made of force (such as mage armor or bracers of defense) or has the ghost touch special ability. Incorporeal creatures pass through and operate in water as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Corporeal creatures cannot trip or grapple incorporeal creatures. Incorporeal creatures have no weight and do not set off traps that are triggered by weight. Incorporeal creatures do not leave footprints, have no scent, and make no noise unless they manifest, and even then they only make noise intentionally. An incorporeal creature has no natural armor but has a deflection bonus to AC equal to its Charisma modifier (or at least +1).
 
-|  | Hit | Base Attack | Fort | Ref | Will | Skill |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save | Points |
-| 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) |
-| 2nd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod |
-| 3rd | 2d12 | +1 | +0 | +0 | +3 | — |
-| 4th | 2d12 | +1 | +0 | +0 | +3 | — |
-| 5th | 3d12 | +1 | +1 | +1 | +3 | 4 + Int mod |
-| 6th | 3d12 | +1 | +1 | +1 | +3 | — |
-| 7th | 3d12 | +1 | +1 | +1 | +3 | — |
-| 8th | 3d12 | +1 | +1 | +1 | +3 | — |
-| 9th | 3d12 | +1 | +1 | +1 | +3 | — |
-| 10th | 3d12 | +1 | +1 | +1 | +3 | — |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points | CR | Special |
+| 1st | 1d12 | +0 | +0 | +0 | +2 | (4 + Int mod) | × 4 1 | Feat, incorporeal touch (1 Str) |
+| 2nd | 2d12 | +1 | +0 | +0 | +3 | 4 + Int mod | 1 | — |
+| 3rd | 2d12 | +1 | +0 | +0 | +3 | — | 1 | +2 Wis |
+| 4th | 2d12 | +1 | +0 | +0 | +3 | — | 2 | +2 Dex |
+| 5th | 3d12 | +1 | +1 | +1 | +3 | 4 + Int mod | 2 | Feat, incorporeal touch (1d4 Str) |
+| 6th | 3d12 | +1 | +1 | +1 | +3 | — | 2 | Create spawn (HD × 1) |
+| 7th | 3d12 | +1 | +1 | +1 | +3 | — | 3 | +2 turn resistance |
+| 8th | 3d12 | +1 | +1 | +1 | +3 | — | 3 | Create spawn (HD × 1 1/2) |
+| 9th | 3d12 | +1 | +1 | +1 | +3 | — | 3 | Incorporeal touch (1d6 Str) |
+| 10th | 3d12 | +1 | +1 | +1 | +3 | — | 3 | Create spawn (HD × 2) |
 
 - Speed: Shadows fly at a speed of 40 ft. (good).
 - Darkvision: Shadows can see in the dark up to 60 feet.
@@ -11202,19 +11230,6 @@ Feats: A shadow receives one feat at 1st level and another one at 5th level. Aft
 Incorporeal Touch: A shadow has an incorporeal touch attack that is a natural weapon that deals the indicated amount of temporary Strength damage.
 
 Create Spawn (Su): Any humanoid reduced to Strength 0 by a shadow of 6th level or higher rises as a shadow of the same level as the master in 1d4 rounds. Such a spawn is under the command of the shadow that created it and remains enslaved until its master’s death.
-
-| CR | Special |
-| --- | --- |
-| × 4 1 | Feat, incorporeal touch (1 Str) |
-| 1 | — |
-| 1 | +2 Wis |
-| 2 | +2 Dex |
-| 2 | Feat, incorporeal touch (1d4 Str) |
-| 2 | Create spawn (HD × 1) |
-| 3 | +2 turn resistance |
-| 3 | Create spawn (HD × 1 1/2) |
-| 3 | Incorporeal touch (1d6 Str) |
-| 3 | Create spawn (HD × 2) |
 
 At 6th level, a shadow can control a number of spawn Class Skills equal to its HD. This limit goes up to HD × 1 1/2 at 8th level and HD × 2 at 10th level. If a shadow creates a spawn that causes it to exceed this limit, the spawn longest under its control is released. On reaching Large size, a stone giant takes a –4 size
 
@@ -11993,307 +12008,192 @@ Template Creature Type: If a template changes the base creature’s type, this c
 
 Table A–54: Monsters Compiled by Name
 
-|  |  |  | Level | Starting |  |  |  |  |  |  | Good |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Name | Type | HD | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha | Save |
-| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 | +4 | +4 | +4 | +2 | +4 | Fort, Ref |
-| Athach | Aberration | 14d8 | +5 | 19 | +16 | +2 | +10 | –4 | +2 | –4 | Will |
-| Azer | Outsider | 2d8 | +4 | 6 | +2 | +2 | +2 | +2 | +2 | –2 | All |
-| Barghest | Outsider | 6d8 | +6 | 12 | +6 | +4 | +2 | +4 | +4 | +4 | All |
-| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 | +4 | +4 | +8 | +8 | +8 | All |
-| Belker | Elemental | 7d8 | +5 | 12 | +4 | +10 | +2 | –4 | +0 | +0 | Ref |
-| Bugbear | Humanoid | 3d8 | +1 | 4 | +4 | +2 | +2 | +0 | +0 | –2 | Ref |
-| Celestial |  |  |  |  |  |  |  |  |  |  |  |
-| Astral deva | Outsider | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 | +8 | +10 | All |
-| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 | +6 | +2 | +4 | +6 | +6 | All |
-| Ghaele (eladrin) | Outsider | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 | +6 | +6 | All |
-| Hound archon | Outsider | 6d8 | +5 | 11 | +4 | +0 | +0 | +0 | +2 | +2 | All |
-| Trumpet archon | Outsider | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 | +6 | +6 | All |
-| Centaur | Monst. hum. | 4d8 | +2 | 6 | +8 | +4 | +4 | –2 | +2 | +0 | Ref, Will |
-| Demon |  |  |  |  |  |  |  |  |  |  |  |
-| Dretch | Outsider | 2d8 | +3 | 5 | +0 | +0 | +0 | –6 | +0 | +0 | All |
-| Quasit | Outsider | 3d8 | +5 | 8 | –2 | +6 | +0 | +0 | +2 | +0 | All |
-| Succubus | Outsider | 6d8 | +6 | 12 | +2 | +2 | +2 | +6 | +4 | +10 | All |
-| Vrock | Outsider | 8d8 | +8 | 16 | +8 | +4 | +6 | +4 | +4 | +2 | All |
-| Devil |  |  |  |  |  |  |  |  |  |  |  |
-| Barbazu | Outsider | 6d8 | +6 | 12 | +4 | +0 | +2 | –4 | +0 | +0 | All |
-| Erinyes | Outsider | 6d8 | +7 | 13 | +4 | +2 | +2 | +4 | +4 | +10 | All |
-| Hamatula | Outsider | 9d8 | +5 | 14 | +6 | +0 | +2 | +2 | +4 | +0 | All |
-| Imp | Outsider | 3d8 | +4 | 7 | +0 | +6 | +0 | +0 | +2 | +0 | All |
-| Kyton | Outsider | 8d8 | +6 | 14 | +2 | +0 | +2 | –4 | +0 | +2 | All |
-| Osyluth | Outsider | 5d8 | +7 | 12 | +10 | +0 | +4 | +4 | +4 | +4 | All |
-| Doppelganger | Monst. hum. | 4d8 | +4 | 8 | +2 | +2 | +2 | +2 | +4 | +2 | All |
-| Drider | Aberration | 6d8 | +4 | 10 | +4 | +4 | +6 | +4 | +6 | +6 | Will |
-| Elemental, air |  |  |  |  |  |  |  |  |  |  |  |
-| Large | Elemental | 8d8 | +6 | 14 | +4 | +14 | +6 | –4 | +0 | +0 | Ref |
-| Medium | Elemental | 4d8 | +4 | 8 | +2 | +10 | +4 | –6 | +0 | +0 | Ref |
-| Small | Elemental | 2d8 | +4 | 6 | +0 | +6 | +0 | –6 | +0 | +0 | Ref |
-| Elemental, earth |  |  |  |  |  |  |  |  |  |  |  |
-| Large | Elemental | 8d8 | +5 | 13 | +14 | –2 | +8 | –4 | +0 | +0 | Fort |
-| Medium | Elemental | 4d8 | +4 | 8 | +10 | –2 | +6 | –6 | +0 | +0 | Fort |
-| Small | Elemental | 2d8 | +4 | 6 | +6 | –2 | +2 | –6 | +0 | +0 | Fort |
-| Elemental, fire |  |  |  |  |  |  |  |  |  |  |  |
-| Large | Elemental | 8d8 | +6 | 14 | +4 | +10 | +6 | –4 | +0 | +0 | Ref |
-| Medium | Elemental | 4d8 | +4 | 8 | +2 | +6 | +4 | –6 | +0 | +0 | Ref |
-| Small | Elemental | 2d8 | +4 | 6 | +0 | +2 | +0 | –6 | +0 | +0 | Ref |
-| Elemental, water |  |  |  |  |  |  |  |  |  |  |  |
-| Large | Elemental | 8d8 | +5 | 13 | +10 | +4 | +8 | –4 | +0 | +0 | Fort |
-| Medium | Elemental | 4d8 | +4 | 8 | +6 | +2 | +6 | –6 | +0 | +0 | Fort |
-| Small | Elemental | 2d8 | +4 | 6 | +4 | +0 | +2 | –6 | +0 | +0 | Fort |
+|  |  |  | Level | Starting |  |  |  |  |  |  | Good | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha | Save |  |  |  |  |  |  |
+| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 | +4 | +4 | +4 | +2 | +4 | Fort, Ref | +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
+|  |  |  |  |  |  |  |  |  |  |  |  | +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
+| Athach | Aberration | 14d8 | +5 | 19 | +16 | +2 | +10 | –4 | +2 | –4 | Will |  |  |  |  |  |  |
+| Azer | Outsider | 2d8 | +4 | 6 | +2 | +2 | +2 | +2 | +2 | –2 | All | +2 | +3 | +3 | +3 | +6 (8 + Int mod) × 5 | 1 Intermediate |
+| Barghest | Outsider | 6d8 | +6 | 12 | +6 | +4 | +2 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
+| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 | +4 | +4 | +8 | +8 | +8 | All | +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
+| Belker | Elemental | 7d8 | +5 | 12 | +4 | +10 | +2 | –4 | +0 | +0 | Ref | +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
+| Bugbear | Humanoid | 3d8 | +1 | 4 | +4 | +2 | +2 | +0 | +0 | –2 | Ref | +2 | +1 | +3 | +1 | +3 (2 + Int mod) × 6 | 2 Introductory |
+| Celestial |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +12 | +8 | +8 | +8 | +15 (8 + Int mod) × 15 | 4 Advanced |
+| Astral deva | Outsider | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 | +8 | +10 | All |  |  |  |  |  |  |
+| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 | +6 | +2 | +4 | +6 | +6 | All | +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 5 Advanced |
+| Ghaele (eladrin) | Outsider | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 | +6 | +6 | All | +10 | +7 | +7 | +7 | +8 (8 + Int mod) × 13 | 4 Advanced |
+| Hound archon | Outsider | 6d8 | +5 | 11 | +4 | +0 | +0 | +0 | +2 | +2 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Trumpet archon | Outsider | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 | +6 | +6 | All | +12 | +8 | +8 | +8 | +14 (8 + Int mod) × 15 | 5 Advanced |
+| Centaur | Monst. hum. | 4d8 | +2 | 6 | +8 | +4 | +4 | –2 | +2 | +0 | Ref, Will | +3 | +1 | +4 | +4 | +2 (2 + Int mod) × 7 | 2 Introductory |
+| Demon |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 5 | 1 Advanced |
+| Dretch | Outsider | 2d8 | +3 | 5 | +0 | +0 | +0 | –6 | +0 | +0 | All |  |  |  |  |  |  |
+| Quasit | Outsider | 3d8 | +5 | 8 | –2 | +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| Succubus | Outsider | 6d8 | +6 | 12 | +2 | +2 | +2 | +6 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Vrock | Outsider | 8d8 | +8 | 16 | +8 | +4 | +6 | +4 | +4 | +2 | All | +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
+| Devil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
+| Barbazu | Outsider | 6d8 | +6 | 12 | +4 | +0 | +2 | –4 | +0 | +0 | All |  |  |  |  |  |  |
+| Erinyes | Outsider | 6d8 | +7 | 13 | +4 | +2 | +2 | +4 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Hamatula | Outsider | 9d8 | +5 | 14 | +6 | +0 | +2 | +2 | +4 | +0 | All | +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
+| Imp | Outsider | 3d8 | +4 | 7 | +0 | +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| Kyton | Outsider | 8d8 | +6 | 14 | +2 | +0 | +2 | –4 | +0 | +2 | All | +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
+| Osyluth | Outsider | 5d8 | +7 | 12 | +10 | +0 | +4 | +4 | +4 | +4 | All | +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
+| Doppelganger | Monst. hum. | 4d8 | +4 | 8 | +2 | +2 | +2 | +2 | +4 | +2 | All | +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
+| Drider | Aberration | 6d8 | +4 | 10 | +4 | +4 | +6 | +4 | +6 | +6 | Will | +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
+| Elemental, air |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| Large | Elemental | 8d8 | +6 | 14 | +4 | +14 | +6 | –4 | +0 | +0 | Ref |  |  |  |  |  |  |
+| Medium | Elemental | 4d8 | +4 | 8 | +2 | +10 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| Small | Elemental | 2d8 | +4 | 6 | +0 | +6 | +0 | –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| Elemental, earth |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
+| Large | Elemental | 8d8 | +5 | 13 | +14 | –2 | +8 | –4 | +0 | +0 | Fort |  |  |  |  |  |  |
+| Medium | Elemental | 4d8 | +4 | 8 | +10 | –2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
+| Small | Elemental | 2d8 | +4 | 6 | +6 | –2 | +2 | –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +7 (2 + Int mod) × 5 | 1 Advanced |
+| Elemental, fire |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| Large | Elemental | 8d8 | +6 | 14 | +4 | +10 | +6 | –4 | +0 | +0 | Ref |  |  |  |  |  |  |
+| Medium | Elemental | 4d8 | +4 | 8 | +2 | +6 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| Small | Elemental | 2d8 | +4 | 6 | +0 | +2 | +0 | –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| Elemental, water |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
+| Large | Elemental | 8d8 | +5 | 13 | +10 | +4 | +8 | –4 | +0 | +0 | Fort |  |  |  |  |  |  |
+| Medium | Elemental | 4d8 | +4 | 8 | +6 | +2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
+| Small | Elemental | 2d8 | +4 | 6 | +4 | +0 | +2 | –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
 
 ## APPENDIX 2
 
-| BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
-| --- | --- | --- | --- | --- | --- |
-| +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
-| +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
-| +2 | +3 | +3 | +3 | +6 (8 + Int mod) × 5 | 1 Intermediate |
-| +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
-| +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
-| +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
-| +2 | +1 | +3 | +1 | +3 (2 + Int mod) × 6 | 2 Introductory |
-| +12 | +8 | +8 | +8 | +15 (8 + Int mod) × 15 | 4 Advanced |
-| +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 5 Advanced |
-| +10 | +7 | +7 | +7 | +8 (8 + Int mod) × 13 | 4 Advanced |
-| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +12 | +8 | +8 | +8 | +14 (8 + Int mod) × 15 | 5 Advanced |
-| +3 | +1 | +4 | +4 | +2 (2 + Int mod) × 7 | 2 Introductory |
-| +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 5 | 1 Advanced |
-| +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
-| +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
-| +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
-| +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
-| +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
-| +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
-| +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
-| +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
-| +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
-| +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
-| +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +3 | +0 | +0 | +7 (2 + Int mod) × 5 | 1 Advanced |
-| +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
-| +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
-| +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
-| +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
-
 Table A–54: Monsters Compiled by Name (cont.) Level Starting
 
-| Name | Type | HD | Adj. | ECL | Str | Dex |
-| --- | --- | --- | --- | --- | --- | --- |
-| Elf |  |  |  |  |  |  |
-| Aquatic | Humanoid | 1d8 | +0 | 1 | +0 | +2 |
-| Drow | Humanoid | 1d8 | +2 | 3 | +0 | +2 |
-| Gray | Humanoid | 1d8 | +0 | 1 | –2 | +2 |
-| High | Humanoid | 1d8 | +0 | 1 | +0 | +2 |
-| Wild | Humanoid | 1d8 | +0 | 1 | +0 | +2 |
-| Wood | Humanoid | 1d8 | +0 | 1 | +2 | +2 |
-| Ettercap | Aberration | 5d8 | +4 | 9 | +0 | +6 |
-| Ettin | Giant | 10d8 | +5 | 15 | +12 | –2 |
-| Gargoyle | Magical beast | 4d8 | +5 | 9 | +0 | +4 |
-| Genie, djinni | Outsider | 7d8 | +6 | 13 | +8 | +8 |
-| Genie, djinni, noble | Outsider | 10d8 | +10 | 20 | +8 | +8 |
-| Genie, efreeti | Outsider | 10d8 | +9 | 19 | +12 | +6 |
-| Genie, janni | Outsider | 6d8 | +5 | 11 | +6 | +4 |
-| Ghast | Undead | 4d12 | +3 | 7 | +2 | +4 |
-| Ghoul | Undead | 2d12 | +3 | 5 | +2 | +4 |
-| Giant, fire | Giant | 15d8 | +4 | 19 | +20 | –2 |
-| Giant, frost | Giant | 14d8 | +4 | 18 | +18 | –2 |
-| Giant, hill | Giant | 12d8 | +4 | 16 | +14 | –2 |
-| Giant, stone | Giant | 14d8 | +4 | 18 | +16 | +4 |
-| Giant, stone (elder) | Giant | 14d8 | +6 | 20 | +16 | +4 |
-| Gnoll | Humanoid | 2d8 | +1 | 3 | +4 | +0 |
-| Goblin | Humanoid | 1d8 | +0 | 1 | –2 | +2 |
-| Golem, clay (a) | Construct | 11d10 | +8 | 19 | +14 | –2 |
-| Golem, clay (i) | Giant | 11d10 | +8 | 19 | +14 | –2 |
-| Golem, flesh (a) | Construct | 9d10 | +6 | 15 | +10 | –2 |
-| Golem, flesh (i) | Giant | 9d10 | +6 | 15 | +10 | –2 |
-| Golem, stone (a) | Construct | 14d10 | +6 | 20 | +18 | –2 |
-| Golem, stone (i) | Giant | 14d10 | +6 | 20 | +18 | –2 |
-| Gray render | Magical beast | 10d8 | +5 | 15 | +12 | +0 |
-| Griffon | Magical beast | 7d10 | +3 | 10 | +8 | +4 |
-| Grimlock | Monst. hum. | 2d8 | +2 | 4 | +4 | +2 |
-| Hag, annis | Monst. hum. | 7d8 | +5 | 12 | +14 | +2 |
-| Hag, green hag | Monst. hum. | 9d8 | +5 | 14 | +8 | +2 |
-| Hag, sea | Monst. hum. | 3d8 | +5 | 8 | +8 | +2 |
-| Harpy | Monst. hum. | 7d8 | +3 | 10 | +0 | +4 |
-| Hobgoblin | Humanoid | 1d8 | +1 | 2 | +0 | +2 |
-| Homunculus (a) | Construct | 2d10 | +3 | 5 | –2 | +4 |
-| Homunculus (i) | Humanoid | 2d10 | +3 | 5 | –2 | +4 |
-| Kobold | Humanoid | 1/2 d8 | +0 | 1 | –4 | +2 |
-| Kuo-toa | Monst. hum. | 2d8 | +2 | 4 | +2 | +0 |
-| Lamia | Magical beast | 9d10 | +4 | 13 | +0 | +4 |
-| Lillend | Outsider | 7d8 | +6 | 13 | +10 | +6 |
-| Lizardfolk | Humanoid | 2d8 | +1 | 3 | +2 | +0 |
-| Locathah | Humanoid | 2d8 | +1 | 3 | +0 | +2 |
-| Magmin | Elemental | 2d8 | +4 | 6 | –2 | +2 |
-
-| Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat.<br>Armor | Skill<br>Points | Feats Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| –2 | +2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| –2 | +2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| –2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | (As class | 1 Introductory |
-| +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| –2 | –2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 | + Int mod) × 8 | 2 Advanced |
-| +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 | + Int mod) × 13 | 4 Intermediate |
-| +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 | + Int mod) × 7 | 2 Intermediate |
-| +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 | + Int mod) × 10 | 3 Advanced |
-| +4 | +4 | +4 | +4 | All | +9 | +7 | +7 | +7 | +3 (8 | + Int mod) × 13 | 4 Advanced |
-| +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 | + Int mod) × 13 | 4 Advanced |
-| +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 | + Int mod) × 9 | 3 Advanced |
-| — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 | + Int mod) × 7 | 2 Advanced |
-| — | +2 | +4 | +6 | Will | +1 | +0 | +0 | +3 | +2 (4 | + Int mod) × 5 | 1 Advanced |
-| +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 | + Int mod) × 18 | 6 Advanced |
-| +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 | + Int mod) × 17 | 5 Advanced |
-| +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 | + Int mod) ×15 | 5 Intermediate |
-| +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
-| +8 | +0 | +0 | +4 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
-| +2 | –2 | +0 | –2 | Fort | +1 | +3 | +0 | +0 | +1 (2 | + Int mod) × 5 | 1 Introductory |
-| +0 | +0 | +0 | –2 | Fort | +1 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +7<br>+7 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +14 (2<br>+14 (2 | + Int mod) × 14<br>+ Int mod) × 14 | 4 Advanced<br>4 Advanced |
-| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +5<br>+5 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +10 (2<br>+10 (2 | + Int mod) × 12<br>+ Int mod) × 12 | 4 Advanced<br>4 Advanced |
-| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +9<br>+9 | +4<br>(R) | +4<br>+4 | +4<br>+4 | +18 (2<br>+18 (2 | + Int mod) × 17<br>+ Int mod) × 17 | 5 Advanced<br>5 Advanced |
-| +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 | + Int mod) × 13 | 4 Advanced |
-| +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 | + Int mod) × 14 | 3 Advanced |
-| +2 | +0 | –2 | –4 | Ref, Will | +2 | +0 | +3 | +3 | +4 (2 | + Int mod) × 5 | 1 Introductory |
-| +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 | + Int mod) × 10 | 3 Advanced |
-| +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 | + Int mod) × 12 | 4 Advanced |
-| +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 | + Int mod) × 6 | 2 Intermediate |
-| +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 | + Int mod) × 10 | 3 Advanced |
-| +2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
-| —<br>(R) | +0<br>+0 | +2<br>+2 | –4<br>–4 | None<br>None | +3<br>+3 | +0<br>(R) | +0<br>+2 | +0<br>+1 | +0 (2<br>+0 (2 | + Int mod) × 5<br>+ Int mod) × 5 | 1 Advanced<br>1 Advanced |
-| +0 | +0 | +0 | +0 | Will | +1 | +0 | +0 | +2 | +1 | As class | 1 Introductory |
-| +2 | +2 | +4 | –2 | Ref, Will | +2 | +0 | +3 | +3 | +6 (2 | + Int mod) × 5 | 1 Introductory |
-| +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 | + Int mod) × 12 | 4 Intermediate |
-| +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 | + Int mod) × 10 | 3 Advanced |
-| +2 | –2 | +0 | +0 | Ref | +1 | +0 | +3 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +0 | +2 | +2 | +0 | Fort | +1 | +3 | +0 | +0 | +3 (2 | + Int mod) × 5 | 1 Introductory |
-| +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 | + Int mod) × 5 | 1 Advanced |
+|  |  |  |  |  |  |  | Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat.<br>Armor | Skill<br>Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Elf |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Aquatic | Humanoid | 1d8 | +0 | 1 | +0 | +2 |  |  |  |  |  |  |  |  |  |  |  |  |
+| Drow | Humanoid | 1d8 | +2 | 3 | +0 | +2 | –2 | +2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Gray | Humanoid | 1d8 | +0 | 1 | –2 | +2 | –2 | +2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| High | Humanoid | 1d8 | +0 | 1 | +0 | +2 | –2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | (As class | 1 Introductory |
+| Wild | Humanoid | 1d8 | +0 | 1 | +0 | +2 | +0 | –2 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Wood | Humanoid | 1d8 | +0 | 1 | +2 | +2 | –2 | –2 | +0 | –2 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Ettercap | Aberration | 5d8 | +4 | 9 | +0 | +6 | +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 | + Int mod) × 8 | 2 Advanced |
+| Ettin | Giant | 10d8 | +5 | 15 | +12 | –2 | +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 | + Int mod) × 13 | 4 Intermediate |
+| Gargoyle | Magical beast | 4d8 | +5 | 9 | +0 | +4 | +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 | + Int mod) × 7 | 2 Intermediate |
+| Genie, djinni | Outsider | 7d8 | +6 | 13 | +8 | +8 | +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 | + Int mod) × 10 | 3 Advanced |
+| Genie, djinni, noble | Outsider | 10d8 | +10 | 20 | +8 | +8 | +4 | +4 | +4 | +4 | All | +9 | +7 | +7 | +7 | +3 (8 | + Int mod) × 13 | 4 Advanced |
+| Genie, efreeti | Outsider | 10d8 | +9 | 19 | +12 | +6 | +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 | + Int mod) × 13 | 4 Advanced |
+| Genie, janni | Outsider | 6d8 | +5 | 11 | +6 | +4 | +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 | + Int mod) × 9 | 3 Advanced |
+| Ghast | Undead | 4d12 | +3 | 7 | +2 | +4 | — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 | + Int mod) × 7 | 2 Advanced |
+| Ghoul | Undead | 2d12 | +3 | 5 | +2 | +4 | — | +2 | +4 | +6 | Will | +1 | +0 | +0 | +3 | +2 (4 | + Int mod) × 5 | 1 Advanced |
+| Giant, fire | Giant | 15d8 | +4 | 19 | +20 | –2 | +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 | + Int mod) × 18 | 6 Advanced |
+| Giant, frost | Giant | 14d8 | +4 | 18 | +18 | –2 | +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 | + Int mod) × 17 | 5 Advanced |
+| Giant, hill | Giant | 12d8 | +4 | 16 | +14 | –2 | +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 | + Int mod) ×15 | 5 Intermediate |
+| Giant, stone | Giant | 14d8 | +4 | 18 | +16 | +4 | +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
+| Giant, stone (elder) | Giant | 14d8 | +6 | 20 | +16 | +4 | +8 | +0 | +0 | +4 | Fort | +9 | +9 | +4 | +4 | +11 (2 | + Int mod) × 17 | 5 Advanced |
+| Gnoll | Humanoid | 2d8 | +1 | 3 | +4 | +0 | +2 | –2 | +0 | –2 | Fort | +1 | +3 | +0 | +0 | +1 (2 | + Int mod) × 5 | 1 Introductory |
+| Goblin | Humanoid | 1d8 | +0 | 1 | –2 | +2 | +0 | +0 | +0 | –2 | Fort | +1 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Golem, clay (a) | Construct | 11d10 | +8 | 19 | +14 | –2 | —<br>(R) | (R) | +0 | 1* | None | +7 | +3<br>(R) | +3 | +3 | +14 (2 | + Int mod) × 14 | 4 Advanced |
+| Golem, clay (i) | Giant | 11d10 | +8 | 19 | +14 | –2 |  | (R) | +0 | 1* | None | +7 |  | +3 | +3 | +14 (2 | + Int mod) × 14 | 4 Advanced |
+| Golem, flesh (a) | Construct | 9d10 | +6 | 15 | +10 | –2 | —<br>(R) | (R) | +0 | 1* | None | +5 | +3<br>(R) | +3 | +3 | +10 (2 | + Int mod) × 12 | 4 Advanced |
+| Golem, flesh (i) | Giant | 9d10 | +6 | 15 | +10 | –2 |  | (R) | +0 | 1* | None | +5 |  | +3 | +3 | +10 (2 | + Int mod) × 12 | 4 Advanced |
+| Golem, stone (a) | Construct | 14d10 | +6 | 20 | +18 | –2 | —<br>(R) | (R) | +0 | 1* | None | +9 | +4<br>(R) | +4 | +4 | +18 (2 | + Int mod) × 17 | 5 Advanced |
+| Golem, stone (i) | Giant | 14d10 | +6 | 20 | +18 | –2 |  | (R) | +0 | 1* | None | +9 |  | +4 | +4 | +18 (2 | + Int mod) × 17 | 5 Advanced |
+| Gray render | Magical beast | 10d8 | +5 | 15 | +12 | +0 | +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 | + Int mod) × 13 | 4 Advanced |
+| Griffon | Magical beast | 7d10 | +3 | 10 | +8 | +4 | +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 | + Int mod) × 14 | 3 Advanced |
+| Grimlock | Monst. hum. | 2d8 | +2 | 4 | +4 | +2 | +2 | +0 | –2 | –4 | Ref, Will | +2 | +0 | +3 | +3 | +4 (2 | + Int mod) × 5 | 1 Introductory |
+| Hag, annis | Monst. hum. | 7d8 | +5 | 12 | +14 | +2 | +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 | + Int mod) × 10 | 3 Advanced |
+| Hag, green hag | Monst. hum. | 9d8 | +5 | 14 | +8 | +2 | +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 | + Int mod) × 12 | 4 Advanced |
+| Hag, sea | Monst. hum. | 3d8 | +5 | 8 | +8 | +2 | +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 | + Int mod) × 6 | 2 Intermediate |
+| Harpy | Monst. hum. | 7d8 | +3 | 10 | +0 | +4 | +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 | + Int mod) × 10 | 3 Advanced |
+| Hobgoblin | Humanoid | 1d8 | +1 | 2 | +0 | +2 | +2 | +0 | +0 | +0 | Fort | +0 | +2 | +0 | +0 | +0 | As class | 1 Introductory |
+| Homunculus (a) | Construct | 2d10 | +3 | 5 | –2 | +4 | —<br>(R) | +0 | +2 | –4 | None | +3 | +0<br>(R) | +0<br>+2 | +0<br>+1 | +0 (2 | + Int mod) × 5 | 1 Advanced |
+| Homunculus (i) | Humanoid | 2d10 | +3 | 5 | –2 | +4 |  | +0 | +2 | –4 | None | +3 |  |  |  | +0 (2 | + Int mod) × 5 | 1 Advanced |
+| Kobold | Humanoid | 1/2 d8 | +0 | 1 | –4 | +2 | +0 | +0 | +0 | +0 | Will | +1 | +0 | +0 | +2 | +1 | As class | 1 Introductory |
+| Kuo-toa | Monst. hum. | 2d8 | +2 | 4 | +2 | +0 | +2 | +2 | +4 | –2 | Ref, Will | +2 | +0 | +3 | +3 | +6 (2 | + Int mod) × 5 | 1 Introductory |
+| Lamia | Magical beast | 9d10 | +4 | 13 | +0 | +4 | +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 | + Int mod) × 12 | 4 Intermediate |
+| Lillend | Outsider | 7d8 | +6 | 13 | +10 | +6 | +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 | + Int mod) × 10 | 3 Advanced |
+| Lizardfolk | Humanoid | 2d8 | +1 | 3 | +2 | +0 | +2 | –2 | +0 | +0 | Ref | +1 | +0 | +3 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| Locathah | Humanoid | 2d8 | +1 | 3 | +0 | +2 | +0 | +2 | +2 | +0 | Fort | +1 | +3 | +0 | +0 | +3 (2 | + Int mod) × 5 | 1 Introductory |
+| Magmin | Elemental | 2d8 | +4 | 6 | –2 | +2 | +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 | + Int mod) × 5 | 1 Advanced |
 
 ## 2 XIDNEPPA
 
 Table A–54: Monsters Compiled by Name (cont.)
 
-|  |  |  | Level | Starting |  |  |  |  |  |  | Good |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Name | Type | HD | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha | Save |
-| Medusa | Monst. hum. | 6d8 | +4 | 10 | +0 | +4 | +2 | +2 | +2 | +4 | Ref, Will |
-| Mephit, air | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All |
-| Mephit, dust | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All |
-| Mephit, earth | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All |
-| Mephit, fire | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All |
-| Mephit, ice | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All |
-| Mephit, magma | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All |
-| Mephit, ooze | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All |
-| Mephit, salt | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All |
-| Mephit, steam | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All |
-| Mephit, water | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All |
-| Merfolk | Humanoid | 1d8 | +1 | 2 | +0 | +2 | +2 | +0 | +0 | +2 | Fort |
-| Mind flayer | Aberration | 8d8 | +7 | 15 | +2 | +4 | +2 | +8 | +6 | +6 | Will |
-| Minotaur | Monst. hum. | 6d8 | +2 | 8 | +8 | +0 | +4 | –4 | +0 | –2 | Ref, Will |
-| Mummy | Undead | 8d12 | +5 | 13 | +6 | –2 | — | –4 | +4 | +4 | Will |
-| Ogre | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort |
-| Ogre mage | Giant | 5d8 | +7 | 12 | +10 | +0 | +6 | +4 | +4 | +6 | Fort |
-| Ogre, merrow | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort |
-| Orc | Humanoid | 1d8 | +0 | 1 | +4 | +0 | +0 | –2 | –2 | –2 | Fort |
-| Phasm | Aberration<br>(shapechanger) | 5d8 | +7 | 12 | +2 | +4 | +4 | +6 | +4 | +4 | All |
+|  |  |  | Level | Starting |  |  |  |  |  |  | Good | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha | Save |  |  |  |  |  |  |
+| Medusa | Monst. hum. | 6d8 | +4 | 10 | +0 | +4 | +2 | +2 | +2 | +4 | Ref, Will | +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
+| Mephit, air | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, dust | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, earth | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, fire | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, ice | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, magma | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, ooze | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, salt | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, steam | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
+| Mephit, water | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
+| Merfolk | Humanoid | 1d8 | +1 | 2 | +0 | +2 | +2 | +0 | +0 | +2 | Fort | +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
+| Mind flayer | Aberration | 8d8 | +7 | 15 | +2 | +4 | +2 | +8 | +6 | +6 | Will | +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
+| Minotaur | Monst. hum. | 6d8 | +2 | 8 | +8 | +0 | +4 | –4 | +0 | –2 | Ref, Will | +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
+| Mummy | Undead | 8d12 | +5 | 13 | +6 | –2 | — | –4 | +4 | +4 | Will | +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
+| Ogre | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| Ogre mage | Giant | 5d8 | +7 | 12 | +10 | +0 | +6 | +4 | +4 | +6 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
+| Ogre, merrow | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| Orc | Humanoid | 1d8 | +0 | 1 | +4 | +0 | +0 | –2 | –2 | –2 | Fort | +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
+| Phasm | Aberration<br>(shapechanger) | 5d8 | +7 | 12 | +2 | +4 | +4 | +6 | +4 | +4 | All | +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
 
 Planetouched
 
-| Aasimar | Outsider | 1d8 | +1 | 2 | +0 | +0 | +0 | +0 | +2 | +2 | All |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Tiefling | Outsider | 1d8 | +1 | 2 | +0 | +2 | +0 | +2 | +0 | –2 | All |
-| Rakshasa | Outsider | 7d8 | +7 | 14 | +2 | +4 | +6 | +2 | +2 | +6 | All |
-| Sahuagin | Humanoid | 2d8 | +2 | 4 | +4 | +2 | +2 | +4 | +2 | –2 | Fort |
-| Sahuagin (4 arms) | Humanoid | 2d8 | +3 | 5 | +4 | +2 | +2 | +4 | +2 | –2 | Fort |
-| Salamander |  |  |  |  |  |  |  |  |  |  |  |
-| Flamebrother | Outsider | 3d8 | +4 | 7 | +2 | +2 | +2 | +4 | +4 | +2 | All |
-| Satyr | Fey | 5d6 | +2 | 7 | +0 | +2 | +2 | +2 | +2 | +2 | Ref, Will |
-| Shadow | Undead | 3d12 | +7 | 10 | — | +4 | — | –4 | +2 | +2 | Will |
-| Shambling mound | Plant | 8d8 | +6 | 14 | +10 | +0 | +6 | –4 | +0 | –2 | Fort |
-| Skum | Aberration | 2d8 | +3 | 5 | +8 | +2 | +2 | +0 | +0 | –4 | Will |
-| Slaad |  |  |  |  |  |  |  |  |  |  |  |
-| Blue | Outsider | 8d8 | +6 | 14 | +8 | +4 | +6 | –4 | –4 | +0 | All |
-| Gray | Outsider | 10d8 | +6 | 16 | +8 | +2 | +6 | +4 | +4 | +4 | All |
-| Green | Outsider | 9d8 | +7 | 16 | +8 | +2 | +6 | +0 | +0 | +0 | All |
-| Red | Outsider | 7d8 | +6 | 13 | +8 | +2 | +6 | –4 | –4 | –2 | All |
-| Sprite |  |  |  |  |  |  |  |  |  |  |  |
-| Grig | Fey | 1/2 d6 | +3 | 4 | –6 | +8 | +2 | +0 | +2 | +4 | Ref, Will |
-| Nixie | Fey | 1d6 | +3 | 4 | –4 | +6 | +0 | +2 | +2 | +8 | Ref, Will |
-| Pixie | Fey | 1d6 | +4 | 5 | –4 | +8 | +0 | +6 | +4 | +6 | Ref, Will |
-| Treant | Plant | 7d8 | +5 | 12 | +18 | –2 | +10 | +2 | +4 | +2 | Fort |
-| Triton | Outsider | 3d8 | +2 | 5 | +2 | +0 | +2 | +2 | +2 | +0 | All |
-| Troglodyte | Humanoid | 2d8 | +2 | 4 | +0 | –2 | +4 | –2 | +0 | +0 | Fort |
-| Troll | Giant | 6d8 | +5 | 11 | +12 | +4 | +12 | –4 | –2 | –4 | Fort |
+| Aasimar | Outsider | 1d8 | +1 | 2 | +0 | +0 | +0 | +0 | +2 | +2 | All | +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tiefling | Outsider | 1d8 | +1 | 2 | +0 | +2 | +0 | +2 | +0 | –2 | All | +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
+| Rakshasa | Outsider | 7d8 | +7 | 14 | +2 | +4 | +6 | +2 | +2 | +6 | All | +7 | +5 | +5 | +5 | +9 (8 | + Int mod) × 10 | 3 Advanced |
+| Sahuagin | Humanoid | 2d8 | +2 | 4 | +4 | +2 | +2 | +4 | +2 | –2 | Fort | +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| Sahuagin (4 arms) | Humanoid | 2d8 | +3 | 5 | +4 | +2 | +2 | +4 | +2 | –2 | Fort | +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
+| Salamander |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +4 | +3 | +3 | +3 | +7 (8 | + Int mod) × 6 | 2 Intermediate |
+| Flamebrother | Outsider | 3d8 | +4 | 7 | +2 | +2 | +2 | +4 | +4 | +2 | All |  |  |  |  |  |  |  |
+| Satyr | Fey | 5d6 | +2 | 7 | +0 | +2 | +2 | +2 | +2 | +2 | Ref, Will | +2 | +1 | +4 | +4 | +4 (6 | + Int mod) × 8 | 2 Intermediate |
+| Shadow | Undead | 3d12 | +7 | 10 | — | +4 | — | –4 | +2 | +2 | Will | +1 | +1 | +1 | +3 | +0 (4 | + Int mod) × 6 | 2 Advanced |
+| Shambling mound | Plant | 8d8 | +6 | 14 | +10 | +0 | +6 | –4 | +0 | –2 | Fort | +5 | +6 | +2 | +2 | +11 (2 | + Int mod) × 11 | 3 Advanced |
+| Skum | Aberration | 2d8 | +3 | 5 | +8 | +2 | +2 | +0 | +0 | –4 | Will | +1 | +0 | +0 | +3 | +2 (2 | + Int mod) × 5 | 1 Introductory |
+| Slaad |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +7 | +6 | +6 | +6 | +7 (8 | + Int mod) × 11 | 3 Intermediate |
+| Blue | Outsider | 8d8 | +6 | 14 | +8 | +4 | +6 | –4 | –4 | +0 | All |  |  |  |  |  |  |  |
+| Gray | Outsider | 10d8 | +6 | 16 | +8 | +2 | +6 | +4 | +4 | +4 | All | +10 | +7 | +7 | +7 | +11 (8 | + Int mod) × 13 | 4 Intermediate |
+| Green | Outsider | 9d8 | +7 | 16 | +8 | +2 | +6 | +0 | +0 | +0 | All | +8 | +6 | +6 | +6 | +10 (8 | + Int mod) × 12 | 4 Intermediate |
+| Red | Outsider | 7d8 | +6 | 13 | +8 | +2 | +6 | –4 | –4 | –2 | All | +6 | +5 | +5 | +5 | +6 (8 | + Int mod) × 10 | 3 Intermediate |
+| Sprite |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  | +2 | +0 | +2 | +2 | +2 | As class | 1 Intermediate |
+| Grig | Fey | 1/2 d6 | +3 | 4 | –6 | +8 | +2 | +0 | +2 | +4 | Ref, Will |  |  |  |  |  |  |  |
+| Nixie | Fey | 1d6 | +3 | 4 | –4 | +6 | +0 | +2 | +2 | +8 | Ref, Will | +1 | +0 | +2 | +2 | +0 | As class | 1 Intermediate |
+| Pixie | Fey | 1d6 | +4 | 5 | –4 | +8 | +0 | +6 | +4 | +6 | Ref, Will | +1 | +0 | +2 | +2 | +1 | As class | 1 Intermediate |
+| Treant | Plant | 7d8 | +5 | 12 | +18 | –2 | +10 | +2 | +4 | +2 | Fort | +3 | +5 | +2 | +2 | +13 (2 | + Int mod) × 10 | 3 Advanced |
+| Triton | Outsider | 3d8 | +2 | 5 | +2 | +0 | +2 | +2 | +2 | +0 | All | +3 | +3 | +3 | +3 | +6 (8 | + Int mod) × 6 | 2 Intermediate |
+| Troglodyte | Humanoid | 2d8 | +2 | 4 | +0 | –2 | +4 | –2 | +0 | +0 | Fort | +1 | +3 | +0 | +0 | +6 (2 | + Int mod) × 5 | 1 Introductory |
+| Troll | Giant | 6d8 | +5 | 11 | +12 | +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 | + Int mod) × 9 | 3 Intermediate |
 
 ## APPENDIX 2
 
-| BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
-| --- | --- | --- | --- | --- | --- |
-| +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
-| +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +6 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +4 (2 + Int mod) × 6 | 2 Intermediate |
-| +3 | +3 | +3 | +3 | +5 (2 + Int mod) × 6 | 2 Intermediate |
-| +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
-| +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
-| +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
-| +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
-| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
-| +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| +0 | +2 | +0 | +0 | +0 As class | 1 Introductory |
-| +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
-
-| +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
-| --- | --- | --- | --- | --- | --- | --- |
-| +1 | +2 | +2 | +2 | +0 | As class | 1 Introductory |
-| +7 | +5 | +5 | +5 | +9 (8 | + Int mod) × 10 | 3 Advanced |
-| +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +1 | +3 | +0 | +0 | +5 (2 | + Int mod) × 5 | 1 Introductory |
-| +4 | +3 | +3 | +3 | +7 (8 | + Int mod) × 6 | 2 Intermediate |
-| +2 | +1 | +4 | +4 | +4 (6 | + Int mod) × 8 | 2 Intermediate |
-| +1 | +1 | +1 | +3 | +0 (4 | + Int mod) × 6 | 2 Advanced |
-| +5 | +6 | +2 | +2 | +11 (2 | + Int mod) × 11 | 3 Advanced |
-| +1 | +0 | +0 | +3 | +2 (2 | + Int mod) × 5 | 1 Introductory |
-| +7 | +6 | +6 | +6 | +7 (8 | + Int mod) × 11 | 3 Intermediate |
-| +10 | +7 | +7 | +7 | +11 (8 | + Int mod) × 13 | 4 Intermediate |
-| +8 | +6 | +6 | +6 | +10 (8 | + Int mod) × 12 | 4 Intermediate |
-| +6 | +5 | +5 | +5 | +6 (8 | + Int mod) × 10 | 3 Intermediate |
-| +2 | +0 | +2 | +2 | +2 | As class | 1 Intermediate |
-| +1 | +0 | +2 | +2 | +0 | As class | 1 Intermediate |
-| +1 | +0 | +2 | +2 | +1 | As class | 1 Intermediate |
-| +3 | +5 | +2 | +2 | +13 (2 | + Int mod) × 10 | 3 Advanced |
-| +3 | +3 | +3 | +3 | +6 (8 | + Int mod) × 6 | 2 Intermediate |
-| +1 | +3 | +0 | +0 | +6 (2 | + Int mod) × 5 | 1 Introductory |
-| +3 | +5 | +2 | +2 | +7 (2 | + Int mod) × 9 | 3 Intermediate |
-
 Table A–54: Monsters Compiled by Name (cont.)
 
-Level Starting
+|  |  |  |  |  |  |  |  | Good |  | Nat. Skill |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex Con | Int | Wis Cha Save BAB Fort Ref | Will | Armor Points Feats Source |
+| Troll, scrag | Giant | 6d8 | +5 | 11 | +12 | +4 +12 | –4 | –2 –4 Fort +3 +5 +2 | +2 | +7 (2 + Int mod) × 9 3 Intermediate |
+| Umber hulk | Aberration | 8d8 | +6 | 14 | +12 | +2 +9 | –2 | +0 +2 Will +5 +2 +2 | +6 | +7 (2 + Int mod) × 11 3 Advanced |
+| Yuan-ti |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | +2 +6 | +8 | +8 +6 Ref, Will +8 +3 +6 | +6 | +10 (2 + Int mod) × 12 4 Advanced |
+| Abomination | Monst. hum. | 9d8 | +7 | 16 | +8 |  |  |  |  |  |
+| Halfblood | Monst. hum. | 7d8 | +5 | 12 | +4 | +2 +2 | +8 | +8 +6 Ref, Will +7 +2 +5 | +5 | +1 (2 + Int mod) × 10 3 Advanced |
+| Pureblood | Monst. hum. | 6d8 | +5 | 11 | +0 | +2 +0 | +8 | +8 +6 Ref, Will +6 +2 +5 | +5 | +1 (2 + Int mod) × 9 3 Advanced |
 
-| Name | Type | HD | Adj. | ECL | Str |
-| --- | --- | --- | --- | --- | --- |
-| Troll, scrag | Giant | 6d8 | +5 | 11 | +12 |
-| Umber hulk | Aberration | 8d8 | +6 | 14 | +12 |
-| Yuan-ti |  |  |  |  |  |
-| Abomination | Monst. hum. | 9d8 | +7 | 16 | +8 |
-| Halfblood | Monst. hum. | 7d8 | +5 | 12 | +4 |
-| Pureblood | Monst. hum. | 6d8 | +5 | 11 | +0 |
+Level Starting
 
 Table A–55: Monsters Compiled by Starting ECL
 
@@ -12338,15 +12238,6 @@ Level Starting
 | Air | Elemental | 2d8 | +4 | 6 | +0 |
 | Earth | Elemental | 2d8 | +4 | 6 | +6 |
 
-|  |  | Good |  | Nat. Skill |
-| --- | --- | --- | --- | --- |
-| Dex Con | Int | Wis Cha Save BAB Fort Ref | Will | Armor Points Feats Source |
-| +4 +12 | –4 | –2 –4 Fort +3 +5 +2 | +2 | +7 (2 + Int mod) × 9 3 Intermediate |
-| +2 +9 | –2 | +0 +2 Will +5 +2 +2 | +6 | +7 (2 + Int mod) × 11 3 Advanced |
-| +2 +6 | +8 | +8 +6 Ref, Will +8 +3 +6 | +6 | +10 (2 + Int mod) × 12 4 Advanced |
-| +2 +2 | +8 | +8 +6 Ref, Will +7 +2 +5 | +5 | +1 (2 + Int mod) × 10 3 Advanced |
-| +2 +0 | +8 | +8 +6 Ref, Will +6 +2 +5 | +5 | +1 (2 + Int mod) × 9 3 Advanced |
-
 Good Nat. Skill Dex Con Int Wis Cha Save BAB Fort Ref Will Armor Points Feats Source +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 +2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 +0 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +0 –2 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 –2 –2 +0 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +0 +0 +0 –2 Fort +1 +2 +0 +0 +0 As class 1 Introductory +2 +0 +0 +0 +0 Will +1 +0 +0 +2 +1 As class 1 Introductory +0 +0 –2 –2 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +2 +0 +0 +0 Fort +0 +2 +0 +0 +0 As class 1 Introductory +2 +2 +0 +0 +2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +0 +0 +0 +2 +2 All +1 +2 +2 +2 +0 As class 1 Introductory +2 +0 +2 +0 –2 All +1 +2 +2 +2 +0 As class 1 Introductory +2 –2 +2 +0 –2 Fort +0 +2 +0 +0 +0 As class 1 Introductory +0 +2 –2 +0 –2 Fort +1 +3 +0 +0 +1 (2 + Int mod) × 5 1 Introductory +0 +2 –2 +0 +0 Ref +1 +0 +3 +0 +5 (2 + Int mod) × 5 1 Introductory +2 +0 +2 +2 +0 Fort +1 +3 +0 +0 +3 (2 + Int mod) × 5 1 Introductory +2 +2 +0 +0 –2 Ref +2 +1 +3 +1 +3 (2 + Int mod) × 6 2 Introductory +2 +2 +0 –2 –4 Ref, Will +2 +0 +3 +3 +4 (2 + Int mod) × 5 1 Introductory +0 +2 +2 +4 –2 Ref, Will +2 +0 +3 +3 +6 (2 + Int mod) × 5 2 Introductory +8 +2 +0 +2 +4 Ref, Will +2 +0 +2 +2 +2 As class 1 Intermediate +6 +0 +2 +2 +8 Ref, Will +1 +0 +2 +2 +0 As class 1 Intermediate –2 +4 –2 +0 +0 Fort +1 +3 +0 +0 +6 (2 + Int mod) × 5 1 Introductory +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +5 (2 + Int mod) × 5 1 Introductory +0 +0 –6 +0 +0 All +3 +3 +3 +3 +5 (8 + Int mod) × 5 1 Advanced +4 — +2 +4 +6 Will +1 +0 +0 +3 +2 (4 + Int mod) × 5 1 Advanced +4 — +0 +2 –4 None +3 +0 +0 +0 +0 (2 + Int mod) × 5 1 Advanced +4 (R) +0 +2 –4 None +3 (R) +2 +1 +0 (2 + Int mod) × 5 1 Advanced +2 +2 +4 +2 –2 Fort +1 +3 +0 +0 +5 (2 + Int mod) × 5 1 Introductory +2 +2 +0 +0 –4 Will +1 +0 +0 +3 +2 (2 + Int mod) × 5 1 Introductory +8 +0 +6 +4 +6 Ref, Will +1 +0 +2 +2 +1 As class 1 Intermediate +0 +2 +2 +2 +0 All +3 +3 +3 +3 +6 (8 + Int mod) × 6 2 Intermediate +2 +2 +2 +2 –2 All +2 +3 +3 +3 +6 (8 + Int mod) × 5 1 Intermediate +4 +4 –2 +2 +0 Ref, Will +3 +1 +4 +4 +2 (2 + Int mod) × 7 2 Introductory
 
 +6 +0 –6 +0 +0 Ref +2 +0 +3 +0 +3 (2 + Int mod) × 5 1 Advanced –2 +2 –6 +0 +0 Fort +2 +3 +0 +0 +7 (2 + Int mod) × 5 1 Advanced
@@ -12355,247 +12246,173 @@ Good Nat. Skill Dex Con Int Wis Cha Save BAB Fort Ref Will Armor Points Feats So
 
 Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
-| Name | Type | HD | Adj. | ECL | Str |
-| --- | --- | --- | --- | --- | --- |
-| Fire | Elemental | 2d8 | +4 | 6 | +0 |
-| Water | Elemental | 2d8 | +4 | 6 | +4 |
-| Magmin | Elemental | 2d8 | +4 | 6 | –2 |
-| Mephit, air | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, dust | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, earth | Outsider | 3d8 | +3 | 6 | +6 |
-| Mephit, fire | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, ice | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, magma | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, ooze | Outsider | 3d8 | +3 | 6 | +4 |
-| Mephit, salt | Outsider | 3d8 | +3 | 6 | +6 |
-| Mephit, steam | Outsider | 3d8 | +3 | 6 | +0 |
-| Mephit, water | Outsider | 3d8 | +3 | 6 | +4 |
-| Ogre | Giant | 4d8 | +2 | 6 | +10 |
-| Ogre, merrow | Giant | 4d8 | +2 | 6 | +10 |
-| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 |
-| Devil, imp | Outsider | 3d8 | +4 | 7 | +0 |
-| Ghast | Undead | 4d12 | +3 | 7 | +2 |
-| Flamebrother | Outsider | 3d8 | +4 | 7 | +2 |
-| Satyr | Fey | 5d6 | +2 | 7 | +0 |
-| Demon, quasit | Outsider | 3d8 | +5 | 8 | –2 |
-| Doppleganger | Monst. hum. | 4d8 | +4 | 8 | +2 |
-| Elemental, medium |  |  |  |  |  |
-| Air | Elemental | 4d8 | +4 | 8 | +2 |
-| Earth | Elemental | 4d8 | +4 | 8 | +10 |
-| Fire | Elemental | 4d8 | +4 | 8 | +2 |
-| Water | Elemental | 4d8 | +4 | 8 | +6 |
-| Hag, sea | Monst. hum. | 3d8 | +5 | 8 | +8 |
-| Minotaur | Monst. hum. | 6d8 | +2 | 8 | +8 |
-| Ettercap | Aberration | 5d8 | +4 | 9 | +0 |
-| Gargoyle | Magical beast | 4d8 | +5 | 9 | +0 |
-| Drider | Aberration | 6d8 | +4 | 10 | +4 |
-| Griffon | Magical beast | 7d10 | +3 | 10 | +8 |
-| Harpy | Monst. hum. | 7d8 | +3 | 10 | +0 |
-| Medusa | Monst. hum. | 6d8 | +4 | 10 | +0 |
-| Shadow | Undead | 3d12 | +7 | 10 | — |
-| Hound archon | Outsider | 6d8 | +5 | 11 | +4 |
-| Genie, janni | Outsider | 6d8 | +5 | 11 | +6 |
-| Troll | Giant | 6d8 | +5 | 11 | +12 |
-| Troll, scrag | Giant | 6d8 | +5 | 11 | +12 |
-| Yuan-ti, pureblood | Monst. hum. | 6d8 | +5 | 11 | +0 |
-| Barghest | Outsider | 6d8 | +6 | 12 | +6 |
-| Belker | Elemental | 7d8 | +5 | 12 | +4 |
-| Demon, succubus | Outsider | 6d8 | +6 | 12 | +2 |
-| Devil, barbazu | Outsider | 6d8 | +6 | 12 | +4 |
+|  |  |  |  |  |  | Dex | Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fire | Elemental | 2d8 | +4 | 6 | +0 | +2 | +0 | –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
+| Water | Elemental | 2d8 | +4 | 6 | +4 | +0 | +2 | –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
+| Magmin | Elemental | 2d8 | +4 | 6 | –2 | +2 | +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 + Int mod) × 5 | 1 Advanced |
+| Mephit, air | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, dust | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, earth | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, fire | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, ice | Outsider | 3d8 | +3 | 6 | +0 | +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, magma | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, ooze | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, salt | Outsider | 3d8 | +3 | 6 | +6 | –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, steam | Outsider | 3d8 | +3 | 6 | +0 | +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
+| Mephit, water | Outsider | 3d8 | +3 | 6 | +4 | +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
+| Ogre | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| Ogre, merrow | Giant | 4d8 | +2 | 6 | +10 | –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
+| Aranea | Magical beast<br>(shapechanger) | 3d8 | +4 | 7 | +0 | +4 | +4 | +4 | +2 | +4 | Fort, Rer | +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
+|  |  |  |  |  |  | +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| Devil, imp | Outsider | 3d8 | +4 | 7 | +0 |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ghast | Undead | 4d12 | +3 | 7 | +2 | +4 | — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 + Int mod) × 7 | 2 Advanced |
+| Flamebrother | Outsider | 3d8 | +4 | 7 | +2 | +2 | +2 | +4 | +4 | +2 | All | +4 | +3 | +3 | +3 | +7 (8 + Int mod) × 6 | 2 Intermediate |
+| Satyr | Fey | 5d6 | +2 | 7 | +0 | +2 | +2 | +2 | +2 | +2 | Ref, Will | +2 | +1 | +4 | +4 | +4 (6 + Int mod) × 8 | 2 Intermediate |
+| Demon, quasit | Outsider | 3d8 | +5 | 8 | –2 | +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
+| Doppleganger | Monst. hum. | 4d8 | +4 | 8 | +2 | +2 | +2 | +2 | +4 | +2 | All | +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
+| Elemental, medium |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | +10 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| Air | Elemental | 4d8 | +4 | 8 | +2 |  |  |  |  |  |  |  |  |  |  |  |  |
+| Earth | Elemental | 4d8 | +4 | 8 | +10 | –2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
+| Fire | Elemental | 4d8 | +4 | 8 | +2 | +6 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
+| Water | Elemental | 4d8 | +4 | 8 | +6 | +2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
+| Hag, sea | Monst. hum. | 3d8 | +5 | 8 | +8 | +2 | +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
+| Minotaur | Monst. hum. | 6d8 | +2 | 8 | +8 | +0 | +4 | –4 | +0 | –2 | Ref, Will | +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
+| Ettercap | Aberration | 5d8 | +4 | 9 | +0 | +6 | +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 + Int mod) × 8 | 2 Advanced |
+| Gargoyle | Magical beast | 4d8 | +5 | 9 | +0 | +4 | +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 + Int mod) × 7 | 2 Intermediate |
+| Drider | Aberration | 6d8 | +4 | 10 | +4 | +4 | +6 | +4 | +6 | +6 | Will | +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
+| Griffon | Magical beast | 7d10 | +3 | 10 | +8 | +4 | +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 + Int mod) × 14 | 3 Advanced |
+| Harpy | Monst. hum. | 7d8 | +3 | 10 | +0 | +4 | +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
+| Medusa | Monst. hum. | 6d8 | +4 | 10 | +0 | +4 | +2 | +2 | +2 | +4 | Ref, Will | +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
+| Shadow | Undead | 3d12 | +7 | 10 | — | +4 | — | –4 | +2 | +2 | Will | +1 | +1 | +1 | +3 | +0 (4 + Int mod) × 7 | 2 Advanced |
+| Hound archon | Outsider | 6d8 | +5 | 11 | +4 | +0 | +0 | +0 | +2 | +2 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Genie, janni | Outsider | 6d8 | +5 | 11 | +6 | +4 | +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 + Int mod) × 9 | 3 Advanced |
+| Troll | Giant | 6d8 | +5 | 11 | +12 | +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
+| Troll, scrag | Giant | 6d8 | +5 | 11 | +12 | +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
+| Yuan-ti, pureblood | Monst. hum. | 6d8 | +5 | 11 | +0 | +2 | +0 | +8 | +8 | +6 | Ref, Will | +6 | +2 | +5 | +5 | +1 (2 + Int mod) × 9 | 3 Advanced |
+| Barghest | Outsider | 6d8 | +6 | 12 | +6 | +4 | +2 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
+| Belker | Elemental | 7d8 | +5 | 12 | +4 | +10 | +2 | –4 | +0 | +0 | Ref | +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
+| Demon, succubus | Outsider | 6d8 | +6 | 12 | +2 | +2 | +2 | +6 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Devil, barbazu | Outsider | 6d8 | +6 | 12 | +4 | +0 | +2 | –4 | +0 | +0 | All | +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
 
 ## APPENDIX 2
 
-| Dex | Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +2 | +0 | –6 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +3 (2 + Int mod) × 5 | 1 Advanced |
-| +0 | +2 | –6 | +0 | +0 | Fort | +2 | +3 | +0 | +0 | +6 (2 + Int mod) × 5 | 1 Advanced |
-| +2 | +0 | –2 | +0 | +0 | Ref | +2 | +0 | +3 | +0 | +2 (2 + Int mod) × 5 | 1 Advanced |
-| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
-| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Intermediate |
-| –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +6 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
-| –2 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +6 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +0 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +4 (8 + Int mod) × 6 | 2 Intermediate |
-| +0 | +2 | +2 | +0 | +4 | All | +3 | +3 | +3 | +3 | +5 (8 + Int mod) × 6 | 2 Intermediate |
-| –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| –2 | +4 | –4 | +0 | –4 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 7 | 2 Introductory |
-| +4 | +4 | +4 | +2 | +4 | Fort, Rer | +2 | +3 | +3 | +3 | +1 (2 + Int mod) × 6 | 2 Advanced |
-| +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +4 | — | +2 | +4 | +6 | Will | +2 | +1 | +1 | +4 | +4 (4 + Int mod) × 7 | 2 Advanced |
-| +2 | +2 | +4 | +4 | +2 | All | +4 | +3 | +3 | +3 | +7 (8 + Int mod) × 6 | 2 Intermediate |
-| +2 | +2 | +2 | +2 | +2 | Ref, Will | +2 | +1 | +4 | +4 | +4 (6 + Int mod) × 8 | 2 Intermediate |
-| +6 | +0 | +0 | +2 | +0 | All | +5 | +3 | +3 | +3 | +3 (8 + Int mod) × 6 | 2 Advanced |
-| +2 | +2 | +2 | +4 | +2 | All | +3 | +4 | +4 | +4 | +4 (2 + Int mod) × 7 | 2 Advanced |
-| +10 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| –2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +9 (2 + Int mod) × 7 | 2 Advanced |
-| +6 | +4 | –6 | +0 | +0 | Ref | +3 | +1 | +4 | +1 | +3 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +6 | –6 | +0 | +0 | Fort | +3 | +4 | +1 | +1 | +8 (2 + Int mod) × 7 | 2 Advanced |
-| +2 | +2 | +0 | +2 | +0 | Ref, Will | +2 | +1 | +3 | +3 | +3 (2 + Int mod) × 6 | 2 Intermediate |
-| +0 | +4 | –4 | +0 | –2 | Ref, Will | +5 | +2 | +5 | +5 | +5 (2 + Int mod) × 9 | 3 Introductory |
-| +6 | +2 | –4 | +4 | –2 | Will | +3 | +1 | +4 | +1 | +1 (2 + Int mod) × 8 | 2 Advanced |
-| +4 | +8 | –4 | +0 | –4 | Fort, Ref | +4 | +4 | +4 | +1 | +4 (2 + Int mod) × 7 | 2 Intermediate |
-| +4 | +6 | +4 | +6 | +6 | Will | +3 | +2 | +2 | +5 | +6 (2 + Int mod) × 9 | 3 Advanced |
-| +4 | +6 | –6 | +2 | –2 | Fort, Ref | +10 | +8 | +7 | +3 | +6 (2 + Int mod) × 14 | 3 Advanced |
-| +4 | +0 | –4 | +0 | +4 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
-| +4 | +2 | +2 | +2 | +4 | Ref, Will | +4 | +2 | +5 | +5 | +3 (2 + Int mod) × 9 | 3 Intermediate |
-| +4 | — | –4 | +2 | +2 | Will | +1 | +1 | +1 | +3 | +0 (4 + Int mod) × 7 | 2 Advanced |
-| +0 | +0 | +0 | +2 | +2 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +4 | +2 | +4 | +4 | +2 | All | +6 | +5 | +5 | +5 | +1 (8 + Int mod) × 9 | 3 Advanced |
-| +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
-| +4 | +12 | –4 | –2 | –4 | Fort | +3 | +5 | +2 | +2 | +7 (2 + Int mod) × 9 | 3 Intermediate |
-| +2 | +0 | +8 | +8 | +6 | Ref, Will | +6 | +2 | +5 | +5 | +1 (2 + Int mod) × 9 | 3 Advanced |
-| +4 | +2 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 9 | 3 Advanced |
-| +10 | +2 | –4 | +0 | +0 | Ref | +4 | +2 | +5 | +2 | +8 (2 + Int mod) × 10 | 3 Advanced |
-| +2 | +2 | +6 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +0 | +2 | –4 | +0 | +0 | All | +6 | +5 | +5 | +5 | +7 (8 + Int mod) × 9 | 3 Advanced |
-
 Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
-| Name | Type | HD | Adj. | ECL | Str | Dex |
-| --- | --- | --- | --- | --- | --- | --- |
-| Devil, osyluth | Outsider | 5d8 | +7 | 12 | +10 | +0 |
-| Hag, annis | Monst. hum. | 7d8 | +5 | 12 | +14 | +2 |
-| Ogre mage | Giant | 5d8 | +7 | 12 | +10 | +0 |
-| Phasm | Aberration<br>(shapechanger) | 5d8 | +7 | 12 | +2 | +4 |
-| Treant | Plant | 7d8 | +5 | 12 | +18 | –2 |
-| Yuan-ti, halfblood | Monst. hum. | 7d8 | +5 | 12 | +4 | +2 |
-| Devil, erinyes | Outsider | 6d8 | +7 | 13 | +4 | +2 |
-| Elemental, large |  |  |  |  |  |  |
-| Earth | Elemental | 8d8 | +5 | 13 | +14 | –2 |
-| Water | Elemental | 8d8 | +5 | 13 | +10 | +4 |
-| Genie, djinni | Outsider | 7d8 | +6 | 13 | +8 | +8 |
-| Lamia | Magical beast | 9d10 | +4 | 13 | +0 | +4 |
-| Lillend | Outsider | 7d8 | +6 | 13 | +10 | +6 |
-| Mummy | Undead | 8d12 | +5 | 13 | +6 | –2 |
-| Slaad, red | Outsider | 7d8 | +6 | 13 | +8 | +2 |
-| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 | +6 |
-| Devil, hamatula | Outsider | 9d8 | +5 | 14 | +6 | +0 |
-| Devil, kyton | Outsider | 8d8 | +6 | 14 | +2 | +0 |
-| Elemental, large |  |  |  |  |  |  |
-| Air | Elemental | 8d8 | +6 | 14 | +4 | +14 |
-| Fire | Elemental | 8d8 | +6 | 14 | +4 | +10 |
-| Hag, green hag | Monst. hum. | 9d8 | +5 | 14 | +8 | +2 |
-| Rakshasa | Outsider | 7d8 | +7 | 14 | +2 | +4 |
-| Shambling mound | Plant | 8d8 | +6 | 14 | +10 | +0 |
-| Slaad, blue | Outsider | 8d8 | +6 | 14 | +8 | +4 |
-| Umber hulk | Aberration | 8d8 | +6 | 14 | +12 | +2 |
-| Ettin | Giant | 10d8 | +5 | 15 | +12 | –2 |
-| Golem, flesh (a) | Construct | 9d10 | +6 | 15 | +10 | –2 |
-| Golem, flesh (i) | Giant | 9d10 | +6 | 15 | +10 | –2 |
-| Gray render | Magical beast | 10d8 | +5 | 15 | +12 | +0 |
-| Mind flayer | Aberration | 8d8 | +7 | 15 | +2 | +4 |
-| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 | +4 |
-| Demon, vrock | Outsider | 8d8 | +8 | 16 | +8 | +4 |
-| Giant, hill | Giant | 12d8 | +4 | 16 | +14 | –2 |
-| Slaad, gray | Outsider | 10d8 | +6 | 16 | +8 | +2 |
-| Slaad, green | Outsider | 9d8 | +7 | 16 | +8 | +2 |
-| Yuan-ti |  |  |  |  |  |  |
-| Abomination | Monst. hum. | 9d8 | +7 | 16 | +8 | +2 |
-| Giant, frost | Giant | 14d8 | +4 | 18 | +18 | –2 |
-| Giant, stone | Giant | 14d8 | +4 | 18 | +16 | +4 |
-| Athach | Aberration | 14d8 | +5 | 19 | +16 | +2 |
-| Genie, efreeti | Outsider | 10d8 | +9 | 19 | +12 | +6 |
-| Giant, fire | Giant | 15d8 | +4 | 19 | +20 | –2 |
-| Golem, clay (a) | Construct | 11d10 | +8 | 19 | +14 | –2 |
-| Golem, clay (i) | Giant | 11d10 | +8 | 19 | +14 | –2 |
-
-| Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +4 | +4 | +4 | +4 | All | +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
-| +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 + Int mod) × 10 | 3 Advanced |
-| +6 | +4 | +4 | +6 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
-| +4 | +6 | +4 | +4 | All | +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
-| +10 | +2 | +4 | +2 | Fort | +3 | +5 | +2 | +2 | +13 (2 + Int mod) × 10 | 3 Advanced |
-| +2 | +8 | +8 | +6 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
-| +2 | +4 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
-| +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
-| +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
-| +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 + Int mod) × 10 | 3 Advanced |
-| +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 + Int mod) × 12 | 4 Intermediate |
-| +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 + Int mod) × 10 | 3 Advanced |
-| — | –4 | +4 | +4 | Will | +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
-| +6 | –4 | –4 | –2 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 10 | 3 Intermediate |
-| +2 | +4 | +6 | +6 | All | +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 3 Advanced |
-| +2 | +2 | +4 | +0 | All | +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
-| +2 | –4 | +0 | +2 | All | +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
-| +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
-| +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
-| +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 + Int mod) × 12 | 4 Advanced |
-| +6 | +2 | +2 | +6 | All | +7 | +5 | +5 | +5 | +9 (8 + Int mod) × 10 | 3 Advanced |
-| +6 | –4 | +0 | –2 | Fort | +5 | +6 | +2 | +2 | +11 (2 + Int mod) × 11 | 3 Advanced |
-| +6 | –4 | –4 | +0 | All | +7 | +6 | +6 | +6 | +7 (8 + Int mod) × 11 | 3 Intermediate |
-| +9 | –2 | +0 | +2 | Will | +5 | +2 | +2 | +6 | +7 (2 + Int mod) × 11 | 3 Advanced |
-| +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 + Int mod) × 13 | 4 Intermediate |
-| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +5<br>+5 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +10 (2 + Int mod) × 12<br>+10 (2 + Int mod) × 12 | 4 Advanced<br>4 Advanced |
-| +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 + Int mod) × 13 | 4 Advanced |
-| +2 | +8 | +6 | +6 | Will | +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
-| +4 | +8 | +8 | +8 | All | +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
-| +6 | +4 | +4 | +2 | All | +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
-| +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 + Int mod) × 15 | 5 Intermediate |
-| +6 | +4 | +4 | +4 | All | +10 | +7 | +7 | +7 | +11 (8 + Int mod) × 13 | 4 Intermediate |
-| +6 | +0 | +0 | +0 | All | +8 | +6 | +6 | +6 | +10 (8 + Int mod) × 12 | 4 Intermediate |
-| +6 | +8 | +8 | +6 | Ref, Will | +8 | +3 | +6 | +6 | +10 (2 + Int mod) × 12 | 4 Advanced |
-| +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 + Int mod) × 17 | 5 Advanced |
-| +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 + Int mod) × 17 | 5 Advanced |
-| +10 | –4 | +2 | –4 | Will | +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
-| +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 + Int mod) × 13 | 4 Advanced |
-| +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 + Int mod) × 18 | 6 Advanced |
-| —<br>(R) | (R)<br>(R) | +0<br>+0 | 1*<br>1* | None<br>None | +7<br>+7 | +3<br>(R) | +3<br>+3 | +3<br>+3 | +14 (2 + Int mod) × 14<br>+14 (2 + Int mod) × 14 | 4 Advanced<br>4 Advanced |
+|  |  |  |  |  |  |  | Con | Int | Wis | Cha | Good<br>Save | BAB | Fort | Ref | Will | Nat. Skill<br>Armor Points | Feats Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name | Type | HD | Adj. | ECL | Str | Dex |  |  |  |  |  |  |  |  |  |  |  |
+| Devil, osyluth | Outsider | 5d8 | +7 | 12 | +10 | +0 | +4 | +4 | +4 | +4 | All | +4 | +4 | +4 | +4 | +8 (8 + Int mod) × 8 | 2 Advanced |
+| Hag, annis | Monst. hum. | 7d8 | +5 | 12 | +14 | +2 | +4 | +2 | +2 | +0 | Ref, Will | +6 | +2 | +5 | +5 | +10 (2 + Int mod) × 10 | 3 Advanced |
+| Ogre mage | Giant | 5d8 | +7 | 12 | +10 | +0 | +6 | +4 | +4 | +6 | Fort | +2 | +4 | +1 | +1 | +5 (2 + Int mod) × 8 | 2 Intermediate |
+| Phasm | Aberration<br>(shapechanger) | 5d8 | +7 | 12 | +2 | +4 | +4 | +6 | +4 | +4 | All | +3 | +4 | +4 | +4 | +5 (2 + Int mod) × 8 | 2 Advanced |
+|  |  |  |  |  |  |  | +10 | +2 | +4 | +2 | Fort | +3 | +5 | +2 | +2 | +13 (2 + Int mod) × 10 | 3 Advanced |
+| Treant | Plant | 7d8 | +5 | 12 | +18 | –2 |  |  |  |  |  |  |  |  |  |  |  |
+| Yuan-ti, halfblood | Monst. hum. | 7d8 | +5 | 12 | +4 | +2 | +2 | +8 | +8 | +6 | Ref, Will | +7 | +2 | +5 | +5 | +1 (2 + Int mod) × 10 | 3 Advanced |
+| Devil, erinyes | Outsider | 6d8 | +7 | 13 | +4 | +2 | +2 | +4 | +4 | +10 | All | +6 | +5 | +5 | +5 | +9 (8 + Int mod) × 9 | 3 Advanced |
+| Elemental, large |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +10 (2 + Int mod) × 11 | 3 Advanced |
+| Earth | Elemental | 8d8 | +5 | 13 | +14 | –2 |  |  |  |  |  |  |  |  |  |  |  |
+| Water | Elemental | 8d8 | +5 | 13 | +10 | +4 | +8 | –4 | +0 | +0 | Fort | +5 | +6 | +2 | +2 | +9 (2 + Int mod) × 11 | 3 Advanced |
+| Genie, djinni | Outsider | 7d8 | +6 | 13 | +8 | +8 | +4 | +4 | +4 | +4 | All | +6 | +5 | +5 | +5 | +3 (8 + Int mod) × 10 | 3 Advanced |
+| Lamia | Magical beast | 9d10 | +4 | 13 | +0 | +4 | +2 | +2 | +4 | +2 | Fort, Ref | +9 | +6 | +6 | +3 | +5 (2 + Int mod) × 12 | 4 Intermediate |
+| Lillend | Outsider | 7d8 | +6 | 13 | +10 | +6 | +4 | +4 | +6 | +8 | All | +6 | +5 | +5 | +5 | +5 (8 + Int mod) × 10 | 3 Advanced |
+| Mummy | Undead | 8d12 | +5 | 13 | +6 | –2 | — | –4 | +4 | +4 | Will | +3 | +2 | +2 | +5 | +8 (4 + Int mod) × 11 | 3 Advanced |
+| Slaad, red | Outsider | 7d8 | +6 | 13 | +8 | +2 | +6 | –4 | –4 | –2 | All | +6 | +5 | +5 | +5 | +6 (8 + Int mod) × 10 | 3 Intermediate |
+| Avoral (guardinal) | Outsider | 7d8 | +7 | 14 | +4 | +6 | +2 | +4 | +6 | +6 | All | +7 | +5 | +5 | +5 | +8 (8 + Int mod) × 10 | 3 Advanced |
+| Devil, hamatula | Outsider | 9d8 | +5 | 14 | +6 | +0 | +2 | +2 | +4 | +0 | All | +9 | +6 | +6 | +6 | +12 (8 + Int mod) × 12 | 4 Advanced |
+| Devil, kyton | Outsider | 8d8 | +6 | 14 | +2 | +0 | +2 | –4 | +0 | +2 | All | +8 | +6 | +6 | +6 | +8 (8 + Int mod) × 11 | 3 Advanced |
+| Elemental, large |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| Air | Elemental | 8d8 | +6 | 14 | +4 | +14 |  |  |  |  |  |  |  |  |  |  |  |
+| Fire | Elemental | 8d8 | +6 | 14 | +4 | +10 | +6 | –4 | +0 | +0 | Ref | +5 | +2 | +6 | +2 | +4 (2 + Int mod) × 11 | 3 Advanced |
+| Hag, green hag | Monst. hum. | 9d8 | +5 | 14 | +8 | +2 | +2 | 2 | +2 | +0 | Ref, Will | +9 | +3 | +6 | +6 | +11 (2 + Int mod) × 12 | 4 Advanced |
+| Rakshasa | Outsider | 7d8 | +7 | 14 | +2 | +4 | +6 | +2 | +2 | +6 | All | +7 | +5 | +5 | +5 | +9 (8 + Int mod) × 10 | 3 Advanced |
+| Shambling mound | Plant | 8d8 | +6 | 14 | +10 | +0 | +6 | –4 | +0 | –2 | Fort | +5 | +6 | +2 | +2 | +11 (2 + Int mod) × 11 | 3 Advanced |
+| Slaad, blue | Outsider | 8d8 | +6 | 14 | +8 | +4 | +6 | –4 | –4 | +0 | All | +7 | +6 | +6 | +6 | +7 (8 + Int mod) × 11 | 3 Intermediate |
+| Umber hulk | Aberration | 8d8 | +6 | 14 | +12 | +2 | +9 | –2 | +0 | +2 | Will | +5 | +2 | +2 | +6 | +7 (2 + Int mod) × 11 | 3 Advanced |
+| Ettin | Giant | 10d8 | +5 | 15 | +12 | –2 | +4 | –4 | +0 | +0 | Fort | +6 | +7 | +3 | +3 | +7 (2 + Int mod) × 13 | 4 Intermediate |
+| Golem, flesh (a) | Construct | 9d10 | +6 | 15 | +10 | –2 | —<br>(R) | (R) | +0 | 1* | None | +5 | +3<br>(R) | +3 | +3 | +10 (2 + Int mod) × 12 | 4 Advanced |
+| Golem, flesh (i) | Giant | 9d10 | +6 | 15 | +10 | –2 |  | (R) | +0 | 1* | None | +5 |  | +3 | +3 | +10 (2 + Int mod) × 12 | 4 Advanced |
+| Gray render | Magical beast | 10d8 | +5 | 15 | +12 | +0 | +14 | –8 | +2 | –2 | Fort, Ref | +10 | +7 | +7 | +3 | +10 (2 + Int mod) × 13 | 4 Advanced |
+| Mind flayer | Aberration | 8d8 | +7 | 15 | +2 | +4 | +2 | +8 | +6 | +6 | Will | +6 | +2 | +2 | +6 | +3 (2 + Int mod) × 11 | 3 Advanced |
+| Barghest, greater | Outsider | 9d8 | +7 | 16 | +8 | +4 | +4 | +8 | +8 | +8 | All | +8 | +6 | +6 | +6 | +9 (8 + Int mod) × 12 | 4 Advanced |
+| Demon, vrock | Outsider | 8d8 | +8 | 16 | +8 | +4 | +6 | +4 | +4 | +2 | All | +8 | +6 | +6 | +6 | +14 (8 + Int mod) × 11 | 3 Advanced |
+| Giant, hill | Giant | 12d8 | +4 | 16 | +14 | –2 | +8 | –4 | +0 | –4 | Fort | +8 | +8 | +4 | +4 | +9 (2 + Int mod) × 15 | 5 Intermediate |
+| Slaad, gray | Outsider | 10d8 | +6 | 16 | +8 | +2 | +6 | +4 | +4 | +4 | All | +10 | +7 | +7 | +7 | +11 (8 + Int mod) × 13 | 4 Intermediate |
+| Slaad, green | Outsider | 9d8 | +7 | 16 | +8 | +2 | +6 | +0 | +0 | +0 | All | +8 | +6 | +6 | +6 | +10 (8 + Int mod) × 12 | 4 Intermediate |
+| Yuan-ti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | +6 | +8 | +8 | +6 | Ref, Will | +8 | +3 | +6 | +6 | +10 (2 + Int mod) × 12 | 4 Advanced |
+| Abomination | Monst. hum. | 9d8 | +7 | 16 | +8 | +2 |  |  |  |  |  |  |  |  |  |  |  |
+| Giant, frost | Giant | 14d8 | +4 | 18 | +18 | –2 | +10 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +9 (2 + Int mod) × 17 | 5 Advanced |
+| Giant, stone | Giant | 14d8 | +4 | 18 | +16 | +4 | +8 | +0 | +0 | +0 | Fort | +9 | +9 | +4 | +4 | +11 (2 + Int mod) × 17 | 5 Advanced |
+| Athach | Aberration | 14d8 | +5 | 19 | +16 | +2 | +10 | –4 | +2 | –4 | Will | +8 | +4 | +4 | +9 | +8 (2 + Int mod) × 17 | 5 Advanced |
+| Genie, efreeti | Outsider | 10d8 | +9 | 19 | +12 | +6 | +4 | +2 | +4 | +4 | All | +9 | +7 | +7 | +7 | +6 (8 + Int mod) × 13 | 4 Advanced |
+| Giant, fire | Giant | 15d8 | +4 | 19 | +20 | –2 | +10 | +0 | +0 | +0 | Fort | +10 | +9 | +5 | +5 | +8 (2 + Int mod) × 18 | 6 Advanced |
+| Golem, clay (a) | Construct | 11d10 | +8 | 19 | +14 | –2 | —<br>(R) | (R) | +0 | 1* | None | +7 | +3<br>(R) | +3 | +3 | +14 (2 + Int mod) × 14 | 4 Advanced |
+| Golem, clay (i) | Giant | 11d10 | +8 | 19 | +14 | –2 |  | (R) | +0 | 1* | None | +7 |  | +3 | +3 | +14 (2 + Int mod) × 14 | 4 Advanced |
 
 ## 2 XIDNEPPA
 
 Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 
-| Name |  | Type |  | HD | Adj. | ECL | Str | Dex | Con | Int |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Celestial |  |  |  |  |  |  |  |  |  |  |
-| Astral deva |  | Outsider |  | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 |
-| Ghaele (eladrin) |  | Outsider |  | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 |
-| Trumpet archon |  | Outsider |  | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 |
-| Genie, djinni, | noble | Outsider |  | 10d8 | +10 | 20 | +8 | +8 | +4 | +4 |
-| Giant, stone | (elder) | Giant |  | 14d8 | +6 | 20 | +16 | +4 | +8 | +0 |
-| Golem, stone | (a) | Construct |  | 14d10 | +6 | 20 | +18 | –2 | — | (R) |
-| Golem, stone | (i) | Giant |  | 14d10 | +6 | 20 | +18 | –2 | (R) | (R) |
-| Table A–56: | Dragons |  |  |  |  |  |  |  |  |  |
-|  |  | Hit | Level | Starting |  |  |  |  |  |  |
-| Color | Size | Dice | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha |
-| Black |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | T | 4d12 | +3 | 7 | +0 | +0 | +2 | –2 | +0 | –2 |
-| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | –2 | +0 | –2 |
-| Young | M | 10d12 | +3 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
-| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +0 | +0 | +0 |
-| Blue |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
-| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
-| Young | M | 12d12 | +5 | 17 | +6 | +0 | +4 | +2 | +2 | +2 |
-| Green |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | S | 5d12 | +5 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
-| Very young | M | 8d12 | +5 | 13 | +4 | +0 | +4 | +0 | +0 | +0 |
-| Young | M | 11d12 | +5 | 16 | +6 | +0 | +4 | +2 | +2 | +2 |
-| Juvenile | L | 14d12 | +6 | 20 | +8 | +0 | +6 | +4 | +4 | +4 |
-| Red |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | M | 7d12 | +4 | 11 | +6 | +0 | +4 | +0 | +0 | +0 |
-| Very young | L | 10d12 | +5 | 15 | +10 | +0 | +6 | +2 | +2 | +2 |
-| Young | L | 13d12 | +6 | 19 | +14 | +0 | +6 | +2 | +2 | +2 |
-| White |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | T | 3d12 | +2 | 5 | +0 | +0 | +2 | –4 | +0 | –4 |
-| Very young | S | 6d12 | +3 | 9 | +2 | +0 | +2 | –4 | +0 | –4 |
-| Young | M | 9d12 | +3 | 12 | +4 | +0 | +4 | –4 | +0 | –4 |
-| Juvenile | M | 12d12 | +5 | 17 | +6 | +0 | +4 | –2 | +0 | –2 |
-| Brass |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | T | 4d12 | +2 | 6 | +0 | +0 | +2 | +0 | +0 | +0 |
-| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |
-| Young | M | 10d12 | +4 | 14 | +4 | +0 | +4 | +2 | +2 | +2 |
-| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +2 | +2 | +2 |
-| Bronze |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +4 | +4 | +4 |
-| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +4 | +4 | +4 |
-| Young | M | 12d12 | +6 | 18 | +6 | +0 | +4 | +6 | +6 | +6 |
-| Copper |  |  |  |  |  |  |  |  |  |  |
-| Wyrmling | T | 5d12 | +2 | 7 | +0 | +0 | +2 | +2 | +2 | +2 |
+| Name |  | Type |  | HD | Adj. | ECL | Str | Dex | Con | Int |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Celestial |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Astral deva |  | Outsider |  | 12d8 | +8 | 20 | +10 | +8 | +8 | +8 |  |  |  |  |  |  |  |  |  |
+| Ghaele (eladrin) |  | Outsider |  | 10d8 | +10 | 20 | +14 | +2 | +4 | +6 |  |  |  |  |  |  |  |  |  |
+| Trumpet archon |  | Outsider |  | 12d8 | +8 | 20 | +10 | +6 | +2 | +6 |  |  |  |  |  |  |  |  |  |
+| Genie, djinni, | noble | Outsider |  | 10d8 | +10 | 20 | +8 | +8 | +4 | +4 |  |  |  |  |  |  |  |  |  |
+| Giant, stone | (elder) | Giant |  | 14d8 | +6 | 20 | +16 | +4 | +8 | +0 |  |  |  |  |  |  |  |  |  |
+| Golem, stone | (a) | Construct |  | 14d10 | +6 | 20 | +18 | –2 | — | (R) |  |  |  |  |  |  |  |  |  |
+| Golem, stone | (i) | Giant |  | 14d10 | +6 | 20 | +18 | –2 | (R) | (R) |  |  |  |  |  |  |  |  |  |
+| Table A–56: | Dragons |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Hit | Level | Starting |  |  |  |  |  |  | BAB | Fort | Ref | Will | Armor | Nat.<br>Points | Skill<br>Feats | Breath<br>Weapon | Damage<br>(DC) |
+| Color | Size | Dice | Adj. | ECL | Str | Dex | Con | Int | Wis | Cha |  |  |  |  |  |  |  |  |  |
+| Black |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, acid | 2d4(13) |
+| Wyrmling | T | 4d12 | +3 | 7 | +0 | +0 | +2 | –2 | +0 | –2 |  |  |  |  |  |  |  |  |  |
+| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | –2 | +0 | –2 | +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 |  | 4d4(14) |
+| Young | M | 10d12 | +3 | 13 | +4 | +0 | +4 | +0 | +0 | +0 | +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 6d4(17) |
+| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +0 | +0 | +0 | +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 8d8(18) |
+| Blue |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning | 2d8(14) |
+| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |  |  |  |  |  |  |  |  |  |
+| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +0 | +0 | +0 | +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 4d8(16) |
+| Young | M | 12d12 | +5 | 17 | +6 | +0 | +4 | +2 | +2 | +2 | +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d8(18) |
+| Green |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Cone, acid | 2d6(13) |
+| Wyrmling | S | 5d12 | +5 | 10 | +2 | +0 | +2 | +0 | +0 | +0 |  |  |  |  |  |  |  |  |  |
+| Very young | M | 8d12 | +5 | 13 | +4 | +0 | +4 | +0 | +0 | +0 | +8 | +6 | +6 | +6 | +7 | (6 + Int mod) × 11 | 3 |  | 4d6(16) |
+| Young | M | 11d12 | +5 | 16 | +6 | +0 | +4 | +2 | +2 | +2 | +11 | +7 | +7 | +7 | +10 | (6 + Int mod) × 14 | 4 |  | 6d6(17) |
+| Juvenile | L | 14d12 | +6 | 20 | +8 | +0 | +6 | +4 | +4 | +4 | +14 | +9 | +9 | +9 | +13 | (6 + Int mod) × 17 | 5 |  | 8d6(20) |
+| Red |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | Cone, fire | 2d10(15) |
+| Wyrmling | M | 7d12 | +4 | 11 | +6 | +0 | +4 | +0 | +0 | +0 |  |  |  |  |  |  |  |  |  |
+| Very young | L | 10d12 | +5 | 15 | +10 | +0 | +6 | +2 | +2 | +2 | +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 4d10(18) |
+| Young | L | 13d12 | +6 | 19 | +14 | +0 | +6 | +2 | +2 | +2 | +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 6d10(19) |
+| White |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +3 | +3 | +3 | +3 | +2 | (6 + Int mod) × 5 | 2 | Cone, cold | 1d6(12) |
+| Wyrmling | T | 3d12 | +2 | 5 | +0 | +0 | +2 | –4 | +0 | –4 |  |  |  |  |  |  |  |  |  |
+| Very young | S | 6d12 | +3 | 9 | +2 | +0 | +2 | –4 | +0 | –4 | +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 |  | 2d6(14) |
+| Young | M | 9d12 | +3 | 12 | +4 | +0 | +4 | –4 | +0 | –4 | +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 3d6(16) |
+| Juvenile | M | 12d12 | +5 | 17 | +6 | +0 | +4 | –2 | +0 | –2 | +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 4d6(18) |
+| Brass |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, fire; | 1d6(13) |
+| Wyrmling | T | 4d12 | +2 | 6 | +0 | +0 | +2 | +0 | +0 | +0 |  |  |  |  |  |  |  |  |  |
+| Very young | S | 7d12 | +3 | 10 | +2 | +0 | +2 | +0 | +0 | +0 | +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | cone, sleep | 2d6(14) |
+| Young | M | 10d12 | +4 | 14 | +4 | +0 | +4 | +2 | +2 | +2 | +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 3d6(17) |
+| Juvenile | M | 13d12 | +4 | 17 | +6 | +0 | +4 | +2 | +2 | +2 | +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 4d6(18) |
+| Bronze |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning; | 2d6(14) |
+| Wyrmling | S | 6d12 | +4 | 10 | +2 | +0 | +2 | +4 | +4 | +4 |  |  |  |  |  |  |  |  |  |
+| Very young | M | 9d12 | +4 | 13 | +4 | +0 | +4 | +4 | +4 | +4 | +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 | cone, repulsion | 4d6(16) |
+| Young | M | 12d12 | +6 | 18 | +6 | +0 | +4 | +6 | +6 | +6 | +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d6(18) |
+| Copper |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  | +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Line, acid; | 2d4(13) |
+| Wyrmling | T | 5d12 | +2 | 7 | +0 | +0 | +2 | +2 | +2 | +2 |  |  |  |  |  |  |  |  |  |
 
 ## APPENDIX 2
 
@@ -12609,85 +12426,57 @@ Table A–55: Monsters Compiled by Starting ECL (cont.) Level Starting
 | +0 | 1* | None | +9 | +4 | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
 | +0 | 1* | None | +9 | (R) | +4 | +4 | +18 (2 + Int mod) × 17 5 Advanced |
 
-| BAB | Fort | Ref | Will | Armor | Nat.<br>Points | Skill<br>Feats | Breath<br>Weapon | Damage<br>(DC) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, acid | 2d4(13) |
-| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 |  | 4d4(14) |
-| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 6d4(17) |
-| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 8d8(18) |
-| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning | 2d8(14) |
-| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 4d8(16) |
-| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d8(18) |
-| +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Cone, acid | 2d6(13) |
-| +8 | +6 | +6 | +6 | +7 | (6 + Int mod) × 11 | 3 |  | 4d6(16) |
-| +11 | +7 | +7 | +7 | +10 | (6 + Int mod) × 14 | 4 |  | 6d6(17) |
-| +14 | +9 | +9 | +9 | +13 | (6 + Int mod) × 17 | 5 |  | 8d6(20) |
-| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | Cone, fire | 2d10(15) |
-| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 4d10(18) |
-| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 6d10(19) |
-| +3 | +3 | +3 | +3 | +2 | (6 + Int mod) × 5 | 2 | Cone, cold | 1d6(12) |
-| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 |  | 2d6(14) |
-| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 |  | 3d6(16) |
-| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 4d6(18) |
-| +4 | +4 | +4 | +4 | +3 | (6 + Int mod) × 7 | 2 | Line, fire; | 1d6(13) |
-| +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 | 3 | cone, sleep | 2d6(14) |
-| +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 | 4 |  | 3d6(17) |
-| +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 | 5 |  | 4d6(18) |
-| +6 | +5 | +5 | +5 | +5 | (6 + Int mod) × 9 | 3 | Line, lightning; | 2d6(14) |
-| +9 | +6 | +6 | +6 | +8 | (6 + Int mod) × 12 | 4 | cone, repulsion | 4d6(16) |
-| +12 | +8 | +8 | +8 | +11 | (6 + Int mod) × 15 | 5 |  | 6d6(18) |
-| +5 | +4 | +4 | +4 | +4 | (6 + Int mod) × 8 | 2 | Line, acid; | 2d4(13) |
-
 Table A–56: Dragons (cont.)
 
-|  |  | Hit | Level | Starting |  |
-| --- | --- | --- | --- | --- | --- |
-| Color | Size | Dice | Adj. | ECL Str | Dex |
-| Very young | S | 8d12 | +3 | 11 +2 | +0 |
-| Young | M | 11d12 | +4 | 15 +4 | +0 |
-| Juvenile | M | 14d12 | +4 | 18 +6 | +0 |
-| Gold |  |  |  |  |  |
-| Wyrmling | M | 8d12 | +4 | 12 +6 | +0 |
-| Very young | L | 11d12 | +5 | 16 +10 | +0 |
-| Young | L | 14d12 | +6 | 20 +14 | +0 |
-| Silver |  |  |  |  |  |
-| Wyrmling | S | 7d12 | +4 | 11 +2 | +0 |
-| Very young | M | 10d12 | +4 | 14 +4 | +0 |
-| Young | M | 13d12 | +5 | 18 +6 | +0 |
-| Table A–57: | Templates |  |  |  |  |
-|  |  | Base |  | Base Creature |  |
-| Template Name |  | Creature | HD | Size |  |
-| Aquatic |  | Varies |  | Varies |  |
-| Celestial 1 |  | Varies |  | Varies |  |
-| Feral creature |  | Varies |  | Varies |  |
-| Fiendish 1 |  | Varies |  | Varies |  |
-| Gelatinous |  | Varies |  | Varies |  |
-| Ghost |  | Varies |  | Varies |  |
-| Ghost brute |  | Varies |  | Varies |  |
-| Half-celestial |  | Varies |  | Varies |  |
-| Half-dragon |  | Varies |  | Varies |  |
-| Color of dragon |  | parent (additional |  | level adjustment): |  |
-| Black |  | — |  | — |  |
-| Blue |  | — |  | — |  |
-| Green |  | — |  | — |  |
-| Red |  | — |  | — |  |
-| White |  | — |  | — |  |
-| Brass |  | — |  | — |  |
-| Bronze |  | — |  | — |  |
-| Copper |  | — |  | — |  |
-| Gold |  | — |  | — |  |
-| Silver |  | — |  | — |  |
-| Half-fiendish |  | Varies |  | Varies |  |
-| Incarnate construct |  |  |  |  |  |
-|  |  | Varies |  | Med. or smaller |  |
-|  |  | Varies |  | Large or larger |  |
-| Insectile creature |  | Varies |  | Varies |  |
-| Lich |  | Varies |  | Varies |  |
-| Lycanthrope |  | Varies |  | Varies |  |
-| Monstrous beast |  | Varies |  | Varies |  |
-| Multiheaded |  |  |  |  |  |
-|  |  | Varies |  | Up to Med. | As |
-|  |  | Varies |  | Large | As |
+|  |  | Hit | Level | Starting |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Color | Size | Dice | Adj. | ECL Str | Dex |  |  |  |  |  |  |  |
+| Very young | S | 8d12 | +3 | 11 +2 | +0 |  |  |  |  |  |  |  |
+| Young | M | 11d12 | +4 | 15 +4 | +0 |  |  |  |  |  |  |  |
+| Juvenile | M | 14d12 | +4 | 18 +6 | +0 |  |  |  |  |  |  |  |
+| Gold |  |  |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | M | 8d12 | +4 | 12 +6 | +0 |  |  |  |  |  |  |  |
+| Very young | L | 11d12 | +5 | 16 +10 | +0 |  |  |  |  |  |  |  |
+| Young | L | 14d12 | +6 | 20 +14 | +0 |  |  |  |  |  |  |  |
+| Silver |  |  |  |  |  |  |  |  |  |  |  |  |
+| Wyrmling | S | 7d12 | +4 | 11 +2 | +0 |  |  |  |  |  |  |  |
+| Very young | M | 10d12 | +4 | 14 +4 | +0 |  |  |  |  |  |  |  |
+| Young | M | 13d12 | +5 | 18 +6 | +0 |  |  |  |  |  |  |  |
+| Table A–57: | Templates |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Base |  | Base Creature |  | Template | Template | Level | Starting | Skill |  |  |
+| Template Name |  | Creature | HD | Size |  | HD Type | Creature Type | Adj. | ECL | Points | Feats | Source |
+| Aquatic |  | Varies |  | Varies |  | As base | Aquatic | +2 | Varies | As base | As base | New |
+| Celestial 1 |  | Varies |  | Varies |  | As base<br>d10 | As base<br>Monst. humanoid | +2<br>+1 | Varies | As base | As base | Intermediate<br>New |
+| Feral creature |  | Varies |  | Varies |  |  |  |  | Varies | As base | As base |  |
+| Fiendish 1 |  | Varies |  | Varies |  | As base<br>d10<br>d12 | As base<br>Aberration<br>Undead | +2<br>None<br>+5 | Varies<br>None | As base<br>Same | As base<br>Same | Intermediate<br>New<br>Advanced |
+| Gelatinous |  | Varies |  | Varies |  | d12 | Undead | +5 | Varies | As base | As base | New |
+| Ghost |  | Varies |  | Varies |  |  |  |  | Varies | As base | As base |  |
+| Ghost brute |  | Varies |  | Varies |  |  |  |  |  |  |  |  |
+| Half-celestial |  | Varies |  | Varies |  | As base | As base | +4 | Varies | As base | As base | Intermediate |
+| Half-dragon |  | Varies |  | Varies |  | Incr. by one type | Dragon | +2 | Varies | (6 + Int mod) × HD + 3) | As base | Intermediate |
+| Color of dragon |  | parent (additional |  | level adjustment): |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | — | — | +1 |  |  |  |  |
+| Black |  | — |  | — |  |  |  |  |  |  |  |  |
+| Blue |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Green |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Red |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| White |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Brass |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Bronze |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Copper |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Gold |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Silver |  | — |  | — |  | — | — | +1 |  |  |  |  |
+| Half-fiendish |  | Varies |  | Varies |  | As base<br>d8 | As base<br>Humanoid<br>Giant | +4<br>–2 | Varies | As base | As base | Intermediate<br>New |
+| Incarnate construct |  |  |  |  |  | d8 |  | –2 | Varies | As base | As base | New |
+|  |  | Varies |  | Med. or smaller |  |  |  |  | Varies | As base | As base |  |
+|  |  | Varies |  | Large or larger |  |  |  |  |  |  |  |  |
+| Insectile creature |  | Varies |  | Varies |  | As base<br>d12 | Aberration<br>Undead | +2<br>+4 | Varies | As base | As base | New<br>Advanced |
+| Lich |  | Varies |  | Varies |  |  |  |  | Varies | As base | As base |  |
+| Lycanthrope |  | Varies |  | Varies |  | As base | Humanoid (shapechanger) | +3 | Varies | As base | As base | Advanced |
+| Monstrous beast |  | Varies |  | Varies |  | As base<br>base +2 HD/head | Magical beast | +2<br>+3 | Varies | As base | As base | New |
+| Multiheaded |  |  |  |  |  | base +2 HD/head | Magical beast | +2 | Varies | As base | As base | New |
+|  |  | Varies |  | Up to Med. | As |  | Magical beast |  | Varies | As base | As base | New |
+|  |  | Varies |  | Large | As |  |  |  |  |  |  |  |
 
 | Con | Int | Wis | Cha | BAB | Fort | Ref | Will | Armor | Nat. Skill<br>Points Feats | Breath<br>Weapon | Damage<br>(DC) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12700,29 +12489,6 @@ Table A–56: Dragons (cont.)
 | +2 | +4 | +4 | +4 | +7 | +5 | +5 | +5 | +6 | (6 + Int mod) × 10 3 | Cone, cold; | 2d8(14) |
 | +4 | +4 | +4 | +4 | +10 | +7 | +7 | +7 | +9 | (6 + Int mod) × 13 4 | cone, paralysis | 4d8(17) |
 | +4 | +6 | +6 | +6 | +13 | +8 | +8 | +8 | +12 | (6 + Int mod) × 16 5 |  | 6d8(18) |
-
-| Template | Template | Level | Starting | Skill |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| HD Type | Creature Type | Adj. | ECL | Points | Feats | Source |
-| As base | Aquatic | +2 | Varies | As base | As base | New |
-| As base<br>d10 | As base<br>Monst. humanoid | +2<br>+1 | Varies<br>Varies | As base<br>As base | As base<br>As base | Intermediate<br>New |
-| As base<br>d10<br>d12<br>d12 | As base<br>Aberration<br>Undead<br>Undead | +2<br>None<br>+5<br>+5 | Varies<br>None<br>Varies<br>Varies | As base<br>Same<br>As base<br>As base | As base<br>Same<br>As base<br>As base | Intermediate<br>New<br>Advanced<br>New |
-| As base | As base | +4 | Varies | As base | As base | Intermediate |
-| Incr. by one type | Dragon | +2 | Varies | (6 + Int mod) × HD + 3) | As base | Intermediate |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| — | — | +1 |  |  |  |  |
-| As base<br>d8<br>d8 | As base<br>Humanoid<br>Giant | +4<br>–2<br>–2 | Varies<br>Varies<br>Varies | As base<br>As base<br>As base | As base<br>As base<br>As base | Intermediate<br>New<br>New |
-| As base<br>d12 | Aberration<br>Undead | +2<br>+4 | Varies<br>Varies | As base<br>As base | As base<br>As base | New<br>Advanced |
-| As base | Humanoid (shapechanger) | +3 | Varies | As base | As base | Advanced |
-| As base<br>base +2 HD/head<br>base +2 HD/head | Magical beast<br>Magical beast<br>Magical beast | +2<br>+2<br>+3 | Varies<br>Varies<br>Varies | As base<br>As base<br>As base | As base<br>As base<br>As base | New<br>New<br>New |
 
 ## 2 XIDNEPPA
 
@@ -12836,105 +12602,57 @@ Anthropomorphic
 
 Table A–58: Adjustments for Template Level Starting
 
-| Base Animal | Size | HD | Adj. | ECL |
-| --- | --- | --- | --- | --- |
-| Ape | Med | 2d8 | +0 | 2 |
-| Baboon | Med | 2d8 | +1 | 3 |
-| Badger | Small | 1d8 | +3 | 4 |
-| Bat | Small | 1d8 | +0 | 1 |
-| Bear, black | Med | 2d8 | +2 | 4 |
-| Bear, brown | Med | 2d8 | +3 | 5 |
-| Bear, polar | Med | 2d8 | +3 | 5 |
-| Bison | Med | 2d8 | +2 | 4 |
-| Boar | Med | 2d8 | +2 | 4 |
-| Camel, bactrian | Med | 2d8 | +1 | 3 |
-| Camel, dromedary | Med | 2d8 | +0 | 2 |
-| Cat | Small | 1d8 | +1 | 2 |
-| Cheetah | Med | 2d8 | +2 | 4 |
-| Crocodile | Med | 2d8 | +1 | 3 |
-| Crocodile, giant | Large | 3d8 | +2 | 5 |
-| Dog | Med | 2d8 | +2 | 4 |
-| Dog, riding 7 | Med | 2d8 | +2 | 4 |
-| Donkey | Med | 2d8 | +1 | 3 |
-| Eagle | Med | 2d8 | +1 | 3 |
-| Elephant, African | Large | 3d8 | +2 | 5 |
-| Elephant, Indian | Large | 3d8 | +2 | 5 |
-| Hawk | Small | 1d8 | +2 | 3 |
-| Horse, heavy | Med | 2d8 | +0 | 2 |
-| Horse, heavy war | Med | 2d8 | +1 | 3 |
-| Horse, light | Med | 2d8 | +0 | 2 |
-| Horse, light war | Med | 2d8 | +1 | 3 |
-| Leopard | Med | 2d8 | +2 | 4 |
-| Lion | Med | 2d8 | +1 | 3 |
-| Lizard | Small | 1d8 | +0 | 1 |
-| Lizard, giant | Med | 2d8 | +2 | 4 |
-| Monkey | Small | 1d8 | +0 | 1 |
-| Mule | Med | 2d8 | +0 | 2 |
-| Octopus 2 | Med | 2d8 | +1 | 3 |
-| Octopus, giant 2 | Med | 2d8 | +0 | 2 |
-| Owl | Small | 1d8 | +1 | 2 |
-| Pony | Med | 2d8 | +1 | 3 |
-| Pony, war | Med | 2d8 | +2 | 4 |
-| Porpoise 3 | Med | 2d8 | +2 | 4 |
-| Rat | Small | 1d8 | +0 | 1 |
-| Raven | Small | 1d8 | +0 | 1 |
-| Rhinoceros | Med | 2d8 | +2 | 4 |
-| Shark, Med. 4 | Med | 2d8 | +1 | 3 |
-| Shark, Large 4 | Med | 2d8 | +0 | 2 |
-| Shark, Huge 4 | Large | 3d8 | +1 | 3 |
-| Snake, constrictor 5 | Med | 2d8 | +1 | 3 |
-| Snake, giant const. 5 | Large | 3d8 | +1 | 4 |
-
 Animals
 
-| Str | Dex | Con | Int | Wis | Cha Skill Points | Natural<br>Armor | Size<br>Modifier1 | Preferred<br>Class | ——<br>Land | Speed ——<br>Fly |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
-| +4 | +4 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
-| +2 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 4 | +0 | +1 | Barbarian | 30 | — |
-| –4 | +0 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 5 | 20 (average) |
-| +8 | +2 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 30 | — |
-| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
-| +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
-| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +4 | +0 | Druid | 30 | — |
-| +4 | +0 | +6 | +0 | +4 | –2 (2 + Int mod) × 5 | +6 | +0 | Barbarian | 30 | — |
-| +0 | +4 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
-| +0 | +4 | +0 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Druid | 40 | — |
-| –4 | +2 | +0 | +0 | +2 | +0 (2 + Int mod) × 4 | +0 | +1 | Rogue | 30 | — |
-| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 40 | — |
-| +8 | +2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Barbarian | 20 | — |
-| +8 | +4 | +4 | +0 | +4 | –4 (2 + Int mod) × 6 | +7 | –1 | Ranger | 20 | — |
-| +6 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
-| +4 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
-| +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
-| +2 | +2 | +2 | +0 | +6 | +0 (2 + Int mod) × 5 | +1 | +0 | Cleric | 10 | 40 (poor) |
-| +12 | +2 | +6 | +0 | +4 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
-| +10 | +2 | +6 | +0 | +6 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
-| +0 | +4 | +0 | +0 | +6 | +0 (2 + Int mod) × 4 | +2 | +1 | Cleric | 10 | 30 (poor) |
-| –4 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 40 | — |
-| +0 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 40 | — |
-| –6 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 50 | — |
-| –2 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 50 | — |
-| +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
-| +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
-| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Druid | 20 | — |
-| +6 | +4 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Barbarian | 30 | — |
-| –4 | +2 | +0 | +0 | +4 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 30 | — |
-| –2 | +4 | +2 | +0 | +2 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
-| +6 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
-| +2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
-| +0 | +4 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +2 | +1 | Ranger | 10 | 20 (poor) |
-| +2 | +2 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
-| +4 | +2 | +4 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
-| +0 | +6 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
-| –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 15 | — |
-| –6 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 10 | 30 (poor) |
-| +8 | –2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +7 | +0 | Barbarian | 30 | — |
-| +2 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
-| –2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Rogue | 30 | — |
-| +2 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 6 | +5 | –1 | Ranger | 30 | — |
-| +6 | +6 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
-| +6 | +8 | –2 | +0 | +4 | –4 (2 + Int mod) × 6 | +4 | –1 | Ranger | 20 | — |
+|  |  |  |  |  | Str | Dex | Con | Int | Wis | Cha Skill Points | Natural<br>Armor | Size<br>Modifier1 | Preferred<br>Class | ——<br>Land | Speed ——<br>Fly |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Base Animal | Size | HD | Adj. | ECL |  |  |  |  |  |  |  |  |  |  |  |
+| Ape | Med | 2d8 | +0 | 2 | +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
+| Baboon | Med | 2d8 | +1 | 3 | +4 | +4 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| Badger | Small | 1d8 | +3 | 4 | +2 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 4 | +0 | +1 | Barbarian | 30 | — |
+| Bat | Small | 1d8 | +0 | 1 | –4 | +0 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 5 | 20 (average) |
+| Bear, black | Med | 2d8 | +2 | 4 | +8 | +2 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 30 | — |
+| Bear, brown | Med | 2d8 | +3 | 5 | +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
+| Bear, polar | Med | 2d8 | +3 | 5 | +8 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +5 | +0 | Ranger | 30 | — |
+| Bison | Med | 2d8 | +2 | 4 | +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +4 | +0 | Druid | 30 | — |
+| Boar | Med | 2d8 | +2 | 4 | +4 | +0 | +6 | +0 | +4 | –2 (2 + Int mod) × 5 | +6 | +0 | Barbarian | 30 | — |
+| Camel, bactrian | Med | 2d8 | +1 | 3 | +0 | +4 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| Camel, dromedary | Med | 2d8 | +0 | 2 | +0 | +4 | +0 | +0 | +2 | –2 (2 + Int mod) × 5 | +1 | +0 | Druid | 40 | — |
+| Cat | Small | 1d8 | +1 | 2 | –4 | +2 | +0 | +0 | +2 | +0 (2 + Int mod) × 4 | +0 | +1 | Rogue | 30 | — |
+| Cheetah | Med | 2d8 | +2 | 4 | +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 40 | — |
+| Crocodile | Med | 2d8 | +1 | 3 | +8 | +2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Barbarian | 20 | — |
+| Crocodile, giant | Large | 3d8 | +2 | 5 | +8 | +4 | +4 | +0 | +4 | –4 (2 + Int mod) × 6 | +7 | –1 | Ranger | 20 | — |
+| Dog | Med | 2d8 | +2 | 4 | +6 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| Dog, riding 7 | Med | 2d8 | +2 | 4 | +4 | +4 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| Donkey | Med | 2d8 | +1 | 3 | +0 | +2 | +2 | +0 | +2 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
+| Eagle | Med | 2d8 | +1 | 3 | +2 | +2 | +2 | +0 | +6 | +0 (2 + Int mod) × 5 | +1 | +0 | Cleric | 10 | 40 (poor) |
+| Elephant, African | Large | 3d8 | +2 | 5 | +12 | +2 | +6 | +0 | +4 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
+| Elephant, Indian | Large | 3d8 | +2 | 5 | +10 | +2 | +6 | +0 | +6 | +0 (2 + Int mod) × 6 | +7 | –1 | Barbarian | 30 | — |
+| Hawk | Small | 1d8 | +2 | 3 | +0 | +4 | +0 | +0 | +6 | +0 (2 + Int mod) × 4 | +2 | +1 | Cleric | 10 | 30 (poor) |
+| Horse, heavy | Med | 2d8 | +0 | 2 | –4 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 40 | — |
+| Horse, heavy war | Med | 2d8 | +1 | 3 | +0 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 40 | — |
+| Horse, light | Med | 2d8 | +0 | 2 | –6 | +4 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 50 | — |
+| Horse, light war | Med | 2d8 | +1 | 3 | –2 | +4 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +4 | +0 | Ranger | 50 | — |
+| Leopard | Med | 2d8 | +2 | 4 | +6 | +8 | +4 | +0 | +4 | +0 (2 + Int mod) × 5 | +1 | +0 | Ranger | 30 | — |
+| Lion | Med | 2d8 | +1 | 3 | +2 | +6 | +0 | +0 | +4 | +0 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
+| Lizard | Small | 1d8 | +0 | 1 | –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Druid | 20 | — |
+| Lizard, giant | Med | 2d8 | +2 | 4 | +6 | +4 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Barbarian | 30 | — |
+| Monkey | Small | 1d8 | +0 | 1 | –4 | +2 | +0 | +0 | +4 | –2 (2 + Int mod) × 4 | +0 | +1 | Druid | 30 | — |
+| Mule | Med | 2d8 | +0 | 2 | –2 | +4 | +2 | +0 | +2 | +0 (2 + Int mod) × 5 | +3 | +0 | Druid | 30 | — |
+| Octopus 2 | Med | 2d8 | +1 | 3 | +6 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| Octopus, giant 2 | Med | 2d8 | +0 | 2 | +2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| Owl | Small | 1d8 | +1 | 2 | +0 | +4 | +0 | +0 | +6 | –2 (2 + Int mod) × 4 | +2 | +1 | Ranger | 10 | 20 (poor) |
+| Pony | Med | 2d8 | +1 | 3 | +2 | +2 | +2 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Druid | 30 | — |
+| Pony, war | Med | 2d8 | +2 | 4 | +4 | +2 | +4 | +0 | +4 | –2 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
+| Porpoise 3 | Med | 2d8 | +2 | 4 | +0 | +6 | +2 | +0 | +4 | +0 (2 + Int mod) × 5 | +2 | +0 | Ranger | 30 | — |
+| Rat | Small | 1d8 | +0 | 1 | –4 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 15 | — |
+| Raven | Small | 1d8 | +0 | 1 | –6 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 4 | +0 | +1 | Rogue | 10 | 30 (poor) |
+| Rhinoceros | Med | 2d8 | +2 | 4 | +8 | –2 | +6 | +0 | +4 | –4 (2 + Int mod) × 5 | +7 | +0 | Barbarian | 30 | — |
+| Shark, Med. 4 | Med | 2d8 | +1 | 3 | +2 | +4 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +3 | +0 | Ranger | 30 | — |
+| Shark, Large 4 | Med | 2d8 | +0 | 2 | –2 | +6 | –2 | +0 | +4 | –4 (2 + Int mod) × 5 | +4 | +0 | Rogue | 30 | — |
+| Shark, Huge 4 | Large | 3d8 | +1 | 3 | +2 | +2 | +0 | +0 | +4 | –4 (2 + Int mod) × 6 | +5 | –1 | Ranger | 30 | — |
+| Snake, constrictor 5 | Med | 2d8 | +1 | 3 | +6 | +6 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
+| Snake, giant const. 5 | Large | 3d8 | +1 | 4 | +6 | +8 | –2 | +0 | +4 | –4 (2 + Int mod) × 6 | +4 | –1 | Ranger | 20 | — |
 
 Table A–58: Adjustments for Anthropomorphic Animals (cont.) Template Level Starting
 
@@ -13632,4 +13350,5 @@ lific game designer, having worked on the Dungeons & Dragons game, the d20 MODER
 [^p17-1]: Animals with this template become magical beasts; otherwise type does not change.
 [^p17-2]: This template changes the base creature’s type to the type indicated.
 [^p32-1]: This feat description is given in the Monster Manual. It is noted
+[^5]: Feeblemind
 [^p112-1]: Tall creatures are those that are taller than they are long or wide. Long creatures are as long or longer, or as wide or wider, than they are tall.

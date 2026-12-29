@@ -102,47 +102,47 @@ Challenge Rating This line gives the average level of a party of adventurers for
 
 Treasure This line describes how much wealth the creature owns and refers to Table 3–5: Treasure on page 52 of the Dungeon Master’s Guide. In most cases, a creature keeps valuables in its home or lair and has no treasure with it when it travels. Intelligent creatures that own useful, portable treasure (such as magic items) tend to carry and use these, leaving bulky items at home. See the Glossary for more details on using the Treasure line of each monster entry.
 
-Note: The random dungeon generation tables in Chapter Level Adjustment 3 of the Dungeon Master’s Guide provide their own treasure information. Use that information instead of a monster’s Treasure line whenever you use those tables.
+Note: The random dungeon generation tables in Chapter 3 of the Dungeon Master’s Guide provide their own treasure information. Use that information instead of a monster’s Treasure line whenever you use those tables.
 
 Alignment This line gives the alignment that the creature is most likely to have. Every entry includes a qualifier that indicates how broadly that alignment applies to the species as a whole. See the Glossary for details.
 
-Advancement This book usually describes only the most commonly encoun- Descriptive Text tered version of a creature (though some entries for advanced monsters are provided). A creature’s Advancement line shows how tough the creature can get, in terms of extra Hit Dice. (The upper limit given in the entry is not an absolute ceiling, but exceptions are extremely rare.) Often, intelligent creatures advance by gaining a level in a character class instead of just gaining a new Hit Die.
+Advancement This book usually describes only the most commonly encountered version of a creature (though some entries for advanced monsters are provided). A creature’s Advancement line shows how tough the creature can get, in terms of extra Hit Dice. (The upper limit given in the entry is not an absolute ceiling, but exceptions are extremely rare.) Often, intelligent creatures advance by gaining a level in a character class instead of just gaining a new Hit Die.
+
+Level Adjustment This line is included in the entries of creatures suitable for use as player characters or as cohorts (usually creatures with Intelligence scores of at least 3 and possessing opposable thumbs). Add this number to the creature’s total Hit Dice, including class levels, to get the creature’s effective character level (ECL). A character’s ECL affects the experience the character earns, the amount of experience the character must have before gaining a new level, and the character’s starting equipment. See pages 172, 199, and 209 of the Dungeon Master’s Guide for more information.
+
+Descriptive Text The body of each entry opens with a sentence or two that describes what the player characters might see on first encountering a monster, followed by a short description of the creature: what it does, what it looks like, and what is most noteworthy about it. Special sections describe how the creature fights and give details on special attacks, special qualities, skills, and feats.
 
 MONSTERS BY TYPE (AND SUBTYPE)
 
-Aberration: harpoon spider, lifeleech otyugh, lurking strangler, mindshredder larva, mindshredder warrior, mindshredder zenthal, odopi, prismatic roper, quaraphon, rot reaver, runehound, seryulin, shrieking terror, stonesinger, susurrus. dusk lizardfolk, shifter.
+Aberration: harpoon spider, lifeleech otyugh, lurking strangler, mindshredder larva, mindshredder warrior, mindshredder zenthal, odopi, prismatic roper, quaraphon, rot reaver, runehound, seryulin, shrieking terror, stonesinger, susurrus.
 
 (Air): omnimental, storm elemental.
 
-Animal: battletitan dinosaur, bloodstriker dinosaur, flesh- golem, trilloch. raker dinosaur, mastodon, needletooth swarm, sea tiger, swindlespitter dinosaur.
+Animal: battletitan dinosaur, bloodstriker dinosaur, fleshraker dinosaur, mastodon, needletooth swarm, sea tiger, swindlespitter dinosaur.
 
-(Aquatic): dragon eel, seryulin, siege crab. scout.
+(Aquatic): dragon eel, seryulin, siege crab.
 
-(Chaotic): arrow demon, mivilorn, necronaut, odopi, sorrowsworn demon, trilloch. keeper larva swarm, feral yowler, ironclad mauler, mivilorn,
+(Chaotic): arrow demon, mivilorn, necronaut, odopi, sorrowsworn demon, trilloch.
 
-(Cold): chraal, rejkar, snowflake ooze. phoera, zezir.
+(Cold): chraal, rejkar, snowflake ooze.
 
-Construct: alchemical golem, cadaver collector, gloom golem, grisgol, hangman golem, mud golem, prismatic golem, folk, gulgar, harssaf, lhosk, nycter, phoelarch, protean scourge, shadesteel golem, shredstorm, slaughterstone behemoth, skindancer, vermin lord, war troll, witchknife. slaughterstone eviscerator, warforged, warforged charger, warforged scout, web golem.
+Construct: alchemical golem, cadaver collector, gloom golem, grisgol, hangman golem, mud golem, prismatic golem, shadesteel golem, shredstorm, slaughterstone behemoth, slaughterstone eviscerator, warforged, warforged charger, warforged scout, web golem.
 
-Dragon: ambush drake, dracotaur, dragon eel, rage drake, fire, living blasphemy, sickening sleep, snowflake ooze, ssvaklor. summoning ooze.
+Dragon: ambush drake, dracotaur, dragon eel, rage drake, ssvaklor.
 
-(Earth): avalancher, dust wight, gulgar, omnimental, sand giant, slaughterstone behemoth, slaughterstone eviscerator, canoloth, justicator, lumi, mezzoloth, naztharune rakshasa, nystonesinger. caloth, rejkar, sorrowsworn demon, trilloch, ultroloth, visilight.
+(Earth): avalancher, dust wight, gulgar, omnimental, sand giant, slaughterstone behemoth, slaughterstone eviscerator, stonesinger.
 
-Elemental: chraal, cinder swarm, omnimental, storm elemental. ian, lion topiary guardian, night twist, plague brush, triceratops
+Elemental: chraal, cinder swarm, omnimental, storm elemental.
 
-(Evil): arrow demon, canoloth, gloom golem, living blas- topiary guardian, wood woad. phemy, mezzoloth, necronaut, nycaloth, odopi, sorrowsworn demon, ultroloth.
+(Evil): arrow demon, canoloth, gloom golem, living blasphemy, mezzoloth, necronaut, nycaloth, odopi, sorrowsworn demon, ultroloth.
 
-(Extraplanar): arrow demon, canoloth, dread blossom swarm, gloom golem, mezzoloth, mivilorn, necronaut, nycaloth, odopi, swarm, ephemeral swarm, needletooth swarm, shimmerling omnimental, plague brush, prismatic golem, shadesteel swarm, shredstorm, swamp strider swarm. golem, shrieking terror, sorrowsworn demon, storm elemental, trilloch, ultroloth.
+(Extraplanar): arrow demon, canoloth, dread blossom swarm, gloom golem, mezzoloth, mivilorn, necronaut, nycaloth, odopi, omnimental, plague brush, prismatic golem, shadesteel golem, shrieking terror, sorrowsworn demon, storm elemental, trilloch, ultroloth.
 
-Fey: glaistig, petal, ragewalker, redcap, shimmerling swarm, shredstorm, splinterwaif, thorn. drowned, dust wight, ephemeral swarm, grimweird, necronaut,
+Fey: glaistig, petal, ragewalker, redcap, shimmerling swarm, shredstorm, splinterwaif, thorn.
 
-(Fire): cinder swarm, conflagration ooze, harssaf, ominmental, plague spewer, salt mummy, vasuthant. phoelarch, phoera, sand giant, zezir.
+(Fire): cinder swarm, conflagration ooze, harssaf, ominmental, phoelarch, phoera, sand giant, zezir.
 
 Giant: cave troll, crystalline troll, death giant, eldritch giant, forest troll, geriviar, mountain troll, sand giant, skullcrusher ogre.
-
-This line is included in the entries of creatures suitable for use as player characters or as cohorts (usually creatures with Intelligence scores of at least 3 and possessing opposable thumbs). Add this number to the creature’s total Hit Dice, including class levels, to get the creature’s effective character level (ECL). A character’s ECL affects the experience the character earns, the amount of experience the character must have before gaining a new level, and the character’s starting equipment. See pages 172, 199, and 209 of the Dungeon Master’s Guide for more information.
-
-The body of each entry opens with a sentence or two that describes what the player characters might see on first encountering a monster, followed by a short description of the creature: what it does, what it looks like, and what is most noteworthy about it. Special sections describe how the creature fights and give details on special attacks, special qualities, skills, and feats.
 
 (Gnoll): flind.
 
@@ -150,37 +150,37 @@ The body of each entry opens with a sentence or two that describes what the play
 
 (Good): prismatic golem.
 
-Humanoid: changeling, flind, forestkith goblin, kenku, poison
+Humanoid: changeling, flind, forestkith goblin, kenku, poison dusk lizardfolk, shifter.
 
-(Incorporeal): deathshrieker, ephemeral swarm, prismatic
+(Incorporeal): deathshrieker, ephemeral swarm, prismatic golem, trilloch.
 
 (Lawful): justicator, visilight.
 
-(Living Construct): warforged, warforged charger, warforged
+(Living Construct): warforged, warforged charger, warforged scout.
 
-Magical Beast: avalancher, bearhound, brood keeper, brood
+Magical Beast: avalancher, bearhound, brood keeper, brood keeper larva swarm, feral yowler, ironclad mauler, mivilorn, phoera, zezir.
 
-Monstrous Humanoid: armand, blackscale lizardfolk, goat-
+Monstrous Humanoid: armand, blackscale lizardfolk, goatfolk, gulgar, harssaf, lhosk, nycter, phoelarch, protean scourge, skindancer, vermin lord, war troll, witchknife.
 
 (Native): ak’chazar rakshasa, naztharune rakshasa.
 
-Ooze: arcane ooze, chilling fog, conflagration ooze, glitter-
+Ooze: arcane ooze, chilling fog, conflagration ooze, glitterfire, living blasphemy, sickening sleep, snowflake ooze, summoning ooze.
 
-Outsider: ak’chazar rakshasa, arrow demon, astral stalker,
+Outsider: ak’chazar rakshasa, arrow demon, astral stalker, canoloth, justicator, lumi, mezzoloth, naztharune rakshasa, nycaloth, rejkar, sorrowsworn demon, trilloch, ultroloth, visilight.
 
-Plant: battlebriar, dread, blossom swarm, boar topiary guard-
+Plant: battlebriar, dread, blossom swarm, boar topiary guardian, lion topiary guardian, night twist, plague brush, triceratops topiary guardian, wood woad.
 
 (Reptilian): blackscale lizardfolk, poison dusk lizardfolk.
 
 (Shapechanger): changeling, protean scourge, shifter.
 
-(Swarm): blood keeper larva, cinder swarm, dread blossom
+(Swarm): blood keeper larva, cinder swarm, dread blossom swarm, ephemeral swarm, needletooth swarm, shimmerling swarm, shredstorm, swamp strider swarm.
 
 (Tanar’ri): arrow demon, sorrowsworn demon.
 
 Templates: living spell, spellwarped, voidmind, woodling.
 
-Undead: boneclaw, bonedrinker, charnel hound, deathshrieker,
+Undead: boneclaw, bonedrinker, charnel hound, deathshrieker, drowned, dust wight, ephemeral swarm, grimweird, necronaut, plague spewer, salt mummy, vasuthant.
 
 Vermin: chelicera, knell beetle, siege crab, swamp strider swarm.
 
@@ -3536,19 +3536,29 @@ Sand giant characters have the following racial traits.
 | Advancement: | By character class | By character class |
 | Level Adjustment: | +4 | +4 |
 
-—Racial Skills: A sand giant’s giant levels give it skill points —Favored Class: Fighter. equal to 18 × (2 + Int modifier, minimum 1). Its class skills are —Level adjustment +4. Hide, Knowledge (nature), Listen, Spot, and Survival. A sand giant gains a +8 racial bonus on Hide checks and Survival SAND GIANTS IN EBERRON checks in deserts.
+—Racial Skills: A sand giant’s giant levels give it skill points equal to 18 × (2 + Int modifier, minimum 1). Its class skills are Hide, Knowledge (nature), Listen, Spot, and Survival. A sand giant gains a +8 racial bonus on Hide checks and Survival checks in deserts.
 
 —Racial Feats: A sand giant’s giant levels give it six feats.
 
 —Weapon Familiarity: Sand giants treat sand blasters (see Combat, above) as martial weapons rather than exotic weapons.
 
-- +11 natural armor bonus. SAND GIANTS IN FAERÛN —Special Attacks (see above): Sand blaster, spell-like abilities.
+- +11 natural armor bonus.
+
+—Special Attacks (see above): Sand blaster, spell-like abilities.
 
 —Special Qualities (see above): Heat shimmer, immunity to fire, vulnerability to cold.
 
 —Automatic Languages: Common and Giant. Bonus Languages: Draconic, Elven, Goblin, Orc.
 
+—Favored Class: Fighter.
+
+—Level adjustment +4.
+
+## SAND GIANTS IN EBERRON
+
 Sand giants inhabit the vast desert on the continent of Xen’drik. Although sand giant clans generally lead nomadic lives, a few clans maintain permanent dwellings carved into towering spires of sand-sculpted rock that thrust up from the desert wasteland.
+
+## SAND GIANTS IN FAERÛN
 
 Sand giants once roamed all of southern Faerûn, as far west as the Calim Desert and as far east as Raurin and the Plains of Purple Dust. The largest settlements of sand giants can be found in Raurin, near the Giant’s Belt. The sand giants must periodically defend themselves against incursions by eldritch giants and their enslaved goblinoid minions.
 
@@ -5845,7 +5855,7 @@ Furthermore, a nonevil extraplanar creature struck or engulfed must succeed on a
 | 9–12 | Weakened |
 | 4–8 | Paralyzed |
 | 3 or less | Killed |
-| Dazed: The creature<br>though it defends itself normally. | can |
+| Dazed: The creature<br>though it defends itself normally. | can take no actions for 1 round, |
 
 Weakened: The creature’s Strength score decreases by 2d6 points for 2d4 rounds.
 
@@ -12124,13 +12134,13 @@ Constrict (Ex): A voidmind creature gains the ability to constrict its victim wi
 
 Sentient Tentacle (Ex): A voidmind creature’s tentacle attacks of its own accord. The creature can direct it to attack certain targets, but the psionic nature of the tentacle enables it to flex and move in combat without hindering the creature’s other combat abilities. A voidmind grimlock that has successfully grappled a creature with its tentacle can attack another creature at no penalty, as long as that creature is within a distance equal to the tentacle’s reach.
 
-Special Qualities: A voidmind creature retains all the special attacks of the base creature and also gains the following special abilities. VOIDMIND Damage Reduction (Ex): A voidmind creature has damage IN reduction 5/magic.
+Special Qualities: A voidmind creature retains all the special attacks of the base creature and also gains the following special abilities.
 
-Immunities (Ex): A voidmind creature has immunity to acid and mind-affecting spells and abilities (charms, compulsions, phantasms, patterns, and morale effects). It is also immune to ability damage, ability drain, and energy drain. Mind Flayer Host (Su): Three mind flayers form a bond with any voidmind creature they create. A different mind flayer cannot bond itself to a voidmind creature after creation. The creature’s masters are instantly aware if the creature takes any damage, wanders out of range of their control, or is the VOIDMIND target of any magic. IN Also as a result of this bond, the masters can, as a standard action, see and hear through the eyes and ears of their bonded voidmind creature to a range of five miles. Maintaining this link requires a mind flayer to concentrate, but the mind flayer remains aware of its surroundings and can move normally. Finally, any one of the three masters can take control of the voidmind creature, at will, as the dominate monster
+Damage Reduction (Ex): A voidmind creature has damage reduction 5/magic.
 
-IDENTIFYING A VOIDMIND CREATURE An observer can notice the holes in a voidmind creature’s head check, by making a DC 10 Spot check, or by succeeding on a Spot check only opposed by the creature’s Disguise check if it is actively trying to conceal its true nature. The creature receives a +5 bonus on this receives
+Immunities (Ex): A voidmind creature has immunity to acid and mind-affecting spells and abilities (charms, compulsions, phantasms, patterns, and morale effects). It is also immune to ability damage, ability drain, and energy drain. Mind Flayer Host (Su): Three mind flayers form a bond with any voidmind creature they create. A different mind flayer cannot bond itself to a voidmind creature after creation. The creature’s masters are instantly aware if the creature takes any damage, wanders out of range of their control, or is the target of any magic.
 
-spell (no save). While controlling the voidmind creature in this fashion, a mind flayer can manifest its own innate psionic abilities through the voidmind creature, as though the creature were manifesting the ability itself. Any of the mind flayer’s psionic powers used in this fashion can target or affect creatures within range, line of sight, and line of effect of the voidmind creature. So, for example, a mind flayer can use plane shift to send the voidmind creature to another plane, or it could send itself to another plane. Likewise, the mind flayer could use suggestion on a target it sees through the voidmind creature’s eyes.
+Also as a result of this bond, the masters can, as a standard action, see and hear through the eyes and ears of their bonded voidmind creature to a range of five miles. Maintaining this link requires a mind flayer to concentrate, but the mind flayer remains aware of its surroundings and can move normally. Finally, any one of the three masters can take control of the voidmind creature, at will, as the dominate monster spell (no save). While controlling the voidmind creature in this fashion, a mind flayer can manifest its own innate psionic abilities through the voidmind creature, as though the creature were manifesting the ability itself. Any of the mind flayer’s psionic powers used in this fashion can target or affect creatures within range, line of sight, and line of effect of the voidmind creature. So, for example, a mind flayer can use plane shift to send the voidmind creature to another plane, or it could send itself to another plane. Likewise, the mind flayer could use suggestion on a target it sees through the voidmind creature’s eyes.
 
 Spell Resistance (Ex): Voidmind creatures gain spell resistance equal to 10 + Hit Dice.
 
@@ -12150,15 +12160,17 @@ Alignment: Usually lawful evil (an enslaved voidmind creature has the alignment 
 
 Level Adjustment: +3.
 
-## CREATURES EBERRON
+## VOIDMIND CREATURES IN EBERRON
 
 Voidmind creatures are encountered throughout Khyber, and their presence usually hearkens to an illithid enclave in the area. Illithids will often graft antennae, grasping mandibles, and extra raking tentacles onto their voidmind guardians, adding to their freakish appearance and foul demeanor. Some mind flayers do this to impress their peers and rivals, while others strive to emulate or surpass the ingenuity of their daelkyr overlords.
 
-## CREATURES FAERÛN
+## VOIDMIND CREATURES IN FAERÛN
 
 Mind flayers in the undercity of Oryndoll (especially members of the city’s Abysmal creed) create voidmind creatures to terrify nonillithids throughout the Underdark. Quaggoths are by far the most common subjects for voidmind experimentation, although illithids are always creating horrible new voidmind varieties.
 
-because the change in appearance involves minor details (see page 73 of the Player’s Handbook). If the creature’s head is covered by armor or clothing, it an additional +5 bonus on its Disguise check.
+IDENTIFYING A VOIDMIND CREATURE An observer can notice the holes in a voidmind creature’s head by making a DC 10 Spot check, or by succeeding on a Spot check opposed by the creature’s Disguise check if it is actively trying to conceal its true nature. The creature receives a +5 bonus on this check, because the change in appearance involves minor details only (see page 73 of the Player’s Handbook).
+
+If the creature’s head is covered by armor or clothing, it receives an additional +5 bonus on its Disguise check.
 
 # WARFORGED
 
@@ -12841,7 +12853,7 @@ Damage: Woodlings have slam attacks. If the base creature does not have this att
 | Huge | 2d6 |
 | Gargantuan | 2d8 |
 | Colossal | 4d6 |
-| Spell-Like Abilities: A<br>of 8 or higher gains spell-like abilities depending on its Hit | woodling |
+| Spell-Like Abilities: A<br>of 8 or higher gains spell-like abilities depending on its Hit | woodling with a Wisdom score |
 
 Dice, as indicated on the table below. The abilities are cumulative; for instance, a woodling chimera (9 HD) can use entangle once per day, summon nature’s ally II once per day, speak with plants three times per day, and summon nature’s ally IV once per day. Caster level equals the creature’s HD, and the save DC is Charisma-based.
 
@@ -14110,43 +14122,44 @@ Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for
 
 Creature Sizes
 
-| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* | Weight** | Space<br>(in squares) | Reach (Tall)<br>(in squares) | Reach (Long)<br>(in squares) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
+| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0) | (in squares)<br>— |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |  |  | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |  |  |  |  |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 | – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 | – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 | – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
-- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular animal. A creature made of stone will weigh considerably more. A gaseous creature will weigh much less.
+- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
 
-page 175 of the Player’s Handbook). The range of the spread is Spell Resistance (Ex): A creature with spell resistance can measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to make saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears. Spells: Sometimes a creature can cast arcane or divine spells
+page 175 of the Player’s Handbook). The range of the spread is measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to make saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
 
-Spell-Like (Sp) Abilities: Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, material, focus, or XP components). A spellcasting creature that lacks hands or arms can They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
+Spell-Like (Sp) Abilities: Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, material, focus, or XP components). They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
 
-A spell-like ability usually has a limit on how often it can be used. A spell-like ability that can be used at will has no use limit. Using a spell-like ability is a standard action unless otherwise noted, and doing so while threatened provokes attacks of opportunity. It is possible to make a Concentration check to use a spell-like ability defensively and A spellcasting creature is not actually a member of a class avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
+A spell-like ability usually has a limit on how often it can be used. A spell-like ability that can be used at will has no use limit. Using a spell-like ability is a standard action unless otherwise noted, and doing so while threatened provokes attacks of opportunity. It is possible to make a Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
-For creatures with spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s Summon (Sp): A creature with the summon ability can caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s racial Hit Dice.
+For creatures with spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s racial Hit Dice.
 
-The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier. Most creatures with the ability to summon do not use Some spell-like abilities duplicate spells that may work differently or be of a different level when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in An appropriate spell level is given for each summoning question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
+The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
 
-avoid the effects of spells and spell-like abilities that directly affect it.To determine if a spell or spell-like ability works against a creature with spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
+Some spell-like abilities duplicate spells that may work differently or be of a different level when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
 
-just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are subject to the same spellcasting rules that characters are, except as follows.
+Spell Resistance (Ex): A creature with spell resistance can avoid the effects of spells and spell-like abilities that directly affect it.To determine if a spell or spell-like ability works against a creature with spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
 
-provide any somatic component a spell might require by moving its body. Such a creature also does need material components for its spells. The creature can cast the spell by either touching the required component (but not if the component is in another creature’s possession) or having the required component on its person. Sometimes spellcasting creatures utilize the Eschew Materials feat to avoid fussing with noncostly components.
+Spells: Sometimes a creature can cast arcane or divine spells just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are subject to the same spellcasting rules that characters are, except as follows. A spellcasting creature that lacks hands or arms can provide any somatic component a spell might require by moving its body. Such a creature also does need material components for its spells. The creature can cast the spell by either touching the required component (but not if the component is in another creature’s possession) or having the required component on its person. Sometimes spellcasting creatures utilize the Eschew Materials feat to avoid fussing with noncostly components.
 
-unless its entry says so, and it does not gain any class abilities. For example, a creature that casts arcane spells as a sorcerer cannot acquire a familiar. A creature with access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in the cleric class.
+A spellcasting creature is not actually a member of a class unless its entry says so, and it does not gain any class abilities. For example, a creature that casts arcane spells as a sorcerer cannot acquire a familiar. A creature with access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in the cleric class.
 
-summon specific other creatures of its kind much as though casting a summon monster spell, but it usually has only a limited chance of success (as specified in the creature’s entry). Roll d%: On a failure, no creature answers the summons. Summoned creatures automatically return whence they came after 1 hour. A creature that has just been summoned cannot use its own summon ability for 1 hour.
+Summon (Sp): A creature with the summon ability can summon specific other creatures of its kind much as though casting a summon monster spell, but it usually has only a limited chance of success (as specified in the creature’s entry). Roll d%: On a failure, no creature answers the summons. Summoned creatures automatically return whence they came after 1 hour. A creature that has just been summoned cannot use its own summon ability for 1 hour.
 
-it lightly, since it leaves them beholden to the summoned creature. In general, they use it only when necessary to save their own lives.
+Most creatures with the ability to summon do not use it lightly, since it leaves them beholden to the summoned creature. In general, they use it only when necessary to save their own lives.
 
-ability for purposes of Concentration checks and attempts to dispel the summoned creature. As stated on page 37 of the
+An appropriate spell level is given for each summoning ability for purposes of Concentration checks and attempts to dispel the summoned creature. As stated on page 37 of the
 
 Dungeon Master’s Guide, no experience points are awarded for summoned monsters.
 
@@ -14173,7 +14186,7 @@ Swarm Attack: Creatures with the swarm subtype don’t make standard melee attac
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and | are nonmagical, unless the swarm’s |
+| A swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and | are nonmagical, unless the swarm’s |
 
 other special abilities usually give a creature immunity (or at least resistance) to damage from a swarm. Some swarms also have acid, poison, blood drain, or other special attacks in addition to normal damage.
 
@@ -14299,33 +14312,74 @@ Traits: A yugoloth possesses the following traits (unless otherwise noted in a c
 
 # MONSTERS
 
-| Changeling .......................... 1/2 | Glitterfire (living spell)...........6 |
-| --- | --- |
-| Forestkith (goblin).............. 1/2 | Mezzoloth (yugoloth) ............6 |
-| Kenku .................................. 1/2 | Needletooth swarm ...............6 |
-| Shifter ................................. 1/2 | Phoelarch ...............................6 |
-| Warforged .......................... 1/2 | Rot reaver ................................6 |
-| Warforged scout ................. 1/2 | Sea tiger .................................6 |
-|  | Splinterwaif knave ..................6 |
-| Forestkith barbarian (goblin) ..1 | Zezir ........................................6 |
-| Kenku sneak............................1 |  |
-| Mindshredder larva ................1 | Armand warden ......................7 |
-| Petal ........................................1 | Battlebriar, lesser....................7 |
-| Lizardfolk, poison dusk ..........1 | Bearhound ..............................7 |
-| Swindlespitter (dinosaur) ......1 | Conflagration ooze.................7 |
-|  | Demon, arrow.........................7 |
-| Elemental, storm, Small.........2 | Dracotaur rager ......................7 |
-| Fleshraker (dinosaur).............2 | Dust wight ..............................7 |
-| Flind (gnoll) ............................2 | Golem, gloom ........................7 |
-| Goatfolk...................................2 | Golem, web.............................7 |
-| Lumi .......................................2 | Nycter defender |
-| Lurking strangler ...................2 | of the cave ...........................7 |
-| Nycter .....................................2 | Redcap, elder ..........................7 |
-| Redcap, young ........................2 | Seryulin ...................................7 |
-| Sickening sleep<br>(living spell) ........................2 | Spellwarped ettin ...................7<br>Stonesinger ............................7 |
-| Splinterwaif ...........................2 | Susurrus .................................7 |
-| Vasuthant ................................2 | Topiary guardian, lion.............7 |
-| Voidmind grimlock .................2 | Troll, crystalline ......................7 |
+BY CHALLENGE RATINGS
+
+| Changeling .......................... 1/2 | Glitterfire (living spell)...........6 | Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forestkith (goblin).............. 1/2 | Mezzoloth (yugoloth) ............6 | Brood keeper larva |  | swarm | ....12 | Rakshasa, ak’chazar |  | ............15 |  |
+| Kenku .................................. 1/2 | Needletooth swarm ...............6 | Cadaver collector |  | ..................12 |  | Slaughterstone | behemoth |  | ....15 |
+| Shifter ................................. 1/2 | Phoelarch ...............................6 | Elemental, storm, | elder |  | ........12 |  |  |  |  |
+| Warforged .......................... 1/2 | Rot reaver ................................6 | Necrothane (rot | reaver) |  | .......12 | Battletitan (dinosaur) |  | ...........16 |  |
+| Warforged scout ................. 1/2 | Sea tiger .................................6 | Night twist | ............................12 |  |  | Brood keeper |  | .........................16 |  |
+|  | Splinterwaif knave ..................6 | Protean scourge |  | ...................12 |  | Giant, death |  | ..........................16 |  |
+| Forestkith barbarian (goblin) ..1 | Zezir ........................................6 | Slaughterstone<br>eviscerator | .........................12 |  |  | Mivilorn, elite<br>warmount | demon | ..........................16 |  |
+| Kenku sneak............................1 |  |  |  |  |  |  |  |  |  |
+| Mindshredder larva ................1 | Armand warden ......................7 | Troll, war | ...............................12 |  |  | Protean scourge | arcanist |  | .....16 |
+| Petal ........................................1 | Battlebriar, lesser....................7 |  |  |  |  |  |  |  |  |
+|  |  | Charnel hound |  | ......................13 |  | Cadaver collector, |  | greater | ....17 |
+| Lizardfolk, poison dusk ..........1 | Bearhound ..............................7 |  |  |  |  |  |  |  |  |
+| Swindlespitter (dinosaur) ......1 | Conflagration ooze.................7 | Cinder swarm |  | ........................13 |  | Demon, sorrowsworn |  |  | ..........17 |
+|  | Demon, arrow.........................7 | Conflagration ooze,<br>infernal | ..............................13 |  |  | Nycaloth commander<br>(yugoloth) |  | ..........................17 |  |
+| Elemental, storm, Small.........2 | Dracotaur rager ......................7 |  |  |  |  |  |  |  |  |
+| Fleshraker (dinosaur).............2 | Dust wight ..............................7 | Golem, hangman |  | .................13 |  | Plague brush |  | ........................17 |  |
+| Flind (gnoll) ............................2 | Golem, gloom ........................7 | Justicator | ..............................13 |  |  | Vasuthant, horrific |  | ...............17 |  |
+| Goatfolk...................................2 | Golem, web.............................7 | Living blasphemy<br>(living spell) ......................13 |  |  |  | Vermin lord |  | ..........................17 |  |
+| Lumi .......................................2 | Nycter defender |  |  |  |  |  |  |  |  |
+| Lurking strangler ...................2 | of the cave ...........................7 | Rage drake, fiendish |  | .............13 |  | Golem, prismatic |  | ..................18 |  |
+| Nycter .....................................2 | Redcap, elder ..........................7 | Shrieking terror,<br>ten-headed |  | ........................13 |  | Odopi, elder<br>Siege crab, greater |  | .........................18<br>................18 |  |
+| Redcap, young ........................2 | Seryulin ...................................7 |  |  |  |  |  |  |  |  |
+| Sickening sleep<br>(living spell) ........................2 | Spellwarped ettin ...................7<br>Stonesinger ............................7 | Topiary guardian,<br>triceratops | .........................13 |  |  | Deathshrieker, | advanced |  | ......19 |
+| Splinterwaif ...........................2 | Susurrus .................................7 | Ultroloth (yugoloth) |  | .............13 |  | Geriviar | ..................................19 |  |  |
+| Vasuthant ................................2 | Topiary guardian, lion.............7 |  |  |  |  |  |  |  |  |
+|  |  | Golem, greater | shadesteel |  | ....14 | Giant, eldritch |  |  |  |
+| Voidmind grimlock .................2 | Troll, crystalline ......................7 |  |  |  |  |  |  |  |  |
+|  |  | Necronaut | ............................14 |  |  | confessor | ...........................20 |  |  |
+|  |  | Odopi | ....................................14 |  |  | Night twist, ancient |  | .............20 |  |
+|  |  | Ragewalker | ...........................14 |  |  | Ssvaklor, greater |  | ..................20 |  |
+|  |  | Siege crab | ..............................14 |  |  |  |  |  |  |
+|  |  |  |  |  |  | Living spell |  |  |  |
+|  |  | Battlebriar | .............................15 |  |  | (template) |  | ...................varies |  |
+|  |  | Deathshrieker |  | .......................15 |  | Spellwarped |  |  |  |
+|  |  | Giant, eldritch |  | ......................15 |  | (template) | ........+0, | +1, | or +2 |
+|  |  | Giant, sand champion |  | ..........15 |  | Voidmind (template) |  | ............+1 |  |
+|  |  | Grisgol | ..................................15 |  |  | Woodling (template) |  | ............+2 |  |
+|  |  | LIST OF |  | MONSTERS |  | BY ECL |  |  |  |
+|  |  | Monster | HD | LA | ECL | Monster | HD | LA | ECL |
+|  |  | Armand | 5 | 3 | 8 | Petal | 1 | 2 | 3C |
+|  |  | Astral stalker | 12 | 6 | 18 | Phoelarch | 7 | 5 | 12 |
+|  |  | Bearhound | 10 | 4 | 14C | Quaraphon | 9 | 5 | 14 |
+|  |  | Changeling | 1 | 0 | 1* | Rakshasa, | 17 | 5 | 22 |
+|  |  | Canoloth<br>(yugoloth) | 6 | 5 | 11 | ak’chazar<br>Rakshasa, | 11 | 5 | 16 |
+|  |  | Demon, arrow | 10 | 8 | 18 | naztharune |  |  |  |
+|  |  | Dracotaur | 3 | 5 | 8 | Redcap | 4 | 4 | 8 |
+|  |  | Flind (gnoll) | 2 | 2 | 4 | Rejkar | 5 | 6 | 11 |
+|  |  | Forestkith<br>(goblin) | 1 | 1 | 2* | Seryulin<br>Shifter | 10<br>1 | 4<br>0 | 14C<br>1* |
+|  |  | Giant, sand | 15 | 4 | 19 | Splinterwaif | 2 | 4 | 6 |
+|  |  | Glaistig | 6 | 4 | 10 | Thorn | 6 | 2 | 8C |
+|  |  | Goatfolk | 3 | 1 | 4 | Troll, cave | 9 | 6 | 15 |
+|  |  | Grimweird | 12 | 3 | 15 | Troll, crystalline | 10 | 5 | 15 |
+|  |  | Gulgar | 10 | 5 | 15 | Troll, forest | 5 | 5 | 10 |
+|  |  | Harssaf | 6 | 4 | 10 | Troll, mountain | 15 | 5 | 20 |
+|  |  | Kenku | 1 | 0 | 1* | Troll, war | 12 | 6 | 18 |
+|  |  | Lhosk | 8 | 3 | 11 | Ultroloth | 18 | 5 | 23 |
+|  |  | Lizardfolk,<br>blackscale | 4 | 3 | 7 | (yugoloth)<br>Warforged | 1 | 0 | 1* |
+|  |  | Lizardfolk,<br>poison dusk | 1 | 1 | 2* | Warforged<br>charger | 4 | 4 | 8 |
+|  |  | Lumi | 2 | 2 | 4 | Warforged scout | 1 | 0 | 1* |
+|  |  | Mezzoloth<br>(yugoloth) | 10 | 5 | 15 | Witchknife<br>Wood woad | 9<br>8 | 3 | 12<br>11 |
+|  |  | Mummy, salt | 12 | 6 | 18 | * This race has no | racial | HD; |  |
+|  |  | Nycaloth<br>(yugoloth) | 14 | 5 | 19 | the ECL assumes<br>has one class level. | the | creature |  |
+|  |  | Nycter | 3 | 2 | 5 | C Creature appropriate |  | as |  |
+|  |  | Ogre,<br>skullcrusher | 8 | 3 | 11 | cohort only. |  | 3 |  |
 
 Witchknife captain..................7 Armand....................................3
 
@@ -14373,67 +14427,6 @@ Witchknife captain..................7 Armand....................................
 | Dread blossom swarm ...........6 | Rakshasa, naztharune .........11 |
 | Elemental, storm, Large.........6 | Skindancer ...........................11 |
 | Glaistig ....................................6 | Woodling druid .....................11 |
-
-# BY CHALLENGE RATINGS
-
-| Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Brood keeper larva |  | swarm | ....12 | Rakshasa, ak’chazar |  | ............15 |  |
-| Cadaver collector |  | ..................12 |  | Slaughterstone | behemoth |  | ....15 |
-| Elemental, storm, | elder |  | ........12 |  |  |  |  |
-| Necrothane (rot | reaver) |  | .......12 | Battletitan (dinosaur) |  | ...........16 |  |
-| Night twist | ............................12 |  |  | Brood keeper |  | .........................16 |  |
-| Protean scourge |  | ...................12 |  | Giant, death |  | ..........................16 |  |
-| Slaughterstone<br>eviscerator | .........................12 |  |  | Mivilorn, elite<br>warmount | demon | ..........................16 |  |
-| Troll, war | ...............................12 |  |  | Protean scourge | arcanist |  | .....16 |
-| Charnel hound |  | ......................13 |  | Cadaver collector, |  | greater | ....17 |
-| Cinder swarm |  | ........................13 |  | Demon, sorrowsworn |  |  | ..........17 |
-| Conflagration ooze,<br>infernal | ..............................13 |  |  | Nycaloth commander<br>(yugoloth) |  | ..........................17 |  |
-| Golem, hangman |  | .................13 |  | Plague brush |  | ........................17 |  |
-| Justicator | ..............................13 |  |  | Vasuthant, horrific |  | ...............17 |  |
-| Living blasphemy<br>(living spell) ......................13 |  |  |  | Vermin lord |  | ..........................17 |  |
-| Rage drake, fiendish |  | .............13 |  | Golem, prismatic |  | ..................18 |  |
-| Shrieking terror,<br>ten-headed |  | ........................13 |  | Odopi, elder<br>Siege crab, greater |  | .........................18<br>................18 |  |
-| Topiary guardian,<br>triceratops | .........................13 |  |  | Deathshrieker, | advanced |  | ......19 |
-| Ultroloth (yugoloth) |  | .............13 |  | Geriviar | ..................................19 |  |  |
-| Golem, greater | shadesteel |  | ....14 | Giant, eldritch |  |  |  |
-| Necronaut | ............................14 |  |  | confessor | ...........................20 |  |  |
-| Odopi | ....................................14 |  |  | Night twist, ancient |  | .............20 |  |
-| Ragewalker | ...........................14 |  |  | Ssvaklor, greater |  | ..................20 |  |
-| Siege crab | ..............................14 |  |  |  |  |  |  |
-|  |  |  |  | Living spell |  |  |  |
-| Battlebriar | .............................15 |  |  | (template) |  | ...................varies |  |
-| Deathshrieker |  | .......................15 |  | Spellwarped |  |  |  |
-| Giant, eldritch |  | ......................15 |  | (template) | ........+0, | +1, | or +2 |
-| Giant, sand champion |  | ..........15 |  | Voidmind (template) |  | ............+1 |  |
-| Grisgol | ..................................15 |  |  | Woodling (template) |  | ............+2 |  |
-| LIST OF |  | MONSTERS |  | BY ECL |  |  |  |
-| Monster | HD | LA | ECL | Monster | HD | LA | ECL |
-| Armand | 5 | 3 | 8 | Petal | 1 | 2 | 3C |
-| Astral stalker | 12 | 6 | 18 | Phoelarch | 7 | 5 | 12 |
-| Bearhound | 10 | 4 | 14C | Quaraphon | 9 | 5 | 14 |
-| Changeling | 1 | 0 | 1* | Rakshasa, | 17 | 5 | 22 |
-| Canoloth<br>(yugoloth) | 6 | 5 | 11 | ak’chazar<br>Rakshasa, | 11 | 5 | 16 |
-| Demon, arrow | 10 | 8 | 18 | naztharune |  |  |  |
-| Dracotaur | 3 | 5 | 8 | Redcap | 4 | 4 | 8 |
-| Flind (gnoll) | 2 | 2 | 4 | Rejkar | 5 | 6 | 11 |
-| Forestkith<br>(goblin) | 1 | 1 | 2* | Seryulin<br>Shifter | 10<br>1 | 4<br>0 | 14C<br>1* |
-| Giant, sand | 15 | 4 | 19 | Splinterwaif | 2 | 4 | 6 |
-| Glaistig | 6 | 4 | 10 | Thorn | 6 | 2 | 8C |
-| Goatfolk | 3 | 1 | 4 | Troll, cave | 9 | 6 | 15 |
-| Grimweird | 12 | 3 | 15 | Troll, crystalline | 10 | 5 | 15 |
-| Gulgar | 10 | 5 | 15 | Troll, forest | 5 | 5 | 10 |
-| Harssaf | 6 | 4 | 10 | Troll, mountain | 15 | 5 | 20 |
-| Kenku | 1 | 0 | 1* | Troll, war | 12 | 6 | 18 |
-| Lhosk | 8 | 3 | 11 | Ultroloth | 18 | 5 | 23 |
-| Lizardfolk,<br>blackscale | 4 | 3 | 7 | (yugoloth)<br>Warforged | 1 | 0 | 1* |
-| Lizardfolk,<br>poison dusk | 1 | 1 | 2* | Warforged<br>charger | 4 | 4 | 8 |
-| Lumi | 2 | 2 | 4 | Warforged scout | 1 | 0 | 1* |
-| Mezzoloth<br>(yugoloth) | 10 | 5 | 15 | Witchknife<br>Wood woad | 9<br>8 | 3<br>3 | 12<br>11 |
-| Mummy, salt | 12 | 6 | 18 | * This race has no | racial | HD; |  |
-| Nycaloth<br>(yugoloth) | 14 | 5 | 19 | the ECL assumes<br>has one class level. | the | creature |  |
-| Nycter | 3 | 2 | 5 | C Creature appropriate |  | as |  |
-| Ogre,<br>skullcrusher | 8 | 3 | 11 | cohort only. |  |  |  |
 
 # Manual
 

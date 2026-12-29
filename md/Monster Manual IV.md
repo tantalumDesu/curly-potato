@@ -6542,7 +6542,7 @@ Damage: A web mummy has a slam attack. If the base creature does not have this a
 | Huge | 2d6 |
 | Gargantuan | 3d6 |
 | Colossal | 4d6 |
-| Attack Options:<br>options of the base creature and gains the attack option<br>described below. | A web |
+| Attack Options:<br>options of the base creature and gains the attack option<br>described below. | A web mummy loses all the attack |
 
 Enraged (Ex): If a web mummy’s creator tomb spider is destroyed, the mummy becomes enraged, gaining a +2 bonus on attack rolls and damage rolls for the next 10 minutes.
 
@@ -9013,50 +9013,48 @@ Scent (Ex) This special quality allows a creature to detect approaching enemies,
 
 The creature can detect opponents within 30 feet by sense of smell. If the opponent is upwind, the range increases to 60 feet; if downwind, it drops to 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. Overpowering scents, such as skunk musk or troglodyte stench, can be detected at triple normal range. When a creature detects a scent, the exact location of the source is not revealed—only its presence somewhere within range. The creature can take a move action to note the direction of the scent. Whenever the creature comes within 5 feet of the source, the creature pinpoints the source’s location. A creature that has the Track feat and the scent ability can follow tracks by smell, making a sucessful Wisdom (or Survival) check to find or follow a track. The typical DC for a fresh trail is 10 (no matter what kind of surface holds the scent). This DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the
 
-Creature Sizes
+Creature Sizes Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
 
-| Size | AC/Attack | Grapple | Hide |  |  | Space | Reach (Tall) | Reach (Long) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Category | Modifier | Modifier | Modifier | Dimension* | Weight** | (in squares) | (in squares) | (in squares) |
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
+|  |  |  |  |  |  |  | Space | Reach (Tall) | Reach (Long) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0) | (in squares)<br>— |
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |  |  | 0 ft. (0) | — |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |  |  |  |  |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 | – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 | – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. |  | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
-- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular animal. A creature made of stone will weigh considerably more. A gaseous creature will weigh much less.
+- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
 
-age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Creatures tracking by scent ignore the effects of A spell-like ability usually has a limit on how often it can surface conditions and poor visibility.
+age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Creatures tracking by scent ignore the effects of surface conditions and poor visibility.
 
 Shapechanger Subtype: A shapechanger has the supernatural ability to assume one or more alternate forms. Many magical effects allow some kind of shape shifting, and not every creature that can change shapes has the shapechanger subtype.
 
 Traits: A shapechanger possesses the following traits (unless otherwise noted in a creature’s entry).
 
-—Proficient with its natural weapons, with simple weap- For creatures that have spell-like abilities, a designated ons, and with any weapons mentioned in the creature’s description.
+—Proficient with its natural weapons, with simple weapons, and with any weapons mentioned in the creature’s description.
 
 —Proficient with any armor mentioned in the creature’s description, as well as all lighter forms. If no form of armor is mentioned, the shapechanger is not proficient with armor. A shapechanger is proficient with shields if it is proficient with any type of armor.
 
-Size: The nine size categories are (in ascending order) The saving throw (if any) against a spell-like ability is 10 Fine, Diminutive, Tiny, Small, Medium, Large, Huge, Gargantuan, and Colossal. A creature’s size provides a modifier to its Armor Class and attack bonus, a modifier on grapple Some spell-like abilities duplicate spells that might work checks it attempts, and a modifier on Hide checks. The Creature Sizes table above provides a summary of the attributes that apply to each size category.
+Size: The nine size categories are (in ascending order) Fine, Diminutive, Tiny, Small, Medium, Large, Huge, Gargantuan, and Colossal. A creature’s size provides a modifier to its Armor Class and attack bonus, a modifier on grapple checks it attempts, and a modifier on Hide checks. The Creature Sizes table above provides a summary of the attributes that apply to each size category.
 
-Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for spreads (see Aiming a Spell, PH 175). The range of the spread is measured from the creature Spell Resistance (Ex): A creature that has spell resistance using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to attempt saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
+Sonic Attacks (Su): Unless otherwise noted, a sonic attack follows the rules for spreads (see Aiming a Spell, PH 175). The range of the spread is measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to attempt saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
 
-Spell-Like (Sp) Abilities: Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, material, focus, or XP components). They go away in an antimagic field and are subject to spell
+Spell-Like (Sp) Abilities: Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, material, focus, or XP components). They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
 
-resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
+A spell-like ability usually has a limit on how often it can be used. A spell-like ability that can be used at will has no use limit. Using a spell-like ability is a standard action unless otherwise noted, and doing so while threatened provokes attacks of opportunity. It is possible to make a successful Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
-be used. A spell-like ability that can be used at will has no use limit. Using a spell-like ability is a standard action unless otherwise noted, and doing so while threatened provokes attacks of opportunity. It is possible to make a successful Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
+For creatures that have spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s racial Hit Dice.
 
-caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s racial Hit Dice.
+The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
 
-+ the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
+Some spell-like abilities duplicate spells that might work differently or be of a different level when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
 
-differently or be of a different level when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
-
-can avoid the effects of spells and spell-like abilities that directly affect it. To determine if a spell or spell-like ability works against a creature that has spell resistance, the caster must attempt a caster level check (1d20 + caster level). If the check result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
+Spell Resistance (Ex): A creature that has spell resistance can avoid the effects of spells and spell-like abilities that directly affect it. To determine if a spell or spell-like ability works against a creature that has spell resistance, the caster must attempt a caster level check (1d20 + caster level). If the check result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
 
 Spells: Sometimes a creature can cast arcane or divine spells just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are subject to the same spellcasting rules that characters are, except as follows.
 
@@ -9099,7 +9097,7 @@ Swarm Attack: Creatures that have the swarm subtype don’t make standard melee 
 | 11–15 | 3d6 |
 | 16–20 | 4d6 |
 | 21 or more | 5d6 |
-| swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and<br>other special abilities usually give a creature immunity (or<br>at least resistance) to damage from a swarm. Some swarms<br>also have acid, poison, blood drain, or other kinds of attacks<br>in addition to normal damage. | are nonmagical, unless the swarm’s |
+| A swarm’s attacks<br>description states otherwise. Damage reduction sufficient to<br>reduce a swarm attack’s damage to 0, being incorporeal, and<br>other special abilities usually give a creature immunity (or<br>at least resistance) to damage from a swarm. Some swarms<br>also have acid, poison, blood drain, or other kinds of attacks<br>in addition to normal damage. | are nonmagical, unless the swarm’s |
 
 Swarms do not threaten creatures in their square, and do not make attacks of opportunity with their swarm attack. However, they distract foes whose squares they occupy, as described below.
 
