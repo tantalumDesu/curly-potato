@@ -2,33 +2,35 @@
 
 Sample Prestige Class Epic Progression:
 
-Complete Adventurer is a rules accessory for the DUNGEONS & DRAGONS® game. It is primarily a player resource focused on skills and other game elements that characters of any class can use. It looks at nearly every aspect The large number of prestige classes in this book is of the D&D game with skills in mind, and it allows characters with the proper number of skill ranks access to new combat options, new spells, new equipment, and new classes. DMs can also use this book as a resource for creating or optimizing single creatures or even entire campaign worlds.
+# Introduction
+
+Complete Adventurer is a rules accessory for the DUNGEONS & DRAGONS® game. It is primarily a player resource focused on skills and other game elements that characters of any class can use. It looks at nearly every aspect of the D&D game with skills in mind, and it allows characters with the proper number of skill ranks access to new combat options, new spells, new equipment, and new classes. DMs can also use this book as a resource for creating or optimizing single creatures or even entire campaign worlds.
 
 # EVERYONE HAS SKILL
 
-What does it mean to be a skilled character? Really, the term is just a matter of degree. Even a character who gets a measly 1 skill point for each new level he attains can become better at a particular skill than other characters he might encounter (or travel with). Much of this book is potentially relevant to any character—from new uses for skills to new equipment that can help even an unskilled The last chapter of this book provides information on character make a crucial skill check, Complete Adventurer provides exciting options even for characters with very low levels or very few skill points.
+What does it mean to be a skilled character? Really, the term is just a matter of degree. Even a character who gets a measly 1 skill point for each new level he attains can become better at a particular skill than other characters he might encounter (or travel with). Much of this book is potentially relevant to any character—from new uses for skills to new equipment that can help even an unskilled character make a crucial skill check, Complete Adventurer provides exciting options even for characters with very low levels or very few skill points.
 
 ### WHAT’S INSIDE
 
-Complete Adventurer is structured similarly to its companion volumes Complete Warrior, Complete Divine, and Complete Arcane. It provides the same kinds of game information, emphasizing certain topics in a way that best suits the
-
-### theme of the book. WHAT YOU NEED TO PLAY
+Complete Adventurer is structured similarly to its companion volumes Complete Warrior, Complete Divine, and Complete Arcane. It provides the same kinds of game information, emphasizing certain topics in a way that best suits the theme of the book.
 
 For instance, a full chapter in Complete Adventurer is devoted to skills and feats, beginning with an extensive discussion of new applications for existing skills—the largest single expansion of the rules in Chapter 4 of the Player’s Handbook that we’ve ever published. The chapter also includes a long list of new feats, many of which are suited to characters with a large number of skill points per level or a large number of ranks in a single skill.
 
-SOURCES This book includes material from other previously published work, including Dragon Magazine and earlier supplements intended to create an improved version of that material—to help such as Defenders of the Faith and Song and Silence. This mate- out prestige classes that were formerly suboptimal choices, to rial has been picked up and revised to v.3.5 based on feedback adjust feats or spells that were simply too good, or take whatever from thousands of D&D players comparing and debating steps the D&D v.3.5 revision made necessary for each individual the strengths and weaknesses of characters and options at class, feat, spell, or item. Of course, if you’re playing with older gaming conventions, on message boards, on email lists, and material and it’s working fine in your game, you shouldn’t feel over the counters of their friendly local gaming stores. compelled to change.
+Three new standard character classes—the deadly ninja, the masterful scout, and the versatile spellthief— provide players with new ways to approach highly skilled characters, and each class has a unique approach to combat as well.
 
-provide players with new ways to approach highly skilled characters, and each class has a unique approach to combat as well.
-
-deliberate. Every character class (and nearly every character concept) is represented, each with a focus on skill use. Whether you’re a spellcaster with a few levels of rogue or ninja, a fighter feeling a lack of skill points, or a highly skilled character looking to further specialize, you’ll find exciting options and classes throughout these descriptions.
+The large number of prestige classes in this book is deliberate. Every character class (and nearly every character concept) is represented, each with a focus on skill use. Whether you’re a spellcaster with a few levels of rogue or ninja, a fighter feeling a lack of skill points, or a highly skilled character looking to further specialize, you’ll find exciting options and classes throughout these descriptions.
 
 Many of the spells introduced in this book interact with skills—opening up new uses, providing special bonuses, or producing powerful effects for characters with the right skills. In addition, many of the spells focus on using existing abilities in unusual and interesting ways. These spells allow spellcasters to occupy a significant place in campaigns that emphasize skill use and give advantages to those characters with a large number of ranks in many skills.
 
-several organizations open to player characters. Some are related to the prestige classes introduced earlier, while others stand on their own. Each organization has guidelines for membership, benefits for joining, and realistic reasons for adventurers to belong. Any one of these organizations could become the focus of a campaign, since each admits members from a diverse selection of character classes and concepts.
+The last chapter of this book provides information on several organizations open to player characters. Some are related to the prestige classes introduced earlier, while others stand on their own. Each organization has guidelines for membership, benefits for joining, and realistic reasons for adventurers to belong. Any one of these organizations could become the focus of a campaign, since each admits members from a diverse selection of character classes and concepts.
+
+### WHAT YOU NEED TO PLAY
 
 Complete Adventurer makes use of the information in the three D&D core rulebooks—Player’s Handbook, Dungeon Master’s Guide, and Monster Manual. In addition, it includes references to material in the Epic Level Handbook, the Expanded Psionics Handbook, Complete Warrior, and Complete Arcane. Although possession of any or all of these supplements will enhance your enjoyment of this book, they are not strictly necessary.
 
-The changes we make to previously published material are
+SOURCES This book includes material from other previously published work, including Dragon Magazine and earlier supplements such as Defenders of the Faith and Song and Silence. This material has been picked up and revised to v.3.5 based on feedback from thousands of D&D players comparing and debating the strengths and weaknesses of characters and options at gaming conventions, on message boards, on email lists, and over the counters of their friendly local gaming stores.
+
+The changes we make to previously published material are intended to create an improved version of that material—to help out prestige classes that were formerly suboptimal choices, to adjust feats or spells that were simply too good, or take whatever steps the D&D v.3.5 revision made necessary for each individual class, feat, spell, or item. Of course, if you’re playing with older material and it’s working fine in your game, you shouldn’t feel compelled to change.
 
 ince its inception, the latest edition of the DUNGEONS & DRAGONS roleplaying game has been about options, not restrictions. Complete Adventurer continues that theme, introducing new uses for old skills, new feats and equipment, and the new character classes presented in this chapter. Although every class participates in adventures and is worthy of the title “adventurer,” the classes discussed here emphasize skill use and ingenuity, making them particularly appropriate for this book’s emphasis on skills and adventure.
 
@@ -687,33 +689,55 @@ Good Guys/Bad Guys: Members of these groups define themselves by their alignment
 
 Melee: A character belonging to one of these prestige classes is skilled at fighting in close quarters. In keeping with the skilled and stealthy themes of this book, the melee prestige classes described here typically depend on the sneak attack ability to deal the kind of damage found in high-level play. Many balance a good-sized Hit Die with armor selection or a high base attack bonus progression,
 
-Table 2–1: Adventurer Prestige Class Groupings Group Prestige Classes Bad guys Dread pirate, ghost-faced killer Good guys Dread pirate, shadowbane inquisitor, shadowbane stalker, vigilante Melee Animal lord, daggerspell shaper, dread pirate, ghost-faced killer, nightsong enforcer, shadowbane inquisitor, streetfighter, tempest, wild plains outrider Nature Animal lord, beastmaster, bloodhound, Fochlucan lyrist, highland stalker, master of many forms, wild plains outrider Special ability Animal lord, beastmaster, bloodhound, exemplar, master of many forms, ollam, virtuoso Spellcasting/psionics Daggerspell mage, daggerspell shaper, Fochlucan lyrist, maester, shadowbane stalker, shadowmind, vigilante Stealth Daggerspell mage, dungeon delver, ghost-faced killer, highland stalker, nightsong enforcer, nightsong infiltrator, shadowbane stalker, shadowmind, spymaster, thief-acrobat
+Table 2–1: Adventurer Prestige Class Groupings shadowbane stalker, vigilante pirate, ghost-faced killer, nightsong enforcer, shadowbane plains outrider Fochlucan lyrist, highland stalker, master of many forms,
+
+| Group | Prestige Classes |
+| --- | --- |
+| Bad guys | Dread pirate, ghost-faced killer |
+| Good guys | Dread pirate, shadowbane inquisitor, |
+| Melee | Animal lord, daggerspell shaper, dread<br>inquisitor, streetfighter, tempest, wild |
+| Nature | Animal lord, beastmaster, bloodhound,<br>wild plains outrider |
+| Special ability | Animal lord, beastmaster, bloodhound, |
+| Spellcasting/psionics | Daggerspell mage, daggerspell shaper,<br>shadowmind, vigilante |
+| Stealth | Daggerspell mage, dungeon delver, |
+
+exemplar, master of many forms, ollam, virtuoso Fochlucan lyrist, maester, shadowbane stalker,
+
+ghost-faced killer, highland stalker, nightsong enforcer,
+
+stalker,
+
+nightsong infiltrator, shadowbane
 
 making their use in play involve much more than simply swinging away against the toughest foe present.
 
-Nature: These characters are in their element when out in the wild. They generally have a good selection of Individual animal lords approach their calling in wilderness-oriented class skills and can fend for themselves quite well.
+Nature: These characters are in their element when out in the wild. They generally have a good selection of wilderness-oriented class skills and can fend for themselves quite well.
 
-Special Ability: Members of these prestige class take one special ability—such as bardic music, the druid’s wild shape ability, or the ability to bond with an animal companion—to the extremes of power. Specialized and extremely effective, these classes provide entirely new Barbarians, rangers, and druids are the most likely types of abilities and innovative ways to use a character’s existing abilities.
+Special Ability: Members of these prestige class take one special ability—such as bardic music, the druid’s wild shape ability, or the ability to bond with an animal companion—to the extremes of power. Specialized and extremely effective, these classes provide entirely new types of abilities and innovative ways to use a character’s existing abilities.
 
-Spellcasting/Psionics: Spellcasters are rarely known for their selection of skills, since they often depend on spells to get them through the challenges they face. The classes described here, however, break that mold. Many of these prestige classes not only emphasize skill use but also provide new and interesting options for multiclass spellcasters. One prestige class, the shadowmind, expands the options for psionic characters (see the Expanded Psionic Handbook). A character can choose this prestige class more than
+Spellcasting/Psionics: Spellcasters are rarely known for their selection of skills, since they often depend on spells to get them through the challenges they face. The classes described here, however, break that mold. Many of these prestige classes not only emphasize skill use but also provide new and interesting options for multiclass spellcasters. One prestige class, the shadowmind, expands the options for psionic characters (see the Expanded Psionic Handbook).
 
-Stealth: The most roguelike of the prestige classes in this book, stealthy prestige classes not only provide Hide and Move Silently as class skills, but they emphasize the benefits of moving unseen through enemy territory or making surprise attacks. Adaptation: Customize this class for your campaign
+Stealth: The most roguelike of the prestige classes in this book, stealthy prestige classes not only provide Hide and Move Silently as class skills, but they emphasize the benefits of moving unseen through enemy territory or making surprise attacks.
 
 # ANIMAL LORD
 
 For an animal lord, a humanoid form is simply an accident of birth. In spirit, he belongs with the wild pack of wolves, the running herd of horses, or the dancing school of fish. His nearly hairless, two-legged form is a hindrance to being one with his true kind, but it is a hindrance he can overcome.
 
-Each animal lord forms a bond with one group of animals. Apelords, bearlords, birdlords, catlords, horselords, sharklords, snakelords, and wolflords all exist. Animals Hit Die: d10.
+Each animal lord forms a bond with one group of animals. Apelords, bearlords, birdlords, catlords, horselords, sharklords, snakelords, and wolflords all exist. Animals
+
+shadowmind, spymaster, thief-acrobat
 
 in his selected group accept an animal lord as a kindred soul and a leader. They offer him their support, and he watches over them in turn.
 
-different ways. Some are simple defenders of their kind, content to live as part of the natural cycle of predator and prey. Others, believing that nature’s creatures are meant to guard and ultimately improve this world, use their gifts to do good. Still others lead their animal brothers and sisters down a path of selfishness or vengeance.
+Individual animal lords approach their calling in different ways. Some are simple defenders of their kind, content to live as part of the natural cycle of predator and prey. Others, believing that nature’s creatures are meant to guard and ultimately improve this world, use their gifts to do good. Still others lead their animal brothers and sisters down a path of selfishness or vengeance.
 
-characters to adopt this class. Barbarians prefer the more physically powerful options, including apelord, bearlord, and horselord. Rangers gravitate toward the stealthier selections, such as catlord and wolflord. Most birdlords are druids with the ability to use wild shape, but druids are equally likely to select any type of animal to bond with. Some scouts, rogues, and even rare monks find this path rewarding as well. Among the races, elves and half-elves are the most common examples of animal lords due to their close bond to nature.
+Barbarians, rangers, and druids are the most likely characters to adopt this class. Barbarians prefer the more physically powerful options, including apelord, bearlord, and horselord. Rangers gravitate toward the stealthier selections, such as catlord and wolflord. Most birdlords are druids with the ability to use wild shape, but druids are equally likely to select any type of animal to bond with. Some scouts, rogues, and even rare monks find this path rewarding as well. Among the races, elves and half-elves are the most common examples of animal lords due to their close bond to nature.
 
-once but must select a different group of associated animals and start at 1st level each time. Levels of different animal lord classes do not stack when determining level-based class features.
+A character can choose this prestige class more than once but must select a different group of associated animals and start at 1st level each time. Levels of different animal lord classes do not stack when determining level-based class features.
 
-by associating each variety with a specific race or culture. Sahuagin (malenti) and evil aquatic elves make natural sharklords, for example, while plains-dwelling humans would be most appropriate as horselords. Eight animal lord types are presented here, but you can easily create others appropriate to your campaign, such as the sewer-dwelling ratlord, the gnoll hyenalord, or even the aquatic squidlord. Alternatively, you could subdivide existing groups (creating rival tigerlords and lionlords, for example). Use the examples below as templates when creating a new animal lord.
+Adaptation: Customize this class for your campaign by associating each variety with a specific race or culture. Sahuagin (malenti) and evil aquatic elves make natural sharklords, for example, while plains-dwelling humans would be most appropriate as horselords. Eight animal lord types are presented here, but you can easily create others appropriate to your campaign, such as the sewer-dwelling ratlord, the gnoll hyenalord, or even the aquatic squidlord. Alternatively, you could subdivide existing groups (creating rival tigerlords and lionlords, for example). Use the examples below as templates when creating a new animal lord.
+
+Hit Die: d10.
 
 ### REQUIREMENTS
 
@@ -1192,29 +1216,60 @@ Arcane Infusion (Su): At 7th level and higher, a daggerspell mage can infuse arc
 
 Table 2–5: The Daggerspell Mage Base
 
-| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day/Spells Known |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 | Daggercast | — |
-| 2nd | +1 | +0 | +3 | +3 | Invocation of the knife | +1 level of existing arcane spellcasting class |
-| 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 | +1 level of existing arcane spellcasting class |
-| 4th | +3 | +1 | +4 | +4 | — | +1 level of existing arcane spellcasting class |
-| 5th | +3 | +1 | +4 | +4 | Double daggercast | +1 level of existing arcane spellcasting class |
-| 6th | +4 | +2 | +5 | +5 | Sneak attack +2d6 | +1 level of existing arcane spellcasting class |
-| 7th | +5 | +2 | +5 | +5 | Arcane infusion | +1 level of existing arcane spellcasting class |
-| 8th | +6 | +2 | +6 | +6 | Arcane throw | +1 level of existing arcane spellcasting class |
-| 9th | +6 | +3 | +6 | +6 | Sneak attack +3d6 | +1 level of existing arcane spellcasting class |
-| 10th<br>of damage<br>a number | +7<br>of the<br>of rounds | +3<br>chosen<br>equal | +7<br>energy<br>to the | +7<br>type. This<br>spell | Daggerspell flurry<br>effect lasts for Full Atk<br>level sacrificed. melee | +1 level of existing arcane spellcasting class<br>+12/+7 melee (1d4+3/19–20, +2 dagger) and +10<br>(1d4/19–20, adamantine dagger) or +14/+9 ranged |
-| Multiple<br>stack,<br>dagger<br>attack, | uses of<br>even if<br>is thrown,<br>but then | this ability<br>different<br>the<br>the effect | on<br>energy<br>energy | the same<br>types are<br>damage<br>immediately | dagger don’t (1d8/×3,<br>chosen. If the infusion,<br>applies to that the knife,<br>dissipates. sion, | longbow with masterwork arrow); SA arcane<br>daggercast, double daggercast, invocation of<br>sneak attack +3d6, spells; SQ elf traits, eva-<br>familiar (toad), familiar benefits, low-light vision, |
-| Using<br>attacks<br>Actions, | this ability<br>of opportunity<br>page 137). | is a swift<br>(see | action<br>Swift | that<br>Actions | does not provoke trapfinding;<br>and Immediate against<br>of Dexterity | AL NG; SV Fort +3, Ref +14, Will +9 (+11<br>enchantments); Str 13, Dex 20 (18 without gloves<br>+2), Con 10, Int 16, Wis 10, Cha 8. |
-| Arcane<br>gerspell<br>thrown<br>a thrown | Throw<br>mage can<br>daggers.<br>dagger | (Ex): At<br>imbue<br>The mage<br>just as if he | 8th<br>arcane<br>can<br>were | level and<br>spell<br>deliver a<br>making | higher, a dag- Skills<br>power into his (armorsmith)<br>touch spell with Device<br>a melee attack. Knowledge | and Feats: Climb +8, Concentration +15, Craft<br>+8, Craft (weaponsmith) +8, Disable<br>+5, Hide +16, Jump +10, Knowledge (arcana) +11,<br>(the planes) +10, Listen +6, Move Silently +14, |
-| If the<br>creature<br>target,<br>turn (as<br>225 of<br>just as | dagger hits,<br>or object<br>the dagger<br>if it had<br>the Dungeon<br>if the mage | the touch<br>struck. If<br>returns to<br>the returning<br>Master’s<br>had missed | spell<br>the<br>the<br>Guide | is discharged<br>dagger misses<br>mage just<br>special<br>) and<br>with a melee | against the Search<br>its intended Mobility,<br>before his next invisibility,<br>ability; see page Fighting,<br>retains the spell Languages:<br>attack. Arcane | +7, Spellcraft +20, Spot +13, Tumble +18; Dodge,<br>Scribe ScrollB, Spell MasteryB (displacement,<br>vampiric touch), Spring Attack, Two-Weapon<br>Weapon Focus (dagger).<br>Common, Elven, Draconic; Orc, Sylvan.<br>Infusion (Su): Vadamar can infuse arcane |
-| mage can | Daggerspell<br>blend | Flurry<br>spellcasting | (Ex): A<br>with | 10th-level<br>a flurry of | daggerspell spellpower<br>dagger attacks. to deal | into his daggers, temporarily allowing them<br>extra energy damage. To use this ability, Vadamar |
-| When<br>one spell<br>this has<br>spell<br>round<br>an attack<br>a spell<br>attack | using this<br>as part<br>no effect<br>mage must<br>in which<br>with<br>cast in<br>roll, he can | ability, a<br>of a full<br>on the<br>make at<br>he uses this<br>anything<br>conjunction<br>still make | daggerspell<br>attack<br>spell’s<br>least<br>ability,<br>other<br>with<br>the | mage<br>with his<br>effective<br>one melee<br>and he<br>than a dagger<br>this ability<br>spell’s | can quicken must lose<br>daggers. Doing chooses<br>level. A dagger- energy<br>attack in any activated,<br>cannot make of damage<br>(although if a number<br>requires an uses of<br>attack). different | a prepared arcane spell from memory. He<br>one dagger that he is holding and a specific<br>type (fire, cold, or electricity) when this ability is<br>and the chosen dagger deals an extra 1d6 points<br>of the chosen energy type. This effect lasts for<br>of rounds equal to the spell level lost. Multiple<br>this ability on the same dagger don’t stack, even if<br>energy types are chosen. If the dagger is thrown, |
-| A<br>per day | daggerspell<br>equal to | mage can use<br>his Dexterity | this | ability a<br>modifier | number of times the energy<br>(minimum 1). effect<br>action | damage applies to that attack, but then the<br>immediately dissipates. Using this ability is a swift<br>that does not provoke attacks of opportunity. |
-| SAMPLE |  | DAGGERSPELL |  | MAGE | Daggercast | (Ex): Vadamar can cast a spell with somatic |
-| Vadamar<br>mage 7; | Lyrr:<br>CR 14; | Male elf<br>Medium | wizard<br>humanoid; | 5/rogue<br>HD | 2/daggerspell and material<br>5d4 plus 9d6; hp in each | components even when holding a dagger<br>hand. If he holds anything other than a dagger, |
-| 48; Init | +5; Spd 30 | ft.; AC 20, | touch | 17, | flat-footed 15; Base he must | have at least one hand free to cast a spell with |
-| Atk +8;<br>or +14 | Grp +9;<br>ranged (1d8/ | Atk +12<br>×3, longbow | melee | (1d4+3/19–20,<br>with | +2 dagger) somatic<br>masterwork arrow); way still | or material components. Casting a spell in this<br>provokes attacks of opportunity normally. |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +2 | +2 | Daggercast |
+| 2nd | +1 | +0 | +3 | +3 | Invocation of |
+| 3rd | +2 | +1 | +3 | +3 | Sneak attack |
+| 4th | +3 | +1 | +4 | +4 | — |
+
+| 5th | +3 | +1 | +4 | +4 | Double |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +2 | +5 | +5 | Sneak attack |
+| 7th | +5 | +2 | +5 | +5 | Arcane infusion |
+| 8th | +6 | +2 | +6 | +6 | Arcane throw |
+| 9th | +6 | +3 | +6 | +6 | Sneak attack |
+| 10th<br>of damage of the chosen energy type. This effect lasts for<br>a number of rounds equal to the spell level sacrificed. | +7 | +3 | +7 | +7 | Daggerspell |
+
+Spells per Day/Spells Known —
+
+| the knife | +1 level of existing arcane spellcasting class |
+| --- | --- |
+| +1d6 | +1 level of existing arcane spellcasting class |
+
++1 level of existing arcane spellcasting class
+
+daggercast
+
+Multiple uses of this ability on the same dagger don’t stack, even if different energy types are chosen. If the dagger is thrown, the energy damage applies to that attack, but then the effect immediately dissipates.
+
+Using this ability is a swift action that does not provoke attacks of opportunity (see Swift Actions and Immediate Actions, page 137).
+
+Arcane Throw (Ex): At 8th level and higher, a daggerspell mage can imbue arcane spell power into his thrown daggers. The mage can deliver a touch spell with a thrown dagger just as if he were making a melee attack. If the dagger hits, the touch spell is discharged against the creature or object struck. If the dagger misses its intended target, the dagger returns to the mage just before his next turn (as if it had the returning special ability; see page 225 of the Dungeon Master’s Guide) and retains the spell just as if the mage had missed with a melee attack.
+
+Daggerspell Flurry (Ex): A 10th-level daggerspell mage can blend spellcasting with a flurry of dagger attacks. When using this ability, a daggerspell mage can quicken one spell as part of a full attack with his daggers. Doing this has no effect on the spell’s effective level. A daggerspell mage must make at least one melee attack in any round in which he uses this ability, and he cannot make an attack with anything other than a dagger (although if a spell cast in conjunction with this ability requires an attack roll, he can still make the spell’s attack).
+
+A daggerspell mage can use this ability a number of times per day equal to his Dexterity modifier (minimum 1).
+
+### SAMPLE DAGGERSPELL MAGE
+
+Vadamar Lyrr: Male elf wizard 5/rogue 2/daggerspell mage 7; CR 14; Medium humanoid; HD 5d4 plus 9d6; hp 48; Init +5; Spd 30 ft.; AC 20, touch 17, flat-footed 15; Base Atk +8; Grp +9; Atk +12 melee (1d4+3/19–20, +2 dagger) or +14 ranged (1d8/×3, longbow with masterwork arrow);
+
++2d6
+
++3d6 flurry
+
+Full Atk +12/+7 melee (1d4+3/19–20, +2 dagger) and +10 melee (1d4/19–20, adamantine dagger) or +14/+9 ranged (1d8/×3, longbow with masterwork arrow); SA arcane infusion, daggercast, double daggercast, invocation of the knife, sneak attack +3d6, spells; SQ elf traits, evasion, familiar (toad), familiar benefits, low-light vision, trapfinding; AL NG; SV Fort +3, Ref +14, Will +9 (+11 against enchantments); Str 13, Dex 20 (18 without gloves of Dexterity +2), Con 10, Int 16, Wis 10, Cha 8.
+
+Skills and Feats: Climb +8, Concentration +15, Craft (armorsmith) +8, Craft (weaponsmith) +8, Disable Device +5, Hide +16, Jump +10, Knowledge (arcana) +11, Knowledge (the planes) +10, Listen +6, Move Silently +14, Search +7, Spellcraft +20, Spot +13, Tumble +18; Dodge, Mobility, Scribe ScrollB, Spell MasteryB (displacement, invisibility, vampiric touch), Spring Attack, Two-Weapon Fighting, Weapon Focus (dagger).
+
+Languages: Common, Elven, Draconic; Orc, Sylvan.
+
+Arcane Infusion (Su): Vadamar can infuse arcane spellpower into his daggers, temporarily allowing them to deal extra energy damage. To use this ability, Vadamar must lose a prepared arcane spell from memory. He chooses one dagger that he is holding and a specific energy type (fire, cold, or electricity) when this ability is activated, and the chosen dagger deals an extra 1d6 points of damage of the chosen energy type. This effect lasts for a number of rounds equal to the spell level lost. Multiple uses of this ability on the same dagger don’t stack, even if different energy types are chosen. If the dagger is thrown, the energy damage applies to that attack, but then the effect immediately dissipates. Using this ability is a swift action that does not provoke attacks of opportunity.
+
+Daggercast (Ex): Vadamar can cast a spell with somatic and material components even when holding a dagger in each hand. If he holds anything other than a dagger, he must have at least one hand free to cast a spell with somatic or material components. Casting a spell in this way still provokes attacks of opportunity normally.
+
++1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
 In addition, Vadamar can deliver a touch spell with a dagger attack (either a melee touch attack or a normal melee attack, but not with a thrown dagger).
 
@@ -1308,23 +1363,40 @@ Table 2–6: The Daggerspell Shaper
 
 Base
 
-Attack Fort Ref Will Level Bonus Save Save Save Special Spells per Day/Spells Known 1st +0 +0 +2 +2 Daggercast, wild shape (+1/day) — 2nd +1 +0 +3 +3 Dagger claws, wild shape (Tiny) +1 level of existing divine spellcasting class 3rd +2 +1 +3 +3 Sneak attack +1d6 +1 level of existing divine spellcasting class 4th +3 +1 +4 +4 Wild shape (Large) +1 level of existing divine spellcasting class 5th +3 +1 +4 +4 Wild shape (+2/day) +1 level of existing divine spellcasting class 6th +4 +2 +5 +5 Sneak attack +2d6 +1 level of existing divine spellcasting class 7th +5 +2 +5 +5 Fast wild shape +1 level of existing divine spellcasting class 8th +6 +2 +6 +6 Enhanced wild shape +1 level of existing divine spellcasting class 9th +6 +3 +6 +6 Sneak attack +3d6 +1 level of existing divine spellcasting class 10th +7 +3 +7 +7 Daggerspell flurry, wild shape +1 level of existing divine spellcasting class (+3/day)
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +2 | +2 | Daggercast, wild |
+| 2nd | +1 | +0 | +3 | +3 | Dagger claws, wild |
+| 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |
+| 4th | +3 | +1 | +4 | +4 | Wild shape (Large) |
+| 5th | +3 | +1 | +4 | +4 | Wild shape (+2/day) |
+| 6th | +4 | +2 | +5 | +5 | Sneak attack +2d6 |
+| 7th | +5 | +2 | +5 | +5 | Fast wild shape |
+| 8th | +6 | +2 | +6 | +6 | Enhanced wild shape |
+| 9th | +6 | +3 | +6 | +6 | Sneak attack +3d6 |
+| 10th<br>ability. See the druid class feature, page 37 of the Player’s | +7 | +3 | +7 | +7 | Daggerspell flurry,<br>(+3/day) |
 
-ability. See the druid class feature, page 37 of the Player’s Handbook. This ability lasts for 1 hour per class level or until she changes back. Levels of the daggerspell shaper prestige class stack with druid levels for the purpose of determining the maximum duration of the wild shape ability; they do not stack for any other purpose (such as the size and type of creature that a shaper can become). A daggerspell shaper gains one additional daily use of her wild shape ability at 1st level, 5th level, and 10th level. Sneak Attack (Ex): Beginning at 3rd level, a dagger- At 2nd level, a daggerspell shaper becomes able to use her wild shape ability to take the form of a Tiny animal. At 4th level, she can use wild shape to take the form of a Large animal.
+Handbook. This ability lasts for 1 hour per class level or until she changes back. Levels of the daggerspell shaper prestige class stack with druid levels for the purpose of determining the maximum duration of the wild shape ability; they do not stack for any other purpose (such as the size and type of creature that a shaper can become). A daggerspell shaper gains one additional daily use of her wild shape ability at 1st level, 5th level, and 10th level.
 
-Dagger Claws (Su): When a daggerspell shaper of 2nd level or higher uses wild shape, she adds any magical properties of daggers that she is holding in each hand into the natural attacks of her new form. The magic of a single dagger affects only the natural attacks made with the corresponding limb in the shaper’s animal form, Fast Wild Shape (Ex): Starting at 7th level, a dagnot all her attacks. For example, a 2nd-level daggerspell shaper holding a +1 flaming dagger in one hand and a +2 keen dagger in the other hand transforms into a leopard. Enhanced Wild Shape (Su): Starting at 8th level, a The daggers affect the claw attacks of her new form as follows: One gains a +1 bonus on attack and damage rolls and also gains the flaming special ability, and the other gains a +2 bonus on attack and damage rolls and also gains the keen special ability. If the assumed form does not have a claw or slam attack with a limb that corresponds to the druid’s natural limbs, this ability has no Daggerspell Flurry (Ex): A 10th-level daggerspell effect. The bonuses from this ability last for the duration of the wild shape effect. When a shaper uses this ability, her natural weapons in animal form overcome damage reduction exactly as do the daggers that she was holding when she transformed. In the example above, the shaper would be able to overcome a foe’s damage reduction as if both of her natural weapons were magic.
+At 2nd level, a daggerspell shaper becomes able to use her wild shape ability to take the form of a Tiny animal. At 4th level, she can use wild shape to take the form of a Large animal.
 
-Spells per Day/Spells Known: Beginning at 2nd level, a daggerspell shaper gains new spells per day at each level
+Dagger Claws (Su): When a daggerspell shaper of 2nd level or higher uses wild shape, she adds any magical properties of daggers that she is holding in each hand into the natural attacks of her new form. The magic of a single dagger affects only the natural attacks made with the corresponding limb in the shaper’s animal form, not all her attacks. For example, a 2nd-level daggerspell shaper holding a +1 flaming dagger in one hand and a +2 keen dagger in the other hand transforms into a leopard. The daggers affect the claw attacks of her new form as follows: One gains a +1 bonus on attack and damage rolls and also gains the flaming special ability, and the other gains a +2 bonus on attack and damage rolls and also gains the keen special ability. If the assumed form does not have a claw or slam attack with a limb that corresponds to the druid’s natural limbs, this ability has no effect. The bonuses from this ability last for the duration of the wild shape effect. When a shaper uses this ability, her natural weapons in animal form overcome damage reduction exactly as do the daggers that she was holding when she transformed. In the example above, the shaper would be able to overcome a foe’s damage reduction as if both of her natural weapons were magic.
+
+Spells per Day/Spells Known: Beginning at 2nd level, a daggerspell shaper gains new spells per day at each level shape (+1/day) shape (Tiny)
+
+wild shape
 
 (and spells known, if applicable) as if she had also gained a level in a divine spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained. If she had more than one divine spellcasting class before becoming a daggerspell shaper, she must decide to which class to add each level for the purpose of determining spells per day and spells known.
 
-spell shaper deals an extra 1d6 points of damage when flanking an opponent or at any time when the target would be denied its Dexterity bonus. This extra damage applies to ranged attacks only if the target is within 30 feet. It increases to 2d6 points at 6th level and 3d6 points at 9th level. See the rogue class feature, page 50 of the Player’s Handbook. If a daggerspell shaper gets a sneak attack bonus from another source (such as levels of rogue), the bonuses on damage stack.
+Sneak Attack (Ex): Beginning at 3rd level, a daggerspell shaper deals an extra 1d6 points of damage when flanking an opponent or at any time when the target would be denied its Dexterity bonus. This extra damage applies to ranged attacks only if the target is within 30 feet. It increases to 2d6 points at 6th level and 3d6 points at 9th level. See the rogue class feature, page 50 of the Player’s Handbook. If a daggerspell shaper gets a sneak attack bonus from another source (such as levels of rogue), the bonuses on damage stack.
 
-gerspell shaper can use her wild shape ability as a move action rather than as a standard action.
+Fast Wild Shape (Ex): Starting at 7th level, a daggerspell shaper can use her wild shape ability as a move action rather than as a standard action.
 
-daggerspell shaper can preserve the physical enhancements granted by her equipment even when in wild shape. Whenever the shaper uses wild shape, she retains any enhancement bonuses to Strength, Dexterity, or Constitution granted by any equipment she wears, even if the equipment can’t be worn normally by her new form.
+Enhanced Wild Shape (Su): Starting at 8th level, a daggerspell shaper can preserve the physical enhancements granted by her equipment even when in wild shape. Whenever the shaper uses wild shape, she retains any enhancement bonuses to Strength, Dexterity, or Constitution granted by any equipment she wears, even if the equipment can’t be worn normally by her new form.
 
-shaper can blend spellcasting with a flurry of dagger attacks. When using this ability, the shaper can quicken one spell as part of a full attack with her daggers. Doing this has no effect on the spell’s effective level. A daggerspell shaper must make at least one melee attack in any round in which she uses this ability, and she cannot make an attack with anything other than a dagger (although if a spell cast in conjunction with this ability requires an attack roll, she can still make the spell’s attack).
+Daggerspell Flurry (Ex): A 10th-level daggerspell shaper can blend spellcasting with a flurry of dagger attacks. When using this ability, the shaper can quicken one spell as part of a full attack with her daggers. Doing this has no effect on the spell’s effective level. A daggerspell shaper must make at least one melee attack in any round in which she uses this ability, and she cannot make an attack with anything other than a dagger (although if a spell cast in conjunction with this ability requires an attack roll, she can still make the spell’s attack).
+
+Spells per Day/Spells Known — +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 A daggerspell shaper can use this ability a number of times per day equal to her Dexterity bonus (minimum 1).
 
@@ -1765,33 +1837,41 @@ Spells: Ability to cast 1st-level arcane and divine spells.
 
 Special: Bardic knowledge and evasion abilities.
 
-CLASS SKILLS Bardic Music: A Fochlucan lyrist adds her lyrist The Fochlucan lyrist’s class skills (and the key ability for each skill) are Appraise (Int), Bluff (Cha), Concentration (Con), Craft (any) (Int), Decipher Script (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Handle Animal (Cha), Heal (Wis), Hide (Dex), Knowledge (all skills, taken individually) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Sleight of Hand (Dex), Speak Language (n/a), Spellcraft (Int), Survival (Wis), Swim (Str), and Use Magic Device (Cha).
+### CLASS SKILLS
 
-Skill Points at Each Level: 6 + Int modifier. Unbound: A Fochlucan lyrist’s druid oaths are
+The Fochlucan lyrist’s class skills (and the key ability for each skill) are Appraise (Int), Bluff (Cha), Concentration (Con), Craft (any) (Int), Decipher Script (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Handle Animal (Cha), Heal (Wis), Hide (Dex), Knowledge (all skills, taken individually) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Ride (Dex), Sense Motive (Wis), Sleight of Hand (Dex), Speak Language (n/a), Spellcraft (Int), Survival (Wis), Swim (Str), and Use Magic Device (Cha).
+
+Skill Points at Each Level: 6 + Int modifier.
 
 ### CLASS FEATURES
 
 All of the following are class features of the Fochlucan lyrist prestige class.
 
-Weapon and Armor Proficiency: Fochlucan lyrists gain no proficiency with any weapon or armor. SAMPLE FOCHLUCAN LYRIST
+Weapon and Armor Proficiency: Fochlucan lyrists gain no proficiency with any weapon or armor.
 
 Spells per Day/Spells Known: At each level, a Fochlucan lyrist gains new spells per day (and spells known, if applicable) as if she had also gained a level in any one arcane spellcasting class and any one divine spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained. If she had more than one arcane spellcasting class or divine spellcasting class before becoming a Fochlucan lyrist, she must decide to which class to add each Fochlucan lyrist level for the purpose of determining spells per day, spells known, and overall caster level.
 
-For example, a 2nd-level rogue/5th-level bard/4th-level druid/3rd-level Fochlucan lyrist can cast arcane spells as an 8th-level bard and divine spells as a 7th-level druid. Skills and Feats: Climb +6, Concentration +14, Decipher
+For example, a 2nd-level rogue/5th-level bard/4th-level druid/3rd-level Fochlucan lyrist can cast arcane spells as an 8th-level bard and divine spells as a 7th-level druid.
 
-Bardic Knowledge (Ex): A Fochlucan lyrist can attempt to recall some relevant piece of information about local notable people, legendary items, or noteworthy places. See the bard class feature, page 28 of the Player’s Handbook. She adds her Fochlucan lyrist class level to her bardic knowledge checks, so her bardic knowledge checks have a bonus equal to her bard level + her Fochlu- † New feat described on page 110. can lyrist level + her Int modifier. Languages: Common, Elven; Druidic, Sylvan.
+Bardic Knowledge (Ex): A Fochlucan lyrist can attempt to recall some relevant piece of information about local notable people, legendary items, or noteworthy places. See the bard class feature, page 28 of the Player’s Handbook. She adds her Fochlucan lyrist class level to her bardic knowledge checks, so her bardic knowledge checks have a bonus equal to her bard level + her Fochlucan lyrist level + her Int modifier.
 
-FOCHLUCAN BANDORE tence bonus on bardic music checks for countersong, fascinate, In the same vein that most folk consider the Fochlucan College to and suggestion. The instrument can be played by anyone to be the most famous of the bardic colleges, the most well-known produce light once per day. Any character with at least 2 ranks in and most often encountered of all the famed instruments of the Perform (string instruments) can use the bandore to cast flare, bards is the Fochlucan bandore. (This item and the other instru- mending, and message each once per day. ments of the bards are described in detail in Complete Arcane.) This three-stringed masterwork lute grants a +2 circumstance Item, flare, light, mending, message, creator must be a bard; Price bonus on Perform (string instruments) checks and a +1 compe- 1,900 gp; Weight 3 lb.
+Bardic Music: A Fochlucan lyrist adds her lyrist level to her bard level to determine the number of times per day she can use her bardic music, the bardic music abilities she can employ, and the power of those abilities. For example, a 2nd-level rogue/5th-level bard/4th-level druid/3rd-level Fochlucan lyrist can use her bardic music eight times per day, can use any bardic music ability an 8th-level bard could use (assuming she meets the Perform skill rank requirements), and is treated as an 8th-level bard for adjudicating the effects of those abilities (such as number of targets, save DC, and so forth).
 
-level to her bard level to determine the number of times per day she can use her bardic music, the bardic music abilities she can employ, and the power of those abilities. For example, a 2nd-level rogue/5th-level bard/4th-level druid/3rd-level Fochlucan lyrist can use her bardic music eight times per day, can use any bardic music ability an 8th-level bard could use (assuming she meets the Perform skill rank requirements), and is treated as an 8th-level bard for adjudicating the effects of those abilities (such as number of targets, save DC, and so forth).
+Unbound: A Fochlucan lyrist’s druid oaths are relaxed, allowing her to wear light metal armor with no loss of spellcasting, supernatural, or spell-like abilities. A lyrist also suffers no experience point penalty for multiclassing.
 
-relaxed, allowing her to wear light metal armor with no loss of spellcasting, supernatural, or spell-like abilities. A lyrist also suffers no experience point penalty for multiclassing.
+### SAMPLE FOCHLUCAN LYRIST
 
 Tyrea Neylis: Female half-elf rogue 2/bard 4/druid 4/Fochlucan lyrist 2; CR 12; Medium humanoid (elf); HD 8d6 plus 4d8 plus 3; hp 45; Init +1; Spd 30 ft.; AC 18, touch 12, flat-footed 17; Base Atk +9; Grp +8; Atk +10 melee (1d6, +1 spell storing quarterstaff); Full Atk +10/+5 melee (1d6, +1 spell storing quarterstaff); SA sneak attack +1d6, spells; SQ animal companion (dire weasel), animal companion benefits, bardic knowledge +7, bardic music 6/day (countersong, fascinate, inspire courage, inspire competence), evasion, half-elf traits, low-light vision, resist nature’s lure, trackless step, trapfinding, wild empathy +7, woodland stride; AL NG; SV Fort +8, Ref +12, Will +16 (+18 against enchantments); Str 8, Dex 13, Con 10, Int 12, Wis 20, Cha 16.
 
-Script +10, Diplomacy +14, Gather Information +14, Hide +10, Knowledge (nature) +13, Listen +14, Move Silently +15, Perform (string instruments) +16, Search +2, Sleight of Hand +10, Spot +6, Survival +7; Eschew Materials, Green Ear†, Scribe Scroll, Toughness, Weapon Focus (quarterstaff).
+Skills and Feats: Climb +6, Concentration +14, Decipher Script +10, Diplomacy +14, Gather Information +14, Hide +10, Knowledge (nature) +13, Listen +14, Move Silently +15, Perform (string instruments) +16, Search +2, Sleight of Hand +10, Spot +6, Survival +7; Eschew Materials, Green Ear†, Scribe Scroll, Toughness, Weapon Focus (quarterstaff).
 
-Faint transmutation, faint evocation; CL 3rd; Craft Wondrous
+† New feat described on page 110.
+
+Languages: Common, Elven; Druidic, Sylvan.
+
+FOCHLUCAN BANDORE In the same vein that most folk consider the Fochlucan College to be the most famous of the bardic colleges, the most well-known and most often encountered of all the famed instruments of the bards is the Fochlucan bandore. (This item and the other instruments of the bards are described in detail in Complete Arcane.) This three-stringed masterwork lute grants a +2 circumstance bonus on Perform (string instruments) checks and a +1 competence bonus on bardic music checks for countersong, fascinate, and suggestion. The instrument can be played by anyone to produce light once per day. Any character with at least 2 ranks in Perform (string instruments) can use the bandore to cast flare, mending, and message each once per day.
+
+Faint transmutation, faint evocation; CL 3rd; Craft Wondrous Item, flare, light, mending, message, creator must be a bard; Price 1,900 gp; Weight 3 lb.
 
 Sneak Attack (Ex): Tyrea deals an extra 1d6 points of damage on any successful attack against flat-footed or flanked targets, or against a target that has been denied its Dexterity bonus for any reason. This damage also applies to ranged attacks against targets up to 30 feet away. Creatures with concealment, creatures without discernible anatomies, and creatures immune to extra damage from critical hits are all immune to sneak attacks. Tyrea can choose to deliver nonlethal damage with her sneak attack, but only when using a weapon designed for that purpose, such as a sap (blackjack).
 
@@ -2478,19 +2558,19 @@ Level: 8 + Int modifier.
 
 Raelia Jaessin, a nightsong infiltrator enforcer
 
-Steady Stance (Ex): At 2nd level and higher, a night- Teamwork Sneak Attack (Ex): Beginning at 4th level, song infiltrator remains stable on her feet when others have difficulty standing. She is not considered flat-footed while balancing or climbing, and she adds her class level as a bonus on Balance or Climb checks to remain balancing or climbing when she takes damage.
+Steady Stance (Ex): At 2nd level and higher, a nightsong infiltrator remains stable on her feet when others have difficulty standing. She is not considered flat-footed while balancing or climbing, and she adds her class level as a bonus on Balance or Climb checks to remain balancing or climbing when she takes damage.
 
-Teamwork Infiltration (Ex): Starting at 2nd level, a nightsong infiltrator can study a small area (typically up to 10 feet square, such as a doorway or guard post) in order to prepare for infiltrating that area. If the infiltrator spends 1 hour studying the area from a distance of no more than 60 feet, she gains a +2 competence bonus Defensive Roll (Ex): Starting at 5th level, a nightsong on Balance, Climb, Disable Device, Hide, Move Silently, Open Lock, Search, and Tumble checks attempted in that area for the next 24 hours. All allies within 30 feet of the infiltrator gain the same bonus in that area. (The allies need not be present while the infiltrator studies Grant Move Action (Ex): Starting at 5th level, a the area.)
+Teamwork Infiltration (Ex): Starting at 2nd level, a nightsong infiltrator can study a small area (typically up to 10 feet square, such as a doorway or guard post) in order to prepare for infiltrating that area. If the infiltrator spends 1 hour studying the area from a distance of no more than 60 feet, she gains a +2 competence bonus on Balance, Climb, Disable Device, Hide, Move Silently, Open Lock, Search, and Tumble checks attempted in that area for the next 24 hours. All allies within 30 feet of the infiltrator gain the same bonus in that area. (The allies need not be present while the infiltrator studies the area.)
 
 At 8th level, this bonus increases to +4.
 
 Break Away (Ex): Skilled as she is, a nightsong infiltrator knows the sensibility of falling back from an unwinnable fight. Starting at 3rd level, she gains a +4 dodge bonus to Armor Class in any round during which she does nothing but move.
 
-A nightsong infiltrator can grant this ability to an ally within 30 feet as a swift action (see Swift Actions and Starting at 9th level, a nightsong infiltrator can use Immediate Actions, page 137). It lasts for 1 round.
+A nightsong infiltrator can grant this ability to an ally within 30 feet as a swift action (see Swift Actions and Immediate Actions, page 137). It lasts for 1 round.
 
-Trackless Step (Ex): Beginning at 3rd level, a Improved Evasion (Ex): If a nightsong infiltrator of nightsong infiltrator cannot be tracked in natural surroundings. See the druid class feature, page 36 of the Player’s Handbook.
+Trackless Step (Ex): Beginning at 3rd level, a nightsong infiltrator cannot be tracked in natural surroundings. See the druid class feature, page 36 of the Player’s Handbook.
 
-At 7th level and higher, a nightsong infiltrator can share this ability with up to one additional ally per class Skill Mastery (Ex): At 6th level, a nightsong infillevel. Designating an ally for trackless step requires a standard action and lasts for 24 hours or until the infiltrator dismisses the effect (a standard action).
+At 7th level and higher, a nightsong infiltrator can share this ability with up to one additional ally per class level. Designating an ally for trackless step requires a standard action and lasts for 24 hours or until the infiltrator dismisses the effect (a standard action).
 
 Detect Magic (Sp): Starting at 4th level, a nightsong infiltrator can use detect magic at will. See the spell, page 219 of the Player’s Handbook.
 
@@ -2500,28 +2580,30 @@ Base
 
 | Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +0 | Teamwork trap sense +1, trapfinding |
-| 2nd | +1 | +0 | +3 | +0 | Steady stance, teamwork infiltration +2 |
-| 3rd | +2 | +1 | +3 | +1 | Break away, trackless step (self) |
-| 4th | +3 | +1 | +4 | +1 | Detect magic, teamwork sneak attack +1d6, teamwork trap sense +2 |
-| 5th | +3 | +1 | +4 | +1 | Defensive roll, grant move action 1/day |
-| 6th | +4 | +2 | +5 | +2 | Improved evasion, skill mastery, specialized tools |
-| 7th | +5 | +2 | +5 | +2 | Teamwork trap sense +3, trackless step (allies) |
-| 8th | +6 | +2 | +6 | +2 | Teamwork infiltration +4, teamwork sneak attack +2d6 |
-| 9th | +6 | +3 | +6 | +3 | Grant move action 2/day |
-| 10th | +7 | +3 | +7 | +3 | Hide in plain sight, teamwork trap sense +4 |
+| 1st | +0 | +0 | +2 | +0 | Teamwork |
+| 2nd | +1 | +0 | +3 | +0 | Steady |
+| 3rd | +2 | +1 | +3 | +1 | Break |
+| 4th | +3 | +1 | +4 | +1 | Detect |
+| 5th | +3 | +1 | +4 | +1 | Defensive |
+| 6th | +4 | +2 | +5 | +2 | Improved |
+| 7th | +5 | +2 | +5 | +2 | Teamwork |
+| 8th | +6 | +2 | +6 | +2 | Teamwork |
+| 9th | +6 | +3 | +6 | +3 | Grant |
+| 10th | +7 | +3 | +7 | +3 | Hide in |
 
-a nightsong infiltrator deals an extra 1d6 points of damage when flanking an opponent or any time the target would be denied its Dexterity bonus. Any ally of the infiltrator who is also flanking the infiltrator’s opponent deals this extra damage as well. This extra damage applies to ranged attacks only if the target is within 30 feet. It increases to 2d6 points at 8th level. See the rogue class feature, page 50 of the Player’s Handbook. If a nightsong infiltrator or her ally gets a sneak attack bonus from another source (such as levels of rogue), the bonuses on damage stack.
+Teamwork Sneak Attack (Ex): Beginning at 4th level, a nightsong infiltrator deals an extra 1d6 points of damage when flanking an opponent or any time the target would be denied its Dexterity bonus. Any ally of the infiltrator who is also flanking the infiltrator’s opponent deals this extra damage as well. This extra damage applies to ranged attacks only if the target is within 30 feet. It increases to 2d6 points at 8th level. See the rogue class feature, page 50 of the Player’s Handbook. If a nightsong infiltrator or her ally gets a sneak attack bonus from another source (such as levels of rogue), the bonuses on damage stack.
 
-infiltrator can attempt to roll with a potentially lethal blow to take less damage from it than she otherwise would. See the rogue class feature, page 51 of the Player’s Handbook.
+Defensive Roll (Ex): Starting at 5th level, a nightsong infiltrator can attempt to roll with a potentially lethal blow to take less damage from it than she otherwise would. See the rogue class feature, page 51 of the Player’s Handbook.
 
-nightsong infiltrator can direct and motivate her allies to act immediately. Once per day, as a standard action, she can grant an extra move action to any or all of her allies within 30 feet (but not herself). Each of the affected allies takes this extra move action immediately, acting in their current initiative order. This extra action does not affect the allies’ initiative count; the round continues normally after the infiltrator’s turn is over.
+Grant Move Action (Ex): Starting at 5th level, a nightsong infiltrator can direct and motivate her allies to act immediately. Once per day, as a standard action, she can grant an extra move action to any or all of her allies within 30 feet (but not herself). Each of the affected allies takes this extra move action immediately, acting in their current initiative order. This extra action does not affect the allies’ initiative count; the round continues normally after the infiltrator’s turn is over.
 
-this ability twice per day.
+Starting at 9th level, a nightsong infiltrator can use this ability twice per day.
 
-6th level or higher is exposed to any effect that normally allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw and half damage if the saving throw fails.
+Improved Evasion (Ex): If a nightsong infiltrator of 6th level or higher is exposed to any effect that normally allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw and half damage if the saving throw fails.
 
-trator has become so confident in the use of certain skills that she can use them reliably even under adverse conditions. When making a Climb, Disable Device, Open Lock, or Search check, she can take 10 even if stress and distractions would normally prevent her from doing so.
+Skill Mastery (Ex): At 6th level, a nightsong infiltrator has become so confident in the use of certain skills that she can use them reliably even under adverse conditions. When making a Climb, Disable Device, Open Lock, or Search check, she can take 10 even if stress and distractions would normally prevent her from doing so.
+
+trap sense +1, trapfinding stance, teamwork infiltration +2 away, trackless step (self) magic, teamwork sneak attack +1d6, teamwork trap sense +2 roll, grant move action 1/day evasion, skill mastery, specialized tools trap sense +3, trackless step (allies) infiltration +4, teamwork sneak attack +2d6 move action 2/day plain sight, teamwork trap sense +4
 
 Specialized Tools (Ex): After studying an area (see teamwork infiltration, above), a nightsong infiltrator of 6th level or higher can prepare a special tool for a job. Doing this requires 1 hour, a DC 15 Craft check (the specific type of Craft specialty required is up to the DM; blacksmithing, leatherworking, or woodworking are all likely candidates), and a set of artisan’s tools for the Craft skill in question.
 
@@ -3659,29 +3741,87 @@ Starting a virtuoso performance effect is a standard action. Some virtuoso perfo
 
 If a virtuoso has the bardic music class
 
-Table 2–27: The Virtuoso
+Table 2–27: The Virtuoso Base
 
-Base
+Attack Fort Ref Will Level Bonus Save Save Save Special
 
-Attack Fort Ref Will Level Bonus Save Save Save Special Spells per Day/Spells Known 1st +0 +0 +0 +2 Bardic music ( fascinate), — virtuoso performance (persuasive song) 2nd +1 +0 +0 +3 — +1 level of existing arcane spellcasting class 3rd +1 +1 +1 +3 Virtuoso performance +1 level of existing arcane spellcasting class (sustaining song) 4th +2 +1 +1 +4 — +1 level of existing arcane spellcasting class 5th +2 +1 +1 +4 Virtuoso performance +1 level of existing arcane spellcasting class (jarring song) 6th +3 +2 +2 +5 — +1 level of existing arcane spellcasting class 7th +3 +2 +2 +5 Virtuoso performance +1 level of existing arcane spellcasting class (song of fury) 8th +4 +2 +2 +6 — +1 level of existing arcane spellcasting class 9th +4 +3 +3 +6 Virtuoso performance +1 level of existing arcane spellcasting class (mindbending melody) 10th +5 +3 +3 +7 Virtuoso performance +1 level of existing arcane spellcasting class (revealing melody)
+Spells per Day/Spells Known
+
+fascinate
+
+1st +0 +0 +0 +2 Bardic music (
+
+), —
+
+performance
+
+virtuoso (persuasive song) 2nd +1 +0 +0 +3 —
+
+| 3rd | +1 | +1 | +1 | +3 | Virtuoso<br>(sustaining |
+| --- | --- | --- | --- | --- | --- |
+| 4th | +2 | +1 | +1 | +4 | — |
+
++1 level of existing arcane spellcasting class
+
+performance
+
+| 5th | +2 | +1 | +1 | +4 | Virtuoso<br>(jarring |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +3 | +2 | +2 | +5 | — |
+
++1 level of existing arcane spellcasting class
+
++1 level of existing arcane spellcasting class
+
+performance
+
+| 7th | +3 | +2 | +2 | +5 | Virtuoso<br>(song of |
+| --- | --- | --- | --- | --- | --- |
+| 8th | +4 | +2 | +2 | +6 | — |
+
++1 level of existing arcane spellcasting class
+
++1 level of existing arcane spellcasting class
+
+performance
+
++1 level of existing arcane spellcasting class
+
++1 level of existing arcane spellcasting class
+
+performance
+
+9th +4 +3 +3 +6 Virtuoso
+
++1 level of existing arcane spellcasting class
+
+melody)
+
+(mindbending 10th +5 +3 +3 +7 Virtuoso
+
+performance
+
+(revealing melody)
 
 feature, he can spend two daily uses of bardic music to deliver a virtuoso performance.
 
-Persuasive Song (Ex): A virtuoso with at least 11 ranks in a Perform skill can deliver a performance that sways the attitude of his audience. Treat this as a Diplomacy check made to influence NPC attitudes (see pages 71–72 of the Player’s Handbook), but replace the Diplomacy check with a Perform check. Viewers must be within 30 feet of the virtuoso, be able to see and hear him clearly, and be willingly paying attention to his actions. This ability requires Mindbending Melody (Sp): A virtuoso of 9th level or at least 10 consecutive rounds of concentration to take effect, and it can affect a particular creature only once per day. Hostile audience members can’t be influenced with this ability.
+Persuasive Song (Ex): A virtuoso with at least 11 ranks in a Perform skill can deliver a performance that sways the attitude of his audience. Treat this as a Diplomacy check made to influence NPC attitudes (see pages 71–72 of the Player’s Handbook), but replace the Diplomacy check with a Perform check. Viewers must be within 30 feet of the virtuoso, be able to see and hear him clearly, and be willingly paying attention to his actions. This ability requires at least 10 consecutive rounds of concentration to take effect, and it can affect a particular creature only once per day. Hostile audience members can’t be influenced with this ability.
 
-Sustaining Song (Su): A virtuoso of 3rd level or higher with at least 13 ranks in a Perform skill can sustain his dying allies, assisting their recovery. Each round that the song continues, all allies within 30 feet of him automatically become stable (if dying) or regain 1 hit Revealing Melody (Su): A 10th-level virtuoso with at least point (if stable and between –1 and –9 hit points). A sustaining song has no effect on enemies or on allies with 0 or more hit points. A virtuoso can keep up his sustaining song for 5 minutes. This is a mind-affecting ability.
+Sustaining Song (Su): A virtuoso of 3rd level or higher with at least 13 ranks in a Perform skill can sustain his dying allies, assisting their recovery. Each round that the song continues, all allies within 30 feet of him automatically become stable (if dying) or regain 1 hit point (if stable and between –1 and –9 hit points). A sustaining song has no effect on enemies or on allies with 0 or more hit points. A virtuoso can keep up his sustaining song for 5 minutes. This is a mind-affecting ability.
 
-Jarring Song (Su): A virtuoso of 5th level or higher with at least 15 ranks in a Perform skill can inhibit spellcast- Spells per Day/Spells Known: Beginning at 2nd ing. Any enemy within 30 feet attempting to cast a spell during a jarring song must make a Concentration check with a DC equal to the virtuoso’s Perform check to avoid losing the spell. A virtuoso can keep up his jarring song for 10 rounds.
+Jarring Song (Su): A virtuoso of 5th level or higher with at least 15 ranks in a Perform skill can inhibit spellcasting. Any enemy within 30 feet attempting to cast a spell during a jarring song must make a Concentration check with a DC equal to the virtuoso’s Perform check to avoid losing the spell. A virtuoso can keep up his jarring song for 10 rounds.
 
 Song of Fury (Su): A virtuoso of 7th level or higher with at least 17 ranks in a Perform skill can use his performance
 
++1 level of existing arcane spellcasting class
+
 to turn his allies into furious berserkers. Each ally within 30 feet who can see and hear the virtuoso can choose to enter a rage on her turn. This functions identically to a barbarian’s rage, except that it ends automatically if the virtuoso stops performing. If the ally already has the ability to rage, she can choose to apply the full effect of her own rage, without spending one of her daily uses of rage. A virtuoso can’t use song of fury on himself. This is a mind-affecting ability.
 
-higher with at least 19 ranks in a Perform skill can dominate a humanoid that he has already fascinated. This ability functions like a dominate person spell with a caster level equal to the virtuoso’s class level. The target can make a Will save (DC 10 + virtuoso’s class level + virtuoso’s Cha modifier) to negate the effect. A mindbending melody is a mind-affecting, language-dependent, enchantment (compulsion) ability.
+Mindbending Melody (Sp): A virtuoso of 9th level or higher with at least 19 ranks in a Perform skill can dominate a humanoid that he has already fascinated. This ability functions like a dominate person spell with a caster level equal to the virtuoso’s class level. The target can make a Will save (DC 10 + virtuoso’s class level + virtuoso’s Cha modifier) to negate the effect. A mindbending melody is a mind-affecting, language-dependent, enchantment (compulsion) ability.
 
-20 ranks in a Perform skill can use his performance to reveal all things as they actually are. All allies within 30 feet who can see and hear the virtuoso’s performance are affected as if by a true seeing spell with a caster level equal to the virtuoso’s class level. The effect lasts as long as the virtuoso performs.
+Revealing Melody (Su): A 10th-level virtuoso with at least 20 ranks in a Perform skill can use his performance to reveal all things as they actually are. All allies within 30 feet who can see and hear the virtuoso’s performance are affected as if by a true seeing spell with a caster level equal to the virtuoso’s class level. The effect lasts as long as the virtuoso performs.
 
-level, a virtuoso gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained. If he had more than one arcane spellcasting class before becoming a virtuoso, he must decide to which class
+Spells per Day/Spells Known: Beginning at 2nd level, a virtuoso gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained. If he had more than one arcane spellcasting class before becoming a virtuoso, he must decide to which class
 
 to add each level for the purpose of determining spells per day and spells known.
 
@@ -4055,41 +4195,48 @@ Steal (DC 20): The animal grabs an object in the possession of a target creature
 
 Subdue (DC 20): The animal attacks a designated target creature to deal nonlethal damage, taking a –4 penalty on its attack roll. The animal stops its attack when the target creature lapses into unconsciousness. An animal
 
-must know the attack trick (Player’s Handbook, page 74) HEAL (WIS) before it can learn this trick.
+must know the attack trick (Player’s Handbook, page 74) before it can learn this trick.
 
 Warn (DC 20): The animal reacts to new creatures coming near, even without any command being given, regardless of whether the animal sees the newcomer, or hears it, or detects the creature with scent. The exact warning sound given (hiss, growl, squawk, bark) varies depending on animal type and the training; this sound is chosen at the time of training and cannot be changed. If the newcomer does not stop after this warning, the animal attacks. As part of the training, the animal can be trained to ignore specific creatures (such as the trainer’s allies). An animal must know the guard trick (Player’s Handbook, page 75) before it can learn this trick.
 
-Train an Animal for a Purpose: The general purposes described here expand on those presented in the Player’s Action: Making a Heal check to determine the cause Handbook. To be trained for a purpose, an animal must have an Intelligence of 2. Try Again: Yes, but it takes 10 more minutes for each Advanced Fighting (DC 20): An animal trained for advanced fighting knows the tricks assist attack, attack, down, hold, stay, and subdue. Training an animal for HIDE (DEX) advanced fighting takes five weeks. You can also “upgrade” an animal trained for fighting to one trained for advanced fighting by spending two weeks and making a successful DC 20 Handle Animal check. The new general purpose Blend into a Crowd: You can use the Hide skill to and tricks completely replace the animal’s previous purpose and any tricks it once knew.
+Train an Animal for a Purpose: The general purposes described here expand on those presented in the Player’s Handbook. To be trained for a purpose, an animal must have an Intelligence of 2.
+
+Advanced Fighting (DC 20): An animal trained for advanced fighting knows the tricks assist attack, attack, down, hold, stay, and subdue. Training an animal for advanced fighting takes five weeks. You can also “upgrade” an animal trained for fighting to one trained for advanced fighting by spending two weeks and making a successful DC 20 Handle Animal check. The new general purpose and tricks completely replace the animal’s previous purpose and any tricks it once knew.
 
 Defensive Guarding (DC 20): An animal trained for defensive guarding knows the tricks defend, down, guard, hold, subdue, and warn. Training an animal for defensive guarding takes six weeks. You can also “upgrade” an animal trained for guarding to one trained for defensive guarding by spending three weeks and making a successful DC 20 Handle Animal check. The new general purpose and tricks completely replace the animal’s previous purpose and any tricks it once knew. Thievery (DC 20): An animal trained for thievery knows the tricks fetch, heel, home, seek, steal, and work. Training an animal for thievery takes six weeks.
 
-TRICK CAPACITY Most creatures with an Intelligence lower than 3 can learn three tricks for every point of Intelligence. Trained animals and special know at least one trick. mounts can learn more by taking the Extra Tricks feat, described below. DMs should feel free to introduce special stables or train- normal. ers that specialize in producing animals with the Extra Tricks feat and unique selections of tricks. can learn a maximum of three tricks per point of Intelligence. Extra Tricks A creature with this feat can learn more tricks than normal. it is taken, the creature can learn up to three more tricks. to everyone around you, and if they happen to be hostile they’re likely to point you out.
+HEAL (WIS) You can use the Heal skill to determine what killed a dead creature. The difficulty of this task depends on the nature of the death itself, as shown on the table below.
 
-Move between Cover: If you’re already hiding (thanks to cover or concealment) and you have at least 5 ranks in Hide, you can make a Hide check (with a penalty) to try to move across an area that does not offer cover or concealment without revealing yourself. For every 5 ranks in Hide you possess, you can move up to 5 feet between one hiding place and another. For every 5 feet of open space you must cross between hiding places, you take a –5 penalty on your Hide check. If you move at more than
+| Cause of Death | DC |
+| --- | --- |
+| Physical wounds | 0 |
+| Environmental (fire, suffocation, etc.) | 5 |
+| Spell with visible effects | 10 |
+| Poison | 15 |
+| Spell with no visible effects | 20 |
+| Each day that passes between the time of the<br>death and the time the examination is made increases<br>the DC of the Heal check to determine the cause of<br>death by 5. |  |
 
-You can use the Heal skill to determine what killed a dead creature. The difficulty of this task depends on the nature of the death itself, as shown on the table below.
+Action: Making a Heal check to determine the cause of a creature’s death takes 10 minutes.
 
-Cause of Death DC Physical wounds 0 Environmental (fire, suffocation, etc.) 5 Spell with visible effects 10 Poison 15 Spell with no visible effects 20
+Try Again: Yes, but it takes 10 more minutes for each check.
 
-Each day that passes between the time of the creature’s death and the time the examination is made increases the DC of the Heal check to determine the cause of death by 5.
+HIDE (DEX) You can blend into a crowd, slip between areas of cover or concealment to maintain secrecy, sneak up on a foe, or tail a target.
 
-of a creature’s death takes 10 minutes.
+Blend into a Crowd: You can use the Hide skill to blend into a crowd, but doing so conceals you only from someone scanning the area to find you. You remain visible to everyone around you, and if they happen to be hostile they’re likely to point you out.
 
-check.
+Move between Cover: If you’re already hiding (thanks to cover or concealment) and you have at least 5 ranks in Hide, you can make a Hide check (with a penalty) to try to move across an area that does not offer cover or concealment without revealing yourself. For every 5 ranks in Hide you possess, you can move up to 5 feet between one hiding place and another. For every 5 feet of open space you must cross between hiding places, you take a –5 penalty on your Hide check. If you move at more than one-half your speed, you also take the normal penalty
 
-You can blend into a crowd, slip between areas of cover or concealment to maintain secrecy, sneak up on a foe, or tail a target.
+TRICK CAPACITY Most creatures with an Intelligence lower than 3 can learn three tricks for every point of Intelligence. Trained animals and special mounts can learn more by taking the Extra Tricks feat, described below. DMs should feel free to introduce special stables or trainers that specialize in producing animals with the Extra Tricks feat and unique selections of tricks.
 
-blend into a crowd, but doing so conceals you only from someone scanning the area to find you. You remain visible
+Extra Tricks A creature with this feat can learn more tricks than normal.
 
-one-half your speed, you also take the normal penalty
+Prerequisites: Animal or magical beast with Int 1 or 2, must know at least one trick.
 
-Prerequisites: Animal or magical beast with Int 1 or 2, must
+Benefit: The creature can learn three more tricks than normal.
 
-Benefit: The creature can learn three more tricks than
+Normal: Without this feat, animals and magical beasts can learn a maximum of three tricks per point of Intelligence.
 
-Normal: Without this feat, animals and magical beasts
-
-Special: This feat can be taken multiple times. Each time
+Special: This feat can be taken multiple times. Each time it is taken, the creature can learn up to three more tricks.
 
 on Hide checks when moving quickly (–10 for moving faster than normal speed, or –5 for moving between half speed and normal speed).
 
@@ -7498,37 +7645,41 @@ Character Benefits: The benefits that an individual gains from membership. Altho
 
 Roleplaying Suggestions: Guidelines (not rules) on roleplaying a character affiliated with
 
-the organization. These suggestions should never usurp Sample Organization Member a sense of character choice, but remember that a char- Each description ends with a statistics block for a repreacter is much more likely to feel at home as part of an sentative member of the organization. organization if her personality matches the majority of the organization’s members.
+the organization. These suggestions should never usurp a sense of character choice, but remember that a character is much more likely to feel at home as part of an organization if her personality matches the majority of the organization’s members.
 
-Typical Member: A short description of a typical Formerly a small collection of rogues and wizards member of the organization. dedicated to unearthing lost scraps of knowledge, the
+Typical Member: A short description of a typical member of the organization.
 
-Prestige Classes: The prestige classes held by mem- Blacklock Loreseekers have become a large and powerful bers, their relative frequency and importance to the guild, organization of adventurers. The guild has chapterhouses and guidelines on how important it is for a member of in nearly every major city and many large towns, as well the organization to eventually join a particular prestige as in smaller outposts in outlying communities. As it class. has grown, the guild has become more focused on the
+Prestige Classes: The prestige classes held by members, their relative frequency and importance to the guild, and guidelines on how important it is for a member of the organization to eventually join a particular prestige class.
 
-Lore of the Guild: An unusual aspect of the guild, mercantile aspects of adventuring, finding lost tombs such as a legend or story about the group, a famous (or and ancient artifacts with an eye toward profit rather infamous) member, the origin of the guild, or a com- than knowledge. monly held misconception about the organization. The Blacklock Loreseekers take their name from
+Lore of the Guild: An unusual aspect of the guild, such as a legend or story about the group, a famous (or infamous) member, the origin of the guild, or a commonly held misconception about the organization.
 
-A Guild Campaign: A brief description of how a cam- the guild’s founder, a dwarf adventurer by the name of paign might work if the majority of the player characters Kurgarn Blacklock. Kurgarn long sought leads to the were members of the guild in question. When appropri- whereabouts of an artifact held sacred by his clan, and ate, it discusses ways for an adventuring group to act as after he grew too old to continue adventuring himself, an official part of the organization and the requirements he formed the loreseekers to guide the efforts of younger and benefits of such an arrangement. mercenaries. Although Kurgan always saw the organiza-
+A Guild Campaign: A brief description of how a campaign might work if the majority of the player characters were members of the guild in question. When appropriate, it discusses ways for an adventuring group to act as an official part of the organization and the requirements and benefits of such an arrangement.
 
-EMPHASIZING AN ORGANIZATION Small Favors: Because NPCs are the most noticeable represen- WITHIN A CAMPAIGN Creating interesting and consistent organizations adds a great deal to a campaign world, but a DM must choose when and how to introduce such organizations very carefully. If they are mentioned too often, these organizations might become more important in the player’s eyes than the DM intends, but if they are relegated to the background and not mentioned enough, players forget them quickly and the DM’s work in incorporating Small Hindrances: Like those who do small favors for the party, them into the world becomes wasted effort. Here are a few ways to gracefully include reminders of an organization’s importance and flavor in a campaign. Aspiring Members: One of the best ways to emphasize an
-
-Rumors: Entirely under the DM’s control, rumors of a guild’s activity can remind players of a guild’s importance, provide adventure opportunities, and remind characters who belong to the organization that they have concerns beyond the needs of their own adventuring group.
-
-Leadership Feat: Any character who belongs to an organization should gain cohorts and followers who also belong to the Former Members: Another great way to highlight an organizaorganization.
-
-Architecture and Geography: Merely mentioning that the characters are passing the compound of the Order of Illumination as they travel through a town reminds them that the organization has an important role in the community and the campaign. Taking time to describe its size or its architecture gives the players further clues about the group, and such details make them Buyers of Extra Loot: A subtle way to make an organization’s more likely to remember the organization when they encounter it in a later adventure.
-
-NPCs: Nonplayer characters are the most useful tool to convey the importance of an organization, and they can help a DM describe or emphasize a group in several ways.
+Sample Organization Member Each description ends with a statistics block for a representative member of the organization.
 
 ## BLACKLOCK LORESEEKERS
 
-tatives of an organization, players will come to trust a group of NPC members to do them small favors because of that affiliation. For example, an innkeeper who is clearly affiliated with the Daggerspell Guardians might allow the player characters to stay at a 5% discount—even if they’re not members themselves—if they have helped the organization or have done notable good deeds in the past.
+Formerly a small collection of rogues and wizards dedicated to unearthing lost scraps of knowledge, the Blacklock Loreseekers have become a large and powerful organization of adventurers. The guild has chapterhouses in nearly every major city and many large towns, as well as in smaller outposts in outlying communities. As it has grown, the guild has become more focused on the mercantile aspects of adventuring, finding lost tombs and ancient artifacts with an eye toward profit rather than knowledge.
 
-NPCs who pose small (noncombat) hindrances because of their affiliations build the feel and flavor of the organization quickly.
+The Blacklock Loreseekers take their name from the guild’s founder, a dwarf adventurer by the name of Kurgarn Blacklock. Kurgarn long sought leads to the whereabouts of an artifact held sacred by his clan, and after he grew too old to continue adventuring himself, he formed the loreseekers to guide the efforts of younger mercenaries. Although Kurgan always saw the organiza-
 
-organization in a campaign is to present a visible example of the kind of person who would want to join the group. The eager young paladin who wants to join the Order of Illumination might emphasize the organization’s extreme approach to law and righteousness and the somewhat naïve outlook that accompanies their approach.
+EMPHASIZING AN ORGANIZATION WITHIN A CAMPAIGN Creating interesting and consistent organizations adds a great deal to a campaign world, but a DM must choose when and how to introduce such organizations very carefully. If they are mentioned too often, these organizations might become more important in the player’s eyes than the DM intends, but if they are relegated to the background and not mentioned enough, players forget them quickly and the DM’s work in incorporating them into the world becomes wasted effort. Here are a few ways to gracefully include reminders of an organization’s importance and flavor in a campaign.
 
-tion is to present one of its castoffs. Whether this means introducing an exile who returns to take revenge or a more complex figure whose departure was more amicable, an NPC who is a former member of an organization provides an excellent way to clarify the group’s stance on subtle points or emphasize how the group punishes those who violate its ideals or laws.
+Rumors: Entirely under the DM’s control, rumors of a guild’s activity can remind players of a guild’s importance, provide adventure opportunities, and remind characters who belong to the organization that they have concerns beyond the needs of their own adventuring group.
 
-presence felt is to have its members buy the PCs’ extra loot. If the Nightsong Guild buys all fifteen of the masterwork rapiers that the adventurers hauled out of the last dungeon, it reminds the party of the guild’s presence without overemphasizing their importance.
+Leadership Feat: Any character who belongs to an organization should gain cohorts and followers who also belong to the organization.
+
+Architecture and Geography: Merely mentioning that the characters are passing the compound of the Order of Illumination as they travel through a town reminds them that the organization has an important role in the community and the campaign. Taking time to describe its size or its architecture gives the players further clues about the group, and such details make them more likely to remember the organization when they encounter it in a later adventure.
+
+NPCs: Nonplayer characters are the most useful tool to convey the importance of an organization, and they can help a DM describe or emphasize a group in several ways.
+
+Small Favors: Because NPCs are the most noticeable representatives of an organization, players will come to trust a group of NPC members to do them small favors because of that affiliation. For example, an innkeeper who is clearly affiliated with the Daggerspell Guardians might allow the player characters to stay at a 5% discount—even if they’re not members themselves—if they have helped the organization or have done notable good deeds in the past.
+
+Small Hindrances: Like those who do small favors for the party, NPCs who pose small (noncombat) hindrances because of their affiliations build the feel and flavor of the organization quickly. Aspiring Members: One of the best ways to emphasize an organization in a campaign is to present a visible example of the kind of person who would want to join the group. The eager young paladin who wants to join the Order of Illumination might emphasize the organization’s extreme approach to law and righteousness and the somewhat naïve outlook that accompanies their approach.
+
+Former Members: Another great way to highlight an organization is to present one of its castoffs. Whether this means introducing an exile who returns to take revenge or a more complex figure whose departure was more amicable, an NPC who is a former member of an organization provides an excellent way to clarify the group’s stance on subtle points or emphasize how the group punishes those who violate its ideals or laws.
+
+Buyers of Extra Loot: A subtle way to make an organization’s presence felt is to have its members buy the PCs’ extra loot. If the Nightsong Guild buys all fifteen of the masterwork rapiers that the adventurers hauled out of the last dungeon, it reminds the party of the guild’s presence without overemphasizing their importance.
 
 tion as primarily focused on amassing knowledge, in the long years since his death, the guild has become far more concerned with the acquisition and resale of valuable treasures and magic items.
 
@@ -8259,45 +8410,64 @@ Neutral Good: These organizations seek to help those in need with little regard 
 
 Table 6–4: Membership by Community Size
 
-| Community | Community | Organization | Membership[^p186-1] | GP |  |
-| --- | --- | --- | --- | --- | --- |
-| Size | Population | Minor | Medium | Major | Limit[^p186-2] |
-| Thorp | 20–80 | n/a | n/a | 1–2 | 20 gp |
-| Hamlet | 81–400 | n/a | 1–2 | 3–5 | 50 gp |
-| Village | 401–900 | 1–2 | 3–5 | 6–10 | 100 gp |
-| Small town | 901–2,000 | 3–5 | 6–10 | 11–25 | 400 gp |
-| Large town | 2,001–5,000 | 6–10 | 11–25 | 26–60 | 1,500 gp |
-| Small city | 5,001–12,000 | 11–25 | 26–60 | 61–125 | 7,500 gp |
-| Large city | 12,001–25,000 | 26–60 | 61–125 | 126–250 | 20,000 gp |
-| Metropolis | 25,001+ | 61–125 | 126–250 | 251+ | 50,000 gp |
+| Community | Community | Organization |
+| --- | --- | --- |
+| Size | Population | Minor |
+| Thorp | 20–80 | n/a |
+| Hamlet | 81–400 | n/a |
+| Village | 401–900 | 1–2 |
+| Small town | 901–2,000 | 3–5 |
+| Large town | 2,001–5,000 | 6–10 |
+| Small city | 5,001–12,000 | 11–25 |
+| Large city | 12,001–25,000 | 26–60 |
+| Metropolis | 25,001+ | 61–125 |
 
-Chaotic Good: An organization of this alignment STEP 3: SIZE works tirelessly to protect people from tyranny. Chaotic good organizations are always trying to do the right thing, but a lack of communication and forethought often causes plans to fail or members of the group to work at cross-purposes. Such a group might serve any function from peaceful protesters to freedom fighters.
+Chaotic Good: An organization of this alignment works tirelessly to protect people from tyranny. Chaotic good organizations are always trying to do the right thing, but a lack of communication and forethought often causes plans to fail or members of the group to work at cross-purposes. Such a group might serve any function from peaceful protesters to freedom fighters.
 
-Lawful Neutral: Most lawful neutral organizations Table 6–3: Organization Size exist for their own purposes as much as for that of their members. They tend toward bureaucracy and codified regulations, and they stress the need for order above all else. Many trade guilds are lawful neutral.
+Lawful Neutral: Most lawful neutral organizations exist for their own purposes as much as for that of their members. They tend toward bureaucracy and codified regulations, and they stress the need for order above all else. Many trade guilds are lawful neutral.
 
-Neutral: Truly neutral organizations care little for the surrounding community, instead spending their time furthering their own goals. They tend to be the most wel- STEP 4: coming of differing viewpoints. Many arcane guilds are POPULATION AND RESOURCES neutral, respecting each wizard’s right to her own beliefs.
+Neutral: Truly neutral organizations care little for the surrounding community, instead spending their time furthering their own goals. They tend to be the most welcoming of differing viewpoints. Many arcane guilds are neutral, respecting each wizard’s right to her own beliefs.
 
 Chaotic Neutral: While most chaotic neutral organizations claim to fight for personal freedoms and against the encroachment of governmental power, many simply exist for the sake of creating contention. A chaotic neutral organization might be a group of vandals, anarchists, or revolutionaries.
 
-Lawful Evil: A lawful evil organization uses the community’s laws and regulations to its own benefit, furthering its goals at the expense of those less able to exploit the rules. Perhaps ironically, lawful evil organizations can (and do) exist quite well in lawful good societies, The gold piece limit noted in Table 6–4 is for a simply because they are willing to follow the laws (unless they can get away with breaking them). Expansionist or monopolistic trade guilds might be lawful evil.
+Lawful Evil: A lawful evil organization uses the community’s laws and regulations to its own benefit, furthering its goals at the expense of those less able to exploit the rules. Perhaps ironically, lawful evil organizations can (and do) exist quite well in lawful good societies, simply because they are willing to follow the laws (unless they can get away with breaking them). Expansionist or monopolistic trade guilds might be lawful evil.
 
-Neutral Evil: A neutral evil organization looks out for the needs of its members above all else. Most thieves To determine the amount of ready cash in an organizaguilds are neutral evil.
+Neutral Evil: A neutral evil organization looks out for the needs of its members above all else. Most thieves guilds are neutral evil.
 
 Chaotic Evil: Such an organization exists solely to help its individual members spread hatred, destruction, and mayhem. A murder cult is one example of a chaotic evil organization.
 
+| Membership[^p186-1] | GP |  |
+| --- | --- | --- |
+| Medium<br>n/a | Major<br>1–2 | Limit[^p186-2]<br>20 gp |
+| 1–2 | 3–5 | 50 gp |
+| 3–5 | 6–10 | 100 gp |
+| 6–10 | 11–25 | 400 gp |
+| 11–25 | 26–60 | 1,500 gp |
+| 26–60 | 61–125 | 7,500 gp |
+| 61–125 | 126–250 | 20,000 gp |
+| 126–250<br>exist in a given community; they need not represent the total<br>it for major organizations. | 251+ | 50,000 gp |
+
+### STEP 3: SIZE
+
 Determine how large the organization is and where it is based. If you haven’t already chosen a size based on your campaign needs, roll on Table 6–3: Organization Size. The size (minor, medium, or major) will help you determine the organization’s member population.
+
+Table 6–3: Organization Size
+
+| d% | Organization Size |
+| --- | --- |
+| 01–40 | Minor[^p186-1-2] |
+| 41–90 | Medium[^p186-2-2] |
+| 91–100 | Major |
+
+### STEP 4: POPULATION AND RESOURCES
 
 After determining the relative size of your organization, use the appropriate column on Table 6–4: Membership by Community Size to determine its population. If you’ve already decided on the membership’s size and population, you can skip this step.
 
-Just like a community, every organization has a gold
+Just like a community, every organization has a gold piece limit to its resources based on its size and population. The gold piece limit is an indicator of the maximum amount of money the organization can afford to spend in any given week, on any one item, or in pursuit of any given objective.
 
-d% Organization Size 01–40 Minor[^p186-1] 41–90 Medium[^p186-2] 91–100 Major 1 Minor organizations don’t exist in thorps or hamlets. 2 Medium organizations don’t exist in thorps.
+The gold piece limit noted in Table 6–4 is for a medium organization. A minor organization has a gold piece limit of one-half the indicated value, while a major organization has a gold piece limit of twice the indicated value.
 
-piece limit to its resources based on its size and population. The gold piece limit is an indicator of the maximum amount of money the organization can afford to spend in any given week, on any one item, or in pursuit of any given objective.
-
-medium organization. A minor organization has a gold piece limit of one-half the indicated value, while a major organization has a gold piece limit of twice the indicated value.
-
-tion, or the total value of any given item of equipment for sale at any given time, multiply half the gp limit by 1/10 of the organization’s membership.
+To determine the amount of ready cash in an organization, or the total value of any given item of equipment for sale at any given time, multiply half the gp limit by 1/10 of the organization’s membership.
 
 ### STEP 5: DEMOGRAPHICS
 
@@ -8425,36 +8595,31 @@ Another mark of a legendary skilled character is his talent in a particular area
 
 You can, of course, use similar goals or quests even for nonepic characters. The accomplishment of a breathtaking mission or the defeat of a great opponent in a test
 
-of skill are classic achievements for adventurers of all — Generally speaking, any class feature that uses levels.
+of skill are classic achievements for adventurers of all levels.
 
 ### EPIC-LEVEL PRESTIGE CLASS CHARACTERS
 
 The Dungeon Master’s Guide has information on advancing the standard classes beyond 20th level. You can also advance the class level of a ten-level prestige class beyond 10th level, but only if your character level is already 20th or higher. You cannot advance the class level of a class with fewer than ten levels beyond the maximum described for that class, regardless of your character level.
 
-When your epic-level character advances a prestige class — For spellcasters, caster level continues to increase beyond 10th level, follow all the rules presented in the Dungeon Master’s Guide. In addition, you must create an epic-level progression for your prestige class, just as the Dungeon Master’s Guide presents epic-level progressions for the classes from the Player’s Handbook. Many, but not all, class features continue to accumulate after 10th — The powers of familiars, special mounts, and animal level. The following guidelines describe how to create an epic class progression, and are followed by a sample epic progression for the dungeon delver prestige class (see page 42). — Any class features that increase or accumulate as part
+When your epic-level character advances a prestige class beyond 10th level, follow all the rules presented in the Dungeon Master’s Guide. In addition, you must create an epic-level progression for your prestige class, just as the Dungeon Master’s Guide presents epic-level progressions for the classes from the Player’s Handbook. Many, but not all, class features continue to accumulate after 10th level. The following guidelines describe how to create an epic class progression, and are followed by a sample epic progression for the dungeon delver prestige class (see page 42).
 
-- Your base save bonuses and base attack bonus don’t increase after character level 20th. Since you can’t achieve 11th level or higher in a prestige class without being at least a 21st-level character, there are no columns for base saves or base attacks for these classes beyond 10th level. Instead, use Table 6–18: Epic Save and Epic Attack Bonuses, page 206 of the Dungeon Master’s Guide, to determine a character’s epic bonus on saving throws and attacks. — In addition to the class features retained from non-
+- Your base save bonuses and base attack bonus don’t increase after character level 20th. Since you can’t achieve 11th level or higher in a prestige class without being at least a 21st-level character, there are no columns for base saves or base attacks for these classes beyond 10th level. Instead, use Table 6–18: Epic Save and Epic Attack Bonuses, page 206 of the Dungeon Master’s Guide, to determine a character’s epic bonus on saving throws and attacks.
 - You continue to gain Hit Dice and skill points as normal beyond 10th level.
+- Generally speaking, any class feature that uses class level as part of a mathematical formula, such as a shadowbane inquisitor’s smite damage, continues to increase as normal by class level. However, any prestige class feature that calculates a save DC using class level (such as the ghost-faced killer’s frightful attack) should add only half the character’s class levels above 10th. Thus, a 14th-level ghost-faced killer’s frightful attack would have a DC of 22 (10 + class level up to 10th + 1/2 class levels above 10th) + Charisma modifier. Without this adjustment, the save DCs for epic-level character prestige class abilities increase at a much greater rate than those for normal class abilities.
+- For spellcasters, caster level continues to increase after 10th level at the same rate it did during the first ten levels of the prestige class. Thus, a 13th-level vigilante adds 13 to his caster level derived from another class to determine total caster level. However, spells per day don’t increase after character level 20th.
+- The powers of familiars, special mounts, and animal companions continue to increase as their masters gain levels, if they’re based on a formula that includes the character’s level.
+- Any class features that increase or accumulate as part of a repeated pattern (such as a dishonorable dread pirate’s sneak attack) also continue to increase or accumulate after 10th level at the same rate. An exception to this rule is any bonus feat progression granted as a class feature. If you get bonus feats as part of a class feature, these do not increase with epic levels. Instead, these classes get a new bonus feat progression (which varies from class to class; see below).
+- In addition to the class features retained from nonepic levels, each class gains a bonus feat every two, three, four, or five levels after 10th. This bonus feat augments
 
-BEHIND THE CURTAIN: EPIC LEVELS AND PRESTIGE CLASSES in a prestige class, those levels represent a smaller fraction of The epic rules allow you to go beyond the normal level limit in a your character’s identity. prestige class, but only if it is a ten-level class. Why can’t you add levels to a prestige class with fewer than ten levels? to guide you, it’s hard to determine what an appropriate progres-
+BEHIND THE CURTAIN: EPIC LEVELS AND PRESTIGE CLASSES The epic rules allow you to go beyond the normal level limit in a prestige class, but only if it is a ten-level class. Why can’t you add levels to a prestige class with fewer than ten levels?
 
-It’s Too Easy: Maxing out a ten-level prestige class takes a sion of class features would be for the class. The rate of improvelot of time and effort, detracting significantly from your pursuit ment of a special ability might be too fast to extrapolate over an of the core classes. Even after maxing out a prestige class with infinite number of levels, or there might simply be too few class only five levels, for instance, you haven’t taken more than a short features to build a unique epic progression. detour from your main class or classes.
+It’s Too Easy: Maxing out a ten-level prestige class takes a lot of time and effort, detracting significantly from your pursuit of the core classes. Even after maxing out a prestige class with only five levels, for instance, you haven’t taken more than a short detour from your main class or classes.
 
-It’s Not Significant Enough: Characters with ten levels in the in a prestige class with fewer than ten levels in its progression, that’s assassin prestige class undoubtedly think of themselves as as- okay. Work together with your DM to create an epic progression for sassins, regardless of the fact that they also have ten levels in the class (see the Behind the Curtain: Building an Epic Progression one or more other classes. If you’ve taken fewer than ten levels sidebar, page 210 of the Dungeon Master’s Guide).
+It’s Not Significant Enough: Characters with ten levels in the assassin prestige class undoubtedly think of themselves as assassins, regardless of the fact that they also have ten levels in one or more other classes. If you’ve taken fewer than ten levels in a prestige class, those levels represent a smaller fraction of your character’s identity.
 
-class level as part of a mathematical formula, such as a shadowbane inquisitor’s smite damage, continues to increase as normal by class level. However, any prestige class feature that calculates a save DC using class level (such as the ghost-faced killer’s frightful attack) should add only half the character’s class levels above 10th. Thus, a 14th-level ghost-faced killer’s frightful attack would have a DC of 22 (10 + class level up to 10th + 1/2 class levels above 10th) + Charisma modifier. Without this adjustment, the save DCs for epic-level character prestige class abilities increase at a much greater rate than those for normal class abilities.
+It’s Hard to Build an Epic Progression: With only a few levels to guide you, it’s hard to determine what an appropriate progression of class features would be for the class. The rate of improvement of a special ability might be too fast to extrapolate over an infinite number of levels, or there might simply be too few class features to build a unique epic progression.
 
-after 10th level at the same rate it did during the first ten levels of the prestige class. Thus, a 13th-level vigilante adds 13 to his caster level derived from another class to determine total caster level. However, spells per day don’t increase after character level 20th.
-
-companions continue to increase as their masters gain levels, if they’re based on a formula that includes the character’s level.
-
-of a repeated pattern (such as a dishonorable dread pirate’s sneak attack) also continue to increase or accumulate after 10th level at the same rate. An exception to this rule is any bonus feat progression granted as a class feature. If you get bonus feats as part of a class feature, these do not increase with epic levels. Instead, these classes get a new bonus feat progression (which varies from class to class; see below).
-
-epic levels, each class gains a bonus feat every two, three, four, or five levels after 10th. This bonus feat augments
-
-It’s Hard to Build an Epic Progression: With only a few levels
-
-That said, if your DM wants to allow a character to gain epic levels
+That said, if your DM wants to allow a character to gain epic levels in a prestige class with fewer than ten levels in its progression, that’s okay. Work together with your DM to create an epic progression for the class (see the Behind the Curtain: Building an Epic Progression sidebar, page 210 of the Dungeon Master’s Guide).
 
 each class’s progression of class features, because not all classes otherwise improve class features after 10th level. These bonus feats are in addition to the feat that every character gets every three levels (as per Table 6–19: Epic Experience and Level-Dependent Benefits, page 206 of the Dungeon Master’s Guide).
 
@@ -9050,8 +9215,10 @@ Skip Williams keeps busy with freelance projects for several different game comp
 [^p19-1]: Provided that the spellthief has sufficient Charisma to have a bonus spell of this level.
 [^p185-star]: See Alignment, below, and Table 6–2 for more details and options.
 [^p185-star-2]: If the community’s primary power center is neutral, roll again.
-[^p186-1]: These numbers can be used to represent how many members exist in a given community; they need not represent the total number of members in the organization.
-[^p186-2]: Halve the indicated value for minor organizations, and double it for major organizations.
+[^p186-1]: These numbers can be used to represent how many members number of members in the organization.
+[^p186-2]: Halve the indicated value for minor organizations, and double
+[^p186-1-2]: Minor organizations don’t exist in thorps or hamlets.
+[^p186-2-2]: Medium organizations don’t exist in thorps.
 [^3]: Use the racial mix one step toward integrated. If the community already uses the integrated racial mix, treat as integrated.
 [^p189-1]: See the Racial Mix of Communities table, page 139 of the Dungeon Master’s Guide.
 [^p189-2]: Use the racial mix one step toward isolated. If the community already uses the isolated racial mix, treat as isolated.

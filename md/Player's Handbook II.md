@@ -24,37 +24,39 @@ Suggested Cleric Spells
 
 # Introduction
 
-When you play a character in a DUNGEONS & DRAGONS® game, it’s all about the choices you make. Every facet of your Characters are defined not only by who they are as indicharacter that makes him or her unique is the product of a conscious decision on your part.
+When you play a character in a DUNGEONS & DRAGONS® game, it’s all about the choices you make. Every facet of your character that makes him or her unique is the product of a conscious decision on your part.
 
 Player’s Handbook II is all about expanding your choices— sometimes in ways you might expect (new classes, new feats) and other times in ways you might find surprising, such as a set of rules for re-engineering your character (about which we have more to say below).
 
-Chapter 1: New Classes expands the roster of standard classes by four, with the addition of the beguiler, the dragon shaman, the duskblade, and the knight. Any of these classes would be a fine choice if you want to play a character that doesn’t fit any of the archetypes that are represented by the Perhaps the most intriguing new concept in this book is other classes we have published.
+Chapter 1: New Classes expands the roster of standard classes by four, with the addition of the beguiler, the dragon shaman, the duskblade, and the knight. Any of these classes would be a fine choice if you want to play a character that doesn’t fit any of the archetypes that are represented by the other classes we have published.
 
-Chapter 2: Alternate Class Options revisits eighteen of those other classes—the eleven from the Player’s Handbook as well as seven others (such as the scout and the favored soul) that made their debuts in supplements. We look at these classes with a fresh set of eyes, providing for each one an alternate class feature, three new starting packages, and a discussion of character themes that are appropriate for the class in question. If you’re intrigued by the idea of playing a cleric who spontaneously casts domain spells instead of cure Finally, an extensive Appendix sets forth an efficient spells, check out page 37 for the particulars.
+Chapter 2: Alternate Class Options revisits eighteen of those other classes—the eleven from the Player’s Handbook as well as seven others (such as the scout and the favored soul) that made their debuts in supplements. We look at these classes with a fresh set of eyes, providing for each one an alternate class feature, three new starting packages, and a discussion of character themes that are appropriate for the class in question. If you’re intrigued by the idea of playing a cleric who spontaneously casts domain spells instead of cure spells, check out page 37 for the particulars.
 
-Player’s Handbook II would not be a book worthy of its title if it didn’t present new feats and spells. Chapter 3: New Feats contains more than 100 additions to the vast selection of feats in the D&D® game, and Chapter 4: New Spells presents a similar number of new choices for spellcasters of all sorts. This book starts to blaze its own trail in Chapter 5: Building WHAT YOU NEED TO PLAY Your Identity, which contains dozens of brief discussions on how to add more depth and realism to your character’s background and personality, plus some advice on how best to fulfill your role as a player at the gaming table.
+Player’s Handbook II would not be a book worthy of its title if it didn’t present new feats and spells. Chapter 3: New Feats contains more than 100 additions to the vast selection of feats in the D&D® game, and Chapter 4: New Spells presents a similar number of new choices for spellcasters of all sorts. This book starts to blaze its own trail in Chapter 5: Building Your Identity, which contains dozens of brief discussions on how to add more depth and realism to your character’s background and personality, plus some advice on how best to fulfill your role as a player at the gaming table.
 
-Chapter 6: The Adventuring Group takes a step back in perspective, focusing on the characters who collectively make up a particular kind of party. How did these wouldbe heroes come together in the first place, and what part does each one of them play in a well-rounded group of
+Chapter 6: The Adventuring Group takes a step back in perspective, focusing on the characters who collectively make up a particular kind of party. How did these wouldbe heroes come together in the first place, and what part does each one of them play in a well-rounded group of adventurers? The chapter also includes a few new teamwork benefits, expanding on a concept that was introduced in Dungeon Master’s Guide II.
+
+Characters are defined not only by who they are as individuals and by the other PCs they travel with, but also by the relationships they form with likeminded individuals whose heritage or interests compel them to follow a common cause. Chapter 7: Affiliations describes a new kind of group that characters can belong to—they rise or fall in status within their affiliations according to their deeds and their qualifications, and the most motivated and successful of them all can even advance to a leadership position. In addition to a number of fully fleshed-out example affiliations, this chapter provides guidelines for players and DMs who want to create affiliations that are unique to their campaign.
+
+Perhaps the most intriguing new concept in this book is presented in Chapter 8: Rebuilding Your Character. While many DMs and players have created house rules for handling situations involving the reselection of feats, reallocation of skill ranks, altering ability scores, and so forth, the D&D game has never before had official rules on the topic of revising your entire character. So whether your dwarf fighter just regrets a single bad feat choice or wishes he were actually a half-orc barbarian or an elf sorcerer, Chapter 8 offers rules and advice that covers the subject of character rebuilding from start to finish.
+
+Finally, an extensive Appendix sets forth an efficient method for quick generation of new player characters or NPCs, which (among other things) streamlines the process of selecting skills and feats. The next time you need a character in a hurry—or even if you don’t—check out this system.
+
+# WHAT YOU NEED TO PLAY
+
+Player’s Handbook II makes use of the information in the three D&D core rulebooks: Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and MonsterManual(MM).It also includes material that expands upon some of the content of several supplements, including Complete Warrior, Complete Divine, Complete Arcane, Complete Adventurer, and Miniatures Handbook. Although possession of any or all of these supplements will enhance your enjoyment of this book, they are not strictly necessary for you to make use of the vast majority of this book.
 
 ## SWIFT AND IMMEDIATE ACTIONS
 
 The Miniatures Handbook introduced the concept of a new action type: the swift action. Likewise, Expanded Psionics Handbook introduced another new action type: the immediate action. Some of the class features, feats, spells, and items in Player’s Handbook II use these concepts. A description of how they work follows.
 
-Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. Casting a quickened spell a swift action. In addition, casting any spell with a casting time of 1 swift action (such as blade of blood;
+Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take.
 
-adventurers? The chapter also includes a few new teamwork benefits, expanding on a concept that was introduced in Dungeon Master’s Guide II.
+Casting a quickened spell a swift action. In addition, casting any spell with a casting time of 1 swift action (such as blade of blood; see page 103) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
 
-viduals and by the other PCs they travel with, but also by the relationships they form with likeminded individuals whose heritage or interests compel them to follow a common cause. Chapter 7: Affiliations describes a new kind of group that characters can belong to—they rise or fall in status within their affiliations according to their deeds and their qualifications, and the most motivated and successful of them all can even advance to a leadership position. In addition to a number of fully fleshed-out example affiliations, this chapter provides guidelines for players and DMs who want to create affiliations that are unique to their campaign.
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn.
 
-presented in Chapter 8: Rebuilding Your Character. While many DMs and players have created house rules for handling situations involving the reselection of feats, reallocation of skill ranks, altering ability scores, and so forth, the D&D game has never before had official rules on the topic of revising your entire character. So whether your dwarf fighter just regrets a single bad feat choice or wishes he were actually a half-orc barbarian or an elf sorcerer, Chapter 8 offers rules and advice that covers the subject of character rebuilding from start to finish.
-
-method for quick generation of new player characters or NPCs, which (among other things) streamlines the process of selecting skills and feats. The next time you need a character in a hurry—or even if you don’t—check out this system.
-
-Player’s Handbook II makes use of the information in the three D&D core rulebooks: Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and MonsterManual(MM).It also includes material that expands upon some of the content of several supplements, including Complete Warrior, Complete Divine, Complete Arcane, Complete Adventurer, and Miniatures Handbook. Although possession of any or all of these supplements will enhance your enjoyment of this book, they are not strictly necessary for you to make use of the vast majority of this book.
-
-see page 103) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
-
-Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn. Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
+Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 his chapter introduces four new standard classes, each designed to fill a specific niche in the game. Like any new classes, they provide players with more options when it’s time to make characters and provide DMs with new potential foes to pit against the PCs.
 
@@ -1161,15 +1163,17 @@ A knight who is no longer lawful loses the benefits of her knight’s challenge 
 
 A knight can regain her status by returning to a lawful alignment.
 
-he choice of a class delineates some of the most important aspects of a D&D character. With a class comes a specific role in the party, baseline mechani- The format for alternative class features is summacal attributes such as base attack and base save bonuses, and a host of special abilities that define the character. To complement the eleven standard ALTERNATIVE CLASS classes presented in the Player’s Handbook, supplements such FEATURE NAME as the Complete series have introduced additional classes. This chapter provides advice and insight on eighteen classes that fit well within most D&D games and presents a set of options to enhance characters of that class.
+he choice of a class delineates some of the most important aspects of a D&D character. With a class comes a specific role in the party, baseline mechanical attributes such as base attack and base save bonuses, and a host of special abilities that define the character. To complement the eleven standard classes presented in the Player’s Handbook, supplements such as the Complete series have introduced additional classes. This chapter provides advice and insight on eighteen classes that fit well within most D&D games and presents a set of options to enhance characters of that class.
 
-Each class presentation in this chapter includes sample character themes that help define a character’s role and personality. These are not intended as an exhaustive catalog, and you are not required to adopt any of them. Each class entry also includes suggested backgrounds and suggested personality archetypes; see Chapter 5 for more information
-
-## on these elements. NEW STARTING PACKAGES
+Each class presentation in this chapter includes sample character themes that help define a character’s role and personality. These are not intended as an exhaustive catalog, and you are not required to adopt any of them. Each class entry also includes suggested backgrounds and suggested personality archetypes; see Chapter 5 for more information on these elements.
 
 In addition to this roleplaying advice, each presentation offers one or more alternative class features and a set of alternative starting packages.
 
-Alternative class features replace class features found in the original class description. If you have already reached or passed the level at which you can take the feature, you can use the retraining option described on page 192 to gain
+Alternative class features replace class features found in the original class description. If you have already reached or passed the level at which you can take the feature, you can use the retraining option described on page 192 to gain an alternative class feature in place of the normal feature gained at that level.
+
+The format for alternative class features is summarized below.
+
+## ALTERNATIVE CLASS FEATURE NAME
 
 A general description of the ability and why you might want to consider it.
 
@@ -1179,13 +1183,9 @@ Replaces: This line identifies the ability that you must sacrifice to gain the a
 
 Benefit: This section describes the mechanical effects of the new ability.
 
-The final section of each of the presentations in this chapter is a set of three new starting packages for each class, each one designed for a character that fills a particular role in the adventuring party. For details about how to use these starting packages (and to modify them, if you desire), see
+## NEW STARTING PACKAGES
 
-an alternative class feature in place of the normal feature gained at that level.
-
-rized below.
-
-page 5.
+The final section of each of the presentations in this chapter is a set of three new starting packages for each class, each one designed for a character that fills a particular role in the adventuring party. For details about how to use these starting packages (and to modify them, if you desire), see page 5.
 
 # BARBARIAN
 
@@ -2058,41 +2058,49 @@ Other Gear: Standard adventurer’s kit, 14 gp.
 
 # MARSHAL
 
-War is your true calling. You follow the shrill ring of steel on steel and the harsh cries of the carrion birds, for it is on the battlefield that you demonstrate your true worth. When the specter of war is far away, you take service with a strong lord, state, or cause, training other warriors and preparing your warband for the day when battle finally comes to the land in which you reside. Or, if that does not suit you, you search out combat wherever it awaits—perhaps you skirmish against orc raiders threatening the kingdom’s frontier, fight for a rebellious duke who is trying to throw off the king’s If your DM agrees, you are a member of the nobility. Design rule in his lands, or travel abroad to far and exotic lands in search of a battle worthy of your talents. When you take up the haphazard career of an adventurer, you’re only passing the time until something big comes along. Since you are trying to remain mostly anonymous, you This class appears in the Miniatures Handbook supplement. Suggested Backgrounds (choose one): Artisan, Mariner, Noble Scion, Soldier.
+War is your true calling. You follow the shrill ring of steel on steel and the harsh cries of the carrion birds, for it is on the battlefield that you demonstrate your true worth. When the specter of war is far away, you take service with a strong lord, state, or cause, training other warriors and preparing your warband for the day when battle finally comes to the land in which you reside. Or, if that does not suit you, you search out combat wherever it awaits—perhaps you skirmish against orc raiders threatening the kingdom’s frontier, fight for a rebellious duke who is trying to throw off the king’s rule in his lands, or travel abroad to far and exotic lands in search of a battle worthy of your talents. When you take up the haphazard career of an adventurer, you’re only passing the time until something big comes along.
+
+This class appears in the Miniatures Handbook supplement. Suggested Backgrounds (choose one): Artisan, Mariner, Noble Scion, Soldier.
 
 Suggested Personality Archetypes (choose one): Challenger, Crusader, Leader, Mercenary, Royalty, Strategist, Theorist.
 
 ## CHARACTER THEMES
 
-One or both of the following character themes could apply “Valor is its own reward.” to you. “I was there, certainly, and I suppose I played a small part. But
+One or both of the following character themes could apply to you.
 
-Black Knight: You are a hero of the first rank, a bold and inspiring leader of men—but you do not want to be “Give my share to the temple of St. Cuthbert.” recognized. Knights entering the lists sometimes cover their “Who I am is not important. What is important is that the heraldic devices with sable cloths to keep their identities a secret; you likewise do not display the emblems you have Leader of the Company: A marshal combines personal won, and adopt a simple nom de guerre so that no one will know who you are.
+Black Knight: You are a hero of the first rank, a bold and inspiring leader of men—but you do not want to be recognized. Knights entering the lists sometimes cover their heraldic devices with sable cloths to keep their identities a secret; you likewise do not display the emblems you have won, and adopt a simple nom de guerre so that no one will know who you are.
 
-Decide why you desire anonymity. You could be a noble of high birth, expected to spend your days engaged in statecraft
+Decide why you desire anonymity. You could be a noble of high birth, expected to spend your days engaged in statecraft instead of roaming the land as a nameless adventurer. You adopt your guise so that you will be free to aid people with the point of your sword instead of wasting time with the intrigues of the court. You might have a fearsome enemy that you cannot defeat, and so you remain hidden so that the people around you will not become the victims of your adversary. Or perhaps you are actually infamous, known for a terrible defeat on a distant battlefield. You carry the guilt of hundreds of lost lives, even though you might not have ever had any chance to triumph.
 
-## TAKING CHARGE AT THE TABLE
+If your DM agrees, you are a member of the nobility. Design your house’s heraldic insignia and motto, so that you can describe what you reveal when you finally choose to unmask your shield.
 
-If your character is the “leader” of the adventuring party, you’ve the hands of your comrades. For example, if you want the rogue got a hard but rewarding bit of roleplaying ahead of you. Most to scout ahead, don’t provide exacting instructions for how far people at the gaming table don’t want to be bossed around; ahead you’d like her to be or what she should do if she gets we all get enough of that in our real lives, after all. Even if you in trouble. If the party needs information about the location think your character would be a hard-nosed drill sergeant who of a villain’s lair, look over to the bard and say, “Devis, you’re barks orders at everyone around him, you’d better not try that in charge of finding out where Talthon is hiding. We’ll follow at the table. your lead.” So how do you lead in the game without stepping on everyone else’s ability to make choices? You need to be a democratic in character. Your leader should shout out a “Well done!” or leader, not an autocratic one. To that end, try these techniques. “Huzzah!” or “By the gods, you fight like a lion today!” when Ask for ideas: Solicit suggestions from the other players, even other characters do well. if it’s something as simple as “Anybody got half an idea of what this monster can do?” Recognize other characters’ areas ship takes a sharp turn from real-world leadership. In real life, of expertise and ask for their help. For example, if the party a leader needs to let his or her subordinates know if they’re is facing a magical phenomenon, make a point of asking the falling short of the mark—preferably without humiliating them player running the arcane spellcaster what he thinks the party in public, but that depends on the setting. It’s not your job to should do. make the other people at the table better D&D players or more Be the chooser of plans: Make a point of trying other players’ thoughtful followers, and they’ll resent it if you try. As a “leader” suggestions instead of issuing your orders without their input. in the game, you have to be exceedingly careful about criticizing Don’t go with the same player’s idea each and every time— other players. Nobody wants to come to a game to be chewed everybody at the table should have an opportunity to see their out or cut down by a sarcastic remark. An absence of praise ideas tested by the party. It’s okay to choose your own plan, but speaks volumes, if you’ve been generous with your encouragemake that the exception, not the rule. ment previously.
-
-instead of roaming the land as a nameless adventurer. You adopt your guise so that you will be free to aid people with the point of your sword instead of wasting time with the intrigues of the court. You might have a fearsome enemy that you cannot defeat, and so you remain hidden so that the people around you will not become the victims of your adversary. Or perhaps you are actually infamous, known for a terrible defeat on a distant battlefield. You carry the guilt of hundreds of lost lives, even though you might not have ever had any chance to triumph.
-
-your house’s heraldic insignia and motto, so that you can describe what you reveal when you finally choose to unmask your shield.
-
-don’t view it as your role to be the bold and inspiring leader of your party. Instead, you are satisfied to be a stalwart comrade and loyal follower, using your abilities to help your friends defeat their foes. You do your best to avoid the spotlight and give credit to your allies for your successes.
+Since you are trying to remain mostly anonymous, you don’t view it as your role to be the bold and inspiring leader of your party. Instead, you are satisfied to be a stalwart comrade and loyal follower, using your abilities to help your friends defeat their foes. You do your best to avoid the spotlight and give credit to your allies for your successes.
 
 “I may have struck the last blow, but the troll was dead on its feet by then. Mialee’s fireball made all the difference.”
 
-my companions deserve the credit for defeating the dragon.”
+“Valor is its own reward.”
 
-werewolf has been slain. Your town should be safe now.”
+“I was there, certainly, and I suppose I played a small part. But my companions deserve the credit for defeating the dragon.”
 
-charisma, leadership, and tactical acumen like no other character. You are a born leader, the equal of a paladin. Everyone expects flowery speech from the bard or persuasive words from the sorcerer, but the marshal and the paladin are heroes
+“Give my share to the temple of St. Cuthbert.”
 
-Encourage initiative: Look for ways to put decision-making in
+“Who I am is not important. What is important is that the werewolf has been slain. Your town should be safe now.”
 
-Be generous with praise: Cheer the successes of other players
+Leader of the Company: A marshal combines personal charisma, leadership, and tactical acumen like no other character. You are a born leader, the equal of a paladin. Everyone expects flowery speech from the bard or persuasive words from the sorcerer, but the marshal and the paladin are heroes
 
-Avoid criticizing others: Here’s a place where game leader-
+## TAKING CHARGE AT THE TABLE
+
+If your character is the “leader” of the adventuring party, you’ve got a hard but rewarding bit of roleplaying ahead of you. Most people at the gaming table don’t want to be bossed around; we all get enough of that in our real lives, after all. Even if you think your character would be a hard-nosed drill sergeant who barks orders at everyone around him, you’d better not try that at the table.
+
+So how do you lead in the game without stepping on everyone else’s ability to make choices? You need to be a democratic leader, not an autocratic one. To that end, try these techniques. Ask for ideas: Solicit suggestions from the other players, even if it’s something as simple as “Anybody got half an idea of what this monster can do?” Recognize other characters’ areas of expertise and ask for their help. For example, if the party is facing a magical phenomenon, make a point of asking the player running the arcane spellcaster what he thinks the party should do.
+
+Be the chooser of plans: Make a point of trying other players’ suggestions instead of issuing your orders without their input. Don’t go with the same player’s idea each and every time— everybody at the table should have an opportunity to see their ideas tested by the party. It’s okay to choose your own plan, but make that the exception, not the rule.
+
+Encourage initiative: Look for ways to put decision-making in the hands of your comrades. For example, if you want the rogue to scout ahead, don’t provide exacting instructions for how far ahead you’d like her to be or what she should do if she gets in trouble. If the party needs information about the location of a villain’s lair, look over to the bard and say, “Devis, you’re in charge of finding out where Talthon is hiding. We’ll follow your lead.”
+
+Be generous with praise: Cheer the successes of other players in character. Your leader should shout out a “Well done!” or “Huzzah!” or “By the gods, you fight like a lion today!” when other characters do well.
+
+Avoid criticizing others: Here’s a place where game leadership takes a sharp turn from real-world leadership. In real life, a leader needs to let his or her subordinates know if they’re falling short of the mark—preferably without humiliating them in public, but that depends on the setting. It’s not your job to make the other people at the table better D&D players or more thoughtful followers, and they’ll resent it if you try. As a “leader” in the game, you have to be exceedingly careful about criticizing other players. Nobody wants to come to a game to be chewed out or cut down by a sarcastic remark. An absence of praise speaks volumes, if you’ve been generous with your encouragement previously.
 
 that warriors want to follow. You possess sincerity, purpose, and valor, and your potent auras allow you to manifest these virtues for your allies.
 
@@ -4762,29 +4770,59 @@ A spell of the polymorph subschool changes the target’s form from one shape to
 - The target retains its own hit points.
 - The target is treated has having its normal Hit Dice for purpose of adjudicating effects based on HD,
 
-such as the sleep spell, though it uses the new form’s base 2nd-Level Assassin Spell attack bonus, base save bonuses, and all other statistics derived from Hit Dice.
+such as the sleep spell, though it uses the new form’s base attack bonus, base save bonuses, and all other statistics derived from Hit Dice.
 
-- The target retains the ability to understand the languages BARD SPELLS it understands in its normal form. If the new form is normally capable of speech, the target retains the ability 1st-Level Bard Spells to speak these languages as well. It can write in the languages it understands, but only if the new form is capable of writing in some manner (even a primitive manner, such for 1 round. as drawing in the dirt with a paw).
+- The target retains the ability to understand the languages it understands in its normal form. If the new form is normally capable of speech, the target retains the ability to speak these languages as well. It can write in the languages it understands, but only if the new form is capable of writing in some manner (even a primitive manner, such as drawing in the dirt with a paw).
 
-2nd-Level Bard Spells In all other ways, the target’s normal game statistics are effectively replaced by those of the new form. The target loses two creatures, but both suffer effects if the saves fail. all of the special abilities it has in its normal form, including its class features (even if the new form would normally be dazed for a round. able to use these class features).
+In all other ways, the target’s normal game statistics are effectively replaced by those of the new form. The target loses all of the special abilities it has in its normal form, including its class features (even if the new form would normally be able to use these class features).
 
-If the new form’s size is different from the target’s normal to gain +8. size, its new space must share as much of the original form’s space as possible, squeezing into the available space (see PH 148) if necessary. If insufficient space exists for the new form, result. the spell fails.
+If the new form’s size is different from the target’s normal size, its new space must share as much of the original form’s space as possible, squeezing into the available space (see PH 148) if necessary. If insufficient space exists for the new form, the spell fails.
 
-Any gear worn or carried by the target melds into the new skill check. form and becomes nonfunctional. When the target reverts to its true form, any objects previously melded into the new cannot make attacks of opportunity,–10 ft. penalty to speed. form reappear in the same location on its body they previously occupied and are once again functional. Any new items worn attack. in the assumed form fall off and land at the target’s feet.
+Any gear worn or carried by the target melds into the new form and becomes nonfunctional. When the target reverts to its true form, any objects previously melded into the new form reappear in the same location on its body they previously occupied and are once again functional. Any new items worn in the assumed form fall off and land at the target’s feet.
 
-The spellcaster can freely designate the new form’s minor check to move each round. physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form’s 3rd-Level Bard Spells significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s control, but they must fall within the norms for the new form’s kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
+The spellcaster can freely designate the new form’s minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form’s significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s control, but they must fall within the norms for the new form’s kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
 
-If the target of a polymorph spell is slain or rendered unconscious, the spell ends. Any part of the body that is separated from the whole remains polymorphed until the effect ends. Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type. A creature with the shapechanger subtype (such as a lycanthrope or doppelganger) can revert to its natural form as a standard action. for a round.
+If the target of a polymorph spell is slain or rendered unconscious, the spell ends. Any part of the body that is separated from the whole remains polymorphed until the effect ends. Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type. A creature with the shapechanger subtype (such as a lycanthrope or doppelganger) can revert to its natural form as a standard action.
 
-Spells That Have Come Before For the purpose of adjudicating effects that apply to poly- tional image each round. morph spells, any spell whose effect is based on either alter self or polymorph should be considered to have the polymorph round, knocked prone. subschool. However, note that the spells’ existing rules text takes priority over that of the subschool. Alter self, for instance, 5th-Level Bard Spells does not change the target’s ability scores (unlike normal for spells of the polymorph subschool).
+Spells That Have Come Before For the purpose of adjudicating effects that apply to polymorph spells, any spell whose effect is based on either alter self or polymorph should be considered to have the polymorph subschool. However, note that the spells’ existing rules text takes priority over that of the subschool. Alter self, for instance, does not change the target’s ability scores (unlike normal for spells of the polymorph subschool).
 
 ## ASSASSIN SPELLS
 
-1st-Level Assassin Spell hp/spell level.
+1st-Level Assassin Spell
 
-Blade of Blood: Weapon deals +1d6 damage, or +3d6 if you take 5 points of damage. tion for 1 round/level.
+Blade of Blood: Weapon deals +1d6 damage, or +3d6 if you take 5 points of damage.
 
-Alter FortuneX: Cause one creature to reroll any die roll.
+2nd-Level Assassin Spell
+
+Increase Virulence: Poison’s DC increases by 2.
+
+## BARD SPELLS
+
+1st-Level Bard Spells
+
+Share Talents: Subjects gain +2 bonus on skill checks.
+
+Stay the Hand: Change subject creature’s attitude to helpful for 1 round.
+
+2nd-Level Bard Spells
+
+Blade Brothers: Use higher saving throw result between two creatures, but both suffer effects if the saves fail.
+
+Celerity, Lesser: Take a move action immediately, but be dazed for a round.
+
+Crown of Veils: Gain +2 to Disguise and Hide, discharge to gain +8.
+
+Increase Virulence: Poison’s DC increases by 2. Insight of Good FortuneM: Subject rolls twice, takes best result.
+
+Master’s Touch: Subject gains immediate +4 bonus on a skill check.
+
+Ray of the Python: Creature can only attack once per round, cannot make attacks of opportunity,–10 ft. penalty to speed.
+
+Stretch Weapon: Melee weapon gains 5 ft. of reach for one attack.
+
+Vertigo: Subject creature must succeed on a DC 10 Balance check to move each round.
+
+3rd-Level Bard Spells Alter FortuneX: Cause one creature to reroll any die roll.
 
 Halt: Subject’s feet become stuck to ground.
 
@@ -4798,35 +4836,15 @@ Sonic Shield: +4 deflection bonus to AC; 1d8 sonic damage and push back creature
 
 Baleful Blink: Subject has 50% chance of failure on attacks and spells.
 
-Celerity: Take a standard action immediately, but be dazed
-
-Increase Virulence: Poison’s DC increases by 2.
-
-Share Talents: Subjects gain +2 bonus on skill checks.
-
-Stay the Hand: Change subject creature’s attitude to helpful
-
-Blade Brothers: Use higher saving throw result between
-
-Celerity, Lesser: Take a move action immediately, but be
-
-Crown of Veils: Gain +2 to Disguise and Hide, discharge
-
-Increase Virulence: Poison’s DC increases by 2. Insight of Good FortuneM: Subject rolls twice, takes best
-
-Master’s Touch: Subject gains immediate +4 bonus on a
-
-Ray of the Python: Creature can only attack once per round,
-
-Stretch Weapon: Melee weapon gains 5 ft. of reach for one
-
-Vertigo: Subject creature must succeed on a DC 10 Balance
+Celerity: Take a standard action immediately, but be dazed for a round.
 
 Healing Spirit: Ball of light heals 1d8/round.
 
-Mirror Image, Greater: As mirror image, but gain an addi-
+Mirror Image, Greater: As mirror image, but gain an additional image each round.
 
-Thunder Field: Creatures in area take 1d8 sonic damage/
+Thunder Field: Creatures in area take 1d8 sonic damage/ round, knocked prone.
+
+5th-Level Bard Spells
 
 Dance of Blades: A weapon attacks on its own.
 
@@ -4834,9 +4852,9 @@ Friend to Foe: Make subject creature believe its allies are its enemies.
 
 Incite Riot: Subjects attack nearest creature.
 
-Magic Convalescence: Spells cast nearby heal you 1
+Magic Convalescence: Spells cast nearby heal you 1 hp/spell level.
 
-Renewed Vigor: Remove fatigue and +2 bonus to Constitu-
+Renewed Vigor: Remove fatigue and +2 bonus to Constitution for 1 round/level.
 
 ## BEGUILER SPELLS
 
@@ -10588,45 +10606,51 @@ Fighting companies, temples, and tribes can crusade. A crusade can target an ind
 
 Excommunicate: You might instruct your affiliation to shun an individual or an entire group. No cleric of your affiliation will help an excommunicated creature or a member of an excommunicated affiliation. If the excommunicated creature fails a Will save (DC 10 + the scale of your affiliation), your edict is so strong that for a period of 1 year, the subject cannot benefit from a divine spell cast by anyone with an alignment descriptor in common with those of your church. For example, if a lawful good church of Heironeous excommunicates a creature and it fails its save, the creature cannot benefit from divine spells from a caster who is either lawful or good.
 
-Druid circles, temples, and tribes can excommunicate Inquisition: With the ringing of the steeple bells, your individuals.
+Druid circles, temples, and tribes can excommunicate individuals.
 
-Gift: Your affiliation might bestow a valuable gift when it matters most. After receiving a gift, the mercenary company sends extra troops, the temple sends its staff of life On an individual level, members of the targeted affilialong with the bishop, and the thieves guild doesn’t pickpocket your members on the way back from the tavern. When your affiliation sends a gift to someone, you or an agent of your affiliation receives a +4 competence bonus on your next Diplomacy check involving the recipient On an affiliation level, suspected groups are forced to of the gift.
+Gift: Your affiliation might bestow a valuable gift when it matters most. After receiving a gift, the mercenary company sends extra troops, the temple sends its staff of life along with the bishop, and the thieves guild doesn’t pickpocket your members on the way back from the tavern. When your affiliation sends a gift to someone, you or an agent of your affiliation receives a +4 competence bonus on your next Diplomacy check involving the recipient of the gift.
 
-Alternatively, when your affiliation sends a gift to an appropriate organization, it secures a +2 competence bonus on its next violence, espionage, or negotiation check, provided the attempt is undertaken within 2 months of the gift. For Maintaining an inquisition is expensive and interferes example, a gift to a fighting company could secure a bonus on your next violence check.
+Alternatively, when your affiliation sends a gift to an appropriate organization, it secures a +2 competence bonus on its next violence, espionage, or negotiation check, provided the attempt is undertaken within 2 months of the gift. For example, a gift to a fighting company could secure a bonus on your next violence check.
 
-Businesses, colleges, governments, and temples can send gifts. Druid circles and temples can press an inquisition. Individ-
+Businesses, colleges, governments, and temples can send gifts.
 
-Harvest: The wisdom or savvy of your affiliation’s leader allows your members to work the land to your advantage, coaxing crops from grudging soil or teasing out precious metals from jealous rock. When your affiliation uses the Law: Your affiliation can write and enforce law through- Harvest power, make a DC 20 Appraise check. If your result is between 21 and 30, each member of the affiliation receives gold (your share is 50 gp × the affiliation’s scale), and the affiliation itself enjoys a +1 circumstance bonus on all violence, espionage, and negotiation checks for the next 2 months. If your result was over 30, you can choose the above benefits, or your affiliation can gain 1 capital. An individual can attempt a Disguise check (DC equal Businesses and tribes can harvest.
+Harvest: The wisdom or savvy of your affiliation’s leader allows your members to work the land to your advantage, coaxing crops from grudging soil or teasing out precious metals from jealous rock. When your affiliation uses the Harvest power, make a DC 20 Appraise check. If your result is between 21 and 30, each member of the affiliation receives gold (your share is 50 gp × the affiliation’s scale), and the affiliation itself enjoys a +1 circumstance bonus on all violence, espionage, and negotiation checks for the next 2 months. If your result was over 30, you can choose the above benefits, or your affiliation can gain 1 capital.
 
-Holiday: Your affiliation has the power to declare holidays. These holidays can be perennial (Angels Day, Wyrm Waking Day, Feast of the Chapeaux of St. Cuthbert) or one-day events marking grand occasions (the dauphin’s wedding day, the triumph over Snurre and the hill giants, the arrival of the Duke of Brass’s ambassador). Any citizen in a land celebrating Particularly outrageous laws could require your affiliathe holiday, and any member of an affiliation observing the holiday, gains a +1 morale bonus on all attacks, saves, and skill checks during the day. No more than one holiday per month can be declared. Your affiliation can also make a law requiring certain tasks Druid circles, governments, and temples can designate holidays.
+Businesses and tribes can harvest.
+
+Holiday: Your affiliation has the power to declare holidays. These holidays can be perennial (Angels Day, Wyrm Waking Day, Feast of the Chapeaux of St. Cuthbert) or one-day events marking grand occasions (the dauphin’s wedding day, the triumph over Snurre and the hill giants, the arrival of the Duke of Brass’s ambassador). Any citizen in a land celebrating the holiday, and any member of an affiliation observing the holiday, gains a +1 morale bonus on all attacks, saves, and skill checks during the day. No more than one holiday per month can be declared.
+
+Druid circles, governments, and temples can designate holidays.
+
+Inquisition: With the ringing of the steeple bells, your holy organization declares a hunt for blasphemers. Designate one target affiliation. Throughout your area of influence, that affiliation falls under the shadow of suspicion.
+
+On an individual level, members of the targeted affiliation are harassed by dedicated inquisitors. For each day they spend in the lands of the inquisition, they must succeed on a Fortitude save (DC 10 + your affiliation’s scale) or be fatigued.
+
+On an affiliation level, suspected groups are forced to curtail some activities and conceal others. The target of an inquisition must succeed on an opposed espionage check or be unable to use any executive power requiring a violence or negotiation check during the next month.
+
+Maintaining an inquisition is expensive and interferes with day-to-day activities. Each month when you conduct an inquisition, you must succeed on an opposed negotiation check with the local government or lose 2 capital.
+
+Druid circles and temples can press an inquisition. Individuals, businesses, colleges, fighting companies, governments, temples, and tribes can be targeted. Cabals, druid circles, spy rings, and thieves’ guilds are too elusive for persecution.
+
+Law: Your affiliation can write and enforce law throughout its domain. You might outlaw arcane or divine casting, concealed weapons, magic items, gnomes, or anything else you desire. If an object or practice is outlawed, anyone caught using it, engaging it, or being it is fined or jailed, as you decide. Penalties beyond a fine of 100 gp × your scale are rare.
+
+An individual can attempt a Disguise check (DC equal to your espionage check result) to engage in an outlawed practice with impunity. If you outlaw an affiliation, it goes underground and takes a –2 penalty on all checks until it relocates or the ban is lifted. A banned affiliation has a maximum capital of 1.5 × its scale, and it is exterminated if its capital reaches 0.
+
+Particularly outrageous laws could require your affiliation to present the plan persuasively to your countrymen; a Diplomacy check (DC 20 + scale) is required to accomplish this.
+
+Your affiliation can also make a law requiring certain tasks of citizens in your area. If all citizens are required to undergo martial training, each adult militia member in your lands gains
 
 ## EXCEPTIONS TO THE RULES
 
-If your concept for a new affiliation doesn’t mesh neatly with the guidelines for creating your own affiliation, don’t let the guidelines executive power—a justifiable exception for a group of holy keep you from doing what you want (within reason, of course). crusaders. In particular, several of the affiliations presented earlier in this chapter don’t rigidly follow the guidelines concerning executive executive powers rather than the usual three, reflecting the powers, so they can serve as examples of exceptions to the gen- overall power not only of the affiliation but of its highesteral rules. ranking members. The Caravan of Shadows is a business that has the executive powers pariah and shadow war, both of which are not normally craft executive power, which is not normally available to a fightavailable to businesses—but they work well in the context of this ing company—but for a fighting company of dwarves, it makes affiliation’s concept. perfect sense.
+If your concept for a new affiliation doesn’t mesh neatly with the guidelines for creating your own affiliation, don’t let the guidelines keep you from doing what you want (within reason, of course). In particular, several of the affiliations presented earlier in this chapter don’t rigidly follow the guidelines concerning executive powers, so they can serve as examples of exceptions to the general rules.
 
-holy organization declares a hunt for blasphemers. Designate one target affiliation. Throughout your area of influence, that affiliation falls under the shadow of suspicion.
+The Caravan of Shadows is a business that has the executive powers pariah and shadow war, both of which are not normally available to businesses—but they work well in the context of this affiliation’s concept.
 
-ation are harassed by dedicated inquisitors. For each day they spend in the lands of the inquisition, they must succeed on a Fortitude save (DC 10 + your affiliation’s scale) or be fatigued.
+The Chalice is a fighting company that has the inquisition executive power—a justifiable exception for a group of holy crusaders.
 
-curtail some activities and conceal others. The target of an inquisition must succeed on an opposed espionage check or be unable to use any executive power requiring a violence or negotiation check during the next month.
+Dragon Island is a government affiliation that has four executive powers rather than the usual three, reflecting the overall power not only of the affiliation but of its highestranking members.
 
-with day-to-day activities. Each month when you conduct an inquisition, you must succeed on an opposed negotiation check with the local government or lose 2 capital.
-
-uals, businesses, colleges, fighting companies, governments, temples, and tribes can be targeted. Cabals, druid circles, spy rings, and thieves’ guilds are too elusive for persecution.
-
-out its domain. You might outlaw arcane or divine casting, concealed weapons, magic items, gnomes, or anything else you desire. If an object or practice is outlawed, anyone caught using it, engaging it, or being it is fined or jailed, as you decide. Penalties beyond a fine of 100 gp × your scale are rare.
-
-to your espionage check result) to engage in an outlawed practice with impunity. If you outlaw an affiliation, it goes underground and takes a –2 penalty on all checks until it relocates or the ban is lifted. A banned affiliation has a maximum capital of 1.5 × its scale, and it is exterminated if its capital reaches 0.
-
-tion to present the plan persuasively to your countrymen; a Diplomacy check (DC 20 + scale) is required to accomplish this.
-
-of citizens in your area. If all citizens are required to undergo martial training, each adult militia member in your lands gains
-
-The Chalice is a fighting company that has the inquisition
-
-Dragon Island is a government affiliation that has four
-
-The leaders of the Wintervein Dwarves have access to the
+The leaders of the Wintervein Dwarves have access to the craft executive power, which is not normally available to a fighting company—but for a fighting company of dwarves, it makes perfect sense.
 
 a +1 competence bonus on attack rolls, and your government as a whole gains a +1 competence bonus on violence checks. If you require all citizens to be literate, local civil servants are recruited from a more knowledgeable populace and your government gains a +1 competence bonus on negotiation checks. If you require all citizens to participate in a state religion or a state industry, every citizen gains at least 1 rank in Knowledge (religion) or Profession (relevant industry), and a +1 competence bonus on checks made using that skill. If you raise taxes to an extraordinary level, you have a 25% chance of gaining 1 capital each month. Other requirements and benefits are possible; consult with your Dungeon Master. Requirements demand a citizen’s time and energy, however, and only one such requirement can be in place at a time (establishing a new requirement counts as the affiliation’s use of executive power for that month). Requirements are also oppressive—your affiliation’s leader must make a DC 30 Diplomacy check or reduce his affiliation score by 1 each month that the requirements are in place.
 
@@ -10801,41 +10825,43 @@ Upon completing the quest, the cleric receives the benefit of an atonement spell
 
 It made a lot of sense to speak Goblin, Kobold, and Orc at 1st level, but now that you’re mostly fighting giants, demons, and dragons, it would be nice to understand your new enemies.
 
-The Process Subtract one language from your list of known languages and add a new one to the list. It doesn’t matter how your character earned the original language—it could have been an automatic language for her race, a bonus language gained from a high Intelligence score, or a language purchased with The Process skill points.
+The Process Subtract one language from your list of known languages and add a new one to the list. It doesn’t matter how your character earned the original language—it could have been an automatic language for her race, a bonus language gained from a high Intelligence score, or a language purchased with skill points.
 
 ## SKILL RETRAINING
 
 Some skills that are particularly valuable at lower levels become less useful later on, and vice versa. For example, when everyone in the party is carrying a bag full of antitoxins and potions of cure light wounds, the need for successful Heal checks drops dramatically. Whether your character has skill ranks that aren’t as necessary as they once were, or you just want to adapt her to new challenges, skill retraining provides a simple method of adjusting your character’s capabilities in a small but measurable way.
 
-The Process Example: A 5th-level sorcerer advancing to 6th level could Subtract up to 4 skill ranks from one skill and add an equal number of ranks to any one other skill (not including Speak Language). The skill to which you add the ranks must be a class skill for one of your character’s classes, including a class he is about to gain with his current level increase. It doesn’t matter whether the lost ranks were purchased as class skills SUBSTITUTION LEVEL RETRAINING or as cross-class skills.
+The Process Subtract up to 4 skill ranks from one skill and add an equal number of ranks to any one other skill (not including Speak Language). The skill to which you add the ranks must be a class skill for one of your character’s classes, including a class he is about to gain with his current level increase. It doesn’t matter whether the lost ranks were purchased as class skills or as cross-class skills.
 
 Example: You decide to give your 2nd-level ranger a level of the rogue class as his third character level. At this point, he could use the skill retraining option to lose 4 ranks in Handle Animal that he purchased with his ranger skill points and gain 4 ranks in any other ranger or rogue class skill (such as Survival or Disable Device). He couldn’t gain ranks in any skill that isn’t on either the ranger or the rogue class skill list (such as Spellcraft).
 
 ## SPELL OR POWER RETRAINING
 
-Much like feats, magic spells and psionic powers sometimes look better when you select them than they do after you’ve
+Much like feats, magic spells and psionic powers sometimes look better when you select them than they do after you’ve used them for a while. And when you’re playing a character with a limited number of options (such as a sorcerer or a psychic warrior), every spell or power you choose represents a significant percentage of your character’s overall options. You can’t afford to have dead weight taking up valuable spell slots, so ditch that sleep spell now that the party isn’t facing foes with low Hit Dice anymore and replace it with the niftier 1st-level spell you just found in a recent supplement.
 
-## RETRAINING COSTS
-
-In general, retraining is assumed to be a background activity, just Retraining Option Time GP Cost like normal level increases are. However, if your DM’s campaign Class feature 1 week/2 levels[^1] 500 gp/week requires the PCs to spend time and/or money to improve their Feat 2 weeks 50 gp skills, gain feats, learn spells, or acquire class benefits (DMG 197), Skill 1 week[^2] 25 gp[^2] the DM can apply similar requirements when characters use the Spell 1 day 5 gp/spell level retraining rules presented in this chapter. The table below shows Substitution level 1 week/2 levels[^1] 500 gp/week some suggested time and gp costs for the various retraining op- 1 Based on the original level at which the class feature or subtions. These costs are purely optional; the game works perfectly stitution level is gained. well without them, just as it works without requiring downtime 2 Per skill rank changed. in order to attain higher levels. level as the spell or power it replaces.
+The Process Exchange up to two currently known spells or psionic powers for other spells or powers. Each new spell or power must be usable by the same class and of the same spell level or power level as the spell or power it replaces.
 
 Special: Bards and sorcerers already have a limited ability to learn new spells in the place of older ones (see page 28 and page 54 of the Player’s Handbook). This method of retraining allows exchanges over and above what their classes already permit.
 
-Example: A sorcerer could change lightning bolt to fly or dispel magic, since all three are 3rd-level sorcerer/wizard spells,
+Example: A sorcerer could change lightning bolt to fly or dispel magic, since all three are 3rd-level sorcerer/wizard spells, but he couldn’t change it to wall of ice (a 4th-level spell) or to cure serious wounds (a cleric spell).
 
-use spell retraining to exchange up to two of his known spells (of any level he knows) for others of the same levels. Then he could exchange one 0-level or 1st-level spell for another just as any sorcerer could upon attaining 6th level.
+Example: A 5th-level sorcerer advancing to 6th level could use spell retraining to exchange up to two of his known spells (of any level he knows) for others of the same levels. Then he could exchange one 0-level or 1st-level spell for another just as any sorcerer could upon attaining 6th level.
 
-the Races series of supplements, offer characters interesting ways to adjust the benefits granted by their classes. A wizard with elf wizard substitution levels, for example, seems a bit different from a traditional wizard, and that difference reinforces her racial identity. Since most substitution level options are offered for relatively low class levels (many at 1st level), you might already have missed one or more chances
+## SUBSTITUTION LEVEL RETRAINING
 
-used them for a while. And when you’re playing a character with a limited number of options (such as a sorcerer or a psychic warrior), every spell or power you choose represents a significant percentage of your character’s overall options. You can’t afford to have dead weight taking up valuable spell slots, so ditch that sleep spell now that the party isn’t facing foes with low Hit Dice anymore and replace it with the niftier 1st-level spell you just found in a recent supplement.
+Substitution levels, as presented in Planar Handbook and the Races series of supplements, offer characters interesting ways to adjust the benefits granted by their classes. A wizard with elf wizard substitution levels, for example, seems a bit different from a traditional wizard, and that difference reinforces her racial identity. Since most substitution level options are offered for relatively low class levels (many at 1st level), you might already have missed one or more chances to add such flavor to your character. Revising a character to incorporate this feature amounts to a combination of retroactive continuity (“Of course I’ve always been a dwarf fighter!”) and getting back to one’s roots (“I can’t believe I forgot/never learned that trick!”).
 
-Exchange up to two currently known spells or psionic powers for other spells or powers. Each new spell or power must be usable by the same class and of the same spell level or power
+## RETRAINING COSTS
 
-but he couldn’t change it to wall of ice (a 4th-level spell) or to cure serious wounds (a cleric spell).
+In general, retraining is assumed to be a background activity, just like normal level increases are. However, if your DM’s campaign requires the PCs to spend time and/or money to improve their skills, gain feats, learn spells, or acquire class benefits (DMG 197), the DM can apply similar requirements when characters use the retraining rules presented in this chapter. The table below shows some suggested time and gp costs for the various retraining options. These costs are purely optional; the game works perfectly well without them, just as it works without requiring downtime in order to attain higher levels.
 
-Substitution levels, as presented in Planar Handbook and
-
-to add such flavor to your character. Revising a character to incorporate this feature amounts to a combination of retroactive continuity (“Of course I’ve always been a dwarf fighter!”) and getting back to one’s roots (“I can’t believe I forgot/never learned that trick!”).
+| Retraining Option | Time | GP Cost |
+| --- | --- | --- |
+| Class feature | 1 week/2 levels[^p194-1] | 500 gp/week |
+| Feat | 2 weeks | 50 gp |
+| Skill | 1 week[^p194-2] | 25 gp[^p194-2] |
+| Spell | 1 day | 5 gp/spell level |
+| Substitution level | 1 week/2 levels[^p194-1] | 500 gp/week |
 
 The Process You can trade one of your character’s current class levels for a substitution level, or exchange a substitution level she currently has for a normal class level. If the level to be gained has prerequisites, not only must the character meet them in her current state, but you must also be able to show that she met them when you could have chosen the level originally.
 
@@ -11263,25 +11289,25 @@ Transmutation spells cast within or over the Brilliant Abyss function as if affe
 
 Central Spiral Any creature standing in the largest spiral of cracks can rebuild itself. Each round that it remains in contact with
 
-the spiral, the creature takes 10 points of damage from Returning to the Necrotic Cradle whichever type of energy (positive or negative) damages it. Any creature killed by this damage is torn apart by the warring energies and sucked—equipment and all—into the cracks of the spiral. Then the rebuilt creature comes into existence in the same place, with full hit points and all the equipment the previous creature possessed when it If you don’t want the PCs to use the same rebuild location was destroyed. If the creature is killed by some means other than positive or negative energy while in contact with the central spiral, it dies and does not get the opportunity to rebuild. A creature that is not damaged by either negative energy or positive energy cannot use the Necrotic Cradle to rebuild.
+the spiral, the creature takes 10 points of damage from whichever type of energy (positive or negative) damages it. Any creature killed by this damage is torn apart by the warring energies and sucked—equipment and all—into the cracks of the spiral. Then the rebuilt creature comes into existence in the same place, with full hit points and all the equipment the previous creature possessed when it was destroyed. If the creature is killed by some means other than positive or negative energy while in contact with the central spiral, it dies and does not get the opportunity to rebuild. A creature that is not damaged by either negative energy or positive energy cannot use the Necrotic Cradle to rebuild.
 
-## OTHER REBUILD QUEST
+Returning to the Necrotic Cradle If the PCs want to return to the Necrotic Cradle for another rebuild, you have many options. More maruts or other inevitables might be guarding it. Alternatively, some new creatures, such as powerful undead or outsiders, might also have moved in to possess the site.
 
-powers to reshape others through their dreams. Those who wish OBJECTIVES his aid must defeat the titan in single combat, because he uses Here are some other ideas for places the PCs might go to rebuild this ability only on those who can best him. and the kinds of creatures they might encounter there.
+If you don’t want the PCs to use the same rebuild location a second time, you could rule that the Necrotic Cradle works only once for any given creature. Or perhaps some creatures tried to repair the rifts in the plane and nullified the reforming properties of the Necrotic Cradle in the process. Alternatively, one of the two abysses might have won the energy battle, closing one side and opening a two-way gate to an energy plane.
 
-Bastion of Unborn Souls: Somewhere on the Plane of Positive a hidden shrine to the elf gods. Legend holds that washing in Energy floats this place of powerful magic from which all souls the waters of the Seldarine Pool can heal wounds and cure ills, come and to which gods fear to go. Strange beings made of but that drinking from it grants the imbiber the power to alter energy and soulstuff guard it from those who would abuse its his being. A tribe of wild elves fiercely guards the pool, killing all power. This location is fully described in the Bastion of Broken who come to it—even other elves. Souls adventure.
+## OTHER REBUILD QUEST OBJECTIVES
 
-Forge of Remaking: In this strange place, a character must the Shattershear Cliffs can actually tear a body to pieces and confront himself and defeat his fears or die trying. By doing so, put it back together. Anyone who can make it there, win her way he can change his truename and thus change his being. This past the guardian beast, leap from the roc’s nest, and somehow location is fully detailed in Tome of Magic. survive the fall, can remake herself.
+Here are some other ideas for places the PCs might go to rebuild and the kinds of creatures they might encounter there.
 
-If the PCs want to return to the Necrotic Cradle for another rebuild, you have many options. More maruts or other inevitables might be guarding it. Alternatively, some new creatures, such as powerful undead or outsiders, might also have moved in to possess the site.
+Bastion of Unborn Souls: Somewhere on the Plane of Positive Energy floats this place of powerful magic from which all souls come and to which gods fear to go. Strange beings made of energy and soulstuff guard it from those who would abuse its power. This location is fully described in the Bastion of Broken Souls adventure.
 
-a second time, you could rule that the Necrotic Cradle works only once for any given creature. Or perhaps some creatures tried to repair the rifts in the plane and nullified the reforming properties of the Necrotic Cradle in the process. Alternatively, one of the two abysses might have won the energy battle, closing one side and opening a two-way gate to an energy plane.
+Forge of Remaking: In this strange place, a character must confront himself and defeat his fears or die trying. By doing so, he can change his truename and thus change his being. This location is fully detailed in Tome of Magic.
 
-Morpheus the Changer: The titan Morpheus has strange
+Morpheus the Changer: The titan Morpheus has strange powers to reshape others through their dreams. Those who wish his aid must defeat the titan in single combat, because he uses this ability only on those who can best him.
 
-Seldarine Pool: The magic waters of the Seldarine Pool are in
+Seldarine Pool: The magic waters of the Seldarine Pool are in a hidden shrine to the elf gods. Legend holds that washing in the waters of the Seldarine Pool can heal wounds and cure ills, but that drinking from it grants the imbiber the power to alter his being. A tribe of wild elves fiercely guards the pool, killing all who come to it—even other elves.
 
-Shattershear Cliffs: The winds that rip at someone falling from
+Shattershear Cliffs: The winds that rip at someone falling from the Shattershear Cliffs can actually tear a body to pieces and put it back together. Anyone who can make it there, win her way past the guardian beast, leap from the roc’s nest, and somehow survive the fall, can remake herself.
 
 # Appendix: Quick PC and NPC Creation
 
@@ -11353,22 +11379,22 @@ Table A–1: Preferred Races by Class
 
 | Class | Race |
 | --- | --- |
-| Barbarian | Half-orc (or goliath[^1]) |
+| Barbarian | Half-orc (or goliath[^p207-1]) |
 | Bard | Gnome |
-| Beguiler | Half-elf (or changeling[^2]) |
+| Beguiler | Half-elf (or changeling[^p207-2]) |
 | Cleric | Human |
 | Dragon shaman | Human (or dragonborn human[^3]) |
 | Druid | Elf (or killoren[^4]) |
 | Duskblade | Elf |
 | Favored soul | Human |
-| Fighter | Dwarf (or warforged[^2]) |
+| Fighter | Dwarf (or warforged[^p207-2]) |
 | Hexblade | Human |
 | Knight | Human |
 | Marshal | Human |
 | Monk | Human (or buomman[^5]) |
 | Paladin | Human (or aasimar) |
-| Ranger | Elf (or shifter[^2]) |
-| Rogue | Halfling (or whisper gnome[^1]) |
+| Ranger | Elf (or shifter[^p207-2]) |
+| Rogue | Halfling (or whisper gnome[^p207-1]) |
 | Scout | Elf (or raptoran[^4]) |
 | Sorcerer | Human (or spellscale[^3]) |
 | Swashbuckler | Human (or tiefling) |
@@ -11574,7 +11600,7 @@ Dragon Shaman Defender
 | 3rd | Shield Ward* |
 | 6th | Active Shield Defense* |
 | 8th† | Skill Focus |
-| 9th | Improved Natural Armor[^1] |
+| 9th | Improved Natural Armor1 |
 | 12th | Weapon Focus (morningstar) |
 | 15th | Blind-Fight |
 | 16th† | Skill Focus |
@@ -11641,7 +11667,7 @@ Defender
 | Cleave | Power Attack |
 | Skill Focus | Skill Focus |
 | Weapon Focus (morningstar) | Weapon Focus (longspear) |
-| Ability Focus[^1] (breath weapon) | Hindering Opportunist* |
+| Ability Focus1 (breath weapon) | Hindering Opportunist* |
 | Skill Focus | Skill Focus |
 | Brutal Strike* | Short Haft* |
 | Improved Critical (morningstar) | Lunging Strike* |
@@ -11655,7 +11681,7 @@ Defender
 | Alertness | Augment Summoning |
 | Keen-Eared Scout* | Shield Specialization* (heavy) |
 | Natural Spell | Extend Spell |
-| Improved Natural Attack (any)[^1] | Imbued Summoning* |
+| Improved Natural Attack (any)1 | Imbued Summoning* |
 | Power Attack | Shield Ward* |
 | Flay* | Spell Penetration |
 | Improved Bull Rush | Armor Specialization* (medium) |
@@ -11674,15 +11700,15 @@ Defender
 
 | Healer | Vanguard |
 | --- | --- |
-| Spontaneous Healer[^1] | Combat Focus* |
-| Augment Healing[^1] | Combat Casting |
+| Spontaneous Healer1 | Combat Focus* |
+| Augment Healing1 | Combat Casting |
 | Weapon Focus† | Weapon Focus† |
 | Combat Casting | Power Attack |
 | Brew Potion | Cleave |
 | Craft Wand | Craft Magic Arms and Armor |
 | Weapon Specialization† | Weapon Specialization† |
 | Scribe Scroll | Combat Vigor* |
-| Reach Spell[^1] | Improved Critical (deity’s<br>favored weapon) |
+| Reach Spell1 | Improved Critical (deity’s<br>favored weapon) |
 | Flyby Attack | Armor Specialization* |
 
 Table A–3: Feat Progressions by Party Role
@@ -11718,18 +11744,18 @@ Hexblade
 
 Defender
 
-| H | Ability Focus[^1] (hexblade’s curse) |
+| H | Ability Focus1 (hexblade’s curse) |
 | --- | --- |
 | 1st | Armor Proficiency (medium) |
-| 3rd | Battle Caster[^2] |
+| 3rd | Battle Caster2 |
 | 5th† | Spell Focus (necromancy) |
 | 6th | Combat Casting |
-| 9th | Practiced Spellcaster[^2] |
+| 9th | Practiced Spellcaster2 |
 | 10th† | Greater Spell Focus (necromancy) |
 | 12th | Armor Specialization (medium) |
-| 15th | Extra Slot[^2] (3rd) |
+| 15th | Extra Slot2 (3rd) |
 | 15th† | Spell Penetration |
-| 18th | Extra Spell[^2] (3rd) |
+| 18th | Extra Spell2 (3rd) |
 | 20th† | Greater Spell Penetration |
 
 †Bonus feat. 1 See Monster Manual, page 303. 2 See Complete Arcane. 3 See Complete Warrior.
@@ -11783,7 +11809,7 @@ Melee Weapon Mastery* (slashing) Melee Weapon Mastery* (slashing)
 
 | Destroyer | Skirmisher |
 | --- | --- |
-| Power Attack | Ability Focus[^1] (hexblade’s curse) |
+| Power Attack | Ability Focus1 (hexblade’s curse) |
 | Cleave | Dodge |
 | Weapon Focus (any two-handed) | Mobility |
 | Combat Casting | Spell Focus (enchantment) |
@@ -11803,10 +11829,10 @@ Melee Weapon Mastery* (slashing) Melee Weapon Mastery* (slashing)
 | Mounted Combat | Mounted Combat |
 | Shield Ward* | Improved Bull Rush |
 | Endurance | Endurance |
-| Ability Focus[^1] (test of mettle) | Weapon Focus (any one-handed) |
+| Ability Focus1 (test of mettle) | Weapon Focus (any one-handed) |
 | Improved Critical (any one-handed<br>weapon) | Cometary Collision* |
 | Diehard | Diehard |
-| Armor Specialization* (heavy) | Ability Focus[^1] (daunting challenge) |
+| Armor Specialization* (heavy) | Ability Focus1 (daunting challenge) |
 | Iron Will | Great Fortitude |
 | Indomitable Soul* | Steadfast Determination* |
 | Defensive Sweep* | Armor Specialization* (heavy) |
@@ -11820,10 +11846,10 @@ Defender
 | H | Shield Specialization* (heavy) |
 | --- | --- |
 | 1st | Shield Ward* |
-| 1st[^2] | Skill Focus (Diplomacy) |
+| 1st2 | Skill Focus (Diplomacy) |
 | 3rd | Armor Proficiency (heavy) |
-| 6th | Goad[^1] |
-| 9th | Shieldmate[^1] |
+| 6th | Goad1 |
+| 9th | Shieldmate1 |
 | 12th | Blind-Fight |
 | 15th | Combat Expertise |
 | 18th | Armor Specialization* (heavy) |
@@ -11884,20 +11910,20 @@ Cavalier
 | Second-Rank Warrior | Vanguard |
 | --- | --- |
 | Combat Reflexes | Improved Initiative |
-| Deft Opportunist[^1] | Battlefield Inspiration[^1] |
+| Deft Opportunist1 | Battlefield Inspiration1 |
 | Skill Focus (Diplomacy) | Skill Focus (Diplomacy) |
 | Weapon Focus (reach weapon) | Weapon Focus (any) |
 | Hindering Opportunist* | Intimidating Strike* |
 | Short Haft* | Endurance |
-| Distracting Attack[^1] | Diehard |
-| Stalwart Defense* | Daunting Presence[^1] |
+| Distracting Attack1 | Diehard |
+| Stalwart Defense* | Daunting Presence1 |
 | Lunging Strike* | Overwhelming Assault* |
 
 | Destroyer | Skirmisher |
 | --- | --- |
 | Improved Natural Attack | Improved Initiative |
 | Improved Grapple | Stunning Fist |
-| Weapon Focus (unarmed strike) | Ability Focus[^1] (stunning fist) |
+| Weapon Focus (unarmed strike) | Ability Focus1 (stunning fist) |
 | Combat Reflexes | Deflect Arrows |
 | Power Attack | Dodge |
 | Improved Trip | Improved Disarm |
@@ -11958,9 +11984,9 @@ Archer
 | 12th† | Quick Draw |
 | 12th | Improved Critical (shortbow) |
 | 15th | Telling Blow* |
-| 16th† | Danger Sense[^1] |
+| 16th† | Danger Sense1 |
 | 18th | Improved Precise Shot |
-| 20th† | Quick Reconnoiter[^1] |
+| 20th† | Quick Reconnoiter1 |
 | † Bonus | feat. |
 | 1 See | Complete Adventurer. |
 
@@ -11985,7 +12011,7 @@ Battle Mage
 | 3rd | Two-Weapon Defense |
 | 6th | Improved Two-Weapon Fighting |
 | 9th | Two-Weapon Pounce* |
-| 12th | Improved Two-Weapon Defense[^1] |
+| 12th | Improved Two-Weapon Defense1 |
 | 15th | Greater Two-Weapon Fighting |
 | 18th | Two-Weapon Rend* |
 | † Bonus | feat. |
@@ -12011,11 +12037,11 @@ Battle Mage
 | Keen-Eared Scout* | Weapon Focus (short sword) |
 | Skill Focus (Survival) | Mobility |
 | Point Blank Shot | Two-Weapon Defense |
-| Brachiation[^1] | Spring Attack |
+| Brachiation1 | Spring Attack |
 | Precise Shot | Two-Weapon Pounce* |
 | Improved Initiative | Quick Draw |
 | Weapon Focus (shortbow) | Improved Two-Weapon Fighting |
-| Deadeye Shot* | Dual Strike[^1] |
+| Deadeye Shot* | Dual Strike1 |
 | Blind-Fight | Blind-Fight |
 | Improved Critical (shortbow) | Telling Blow* |
 | Danger Sense | Improved Initiative |
@@ -12036,7 +12062,7 @@ Battle Mage
 | Weapon Focus (rapier) | Dodge |
 | Weapon Finesse | Weapon Finesse |
 | Combat Expertise | Mobility |
-| Improved Feint | Dash[^1] |
+| Improved Feint | Dash1 |
 | Dodge | Spring Attack |
 | Melee Evasion* | Combat Acrobat* |
 | Improved Disarm | Bounding Assault* |
@@ -12055,9 +12081,9 @@ Blaster
 | 3rd | Weapon Focus (ranged spell) |
 | 6th | Point Blank Shot |
 | 9th | Spell Penetration |
-| 12th | Maximize Spell-Like Ability[^1]<br>(eldritch blast) |
-| 15th | Quicken Spell-Like Ability[^2]<br>(eldritch blast) |
-| 18th | Ability Focus[^2] (eldritch blast) |
+| 12th | Maximize Spell-Like Ability1<br>(eldritch blast) |
+| 15th | Quicken Spell-Like Ability2<br>(eldritch blast) |
+| 18th | Ability Focus2 (eldritch blast) |
 
 1 See Complete Arcane. 2 See Monster Manual, page 303.
 
@@ -12065,19 +12091,19 @@ Warmage
 
 Battle Mage
 
-| H | Battle Caster[^1] |
+| H | Battle Caster1 |
 | --- | --- |
 | 1st | Toughness |
 | 3rd | Weapon Finesse |
 | 6th | Arcane Toughness* |
-| 7th† | Sudden Empower[^1] |
+| 7th† | Sudden Empower1 |
 | 9th | Armor Proficiency (heavy) |
-| 10th† | Sudden Enlarge[^1] |
-| 12th | Extra Edge[^1] |
-| 15th† | Sudden Widen[^1] |
+| 10th† | Sudden Enlarge1 |
+| 12th | Extra Edge1 |
+| 15th† | Sudden Widen1 |
 | 15th | Lunging Strike* |
-| 18th | Twin Spell[^1] |
-| 20th† | Sudden Maximize[^1] |
+| 18th | Twin Spell1 |
+| 20th† | Sudden Maximize1 |
 
 1 See Complete Arcane.
 
@@ -12106,29 +12132,29 @@ Blaster
 
 | Controller | Problem Solver |
 | --- | --- |
-| Necropolis Born[^1] | Skill Focus (Use Magic Device) |
-| Intimidating Strike* | Communicator[^1] |
-| Ability Focus[^2] (eldritch blast) | Spell Hand[^1] |
-| Sudden Extend[^1] | Ranged Spell Specialization[^1] |
-| Precise Shot | Extra Invocation[^1] (least) |
-| Extra Invocation[^1] (lesser) | Extra Invocation[^1] (lesser) |
-| Quicken Spell-Like Ability[^2]<br>(eldritch blast) | Spell Penetration |
-| Extra Invocation[^1] (greater) | Extra Invocation[^1] (greater) |
+| Necropolis Born1 | Skill Focus (Use Magic Device) |
+| Intimidating Strike* | Communicator1 |
+| Ability Focus2 (eldritch blast) | Spell Hand1 |
+| Sudden Extend1 | Ranged Spell Specialization1 |
+| Precise Shot | Extra Invocation1 (least) |
+| Extra Invocation1 (lesser) | Extra Invocation1 (lesser) |
+| Quicken Spell-Like Ability2<br>(eldritch blast) | Spell Penetration |
+| Extra Invocation1 (greater) | Extra Invocation1 (greater) |
 
 | Blaster | Sharpshooter |
 | --- | --- |
 | Lightning Reflexes | Point Blank Shot |
 | Spell Focus (evocation) | Precise Shot |
 | Greater Spell Focus (evocation) | Weapon Focus (ranged spell) |
-| Extra Edge[^1] | Ranged Spell Specialization[^1] |
-| Sudden Empower[^1] | Sudden Empower[^1] |
+| Extra Edge1 | Ranged Spell Specialization1 |
+| Sudden Empower1 | Sudden Empower1 |
 | Spell Penetration | Spell Penetration |
-| Sudden Enlarge[^1] | Sudden Enlarge[^1] |
-| Greater Spell Penetration | Split Ray[^1] |
-| Sudden Widen[^1] | Sudden Widen[^1] |
-| Arcane Mastery[^1] | Extra Slot[^1] (6th) |
-| Repeat Spell[^1] | Improved Critical (ranged spell) |
-| Sudden Maximize[^1] | Sudden Maximize[^1] |
+| Sudden Enlarge1 | Sudden Enlarge1 |
+| Greater Spell Penetration | Split Ray1 |
+| Sudden Widen1 | Sudden Widen1 |
+| Arcane Mastery1 | Extra Slot1 (6th) |
+| Repeat Spell1 | Improved Critical (ranged spell) |
+| Sudden Maximize1 | Sudden Maximize1 |
 
 | Controller | Problem Solver |
 | --- | --- |
@@ -12317,7 +12343,7 @@ up a few wands or scrolls of utilitarian spells, such as knock and water breathi
 
 The following tables detail appropriate NPC equipment for each level of the various classes. Each set of equipment also includes an adventurer’s kit (see page 215) and any other items necessary for the character (such as a spellbook, spell component pouch, thieves’ tools, or holy symbol).
 
-Barbarian, Dragon Shaman, Druid[^1], Duskblade[^2], or Favored Soul
+Barbarian, Dragon Shaman, Druid1, Duskblade2, or Favored Soul
 
 1st Level: Masterwork weapon, masterwork breastplate (or masterwork hide armor, 185 gp), heavy steel shield, 200 gp
 
@@ -12641,15 +12667,15 @@ Vigor, Senses, Power, Energy Shield, Toughness, Presence, Resistance
 
 ## SUGGESTED HEXBLADE SPELLS
 
-1st: phantom threat[^1], expeditious retreat, Tasha’s hideous laughter, protection from evil, entropic shield.
+1st: phantom threat1, expeditious retreat, Tasha’s hideous laughter, protection from evil, entropic shield.
 
 2nd: invisibility, false life, see invisibility, eagle’s splendor, spider climb.
 
-3rd: vampiric touch, confusion, protection from energy, hound of doom[^1], wind wall.
+3rd: vampiric touch, confusion, protection from energy, hound of doom1, wind wall.
 
-4th: greater invisibility, dimension door, enervation, cursed blade[^1], solid fog. 1 See Complete Warrior.
+4th: greater invisibility, dimension door, enervation, cursed blade1, solid fog. 1 See Complete Warrior.
 
-## SUGGESTED MARSHAL AURAS[^1]
+## SUGGESTED MARSHAL AURAS1
 
 Minor: Master of Tactics, Force of Will, Motivate Dexterity, Motivate Strength, Watchful Eye, Master of Opportunity, Determined Caster.
 
@@ -12774,8 +12800,10 @@ Players Handbook II.indd 1
 [^p24-star]: Class features described on page 20
 [^p30-star]: Class features described on pages 25–28
 [^p121-star]: Each time a victim takes 2 or more points of Strength damage from blinding sickness, he or she must make another Fortitude save (using the plague spell’s save DC) or be permanently blinded.
-[^1]: Races of Stone
-[^2]: Races of Eberron
+[^p194-1]: Based on the original level at which the class feature or substitution level is gained.
+[^p194-2]: Per skill rank changed.
+[^p207-1]: Races of Stone
+[^p207-2]: Races of Eberron
 [^3]: Races of the Dragon
 [^4]: Races of the Wild
 [^5]: Planar Handbook

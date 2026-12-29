@@ -4,6 +4,47 @@ Notable changes to `pdf2md`. The package reads its version from the
 installed distribution metadata (`importlib.metadata`), so the version here
 tracks `pyproject.toml`.
 
+## Unreleased
+
+A page-layout fix rather than a table fix: the malformed tables that were left in
+the sample-book conversions, and a corpus-wide class of interleaved prose, share
+one cause — a page whose two columns were never recognised. No breaking API or
+CLI changes: every `Options` field and command-line flag of 0.2.1 keeps its
+meaning. `md/` is regenerated.
+
+- **A gutter is also found from where the ink stops, not only from where it is
+  absent.** `detect_gutter` trusted a band `min_gap` (12 pt) wide that no text row
+  crosses, but a genuine gutter can be broken into smaller fragments by a handful
+  of lines that overhang it, and then the whole page is read as a single column:
+  each output line carries the left column's sentence jammed into the right
+  column's, and the borderless-table reader sees the column gap as a table column
+  and fabricates a header out of two unrelated sentences. Complete Divine page 27
+  has an 18 pt gutter cut to runs of 9 and 3 pt by the sidebar headings
+  REQUIREMENTS and CLASS SKILLS beginning 10 pt into it, which is what produced
+  that book's last bogus header (`| Blighter Spells Prepared (...) | church
+  inquisitors that investigate |`). The new `_seam_gutter` fallback looks for the
+  place many rows end and many rows begin at the same pair of positions, which is
+  independent of how narrow the gap is — and which a word space is not, because a
+  word space lands at a different x in every line. (Reported against the shipped
+  corpus: bogus-header tables 4 -> 3, rows reading as wrapped prose 118 -> 82,
+  and Complete Adventurer's introduction no longer interleaves its two columns.)
+  An audit of the corpus (`tools/audit_columns.py`, 6,253 pages over 41 books)
+  found the band search splitting 5,408 pages (86.5%), the fallback rescuing 265
+  more (4.2%), and 580 left as single-column. Rules Compendium page 18 read
+  `# Attacks of Opportunity PROVOKING ATTACKS` with `actively OF OPPORTUNITY
+  avoiding attacks` inside its sentence, and Savage Species page 158 read `three
+  wise identical with fear as cast by an 8th-level sorcerer (save times per day`;
+  both now read correctly.
+- **The fallback is guarded against the layouts that look like columns and are
+  not.** Each side must hold a quarter of the page's words and average 60 pt of
+  ink per row, so a contents page's dot-leader strip and a page-number column are
+  not taken for a column; and neither side may be segmented at gutter width in
+  most of its rows, so the cell boundaries of a wide table — which align exactly
+  as column edges do — cannot split the page in two (Tome of Battle's class
+  tables are that shape). `tools/audit_columns.py` measures the decision with an
+  edge-alignment method of its own instead of the converter's rule, because a
+  survey that reuses the code under test cannot find its blind spots.
+
 ## 0.2.1 - 2026-12-29
 
 Table-shape fixes for the malformed tables in the sample-book conversions

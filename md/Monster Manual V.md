@@ -228,43 +228,55 @@ This section contains guidance for running the creature. Does the creature favor
 
 This section briefly describes the groups a creature forms and the relationship it might have to other creatures. Is it a solitary monster, or does it tend to gather in hordes? Sample encounters detail the Encounter Levels of groups or even specific adventure seeds.
 
-## ECOLOGY SOCIETY
+## ECOLOGY
 
 Where does the creature live? What does it hunt or eat? What hunts or eats it? When appropriate, the ecology section offers insights into the creature’s life cycle.
 
-Environment: Specific terms to describe climate (warm, temperate, or cold) and terrain (plains, hills, forests, marshes, mountains, or deserts) are used to let you know where a creature prefers to live. Some creatures are subterranean. SAMPLE LAIR Others have no place in the natural environment (particularly constructs and undead) and might be found anywhere. Extraplanar outsiders are assigned a plane of origin.
+Environment: Specific terms to describe climate (warm, temperate, or cold) and terrain (plains, hills, forests, marshes, mountains, or deserts) are used to let you know where a creature prefers to live. Some creatures are subterranean. Others have no place in the natural environment (particularly constructs and undead) and might be found anywhere. Extraplanar outsiders are assigned a plane of origin.
 
-Typical Physical Characteristics: This section states TYPICAL TREASURE the average height of a bipedal creature, or whatever’s most appropriate for a nonbipedal one, and the creature’s weight. It discusses any significant physical differences between ages or genders.
+Typical Physical Characteristics: This section states the average height of a bipedal creature, or whatever’s most appropriate for a nonbipedal one, and the creature’s weight. It discusses any significant physical differences between ages or genders.
 
-Alignment: The creature’s statistics block indicates its alignment. Here is a discussion of the creature’s philosophy or its general behavior within the gamut that an alignment offers. A creature that has been advanced by class levels has trea-
+Alignment: The creature’s statistics block indicates its alignment. Here is a discussion of the creature’s philosophy or its general behavior within the gamut that an alignment offers.
 
 ## LORE
 
-Monster Manual V offers a table of lore with each monster’s CREATURES AS CHARACTERS entry. That lore can be gleaned by a character who makes an appropriate Knowledge check. The baseline DC to identify a monster and remember one bit of information about its special abilities or vulnerabilities is equal to 10 + the CREATURES WITH CLASS LEVELS monster’s CR. (This is a change from the description of the Knowledge skill, PH 78.) As can be seen on individual tables in the monster entries, every 5 points by which the check result exceeds the DC yields another piece of information. Information specific to the creature, such as its type of damage reduction, spell-like abilities, or immunities, comes ADVANCED CREATURES with higher check results.
+Monster Manual V offers a table of lore with each monster’s entry. That lore can be gleaned by a character who makes an appropriate Knowledge check. The baseline DC to identify a monster and remember one bit of information about its special abilities or vulnerabilities is equal to 10 + the monster’s CR. (This is a change from the description of the Knowledge skill, PH 78.) As can be seen on individual tables in the monster entries, every 5 points by which the check result exceeds the DC yields another piece of information. Information specific to the creature, such as its type of damage reduction, spell-like abilities, or immunities, comes with higher check results.
 
-The preceding rule addresses specific creatures well, but more can to be said about creatures of general types. Consider the adaru demon (page 20) as an example. It’s a CR 10 creature. Identifying it specifically requires a successful DC 20 Knowledge (the planes) check. However, since lowly CR 2 demons such as the dretch are out there, sharing outsider and tanar’ri traits with the adaru, it’s reasonable to assume that identifying those outsider and tanar’ri traits is a relatively FOR PLAYER CHARACTERS easy task.
+The preceding rule addresses specific creatures well, but more can to be said about creatures of general types. Consider the adaru demon (page 20) as an example. It’s a CR 10 creature. Identifying it specifically requires a successful DC 20 Knowledge (the planes) check. However, since lowly CR 2 demons such as the dretch are out there, sharing outsider and tanar’ri traits with the adaru, it’s reasonable to assume that identifying those outsider and tanar’ri traits is a relatively easy task.
 
-Except when otherwise noted, an appropriate and successful DC 15 Knowledge check reveals all of a creature’s type and subtype traits as defined in the glossary. This often includes information about energy resistance or CREATURES IN EBERRON various immunities. For instance, a DC 15 Knowledge OR CREATURES IN FAERÛN (arcana) check reveals that dragons are hard to kill (12-sided HD) and resilient (all good saves). They have darkvision out to 60 feet and low-light vision, and they are immune to sleep effects and paralysis effects. They eat, sleep, and breathe.
+Except when otherwise noted, an appropriate and successful DC 15 Knowledge check reveals all of a creature’s type and subtype traits as defined in the glossary. This often includes information about energy resistance or various immunities. For instance, a DC 15 Knowledge (arcana) check reveals that dragons are hard to kill (12-sided HD) and resilient (all good saves). They have darkvision out to 60 feet and low-light vision, and they are immune to sleep effects and paralysis effects. They eat, sleep, and breathe.
+
+## SOCIETY
 
 Intelligent creatures often form societies and have particular worldviews. Here are details about their thoughts, social interactions, religion, and government. How do creatures view themselves, each other, and other races? What do they value? What’s “normal” for them?
 
-This information expresses typical treasure values and treasure preferences. Some creatures don’t have treasure. Others have their treasure merely expressed in their Possessions entries. This section of the description is where you can find more information if it applies. For cultured societies, sample art objects, jewelry, and other creature-specific flavor pieces
-
-If the creature advances by class, but is not suitable for play as a character, this section discusses its favored class and associated classes (if any), and it might offer information about its deity and domains or other class-based information.
-
-its statistics block gives the break points. This section of the description, when present, discusses the whys and wherefores of the creature’s increased size and abilities. For example, given a subterranean creature, are the larger specimens found deeper in the earth? Is its growth a result of good feeding, good environment, age, or simple happenstance?
+## SAMPLE LAIR
 
 Some creatures (the rylkars and the tirbanas) have an entry showing a sample lair complete with area descriptions.
 
-might be described.
+## TYPICAL TREASURE
 
-sure equal to an NPC of its Challenge Rating, not its ECL.
+This information expresses typical treasure values and treasure preferences. Some creatures don’t have treasure. Others have their treasure merely expressed in their Possessions entries. This section of the description is where you can find more information if it applies. For cultured societies, sample art objects, jewelry, and other creature-specific flavor pieces might be described.
+
+A creature that has been advanced by class levels has treasure equal to an NPC of its Challenge Rating, not its ECL.
+
+## CREATURES AS CHARACTERS
 
 If a creature offers exciting possibilities for play as a character, this section provides the statistics and level adjustment.
 
-If a creature advances by Hit Dice, the Advancement line in
+## CREATURES WITH CLASS LEVELS
+
+If the creature advances by class, but is not suitable for play as a character, this section discusses its favored class and associated classes (if any), and it might offer information about its deity and domains or other class-based information.
+
+## ADVANCED CREATURES
+
+If a creature advances by Hit Dice, the Advancement line in its statistics block gives the break points. This section of the description, when present, discusses the whys and wherefores of the creature’s increased size and abilities. For example, given a subterranean creature, are the larger specimens found deeper in the earth? Is its growth a result of good feeding, good environment, age, or simple happenstance?
+
+## FOR PLAYER CHARACTERS
 
 If the creature can be useful to a player character as an animal companion, familiar, planar ally, mount, or summoned monster, relevant information is included here.
+
+## CREATURES IN EBERRON OR CREATURES IN FAERÛN
 
 These sections (not present for every creature) describe the creature’s niche in the EBERRON campaign setting or in the FORGOTTEN REALMS campaign setting.
 
@@ -1500,43 +1512,43 @@ Night hags of Eberron deal with fiends and other outsiders, and through their tr
 
 Stitched Devils in Faerûn Stitched devils in Faerûn are typical for their kind. A Red Wizard named Alabrast Rue stole the technique for making them from a night hag he imprisoned and devil subsequently slew. By trading the formula with other night hags in exchange for a steady stream of extraplanar reagents, Alabrast has managed to create six of these fiends. The devils serve as protectors of his hidden redoubt in the city of Sefriszar, where Alabrast harbors ambitions of becoming Delhumide’s next tharcion.
 
-DRAGONS OF THE Because they join the great game through a transforma-
-
-# GREAT GAME
+# DRAGONS OF THE GREAT GAME
 
 A few dragons, young and old, devote their lives to a competition called xorvintaal, the “great game.” They scheme against their fellows, wagering their hoards and manipulating their minions like chess pieces. Sometimes those that don’t directly serve a dragon find themselves caught up in the game.
 
-Dragons choose to take up xorvintaal when they’re young adults, drawn by the allure of besting their fellow dragons and the promise of vast treasure. But the great game demands The exact scoring and rules of engagement are not as commitment from its players. Dragons are proud and solitary creatures, so xorvintaal is one of the few ways a dragon can earn draconic prestige. Masters of xorvintaal are regarded as the finest minds among dragonkind.
+Dragons choose to take up xorvintaal when they’re young adults, drawn by the allure of besting their fellow dragons and the promise of vast treasure. But the great game demands commitment from its players. Dragons are proud and solitary creatures, so xorvintaal is one of the few ways a dragon can earn draconic prestige. Masters of xorvintaal are regarded as the finest minds among dragonkind.
 
-To join the great game, a dragon must first research and Those characters who manage to penetrate the mystery perform the Ritual of Xorvintaal. The ritual requires the dragon to spend a month meditating in a magic cocoon. When the dragon emerges, it is forever marked as a dragon of the great game, having sacrificed its innate spellcasting ability for the ability to manipulate its minions, to interact telepathically with other xorvintaal dragons, and to gain power as it advances in the great game.
+To join the great game, a dragon must first research and perform the Ritual of Xorvintaal. The ritual requires the dragon to spend a month meditating in a magic cocoon. When the dragon emerges, it is forever marked as a dragon of the great game, having sacrificed its innate spellcasting ability for the ability to manipulate its minions, to interact telepathically with other xorvintaal dragons, and to gain power as it advances in the great game.
 
 ## HOW XORVINTAAL WORKS
 
 Xorvintaal takes years to learn and centuries to play. Only dragons understand the finer points of the rules. At its heart, xorvintaal is a combination of chess and poker, played with the world as the board and “lesser” creatures as the pieces. Dragons use lackeys to take over one another’s territories and hoards, but they must also place their own hoards and lairs at risk.
 
-Xorvintaal has a feudal element as well, with older, suc- Claw Test: On precise dates that only players of the great cessful players taking new players under their wings. A new player that does well earns esteem and influence for its older draconic patrons, and the older dragon earns a share of the younger dragon’s hoard and of its future conquests.
+Xorvintaal has a feudal element as well, with older, successful players taking new players under their wings. A new player that does well earns esteem and influence for its older draconic patrons, and the older dragon earns a share of the younger dragon’s hoard and of its future conquests.
 
 The rules of xorvintaal forbid dragon-to-dragon conflict except under rare circumstances. Most players act subtly to divert attention from themselves, avoiding the direct ire of other players.
 
-BEHIND THE CURTAIN: The xorvintaal abilities are powerful enough to make the template a power-neutral choice.
+Because they join the great game through a transformative ritual, xorvintaal dragons are incapable of breaking the rules, but they have potent minions and the unusual abilities granted by the Ritual of Xorvintaal. They manipulate adventurers and other creatures to raid the lairs of their opponents. These pieces in the great game draw attention to themselves rather than to their manipulator. After a successful move, such pieces might find themselves the target of a more powerful xorvintaal dragon that had a stake in the defeated dragon’s treasure and winnings.
 
-## WHY XORVINTAAL?
+The exact scoring and rules of engagement are not as important as the effects that you, as DM, want xorvintaal to have on your ongoing campaign. In most cases, the mechanics of the great game can be portrayed as beyond the knowledge of the PCs.
 
-Applying the xorvintaal template to a dragon is essentially trad- associated with them. Some make the dragon seem more ing away spellcasting for a few supernatural abilities, most of active in combat, improving the feel of the encounter. Others which make the dragon a better climactic encounter. Because reward characters who notice that the dragon roars before it the xorvintaal template improves classic dragon abilities such breathes. as breath weapons and melee attacks, it makes dragons act more like dragons and less like mighty sorcerers who happen populate a dragon’s lair with all sorts of interesting monsters to be dragons. and NPCs—the dragon’s exarchs. Encounter design is easier Handling a dragon’s breath weapon, array of melee attacks, if the dragon has a loyal exarch that handles spellcasting for it. and special abilities is enough work for a DM. By eliminating Design a dedicated spellcaster for the task, leaving the dragon spellcasting, xorvintaal abilities remove a level of complexity. free to breathe fire and bite victims in half.
-
-tive ritual, xorvintaal dragons are incapable of breaking the rules, but they have potent minions and the unusual abilities granted by the Ritual of Xorvintaal. They manipulate adventurers and other creatures to raid the lairs of their opponents. These pieces in the great game draw attention to themselves rather than to their manipulator. After a successful move, such pieces might find themselves the target of a more powerful xorvintaal dragon that had a stake in the defeated dragon’s treasure and winnings.
-
-important as the effects that you, as DM, want xorvintaal to have on your ongoing campaign. In most cases, the mechanics of the great game can be portrayed as beyond the knowledge of the PCs.
-
-should receive evocative but garbled blends of maneuvers and strategy from any game you know well enough to speak eloquently about. Consistency and clarity should be your last priority—portray xorvintaal as a tortured mess of contradictory rules and exceptions that only a dragon with centuries to study could understand. Some ideas for PC-relevant moves for any xorvintaal dragon follow.
+Those characters who manage to penetrate the mystery should receive evocative but garbled blends of maneuvers and strategy from any game you know well enough to speak eloquently about. Consistency and clarity should be your last priority—portray xorvintaal as a tortured mess of contradictory rules and exceptions that only a dragon with centuries to study could understand. Some ideas for PC-relevant moves for any xorvintaal dragon follow.
 
 Castling: Moving a xorvintaal dragon’s personal hoard should be an incredibly complex maneuver, requiring years of preparation and multiple levels of fail-safe and counterstrike plotting. That’s the impression some xorvintaal dragons like to give. So, how do a few players move their hoards so quickly, easily, and regularly? Are they moving into prepared positions? Are their networks of xorvintaal resources laid out across the world in a way that few if any rivals can see?
 
-game can fathom, exarchs and unwitting agents of different players are maneuvered into prearranged locations. The engagement seems reasonable to each of the combatants at the time, but if anyone survives to investigate the true causes, the origins of the conflict quickly grow murky. Apparently, the winning player in these small contests is the player whose agents are deemed to have accomplished the most while possessing the fewest resources or least power.
+Claw Test: On precise dates that only players of the great game can fathom, exarchs and unwitting agents of different players are maneuvered into prearranged locations. The engagement seems reasonable to each of the combatants at the time, but if anyone survives to investigate the true causes, the origins of the conflict quickly grow murky. Apparently, the winning player in these small contests is the player whose agents are deemed to have accomplished the most while possessing the fewest resources or least power.
 
-Some of the xorvintaal abilities have specific triggers or timing
+## BEHIND THE CURTAIN: WHY XORVINTAAL?
 
-The story behind the xorvintaal template is an excuse to
+Applying the xorvintaal template to a dragon is essentially trading away spellcasting for a few supernatural abilities, most of which make the dragon a better climactic encounter. Because the xorvintaal template improves classic dragon abilities such as breath weapons and melee attacks, it makes dragons act more like dragons and less like mighty sorcerers who happen to be dragons.
+
+Handling a dragon’s breath weapon, array of melee attacks, and special abilities is enough work for a DM. By eliminating spellcasting, xorvintaal abilities remove a level of complexity.
+
+The xorvintaal abilities are powerful enough to make the template a power-neutral choice.
+
+Some of the xorvintaal abilities have specific triggers or timing associated with them. Some make the dragon seem more active in combat, improving the feel of the encounter. Others reward characters who notice that the dragon roars before it breathes.
+
+The story behind the xorvintaal template is an excuse to populate a dragon’s lair with all sorts of interesting monsters and NPCs—the dragon’s exarchs. Encounter design is easier if the dragon has a loyal exarch that handles spellcasting for it. Design a dedicated spellcaster for the task, leaving the dragon free to breathe fire and bite victims in half.
 
 Xorvintaal has clear
 
@@ -8891,49 +8903,52 @@ Spell-Like (Sp) Abilities: Spell-like abilities are magical and work like spells
 
 ### Creature Sizes
 
-| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* | Weight** | Space<br>(in squares) | Reach (Tall)<br>(in squares) | Reach (Long)<br>(in squares) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
-| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
-| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
-| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
-| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
-| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
-| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
+Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
+
+| Fine | +8 | –16 | +16 | 6 in. or less | 1/8 |
+| --- | --- | --- | --- | --- | --- |
+| Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 |
+| Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 |
+| Small | +1 | –4 | +4 | 2 ft.–4 ft. | 8 |
+| Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 |
+| Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 |
+| Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |
 
 - Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature weighs much less. verbal, somatic, material, focus, or XP components. They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
 
 A spell-like ability usually has a limit on how often it can be used, but one that can be used at will has no such limit. Using a spell-like ability is a standard action unless noted otherwise, and doing so when threatened provokes attacks of opportunity. It is possible to make a Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
-For creatures that have spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s Hit Dice. Summon (Sp): A creature that has the summon ability The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
+For creatures that have spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has; sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. If no caster level is specified, the caster level is equal to the creature’s Hit Dice.
+
+The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Cha modifier.
 
 Some spell-like abilities duplicate spells that work differently when cast by characters of different classes—for example, true seeing. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, and ranger, in that order.
 
 Spell Resistance (Ex): A creature that has spell resistance can avoid the effects of spells and spell-like abilities that directly affect it. To determine if a spell or spell-like ability works against a creature that has spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
 
-animal. A creature made of stone weighs considerably more.
+|  | Space | Reach (Tall) | Reach |
+| --- | --- | --- | --- |
+| Weight**<br>lb. or less<br>lb. – 1 lb. | (in squares)<br>1/2 ft. (1/100)<br>1 ft. (1/25) | (in squares)<br>0 ft. (0)<br>0 ft. (0) | (in squares)<br>—<br>— |
+| – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |
+| – 60 lb. | 5 ft. (1) | 5 ft. (1) | — |
+| – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
+| – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
+| – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
+| – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone weighs considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 
-Spells: Sometimes a creature can cast arcane or divine spells just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are
+Spells: Sometimes a creature can cast arcane or divine spells just as a member of a spellcasting class can (and can activate magic items accordingly). Such creatures are subject to the same spellcasting rules that characters are, except as follows.
 
 A spellcasting creature that lacks hands or arms can provide any somatic component a spell might require by moving its body. Such a creature still needs material components for its spells. The creature can cast the spell by either touching a required component that is not in another creature’s possession or having the required component on its body. Sometimes spellcasting creatures utilize the Eschew Materials feat to avoid some material components.
 
-A spellcasting creature is not actually a member of a class unless its entry says so, and it does not gain any class features. For example, a creature that casts arcane spells as a sorcerer cannot acquire a familiar. A creature that has access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in
+A spellcasting creature is not actually a member of a class unless its entry says so, and it does not gain any class features. For example, a creature that casts arcane spells as a sorcerer cannot acquire a familiar. A creature that has access to cleric spells must prepare them in the normal manner and receives domain spells if noted, but it does not receive domain granted powers unless it has at least one level in the cleric class.
 
-can summon specific other creatures of its kind, as if it were casting a summon monster spell, but it usually has only a limited chance of success. Roll d%. On a failure, no creature answers the summons. Summoned creatures return whence they came after 1 hour. A creature that has just been summoned cannot use its own summon ability for 1 hour.
+Summon (Sp): A creature that has the summon ability can summon specific other creatures of its kind, as if it were casting a summon monster spell, but it usually has only a limited chance of success. Roll d%. On a failure, no creature answers the summons. Summoned creatures return whence they came after 1 hour. A creature that has just been summoned cannot use its own summon ability for 1 hour.
 
-Most creatures that have the ability to summon do not use
+Most creatures that have the ability to summon do not use it lightly, since it leaves them beholden to the summoned creature. In general, they use it only when necessary to save their own lives.
 
-An appropriate spell level is given for each summoning ability for the purpose of resolving Concentration checks and attempts to dispel the summoned creature. Summoned monsters are part of the summoning creature’s Challenge Rating and worth no experience points (see
-
-subject to the same spellcasting rules that characters are, except as follows.
-
-the cleric class.
-
-it lightly, since it leaves them beholden to the summoned creature. In general, they use it only when necessary to save their own lives.
-
-DMG 37).
+An appropriate spell level is given for each summoning ability for the purpose of resolving Concentration checks and attempts to dispel the summoned creature. Summoned monsters are part of the summoning creature’s Challenge Rating and worth no experience points (see DMG 37).
 
 Supernatural (Su) Abilities: Supernatural abilities are magical and go away in an antimagic field, but they are not subject to spell resistance. Supernatural abilities cannot be dispelled. Using a supernatural ability is a standard action unless noted otherwise. Supernatural abilities might have a use limit or be usable at will, just like spell-like abilities. However, supernatural abilities do not provoke attacks of opportunity and never require Concentration checks. A supernatural ability usually has an effective caster level equal to the creature’s Hit Dice.
 

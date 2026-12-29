@@ -228,63 +228,65 @@ August Meridichi: Knowledge (local) +25, Knowledge (nobility and royalty) +15. O
 
 Banshastra the Weaver: Knowledge (arcana) +25, Knowledge (the planes) +20, Knowledge (religion) +15. A powerful loremaster
 
-might not have the same name for its entire length. rings of defensive fortifications: an outer layered wall The locals know how to find their way around. For and an inner stone wall, with a spiked moat between intruders, though, the bewildering layout is as effec- the two. tive a defense as any curtain wall. Someone standing at the gate might be able to see Blackwall Keep, the city’s administrative center, but would be unable to The keyed locations on the Blackwall map indicate easily reach it. various districts of the city. For a general discussion Even before they reach the city gates, though, of these features, see City Districts beginning on enemies must battle their way through two concentric page 34.
+might not have the same name for its entire length. The locals know how to find their way around. For intruders, though, the bewildering layout is as effective a defense as any curtain wall. Someone standing at the gate might be able to see Blackwall Keep, the city’s administrative center, but would be unable to easily reach it.
 
-who lives in her own tower. Charges 500 gp for basic consulta- Jenishi the Learned: Knowledge (nobility and royalty) +20, tion, plus 200 gp for each day spent in research.
+Even before they reach the city gates, though, enemies must battle their way through two concentric rings of defensive fortifications: an outer layered wall and an inner stone wall, with a spiked moat between the two.
 
-Banson Verdrum: Knowledge (nature) +15. Farmers often pay for his weather predictions. Charges 4 gp for basic consultation, plus 50 gp for each day spent in research. Karkalle the Master Cartographer: Knowledge (geography)
+Blackwall Map Key The keyed locations on the Blackwall map indicate various districts of the city. For a general discussion of these features, see City Districts beginning on page 34.
 
-Baron Brannack: Knowledge (nobility and royalty) +25, Knowledge (history) +20, Knowledge (local) +15. As a noble, the baron is obsessed with genealogy. Charges 500 gp for basic consultation, plus 225 gp for each day spent in research. Laarai, Druid of the Stones: Knowledge (nature) +20. Spends
+who lives in her own tower. Charges 500 gp for basic consultation, plus 200 gp for each day spent in research.
 
-Captain deVorn: Knowledge (geography) +20, Knowledge (nature) +15. Sea captain renowned for long voyages of exploration. Charges 150 gp for basic consultation, plus 75 gp for each day spent in research. Master Orvidius: Knowledge (architecture and engineering)
+Banson Verdrum: Knowledge (nature) +15. Farmers often pay for his weather predictions. Charges 4 gp for basic consultation, plus 50 gp for each day spent in research.
+
+Baron Brannack: Knowledge (nobility and royalty) +25, Knowledge (history) +20, Knowledge (local) +15. As a noble, the baron is obsessed with genealogy. Charges 500 gp for basic consultation, plus 225 gp for each day spent in research.
+
+Captain deVorn: Knowledge (geography) +20, Knowledge (nature) +15. Sea captain renowned for long voyages of exploration. Charges 150 gp for basic consultation, plus 75 gp for each day spent in research.
 
 Castellan Phirripal: Knowledge (nobility and royalty) +15. Court vizier known for expertise on matters of etiquette. Charges 4 gp for basic consultation, plus 100 gp for each day spent in research.
 
-Clyranna Jannau: Knowledge (dungeoneering) +20, Knowl- Olorana the Wizard: Knowledge (arcana) +15. Grumpy deniedge (architecture and engineering) +15. Designer of the city’s storm-sewer system. Charges 250 gp for basic consultation, plus 100 gp for each day spent in research. Plauthrus of the Quill: Knowledge (religion) +20, Knowledge
+Clyranna Jannau: Knowledge (dungeoneering) +20, Knowledge (architecture and engineering) +15. Designer of the city’s storm-sewer system. Charges 250 gp for basic consultation, plus 100 gp for each day spent in research.
 
-Disciple Nalla: Knowledge (religion) +15, Knowledge (nature) +10. Spent years as a missionary before settling down to a life of academic study. Charges 5 gp for basic consultation, plus 50 gp for each day spent in research. Rasputek Walks-Between-Worlds: Knowledge (the planes)
+Disciple Nalla: Knowledge (religion) +15, Knowledge (nature) +10. Spent years as a missionary before settling down to a life of academic study. Charges 5 gp for basic consultation, plus 50 gp for each day spent in research.
 
 Durnek Stonemaul: Knowledge (architecture and engineering) +15. Dwarf miner of great repute. Charges 3 gp for basic consultation, plus 50 gp for each day spent in research.
 
-Franthus Elgenne: Knowledge (the planes) +20. Academic Rhenna Twinbraid: Knowledge (history) +15, Knowledge known for his extensive, nigh-unintelligible vocabulary. Charges 400 gp for basic consultation, plus 150 gp for each day spent in research.
+Franthus Elgenne: Knowledge (the planes) +20. Academic known for his extensive, nigh-unintelligible vocabulary. Charges 400 gp for basic consultation, plus 150 gp for each day spent in research.
 
-Gori Kau the Pale: Knowledge (dungeoneering) +15. Oper- Sagacious Chandra: Knowledge (religion) +25. Advisor on ates from simple shop in middle-class neighborhood. Charges 4 gp for basic consultation, plus 50 gp for each day spent in research.
+Gori Kau the Pale: Knowledge (dungeoneering) +15. Operates from simple shop in middle-class neighborhood. Charges 4 gp for basic consultation, plus 50 gp for each day spent in research.
 
-Gradaun the Herbalist: Knowledge (nature) +25, Knowledge Trinna Suspire: Knowledge (geography) +25, Knowledge (his- (local) +20. Owns herbal remedies shop frequented by city’s rich. Charges 450 gp for basic consultation, plus 200 gp for each day spent in research.
+Gradaun the Herbalist: Knowledge (nature) +25, Knowledge (local) +20. Owns herbal remedies shop frequented by city’s rich. Charges 450 gp for basic consultation, plus 200 gp for each day spent in research.
 
-Hannadi the Raver: Knowledge (architecture and engineering) +25, Knowledge (arcana) +20. Inventor prone to rude outbursts “Twitch” Montague: Knowledge (local) +15. Dashing rogue on random topics. Charges 400 gp for basic consultation, plus 200 gp for each day spent in research.
+Hannadi the Raver: Knowledge (architecture and engineering) +25, Knowledge (arcana) +20. Inventor prone to rude outbursts on random topics. Charges 400 gp for basic consultation, plus 200 gp for each day spent in research.
 
-Hiro Saru: Knowledge (history) +25, Knowledge (arcana) +20. Yarush the Younger: Knowledge (history) +20, Knowledge Loremaster from the distant past who spent centuries petrified in a gorgon’s lair. Charges 500 gp for basic consultation, plus 200 gp for each day spent in research.
+Hiro Saru: Knowledge (history) +25, Knowledge (arcana) +20. Loremaster from the distant past who spent centuries petrified in a gorgon’s lair. Charges 500 gp for basic consultation, plus 200 gp for each day spent in research.
 
-Hrun Stoutstride: Knowledge (dungeoneering) +25, Knowl- Zaruthek the Mad: Knowledge (the planes) +15. Once a powedge (religion) +20. Gnome cleric who was once an adventurer of repute. Charges 450 gp for basic consultation, plus 200 gp for each day spent in research.
+Hrun Stoutstride: Knowledge (dungeoneering) +25, Knowledge (religion) +20. Gnome cleric who was once an adventurer of repute. Charges 450 gp for basic consultation, plus 200 gp for each day spent in research.
 
-Blackwall Map Key
+Jenishi the Learned: Knowledge (nobility and royalty) +20, Knowledge (arcana) +15. Powerful sorcerer specializing in the effect of bloodlines on aptitude for magic. Charges 300 gp for basic consultation, plus 125 gp for each day spent in research.
 
-Knowledge (arcana) +15. Powerful sorcerer specializing in the effect of bloodlines on aptitude for magic. Charges 300 gp for basic consultation, plus 125 gp for each day spent in research.
+Karkalle the Master Cartographer: Knowledge (geography) +15. Formerly employed by the city rulers, recently quit to set up shop. Charges 2 gp for basic consultation, plus 30 gp for each day spent in research.
 
-+15. Formerly employed by the city rulers, recently quit to set up shop. Charges 2 gp for basic consultation, plus 30 gp for each day spent in research.
+Laarai, Druid of the Stones: Knowledge (nature) +20. Spends about half her time in the city, half in the surrounding wilds. Charges 250 gp for basic consultation, plus 100 gp for each day spent in research.
 
-about half her time in the city, half in the surrounding wilds. Charges 250 gp for basic consultation, plus 100 gp for each day spent in research.
+Master Orvidius: Knowledge (architecture and engineering) +20, Knowledge (local) +15. Regularly consults with army on city’s defenses. Charges 200 gp for basic consultation, plus 100 gp for each day spent in research.
 
-+20, Knowledge (local) +15. Regularly consults with army on city’s defenses. Charges 200 gp for basic consultation, plus 100 gp for each day spent in research.
+Olorana the Wizard: Knowledge (arcana) +15. Grumpy denizen of lower-class neighborhood. Charges 5 gp for basic consultation, plus 50 gp for each day spent in research.
 
-zen of lower-class neighborhood. Charges 5 gp for basic consultation, plus 50 gp for each day spent in research.
+Plauthrus of the Quill: Knowledge (religion) +20, Knowledge (geography) +15. Known for his translations and transcriptions of religious texts. Charges 300 gp for basic consultation, plus 100 gp for each day spent in research.
 
-(geography) +15. Known for his translations and transcriptions of religious texts. Charges 300 gp for basic consultation, plus 100 gp for each day spent in research.
+Rasputek Walks-Between-Worlds: Knowledge (the planes) +25, Knowledge (arcana) +20. Archmage who’s seen many of the Outer Planes firsthand. Charges 750 gp for basic consultation, plus 300 gp for each day spent in research.
 
-+25, Knowledge (arcana) +20. Archmage who’s seen many of the Outer Planes firsthand. Charges 750 gp for basic consultation, plus 300 gp for each day spent in research.
+Rhenna Twinbraid: Knowledge (history) +15, Knowledge (geography) +10. Halfling who traveled widely before infirmity of age set in. Charges 4 gp for basic consultation, plus 80 gp for each day spent in research.
 
-(geography) +10. Halfling who traveled widely before infirmity of age set in. Charges 4 gp for basic consultation, plus 80 gp for each day spent in research.
+Sagacious Chandra: Knowledge (religion) +25. Advisor on interfaith matters to several different religions. Charges 500 gp for basic consultation, plus 200 gp for each day spent in research.
 
-interfaith matters to several different religions. Charges 500 gp for basic consultation, plus 200 gp for each day spent in research.
+Trinna Suspire: Knowledge (geography) +25, Knowledge (history) +20, Knowledge (nobility and royalty) +15. Runs a bookstore as a side business and collects rare manuscripts. Charges 300 gp for basic consultation, plus 150 gp for each day spent in research.
 
-tory) +20, Knowledge (nobility and royalty) +15. Runs a bookstore as a side business and collects rare manuscripts. Charges 300 gp for basic consultation, plus 150 gp for each day spent in research.
+“Twitch” Montague: Knowledge (local) +15. Dashing rogue with connections to city thieves guild. Charges 2 gp for basic consultation, plus 30 gp for each day spent in research.
 
-with connections to city thieves guild. Charges 2 gp for basic consultation, plus 30 gp for each day spent in research.
+Yarush the Younger: Knowledge (history) +20, Knowledge (nobility and royalty) +15. Official court historian who does independent consultations as a sideline. Charges 300 gp for basic consultation, plus 100 gp for each day spent in research.
 
-(nobility and royalty) +15. Official court historian who does independent consultations as a sideline. Charges 300 gp for basic consultation, plus 100 gp for each day spent in research.
-
-erful wizard, now a paranoid shell of a man with a fraction of his arcane power. Charges 10 gp for basic consultation, plus 100 gp for each day spent in research.
+Zaruthek the Mad: Knowledge (the planes) +15. Once a powerful wizard, now a paranoid shell of a man with a fraction of his arcane power. Charges 10 gp for basic consultation, plus 100 gp for each day spent in research.
 
 1. Defensive wall 2. Keep 3. Civic district 4. Embassy district 5. Fine shops 6. Magic district 7. Noble estates 8. Wealthy residential district 9. Average residential district 10. Garrison 11. Guildhall district 12. Marketplace 13. Temple district 14. Caravan district 15. Inn/Tavern district 16. Red-light district 17. Shantytown 18. Slum/Tenement district 19. Warehouse district
 
@@ -668,10 +670,6 @@ Wood Fence: Hardness 5, 15 hp, break DC 18. Simple wooden barriers are most comm
 
 Wooden Bulwark: Hardness 5, 45 hp, break DC 28. This is a heavy wall of logs or thick lumber. Wooden bulwarks are cheaper and easier to put up than stone walls, but they do not offer the same level of protection. (They are also, of course, vulnerable to fire.) These walls are usually 8 to 15 feet in height.
 
-### HAZARDS OF POOR SANITATION
-
-Bad sanitation is not only unsightly but also unhealthy. Anyone unaccustomed to the stench must make a Fortitude save upon first entering an area of bad sanitation. On a success, the character is sickened for 2d4 minutes. Failure results in the character being nauseated for 2d4 minutes and sickened for the next 24 hours. A new save is required every 24 hours, but the DC drops by 1 each day following the first. Once the save
-
 Rammed Earth Wall: Hardness 6, 60 hp, break DC 28. These structures are heaps of earth, piled up and packed. Rammed earth walls are quick to build but are not hard to break through, nor are they difficult to climb. (Treat a rammed earth wall as a rough surface for the purpose of Climb checks.) As well, heavy rain can severely weaken or wash out such structures. Rammed earth walls stand only 5 to 10 feet tall—much higher and they risk collapse.
 
 Stone Wall: Hardness 8, 180 hit points, break DC 45. Consisting of slabs of granite or similar stone, these walls are difficult to construct but more effective than anything made of wood or dirt. They are roughly 1 foot thick on average and stand 8 to 15 feet tall.
@@ -682,7 +680,15 @@ Magical Defenses: Many magical fortifications aren’t innately more effective t
 
 The most effective magical barrier might be a permanent wall of force combined with a dimensional lock effect, which can withstand almost any sort of attack. But casting enough of these spells to protect an entire city is prohibitively expensive. Only the very wealthiest cities, or those ruled by arcane practitioners powerful enough to do the job themselves, could even consider using such methods. A slightly more common practice, though still an expensive one, is to protect only important structures or districts with
 
-DC drops below the character’s normal Fortitude save bonus, she is no longer susceptible. The risk of disease is pervasive in such areas. Anyone in the affected area who takes more points of damage in 1 round than his current Constitution score (not modifier) must succeed on a DC 12 Fortitude save or contract filth fever (DMG 292).
+### HAZARDS OF POOR SANITATION
+
+Bad sanitation is not only unsightly but also unhealthy.
+
+Anyone unaccustomed to the stench must make a Fortitude save upon first entering an area of bad sanitation. On a success, the character is sickened for 2d4 minutes. Failure results in the character being nauseated for 2d4 minutes and sickened for the next 24 hours. A new save is required every 24 hours, but the DC drops by 1 each day following the first. Once the save
+
+DC drops below the character’s normal Fortitude save bonus, she is no longer susceptible.
+
+The risk of disease is pervasive in such areas. Anyone in the affected area who takes more points of damage in 1 round than his current Constitution score (not modifier) must succeed on a DC 12 Fortitude save or contract filth fever (DMG 292).
 
 such spells. In this case, mundane defenses protect the bulk of the city.
 
@@ -785,47 +791,51 @@ Black Mold (CR 4): Black mold is an insidious substance that can produce citywid
 
 Necrotic Miasma (CR 3+): Sometimes a city’s magical residue combines with the psychic anguish of the victims of violent crimes. This necrotic miasma lingers in an alleyway or building, causing the area or structure itself to consume life energy. Such locations are often the source of local haunting tales, because undead tend to congregate there.
 
-A living creature takes 1d6 points of damage every City Districts round when it is inside a building or an area tainted by necrotic miasma. A successful DC 12 Fortitude save Most cities are divided into districts. The decision halves this damage; this save must be repeated in each to create districts might occur during the planning round that exposure continues. Damage can manifest stages of a city, with an eye to accommodating specific as a feeling of weakness and pain, or wounds might structures and functions. In many cases, districts open on the subject’s flesh. This is a necromantic death grow from habit: The wealthy favor the area with the effect, and is thwarted by death ward and similar protec- best views and greatest security, while tanners and tions. Undead in the area benefit as from the effect of butchers and alchemists end up far downwind of the a desecrate spell. general populace. A consecrate spell suppresses the effect of necrotic A district might be a single neighborhood or city block, miasma, and hallow removes the hazard entirely. Nothing or it might encompass a large area. Districts have their else works; even if an affected structure is destroyed, own purposes or identities. Some contain similar types the necrotic miasma still lingers in the area. of buildings, such as a waterfront or shop district. Others,
+A living creature takes 1d6 points of damage every round when it is inside a building or an area tainted by necrotic miasma. A successful DC 12 Fortitude save halves this damage; this save must be repeated in each round that exposure continues. Damage can manifest as a feeling of weakness and pain, or wounds might open on the subject’s flesh. This is a necromantic death effect, and is thwarted by death ward and similar protections. Undead in the area benefit as from the effect of a desecrate spell.
 
-BUILDING AND BUSINESS Trades (Poor): Bait and tackle shop, basketweaver, brickmaker,
+A consecrate spell suppresses the effect of necrotic miasma, and hallow removes the hazard entirely. Nothing else works; even if an affected structure is destroyed, the necrotic miasma still lingers in the area.
 
-## DESCRIPTIONS
+# City Districts
 
-The entries in this section make frequent references to concepts such as “fine lodging” or “exotic trade.” Examples and definitions of each are provided here. Includes average trades with lower quality and lower cost
+Most cities are divided into districts. The decision to create districts might occur during the planning stages of a city, with an eye to accommodating specific structures and functions. In many cases, districts grow from habit: The wealthy favor the area with the best views and greatest security, while tanners and butchers and alchemists end up far downwind of the general populace.
 
-Temples: Church, cathedral, roadside altar, shrine. (Temples note representative deities but do not necessarily restrict wor- Services (Fine): Animal trainer, apothecary, architect, assassin, ship to those faiths.)
+A district might be a single neighborhood or city block, or it might encompass a large area. Districts have their own purposes or identities. Some contain similar types of buildings, such as a waterfront or shop district. Others, such as a lord’s keep or a garrison, are single buildings or complexes with large numbers of residents and staff. A district can contain as few as several dozen people, or
 
-Lodging: Almshouse, boarding house, hostel, inn. Lodging ranges from good to poor (PH 129); in upper-class districts, fine lodging is available. Services (Average): Auction block, barber, bookkeeper, brothel,
+## BUILDING AND BUSINESS DESCRIPTIONS
+
+The entries in this section make frequent references to concepts such as “fine lodging” or “exotic trade.” Examples and definitions of each are provided here.
+
+Temples: Church, cathedral, roadside altar, shrine. (Temples note representative deities but do not necessarily restrict worship to those faiths.)
+
+Lodging: Almshouse, boarding house, hostel, inn. Lodging ranges from good to poor (PH 129); in upper-class districts, fine lodging is available.
 
 Food: Club, eatery, restaurant, tavern. Food ranges from good to poor (PH 129); in upper-class districts, fine food is available.
 
-Trades (Exotic): Alchemist, art dealer, calligrapher, costume shop, imported goods, magic armor dealer, magic item dealer Services (Poor): Acrobat, actor, boater, buffoon, building (general), magic weapon dealer, pet store, potion dealer, rare wood merchant, scroll merchant, soap maker, spice merchant, trapmaker, wand vendor.
+Trades (Exotic): Alchemist, art dealer, calligrapher, costume shop, imported goods, magic armor dealer, magic item dealer (general), magic weapon dealer, pet store, potion dealer, rare wood merchant, scroll merchant, soap maker, spice merchant, trapmaker, wand vendor.
 
-Trades (Fine): Antique dealer, bookbinder, bookseller, candy Not all services represent established places of business. maker, clockmaker, cosmetics dealer, curio dealer, dice maker, distiller, fine clothier, gemcutter, glassblower, glazier, goldsmith, inkmaker, jeweler, map vendor, papermaker, perfumer, pewterer, sculptor, seal maker, silversmith, slave auctioneer, toy maker, trinkets shop, vintner, wiresmith.
+Trades (Fine): Antique dealer, bookbinder, bookseller, candy maker, clockmaker, cosmetics dealer, curio dealer, dice maker, distiller, fine clothier, gemcutter, glassblower, glazier, goldsmith, inkmaker, jeweler, map vendor, papermaker, perfumer, pewterer, sculptor, seal maker, silversmith, slave auctioneer, toy maker, trinkets shop, vintner, wiresmith.
 
 Includes average trades with higher quality and increased cost (masterwork).
 
-Trades (Average): Armorer, baker, bazaar, blacksmith, bowyer, brewer, butcher, carpenter, carpet maker, cartwright, chandler, Residences: Fine residences cost 2d8×10 gp per month to cheesemaker, cobbler, cooper, coppersmith, dairy, fletcher, florist, furniture builder, furrier, grocer, haberdasher, hardware store, herbalist, joiner, lampmaker, locksmith, mason, merchant, music shop, outfitter, potter, provisioner, religious items dealer, In addition to buying or renting a residence, characters might roofer, ropemaker, saddler, sailmaker, shipwright, stonecutter, tailor, tapestry maker, taxidermist, thatcher, tilemaker, tinker, weaponsmith, weaver, wheelwright, whipmaker, wigmaker, woodworker.
+Trades (Average): Armorer, baker, bazaar, blacksmith, bowyer, brewer, butcher, carpenter, carpet maker, cartwright, chandler, cheesemaker, cobbler, cooper, coppersmith, dairy, fletcher, florist, furniture builder, furrier, grocer, haberdasher, hardware store, herbalist, joiner, lampmaker, locksmith, mason, merchant, music shop, outfitter, potter, provisioner, religious items dealer, roofer, ropemaker, saddler, sailmaker, shipwright, stonecutter, tailor, tapestry maker, taxidermist, thatcher, tilemaker, tinker, weaponsmith, weaver, wheelwright, whipmaker, wigmaker, woodworker.
 
 Includes poor trades with higher quality and increased cost (masterwork), as well as fine trades at lower quality and lower cost (80% normal).
 
-such as a lord’s keep or a garrison, are single buildings or complexes with large numbers of residents and staff. A district can contain as few as several dozen people, or
+Trades (Poor): Bait and tackle shop, basketweaver, brickmaker, broom maker, chandler, charcoal burner, dyer, firewood vendor, fishmonger, fuller, leatherworker, livestock yard, lumberyard, miller, netmaker, tanner.
 
-broom maker, chandler, charcoal burner, dyer, firewood vendor, fishmonger, fuller, leatherworker, livestock yard, lumberyard, miller, netmaker, tanner.
+Includes average trades with lower quality and lower cost (80% normal).
 
-(80% normal).
+Services (Fine): Animal trainer, apothecary, architect, assassin, bank, barrister, bounty hunter, cartographer, dentist, engraver, illuminator, kennel, masseur, mews, moneychanger, sage, scribe, spellcaster for hire, tutor.
 
-bank, barrister, bounty hunter, cartographer, dentist, engraver, illuminator, kennel, masseur, mews, moneychanger, sage, scribe, spellcaster for hire, tutor.
+Services (Average): Auction block, barber, bookkeeper, brothel, clerk, engineer, fortune teller, freight handler, guide, healer, horse trainer, interpreter, laundry, messenger, minstrel, navigator, painter, physician, public bath, sharpener, stable, tattooer, undertaker, veterinarian.
 
-clerk, engineer, fortune teller, freight handler, guide, healer, horse trainer, interpreter, laundry, messenger, minstrel, navigator, painter, physician, public bath, sharpener, stable, tattooer, undertaker, veterinarian.
+Services (Poor): Acrobat, actor, boater, buffoon, building painter, burglar, carter, fence, gambling hall, juggler, laborer, limner, linkboy, moneylender, nursemaid, pawn shop, porter, ship painter, silo, teamster, warehouse worker.
 
-painter, burglar, carter, fence, gambling hall, juggler, laborer, limner, linkboy, moneylender, nursemaid, pawn shop, porter, ship painter, silo, teamster, warehouse worker.
+Not all services represent established places of business. Many—particularly providers of criminal services such as assassins, burglars, and fences—are individuals who live in the district and are available for hire to those who know how to reach them. Similarly, professionals such as architects, bookkeepers, and guides might not have fixed offices, but might work from their homes or travel to their employers’ place of business. Finding such professionals is usually easy, though, since most rely on advertising or word of mouth.
 
-Many—particularly providers of criminal services such as assassins, burglars, and fences—are individuals who live in the district and are available for hire to those who know how to reach them. Similarly, professionals such as architects, bookkeepers, and guides might not have fixed offices, but might work from their homes or travel to their employers’ place of business. Finding such professionals is usually easy, though, since most rely on advertising or word of mouth.
+Residences: Fine residences cost 2d8×10 gp per month to rent, or 2d8×1,000 gp to buy. Average residences cost 1d4×10 gp per month to rent, or 1d4×1,000 gp to buy. Poor residences cost 1d4 gp per month to rent, or 1d4×100 gp to buy.
 
-rent, or 2d8×1,000 gp to buy. Average residences cost 1d4×10 gp per month to rent, or 1d4×1,000 gp to buy. Poor residences cost 1d4 gp per month to rent, or 1d4×100 gp to buy.
-
-wish to purchase a business or other building in a city. A poor shop (for trades or services) typically costs 2d4×100 gp, including rough shelves, a sales counter, and a back room for storage. An average shop costs 2d4×1,000 gp, including polished wood floors, handsome shelves, a picture window, and glass cases. A fine shop costs 4d8×1,000 gp and has marble floors, locked display cases, leather chairs, and various other luxuries.
+In addition to buying or renting a residence, characters might wish to purchase a business or other building in a city. A poor shop (for trades or services) typically costs 2d4×100 gp, including rough shelves, a sales counter, and a back room for storage. An average shop costs 2d4×1,000 gp, including polished wood floors, handsome shelves, a picture window, and glass cases. A fine shop costs 4d8×1,000 gp and has marble floors, locked display cases, leather chairs, and various other luxuries.
 
 as many as several thousand. Most average between 300 and 600 individuals. Some cities have multiple examples of the same district, but few contain every kind. As a general guideline, small cities have about twenty districts, large cities around forty, and metropolises roughly eighty.
 
@@ -1311,45 +1321,47 @@ Games: As many bar games exist as bars. Regardless of the game, using magic to i
 
 To determine the winner of a game of skill, choose the most relevant skill for the main check. For many card games, it’s Bluff.
 
-winter. Despite the presence of so many city patrols, the Buildings: Temple (Olidammara), average lodging impoverished area is plagued by petty crime. (2%), poor lodging (17%), average food (5%), poor food
+winter. Despite the presence of so many city patrols, the impoverished area is plagued by petty crime.
 
-Plot Hook: Several criminals have been positively (20%), poor trades (19%), poor services (35%; gambling identified as those carrying out a recent series of high- halls, festhalls, pawn shops, brothels). profile robberies and violent crimes. The problem is, Description: Although the red-light district is named those same criminals are currently languishing in prison for the lanterns that identify brothels, it is a destination for cells. Someone is freeing them to commit crimes, or has all who seek gray-market, semilegal, and illegal services. assumed their forms. Whatever the case, investigating the Prostitution, illicit substances, gambling, dealers in crimes might require someone to go undercover inside stolen goods, and crooks-for-hire—all are found here. It the prison. is clearly a high-crime area, and nearly everyone is trying
+Plot Hook: Several criminals have been positively identified as those carrying out a recent series of highprofile robberies and violent crimes. The problem is, those same criminals are currently languishing in prison cells. Someone is freeing them to commit crimes, or has assumed their forms. Whatever the case, investigating the crimes might require someone to go undercover inside the prison.
 
-RED-LIGHT the district, but frequent bribes ensure it turns a blind
+# RED-LIGHT
 
-Social Class: Lower. eye to “dubious” goings-on so long as they don’t harm or
+### Social Class: Lower.
 
-Power Center: Often—nonstandard (guild). inconvenience important people. Indeed, the guard makes
+Power Center: Often—nonstandard (guild).
 
-Feats of Accuracy: Throwing darts is the archetypical tavern Picking a Fight: The tavern brawl is a staple of many D&D game of accuracy. Participants make ranged touch attacks to hit the target; tavern darts are similar enough to weapons that Intimidation: Most bar fights start not with a thrown punch but Weapon Focus (dart) and other relevant feats apply. Because a dartboard is designed to reward fine differences in accuracy, have all participants make opposed ranged touch attacks, and award the round to the character who achieved the highest result. Whoever wins five such rounds wins the match.
+Buildings: Temple (Olidammara), average lodging (2%), poor lodging (17%), average food (5%), poor food (20%), poor trades (19%), poor services (35%; gambling halls, festhalls, pawn shops, brothels).
 
-Feats of Strength: An arm-wrestling match is the usual contest of strength in a tavern. Contestants make opposed Strength checks until one wins twice in a row. A contestant who is one Bar Brawl: Most bar brawls are simple fistfights, with particisize category larger than his opponent earns a +4 bonus on the Strength check.
+Description: Although the red-light district is named for the lanterns that identify brothels, it is a destination for all who seek gray-market, semilegal, and illegal services. Prostitution, illicit substances, gambling, dealers in stolen goods, and crooks-for-hire—all are found here. It is clearly a high-crime area, and nearly everyone is trying very hard to be noticed or not to be noticed, depending on what they’re buying or selling. The city guard patrols the district, but frequent bribes ensure it turns a blind eye to “dubious” goings-on so long as they don’t harm or inconvenience important people. Indeed, the guard makes
 
-Games of Chance: Some dice and card games are strictly a matter of chance, as are some casino-style games such as rou- Many bar brawlers resort to weapons of convenience. To keep lette. You’ve got a pile of dice behind your DM screen, so games of chance should be easy to adjudicate.
+Feats of Accuracy: Throwing darts is the archetypical tavern game of accuracy. Participants make ranged touch attacks to hit the target; tavern darts are similar enough to weapons that Weapon Focus (dart) and other relevant feats apply. Because a dartboard is designed to reward fine differences in accuracy, have all participants make opposed ranged touch attacks, and award the round to the character who achieved the highest result. Whoever wins five such rounds wins the match.
 
-Drinking Games: Most drinking games are simply tests to see who remains conscious the longest, with all participants drinking at the same (frequent) intervals. Resolve such contests with the Getting Drunk rules above. Sometimes other games have a drinking game added, such as a version of darts in which every- Escalation: Even bartenders who are sanguine about fisticuffs one but the winner drinks after each round.
+Feats of Strength: An arm-wrestling match is the usual contest of strength in a tavern. Contestants make opposed Strength checks until one wins twice in a row. A contestant who is one size category larger than his opponent earns a +4 bonus on the Strength check.
 
-Performing: An evening’s work is needed to earn money by singing or playing at a tavern (PH 79)—if you can get the gig. If someone else is already performing at the tavern, then the PC must convince the bandleader or solo performer (initial attitude indifferent) to let a “guest performer” sit in for a song or two. If the bandleader agrees, the character makes a Perform In general, you can minimize the lethality of a bar brawl by check. The PC makes no money for this performance but thereafter earns a +2 circumstance bonus on Charisma-based checks during that tavern visit if the performance was great (Perform DC 20; PH 79) or better. Making Friends: Little harm should result from friendly en-
+Games of Chance: Some dice and card games are strictly a matter of chance, as are some casino-style games such as roulette. You’ve got a pile of dice behind your DM screen, so games of chance should be easy to adjudicate.
 
-Picking Pockets: A successful DC 20 Sleight of Hand check is sufficient to separate a tavern patron from a coin purse, and a successful DC 25 check can garner a thief some jewelry. The typical taverngoer has a Spot bonus of +1 to notice the theft (assuming he is not inebriated). Choose either the coins or goods column for a 1st-level treasure on Table 3–5 (DMG 52); divide the coin result by 2 to reflect the fact that few people bring significant wealth into bars. A PC who gets caught triggers a hue and cry for the city watch—and maybe a bar fight as well. The victim of a All sorts of circumstance modifiers can apply to these social inpickpocket notices the missing coins or jewelry 1d4×10 minutes after the theft.
+Drinking Games: Most drinking games are simply tests to see who remains conscious the longest, with all participants drinking at the same (frequent) intervals. Resolve such contests with the Getting Drunk rules above. Sometimes other games have a drinking game added, such as a version of darts in which everyone but the winner drinks after each round.
 
-very hard to be noticed or not to be noticed, depending on what they’re buying or selling. The city guard patrols
+Performing: An evening’s work is needed to earn money by singing or playing at a tavern (PH 79)—if you can get the gig. If someone else is already performing at the tavern, then the PC must convince the bandleader or solo performer (initial attitude indifferent) to let a “guest performer” sit in for a song or two. If the bandleader agrees, the character makes a Perform check. The PC makes no money for this performance but thereafter earns a +2 circumstance bonus on Charisma-based checks during that tavern visit if the performance was great (Perform DC 20; PH 79) or better.
 
-adventures—a chance for PCs to fight in a less deadly way.
+Picking Pockets: A successful DC 20 Sleight of Hand check is sufficient to separate a tavern patron from a coin purse, and a successful DC 25 check can garner a thief some jewelry. The typical taverngoer has a Spot bonus of +1 to notice the theft (assuming he is not inebriated). Choose either the coins or goods column for a 1st-level treasure on Table 3–5 (DMG 52); divide the coin result by 2 to reflect the fact that few people bring significant wealth into bars. A PC who gets caught triggers a hue and cry for the city watch—and maybe a bar fight as well. The victim of a pickpocket notices the missing coins or jewelry 1d4×10 minutes after the theft.
 
-a thrown insult. To taunt a bar patron, make an Intimidate check opposed by the target’s modified level check (1d20 + character level or Hit Dice + target’s Wis bonus [if any] + target’s modifiers on saves against fear). If you succeed, the target glowers but doesn’t counter your insult. If you fail, the target responds with an insult directed at you. If you fail by 5 or more, the target throws a punch at you.
+Picking a Fight: The tavern brawl is a staple of many D&D adventures—a chance for PCs to fight in a less deadly way.
 
-pants making unarmed strikes that deal nonlethal damage. Most taverngoers don’t bother with grappling, but if you want to use the grappling rules, you can certainly have them do so.
+Intimidation: Most bar fights start not with a thrown punch but a thrown insult. To taunt a bar patron, make an Intimidate check opposed by the target’s modified level check (1d20 + character level or Hit Dice + target’s Wis bonus [if any] + target’s modifiers on saves against fear). If you succeed, the target glowers but doesn’t counter your insult. If you fail, the target responds with an insult directed at you. If you fail by 5 or more, the target throws a punch at you.
 
-matters simple, treat a barstool or similar furniture as equivalent to a greatclub. A bottle is equivalent to a club until it hits something and breaks; then it’s equivalent to a dagger. A hurled mug (or anything of similar heft) is equivalent to a thrown Small light club (1d4 points of damage). All who use such improvised weapons take a –4 penalty on attack rolls.
+Bar Brawl: Most bar brawls are simple fistfights, with participants making unarmed strikes that deal nonlethal damage. Most taverngoers don’t bother with grappling, but if you want to use the grappling rules, you can certainly have them do so.
 
-take matters seriously once swords are drawn. Using a weapon (other than improvised weapons) or damaging magic of any sort produces a call for the city watch, and any NPC not at the heart of the battle flees rather than risk death. The watch arrives at least 1d4 rounds later, although response time varies widely depending on the neighborhood.
+Many bar brawlers resort to weapons of convenience. To keep matters simple, treat a barstool or similar furniture as equivalent to a greatclub. A bottle is equivalent to a club until it hits something and breaks; then it’s equivalent to a dagger. A hurled mug (or anything of similar heft) is equivalent to a thrown Small light club (1d4 points of damage). All who use such improvised weapons take a –4 penalty on attack rolls.
 
-having NPCs fall and stay prone when reduced to 5 hit points or fewer, as well as forgoing attacks on helpless foes and those who clearly don’t want to fight anymore.
+Escalation: Even bartenders who are sanguine about fisticuffs take matters seriously once swords are drawn. Using a weapon (other than improvised weapons) or damaging magic of any sort produces a call for the city watch, and any NPC not at the heart of the battle flees rather than risk death. The watch arrives at least 1d4 rounds later, although response time varies widely depending on the neighborhood.
 
-counters at the tavern, for PCs that want them. Most tavern patrons have an initial indifferent attitude, although those in the worst dives and the most exclusive social clubs start as unfriendly. PCs can use the Diplomacy skill or enchantment magic to improve NPC attitudes as described on PH 72. Romantic companionship requires a friendly attitude (for dancing and casual conversation) or a helpful attitude (for a liaison that extends beyond the visit to the tavern).
+In general, you can minimize the lethality of a bar brawl by having NPCs fall and stay prone when reduced to 5 hit points or fewer, as well as forgoing attacks on helpless foes and those who clearly don’t want to fight anymore.
 
-teractions—including perceived wealth and social class of the PC, number and quality of drinks purchased, and ability to dance.
+Making Friends: Little harm should result from friendly encounters at the tavern, for PCs that want them. Most tavern patrons have an initial indifferent attitude, although those in the worst dives and the most exclusive social clubs start as unfriendly. PCs can use the Diplomacy skill or enchantment magic to improve NPC attitudes as described on PH 72. Romantic companionship requires a friendly attitude (for dancing and casual conversation) or a helpful attitude (for a liaison that extends beyond the visit to the tavern).
+
+All sorts of circumstance modifiers can apply to these social interactions—including perceived wealth and social class of the PC, number and quality of drinks purchased, and ability to dance.
 
 a habit of harassing passersby, making visitors almost as wary of the soldiers as they are of local criminals.
 
@@ -1673,29 +1685,61 @@ Lizardfolk If the other monstrous races often fail to fit into city life because
 
 Other Races Monstrous races other than those discussed above do, on very rare occasions, manage to make their homes in cities. Minotaurs make terrifying guards or soldiers, and their inability to get lost makes them excellent guides. Doppelgangers who are uninterested in infiltrating the upper echelons of politics might find work as performers, detectives, con artists, or even prostitutes. Ogres and other giants can work at heavy construction when they are not being used on the battlefield. Gargoyles are excellent sentries, practically unnoticed amid the city’s statuary, and pixies and dryads are fantastic groundskeepers. None of these arrangements are especially common, and any “monster” that seeks to make its
 
-home in the city has many years of proving itself—assuming it can avoid being slain or imprisoned on sight—before it can approach anything resembling a normal life. For the few that wish to try, however, and the even fewer that have the fortitude to pull it off, a truly cosmopolitan metropolis might one day permit them to call it “home.” Table 2–2: Sample City Contacts provides a few examples
+home in the city has many years of proving itself—assuming it can avoid being slain or imprisoned on sight—before it can approach anything resembling a normal life. For the few that wish to try, however, and the even fewer that have the fortitude to pull it off, a truly cosmopolitan metropolis might one day permit them to call it “home.”
 
 # CONTACTS
 
-A contact is an NPC friendly to, or sympathetic toward, one of the PCs, someone to whom that PC frequently At the DM’s discretion, a contact might expect the turns for aid, information, or companionship. Contacts occupy something of a gray area in the “scheme” of NPCs. Those who join with the group more properly qualify as cohorts (as per the Leadership feat); those paid to assist are hirelings. An NPC who plays a major role in a story or adventure needs no mechanical system to define her GAINING CONTACTS impact. The contact, then, is someone with whom the PCs deal frequently, and with whom they exchange favors and intelligence, but is not necessarily a vital part of what’s happening around the group.
+A contact is an NPC friendly to, or sympathetic toward, one of the PCs, someone to whom that PC frequently turns for aid, information, or companionship. Contacts occupy something of a gray area in the “scheme” of NPCs. Those who join with the group more properly qualify as cohorts (as per the Leadership feat); those paid to assist are hirelings. An NPC who plays a major role in a story or adventure needs no mechanical system to define her impact. The contact, then, is someone with whom the PCs deal frequently, and with whom they exchange favors and intelligence, but is not necessarily a vital part of what’s happening around the group.
 
-While the line might seem fine, it is an important distinction to make. DMs should never feel obligated to make important NPCs—even frequent allies—into contacts. It would be silly for the DM to say, “Gee, Sergeant Rolstoff really admires the PCs, and he’s grateful that they saved his son’s life back when those hags tried to take over the gnome district, but nobody in the group has any slots left for contacts, so I guess he’s not going to help them.” In most campaigns, a PC can have a number of contacts In short, think of contacts as those allies whom the PCs make an effort to seek out, or those with whom they begin the game, rather than friends made through the standard course of events. Only if the PCs wish to gain more from an NPC than simple friendship should the DM consider treating him as a contact.
+While the line might seem fine, it is an important distinction to make. DMs should never feel obligated to make important NPCs—even frequent allies—into contacts. It would be silly for the DM to say, “Gee, Sergeant Rolstoff really admires the PCs, and he’s grateful that they saved his son’s life back when those hags tried to take over the gnome district, but nobody in the group has any slots left for contacts, so I guess he’s not going to help them.” In short, think of contacts as those allies whom the PCs make an effort to seek out, or those with whom they begin the game, rather than friends made through the standard course of events. Only if the PCs wish to gain more from an NPC than simple friendship should the DM consider treating him as a contact.
 
 ### USES FOR CONTACTS
 
 A contact’s behavior toward a PC falls somewhere between that of a cohort and a hireling. The contact won’t risk his life for the PC or accompany him on adventures, but he can provide information, influence other individuals or groups
 
-Table 2–2: Sample City Contacts Contact Class Favor Frequency Allastir Whitemane Cleric 8 Provide asylum for PCs sought by powerful enemies Once (including authorities) Brodin the Spider Rogue 4 Provide a basic rundown on current happenings 1/month in the criminal underworld Captain Urik Fighter 6 Help a PC out of minor (or major*) legal trouble 1/year (*once) Dana’ael Wyrust Druid 6 Treat an injured, diseased, or poisoned character 1/three months by magic or mundane means Lady Damelia Aristocrat 3 Offer access to high-society functions, balls, and gatherings 1/six months Torbus Mountainheart Expert 7 Forge a tool or weapon of masterwork quality, at cost 1/year Xanthes Navamir Wizard 5 Aid the PCs in researching a particular arcane or 1/month mythic subject (+2 bonus on PC’s Knowledge [arcana] or Knowledge [history] check), or cast identify on a magic item Zirra Shalhab Expert 4 Appraise a nonmagical item 1/week
+Table 2–2: Sample City Contacts on the PC’s behalf, or make a skill check as long as doing so doesn’t cost money. (If money is involved with the check, the PC must pay the expenses.) In addition, a contact might occasionally waive his normal fee for a service performed for the character, but only rarely and at specific intervals.
 
-on the PC’s behalf, or make a skill check as long as doing so doesn’t cost money. (If money is involved with the check, the PC must pay the expenses.) In addition, a contact might occasionally waive his normal fee for a service performed for the character, but only rarely and at specific intervals.
+| Contact | Class | Favor |
+| --- | --- | --- |
+| Allastir Whitemane | Cleric 8 | Provide asylum for<br>(including authorities) |
 
-of contacts, the sorts of favors they might perform, and the intervals atwhich theymight perform them. Samplecontacts for specific types of organizations, guilds, and priesthoods, can be found in those appropriate sections.
+Table 2–2: Sample City Contacts provides a few examples of contacts, the sorts of favors they might perform, and the intervals atwhich theymight perform them. Samplecontacts for specific types of organizations, guilds, and priesthoods, can be found in those appropriate sections.
 
-relationship to work both ways, occasionally coming to the PC for favors of a similar magnitude. This can be an excellent plot hook, or at least provide a small break from an ongoing adventure.
+At the DM’s discretion, a contact might expect the relationship to work both ways, occasionally coming to the PC for favors of a similar magnitude. This can be an excellent plot hook, or at least provide a small break from an ongoing adventure.
+
+### GAINING CONTACTS
 
 In an urban campaign, the DM might allow the PCs to begin with one contact each at character creation, unless the concept of the campaign indicates otherwise. Beyond these potential starting contacts, however, a PC wishing to gain a contact must first find and select an NPC. If this individual’s attitude toward the character is worse than helpful, the PC must adjust his attitude to helpful either with a successful Diplomacy check, or through roleplaying various favors done for the NPC. Once the NPC’s attitude is helpful, the player need only declare that he wishes to continue his character’s relationship with the NPC as a contact.
 
-equal to her Charisma bonus (minimum 1). In particularly social or political campaigns, the DM might consider increasing this number by up to three. Additionally, a character who joins a guild, organization, or priesthood, or who gains the patronage of a noble house, gains one extra contact that does not count against his Charisma-based maximum. If a PC loses a contact—perhaps through the NPC’s death, or because the relationship deteriorated—the character does not automatically gain a replacement. Similarly, an increase in the character’s Charisma modifier does not automatically grant a new contact. The PC must seek out additional contacts, just as he did the original ones.
+In most campaigns, a PC can have a number of contacts equal to her Charisma bonus (minimum 1). In particularly social or political campaigns, the DM might consider increasing this number by up to three. Additionally, a character who joins a guild, organization, or priesthood, or who gains the patronage of a noble house, gains one extra contact that does not count against his Charisma-based maximum. If a PC loses a contact—perhaps through the NPC’s death, or because the relationship deteriorated—the character does not automatically gain a replacement. Similarly, an increase in the character’s Charisma modifier does not automatically grant a new contact. The PC must seek out additional contacts, just as he did the original ones.
+
+Frequency PCs sought by powerful enemies Once
+
+rundown
+
+Brodin the Spider Rogue 4 Provide a basic on current happenings 1/month
+
+underworld
+
+in the criminal Captain Urik Fighter 6 Help a PC out of minor
+
+(or major*) legal trouble 1/year (*once)
+
+diseased,
+
+Dana’ael Wyrust Druid 6 Treat an injured, by magic or mundane or poisoned character 1/three months means
+
+| Lady Damelia | Aristocrat 3 | Offer access to |
+| --- | --- | --- |
+| Torbus Mountainheart | Expert 7 | Forge a tool or weapon |
+
+high-society
+
+functions, balls, and gatherings 1/six months of masterwork quality, at cost 1/year
+
+researching
+
+Xanthes Navamir Wizard 5 Aid the PCs in mythic subject (+2 Knowledge [history] Zirra Shalhab Expert 4 Appraise a nonmagical a particular arcane or 1/month bonus on PC’s Knowledge [arcana] or check), or cast identify on a magic item item 1/week
 
 # SOCIAL CLASS
 
@@ -2663,58 +2707,74 @@ Secrets are indeed the currency of the world of politics, and few have learned t
 
 The infiltrator is a master of stealth and deception, an interpreter, and an escape artist. Few individuals other than bards, rogues, and perhaps ambitious experts can master the wide variety of skills necessary to become an infiltrator. Monks could manage it, if they’re willing to spend a great many skill points on cross-class skills. All others must either multiclass or wait until much higher levels to become an infiltrator.
 
-Table 3–1: The Ebonmar Infilitrator Hit Die: d6 Base
+Table 3–1: The Ebonmar Infilitrator Hit Die: d6
 
-| Attack<br>Level | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | Spells per<br>2nd | Day<br>3rd | 4th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +0 | Piercing insight +1, speed reader, spells | 0 | — | — | — |
-| 2nd | +1 | +0 | +3 | +0 | Sneak attack +1d6 | 1 | — | — | — |
-| 3rd | +2 | +1 | +3 | +1 | Combat anticipation +1 | 2 | 0 | — | — |
-| 4th | +3 | +1 | +4 | +1 | Uncanny dodge, piercing insight +2 | 3 | 1 | — | — |
-| 5th | +3 | +1 | +4 | +1 | Sneak attack +2d6 | 3 | 2 | 0 | — |
-| 6th | +4 | +2 | +5 | +2 | Combat anticipation +2 | 3 | 3 | 1 | — |
-| 7th | +5 | +2 | +5 | +2 | Piercing insight +3 | 3 | 3 | 2 | 0 |
-| 8th | +6 | +2 | +6 | +2 | Hide in plain sight, sneak attack +3d6 | 3 | 3 | 3 | 1 |
-| 9th | +6 | +3 | +6 | +3 | Hyper-awareness | 3 | 3 | 3 | 2 |
-| 10th | +7 | +3 | +7 | +3 | Piercing insight +4, shadow in the night | 3 | 3 | 3 | 3 |
+| Base<br>Attack<br>Level | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +2 | +0 | Piercing insight |
+| 2nd | +1 | +0 | +3 | +0 | Sneak attack +1d6 |
 
-Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Craft, Decipher Script, Diplomacy, Disable Device, Disguise, Escape Artist, Forgery, Gather Information, Hide, Jump, Knowledge (nobility and royalty), Listen, Move Silently, Open Lock, Search, Sense Motive, Sleight of Hand, Spot, Tumble, Use Rope.
+| 3rd | +2 | +1 | +3 | +1 | Combat |
+| --- | --- | --- | --- | --- | --- |
+| 4th | +3 | +1 | +4 | +1 | Uncanny dodge, |
+| 5th | +3 | +1 | +4 | +1 | Sneak attack +2d6 |
+
+Spells per Day 1st 2nd 3rd 4th +1, speed reader, spells 0 — — — 1 — — —
+
+anticipation
+
+| 6th | +4 | +2 | +5 | +2 | Combat |
+| --- | --- | --- | --- | --- | --- |
+| 7th | +5 | +2 | +5 | +2 | Piercing insight |
+| 8th | +6 | +2 | +6 | +2 | Hide in plain sight, |
+| 9th | +6 | +3 | +6 | +3 | Hyper-awareness |
+| 10th | +7 | +3 | +7 | +3 | Piercing insight |
+
++1 2 0 — — piercing insight +2 3 1 — — 3 2 0 —
+
+| +2 | 3 | 3 | 1 | — |
+| --- | --- | --- | --- | --- |
+| +3<br>sneak attack +3d6 | 3<br>3 | 3<br>3 | 2<br>3 | 0<br>1 |
+|  | 3 | 3 | 3 | 2 |
+| +4, shadow in the night | 3 | 3 | 3 | 3 |
+
+anticipation
+
+Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Craft, Decipher Script, Diplomacy, Disable Device, Disguise,
+
+Knowledge
+
+Escape Artist, Forgery, Gather Information, Hide, Jump, Search, Sense Motive, Sleight of Hand, Spot, Tumble, Use Rope.
 
 Entry Requirements
 
 Skills: Decipher Script 4 ranks, Hide 8 ranks, Move Silently 8 ranks, Search 4 ranks, Sense Motive 4 ranks.
 
-Feats: Any two of the following: Alertness, Deceitful, Investigator, Negotiator, and Stealthy. Piercing Insight (Ex): Through strenuous training,
+Feats: Any two of the following: Alertness, Deceitful, Investigator, Negotiator, and Stealthy.
 
 Special: Must be a member of House Ebonmar.
 
 ### CLASS FEATURES
 
-An infiltrator gains abilities focused on both stealth and awareness, augmenting his job as a spy or saboteur. He slowly builds on this focus until he obtains an almost superhuman ability to observe and interpret the world around him. Additionally, he trains in the use of specific spells, also designed to aid in his primary goal of gathering secrets. While an infiltrator is certainly capable of using disguise and deceit to obtain his goals, his primary techniques are stealth-based; one has no need to lie when Sneak Attack (Ex): This ability, gained at 2nd level, one cannot be seen.
+An infiltrator gains abilities focused on both stealth and awareness, augmenting his job as a spy or saboteur. He slowly builds on this focus until he obtains an almost superhuman ability to observe and interpret the world around him. Additionally, he trains in the use of specific spells, also designed to aid in his primary goal of gathering secrets. While an infiltrator is certainly capable of using disguise and deceit to obtain his goals, his primary techniques are stealth-based; one has no need to lie when one cannot be seen.
 
 Weapon and Armor Proficiency: You gain no proficiency with any weapons or armor. If you are proficient with light armor, you can cast infiltrator spells while wearing light armor without incurring the normal chance for arcane spell failure. However, like any other arcane spellcaster, an infiltrator wearing medium or heavy armor or using a shield incurs the normal chance of arcane spell failure if the spell in question has a somatic component. A multiclass infiltrator still incurs the normal chance for arcane spell failure when casting arcane spells received from other classes.
 
-Spells: Starting at 2nd level, you gain the ability to cast a small number of arcane spells. To cast an infiltrator spell, you must have an Intelligence score of at least 10 + the spell’s level, so if you have an Intelligence of 10 or lower, you cannot cast these spells. Bonus spells are based on Intelligence, and saving throws against these spells have a DC of 10 + spell level + your Intelligence modifier. When you get 0 spells per day of a given level (for instance 1st-level spells for 1st level), you gain only the bonus spells to which you would be entitled based by +1 for every three levels you advance past 1st level in the prestige class (+1 at 1st level, +2 at 4th level, +3 at 7th level, and +4 at 10th level).
+Spells: Starting at 2nd level, you gain the ability to cast a small number of arcane spells. To cast an infiltrator spell, you must have an Intelligence score of at least 10 + the spell’s level, so if you have an Intelligence of 10 or lower, you cannot cast these spells. Bonus spells are based on Intelligence, and saving throws against these spells have a DC of 10 + spell level + your Intelligence modifier. When you get 0 spells per day of a given level (for instance 1st-level spells for 1st level), you gain only the bonus spells to which you would be entitled based
 
-Speed Reader (Ex): You have learned to interpret text at a rapid rate. You can read a single page of text as a full-round action. This applies even to text read with
-
-Combat Anticipation (Ex): Beginning at 3rd level, your ability to effectively observe the world around you allows you to respond more swiftly to danger. You gain a +1 dodge bonus to Armor Class, and a +1 bonus on both Reflex saves and initiative checks. These bonuses increase to +2 at 6th level. The bonuses to AC and Reflex saves come in part because you read the
-
-only against humanoids, monstrous humanoids, and giants. Other creatures are too anatomically different for you to easily anticipate their intentions. This ability functions only when you are wearing light or
-
-Uncanny Dodge (Ex): At 4th level, you cannot be caught flat-footed and react to danger before your senses would normally allow you to do so. This ability functions like the barbarian ability of the same name (PH 26). If you already have uncanny dodge from some
+(nobility and royalty), Listen, Move Silently, Open Lock,
 
 on your Intelligence score for that spell level. Your spell list appears below. You prepare and cast spells just as a wizard does.
 
-you learn to more effectively observe the world surrounding you. At 1st level, you gain a +1 bonus on Search, Sense Motive, and Spot checks. These bonuses increase
+Piercing Insight (Ex): Through strenuous training, you learn to more effectively observe the world surrounding you. At 1st level, you gain a +1 bonus on Search, Sense Motive, and Spot checks. These bonuses increase by +1 for every three levels you advance past 1st level in the prestige class (+1 at 1st level, +2 at 4th level, +3 at 7th level, and +4 at 10th level).
 
-comprehend languages, or through the use of the Decipher Script spell.
+Speed Reader (Ex): You have learned to interpret text at a rapid rate. You can read a single page of text as a full-round action. This applies even to text read with comprehend languages, or through the use of the Decipher Script spell.
 
-is like the rogue ability of the same name (PH 50). The extra damage increases by 1d6 at 5th level and again at 8th level. If you get a sneak attack bonus from another source (such as rogue levels), the bonuses on damage stack.
+Sneak Attack (Ex): This ability, gained at 2nd level, is like the rogue ability of the same name (PH 50). The extra damage increases by 1d6 at 5th level and again at 8th level. If you get a sneak attack bonus from another source (such as rogue levels), the bonuses on damage stack.
 
-intentions of your foe. Thus, you gain those bonuses
+Combat Anticipation (Ex): Beginning at 3rd level, your ability to effectively observe the world around you allows you to respond more swiftly to danger. You gain a +1 dodge bonus to Armor Class, and a +1 bonus on both Reflex saves and initiative checks. These bonuses increase to +2 at 6th level. The bonuses to AC and Reflex saves come in part because you read the intentions of your foe. Thus, you gain those bonuses only against humanoids, monstrous humanoids, and giants. Other creatures are too anatomically different for you to easily anticipate their intentions. This ability functions only when you are wearing light or no armor.
 
-no armor.
+Uncanny Dodge (Ex): At 4th level, you cannot be caught flat-footed and react to danger before your senses would normally allow you to do so. This ability functions like the barbarian ability of the same name (PH 26). If you already have uncanny dodge from some
 
 other source, you instead gain improved uncanny dodge at this level.
 
@@ -2935,35 +2995,41 @@ Duties: Members must keep all details of the guild secret from nonmembers. They 
 
 endeavor. Finally, she must pay to the guild 15% of all profits made from criminal activities, on top of her monthly dues.
 
-Favored Benefits: The guild provides access to the black market and stolen goods. A member can obtain Unlike other guilds, gladiatorial stables do not require many goods for a discount, in any city where the guild maintains a presence. The chance of finding a specific discounted item is a flat 85% for mundane items, 50% for minor magic items, 25% for medium magic items, Associated Classes: Barbarian, cleric, fighter, hexand 10% for major magic items. If they are available, mundane items can be purchased for a 10% discount, while magic items are discounted 5%. Note that these Associated Skills: Balance, Climb, Heal, Intimidate, items are stolen or contraband, and a PC caught with an identifiably stolen item on his person could be arrested Duties: The stable earns 30% of a gladiator’s purse per and charged.
+Favored Benefits: The guild provides access to the black market and stolen goods. A member can obtain many goods for a discount, in any city where the guild maintains a presence. The chance of finding a specific discounted item is a flat 85% for mundane items, 50% for minor magic items, 25% for medium magic items, and 10% for major magic items. If they are available, mundane items can be purchased for a 10% discount, while magic items are discounted 5%. Note that these items are stolen or contraband, and a PC caught with an identifiably stolen item on his person could be arrested and charged.
 
-Sample Contact: Colben Shey (human bard 5). Through a combination of clever lies, forgeries, and a group of “witnesses” he keeps available at all times, Colben can provide an airtight alibi for the PC, insisting that he was in one place when he was actually in another. Favored Benefits: So long as the privilege is not Once every 4 months.
+Sample Contact: Colben Shey (human bard 5). Through a combination of clever lies, forgeries, and a group of “witnesses” he keeps available at all times, Colben can provide an airtight alibi for the PC, insisting that he was in one place when he was actually in another. Once every 4 months.
 
 ### GLADIATORIAL STABLES
 
-Many cities have arenas where gladiators battle it out—against one another or against various fearsome Sample Contact: Albrechd Bearer (human cleric 5). beasts—for the entertainment of the masses. While many gladiators are slaves, free fighters also participate in public matches. A gladiatorial stable is a small guild, usually consisting of a number of gladiators, support staff such as healers and trainers, and an owner or manager. Some arenas do not accept free fighters who do not GOVERNMENT GUILDS belong to an established stable. Even if they do, stable managers often have the contacts and clout to arrange better and more profitable fights. A reputable gladiatorial stable provides free healing to its members (at least for injuries sustained in the arena), arranges matches between foes, and offers to invest a gladiator’s profits in
+Many cities have arenas where gladiators battle it out—against one another or against various fearsome beasts—for the entertainment of the masses. While many gladiators are slaves, free fighters also participate in public matches. A gladiatorial stable is a small guild, usually consisting of a number of gladiators, support staff such as healers and trainers, and an owner or manager. Some arenas do not accept free fighters who do not belong to an established stable. Even if they do, stable managers often have the contacts and clout to arrange better and more profitable fights. A reputable gladiatorial stable provides free healing to its members (at least for injuries sustained in the arena), arranges matches between foes, and offers to invest a gladiator’s profits in other enterprises if the gladiator so chooses. It can also provide most nonmagical equipment a gladiator might request, though he can usually use such items only in the arena, not on outside adventures.
 
-### PROFITS IN THE ARENA
+Unlike other guilds, gladiatorial stables do not require monthly dues. They make their profits on fees from the gladiators’ matches (and from betting on the side, of course).
 
-On average, assume that the purse for a given gladiatorial match is roughly equal to the value of treasure that would normally be gained for a fight of that Encounter Level (DMG 51). Use the EL of the tougher side, if the two sides are mismatched. For instance, if two 5th-level gladiators (EL 7) face off against an 8th-level gladiator, the purse for the fight averages 3,400 gp—the standard treasure for an EL 8 encounter. Again, this is an average. Precise monies vary depending on the size of the crowd, the popularity of the fighters, and so on. To determine the exact amount of the purse, assume a base of 80% of the above value, and add 2d20%. This gives you a range of 82% to 120% of the standard value for that EL. Note that the gladiators themselves don’t see much of that money. The arena takes an average of 40% off the top from each
+Associated Classes: Barbarian, cleric, fighter, hexblade (Complete Warrior), monk, ranger, rogue, scout (Complete Adventurer), warrior.
 
-other enterprises if the gladiator so chooses. It can also provide most nonmagical equipment a gladiator might request, though he can usually use such items only in the arena, not on outside adventures.
+Associated Skills: Balance, Climb, Heal, Intimidate, Jump, Perform, Tumble.
 
-monthly dues. They make their profits on fees from the gladiators’ matches (and from betting on the side, of course).
+Duties: The stable earns 30% of a gladiator’s purse per match (see sidebar). Members must fight in the local arena at least once a week, unless they have a solid excuse, or else risk expulsion from the stable (or at least additional financial penalties on their subsequent matches, to make up for the loss).
 
-blade (Complete Warrior), monk, ranger, rogue, scout (Complete Adventurer), warrior.
+Favored Benefits: So long as the privilege is not abused, the stable heals a gladiator of injuries suffered outside the arena as well as within. Additionally, in one out of every four matches, the stable takes only 20% of the purse, rather than 30%.
 
-Jump, Perform, Tumble.
+Sample Contact: Albrechd Bearer (human cleric 5). Albrechd will cast a single enhancing spell—such as aid or bull’s strength—on the PC before a match (something that is officially frowned upon unless cleared ahead of time). Once every 4 months.
 
-match (see sidebar). Members must fight in the local arena at least once a week, unless they have a solid excuse, or else risk expulsion from the stable (or at least additional financial penalties on their subsequent matches, to make up for the loss).
-
-abused, the stable heals a gladiator of injuries suffered outside the arena as well as within. Additionally, in one out of every four matches, the stable takes only 20% of the purse, rather than 30%.
-
-Albrechd will cast a single enhancing spell—such as aid or bull’s strength—on the PC before a match (something that is officially frowned upon unless cleared ahead of time). Once every 4 months.
+### GOVERNMENT GUILDS
 
 Government guilds are unusual in that they blur the line between municipal and private organizations. Many cities lack such guilds—government employees simply work at the behest of their ruler or the city itself. In regions where government guilds do exist, they take one of three forms.
 
-match, and the stable takes another 30%, leaving a mere 30% to be split among the various fighters on the winning side. So why become a gladiator? Because while an adventurer battling monsters might earn much more from a single treasure hoard, he has no guarantee of ever finding a monster, or of that monster possessing treasure. A gladiator knows that he will see a profit if he wins. Further, the gladiator knows that healing is available to him if he survives the match. Finally, popular gladiators can often earn money on the side by betting on themselves or by hiring themselves out as bodyguards. A gladiator who does not belong to a stable lacks the influence and contacts to arrange fights as lucrative as one who does. Such a gladiator earns a purse of only half the normal amount (before the arena takes its cut), receives no free healing or room and board, and must provide his own equipment.
+### PROFITS IN THE ARENA
+
+On average, assume that the purse for a given gladiatorial match is roughly equal to the value of treasure that would normally be gained for a fight of that Encounter Level (DMG 51). Use the EL of the tougher side, if the two sides are mismatched. For instance, if two 5th-level gladiators (EL 7) face off against an 8th-level gladiator, the purse for the fight averages 3,400 gp—the standard treasure for an EL 8 encounter.
+
+Again, this is an average. Precise monies vary depending on the size of the crowd, the popularity of the fighters, and so on. To determine the exact amount of the purse, assume a base of 80% of the above value, and add 2d20%. This gives you a range of 82% to 120% of the standard value for that EL.
+
+Note that the gladiators themselves don’t see much of that money. The arena takes an average of 40% off the top from each match, and the stable takes another 30%, leaving a mere 30% to be split among the various fighters on the winning side.
+
+So why become a gladiator? Because while an adventurer battling monsters might earn much more from a single treasure hoard, he has no guarantee of ever finding a monster, or of that monster possessing treasure. A gladiator knows that he will see a profit if he wins. Further, the gladiator knows that healing is available to him if he survives the match. Finally, popular gladiators can often earn money on the side by betting on themselves or by hiring themselves out as bodyguards.
+
+A gladiator who does not belong to a stable lacks the influence and contacts to arrange fights as lucrative as one who does. Such a gladiator earns a purse of only half the normal amount (before the arena takes its cut), receives no free healing or room and board, and must provide his own equipment.
 
 In the first form, there is literally no difference between the guild and the city department it represents. Everyone who works in that department is a guild member. The department itself is a guild in only the loosest sense of the word; it’s a portion of the city government that provides its members guildlike benefits. Government guilds of this sort do not require dues of their members, financing themselves instead through taxes and city monies. Characters who join such a guild can actually earn a regular (if relatively small) income, but are required to spend the bulk of their time working for the city and guild.
 
@@ -3613,37 +3679,39 @@ On a deeper level, one can become a formal member of a church by actually joinin
 
 As with other organizations, those who desire membership in a church must either have levels of an appropriate class or 4 ranks in an appropriate skill. In the case of churches, the associated classes are always the same: cleric, favored soul (Complete Arcane), and paladin. Associated skills for each type of church are
 
-given in the sections below. An individual who aspires to Finally, members (but not congregants) can acquire membership must also be a follower of the church’s god. In some instances, a church might make an exception Note that all skill benefits for church membership to the above requirements if an individual has other useful abilities. The Church of Boccob, for instance, might permit a powerful sorcerer to join because of his magical abilities. Similarly, the churches of martial gods, such as Heironeous or Hextor, might permit fighters, hexblades, and warriors to join even if they lack the DRAWBACKS OF MEMBERSHIP associated skills.
+given in the sections below. An individual who aspires to membership must also be a follower of the church’s god. In some instances, a church might make an exception to the above requirements if an individual has other useful abilities. The Church of Boccob, for instance, might permit a powerful sorcerer to join because of his magical abilities. Similarly, the churches of martial gods, such as Heironeous or Hextor, might permit fighters, hexblades, and warriors to join even if they lack the associated skills.
 
 A great number of churches require that all their members follow the same behavioral strictures as their clerics—in game terms, that they be within one step of their deity in alignment. Some churches have additional restrictions, such as an oath of secrecy (possibly enforced through spells such as mark of justice), a ceremony of allegiance, a quest or activity to prove one’s faith, and so forth.
 
-Not everyone joins a church for the same reason. Some are true believers who simply wish to serve their god in whatever way they can. Others see the church as a source of employment; they are faithful enough, but act primar- True members must devote a substantial amount of ily for money, not devotion. Still others see it as an easier or greater path to power than a career in politics.
+Not everyone joins a church for the same reason. Some are true believers who simply wish to serve their god in whatever way they can. Others see the church as a source of employment; they are faithful enough, but act primarily for money, not devotion. Still others see it as an easier or greater path to power than a career in politics.
 
 ### BENEFITS OF MEMBERSHIP
 
-Congregants in a church gain a +1 bonus on Diplomacy and Gather Information checks involving other congregants and members of the same church. Other members In addition, religious conflict is common in most D&D of their specific temple—but not other temples of the same church—have a starting attitude one step closer to helpful than they would normally have (PH 72).
+Congregants in a church gain a +1 bonus on Diplomacy and Gather Information checks involving other congregants and members of the same church. Other members of their specific temple—but not other temples of the same church—have a starting attitude one step closer to helpful than they would normally have (PH 72).
 
-Higher-ranking members of the church, such as priests or other church employees, gain a +2 bonus on CHURCH TYPES Diplomacy and Gather Information checks involving other members and congregants of the same church, and a +1 bonus on those checks involving worshipers of the same god who, for whatever reason, are not part of the local church. Additionally, so long as they remain members in good standing, they receive a 5% discount on any spells they hire other church members to cast. (This discount applies only to the cost of casting; the character must still provide the full value of any material The following entries categorize churches in extremely components.) Upon becoming a formal member of the church, a character gains one new contact.
+Higher-ranking members of the church, such as priests or other church employees, gain a +2 bonus on Diplomacy and Gather Information checks involving other members and congregants of the same church, and a +1 bonus on those checks involving worshipers of the same god who, for whatever reason, are not part of the local church. Additionally, so long as they remain members in good standing, they receive a 5% discount on any spells they hire other church members to cast. (This discount applies only to the cost of casting; the character must still provide the full value of any material components.) Upon becoming a formal member of the church, a character gains one new contact.
 
-### PRIEST OR CLERIC?
+Finally, members (but not congregants) can acquire the Favored feat (see page 61).
 
-It’s worth noting that not all priests must be clerics. A priest is defined as someone recognized by a church or temple as a religious leader, someone well versed in religious lore and capable of leading the faithful in prayer and services. Many priests are clerics or favored souls, of course. Others, however, are simply
+Note that all skill benefits for church membership stack with any benefits granted by membership in a religious guild or organization. So, however, do the various duties—possibly leaving a character very little free time.
 
-the Favored feat (see page 61).
-
-stack with any benefits granted by membership in a religious guild or organization. So, however, do the various duties—possibly leaving a character very little free time.
+### DRAWBACKS OF MEMBERSHIP
 
 In the case of congregants, membership in a church requires little more than regular (or at least occasional) participation in temple services and holidays, and that the individual not blatantly and publicly violate any religious precepts. Congregants are encouraged to volunteer either their money or their time, but the amounts are extremely modest. A congregant might be exiled from her temple—and thus, the larger church—if she grossly violates any religious precepts, if she utterly refuses to donate even the smallest bit of money or time, or if she completely ceases attending services.
 
-their time to performing church- and faith-related duties, often leaving them precious little time for anything else. Failure to perform these duties, or even the slightest hint of a member acting outside the precepts of the faith, can result in expulsion (or even execution, in the case of evil or extremist churches).
+True members must devote a substantial amount of their time to performing church- and faith-related duties, often leaving them precious little time for anything else. Failure to perform these duties, or even the slightest hint of a member acting outside the precepts of the faith, can result in expulsion (or even execution, in the case of evil or extremist churches).
 
-settings, and any member or congregant of a church might find herself a target for the enemies of her god.
+In addition, religious conflict is common in most D&D settings, and any member or congregant of a church might find herself a target for the enemies of her god.
+
+# CHURCH TYPES
 
 Churches are, if anything, even harder to divide into functional types than noble houses. Individual temples (and the church as a whole) vary widely from culture to culture and city to city, let alone between deities. The Church of Pelor in Blackwall is different than the Church of Pelor in Four Winds, for example, and both of them are markedly different than the Church of Erythnul in either city.
 
-broad terms, breaking them down by overall size and level of importance in a given region. The benefits and
+The following entries categorize churches in extremely broad terms, breaking them down by overall size and level of importance in a given region. The benefits and
 
-experts or other classes who are both faithful worshipers and scholars of the faith. This is particularly true in the EBERRON campaign setting, where clerics are actually in the minority among active priests, but applies in most other settings to a greater or lesser extent.
+### PRIEST OR CLERIC?
+
+It’s worth noting that not all priests must be clerics. A priest is defined as someone recognized by a church or temple as a religious leader, someone well versed in religious lore and capable of leading the faithful in prayer and services. Many priests are clerics or favored souls, of course. Others, however, are simply experts or other classes who are both faithful worshipers and scholars of the faith. This is particularly true in the EBERRON campaign setting, where clerics are actually in the minority among active priests, but applies in most other settings to a greater or lesser extent.
 
 requirements are equally broad, and DMs are encouraged to personalize the material for their own campaigns.
 
@@ -3727,25 +3795,31 @@ A local arcane guild, wizard school, or similar institution realizes that a part
 
 ### MERCHANT CARAVAN
 
-The majority of incoming caravans are small and unimportant enough that they don’t cause any particular impact on their surroundings. Occasionally, however, a caravan of such large size arrives that it disrupts the functioning RELIGIOUS FESTIVAL, MAJOR of all neighborhoods between the gate and the caravan district or the marketplace.
+The majority of incoming caravans are small and unimportant enough that they don’t cause any particular impact on their surroundings. Occasionally, however, a caravan of such large size arrives that it disrupts the functioning of all neighborhoods between the gate and the caravan district or the marketplace.
 
 ### MILITARY DRILL
 
 The local militia or city watch occasionally runs drills and practices maneuvers, to ensure readiness in the event of invasion, monster attacks, social uprisings, and other disasters. Sometimes the military closes down portions of the city for these drills; at other times, it conducts the exercises in the midst of the populace.
 
-### RELIGIOUS FESTIVAL, MINOR PARADE OR NOBLE/ROYAL PROCESSION
+### PARADE OR NOBLE/ROYAL PROCESSION
 
-To celebrate a holiday or great victory, a coronation or a wedding—or simply to be seen by the populace—many nobles and royals take part in massive processions that wind through city streets. These might consist solely of REPAIR AND RECONSTRUCTION the noble, his retinue, and his guards, or they might be much larger parades, replete with musicians, jugglers and other performers, and perhaps even animals. Although
+To celebrate a holiday or great victory, a coronation or a wedding—or simply to be seen by the populace—many nobles and royals take part in massive processions that wind through city streets. These might consist solely of the noble, his retinue, and his guards, or they might be much larger parades, replete with musicians, jugglers and other performers, and perhaps even animals. Although
 
-Activity in the city grinds to a halt when the king makes an appearance ceremony, large feasts, long lines for access to priests or temples, and perhaps even demonstrations of faith and divine magic. A major religious festival can shut down an entire city for a day, if the church holding it is sufficiently large.
+Activity in the city grinds to a halt many citizens love the spectacle of a procession, it completely disrupts business and daily life in those districts through which it passes.
 
-many citizens love the spectacle of a procession, it completely disrupts business and daily life in those districts through which it passes.
+### RELIGIOUS FESTIVAL, MAJOR
 
-A major religious festival is a citywide affair. Staged by a dominant church, or at least a large independent one, such a festival might involve religious processions, people taking the day off work for prayer or
+A major religious festival is a citywide affair. Staged by a dominant church, or at least a large independent one, such a festival might involve religious processions, people taking the day off work for prayer or ceremony, large feasts, long lines for access to priests or temples, and perhaps even demonstrations of faith and divine magic. A major religious festival can shut down an entire city for a day, if the church holding it is sufficiently large.
+
+### RELIGIOUS FESTIVAL, MINOR
 
 A minor festival might contain all the trappings of a major one, but it isn’t large enough to have a citywide impact. It might result in one or more districts shutting down, however.
 
+### REPAIR AND RECONSTRUCTION
+
 In the wake of a disaster, city personnel and private workers move in to rebuild structures that have been damaged or destroyed. Even without a catastrophe
+
+when the king makes an appearance
 
 to create the situation, roads need replacement cobblestones, and buildings require upkeep and maintenance. A large repair crew might shut down an entire street or at least occupy enough space to impede both carriages and foot traffic.
 
@@ -5060,7 +5134,7 @@ Druids: acolyte, adventurer, adviser, bounty hunter, cultist, herbalist, hermit,
 
 Fighters: adventurer, assassin, bandit, bodyguard, bounty hunter, champion, city guard, freedom fighter,
 
-gladiator, knight, lord, mercenary, officer, soldier, templar, CITY LOCATIONS thug, trainer.
+gladiator, knight, lord, mercenary, officer, soldier, templar, thug, trainer.
 
 Monks: acolyte, adventurer, adviser, assassin, bodyguard, cenobite, city guard, cultist, hermit, high priest, officer, priest, trainer.
 
@@ -5068,7 +5142,7 @@ Paladins: adventurer, adviser, champion, justiciar, knight, lord, soldier, templ
 
 Rangers: adventurer, bandit, bodyguard, bounty hunter, freedom fighter, mercenary, scout, soldier, templar, trainer.
 
-Rogues: adventurer, ambassador, assassin, bandit, burglar, crime lord, cultist, cutpurse, diplomat, freedom Apples and Oranges: This unassuming little store fighter, mayor, security consultant, scout, spy, thug, trapmaker, troubleshooter.
+Rogues: adventurer, ambassador, assassin, bandit, burglar, crime lord, cultist, cutpurse, diplomat, freedom fighter, mayor, security consultant, scout, spy, thug, trapmaker, troubleshooter.
 
 Sorcerers: adventurer, adviser, alchemist, assassin, battlecaster, bodyguard, cabalist, court wizard, cultist, fortuneteller, magic item dealer, spellcaster for hire, tutor.
 
@@ -5080,19 +5154,25 @@ Aristocrats: ambassador, bureaucrat, chancellor, diplomat, diplomatic aide, knig
 
 Commoners: apprentice, artisan, barkeep, farmer, fisher, innkeeper, journeyman, maintenance worker, merchant, servant, serving staff, shopkeeper.
 
-Experts: acrobat, actor, apprentice, artisan, barkeep, buffoon, bureaucrat, caravan leader, diplomat, fisher, innkeeper, jester, juggler, journeyman, magic item dealer, Catch of the Day: The proprietor of the best seafood merchant, minstrel, professional, sage, scholar, scribe, serving staff, shopkeeper, student, tutor.
+Experts: acrobat, actor, apprentice, artisan, barkeep, buffoon, bureaucrat, caravan leader, diplomat, fisher, innkeeper, jester, juggler, journeyman, magic item dealer, merchant, minstrel, professional, sage, scholar, scribe, serving staff, shopkeeper, student, tutor.
 
 Warriors: bandit, bodyguard, city guard, mercenary, soldier, templar, thug, trainer.
 
-COMMONER OR EXPERT? her family teaches her. The child of a farmer learns Profession Is the blacksmith on Winding Way a commoner or an expert? In (farmer) and Handle Animal, takes Skill Focus (Profession), game terms, it makes no difference insofar as the smith’s abil- and tends his parents’ farm his whole life. An expert’s child has ity to make items from iron is concerned; a commoner and an more money available and receives a better education—not expert of the same level probably have the same skill ranks in necessarily a formal education, but enough to master many Craft. In terms of the game world, commoners are more often more skills. menial laborers than master artisans. In a small village, the only blacksmith might be a commoner, but with little opportunity to made up of commoners, not experts. Cities represent the largadvance in level, a commoner can’t compete in a big city with est concentrations of noncommoners in the world, but even plenty of expert blacksmiths. The blacksmith who is a true expert in a bustling metropolis teeming with PC-classed characters, might have commoner apprentices and a number of other com- experts, and aristocrats, commoners still make up the majority moners who tend his forge and carry his firewood. of the population. Remember this statistic when placing experts The difference between commoners and experts lies primarily and other NPCs in your city, and don’t be afraid to make the in education and opportunity. A person born into a commoner majority of NPCs your players encounter commoners. After all, family rarely becomes an expert, and hardly ever learns skills— most craftspeople don’t need six skills—one is enough to make even specific Craft or Profession skills—other than those that a living.
+### CITY LOCATIONS
 
 Once armed with an idea as to the sorts of races, classes, and vocations found in his city, the DM must then put it all into context. This section provides a sampling of locations that can help make even the most basic sites—blacksmiths, curio shops, restaurants, tanneries, town halls, and more—come to life and stick in players’ minds. Most of the information provided under each entry is available to PCs with a successful DC 15 Knowledge (local) or DC 20 Knowledge (history) check, depending on the particular piece of information.
 
-began as a simple produce stand that mainly sold, as one can imagine, apples and oranges. But when the stand’s owner, Dora-lae Underhill (N female gnome adept1/commoner3) started making a habit of engaging passersby in conversation, an unusual thing happened. What started with casual comments about the quality of others’ purchases turned swiftly into an open-ended dialog with her community. People would bring goods to Dora-lae’s stand, where she would provide detailed appraisals of the products’ age, quality, and craftsmanship—including precise estimations as to when the products would break down or go bad and suggestions for alternate purchases—all in a matter of seconds. And all they’d have to do by way of recompense was to buy a piece of fruit or two. Dora-lae’s advice was so sound, and her knowledge of the design of things so innate, that she eventually decided to start charging for it. She opened a store she called Apples and Oranges, where people could come to compare products in a knowledgeable, unbiased way. And, of course, to buy fruit.
+Apples and Oranges: This unassuming little store began as a simple produce stand that mainly sold, as one can imagine, apples and oranges. But when the stand’s owner, Dora-lae Underhill (N female gnome adept1/commoner3) started making a habit of engaging passersby in conversation, an unusual thing happened. What started with casual comments about the quality of others’ purchases turned swiftly into an open-ended dialog with her community. People would bring goods to Dora-lae’s stand, where she would provide detailed appraisals of the products’ age, quality, and craftsmanship—including precise estimations as to when the products would break down or go bad and suggestions for alternate purchases—all in a matter of seconds. And all they’d have to do by way of recompense was to buy a piece of fruit or two. Dora-lae’s advice was so sound, and her knowledge of the design of things so innate, that she eventually decided to start charging for it. She opened a store she called Apples and Oranges, where people could come to compare products in a knowledgeable, unbiased way. And, of course, to buy fruit.
 
-restaurant in town knows that there are really only two types of city restaurateur: The ones who want to make good impressions, and the ones who want to make good food. Chef Trumblek (LN male half-orc fighter
+Catch of the Day: The proprietor of the best seafood restaurant in town knows that there are really only two types of city restaurateur: The ones who want to make good impressions, and the ones who want to make good food. Chef Trumblek (LN male half-orc fighter
 
-All that said, the majority of the humanoid population is
+### COMMONER OR EXPERT?
+
+Is the blacksmith on Winding Way a commoner or an expert? In game terms, it makes no difference insofar as the smith’s ability to make items from iron is concerned; a commoner and an expert of the same level probably have the same skill ranks in Craft. In terms of the game world, commoners are more often menial laborers than master artisans. In a small village, the only blacksmith might be a commoner, but with little opportunity to advance in level, a commoner can’t compete in a big city with plenty of expert blacksmiths. The blacksmith who is a true expert might have commoner apprentices and a number of other commoners who tend his forge and carry his firewood.
+
+The difference between commoners and experts lies primarily in education and opportunity. A person born into a commoner family rarely becomes an expert, and hardly ever learns skills— even specific Craft or Profession skills—other than those that her family teaches her. The child of a farmer learns Profession (farmer) and Handle Animal, takes Skill Focus (Profession), and tends his parents’ farm his whole life. An expert’s child has more money available and receives a better education—not necessarily a formal education, but enough to master many more skills.
+
+All that said, the majority of the humanoid population is made up of commoners, not experts. Cities represent the largest concentrations of noncommoners in the world, but even in a bustling metropolis teeming with PC-classed characters, experts, and aristocrats, commoners still make up the majority of the population. Remember this statistic when placing experts and other NPCs in your city, and don’t be afraid to make the majority of NPCs your players encounter commoners. After all, most craftspeople don’t need six skills—one is enough to make a living.
 
 2/commoner 3) has always considered himself one of the latter, and if the popularity of his business is any indicator, he’s done so to his credit. Although the Catch of the Day doesn’t boast a prime location or the prettified decorations of its many competitors, the food is superb and prices are set to accommodate purses of every size. The result is a dining experience that’s hard to beat. Even the atmosphere is more pleasant than it might otherwise be, given its location, since most regulars know that causing trouble is liable to bring the six-foot-seven-inch, 285-pound Trumblek out of the kitchen, meat cleaver in hand. And nobody wants that.
 

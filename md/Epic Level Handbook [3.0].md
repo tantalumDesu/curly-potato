@@ -1,3 +1,7 @@
+### Appendix I: Epic NPCs of Faerûn . .291
+
+### Appendix II: Epic NPCs
+
 # Introduction
 
 The rules in the DUNGEONS & DRAGONS® core rulebooks are not enough for you. Your game promises more than what the rules can contain. Your plots run deeper and your imagination burns stronger. Twenty levels of power are too few, character options are too limited, and the monsters are too weak. Until now.
@@ -2869,21 +2873,21 @@ Benefit: You may cast all 0-, 1st-, 2nd-, and 3rd-level spells as silent spells 
 
 Special: You can gain this feat multiple times. Each time you take the feat, the spells of your next three lowest spell levels can now be silenced with no adjustment to their spell slots. Thus, a wizard who took this feat twice could cast his 0- through 6th-level spells as silent spells with no adjustment to their spell slots.
 
-This feat doesn't increase the casting time for those spells that normally become full-round actions when cast in metamagic form (including sorcerer spells and Blinding Speed [Epic] spontaneously cast spells, such as a good cleric's cure spells). However, since bard spells can't be enhanced Prerequisite: Dex 25. with the Silent Spell feat, they can't be affected by this Benefit: You can act as if hasted for 5 rounds each day. feat either.
+This feat doesn't increase the casting time for those spells that normally become full-round actions when cast in metamagic form (including sorcerer spells and spontaneously cast spells, such as a good cleric's cure spells). However, since bard spells can't be enhanced with the Silent Spell feat, they can't be affected by this feat either.
 
-Automatic Still Spell [Epic] Special: You can gain this feat multiple times. Each You can cast any of your lesser spells without gestures.
+Automatic Still Spell [Epic] You can cast any of your lesser spells without gestures.
 
 Prerequisites: Still Spell, Spellcraft 27 ranks, ability to cast 9th-level arcane or divine spells.
 
-Benefit: You may cast all 0-, 1st-, 2nd-, and 3rd-level Bonus Domain [Epic] spells as stilled spells without using higher-level spell slots. Prerequisites: Wis 21, ability to cast 9th-level divine
+Benefit: You may cast all 0-, 1st-, 2nd-, and 3rd-level spells as stilled spells without using higher-level spell slots.
 
 Special: You can gain this feat multiple times. Each time you take the feat, the spells of your next three lowest spell levels can now be stilled with no adjustment to their spell slots. Thus, a wizard who took this feat twice could still his 0- through 6th-level spells with no adjustment to their spell slots.
 
-This feat doesn't increase the casting time for those spells that normally become full-round actions when Bulwark of Defense [Epic] cast in metamagic form (including bard spells, sorcerer Prerequisites: Con 25, defensive stance 3/day. spells, and spontaneously cast spells, such as a good Benefit: Your defensive stance bonuses increase to +4 cleric's cure spells).
+This feat doesn't increase the casting time for those spells that normally become full-round actions when cast in metamagic form (including bard spells, sorcerer spells, and spontaneously cast spells, such as a good cleric's cure spells).
 
-Bane of Enemies [Epic] Your attacks deal great damage to your favored enemies. Chaotic Rage [Epic]
+Bane of Enemies [Epic] Your attacks deal great damage to your favored enemies.
 
-Prerequisites: Wilderness Lore 24 ranks, five or more favored enemies (as the ranger class feature). Prerequisites: Rage 5/day, chaotic alignment.
+Prerequisites: Wilderness Lore 24 ranks, five or more favored enemies (as the ranger class feature).
 
 Benefit: Any weapon you wield against one of your favored enemies is treated as a bane weapon for that creature type (thus, its enhancement bonus is increased by +2 and it deals +2d6 points of damage). This ability doesn't stack with similar abilities (for instance, if the weapon is already a bane weapon).
 
@@ -2891,7 +2895,7 @@ Beast Companion [Wild] [Epic] You can befriend a beast.
 
 Prerequisites: Beast Wild Shape, Knowledge (nature) 24 ranks, wild shape 6/day.
 
-Benefit: As the druid's animal companion ability, except that when you use animal friendship, the spell also
+Benefit: As the druid's animal companion ability, except that when you use animal friendship, the spell also applies to beasts. Despite the greater intelligence of beasts, companion beasts will not submit to tasks (or perform “tricks”) that animals cannot accomplish. At most, you can have beast and animal companions whose combined HD are not more than twice your caster level.
 
 Beast Wild Shape [Wild] [Epic] You can wild shape into beast form.
 
@@ -2899,27 +2903,31 @@ Prerequisites: Knowledge (nature) 24 ranks, wild shape 6/day.
 
 Benefit: You can use your normal wild shape ability to take the form of a beast. The size limitation is the same as your limitation on animal size. You gain any extraordinary abilities of the beast whose form you take.
 
+Blinding Speed [Epic] You can trigger short bursts of great speed.
+
+Prerequisite: Dex 25.
+
+Benefit: You can act as if hasted for 5 rounds each day. The duration of the effect need not be consecutive rounds. Activating this power is a free action.
+
+Special: You can gain this feat multiple times. Each time you take the feat, it grants an additional 5 rounds of haste per day.
+
+Bonus Domain [Epic] You have access to one additional domain of spells.
+
+Prerequisites: Wis 21, ability to cast 9th-level divine spells.
+
 Benefit: Choose an additional domain from your deity's domain list. You now have access to that domain's spells and granted powers as normal for your domain spells.
 
-Special: You can gain this feat multiple times. Each
+Special: You can gain this feat multiple times. Each time you take the feat, it applies to a different domain.
 
-applies to beasts. Despite the greater intelligence of beasts, companion beasts will not submit to tasks (or perform “tricks”) that animals cannot accomplish. At most, you can have beast and animal companions whose combined HD are not more than twice your caster level.
+Bulwark of Defense [Epic]
 
-You can trigger short bursts of great speed.
+Prerequisites: Con 25, defensive stance 3/day.
 
-The duration of the effect need not be consecutive rounds. Activating this power is a free action.
+Benefit: Your defensive stance bonuses increase to +4 Strength, +6 Constitution, +4 resistance bonus on all saves, and +6 dodge bonus to AC.
 
-time you take the feat, it grants an additional 5 rounds of haste per day.
+Chaotic Rage [Epic] Your rage is particularly damaging to lawful creatures.
 
-You have access to one additional domain of spells.
-
-spells.
-
-time you take the feat, it applies to a different domain.
-
-Strength, +6 Constitution, +4 resistance bonus on all saves, and +6 dodge bonus to AC.
-
-Your rage is particularly damaging to lawful creatures.
+Prerequisites: Rage 5/day, chaotic alignment.
 
 Benefit: Any weapon you wield while in a rage is treated as a chaotic weapon (it deals +2d6 points of damage against creatures of lawful alignment). This ability does not stack with similar abilities (for instance, if the weapon is already a chaotic weapon).
 
@@ -3069,27 +3077,27 @@ For example, an enhanced fireball has a damage cap of 20d6 (rather than 10d6). A
 
 This feat has no effect on spells that don't specifically deal a number of dice of damage equal to your level or half your level, even if the spell's effect is largely dictated by your level. Thus, it has no effect on magic missile (even though your level indicates how many missiles you fire),
 
-Melf's acid arrow (even though your level indicates how Normal: Without this feat, you must use Table 2–25: many rounds the acid deals damage), or produce flame (even though you add your level to the base 1d4 damage dealt).
+Melf's acid arrow (even though your level indicates how many rounds the acid deals damage), or produce flame (even though you add your level to the base 1d4 damage dealt).
 
-Normal: Without this feat, use the damage dice caps indicated in the spell's description. Epic Prowess [Epic]
+Normal: Without this feat, use the damage dice caps indicated in the spell's description.
 
-Special: You may gain this feat multiple times. Each time you select this feat, the damage cap increases by 10 Benefit: Gain a +1 bonus on all attacks. dice or 5 dice, as appropriate to the spell, and the Special: A character can gain this feat multiple times. enhanced spell takes up a spell slot an additional four levels higher (thus, a twice-enhanced fireball would be an 11th-level spell). Epic Reflexes [Epic]
+Special: You may gain this feat multiple times. Each time you select this feat, the damage cap increases by 10 dice or 5 dice, as appropriate to the spell, and the enhanced spell takes up a spell slot an additional four levels higher (thus, a twice-enhanced fireball would be an 11th-level spell).
 
-Epic Dodge [Epic] Benefit: You gain a +4 bonus on all Reflex saving throw. You are able to evade attacks with exceptional agility.
+Epic Dodge [Epic] You are able to evade attacks with exceptional agility.
 
-Prerequisites: Dex 25, Dodge, Tumble 30 ranks, im- Epic Reputation [Epic] proved evasion, defensive roll class feature.
+Prerequisites: Dex 25, Dodge, Tumble 30 ranks, improved evasion, defensive roll class feature.
 
-Benefit: Once per round, when struck by an attack from an opponent you have designated as the object of Benefit: You gain a +4 bonus on Bluff, Diplomacy, your dodge, you may automatically avoid all damage from the attack.
+Benefit: Once per round, when struck by an attack from an opponent you have designated as the object of your dodge, you may automatically avoid all damage from the attack.
 
-Epic Skill Focus [Epic] Epic Endurance [Epic] You are capable of legendary feats of stamina.
+Epic Endurance [Epic] You are capable of legendary feats of stamina.
 
-Prerequisites: Con 25, Endurance. Prerequisite: 20 ranks in the skill selected.
+Prerequisites: Con 25, Endurance.
 
-Benefit: Whenever you make a check for performing a Benefit: You gain a +10 bonus on all skill checks with physical action that extends over a period of time (running, swimming, holding your breath, and so on), you get Special: You can gain this feat multiple times. Its a +10 bonus on the check.
+Benefit: Whenever you make a check for performing a physical action that extends over a period of time (running, swimming, holding your breath, and so on), you get a +10 bonus on the check.
 
-Epic Fortitude [Epic] You have tremendously high fortitude. Epic Speed [Epic]
+Epic Fortitude [Epic] You have tremendously high fortitude.
 
-Benefit: You gain a +4 bonus on all Fortitude saving throws. Prerequisites: Dex 21, Run.
+Benefit: You gain a +4 bonus on all Fortitude saving throws.
 
 Epic Inspiration [Epic] Your bardic music provides greater inspiration than normally possible.
 
@@ -3099,13 +3107,41 @@ Benefit: All bonuses granted by your bardic music inspiration abilities are doub
 
 Special: A character can gain this feat multiple times. Its effects stack. Remember that two doublings equals a tripling, and so forth.
 
-Epic Leadership [Epic] *This feat is presented in the Nonepic Feats section at You attract more powerful cohorts and followers than normally possible.
+Epic Leadership [Epic] You attract more powerful cohorts and followers than normally possible.
 
-Prerequisites: Cha 25, Leadership, Leadership score 25. Epic Spell Penetration [Epic]
+Prerequisites: Cha 25, Leadership, Leadership score 25.
 
 Benefit: You attract a cohort and followers as shown on Table 1–33: Epic Leadership.
 
-items or nonpermanent magical effects.
+Normal: Without this feat, you must use Table 2–25: Leadership in the DUNGEON MASTER's Guide to determine your cohort and followers.
+
+Epic Prowess [Epic] You gain great skill in combat.
+
+Benefit: Gain a +1 bonus on all attacks.
+
+Special: A character can gain this feat multiple times. Its effects stack.
+
+Epic Reflexes [Epic] You have tremendously fast reflexes.
+
+Benefit: You gain a +4 bonus on all Reflex saving throw.
+
+Epic Reputation [Epic] Your reputation provides great bonuses on interactions with others.
+
+Benefit: You gain a +4 bonus on Bluff, Diplomacy, Gather Information, Intimidate, and Perform checks.
+
+Epic Skill Focus [Epic] Choose a skill, such as Move Silently. You have a legendary knack with that skill.
+
+Prerequisite: 20 ranks in the skill selected.
+
+Benefit: You gain a +10 bonus on all skill checks with that skill.
+
+Special: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a different skill.
+
+Epic Speed [Epic] You can move much more quickly than a normal person
+
+Prerequisites: Dex 21, Run.
+
+Benefit: Your speed increases by 30 feet. This benefit does not stack with increased speed granted by magic items or nonpermanent magical effects.
 
 Special: This feat only functions when you are wearing medium armor, light armor, or no armor.
 
@@ -3115,35 +3151,11 @@ Prerequisites: Greater Spell Focus* and Spell Focus in the school selected, abil
 
 Benefit: Add +6 to the Difficulty Class for all saving throws against spells from the school of magic you select to focus on. This overlaps (does not stack with) the > bonuses from Spell Focus and Greater Spell Focus.
 
-Special: You can gain this feat multiple times. Its
+Special: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a different school of magic.
 
-Leadership in the DUNGEON MASTER's Guide to determine your cohort and followers.
+*This feat is presented in the Nonepic Feats section at the end of this chapter.
 
-You gain great skill in combat.
-
-Its effects stack.
-
-You have tremendously fast reflexes.
-
-Your reputation provides great bonuses on interactions with others.
-
-Gather Information, Intimidate, and Perform checks.
-
-Choose a skill, such as Move Silently. You have a legendary knack with that skill.
-
-that skill.
-
-effects do not stack. Each time you take the feat, it applies to a different skill.
-
-You can move much more quickly than a normal person
-
-Benefit: Your speed increases by 30 feet. This benefit does not stack with increased speed granted by magic
-
-effects do not stack. Each time you take the feat, it applies to a different school of magic.
-
-the end of this chapter.
-
-Your spells are tremendously potent, breaking through spell resistance with ease.
+Epic Spell Penetration [Epic] Your spells are tremendously potent, breaking through spell resistance with ease.
 
 Prerequisites: Greater Spell Penetration*, Spell Penetration.
 
@@ -3281,15 +3293,15 @@ attack, add twice the appropriate level to damage (rather than just your level).
 
 effects stack. Remember that two doublings equals a tripling, and so forth.
 
-Great Strength [Epic] Prerequisites: Eschew Materials*, Spellcraft 25 ranks, Your muscle and physical power are greater than normal.
+Great Strength [Epic] Your muscle and physical power are greater than normal.
 
-Benefit: Your Strength increases by 1 point. Benefit: You may cast your spells without any material
+Benefit: Your Strength increases by 1 point.
 
 Special: You can gain this feat multiple times. Its effects stack.
 
 Great Wisdom [Epic] Your willpower and insight are greater than normal.
 
-Benefit: Your Wisdom increases by 1 point. Improved Alignment-Based Casting [Epic]
+Benefit: Your Wisdom increases by 1 point.
 
 Special: You can gain this feat multiple times. Its effects stack.
 
@@ -3299,29 +3311,45 @@ Prerequisite: Perform 30 ranks, bardic music class feature.
 
 Benefit: The number of allies you can affect with your inspire competence or inspire greatness bardic music ability doubles. When inspiring competence in multiple allies, you can choose different skills to inspire for different allies.
 
-Special: A character can gain this feat multiple times. Its effects stack. Remember that two doublings equals a tripling, and so forth. Improved Arrow of Death [Epic]
+Special: A character can gain this feat multiple times. Its effects stack. Remember that two doublings equals a tripling, and so forth.
 
-Hindering Song [Epic] Your bardic music interferes with opposing spellcasters. Benefit: Add +2 to the DC of your arrows of death.
+Hindering Song [Epic] Your bardic music interferes with opposing spellcasters.
 
 Prerequisite: Deafening Song, Perform 27 ranks, bardic music class feature.
 
-Benefit: You can use song or poetics to hinder enemy spellcasters within a 30-foot spread from you. To successfully cast a spell within this area, a spellcaster must make a Concentration check as if she were casting defensively, and all such checks have a penalty equal to half your level. You can choose to exclude any characters from this effect (usually your allies). Improved Aura of Despair [Epic] You may sing, play, or recite a hindering song while taking other mundane actions, but not magical ones (see the bard's inspire courage ability for more details). You may keep up the hindering song for a maximum of 10 rounds. Using the hindering song counts as one of your uses of song or poetics for the day. Improved Combat Casting [Epic]
+Benefit: You can use song or poetics to hinder enemy spellcasters within a 30-foot spread from you. To successfully cast a spell within this area, a spellcaster must make a Concentration check as if she were casting defensively, and all such checks have a penalty equal to half your level. You can choose to exclude any characters from this effect (usually your allies).
 
-Holy Strike [Epic] Your attacks deal great damage to evil creatures. Prerequisites: Combat Casting, Concentration 25
+You may sing, play, or recite a hindering song while taking other mundane actions, but not magical ones (see the bard's inspire courage ability for more details). You may keep up the hindering song for a maximum of 10 rounds. Using the hindering song counts as one of your uses of song or poetics for the day.
 
-Prerequisites: Smite evil class feature, any good alignment. Benefit: You don't incur attacks of opportunity for
+Holy Strike [Epic] Your attacks deal great damage to evil creatures.
 
-Benefit: Any weapon you wield is treated as a holy weapon (it deals +2d6 points of damage against creatures of evil alignment). This ability doesn't stack with similar Improved Combat Reflexes [Epic] abilities (for instance, if the weapon is already a holy weapon). In addition, the weapon is considered blessed, which means it has special effects on certain creatures. Prerequisites: Dex 21, Combat Reflexes.
+Prerequisites: Smite evil class feature, any good alignment.
+
+Benefit: Any weapon you wield is treated as a holy weapon (it deals +2d6 points of damage against creatures of evil alignment). This ability doesn't stack with similar abilities (for instance, if the weapon is already a holy weapon). In addition, the weapon is considered blessed, which means it has special effects on certain creatures.
 
 Ignore Material Components [Epic] You need not use any material components in casting your spells.
 
-cast 9th-level divine spells.
+Prerequisites: Eschew Materials*, Spellcraft 25 ranks, ability to cast 9th-level arcane or divine spells.
+
+Benefit: You may cast your spells without any material components. This feat does not affect the need for a focus or divine focus.
+
+*This feat is presented in the Nonepic Feats section at the end of this chapter.
+
+Improved Alignment-Based Casting [Epic] Your spells of a particular alignment are more powerful than normal.
+
+Prerequisites: Access to domain of Chaos, Evil, Good, or Law, alignment must match domain chosen, ability to cast 9th-level divine spells.
 
 Benefit: Select an alignment-based domain (Chaos, I Evil, Good, or Law) to which you have access. You cast spells with that alignment descriptor at +3 caster level.
 
 Special: This benefit overrides (does not stack with) the granted powers of the Chaos, Evil, Good, and Law domains.
 
 You may select this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a different alignment-based domain to which you have access.
+
+Improved Arrow of Death [Epic]
+
+Prerequisites: Dex 19, Wis 19, Point Blank Shot, Precise Shot, arrow of death class feature.
+
+Benefit: Add +2 to the DC of your arrows of death.
 
 This feat may be taken multiple times. Its effects stack.
 
@@ -3331,31 +3359,21 @@ Prerequisite: Cha 25, aura of courage class ability.
 
 Benefit: Your aura of courage grants a +8 morale bonus on saving throws against fear effects.
 
-Your aura of despair is wider than normal.
+Improved Aura of Despair [Epic] Your aura of despair is wider than normal.
 
 Prerequisite: Cha 25, aura of despair class ability.
 
 Benefit: Your aura of despair causes a –4 morale penalty on all saving throws.
 
-ability to cast 9th-level arcane or divine spells.
+Improved Combat Casting [Epic] You can cast spells while threatened without fear of being attacked.
 
-components. This feat does not affect the need for a focus or divine focus.
+Prerequisites: Combat Casting, Concentration 25 ranks.
 
-*This feat is presented in the Nonepic Feats section at the end of this chapter.
+Benefit: You don't incur attacks of opportunity for casting spells when threatened.
 
-Your spells of a particular alignment are more powerful than normal.
+Improved Combat Reflexes [Epic] You can respond to any number of opponents who let their defenses down.
 
-Prerequisites: Access to domain of Chaos, Evil, Good, or Law, alignment must match domain chosen, ability to
-
-Prerequisites: Dex 19, Wis 19, Point Blank Shot, Precise Shot, arrow of death class feature.
-
-You can cast spells while threatened without fear of being attacked.
-
-ranks.
-
-casting spells when threatened.
-
-You can respond to any number of opponents who let their defenses down.
+Prerequisites: Dex 21, Combat Reflexes.
 
 Benefit: There is no limit to the number of attacks of opportunity you can make in one round. (You still can't make more than one attack of opportunity against a single person in a round.)
 
@@ -3455,15 +3473,15 @@ TABLE 1–35: EXPANDED ABILITY MODIFIERS AND BONUS SPELLS
 
 –––––––––––––––––––––––––––––––––––––––––––– Spells per Day —–––––––––––––––––––––––––––––––––––––––––––––––––– Score Modifier 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th 21st 22nd 23rd 24th 25th 10–11 +0 — — — — — — — — — — — — — — — — 12–13 +1 — — — — — — — — — — — — — — — — 14–15 +2 — — — — — — — — — — — — — — — — 16–17 +3 — — — — — — — — — — — — — — — — 18–19 +4 — — — — — — — — — — — — — — — — 20–21 +5 — — — — — — — — — — — — — — — — 22–23 +6 — — — — — — — — — — — — — — — — 24–25 +7 — — — — — — — — — — — — — — — — 26–27 +8 — — — — — — — — — — — — — — — — 28–29 +9 — — — — — — — — — — — — — — — — 30–31 +10 1 — — — — — — — — — — — — — — — 32–33 +11 1 1 — — — — — — — — — — — — — — 34–35 +12 1 1 1 — — — — — — — — — — — — — 36–37 +13 1 1 1 1 — — — — — — — — — — — — 38–39 +14 2 1 1 1 1 — — — — — — — — — — — 40–41 +15 2 2 1 1 1 1 — — — — — — — — — — 42–43 +16 2 2 2 1 1 1 1 — — — — — — — — — 44–45 +17 2 2 2 2 1 1 1 1 — — — — — — — — 46–47 +18 3 2 2 2 2 1 1 1 1 — — — — — — — 48–49 +19 3 3 2 2 2 2 1 1 1 1 — — — — — — 50–51 +20 3 3 3 2 2 2 2 1 1 1 1 — — — — — 52–53 +21 3 3 3 3 2 2 2 2 1 1 1 1 — — — — 54–55 +22 4 3 3 3 3 2 2 2 2 1 1 1 1 — — — 56–57 +23 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — — 58–59 +24 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — 60–61 +25 4 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 etc. . .
 
-Benefit: When you select this feat, you gain one spell Improved slot per day of any level up to one level higher than the highest-level spell you can already cast in a particular class. For example, if you select this feat as a list-level wizard, you would gain one wizard spell slot of any spell level up to 10th.
+Benefit: When you select this feat, you gain one spell slot per day of any level up to one level higher than the highest-level spell you can already cast in a particular class. For example, if you select this feat as a list-level wizard, you would gain one wizard spell slot of any spell level up to 10th.
 
-You must still have the requisite ability score (10 + spell level) in order to cast any spell stored in this slot. If you Improved have a high enough ability modifier to gain one or more bonus spells for this spell level, you also gain the bonus spells for this spell level.
+You must still have the requisite ability score (10 + spell level) in order to cast any spell stored in this slot. If you have a high enough ability modifier to gain one or more bonus spells for this spell level, you also gain the bonus spells for this spell level.
 
 You must use the spell slot as a member of the class in which you can already cast spells of the normal maximum spell level. For instance, a 5th-level ranger/22ndlevel sorcerer couldn't add a ranger spell slot, because he can't cast spells of the normal maximum spell level for ranger. He must add the spell slot to his sorcerer spells.
 
 Special: You can gain this feat multiple times.
 
-Improved Spell Resistance [Epic] Incite Your innate resistance to magical effects increases.
+Improved Spell Resistance [Epic] Your innate resistance to magical effects increases.
 
 Prerequisite: Must have spell resistance from a feat, class feature, or other permanent effect.
 
@@ -3471,7 +3489,7 @@ Benefit: Your spell resistance increases by +2.
 
 Special: You can gain this feat multiple times. Its effects stack.
 
-Stunning Fist [Epic]
+Improved Stunning Fist [Epic]
 
 Prerequisite: Dex 19, Wis 19, Improved Unarmed Strike, Stunning Fist.
 
@@ -3479,7 +3497,7 @@ Benefit: Add +2 to the DC of your stunning attack.
 
 Special: This feat may be taken multiple times. Its effects stack.
 
-Whirlwind Attack [Epic] You become a blurry whirlwind of attacks, striking out at all enemies near your position.
+Improved Whirlwind Attack [Epic] You become a blurry whirlwind of attacks, striking out at all enemies near your position.
 
 Prerequisites: Int 13, Dex 23, Dodge, Expertise, Mobility, Spring Attack, Whirlwind Attack.
 
@@ -3487,7 +3505,7 @@ Benefit: As a full-round action, you may make one melee attack at your full base
 
 Normal: When using only the Whirlwind Attack feat, you can only attack opponents within 5 feet of you (regardless of the extent of the area you threaten).
 
-Rage [Epic]
+Incite Rage [Epic]
 
 Prerequisites: Cha 25, greater rage class feature.
 
@@ -9654,35 +9672,95 @@ Vermin: devastation centipede, devastation spider, devastation scorpion, devasta
 
 # ABOMINATION
 
-Abominations are mistakes—the unwanted, unforeseen offspring of misguided deific concourse. Abortions of Abominations speak Abyssal, Celestial, Infernal, and spirit, abominations live on, nurtured by their quasideific powers and pure, undiluted hate of their forebears and all naturally formed creatures.
+Abominations are mistakes—the unwanted, unforeseen offspring of misguided deific concourse. Abortions of spirit, abominations live on, nurtured by their quasideific powers and pure, undiluted hate of their forebears and all naturally formed creatures.
 
-Abominations are misshapen, grotesque, and horribly Combat
+Abominations are misshapen, grotesque, and horribly marked from their godly birth-throes. Abominations come in an overwhelming variety of forms, all terrible. Accursed of heaven and hell, abominations are sealed away for eons at a time. But over the course of time, abominations are sometimes accidentally freed or manage to escape on their own. An abomination’s appearince can panic nations, worlds, or entire planes of existence. Thankfully, most abominations remain securely locked away by higher deific decree.
 
-| marked from<br>come in an | their godly<br>overwhelming | birth-throes.<br>variety of | Abominations<br>forms, all | Abominations<br>terrible. ing their | take<br>own | unholy delight<br>self-loathing on | in cataclysm.<br>the multiverse | Project-<br>at |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accursed of heaven<br>away for eons at<br>abominations are<br>manage to escape<br>ince can panic<br>tence. Thankfully, most abominations remain securely<br>locked away by higher | and<br>a time.<br>sometimes<br>on their<br>nations,<br>deific | hell, abominations<br>But over the<br>accidentally<br>own. An<br>worlds, or entire<br>decree. | are<br>course of<br>freed<br>abomination’s<br>planes of | sealed they seek to<br>time, and existence<br>or Though<br>appear- their single<br>exis- living victims.<br>ABOMINATION | tear it<br>itself<br>they hardly<br>satisfaction | all down. The<br>is the goal<br>require<br>by<br>TRAITS | eradication of<br>of most<br>food, abominations<br>feeding, especially | life,<br>abominations.<br>on |
-| Abominations<br>they are virtually<br>actually immortal,<br>to eat, sleep, and | posses the<br>immortal<br>but they<br>even breathe | spark of<br>unless slain.<br>age so slowly<br>so rarely | godhood. As<br>(They are<br>and they<br>that death | such, All abominations<br>not Immunities<br>need morphing,<br>for an They are | share<br>(Ex):<br>petrification,<br>not subject | these<br>Abominations<br>or any<br>to energy | characteristics.<br>are immune<br>form-altering<br>drain, ability | to<br>drain, |
-| BUILDING | ABOMINATIONS |  |  |  |  |  |  |  |
-| Prison planes seal<br>loged. However, the<br>the following information.<br>Abominations are<br>tions are a grouping<br>demons are a grouping<br>ing table indicates<br>given size might have | away more<br>DM can<br>a grouping,<br>of the<br>of the<br>the average<br>for its | abominations<br>create new<br>not a type.<br>outsider type in<br>outsider type.<br>values an<br>basic physical | than can be<br>abominations<br>In fact,<br>the same way<br>The accompany-<br>abomination<br>scores. | cata- evil abominations<br>using weapons),<br>unique feature<br>abomina- tion sired<br>that weapons<br>Natural<br>of a ral armor<br>abominations | are<br>and the<br>of the<br>by a sun<br>forged in<br>Armor: All<br>bonus ranging<br>have | subject to<br>other of which<br>abomination<br>god might<br>darkness or at night).<br>abominations<br>from +10 to<br>higher natural | normal damage<br>is somehow<br>(for instance,<br>take normal<br>have some<br>+100. Usually,<br>armor bonuses, | from<br>tied to<br>an abomina-<br>damage<br>degree of<br>higher<br>but this |
-| Abominations also | share | several other | characteristics. | not always | the case. |  |  |  |
-| Abomination Traits:<br>inderetly, as in the<br>lesser creature (or | All<br>case of<br>idea), but | abominations are<br>anaxims) from<br>none are favored, | born directly<br>a god and<br>wanted, or | (or Spell-Like<br>some of spells in<br>loved. as 20th- or | Abilities:<br>the form<br>higher-level | All abominations<br>of spell-like<br>casters, | have access<br>abilities, which<br>depending on | to a<br>they can<br>the abomina- |
-| Still,they all share<br>them the qualities<br>this chapter. (Note: | a tiny spark<br>described<br>If you | of deific<br>in Abomination<br>are using the | energy, which<br>Traits, earlier<br>rules presented | grants tion. No rule<br>in an abomination<br>in good guide | governs<br>may<br>for the | how many or<br>claim, though<br>upper limit. | how few<br>the infernal | spell-like<br>serves |
-| Deties and Demigods | , abominations | are rank 0 | deities.) | Unique | Abilities: All | abominations | have at least | one or |
-| Fast Healing and<br>some measure of | Regeneration:<br>fast healing | Most<br>and regeneration, | abominations<br>ranging | have unique abilities<br>from manner of | tied<br>their | to their godly<br>incarceration. For | parent’s portfolio,<br>instance, an | or to<br>abomination |
-| 5 to 55 for both<br>have higher values<br>this not always the<br>is usually subject to<br>one of which is the<br>Size | abilities.<br>for fast<br>case. If an<br>normal<br>antithesis<br>Str | Usually, higher<br>healing and<br>abomination<br>damage from at<br>for their<br>Dex | HD abominations<br>regeneration,<br>has regeneration,<br>least two<br>subtype (for<br>Con | born of a<br>though ever it went—or<br>it darkness<br>sources, Spell<br>instance, have spell<br># of HD | sun god<br>it<br>forever.<br>Resistance:<br>resistance<br>Slam | might give off<br>could have the<br>As a general rule<br>equal to their CR<br>Bite | blinding, searing<br>power to plunge<br>of thumb,<br>+12.<br>Claw | light<br>an area<br>abominations<br>Gore |
-| Fine | 12–13 | 26–27 | 12–13 | 4d8–9d8 | — | 1d6 | 1d4 | 1d4 |
-| Diminutive | 14–15 | 24–25 | 14–15 | 7d8–13d8 | 1d4 | 1d8 | 1d6 | 1d6 |
-| Tiny | 18–19 | 22–23 | 16–17 | 10d8–21d8 | 1d6 | 2d6 | 1d8 | 1d8 |
-| Small | 26–27 | 20–21 | 20–21 | 19d8–33d8 | 1d8 | 2d8 | 2d6 | 2d6 |
-| Medium-size | 34–35 | 18–19 | 24–25 | 27d8–38d8 | 2d6 | 4d6 | 2d8 | 2d8 |
-| Large | 42–43 | 16–17 | 28–29 | 36d8–50d8+ | 2d8 | 4d8 | 4d6 | 4d6 |
-| Huge | 50–51 | 14–15 | 32–33 | 47d8–58d8+ | 4d6 | 8d6 | 4d8 | 4d8 |
-| Cargantuan | 58–59 | 12–13 | 36–37 | 56d8–70d8+ | 4d8 | 8d8 | 8d6 | 8d6 |
-| Colossal | 66–67 | 10–11 | 40–41 | 71d8+ | 8d6 | 16d6 | 8d8 | 8d8 |
+Abominations posses the spark of godhood. As such, they are virtually immortal unless slain. (They are not actually immortal, but they age so slowly and they need to eat, sleep, and even breathe so rarely that death for an
 
-abomination normally only comes through conflict.) Though they are unable to grant spells to followers, some abominations are worshiped regardless.
+BUILDING ABOMINATIONS Prison planes seal away more abominations than can be cataloged. However, the DM can create new abominations using the following information.
 
-often a language associated with their imprisonment (Aquan, Auran, Terran, or Ignan).
+Abominations are a grouping, not a type. In fact, abominations are a grouping of the outsider type in the same way that demons are a grouping of the outsider type. The accompanying table indicates the average values an abomination of a given size might have for its basic physical scores.
+
+Abominations also share several other characteristics.
+
+Abomination Traits: All abominations are born directly (or inderetly, as in the case of anaxims) from a god and some lesser creature (or idea), but none are favored, wanted, or loved. Still,they all share a tiny spark of deific energy, which grants them the qualities described in Abomination Traits, earlier in this chapter. (Note: If you are using the rules presented in Deties and Demigods, abominations are rank 0 deities.)
+
+Fast Healing and Regeneration: Most abominations have some measure of fast healing and regeneration, ranging from 5 to 55 for both abilities. Usually, higher HD abominations have higher values for fast healing and regeneration, though this not always the case. If an abomination has regeneration, it is usually subject to normal damage from at least two sources, one of which is the antithesis for their subtype (for instance,
+
+Size Str Dex Con # of abomination normally only comes through conflict.) Though they are unable to grant spells to followers, some abominations are worshiped regardless.
+
+Abominations speak Abyssal, Celestial, Infernal, and often a language associated with their imprisonment (Aquan, Auran, Terran, or Ignan).
+
+Combat Abominations take unholy delight in cataclysm. Projecting their own self-loathing on the multiverse at large, they seek to tear it all down. The eradication of life, death, and existence itself is the goal of most abominations. Though they hardly require food, abominations gain their single satisfaction by feeding, especially on stillliving victims.
+
+## ABOMINATION TRAITS
+
+All abominations share these characteristics.
+
+Immunities (Ex): Abominations are immune to polymorphing, petrification, or any form-altering attack. They are not subject to energy drain, ability drain, or
+
+evil abominations are subject to normal damage from good weapons), and the other of which is somehow tied to some unique feature of the abomination (for instance, an abomination sired by a sun god might take normal damage from weapons forged in darkness or at night).
+
+Natural Armor: All abominations have some degree of natural armor bonus ranging from +10 to +100. Usually, higher HD abominations have higher natural armor bonuses, but this is not always the case.
+
+Spell-Like Abilities: All abominations have access to a variety of spells in the form of spell-like abilities, which they can use as 20th- or higher-level casters, depending on the abomination. No rule governs how many or how few spell-like abilities an abomination may claim, though the infernal serves as a good guide for the upper limit.
+
+Unique Abilities: All abominations have at least one or more unique abilities tied to their godly parent’s portfolio, or to the manner of their incarceration. For instance, an abomination born of a sun god might give off blinding, searing light wherever it went—or it could have the power to plunge an area into darkness forever.
+
+Spell Resistance: As a general rule of thumb, abominations have spell resistance equal to their CR +12.
+
+HD Slam Bite Claw Gore
+
+4d8–9d8
+
+Fine 12–13 26–27 12–13
+
+- 1d6 1d4 1d4
+
+7d8–13d8
+
+Diminutive 14–15 24–25 14–15
+
+1d4 1d8 1d6 1d6
+
+10d8–21d8
+
+Tiny 18–19 22–23 16–17
+
+1d6 2d6 1d8 1d8
+
+19d8–33d8
+
+Small 26–27 20–21 20–21
+
+1d8 2d8 2d6 2d6
+
+27d8–38d8
+
+Medium-size 34–35 18–19 24–25
+
+2d6 4d6 2d8 2d8
+
+36d8–50d8+
+
+Large 42–43 16–17 28–29
+
+2d8 4d8 4d6 4d6
+
+47d8–58d8+
+
+Huge 50–51 14–15 32–33
+
+| Cargantuan | 58–59 | 12–13 | 36–37 |
+| --- | --- | --- | --- |
+| Colossal | 66–67 | 10–11 | 40–41 |
+
+4d6 8d6 4d8 4d8
+
+56d8–70d8+
+
+4d8 8d8 8d6 8d6 71d8+ 8d6 16d6 8d8 8d8
 
 ability damage. They are immune to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects), and are immune to one of five energy types (specific to the abomination).
 
@@ -10311,19 +10389,33 @@ Drain (Su): This effect permanently reduces a living opponent’s Constitution s
 
 Abomination Traits: Immune to polymorphing, petrification, and other form-altering attacks; not subject to energy drain, ability drain, ability damage, or death
 
-from massive damage; immune to mind-affecting BEHEMOTH EAGLE effects; fire resistance 20; nondetection; true seeing at will; blindsight 500 ft.; telepathy out to 1,000 ft.
+from massive damage; immune to mind-affecting effects; fire resistance 20; nondetection; true seeing at will; blindsight 500 ft.; telepathy out to 1,000 ft.
 
-Cold Subtype: Immune to cold damage; takes double damage from fire unless a saving throw for half damage is allowed (the standard fire resistance 20 Combat most abominations have is not shared by xixecals), in which case it takes half damage on a success and double damage on a failure.
+Cold Subtype: Immune to cold damage; takes double damage from fire unless a saving throw for half damage is allowed (the standard fire resistance 20 most abominations have is not shared by xixecals), in which case it takes half damage on a success and double damage on a failure.
 
 Dire Winter (Su): A xixecal always stands at the center of a permanent dire winter spell effect (see Chapter 2). If dispelled, the effect returns 1 minute later— the only way to permanently remove the effect is to slay the xixecal that generates it.
 
-Regeneration: Xixecals take normal damage from Lawful weapons, and double damage from burning or fiery weapons. BEHEMOTH GORILLA
+Regeneration: Xixecals take normal damage from Lawful weapons, and double damage from burning or fiery weapons.
 
 # BEHEMOTH
 
-Behemoths are outsiders in animal form that are of epic proportions, even larger and more powerful than Combat dire animals.
+Behemoths are outsiders in animal form that are of epic proportions, even larger and more powerful than dire animals.
 
 Behemoths resemble natural animals in almost all respects, but they are grossly larger than their natural counterparts, hailing from beyond the Prime Material plane. They are more intelligent than their mundane counterparts, and their otherworldliness confers a level of magical fortitude not found in earthbound versions.
+
+BEHEMOTH EAGLE A behemoth eagle is an intelligent, keen-eyed bird of prey that sometimes associates with good creatures. It stands about 20 feet tall, with a wingspan of up to 80 feet.
+
+Combat A behemoth eagle usually attacks from a great height, diving earthward at tremendous speed. When it cannot dive, it uses its powerful talons and slashing beak to strike its target’s head and eyes.
+
+Skills: *A behemoth eagle receives a +8 racial bonus on Spot checks during daylight hours.
+
+Carrying Capacity: A light load for a behemoth eagle is up to 2,400 pounds; a medium load, 2,401–4,800 pounds; and a heavy load, 4,801–7,200 pounds.
+
+BEHEMOTH GORILLA A behemoth gorilla stands 25 feet tall or more and weighs close to 20,000 pounds. It has long claws and sharp teeth.
+
+Combat A behemoth gorilla can rend opponents with its claws, as well as deliver a nasty bite. The creature can also attempt to grapple and pin, then claw the prone opponent.
+
+Rend (Ex): A behemoth gorilla that hits with both claw attacks latches onto the opponent’s body and tears the flesh. This automatically deals an additional 8d8+20 points of damage.
 
 |  | Behemoth Eagle<br>Colossal Outsider | Behemoth Gorilla<br>Huge Outsider |
 | --- | --- | --- |
@@ -10347,24 +10439,6 @@ Behemoths resemble natural animals in almost all respects, but they are grossly 
 | Treasure: | None | None |
 | Alignment: | Always neutral | Always neutral |
 | Advancement: | 21–42 HD (Colossal) | 22–42 HD (Huge) |
-
-A behemoth eagle usually attacks from a great height, diving earthward at tremendous speed. When it cannot dive, it uses its powerful talons and slashing beak to strike its target’s head and eyes.
-
-Skills: *A behemoth eagle receives a +8 racial bonus on Spot checks during daylight hours.
-
-Carrying Capacity: A light load for a behemoth eagle is up to 2,400 pounds; a medium load, 2,401–4,800 pounds; and a heavy load, 4,801–7,200 pounds.
-
-well as deliver a nasty bite. The creature can also attempt to grapple and pin, then claw the prone opponent.
-
-Rend (Ex): A behemoth gorilla that hits with both claw attacks latches onto the opponent’s body and tears the flesh. This automatically deals an additional 8d8+20
-
-A behemoth eagle is an intelligent, keen-eyed bird of prey that sometimes associates with good creatures. It stands about 20 feet tall, with a wingspan of up to 80 feet.
-
-A behemoth gorilla stands 25 feet tall or more and weighs close to 20,000 pounds. It has long claws and sharp teeth.
-
-A behemoth gorilla can rend opponents with its claws, as
-
-points of damage.
 
 # BRACHYURUS
 
@@ -10737,13 +10811,23 @@ Web-spinning spiders often create sheets of sticky webbing about 1,000 feet squa
 
 Skills: Web-spinning devastation spiders receive a +4 racial bonus on Hide and Spot checks. Hunting spiders receive a +6 racial bonus on Jump checks and a +8 racial bonus on Spot checks (using the modifiers given in parentheses). *All devastation spiders gain a +8 competence bonus on Hide and Move Silently checks when using their webs.
 
-DEVASTATION SCORPION Poison (Ex): Sting, Fort save (DC 95); initial and sec- The devastation scorpion is an aggressive hunter, scuttling quickly through terrain in search of food. Skills: Devastation scorpions receive a +4 racial bonus
+DEVASTATION SCORPION The devastation scorpion is an aggressive hunter, scuttling quickly through terrain in search of food.
 
-Combat In addition to its deadly claws, the devastation scorpion DEVASTATION BEETLE has a highly toxic sting from its tail.
+Combat In addition to its deadly claws, the devastation scorpion has a highly toxic sting from its tail.
 
-Improved Grab (Ex): To use this ability, the devastation scorpion must hit with its claw attack. If it gets a hold, it hangs on and squeezes. Combat
+Improved Grab (Ex): To use this ability, the devastation scorpion must hit with its claw attack. If it gets a hold, it hangs on and squeezes.
 
-Squeeze (Ex): A devastation scorpion that gets a hold on a Gargantuan or smaller opponent automatically deals damage with both claws and its sting. Trample (Ex): A devastation beetle can trample
+Squeeze (Ex): A devastation scorpion that gets a hold on a Gargantuan or smaller opponent automatically deals damage with both claws and its sting.
+
+Poison (Ex): Sting, Fort save (DC 95); initial and secondary damage 2d12 temporary Str.
+
+Skills: Devastation scorpions receive a +4 racial bonus on Climb, Hide, and Spot checks.
+
+DEVASTATION BEETLE Devastation beetles are ravenous when they first appear, consuming anything and everything in the vicinity.
+
+Combat A devastation beetle uses both its sheer bulk and its special abilities to get to food.
+
+Trample (Ex): A devastation beetle can trample
 
 |  | Devastation Centipede<br>Colossal Vermin | Devastation Spider<br>Colossal Vermin |
 | --- | --- | --- |
@@ -10786,14 +10870,6 @@ Squeeze (Ex): A devastation scorpion that gets a hold on a Gargantuan or smaller
 | Treasure: | None | None |
 | Alignment: | Always neutral | Always neutral |
 | Advancement: | None | None |
-
-ondary damage 2d12 temporary Str.
-
-on Climb, Hide, and Spot checks.
-
-Devastation beetles are ravenous when they first appear, consuming anything and everything in the vicinity.
-
-A devastation beetle uses both its sheer bulk and its special abilities to get to food.
 
 Gargantuan and smaller creatures for 30d10+24 points of damage. Opponents who do not make attacks of opportunity against the devastation beetle can attempt a Reflex save (DC 90) to halve the damage.
 

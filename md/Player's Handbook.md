@@ -376,6 +376,7 @@ You apply your character’s Dexterity modifier to:
 - Ranged attack rolls, including those for attacks made with bows, crossbows, throwing axes, and other ranged weapons.
 - Armor Class (AC), provided that the character can react to the attack.
 - Reflex saving throws, for avoiding fireballs and other attacks that you can escape by moving quickly.
+
 - Balance, Escape Artist, Hide, Move Silently, Open Lock, Ride, Sleight of Hand, Tumble, and Use Rope checks. These are the skills that have Dexterity as their key ability.
 
 Average Dexterity Scores
@@ -493,6 +494,7 @@ You apply your character’s Charisma modifier to:
 
 - Bluff, Diplomacy, Disguise, Gather Information, Handle Animal, Intimidate, Perform, and Use Magic Device checks. These are the skills that have Charisma as their key ability.
 - Checks that represent an attempt to influence others.
+
 - Turning checks for clerics and paladins attempting to turn zombies, vampires, and other undead.
 
 Sorcerers and bards get bonus spells based on their Charisma scores. The minimum Charisma score needed to cast a sorcerer or bard spell is 10 + the spell’s level.
@@ -650,6 +652,7 @@ Adventurers: Human adventurers are the most audacious, daring, and ambitious mem
 - 1 extra feat at 1st level, because humans are quick to master specialized tasks and varied in their talents. See Chapter 5: Feats.
 - 4 extra skill points at 1st level and 1 extra skill point at each additional level, since humans are versatile and capable. (The 4 skill points at 1st level are added on as a bonus, not multiplied in; see Chapter 4: Skills.)
 - Automatic Language: Common. Bonus Languages: Any (other than secret languages, such as Druidic). See other racial lists for common languages or the Speak Language skill (page 82) for a more comprehensive list. Humans mingle with all kinds of other folk and thus can learn any language found in an area.
+
 - Favored Class: Any. When determining whether a multiclass human takes an experience point penalty, her highest-level class does not count. (See XP for Multiclass Characters, page 60.)
 
 # DWARVES
@@ -688,6 +691,7 @@ Adventurers: A dwarven adventurer may be motivated by crusading zeal, a love of 
 - Medium: As Medium creatures, dwarves have no special bonuses or penalties due to their size.
 - Dwarf base land speed is 20 feet. However, dwarves can move at this speed even when wearing medium or heavy armor or whose speed is reduced in such conditions).
 - Darkvision: Dwarves can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and dwarves can function just fine with no light at all.
+
 - Stonecunning: This ability grants a dwarf a +2 racial bonus on Search checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A dwarf who merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a dwarf can use the Search skill to find stonework traps as a rogue can. A dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Dwarves have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.
 - Weapon Familiarity: Dwarves may treat dwarven waraxes and dwarven urgroshes (see Chapter 7:Equipment) as martial weapons, rather than exotic weapons.
 - Stability: Dwarves are exceptionally stable on their feet. A dwarf gains a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).

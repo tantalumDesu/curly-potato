@@ -1,22 +1,42 @@
 # Introduction
 
-“Korata, buraki, tor-knu!” A withered hand tosses yellow dust on the dark circle. The circle glows. For players, this book offers new feats, prestige classes, magic “Mortucorn, sikjata, marilith!” The glow grows brighter. A shimmer fills the air within the circle. Then—a CRACK! as the air splits and the stench of sulfur and brimstone explodes outward. The glow fades. A female figure appears, but this is no woman. As she raises her head, her snakelike tail unfurls and her six arms, each hand holding The final chapter of this book, and the longest one, proa weapon, stretch outward from her humanlike torso.
+“Korata, buraki, tor-knu!” A withered hand tosses yellow dust on the dark circle. The circle glows.
+
+“Mortucorn, sikjata, marilith!” The glow grows brighter. A shimmer fills the air within the circle. Then—a CRACK! as the air splits and the stench of sulfur and brimstone explodes outward. The glow fades. A female figure appears, but this is no woman. As she raises her head, her snakelike tail unfurls and her six arms, each hand holding a weapon, stretch outward from her humanlike torso.
 
 “You called?” Her voice is raspy, full of contempt. “You wish my service, ‘master’?”
 
-The cloaked figure steps aside and, in a voice as ancient and terrible as death, says, “Not exactly.” He turns his head toward a far DEMONS IN THE CAMPAIGN corner of the chamber and speaks again. “Come, let us see what we can learn from this one.”
+The cloaked figure steps aside and, in a voice as ancient and terrible as death, says, “Not exactly.” He turns his head toward a far corner of the chamber and speaks again. “Come, let us see what we can learn from this one.”
 
 In response, two figures step forward out of the darkness. One bears a shield emblazoned with the symbol of Heironeous. His sword glows with a holy flame as he raises it to strike. The other carries an axe struck with the symbol of Kord. He growls as he leaps forward. The marilith hisses in pain and fear, her eyes squinting against the holy light. “No!” Her blades sing as they cut the air. “No!” she screams again as the sword falls and the axe strikes. “No. . . .”
 
-The six-armed body falls to the ground, and the cloaked figure THE DEFINITIVE SOURCE speaks to his companions once more.
+The six-armed body falls to the ground, and the cloaked figure speaks to his companions once more.
 
 “Now, quickly—bring it to me. . . .”
 
 # THE ABYSS AWAITS
 
-Those who would battle the forces of evil must learn about them and turn their own works against them. Fiendish Codex I: Hordes of the Abyss deals with demons and the layers of the Abyss in a frank manner. Demons are no longer simply the biggest bad guys on the D&D block. Rather, they provide a whole new set of challenges for player characters—and new opportunities as well. WHAT YOU NEED TO PLAY This book contains information for DMs who want to run adventures or campaigns featuring demons and the Abyss for all levels. From the quasit that curdles a cow’s milk, to the dungeon passage that seems to go on a bit too long, to the expedition through demonic layers to wrest a soul from torment, adventuring against demonkind can come at any time during a campaign.
+Those who would battle the forces of evil must learn about them and turn their own works against them. Fiendish Codex I: Hordes of the Abyss deals with demons and the layers of the Abyss in a frank manner. Demons are no longer simply the biggest bad guys on the D&D block. Rather, they provide a whole new set of challenges for player characters—and new opportunities as well.
 
-The tanar’ri, the loumara, and the obyrith populate this book. Some of the demons described herein are “ordinary” examples of their kind, if that word can be accurate where demons are
+This book contains information for DMs who want to run adventures or campaigns featuring demons and the Abyss for all levels. From the quasit that curdles a cow’s milk, to the dungeon passage that seems to go on a bit too long, to the expedition through demonic layers to wrest a soul from torment, adventuring against demonkind can come at any time during a campaign.
+
+The tanar’ri, the loumara, and the obyrith populate this book. Some of the demons described herein are “ordinary” examples of their kind, if that word can be accurate where demons are concerned. Another chapter is devoted to the demon lords— unique entities of varying power, although even the weakest among them can be a terrible and formidable opponent.
+
+For players, this book offers new feats, prestige classes, magic items, and artifacts that can bring PCs closer to defeating—or joining—the fiendish hordes. The Black Scrolls of Ahm teach us about demonkind, as well as the famed Demonomicon of Iggwilv and other classic works.
+
+The final chapter of this book, and the longest one, provides detailed information about several layers of the Abyss that far exceeds the quality and quantity of any previously published material.
+
+## DEMONS IN THE CAMPAIGN
+
+This book discusses how to introduce fiends and the Abyss into the campaign in many interesting ways. It’s important to realize that player characters do not have to be high level to fight demons. Not only are many lower-level demons contained in this tome, but there are also plenty of instances of demonic incursion on the Material Plane that a DM can introduce into his or her game. The book covers this topic further, but it is something important enough to state up front.
+
+## THE DEFINITIVE SOURCE
+
+If you have been tainted by earlier explorations into demonic lore, rest assured that Fiendish Codex I: Hordes of the Abyss is the definitive DUNGEONS & DRAGONS v.3.5 book on the subject. The material contained in this tome updates earlier material, drawing from earlier sources freely and eliminating contradictions. If you have used earlier sources and you find lore in those books that contradicts Fiendish Codex . . . well, demons are known for spreading misinformation. Use the material that works best for yourcampaign—butbeawarethatfutureD&Dworkswillrelyon Fiendish Codex I for the definitive answers to Abyssal questions.
+
+# WHAT YOU NEED TO PLAY
+
+Fiendish Codex I: Hordes of the Abyss makes use of the information in the three D&D core rulebooks--Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and Monster Manual (MM). In addition, it includes references to other D&D supplements, including Fiend Folio (FF), Monster Manual II (MM2), Monster Manual III (MM3), Epic Level Handbook, Miniatures Handbook, and a few others. Although possession of any or all of these supplements will enhance your enjoyment of this book, none beyond the core rulebooks are strictly necessary.
 
 ## SWIFT AND IMMEDIATE ACTIONS
 
@@ -24,19 +44,9 @@ Some of the special abilities, feats, spells, and items in Fiendish Codex I use 
 
 Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. Casting a quickened spell is a swift action. In addition, casting any spell with a casting time of 1 swift action (such as exorcism; see page 92) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
 
-concerned. Another chapter is devoted to the demon lords— unique entities of varying power, although even the weakest among them can be a terrible and formidable opponent.
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn.
 
-items, and artifacts that can bring PCs closer to defeating—or joining—the fiendish hordes. The Black Scrolls of Ahm teach us about demonkind, as well as the famed Demonomicon of Iggwilv and other classic works.
-
-vides detailed information about several layers of the Abyss that far exceeds the quality and quantity of any previously published material.
-
-This book discusses how to introduce fiends and the Abyss into the campaign in many interesting ways. It’s important to realize that player characters do not have to be high level to fight demons. Not only are many lower-level demons contained in this tome, but there are also plenty of instances of demonic incursion on the Material Plane that a DM can introduce into his or her game. The book covers this topic further, but it is something important enough to state up front.
-
-If you have been tainted by earlier explorations into demonic lore, rest assured that Fiendish Codex I: Hordes of the Abyss is the definitive DUNGEONS & DRAGONS v.3.5 book on the subject. The material contained in this tome updates earlier material, drawing from earlier sources freely and eliminating contradictions. If you have used earlier sources and you find lore in those books that contradicts Fiendish Codex . . . well, demons are known for spreading misinformation. Use the material that works best for yourcampaign—butbeawarethatfutureD&Dworkswillrelyon Fiendish Codex I for the definitive answers to Abyssal questions.
-
-Fiendish Codex I: Hordes of the Abyss makes use of the information in the three D&D core rulebooks--Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and Monster Manual (MM). In addition, it includes references to other D&D supplements, including Fiend Folio (FF), Monster Manual II (MM2), Monster Manual III (MM3), Epic Level Handbook, Miniatures Handbook, and a few others. Although possession of any or all of these supplements will enhance your enjoyment of this book, none beyond the core rulebooks are strictly necessary.
-
-Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn. Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
+Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 n the beginning, there was light . . . but in the time before that, chaos raged.
 
@@ -208,15 +218,15 @@ Lesser spellcasters (often demonic cultists) rely on complex rituals, fiendish a
 
 portal opens to the Abyss
 
-Calling versus Summoning: Note the difference Fortunately for adventurers eager to dispel these creatures, between calling and summoning a fiend. A summon monster spell can temporarily draw a fiend out of the Abyss and force it into service, but it takes a calling effect, such as the gate spell, to give a demon a permanent presence on another plane. When a summon monster or similar spell elapses, the creature Unfortunately, the fiends fighting to reopen the portal (or returns to the Abyss unharmed, despite any efforts or action taken by it or the spellcaster. A dispel magic spell, or a similar effect, can also send the creature back prematurely. A spell or ritual calling a demon forth transplants the creature onto the plane indefinitely. Only a more powerful spell, such as banishment can send a fiend back to the Abyss.
+Calling versus Summoning: Note the difference between calling and summoning a fiend. A summon monster spell can temporarily draw a fiend out of the Abyss and force it into service, but it takes a calling effect, such as the gate spell, to give a demon a permanent presence on another plane. When a summon monster or similar spell elapses, the creature returns to the Abyss unharmed, despite any efforts or action taken by it or the spellcaster. A dispel magic spell, or a similar effect, can also send the creature back prematurely. A spell or ritual calling a demon forth transplants the creature onto the plane indefinitely. Only a more powerful spell, such as banishment can send a fiend back to the Abyss.
 
-Fiendish Portals DEMONIC ROLES As mentioned in the Dungeon Master’s Guide and expanded upon in Planar Handbook, portals and “leaks” between planes exist all over the universe. Sometimes, the Abyss opens a portal between itself and another plane (often the Material Plane) that allows Abyssal denizens to escape. These runaway fiends immediately begin looking for areas they can haunt and creatures they can terrorize and kill.
+Fiendish Portals As mentioned in the Dungeon Master’s Guide and expanded upon in Planar Handbook, portals and “leaks” between planes exist all over the universe. Sometimes, the Abyss opens a portal between itself and another plane (often the Material Plane) that allows Abyssal denizens to escape. These runaway fiends immediately begin looking for areas they can haunt and creatures they can terrorize and kill.
 
-Usually, these fiendish portals open in places that have seen great evil, destruction, or cataclysms (natural or magical), or possibly in secluded, hidden areas where evil can grow and Running a fight or an adventure involving fiends isn’t easy. thrive, such as the following.
+Usually, these fiendish portals open in places that have seen great evil, destruction, or cataclysms (natural or magical), or possibly in secluded, hidden areas where evil can grow and thrive, such as the following.
 
 - Underground caverns
 - Torture chambers
-- Sites of human/sapient sacrifice The tactics presented in this section illustrate some ways
+- Sites of human/sapient sacrifice
 - Battlefields
 - Mountain caves disturbed by avalanche
 - Fissures opened by earthquakes
@@ -225,38 +235,38 @@ Usually, these fiendish portals open in places that have seen great evil, destru
 - Deep forests
 - Tombs
 
-The use of evil artifacts, the performance of gruesome sacri- THE ASSASSIN fices, and the destruction of nearby good and lawful elements all play into the Abyss’s strategy. Wherever evil exists, the Abyss finds it and sends out its creatures. Once through a fiendish portal, demons and other creatures do what they can to bring forth more elements of the Abyss. Often, fiendish portals close behind these “exploratory forces,” which then must perform certain tasks to reopen the portal.
+The use of evil artifacts, the performance of gruesome sacrifices, and the destruction of nearby good and lawful elements all play into the Abyss’s strategy. Wherever evil exists, the Abyss finds it and sends out its creatures. Once through a fiendish portal, demons and other creatures do what they can to bring forth more elements of the Abyss. Often, fiendish portals close behind these “exploratory forces,” which then must perform certain tasks to reopen the portal.
 
-CHARACTERISTICS OF DEMONIC PRESENCE Brutal and direct as they are, demons can act subtly when re- • Blood and gore found where no deaths have occurred (filling quired. Thus, spotting a demonic portal or an area corrupted by demons isn’t always easy. The following characteristics might • Animals or crops dying for no reason show up in an area touched by the Abyss, but not always. • Magic items functioning strangely (wands exhibit unusual
+Fortunately for adventurers eager to dispel these creatures, fiendish portals on the Material Plane have tenuous connections with the Abyss, at best. Often, the deaths or banishment of the demons already through the portal closes it. Sanctifying the area can help keep the portal from reforming.
 
-- Organic, foul structures (walls and floors made of hardened flesh)
-- Hauntings by chaotic evil spirits (souls brought or captured • Lawful and good creatures feeling paranoid, distracted, or by the demons)
-- Illogical or impossible features (insides of buildings larger • Chaotic and evil creatures drawn to the area (some at the than outside, labyrinthine mazes)
-- Inexplicable weather or other seemingly natural disturbances (snow in summer, earthquakes in areas not known for such • Natural animals turning aggressive or violent (possibly even disturbances)
+Unfortunately, the fiends fighting to reopen the portal (or keep it open) often take steps to avoid its subsequent closure. Many attract mortals in search of power to aid them in their rituals, which only strengthens the chaos and evil of the area. Some build powerful keys (in the form of magic items) and use them to “lock” the portal open; only by finding and destroying the keys can the PCs close the door.
 
-fiendish portals on the Material Plane have tenuous connections with the Abyss, at best. Often, the deaths or banishment of the demons already through the portal closes it. Sanctifying the area can help keep the portal from reforming.
-
-keep it open) often take steps to avoid its subsequent closure. Many attract mortals in search of power to aid them in their rituals, which only strengthens the chaos and evil of the area. Some build powerful keys (in the form of magic items) and use them to “lock” the portal open; only by finding and destroying the keys can the PCs close the door.
+# DEMONIC ROLES
 
 As manifestations of chaos and evil, demons seem easily slotted into world roles. True, they tend toward wanton mischief and malevolence, but they can cause havoc in any number of ways, sometimes as a lone brute or barely fettered minion early on in an adventure, or even as the nearly unassailable foe at the climax of a dangerous quest. Demons cover a wide range of roles, taking advantage of whatever opportunities present themselves and using their intelligence and varied powers to succeed.
 
-The following roles—Assassin, Brute, Corruptor, Manipulator, and Overlord—can help clarify your vision for demons in your game. Use these classifications to shape possible fiendish encounters and adventure roles, but not to limit them.
+Running a fight or an adventure involving fiends isn’t easy. The following roles—Assassin, Brute, Corruptor, Manipulator, and Overlord—can help clarify your vision for demons in your game. Use these classifications to shape possible fiendish encounters and adventure roles, but not to limit them.
 
-demons fulfilling different roles in the game might approach encounters. Some roles are very combat-centric and describe in detail how different fiends act during an encounter, while other role descriptions focus on a demon’s part in an adventure. Specific demons serve as examples to illustrate how many different demons can fit into a variety of roles. No demon encounter should be cookie-cutter simple.
+The tactics presented in this section illustrate some ways demons fulfilling different roles in the game might approach encounters. Some roles are very combat-centric and describe in detail how different fiends act during an encounter, while other role descriptions focus on a demon’s part in an adventure. Specific demons serve as examples to illustrate how many different demons can fit into a variety of roles. No demon encounter should be cookie-cutter simple.
+
+## THE ASSASSIN
 
 The Assassin strikes at the heart. Spot enemy, dispatch enemy—that is the demonic Assassin’s creed. The Assassin demon often employs stealth or trickery, but it wears chaos like a cloak and uses evil cruelty as its shield.
 
 The term “Assassin,” as used here, refers to a specific demonic role, not the prestige class of the same name (DMG 180),
 
-a well or oozing down walls)
+CHARACTERISTICS OF DEMONIC PRESENCE Brutal and direct as they are, demons can act subtly when required. Thus, spotting a demonic portal or an area corrupted by demons isn’t always easy. The following characteristics might show up in an area touched by the Abyss, but not always.
 
-displays, such as a wand of magic missiles that fires sickly green bolts instead of its normal bolts of brilliant blue energy)
-
-even inexplicably ill
-
-behest of the demons, others just in response to the evil and chaos)
-
-changing into dire versions)
+- Organic, foul structures (walls and floors made of hardened flesh)
+- Hauntings by chaotic evil spirits (souls brought or captured by the demons)
+- Illogical or impossible features (insides of buildings larger than outside, labyrinthine mazes)
+- Inexplicable weather or other seemingly natural disturbances (snow in summer, earthquakes in areas not known for such disturbances)
+- Blood and gore found where no deaths have occurred (filling a well or oozing down walls)
+- Animals or crops dying for no reason
+- Magic items functioning strangely (wands exhibit unusual displays, such as a wand of magic missiles that fires sickly green bolts instead of its normal bolts of brilliant blue energy)
+- Lawful and good creatures feeling paranoid, distracted, or even inexplicably ill
+- Chaotic and evil creatures drawn to the area (some at the behest of the demons, others just in response to the evil and chaos)
+- Natural animals turning aggressive or violent (possibly even changing into dire versions)
 
 although demonic Assassins might qualify for one or more levels in this prestige class.
 
@@ -290,39 +300,37 @@ An alternative to the dispel magic gambit is to summon another babau, probably a
 
 BEHIND THE CURTAIN: OPTIMAL VERSUS INTERESTING While any decent DM can sit down and turn an encounter with a fiend into a disturbingly dangerous battle, the combat tactics described here emphasize interesting encounters over optimal tactics. If you look in the Monster Manual, you will see an excellent tactics section outlining just how tough a balor can be. But if a DM works to make every fight as tough as possible, flavor can sometimes drain out of the game. Demons fight smart, but they are creatures of chaos. By utilizing tactics based on individual roles, DMs can create many different kinds of encounters—all interesting, all deadly, and (hopefully) all fun to play.
 
-away your own nature to the target, another set of claws at Round 5 and Beyond—Assassin, Not Brawler: Because this juncture could be welcome.
+away your own nature to the target, another set of claws at this juncture could be welcome.
 
 Round 3—Attack: Spring from hiding and assault your target. If you have the ability to move and attack multiple times, do so. Otherwise, set yourself up to inflict as much damage as possible. If your target is lightly armored and you have achieved surprise, you might be able to end this battle right here. More likely, however, you’re going to start with your best assault and follow up next round.
 
-Example (Babau Assassin): Spring from hiding and use sneak attack on your surprised opponent. While this is tricky in the Example (Babau Assassin): If you don’t think you can kill your heat of combat, you should be striking after a successful Hide check, or possibly into darkness. If any of your “allies” remain to distract your target, you could gain a flanking bonus.
+Example (Babau Assassin): Spring from hiding and use sneak attack on your surprised opponent. While this is tricky in the heat of combat, you should be striking after a successful Hide check, or possibly into darkness. If any of your “allies” remain to distract your target, you could gain a flanking bonus.
 
 Because you can cause sneak attack damage, it is important that your strike hit home. However, if possible, still try to use your Power Attack feat. You have had the opportunity to use dispel magic and size up your opponent, so you should know the odds. If you think you can afford to shift your entire base attack bonus into damage for this assault, do so.
 
-Round 4—Decide Quickly: Was your attack devastating? Is your opponent reeling from the surprise assault? Or did all your plans come to naught and now you’re alone amid Assassins in the Campaign enemies? If the latter is true, you need to change the rules again and possibly do something few demons would ever do this early in a conflict—retreat and regroup. Still, you are a demon, so use chaos to your advantage. Powerful spell-like abilities can help you cause more confusion on the battlefield here, but don’t engage in a long combat, exchanging blows with an entire party of characters. You’re here for a mission, so make sure you fulfill it.
+Round 4—Decide Quickly: Was your attack devastating? Is your opponent reeling from the surprise assault? Or did all your plans come to naught and now you’re alone amid enemies? If the latter is true, you need to change the rules again and possibly do something few demons would ever do this early in a conflict—retreat and regroup. Still, you are a demon, so use chaos to your advantage. Powerful spell-like abilities can help you cause more confusion on the battlefield here, but don’t engage in a long combat, exchanging blows with an entire party of characters. You’re here for a mission, so make sure you fulfill it.
 
-Example (Babau Assassin): Your target still lives. If you did hurt the character significantly, keep at it. You have your Assassin encounters can also initiate adventure. Perhaps a protective slime to damage your foes’ weapons, and hopefully they can’t all swarm you at once. If you’re lucky enough to flank your target, go at it again, and this time, don’t worry as much about using Power Attack. You have three melee attacks, and if you make all three from a flanking position, that’s three sneak attack attempts. Your target shouldn’t survive that.
+Example (Babau Assassin): Your target still lives. If you did hurt the character significantly, keep at it. You have your protective slime to damage your foes’ weapons, and hopefully they can’t all swarm you at once. If you’re lucky enough to flank your target, go at it again, and this time, don’t worry as much about using Power Attack. You have three melee attacks, and if you make all three from a flanking position, that’s three sneak attack attempts. Your target shouldn’t survive that.
+
+Round 5 and Beyond—Assassin, Not Brawler: Because you spent a few rounds setting up your strike, you might find yourself entering round five with a living foe. Don’t be discouraged, but don’t be stupid either. If you give your foe’s allies an opportunity to swarm you, that won’t help. Use your movement abilities to either stick close to your target for follow up attacks, or to remove yourself to a safe position. As mentioned in round four, you aren’t here to fight the PCs—you’re here to kill someone. Do it and escape, or at least set yourself up for a future assault.
+
+Example (Babau Assassin): If you don’t think you can kill your target this round, you should consider using greater teleport to retreat to a nearby position. If possible, move somewhere you can still hear, and possibly see, your opponents. You want to sneak up on them again, probably as they mop up the rest of their foes or recover from the battle. If you can catch them unawares, you might still complete your mission. Use your telepathy to listen in on their plans as well, or possibly communicate with any remaining “allies” you have. They might not be pleased with you, but they are grunts sent by the master, so they will fear you.
+
+Assassins in the Campaign When the PCs reach the point in an adventure when one or more powerful foes know they’re coming, a good DM allows his villains to become proactive. Assassin demons represent a serious investment by a villain. Since few demons possess the temperament of true Assassins, a villain must have extraordinary resources to employ one or more of these foul creatures. Setting up a good Assassin encounter challenges the characters and lets them know that their foes aren’t just going to sit back and let someone defeat their villainous schemes.
+
+Assassin encounters can also initiate adventure. Perhaps a character isn’t the target of an Assassin demon. If the PCs find themselves in the company of (or charged with protecting) an NPC, they might take it personally when that person is assassinated. The Assassin encounter described above works especially well if the PCs engage their foes without thought of protecting their NPC charge, and the Assassin fiend slips
 
 SIX TRUTHS ABOUT DEMONS While all demons are different, with their own goals, strategies, and powers, a few characteristics are common to almost all of these Abyssal fiends.
 
-being first and foremost), most demons have better than average Intelligence and Wisdom scores, not to mention impressive Charisma scores.
+1. Demons are very intelligent. With few exceptions (the dretch being first and foremost), most demons have better than average Intelligence and Wisdom scores, not to mention impressive Charisma scores.
 
-have more supernatural and special abilities than they will use in a typical combat, and many of these abilities are “at will.” For example, a marilith that doesn’t spend six seconds every so often using magic weapon on its longswords deserves what it gets when the adventurers pop out from behind the tapestry.
+2. Demons have more abilities than they need. Most fiends have more supernatural and special abilities than they will use in a typical combat, and many of these abilities are “at will.” For example, a marilith that doesn’t spend six seconds every so often using magic weapon on its longswords deserves what it gets when the adventurers pop out from behind the tapestry.
 
-are chaotic and selfish, but they do have social skills . . . of a sort. If a lone hezrou finds itself stuck on the Material Plane, it can always summon help from home. Demons (particularly non-tanar’ri) that can’t summon other fiends are usually more pack-oriented or work with nondemons. True, the lone quasit might flit about a dungeon looking for trouble, but it probably knows where to run if adventurers catch it at its mischief.
+3. Where there’s one demon, there’s usually more. Yes, demons are chaotic and selfish, but they do have social skills . . . of a sort. If a lone hezrou finds itself stuck on the Material Plane, it can always summon help from home. Demons (particularly non-tanar’ri) that can’t summon other fiends are usually more pack-oriented or work with nondemons. True, the lone quasit might flit about a dungeon looking for trouble, but it probably knows where to run if adventurers catch it at its mischief.
 
-you spent a few rounds setting up your strike, you might find yourself entering round five with a living foe. Don’t be discouraged, but don’t be stupid either. If you give your foe’s allies an opportunity to swarm you, that won’t help. Use your movement abilities to either stick close to your target for follow up attacks, or to remove yourself to a safe position. As mentioned in round four, you aren’t here to fight the PCs—you’re here to kill someone. Do it and escape, or at least set yourself up for a future assault.
+4. Running away is not only smart, it can also be fun. Demons love bloodshed, but they also revel in pain and suffering. Fiends often have many ways of escaping encounters that become too dangerous. In fact, it’s a wonder that nalfeshnee even have feet, what with their greater teleport ability. On occasion, fiends can also see greater profit (or at least, more amusement) in leaving a fight while the outcome is still in doubt. Don’t worry; they will usually return, though.
 
-target this round, you should consider using greater teleport to retreat to a nearby position. If possible, move somewhere you can still hear, and possibly see, your opponents. You want to sneak up on them again, probably as they mop up the rest of their foes or recover from the battle. If you can catch them unawares, you might still complete your mission. Use your telepathy to listen in on their plans as well, or possibly communicate with any remaining “allies” you have. They might not be pleased with you, but they are grunts sent by the master, so they will fear you.
-
-When the PCs reach the point in an adventure when one or more powerful foes know they’re coming, a good DM allows his villains to become proactive. Assassin demons represent a serious investment by a villain. Since few demons possess the temperament of true Assassins, a villain must have extraordinary resources to employ one or more of these foul creatures. Setting up a good Assassin encounter challenges the characters and lets them know that their foes aren’t just going to sit back and let someone defeat their villainous schemes.
-
-character isn’t the target of an Assassin demon. If the PCs find themselves in the company of (or charged with protecting) an NPC, they might take it personally when that person is assassinated. The Assassin encounter described above works especially well if the PCs engage their foes without thought of protecting their NPC charge, and the Assassin fiend slips
-
-4. Running away is not only smart, it can also be fun. Demons love bloodshed, but they also revel in pain and suffering. Fiends often have many ways of escaping encounters that become too
-
-what with their greater teleport ability. On occasion, fiends can also see greater profit (or at least, more amusement) in leaving a fight while the outcome is still in doubt. Don’t worry; they will
-
-5. Demons are “odd job” specialists. Few demons are onetrick ponies. Nearly all have a variety of skills and enough evil cunning to allow them to exploit any situation to their advantage. Unreliable servant, disloyal henchman, whim-driven master—a demon can fulfill all these roles, sometimes at the
+5. Demons are “odd job” specialists. Few demons are onetrick ponies. Nearly all have a variety of skills and enough evil cunning to allow them to exploit any situation to their advantage. Unreliable servant, disloyal henchman, whim-driven master—a demon can fulfill all these roles, sometimes at the same time.
 
 6. The Abyss calls to them. First and foremost, demons exist to spread chaos and evil—the nature of the Abyss. If demons expect to be on the Material Plane for long, they will often either find places reminiscent of their chaotic homes or create them. Fiends like to open portals to the Abyss—not only for reinforcements, but to expand the influence of chaos and evil throughout the planes.
 
@@ -640,55 +648,65 @@ Enemies and PCs: The enemy fiend works well as a possessor of PCs. This creature
 
 Mutterers and PCs: As DM, you might want to pass notes to the affected player or even apply secret modifiers (usually +2 or –2) to the character’s d20 rolls to reflect the mutterer’s growing influence over the character. If you know that the player in question can handle the intricacies of playing a possessed character, you might want to let him in on the secret early and keep the truth from the rest of the players for a while.
 
-Riders and PCs: If the PC has reason to suspect the demon’s presence, you might wish to give the player clues occasionally. Otherwise, its presence should remain a secret. Make sure the A fiend might choose to possess an item as the first step rider attempts to hide from the PCs whenever necessary.
+Riders and PCs: If the PC has reason to suspect the demon’s presence, you might wish to give the player clues occasionally. Otherwise, its presence should remain a secret. Make sure the rider attempts to hide from the PCs whenever necessary.
 
-Transformers and PCs: This situation is quite difficult to run, but it offers a great deal of drama. The affected PC usually gains some interesting—if horrific—benefits and might be forced to hide the affliction from others. In addition, she might have to deal with the possibility of a horrible death in a short period of time. When a transformer possesses a PC, all the A fiend possessing an object can take one of four roles characters should undergo a rollercoaster ride of situations and emotions as they race against the possessing demon’s attempts to transform and permanently inhabit their friend.
+Transformers and PCs: This situation is quite difficult to run, but it offers a great deal of drama. The affected PC usually gains some interesting—if horrific—benefits and might be forced to hide the affliction from others. In addition, she might have to deal with the possibility of a horrible death in a short period of time. When a transformer possesses a PC, all the characters should undergo a rollercoaster ride of situations and emotions as they race against the possessing demon’s attempts to transform and permanently inhabit their friend.
 
 ## POSSESSED OBJECTS
 
-A fiend can possess a magical or mundane object of at least Tiny size but no larger than Huge. An item that is held, worn, or carried by a character uses its owner’s Will saving throw modifier to resist possession. An unattended magic item gains a saving throw as if a spell were being cast upon it. In either of these cases, the Will save DC is 10 + 1/2 fiend’s HD + fiend’s Cha modifier. A possession attempt automatically A possessing fiend with at least 10 Hit Dice and a Charisma succeeds against an unattended, nonmagical item.
+A fiend can possess a magical or mundane object of at least Tiny size but no larger than Huge. An item that is held, worn, or carried by a character uses its owner’s Will saving throw modifier to resist possession. An unattended magic item gains a saving throw as if a spell were being cast upon it. In either of these cases, the Will save DC is 10 + 1/2 fiend’s HD + fiend’s Cha modifier. A possession attempt automatically succeeds against an unattended, nonmagical item.
 
-A fiend that successfully possesses an object becomes a part of that object. While so joined, the fiend can see and hear to a distance of 60 feet from the object, but it can’t use darkvision or blindsight, even if it ordinarily has these abilities. It remains vulnerable to spells that affect outsiders, Corrupter: A fiend in the role of corrupter causes the extraplanar creatures, or evil creatures (such as holy word and holy smite), as well as mind-affecting spells and abilities. Physical attacks and most spells (such as fireball) don’t affect the fiend, though they might affect the object. Damaging the object does not harm the possessing fiend, and if the object is destroyed, the fiend simply assumes its incorporeal form and can choose a new host object or creature.
+A fiend that successfully possesses an object becomes a part of that object. While so joined, the fiend can see and hear to a distance of 60 feet from the object, but it can’t use darkvision or blindsight, even if it ordinarily has these abilities. It remains vulnerable to spells that affect outsiders, extraplanar creatures, or evil creatures (such as holy word and holy smite), as well as mind-affecting spells and abilities. Physical attacks and most spells (such as fireball) don’t affect the fiend, though they might affect the object. Damaging the object does not harm the possessing fiend, and if the object is destroyed, the fiend simply assumes its incorporeal form and can choose a new host object or creature.
 
 A fiend can attempt to hide its presence within a possessed object in order to pass through barriers, such as a magic circle against evil or a forbiddance effect, or to escape detection by means of spells such as detect evil. To determine its success, use the same rules as you would for a fiend hiding in a creature. If the spell in question ordinarily detects or targets only creatures, the fiend gains a +8 circumstance bonus on its Hide check because it is within an object.
 
-A fiend can also possess a quantity of substance that has no Enhancer: In the role of enhancer, a fiend can enhance fixed shape (such as a pool of water or a dust cloud) or is part of a larger object (such as a section of wall). The maximum
+A fiend can also possess a quantity of substance that has no fixed shape (such as a pool of water or a dust cloud) or is part of a larger object (such as a section of wall). The maximum amount of substance that a fiend can possess in this manner is an area or a volume no larger than 10 feet on a side.
 
-FIENDISH CHARACTERISTICS When a character gains demonic characteristics—either from possession by a transformer demon or by some other means— certain mechanical benefits or drawbacks might come with his altered limbs. The exact mechanics are up to the DM, but the bonus manipulation ability following table provides a few suggestions. A character might gain a benefit and no drawback, or a draw- manipulation ability back and no benefit, or both a benefit and a drawback (provided that they don’t conflict) from a single transformation. Various bonus combinations of effects are recommended for multiple transformations. PCs should not aspire to possession by a transformer demon, since such a creature can kill them fairly easily, given time. But the acquisition of benefits and drawbacks can make ability the fight against transformation that much more interesting.
+A fiend might choose to possess an item as the first step toward possessing a character. The possessing fiend gets a bonus on attempts to possess a creature that carries, holds, or wears an item that it already possesses. For each consecutive day the possessed item was worn, held, or carried by the target before the possession attempt, the DC for the target’s Will save increases by 1 (maximum increase +10).
 
-amount of substance that a fiend can possess in this manner is an area or a volume no larger than 10 feet on a side.
-
-toward possessing a character. The possessing fiend gets a bonus on attempts to possess a creature that carries, holds, or wears an item that it already possesses. For each consecutive day the possessed item was worn, held, or carried by the target before the possession attempt, the DC for the target’s Will save increases by 1 (maximum increase +10).
-
-with respect to its victim: controller, corrupter, enhancer, or watcher. These roles are defined below. The fiend can switch from one to another as a free action.
+A fiend possessing an object can take one of four roles with respect to its victim: controller, corrupter, enhancer, or watcher. These roles are defined below. The fiend can switch from one to another as a free action.
 
 Controller: The possessing fiend can control the movement of any object with moving parts, such as a wagon, clock, or crossbow. For example, a possessing fiend can make a wagon steer toward a pedestrian on a street or roll out of a stable with no horse pulling it, cause a clock to run slow (or even backward), or make a crossbow cock and fire (but not aim or load itself). Possessed objects with wheels or legs cannot move faster than the fiend could move in its corporeal form.
 
-score of 17 can force even an object with no moving parts (such as a table or a statue) to animate. The possessed object functions as an animated object (MM 13). However, no fiend can control an animated object that has a Challenge Rating higher than its own.
+A possessing fiend with at least 10 Hit Dice and a Charisma score of 17 can force even an object with no moving parts (such as a table or a statue) to animate. The possessed object functions as an animated object (MM 13). However, no fiend can control an animated object that has a Challenge Rating higher than its own.
 
-object it possesses to radiate an evil aura of a magnitude equal to its own (see the detect evil spell description, PH 218–219). Nothing about the object’s appearance suggests that it is possessed. Anyone touching the possessed object must succeed on a Will save (DC 10 + 1/2 fiend’s HD + fiend’s Cha modifier) or be affected as if by a bestow curse spell (caster level equals the fiend’s Hit Dice). However, the subject does not necessarily know he is cursed or that the effect came from the item. The curse lasts until removed with break enchantment, limited wish, miracle, remove curse, or wish, even if the fiend vacates the possessed object. A particularly crafty corrupter fiend might possess a small fountain to bestow its curse on anyone who touches or drinks the water. Similarly, a corrupter might possess a patch of ground, thereby delivering the curse to anyone who walks over it.
+Corrupter: A fiend in the role of corrupter causes the object it possesses to radiate an evil aura of a magnitude equal to its own (see the detect evil spell description, PH 218–219). Nothing about the object’s appearance suggests that it is possessed. Anyone touching the possessed object must succeed on a Will save (DC 10 + 1/2 fiend’s HD + fiend’s Cha modifier) or be affected as if by a bestow curse spell (caster level equals the fiend’s Hit Dice). However, the subject does not necessarily know he is cursed or that the effect came from the item. The curse lasts until removed with break enchantment, limited wish, miracle, remove curse, or wish, even if the fiend vacates the possessed object. A particularly crafty corrupter fiend might possess a small fountain to bestow its curse on anyone who touches or drinks the water. Similarly, a corrupter might possess a patch of ground, thereby delivering the curse to anyone who walks over it.
 
-a Tiny or larger weapon or suit of armor as if it were magic simply by possessing it. The fiend can duplicate magic item
+Enhancer: In the role of enhancer, a fiend can enhance a Tiny or larger weapon or suit of armor as if it were magic simply by possessing it. The fiend can duplicate magic item
 
-Affected Body Part Benefit Drawback Claw/arm/hand Unarmed damage Loss of fine
+FIENDISH CHARACTERISTICS When a character gains demonic characteristics—either from possession by a transformer demon or by some other means— certain mechanical benefits or drawbacks might come with his altered limbs. The exact mechanics are up to the DM, but the following table provides a few suggestions.
 
-All upper limbs Strength bonus Loss of fine
+A character might gain a benefit and no drawback, or a drawback and no benefit, or both a benefit and a drawback (provided that they don’t conflict) from a single transformation. Various combinations of effects are recommended for multiple transformations. PCs should not aspire to possession by a transformer demon, since such a creature can kill them fairly easily, given time. But the acquisition of benefits and drawbacks can make the fight against transformation that much more interesting.
 
-Torso Natural armor Resistant to healing
+Affected
 
-Legs/lower Speed bonus Speed penalty body parts Head One spell-like Charisma penalty
+| Body Part | Benefit | Drawback |
+| --- | --- | --- |
+| Claw/arm/hand | Unarmed damage<br>bonus | Loss of fine<br>manipulation ability |
+| All upper limbs | Strength bonus | Loss of fine<br>manipulation ability |
+| Torso | Natural armor<br>bonus | Resistant to healing |
+| Legs/lower<br>body parts | Speed bonus | Speed penalty |
+| Head | One spell-like<br>ability | Charisma penalty |
 
 powers worth 2,000 gp per Hit Die it possesses. For example, a hezrou (9 HD) could possess a longsword and bestow up to 18,000 gp worth of powers on it, causing it to function as a +3 longsword, a +1 unholy longsword, or any other magic longsword whose combined properties are valued at up to 18,000 gp. A fiend possessing a suit of magic armor or a magic weapon can increase the item’s powers by the same gold piece value. Beginning on page 216, the Dungeon Master’s Guidegives prices for various enhancements.
 
 The fiend is in control of the powers it bestows upon the item, and it can take them away as a free action if the creature using the item does not act in a manner that the fiend favors. The object loses all powers bestowed by the possession when the fiend leaves it.
 
-Despite the fiend’s ability to duplicate the abilities of magic items, a nonmagical possessed item doesn’t actually become That said, spellcasters have a few weapons at their disposal magical. Detect magic does not reveal an aura, but detect evil does. In addition, smart characters might notice that the possessed item behaves strangely or has an unusual appearance. For example, a magic weapon that isn’t of masterwork quality is a Banishment, dismissal, dispel chaos, and dispel evil can all tip-off that its power stems from an unusual source. In addition, a character who succeeds on a DC 25 Search check while examining the item notes some peculiar feature about it.
+Despite the fiend’s ability to duplicate the abilities of magic items, a nonmagical possessed item doesn’t actually become magical. Detect magic does not reveal an aura, but detect evil does. In addition, smart characters might notice that the possessed item behaves strangely or has an unusual appearance. For example, a magic weapon that isn’t of masterwork quality is a tip-off that its power stems from an unusual source. In addition, a character who succeeds on a DC 25 Search check while examining the item notes some peculiar feature about it.
 
 Watcher: A possessing fiend in the role of watcher can see and hear out to 120 feet as long as the possessed object remains stationary.
 
-Intelligent Items and Demonic Possession Demons sometimes possess intelligent magic items, but more often, they simply masquerade as intelligent items. Few tricks make a demon happier than allowing a paladin to think she’s If protection from evil is cast on a possessed creature before just discovered a magic, intelligent sword that she can use to fight evil, then watching her face when she later discovers that her weapon is the home of a creature she has sworn to fight. A demon possessing a magic item has control over the magic of the item and can turn it on or off at will. The demon might also be able to provide additional enhancements for the item as an enhancer, or even use some of its own powers In addition, the exorcism spell, found on page 92 of this through the object.
+Intelligent Items and Demonic Possession Demons sometimes possess intelligent magic items, but more often, they simply masquerade as intelligent items. Few tricks make a demon happier than allowing a paladin to think she’s just discovered a magic, intelligent sword that she can use to fight evil, then watching her face when she later discovers that her weapon is the home of a creature she has sworn to fight. A demon possessing a magic item has control over the magic of the item and can turn it on or off at will. The demon might also be able to provide additional enhancements for the item as an enhancer, or even use some of its own powers through the object.
 
-Exorcism Possessing demons are tricky creatures. They know they occupy a position both secure and vulnerable while possessing a
+Exorcism Possessing demons are tricky creatures. They know they occupy a position both secure and vulnerable while possessing a creature or object. However, their chaotic nature makes discovery almost a forgone conclusion given time, so most demons rarely grow too comfortable in any host’s body. Once discovered, those who can deal with such matters are inevitably summoned, and rather than go gently, most demons would fight attempts to drive them from a prized host. Removing an unwilling demon from a creature or object can be accomplished in but a few ways. Some individuals specialize in such matters. The sacred exorcists (see page 56 of Complete Divine) are quite accomplished at driving possessing fiends from their hosts. Unfortunately, these individuals are constantly seeking new signs of possession at the behest of their churches, and far too few of them exist to help as many possession victims as tend to crop up.
+
+That said, spellcasters have a few weapons at their disposal to help deal with these unruly fiends. A few spells, in particular, come in handy when a possessed creature or object is encountered.
+
+Banishment, dismissal, dispel chaos, and dispel evil can all drive a demon from its host’s body. In these cases, despite a lack of line of effect, the caster can force a possessing fiend to succeed on a Will save. If it fails, it is not necessarily forced back to its home plane, however. Instead, the incorporeal form of the possessing fiend is driven out of the host and back to the fiend’s own body. A fiend driven out in this method can immediately attempt to find its former host however, so this method typically requires a quick protection from evil spell cast on the former victim to prevent repossession.
+
+If protection from evil is cast on a possessed creature before a demon is driven out, it suppresses the fiend’s ability to influence its host for the duration of the spell—the fiend is essentially unable to do anything except leave the host. This is often enough of a solution to drive a demon from the host’s body. Many lack the patience to wait even the short amount of time it takes for the spell to wear off.
+
+In addition, the exorcism spell, found on page 92 of this book, specifically allows a cleric or paladin to drive an offending fiend from a host’s body. While the spell is far more specialized than those spells previously mentioned, its focus makes it probably the best tool of the job (short of finding a sacred exorcist).
 
 WHAT YOU KNOW ABOUT POSSESSION Characters with ranks in Knowledge (religion) and Knowledge (the planes) can attempt skill checks to determine what they know about possession. When a character makes a successful skill check, read or paraphrase the following, including the information from lower DCs.
 
@@ -696,19 +714,7 @@ DC 10: Fiends can possess creatures and force them to do their will. The motivat
 
 DC 15: Fiends can also possess objects, although they usually do so to get to people. When a fiend possesses you, it can use you as a puppet, but sometimes it just lurks in your body, whispering dark ideas or waiting for the right moment to take control.
 
-DC 20: Fiends that have possessed you still have a body, but they keep it hidden away somewhere safe. The part of the fiend that possesses someone is a sort of apparition version of the demon. Some fiends can warp your body when they possess
-
-creature or object. However, their chaotic nature makes discovery almost a forgone conclusion given time, so most demons rarely grow too comfortable in any host’s body. Once discovered, those who can deal with such matters are inevitably summoned, and rather than go gently, most demons would fight attempts to drive them from a prized host. Removing an unwilling demon from a creature or object can be accomplished in but a few ways. Some individuals specialize in such matters. The sacred exorcists (see page 56 of Complete Divine) are quite accomplished at driving possessing fiends from their hosts. Unfortunately, these individuals are constantly seeking new signs of possession at the behest of their churches, and far too few of them exist to help as many possession victims as tend to crop up.
-
-to help deal with these unruly fiends. A few spells, in particular, come in handy when a possessed creature or object is encountered.
-
-drive a demon from its host’s body. In these cases, despite a lack of line of effect, the caster can force a possessing fiend to succeed on a Will save. If it fails, it is not necessarily forced back to its home plane, however. Instead, the incorporeal form of the possessing fiend is driven out of the host and back to the fiend’s own body. A fiend driven out in this method can immediately attempt to find its former host however, so this method typically requires a quick protection from evil spell cast on the former victim to prevent repossession.
-
-a demon is driven out, it suppresses the fiend’s ability to influence its host for the duration of the spell—the fiend is essentially unable to do anything except leave the host. This is often enough of a solution to drive a demon from the host’s body. Many lack the patience to wait even the short amount of time it takes for the spell to wear off.
-
-book, specifically allows a cleric or paladin to drive an offending fiend from a host’s body. While the spell is far more specialized than those spells previously mentioned, its focus makes it probably the best tool of the job (short of finding a sacred exorcist).
-
-you, eventually twisting you into their own physical form and permanently taking over your body.
+DC 20: Fiends that have possessed you still have a body, but they keep it hidden away somewhere safe. The part of the fiend that possesses someone is a sort of apparition version of the demon. Some fiends can warp your body when they possess you, eventually twisting you into their own physical form and permanently taking over your body.
 
 DC 25: The apparition version of a possessing fiend is incorporeal and able to move to and from the Ethereal Plane as it pleases. While moving about incorporeally, a fiend’s body is vulnerable to attack, if you can find it.
 
@@ -3845,6 +3851,7 @@ increases by one die type, as if the creature had become one size category large
 Target Size Base Claw Damage Fine 1d2 Diminutive 1d3 Tiny 1d4 Small 1d6 Medium 1d8 Large 2d6 Huge 2d8 Gargantuan 4d6 Colossal 2d8
 
 - Rend (Ex): If the subject hits a target with both claw attacks in a single round, it can rend the flesh, dealing damage equal to the twice its claw damage, modified by double its Strength modifier.
+
 - The subject gains darkvision out to 60 feet, or its existing darkvision extends by 60 feet.
 - +2 profane bonus to Strength and Constitution.
 - –2 penalty to Dexterity.
@@ -4313,9 +4320,9 @@ You create a wave of green slime that begins at the location you choose (within 
 
 materials on contact and even dissolves
 
-metal. A patch of green slime deals 1d6 points of Constitution damage per round that it is in contact with flesh. Against wood or metal, green slime deals 2d6 points of damage wizard 2 per round, ignoring the hardness of metal but not that of wood. It does not harm stone.
+metal. A patch of green slime deals 1d6 points of Constitution damage per round that it is in contact with flesh. Against wood or metal, green slime deals 2d6 points of damage per round, ignoring the hardness of metal but not that of wood. It does not harm stone.
 
-On the first round of contact, the slime can be scraped off a creature (most likely destroying the scraping device), but after that it must be frozen, burned, or cut away—processes that damage the victim as well as the slime. Extreme cold or heat, sunlight, or a remove disease spell destroys the green slime. Unlike normal green slime, the slime created by this spell evaporates at the end of the spell’s duration. At the time the spell is cast, you can Each round, the subject must make Material Component: A few drops of stagnant pond water.
+On the first round of contact, the slime can be scraped off a creature (most likely destroying the scraping device), but after that it must be frozen, burned, or cut away—processes that damage the victim as well as the slime. Extreme cold or heat, sunlight, or a remove disease spell destroys the green slime. Unlike normal green slime, the slime created by this spell evaporates at the end of the spell’s duration. At the time the spell is cast, you can Material Component: A few drops of stagnant pond water.
 
 ## SOUL LINK
 
@@ -4325,7 +4332,7 @@ Level: Bard 6, sorcerer/wizard 7, Temptation 7
 
 Components: V, S, M
 
-Casting Time: 1 standard action You can have only one soul link in this spell remains unconscious for 1
+Casting Time: 1 standard action You can have only one soul link in
 
 Range: Touch
 
@@ -4335,21 +4342,19 @@ Duration: 1 hour/level
 
 Saving Throw: Will negates
 
-Spell Resistance: Yes Material Component: A piece of parch- persists until the next failure changes
+Spell Resistance: Yes Material Component: A piece of parch-
 
 You draw forth a scrap of parchment and speak the name written on it in blood.
 
-“Knowledge is neither good nor evil, but it offers the power of choice. Tulket nor Ahm recognized this fact, and we now continue his JOINING THE BLACK CULT OF AHM struggle against ignorance and fear. Madness might possess us, evil might devour us, and at the end, either demons or paladins might destroy us, but we shall persevere.”
-
-—Erket the Reader, Devotee of Ahm
-
-Built on the lore of the Black Scrolls of Ahm (see page 100), this organization is devoted to recovering all the writings of Tulket nor Ahm that remain in the universe and to expanding its own holdings of demonic lore. Though Entry Requirements the Black Cult of Ahm is first and foremost a scholarly Base Saving Throw: Will +1 organization, its leaders recognize that adventurers of Skills: Decipher Script 1 rank, Knowledge (history) 2 ranks, all kinds are as important to the cult as researchers and Knowledge (the planes) 4 ranks. loremasters because of the dangers inherent in the acquisi- Special: The initiate must either survive an encounter with an tion of demonic lore. Indeed, cultists must often journey Abyssal creature (usually a demon, but not always) or visit to the far corners of the world and beyond to retrieve the the Abyss for at least one day. knowledge they seek. Exception: If an initiate turns over any part of the Black Scrolls of The Black Cult of Ahm has many aliases. Some know Ahm to the order, any or all of the other requirements might the organization as the Order of the Black Scroll, though be waived, depending on the local leader’s opinion of the most of its members call themselves Disciples of Ahm or material. Readers of the Black Scrolls. All these names have different connotations, so when the Black Cult operates openly, its The Black Cult of Ahm is dedicated to continuing the members simply use whichever name disturbs the local work of Tulket nor Ahm—specifically expanding on the community least. knowledge contained in the legendary Black Scrolls of Ahm.
+## VISION OF ENTROPY
 
 You can use a soul link to monitor the subject’s condition and location, as though it were affected by a status spell. You and the subject can also communicate telepathically as long as you are both on the same plane. By concentrating, you can also use scrying upon the subject, which is permitted no saving throw to resist. In addition, the subject takes a –4 penalty on any saving throw made to resist a mind-affecting spell or ability
 
-Regardless of their backgrounds or special skills, initiates of the Black Cult must value knowledge above all else. Secondary considerations matter little, so long as the candidate shows a strong desire to learn more about demons and the Abyss. The cult’s leaders seldom care how members use the knowledge they attain, as long as each one enters some new lore into the organization’s archives.
+The parchment turns to dust as you touch the targeted creature with you other hand, Illusion (Phantasm) [Fear, Mindcreating a potent link between the two
 
-The parchment turns to dust as you touch VISION OF ENTROPY the targeted creature with you other hand, Illusion (Phantasm) [Fear, Mindcreating a potent link between the two Affecting] of you. Level: Bard 2, Entropy 2, sorcerer/
+Affecting] of you.
+
+Level: Bard 2, Entropy 2, sorcerer/ wizard 2
 
 Components: V, S
 
@@ -4365,15 +4370,47 @@ Saving Throw: Will negates; see text
 
 Spell Resistance: Yes
 
-With a whisper and wave of your hand, you invite the targeted creature to behold the seething chaos of the infinite void surrounding the Abyss. you use against it.
+With a whisper and wave of your hand, you invite the targeted creature to behold the seething chaos of the infinite void surrounding the Abyss. you use against it. Each round, the subject must make choose to take a –2 penalty to one of a successful Will save or be overyour ability scores in order to grant whelmed with madness and awe at the the subject a +2 enhancement bonus to sight of the images of the Abyss formthat same ability score. If you use this ing in its mind. The subject becomes option, the subject chooses the ability shaken on the first failure, frightened score affected for both of you and takes on the second, panicked on the third, a –4 penalty on its saving throw to and unconscious on the fourth. A resist the effects of this spell. creature that faints from the effect of this spell remains unconscious for 1 effect at a time. If you cast this spell hour or until revived. Any successful a second time, the soul link already saving throw merely spares the subject active ends immediately, regardless of the effect of the next failure for that the outcome of the second casting. round; any already existing condition persists until the next failure changes ment with the target’s name (or detailed it or until the spell ends. physical description) written upon it in your own blood.
 
-choose to take a –2 penalty to one of a successful Will save or be overyour ability scores in order to grant whelmed with madness and awe at the the subject a +2 enhancement bonus to sight of the images of the Abyss formthat same ability score. If you use this ing in its mind. The subject becomes option, the subject chooses the ability shaken on the first failure, frightened score affected for both of you and takes on the second, panicked on the third, a –4 penalty on its saving throw to and unconscious on the fourth. A resist the effects of this spell. creature that faints from the effect of
+# BLACK
 
-effect at a time. If you cast this spell hour or until revived. Any successful a second time, the soul link already saving throw merely spares the subject active ends immediately, regardless of the effect of the next failure for that the outcome of the second casting. round; any already existing condition
+# THE
 
-ment with the target’s name (or detailed it or until the spell ends. physical description) written upon it in your own blood.
+“Knowledge is neither good nor evil, but it offers the power of choice. Tulket nor Ahm recognized this fact, and we now continue his JOINING THE struggle against ignorance and fear. Madness might possess us, evil might devour us, and at the end, either demons or paladins might destroy us, but we shall persevere.”
 
-# THE BLACK CULT OF AHM
+—Erket the Reader, Devotee of Ahm
+
+Built on the lore of the Black Scrolls of Ahm (see page 100), this organization is devoted to recovering all the writings of Tulket nor Ahm that remain in the universe and to expanding its own holdings of demonic lore. Though Entry Requirements the Black Cult of Ahm is first and foremost a scholarly Base Saving Throw: organization, its leaders recognize that adventurers of Skills: Decipher Script
+
+# CULT OF AHM
+
+## BLACK CULT OF AHM
+
+Regardless of their backgrounds or special skills, initiates of the Black Cult must value knowledge above all else. Secondary considerations matter little, so long as the candidate shows a strong desire to learn more about demons and the Abyss. The cult’s leaders seldom care how members use the knowledge they attain, as long as each one enters some new lore into the organization’s archives.
+
+Will +1
+
+1 rank, Knowledge (history) 2 ranks,
+
+planes)
+
+all kinds are as important to the cult as researchers and loremasters because of the dangers inherent in the acquisi- Special: The initiate tion of demonic lore. Indeed, cultists must often journey to the far corners of the world and beyond to retrieve the knowledge they seek. Exception: If an initiate The Black Cult of Ahm has many aliases. Some know the organization as the Order of the Black Scroll, though most of its members call themselves Disciples of Ahm or Readers of the Black Scrolls. All these names have different connotations, so when the Black Cult operates openly, its members simply use whichever name disturbs the local
+
+4 ranks. must either survive an encounter with an (usually a demon, but not always) or visit one day. turns over any part of the Black Scrolls of any or all of the other requirements might on the local leader’s opinion of the
+
+Ahm is dedicated to continuing the Ahm—specifically expanding on the in the legendary Black Scrolls of Ahm.
+
+Knowledge (the
+
+Abyssal creature the Abyss for at least
+
+Ahm to the order, be waived, depending material.
+
+The Black Cult of work of Tulket nor
+
+contained
+
+community least. knowledge
 
 Any efforts that members make to learn more secrets about demons, the Abyss, or related subjects earn recognition and support from the cult. The Disciples of Ahm also recognize that aiding nonmembers who share their thirst for demonic lore is likely to expand the cult’s knowledge and power base in the end, so they lend support to such efforts whenever possible.
 
@@ -4575,37 +4612,41 @@ These bonuses last for 1 hour and can be renewed (as a full-round action) as oft
 Activation (Lesser Power): Each rubric page possesses a second lesser power keyed to the specific kind of demon named in it. The owner of a rubric page can employ both lesser powers at the same time, though each requires a separate activation.
 
 - Hezrou Rubric: The possessor can use gaseous form up to three times per day as a standard action. Each use counts as a single activation of this lesser power. The effect can be dismissed as a free action.
-- Glabrezu Rubric: The user gains a +10 bonus to his natural armor for 10 rounds. However, the effect also causes his skin to appear spiked, dark, and pitted, imposing a –2 penalty to his Charisma. The effect can be dismissed as a Activation (Lesser Power): By holding the transcriptions free action.
+- Glabrezu Rubric: The user gains a +10 bonus to his natural armor for 10 rounds. However, the effect also causes his skin to appear spiked, dark, and pitted, imposing a –2 penalty to his Charisma. The effect can be dismissed as a free action.
 - Bulezau Rubric: Whenever the possessor enters a rage or frenzy, she gains an additional +2 bonus to Strength and +2 bonus to Constitution.
 - Goristro Rubric: For 1 hour, the possessor gains 2 temporary hit points per character level and the supernatural ability to see invisible creatures, as the see invisibility spell.
 
-Associated Demon: Using either lesser power of the rubric of Tulket nor Ahm causes 1d4+1 demons of the same kind as the rubric page describes to appear. These creatures immediately attempt to destroy the wielder, retrieve the artifact, and return with it to the Abyss. Associated Demon: Use of the transcriptions’ lesser power
+Associated Demon: Using either lesser power of the rubric of Tulket nor Ahm causes 1d4+1 demons of the same kind as the rubric page describes to appear. These creatures immediately attempt to destroy the wielder, retrieve the artifact, and return with it to the Abyss.
 
 Aura/Caster Level: Overpowering transformation; CL 25th.
 
-Weight: 1 lb. Aura/Caster Level: Overpowering evocation and divina-
+Weight: 1 lb.
 
-Transcriptions of Ergon (Minor Artifact) Weight: 5 lb. Much of the lore of Tulket nor Ahm that was thought to be lost after his destruction was actually collected in these ADDITIONAL BLACK SCROLLS writings. Rumored to be Ahm’s own apprentice, Ergon assembled most of this material from memory and from fragments of parchment scattered about the ruins of Ahm’s tower. Several transcriptions of Ergon have survived over the centuries.
+Transcriptions of Ergon (Minor Artifact) Much of the lore of Tulket nor Ahm that was thought to be lost after his destruction was actually collected in these writings. Rumored to be Ahm’s own apprentice, Ergon assembled most of this material from memory and from fragments of parchment scattered about the ruins of Ahm’s tower. Several transcriptions of Ergon have survived over the centuries.
 
-Description: Each copy of the transcriptions of Ergon is a collection of fragmented notes and stories compiled in some semblance of chronological order and annotated by Some of the Black Cult of Ahm’s senior readers believe Ergon. Different copies might contain slightly different information, seemingly written in different hands, but all true transcriptions bear the mark of their author. Each copy of the transcriptions is packaged in a simple case made of brown leather.
+Description: Each copy of the transcriptions of Ergon is a collection of fragmented notes and stories compiled in some semblance of chronological order and annotated by Ergon. Different copies might contain slightly different information, seemingly written in different hands, but all true transcriptions bear the mark of their author. Each copy of the transcriptions is packaged in a simple case made of brown leather.
 
-Activation (Skill Bonus): To gain the +3 circumstance bonus on Knowledge (the planes) checks conveyed by the
+Activation (Skill Bonus): To gain the +3 circumstance bonus on Knowledge (the planes) checks conveyed by the transcriptions of Ergon, a character must spend at least 8 hours reading the scrolls, plus another hour every week refreshing her knowledge. She need not carry the transcriptions with her to gain this continuous benefit. However, if she ever skips her 1-hour “refresher” with the scrolls (even by as much as a moment), she must study the parchments for the full 8 hours again to reactivate the bonus.
 
-BEHIND THE CURTAIN: ARTIFACTS IN YOUR GAME Artifacts, which are typically rare and often campaign-specific, might not normally appear in your game. However, you might well find those provided in this section, plus a few from other sources, quite useful in a demonic campaign. In particular, the Black Scrolls of Ahm, the book of vile darkness (DMG 277), and other such items could be just the tools your PCs need to survive battles with the demons that stand against them. was safe.
+Activation (Lesser Power): By holding the transcriptions of Ergon in one hand and speaking aloud an incantation written into the text, the wielder creates an improved forcecage effect around a target as an attack action. In addition to imprisoning the target creature as noted in the spell description, the cage impairs use of the teleport and greater teleport spells. Any creature that attempts to flee the forcecage using one of these spells must succeed on a level check against the caster level of the artifact (CL 21st) or remain imprisoned. A creature that fails such a check may not attempt the same means of escape again for 10 minutes. (Thus, a creature with both teleport and greater teleport can try each spell once in a 10-minute period.)
 
-transcriptions of Ergon, a character must spend at least 8 hours reading the scrolls, plus another hour every week refreshing her knowledge. She need not carry the transcriptions with her to gain this continuous benefit. However, if she ever skips her 1-hour “refresher” with the scrolls (even by as much as a moment), she must study the parchments for the full 8 hours again to reactivate the bonus.
+Associated Demon: Use of the transcriptions’ lesser power causes 1d4+1 vrocks to appear. They attempt to slay the owner, capture the artifact, and return with it to the Abyss.
 
-of Ergon in one hand and speaking aloud an incantation written into the text, the wielder creates an improved forcecage effect around a target as an attack action. In addition to imprisoning the target creature as noted in the spell description, the cage impairs use of the teleport and greater teleport spells. Any creature that attempts to flee the forcecage using one of these spells must succeed on a level check against the caster level of the artifact (CL 21st) or remain imprisoned. A creature that fails such a check may not attempt the same means of escape again for 10 minutes. (Thus, a creature with both teleport and greater teleport can try each spell once in a 10-minute period.)
+Aura/Caster Level: Overpowering evocation and divination; CL 21st.
 
-causes 1d4+1 vrocks to appear. They attempt to slay the owner, capture the artifact, and return with it to the Abyss.
+Weight: 5 lb.
 
-tion; CL 21st.
+## ADDITIONAL BLACK SCROLLS
 
 According to legend, dozens—perhaps even hundreds—of Black Scrolls of Ahm could exist throughout the planes. Many of these scrolls contain little or no magical energy, but collectors and scholars prize them nonetheless. However, it stands to reason that some of these other Black Scrolls of Ahm do possess artifact-level power, and that they probably function similarly to the ones described here.
 
-that possession of multiple copies of Black Scrolls that have artifact-level power might increase the benefits of each. However, the Black Cultists remain cautious about pursuing this theory because some suspect that owning multiple copies of individual Black Scrolls might increase the likelihood of summoning vengeful demons. Still, some do not hesitate to take that risk.
+Some of the Black Cult of Ahm’s senior readers believe that possession of multiple copies of Black Scrolls that have artifact-level power might increase the benefits of each. However, the Black Cultists remain cautious about pursuing this theory because some suspect that owning multiple copies of individual Black Scrolls might increase the likelihood of summoning vengeful demons. Still, some do not hesitate to take that risk.
 
-The Black Scrolls of Ahm are good choices for introducing artifacts into a campaign that has not previously offered any because they include their own control system. Enchanted to disappear under the right circumstances, these artifacts seldom last very long in play. They typically make brief appearances, convey useful bonuses and knowledge, and then disappear during a battle with fiends from the Abyss. Of course, use of such artifacts might just prolong the inevitable—or even hasten it along. Nobody said demonic lore
+BEHIND THE CURTAIN: ARTIFACTS IN YOUR GAME Artifacts, which are typically rare and often campaign-specific, might not normally appear in your game. However, you might well find those provided in this section, plus a few from other sources, quite useful in a demonic campaign. In particular, the Black Scrolls of Ahm, the book of vile darkness (DMG 277), and other such items could be just the tools your PCs need to survive battles with the demons that stand against them.
+
+The Black Scrolls of Ahm are good choices for introducing artifacts into a campaign that has not previously offered any because they include their own control system. Enchanted to disappear under the right circumstances, these artifacts seldom last very long in play. They typically make brief appearances, convey useful bonuses and knowledge, and then disappear during a battle with fiends from the Abyss.
+
+Of course, use of such artifacts might just prolong the inevitable—or even hasten it along. Nobody said demonic lore was safe.
 
 he Infinite Layers of the Abyss are the physical manifestation of chaos and evil, the murderous, unpredictable underbelly of the multiverse. Each layer is a unique microcosm of terror. On one, geysers of scalding steam flow from tumorous, fleshy plains to roiling skies of turbid clouds heavy with spoiled pus. On another, what appears to be an idyllic forest dappled with a fresh sunrise instead crawls with chameleon killers and cunning, razor-branched creepers. Each layer presents a different face, but one truth remains constant. The Abyss itself works to destroy its inhabitants with a passion and tenacity that might best be described as sentient.
 
@@ -6985,9 +7026,6 @@ tions, and playing, and he models proteins for the Biochemistry Department of th
 ---
 
 [^p12-star]: See Chapter 2 for statistics.
-[^1]: Demons are very intelligent. With few exceptions (the dretch dangerous. In fact, it’s a wonder that nalfeshnee even have feet,
-[^2]: Demons have more abilities than they need. Most fiends usually return, though.
-[^3]: Where there’s one demon, there’s usually more. Yes, demons same time.
 [^p15-star]: See Chapter 2 for statistics.
 [^p16-star]: See Chapter 2 for statistics.
 [^p18-star]: See Chapter 2 for statistics.

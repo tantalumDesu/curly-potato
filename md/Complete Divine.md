@@ -723,7 +723,7 @@ Strong Spellcasting: Prestige classes on this list are good choices for spellcas
 
 Moderate Spellcasting: These prestige classes don’t get more and better spells as quickly, but they have other abilities to make up for their reduced progress.
 
-Separate Spellcasting: Prestige classes on this list have For example, if Joan (a 14th-level paladin) gains five levels their own spell progression and spell list.
+Separate Spellcasting: Prestige classes on this list have their own spell progression and spell list.
 
 Arcane Spellcasting: These prestige classes are particularly friendly to arcane spellcasters, giving them a measure of divine power but maintaining their arcane prowess.
 
@@ -733,19 +733,57 @@ Stealthy: These prestige classes are adept at remaining unseen or unnoticed by t
 
 ## EXTRA DOMAINS
 
-Several of the prestige classes described in this chapter If Delliva, an 8th-level cleric, enters the contemplative presallow a member of that class to select an additional domain, which gives an additional granted power and offers more spells for the character to choose as domain spells. Sometimes a domain is specified, and other times a character can choose from any domains offered by his deity (or can choose any domain if he doesn’t worship a specific god).
+Several of the prestige classes described in this chapter allow a member of that class to select an additional domain, which gives an additional granted power and offers more spells for the character to choose as domain spells. Sometimes a domain is specified, and other times a character can choose from any domains offered by his deity (or can choose any domain if he doesn’t worship a specific god).
 
-If a noncleric enters a prestige class that allows access to a domain, the character still gains access to the domain. If Kharid, a 10th-level sorcerer, gains a level in the divine She can use the granted power bestowed by the domain normally. If she memorizes spells like a druid, paladin, or ranger, then she can simply choose to memorize one of that domain’s spells instead of one of her usual spells, but never more than one domain spell of each level. If she is a spellcaster who keeps a spellbook as a wizard does, then she must find or purchase a scroll of that spell and pay the usual price to scribe the spell into her spellbook. In cases where the spell is only divine the wizard may scribe a divine scroll ADAPTING PRESTIGE CLASSES into his book. The wizard then may memorize one domain spell of each level each day. If the noncleric is a spontaneous caster like a sorcerer or favored soul, then she may select a domain spell to add to her spells known whenever she would have an option to choose a new known spell. A sorcerer does not get to exceed his normal limit of spells known. Once the domain spell is known, the sorcerer may cast it freely. Unless the prestige class specifies otherwise, such spells are considered arcane spells when cast by arcane spellcasters.
+If a noncleric enters a prestige class that allows access to a domain, the character still gains access to the domain. She can use the granted power bestowed by the domain normally. If she memorizes spells like a druid, paladin, or ranger, then she can simply choose to memorize one of that domain’s spells instead of one of her usual spells, but never more than one domain spell of each level. If she is a spellcaster who keeps a spellbook as a wizard does, then she must find or purchase a scroll of that spell and pay the usual price to scribe the spell into her spellbook. In cases where the spell is only divine the wizard may scribe a divine scroll into his book. The wizard then may memorize one domain spell of each level each day. If the noncleric is a spontaneous caster like a sorcerer or favored soul, then she may select a domain spell to add to her spells known whenever she would have an option to choose a new known spell. A sorcerer does not get to exceed his normal limit of spells known. Once the domain spell is known, the sorcerer may cast it freely. Unless the prestige class specifies otherwise, such spells are considered arcane spells when cast by arcane spellcasters.
 
-Table 2–1: Divine Prestige Classes Group Prestige Classes Good guys Church inquisitor, consecrated harrier, evangelist, holy liberator, hospitaler, radiant servant of Pelor, rainbow servant, sacred exorcist, seeker of the Misty Isle, shining blade of Heironeous Bad guys Black flame zealot, blighter, entropomancer, evangelist, ur-priest Extra domains Church inquisitor, contemplative, divine oracle, radiant servant of Pelor, rainbow servant, seeker of the Misty Isle, warpriest Strong spellcasting Church inquisitor, contemplative, divine oracle, geomancer, radiant servant of Pelor, sacred exorcist Moderate spellcasting Entropomancer, hospitaler, rainbow servant, sacred fist, seeker of the Misty Isle, shining blade of Heironeous, Void disciple, warpriest Separate spellcasting Blighter, consecrated harrier, divine crusader, holy liberator, pious templar, temple raider of Olidammara, ur-priest Arcane spellcasting Divine oracle, geomancer, rainbow servant, Void disciple Combat-focused Consecrated harrier, divine crusader, holy liberator, hospitaler, pious templar, sacred fist, shining blade of Heironeous, warpriest Stealthy Black flame zealot, seeker of the Misty Isle, temple raider of Olidammara
+Table 2–1: Divine Prestige Classes
 
-in the church inquisitor prestige class, she would gain the granted power of the Inquisition domain, which grants her a +4 bonus on all dispel checks. She would have the spellcasting ability of a 15th-level paladin (since the church inquisitor prestige class adds one level to the character’s divine spellcasting ability). Thus, when she chooses her spells during her morning prayers, she could choose detect chaos as one of her 1st-level paladin spells and detect thoughts as one of her 3rd-level spells. Zone of truth and discern lies are already on her spell list at the same level or a lower level, so the domain does not affect her 2nd-level or 4th-level spell options.
+| Group | Prestige Classes |
+| --- | --- |
+| Good guys | Church inquisitor, consecrated harrier, |
 
-tige class and gains access to the Glory domain, she can choose the spells in the Glory domain for her domain spells on a given day, or those from the two domains she chose as a 1st-level cleric. The domain’s granted power gives her the ability to turn undead with a +2 bonus on the turning check and +1d6 on the turning damage roll. The number of spells per day she can cast is standard for a 9th-level cleric; it does not increase.
+For example, if Joan (a 14th-level paladin) gains five levels in the church inquisitor prestige class, she would gain the granted power of the Inquisition domain, which grants her a +4 bonus on all dispel checks. She would have the spellcasting ability of a 15th-level paladin (since the church inquisitor prestige class adds one level to the character’s divine spellcasting ability). Thus, when she chooses her spells during her morning prayers, she could choose detect chaos as one of her 1st-level paladin spells and detect thoughts as one of her 3rd-level spells. Zone of truth and discern lies are already on her spell list at the same level or a lower level, so the domain does not affect her 2nd-level or 4th-level spell options.
 
-oracle prestige class, he would gain the granted power of the Oracle domain, enabling him to cast divination spells at +2 caster level. He would have the spellcasting ability of an 11th-level sorcerer. Whenever he gains a new known spell of the appropriate level, he can choose the domain spell for that level. He does not gain any additional spells known or spells per day.
+If Delliva, an 8th-level cleric, enters the contemplative prestige class and gains access to the Glory domain, she can choose the spells in the Glory domain for her domain spells on a given day, or those from the two domains she chose as a 1st-level cleric. The domain’s granted power gives her the ability to turn undead with a +2 bonus on the turning check and +1d6 on the turning damage roll. The number of spells per day she can cast is standard for a 9th-level cleric; it does not increase.
+
+If Kharid, a 10th-level sorcerer, gains a level in the divine oracle prestige class, he would gain the granted power of the Oracle domain, enabling him to cast divination spells at +2 caster level. He would have the spellcasting ability of an 11th-level sorcerer. Whenever he gains a new known spell of the appropriate level, he can choose the domain spell for that level. He does not gain any additional spells known or spells per day.
+
+## ADAPTING PRESTIGE CLASSES
 
 Many of these prestige classes, such as the radiant servant of Pelor, are specific to the worship of one deity. While they’re designed with specific deities in mind, such prestige classes are easy to adapt for a campaign that uses different gods or organizations. The radiant servant, for example, would be equally appropriate for any deity with the sun portfolio. When appropriate, each prestige class includes an “adaptation” section that provides guidance for customizing a prestige class to work in your campaign.
+
+evangelist, holy liberator, hospitaler, radiant servant
+
+exorcist,
+
+of Pelor, rainbow servant, sacred seeker of the Misty Isle, shining blade of Heironeous
+
+entropomancer,
+
+Bad guys Black flame zealot, blighter, evangelist, ur-priest
+
+divine
+
+Extra domains Church inquisitor, contemplative, seeker of the Misty Isle, warpriest oracle, radiant servant of Pelor, rainbow servant,
+
+| Strong spellcasting | Church inquisitor, contemplative,<br>sacred exorcist |
+| --- | --- |
+| Moderate spellcasting | Entropomancer, hospitaler, rainbow<br>shining blade of Heironeous, Void |
+| Separate spellcasting | Blighter, consecrated harrier, divine<br>temple raider of Olidammara, ur-priest |
+| Arcane spellcasting | Divine oracle, geomancer, rainbow |
+| Combat-focused | Consecrated harrier, divine crusader,<br>shining blade of Heironeous, warpriest |
+| Stealthy | Black flame zealot, seeker of the Misty |
+
+divine
+
+oracle, geomancer, radiant servant of Pelor,
+
+servant, sacred fist, seeker of the Misty Isle, disciple, warpriest crusader, holy liberator, pious templar,
+
+servant, Void disciple holy liberator, hospitaler, pious templar, sacred fist,
+
+Isle, temple raider of Olidammara
 
 When in doubt, tie a prestige class as tightly as you can to the campaign world you’re using. We’ve deliberately left some campaign-specific flavor out of these prestige classes so they would be broadly applicable to many players’ campaigns. However, the best prestige classes are ones that you integrate with the rest of the campaign world, so connect them with specific deities, organizations, and locations whenever you can.
 
@@ -1025,49 +1063,58 @@ Favored Enemy (Ex): Calista gains a +2 bonus on her Bluff, Listen, Sense Motive,
 
 Sustenance (Ex): Calista does not need food or water to survive.
 
-| Blighter Spells Prepared (5/4/1; save DC 13 + spell level): | church inquisitors that investigate demon-spawned crimes |
-| --- | --- |
-| 0—detect magic (2), detect poison, inflict minor wounds (2); | across the nation. |
-| 1st—burning hands, decomposition, ray of enfeeblement (2); | Hit Die: d8. |
-| 2nd—flaming sphere. |  |
+Blighter Spells Prepared (5/4/1; save DC 13 + spell level): 0—detect magic (2), detect poison, inflict minor wounds (2); 1st—burning hands, decomposition, ray of enfeeblement (2); 2nd—flaming sphere.
 
-Possessions: +1 breastplate, amulet of natural armor +1, ring of REQUIREMENTS deflection +1, +1 scythe, cloak of resistance +1, potions of blur and To qualify to become a church inquisitor, a character must cure moderate wounds, 21 pp, 2 gp. fulfill all the following criteria.
+Possessions: +1 breastplate, amulet of natural armor +1, ring of deflection +1, +1 scythe, cloak of resistance +1, potions of blur and cure moderate wounds, 21 pp, 2 gp.
 
-Alignment: Lawful good or lawful neutral.
+# CHURCH INQUISITOR
 
-Base Save Bonus: Will +3. CHURCH INQUISITOR Skills: Knowledge (arcana) 4 ranks, Knowledge (religion) While many champions of good are dedicated to fighting forces of evil that are external to them and their church—as clerics and paladins of Heironeous are devoted to destroying followers of Hextor—the church inquisitor is at least as concerned about evil and corruption within. When greed eats away at a church hierarchy, when devils infiltrate a knightly order and seduce its leaders to evil, when high CLASS SKILLS clerics succumb to evil enchantments and fall from the path of their deities, it is usually a church inquisitor who uncovers this kind of taint and cuts it away.
+While many champions of good are dedicated to fighting forces of evil that are external to them and their church—as clerics and paladins of Heironeous are devoted to destroying followers of Hextor—the church inquisitor is at least as concerned about evil and corruption within. When greed eats away at a church hierarchy, when devils infiltrate a knightly order and seduce its leaders to evil, when high clerics succumb to evil enchantments and fall from the path of their deities, it is usually a church inquisitor who uncovers this kind of taint and cuts it away.
 
 Church inquisitors specialize in divination (to seek out evil and corruption) and abjuration (to protect themselves and others from evil magic). They are most often drawn from the clerics or paladins of a lawful church or order. Members of other classes usually find it difficult to meet the requirements of the prestige class, and rarely have the incentive to do so.
 
-Player characters might encounter NPC church inquisi- CLASS FEATURES tors if they are involved in a lawful church or order—perhaps even as subjects of the inquisitor’s investigations. Church inquisitors are particularly likely to appear after incidents involving demons or devils, since they combat the widespread corruption these creatures tend to leave in their wake.
+Player characters might encounter NPC church inquisitors if they are involved in a lawful church or order—perhaps even as subjects of the inquisitor’s investigations. Church inquisitors are particularly likely to appear after incidents involving demons or devils, since they combat the widespread corruption these creatures tend to leave in their wake.
 
 Adaptation: As written, this prestige class isn’t specific to a deity or organization—but in your campaign it certainly could be. Perhaps a particular church has an “Order of the Watchful Eye” that functions as an internal-affairs department for the paladins and clerics in other orders. Or a theocracy might have an FBI-style organization full of
 
-Table 2–4: The Church Inquisitor
+Table 2–4: The Church Inquisitor church inquisitors that investigate demon-spawned crimes across the nation.
 
-| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | 0 | 0 | +2 | Detect evil, | +1 level of existing divine spellcasting class |
-|  |  |  |  |  | Inquisition domain |  |
-| 2nd | +1 | 0 | 0 | +3 | Immune to charms | +1 level of existing divine spellcasting class |
-| 3rd | +2 | +1 | +1 | +3 | Pierce illusion | +1 level of existing divine spellcasting class |
-| 4th | +3 | +1 | +1 | +4 | Pierce disguise | +1 level of existing divine spellcasting class |
-| 5th | +3 | +1 | +1 | +4 | Immune to compulsions | +1 level of existing divine spellcasting class |
-| 6th | +4 | +2 | +2 | +5 | Force shapechange | +1 level of existing divine spellcasting class |
-| 7th | +5 | +2 | +2 | +5 | — | +1 level of existing divine spellcasting class |
-| 8th | +6 | +2 | +2 | +6 | Immunity to possession | +1 level of existing divine spellcasting class |
-| 9th | +6 | +3 | +3 | +6 | Discern lies | +1 level of existing divine spellcasting class |
-| 10th | +7 | +3 | +3 | +7 | Learn the truth | +1 level of existing divine spellcasting class |
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | 0 | 0 | +2 | Detect evil, |
+|  |  |  |  |  | Inquisition domain |
+| 2nd | +1 | 0 | 0 | +3 | Immune to charms |
+| 3rd | +2 | +1 | +1 | +3 | Pierce illusion |
+| 4th | +3 | +1 | +1 | +4 | Pierce disguise |
 
-4 ranks, Spellcraft 4 ranks.
+| 5th | +3 | +1 | +1 | +4 | Immune to |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +2 | +2 | +5 | Force shapechange |
+| 7th | +5 | +2 | +2 | +5 | — |
+
+Hit Die: d8.
+
+## REQUIREMENTS
+
+To qualify to become a church inquisitor, a character must fulfill all the following criteria.
+
+Alignment: Lawful good or lawful neutral.
+
+Base Save Bonus: Will +3.
+
+Skills: Knowledge (arcana) 4 ranks, Knowledge (religion) 4 ranks, Spellcraft 4 ranks.
 
 Spells: Able to cast zone of truth as a divine spell.
 
 Special: Must be a member of a lawful good church or religious order, and must have already uncovered some corruption within that organization.
 
+## CLASS SKILLS
+
 The church inquisitor’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Decipher Script (Int), Diplomacy (Cha), Gather Information (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (local) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Search (Int), Sense Motive (Wis), Spellcraft (Int), and Spot (Wis). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
 Skill Points at Each Level: 4 + Int modifier.
+
+## CLASS FEATURES
 
 All of the following are class features of the church inquisitor prestige class.
 
@@ -1076,6 +1123,29 @@ Weapon and Armor Proficiency: Church inquisitors gain no weapon or armor profici
 Detect Evil (Sp): A church inquisitor can use detect evil at will as a spell-like ability.
 
 Inquisition Domain: Upon adopting the church inquisitor class, a character gains access to the Inquisition domain, described in Chapter 7: Domains and Spells. The character gains the granted power associated with the domain (a +4 bonus on dispel checks) and can choose the spells in that domain as his daily domain spells.
+
+Spells per Day
+
++1 level of existing divine spellcasting class
+
++1 level of existing divine spellcasting class
+
++1 level of existing divine spellcasting class
+
++1 level of existing divine spellcasting class
+
+compulsions
+
+| 8th | +6 | +2 | +2 | +6 | Immunity to |
+| --- | --- | --- | --- | --- | --- |
+| 9th | +6 | +3 | +3 | +6 | Discern lies |
+| 10th | +7 | +3 | +3 | +7 | Learn the truth |
+
++1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+
+possession
+
++1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 Spells per Day/Spells Known: A church inquisitor continues advancing in divine spellcasting ability as well as learning the skills of inquisition. Thus, when a new church inquisitor level is gained, the character gains new divine spells per day (and spells known, if applicable) as if he had also gained a level in whatever divine spellcasting class he belonged to before he added the prestige class. He does not, however, gain any other benefit a character of that class would have gained (improved chance of controlling or rebuking undead, more frequent remove disease, and so on). This means that he adds the level of church inquisitor to the level of another divine spellcasting class the character has, then determines spells per day accordingly.
 
@@ -2013,39 +2083,50 @@ Table 2–12: The Holy Liberator a holy liberator
 
 Spells per Day 1st 2nd 3rd 4th evil, smite evil 1/day 0 — — — 1 — — — 1 0 — — 1/week, divine grace 1 1 — — 1 1 0 — 1 1 1 — 2 1 1 0 2/week 2 1 1 1 2 2 1 1 2 2 2 1
 
-his Charisma modifier (if positive) as a bonus on all saving Treat the companion as a special mount for the purpose of throws.
+his Charisma modifier (if positive) as a bonus on all saving throws.
 
-Break Enchantment (Sp): Beginning at 4th level, a holy liberator can use break enchantment once per week. He can Code of Conduct: Holy liberators must be of chaotic use this ability twice per week at 8th level.
+Break Enchantment (Sp): Beginning at 4th level, a holy liberator can use break enchantment once per week. He can use this ability twice per week at 8th level.
 
-Celestial Companion (Sp): Upon reaching 6th level, a holy liberator gains the service of a celestial companion (a cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) to serve him in his struggle against tyranny (see sidebar). The creature has the celestial template (see page 31 of the Mon- EX-PALADIN LIBERATORS ster Manual). This creature may willingly act as a guardian (such as a hawk), a helper (such as a cat), or a mount (such as a horse).
+Celestial Companion (Sp): Upon reaching 6th level, a holy liberator gains the service of a celestial companion (a cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) to serve him in his struggle against tyranny (see sidebar). The creature has the celestial template (see page 31 of the Monster Manual). This creature may willingly act as a guardian (such as a hawk), a helper (such as a cat), or a mount (such as a horse).
 
-Once per day, as a full-round action, a holy liberator may magically call his companion from the celestial realms in which it resides. The companion immediately appears adjacent to the holy liberator and remains for 2 hours per holy liberator level; it may be dismissed at any time as a free action. The companion is the same creature each time it is summoned, though the holy liberator may release a SAMPLE HOLY LIBERATOR particular companion from service (if it has grown too Shallas the Headstrong: Male half-elf fighter 7/holy old to join her struggle, for instance). Each time the companion is called, it appears in full health, regardless of any damage it may have taken previously. The companion also appears wearing or carrying any gear it had when it was last dismissed (including barding, saddle, and the like for mounts). Calling the companion is a conjuration (calling) effect.
+Once per day, as a full-round action, a holy liberator may magically call his companion from the celestial realms in which it resides. The companion immediately appears adjacent to the holy liberator and remains for 2 hours per holy liberator level; it may be dismissed at any time as a free action. The companion is the same creature each time it is summoned, though the holy liberator may release a particular companion from service (if it has grown too old to join her struggle, for instance). Each time the companion is called, it appears in full health, regardless of any damage it may have taken previously. The companion also appears wearing or carrying any gear it had when it was last dismissed (including barding, saddle, and the like for mounts). Calling the companion is a conjuration (calling) effect.
 
-Should the holy liberator’s companion die, it immediately disappears, leaving behind any equipment it was carrying. The liberator may not call another companion Skills and Feats: Diplomacy +13, Intimidate +8, Jump +12, for thirty days or until he gains a liberator level, whichever comes first, even if the companion is somehow returned from the dead. During this thirty-day period, the liberator takes a –1 penalty on attack and weapon damage rolls.
+Should the holy liberator’s companion die, it immediately disappears, leaving behind any equipment it was carrying. The liberator may not call another companion for thirty days or until he gains a liberator level, whichever comes first, even if the companion is somehow returned from the dead. During this thirty-day period, the liberator takes a –1 penalty on attack and weapon damage rolls.
 
-CELESTIAL COMPANION The holy liberator’s celestial companion is superior to a normal animal of its type. It has the celestial template, as described in the Monster Manual. It further gains HD and special abilities based on the holy liberator’s character level (see the table).
+Treat the companion as a special mount for the purpose of spells that specifically affect a paladin’s special mount (such as heal mount).
 
-Natural
+Code of Conduct: Holy liberators must be of chaotic good alignment and lose all special class abilities if they ever willingly commit an act of evil. True to their alignment, holy liberators have no more formalized code of conduct than that.
 
-| Character | Bonus | Armor | Dex |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | HD | Adj. | Adj. | Int | Special |
-| 12th or less | +2 | +1 | +1 | 6 | Empathic link, improved evasion, improved speed +10 ft., share<br>saving throws, share spells |
-| 13th–15th | +4 | +3 | +2 | 7 | Speak with holy liberator |
-| 16th–18th | +6 | +5 | +3 | 8 | Blood bond, improved speed +20 ft. |
-| 19th–20th | +8 | +7 | +4 | 9 | Spell resistance |
-
-See the Paladin’s Mount sidebar in the Player’s Handbook for definitions of the terms in this table, except as listed below. Dex Adj.: Add this figure to the companion’s Dexterity score. Improved Speed (Ex): The mount’s speed increases by 10 ft. if its liberator’s character level is 15th or lower. If the liberator’s character level is 16th or higher, the mount’s speed increases by a total of +20 feet. Blood Bond (Ex): The companion gains a +2 bonus on all attacks, checks, and saves if it witnesses the holy liberator being threatened or harmed. Spell Resistance (Ex): A companion’s spell resistance equals the liberator’s class level +10.
-
-spells that specifically affect a paladin’s special mount (such as heal mount).
-
-good alignment and lose all special class abilities if they ever willingly commit an act of evil. True to their alignment, holy liberators have no more formalized code of conduct than that.
+## EX-PALADIN LIBERATORS
 
 It is not altogether uncommon for paladins to slip away from the unswerving path of law in their overriding quest for good and become holy liberators. For the most part, the expaladin who adopts the holy liberator class does not regain any of his lost paladin abilities. However, the character’s paladin levels stack with holy liberator levels for the purpose of determining caster level for holy liberator spells and for determining the power of his smite evil ability.
 
-liberator 6; CR 13; Medium humanoid (elf); HD 7d10+7 plus 6d10+6; hp 84; Init +0; Spd 30 ft.; AC 17 [7amr], touch 10, flat-footed 17; Base Atk +13; Grp +17; Atk +20 melee (1d8+10/17–20, +2 longsword); Full Atk +20/+15/+20 melee (1d8+10/17–20, +2 longsword); SA smite evil 2/day; SQ aura of good, detect evil, remove fatigue 5/day, aura of resolve, divine grace, break enchantment 1/week, celestial companion; AL CG; SV Fort +16, Ref +9, Will +11; Str 18, Dex 10, Con 12, Int 13, Wis 12, Cha 14.
+## SAMPLE HOLY LIBERATOR
 
-Sense Motive +12; Cleave, Combat Expertise, Improved Critical (longsword)B, Improved DisarmB, Iron Will, Power Attack, Quick Draw, Weapon Focus (longsword)B, Weapon Specialization (longsword)B.
+Shallas the Headstrong: Male half-elf fighter 7/holy liberator 6; CR 13; Medium humanoid (elf); HD 7d10+7 plus 6d10+6; hp 84; Init +0; Spd 30 ft.; AC 17 [7amr], touch 10, flat-footed 17; Base Atk +13; Grp +17; Atk +20 melee (1d8+10/17–20, +2 longsword); Full Atk +20/+15/+20 melee (1d8+10/17–20, +2 longsword); SA smite evil 2/day; SQ aura of good, detect evil, remove fatigue 5/day, aura of resolve, divine grace, break enchantment 1/week, celestial companion; AL CG; SV Fort +16, Ref +9, Will +11; Str 18, Dex 10, Con 12, Int 13, Wis 12, Cha 14.
+
+Skills and Feats: Diplomacy +13, Intimidate +8, Jump +12, Sense Motive +12; Cleave, Combat Expertise, Improved Critical (longsword)B, Improved DisarmB, Iron Will, Power Attack, Quick Draw, Weapon Focus (longsword)B, Weapon Specialization (longsword)B.
+
+CELESTIAL COMPANION The holy liberator’s celestial companion is superior to a normal Monster Manual. It further gains HD and special abilities based on
+
+Natural Character Bonus Armor Dex Level HD Adj. Adj. Int Special animal of its type. It has the celestial template, as described in the the holy liberator’s character level (see the table).
+
+Empathic
+
+12th or less +2 +1 +1 6 saving
+
+| 13th–15th | +4 | +3 | +2 | 7 | Speak |
+| --- | --- | --- | --- | --- | --- |
+| 16th–18th | +6 | +5 | +3 | 8 | Blood |
+| 19th–20th | +8 | +7 | +4 | 9 | Spell |
+
+See the Paladin’s Mount sidebar in the Player’s Handbook for Dex Adj.: Add this figure to the companion’s Dexterity score. Improved Speed (Ex): The mount’s speed increases by 10 ft. if its acter level is 16th or higher, the mount’s speed increases by a total Blood Bond (Ex): The companion gains a +2 bonus on all attacks, ened or harmed. Spell Resistance (Ex): A companion’s spell resistance equals the
+
+link, improved evasion, improved speed +10 ft., share throws, share spells with holy liberator bond, improved speed +20 ft. resistance definitions of the terms in this table, except as listed below.
+
+liberator’s character level is 15th or lower. If the liberator’s charof +20 feet. checks, and saves if it witnesses the holy liberator being threat-
+
+liberator’s class level +10.
 
 Spells Prepared (2/1; save DC 11 + spell level): 1st—bless weapon, divine favor; 2nd—heroism.
 
@@ -2193,41 +2274,41 @@ Spells per Day
 
 feet of her gain a +4 morale bonus on saving throws against fear effects.
 
-Aura of Good (Ex): Rowena’s aura of good (see the detect good spell) is equal to that of a 5th-level cleric. NPC pious templars usually live cloistered in temple Detect Evil (Sp): At will, as the spell of the same name.
+Aura of Good (Ex): Rowena’s aura of good (see the detect good spell) is equal to that of a 5th-level cleric.
 
-Divine Grace (Su): Rowena gains a bonus on saving throws Adaptation: This prestige class functions best when equal to her Charisma bonus (already added above).
+Detect Evil (Sp): At will, as the spell of the same name.
+
+Divine Grace (Su): Rowena gains a bonus on saving throws equal to her Charisma bonus (already added above).
 
 Divine Health (Ex): Rowena is immune to all diseases, including magical diseases such as mummy rot and lycanthropy.
 
-Heavy Warhorse Mount (Sp): Rowena’s special mount is a Hit Die: d10. heavy warhorse, which has the statistics presented in the Monster Manual, plus 2 more Hit Dice, +4 bonus to natural REQUIREMENTS armor, +1 Strength, and improved evasion. The paladin has an empathic link with the mount and can share spells and saving throws with it. She can call her mount once per day for up to 10 hours as a full-round action.
+Heavy Warhorse Mount (Sp): Rowena’s special mount is a heavy warhorse, which has the statistics presented in the Monster Manual, plus 2 more Hit Dice, +4 bonus to natural armor, +1 Strength, and improved evasion. The paladin has an empathic link with the mount and can share spells and saving throws with it. She can call her mount once per day for up to 10 hours as a full-round action.
 
 Lay on Hands (Su): Rowena can cure 14 hit points of wounds per day.
 
 Possessions: Full plate, heavy steel shield, masterwork longsword, bracers of health +2.
 
-## CLASS SKILLS
-
 # PIOUS TEMPLAR
 
-Sworn to the defense of a temple site, the pious templar is a holy warrior blessed by her deity with combat prowess and great endurance. She bears her deity’s favored weapon into battle and fights her deity’s enemies without question or Skill Points at Each Level: 2 + Int modifier. hesitation. In addition to defending the temple itself, a pious templar may be charged with additional duties, including a CLASS FEATURES campaign to attack foes on their own home ground.
+Sworn to the defense of a temple site, the pious templar is a holy warrior blessed by her deity with combat prowess and great endurance. She bears her deity’s favored weapon into battle and fights her deity’s enemies without question or hesitation. In addition to defending the temple itself, a pious templar may be charged with additional duties, including a campaign to attack foes on their own home ground.
 
 Faithful people of all professions can enter the ranks of the pious templars; clerics and paladins are especially likely to do so. Some temples (such as those of Boccob or Wee Jas) welcome wizards and sorcerers to become pious templars, valuing those characters’ ability to use arcane magic combined with the martial training of the pious templar. Likewise, Olidammara’s temples are often guarded by rogue/pious templars, who combine combat training with sneak attack tactics. Ranger/pious templars serve in temples of Ehlonna and Obad-Hai, while barbarian/pious
 
-Table 2–14: The Pious Templar
+Table 2–14: The Pious Templar templars are not unknown in temples of Kord or Erythnul. Only monks, with their own specialized combat training, are unlikely to adopt the pious templar class.
 
-| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | Spells<br>2nd | per Day<br>3rd | 4th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | 0 | +2 | Mettle | 0 | — | — | — |
-| 2nd | +2 | +3 | 0 | +3 | Smite 1/day | 1 | — | — | — |
-| 3rd | +3 | +3 | +1 | +3 | Damage reduction 1/—, | 1 | 0 | — | — |
-|  |  |  |  |  | Weapon Specialization |  |  |  |  |
-| 4th | +4 | +4 | +1 | +4 | Bonus feat | 1 | 1 | — | — |
-| 5th | +5 | +4 | +1 | +4 | — | 1 | 1 | 0 | — |
-| 6th | +6 | +5 | +2 | +5 | Smite 2/day | 1 | 1 | 1 | — |
-| 7th | +7 | +5 | +2 | +5 | Damage reduction 2/— | 2 | 1 | 1 | 0 |
-| 8th | +8 | +6 | +2 | +6 | Bonus feat | 2 | 1 | 1 | 1 |
-| 9th | +9 | +6 | +3 | +6 | — | 2 | 2 | 1 | 1 |
-| 10th | +10 | +7 | +3 | +7 | Smite 3/day | 2 | 2 | 2 | 1 |
+| Class<br>Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | 0 | +2 | Mettle |
+| 2nd | +2 | +3 | 0 | +3 | Smite 1/day |
+| 3rd | +3 | +3 | +1 | +3 | Damage reduction |
+
+NPC pious templars usually live cloistered in temple buildings or attached quarters.
+
+Adaptation: This prestige class functions best when tied to a specific deity. If you want to customize the pious templar further, you can modify the spell list to reflect the proclivities of specific gods or create an order within a religion that all pious templars are members of.
+
+Hit Die: d10.
+
+## REQUIREMENTS
 
 To qualify to become a pious templar, a character must fulfill all the following criteria.
 
@@ -2239,19 +2320,42 @@ Feats: True Believer*, Weapon Focus (with her deity’s favored weapon).
 
 *New feat described in Chapter 3.
 
+## CLASS SKILLS
+
+The pious templar’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Craft (Int), Heal (Wis), Jump (Str), Knowledge (religion) (Int), Profession (Wis), and Swim (Str). See Chapter 4 of the Player’s Handbook for skill descriptions.
+
+Skill Points at Each Level: 2 + Int modifier.
+
+## CLASS FEATURES
+
+All of the following are class features of the pious templar prestige class.
+
 Weapon and Armor Proficiency: Pious templars gain no weapon or armor proficiencies.
 
 Mettle (Su): A pious templar’s special blessing allows her to shrug off magical effects that would otherwise harm her. If a pious templar makes a successful Will or Fortitude saving throw that would normally reduce the spell’s effect, she suffers no effect from the spell at all. Only those spells with a Saving Throw entry of “Will partial,” “Fortitude half,” or similar entries can be negated through this ability.
 
-templars are not unknown in temples of Kord or Erythnul. Only monks, with their own specialized combat training, are unlikely to adopt the pious templar class.
+Spells per Day
 
-buildings or attached quarters.
+1st 2nd 3rd 4th
 
-tied to a specific deity. If you want to customize the pious templar further, you can modify the spell list to reflect the proclivities of specific gods or create an order within a religion that all pious templars are members of.
+0 — — —
 
-The pious templar’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Craft (Int), Heal (Wis), Jump (Str), Knowledge (religion) (Int), Profession (Wis), and Swim (Str). See Chapter 4 of the Player’s Handbook for skill descriptions.
+1 — — — 1/—, 1 0 — —
 
-All of the following are class features of the pious templar prestige class.
+Specialization
+
+Weapon
+
+| 4th | +4 | +4 | +1 | +4 | Bonus feat |
+| --- | --- | --- | --- | --- | --- |
+| 5th | +5 | +4 | +1 | +4 | — |
+| 6th | +6 | +5 | +2 | +5 | Smite 2/day |
+| 7th | +7 | +5 | +2 | +5 | Damage reduction |
+| 8th | +8 | +6 | +2 | +6 | Bonus feat |
+| 9th | +9 | +6 | +3 | +6 | — |
+| 10th | +10 | +7 | +3 | +7 | Smite 3/day |
+
+1 1 — — 1 1 0 — 1 1 1 — 2/— 2 1 1 0 2 1 1 1 2 2 1 1 2 2 2 1
 
 Spells per Day: A pious templar has the ability to cast a small number of divine spells. To cast a spell, the pious templar must have a Wisdom score of at least 10 + the spell’s level, so a pious templar with a Wisdom of 10 or lower cannot cast these spells. Pious templar bonus spells are based on Wisdom, and saving throws against these spells have a DC of 10 + spell level + the pious templar’s Wisdom modifier. When the pious templar gets 0 spells of a given level, such as 0 1st-level spells at 1st level, she gets only bonus spells. (A pious templar without a bonus spell for that level cannot yet cast a spell of that level.) A pious templar Graaghya, has access to any spell a pious templar on the list and can freely choose which to prepare, just like a cleric. A pious templar prepares and casts spells just as a cleric does (though the pious templar cannot spontaneously cast cure or inflict spells).
 
@@ -3040,35 +3144,28 @@ the prestige class level. He does not, however, gain any other benefit a charact
 
 Enhanced Javelins: Any javelin thrown by a stormlord counts as a +1 magic weapon. This bonus increases at 6th level to +2 and at 10th level to +3.
 
-Resistance to Electricity (Ex): As a stormlord gains SAMPLE STORMLORD levels in this prestige class, he becomes increasingly resistant to electrical energy, gaining resistance to electricity in the amount given on the table. At 9th level, a stormlord gains immunity to electricity.
+Resistance to Electricity (Ex): As a stormlord gains levels in this prestige class, he becomes increasingly resistant to electrical energy, gaining resistance to electricity in the amount given on the table. At 9th level, a stormlord gains immunity to electricity.
 
 Shock Weapon (Su) : Any spear or javelin used by a stormlord of 2nd level or higher is treated as a shock weapon (dealing an extra 1d6 points of electricity damage). The weapon loses this ability 1 round after leaving the hand of the stormlord.
 
 Storm Walk (Ex) : Beginning at 3rd level, a stormlord (and his mount, if any) can walk or ride through storms (natural or magical) at his regular movement rate, completely unaffected by high winds (including gust of wind), pounding precipitation or waves, objects driven by the wind (which always seem to miss him), great claps of thunder, natural bolts of lightning, or any other natural symptom of Talos’s fury.
 
-Thundering Weapon (Su) : For a stormlord of 5th level or higher, any spear or javelin he uses is treated as a thundering weapon (see page 225 of the Dungeon Master’s Guide). The weapon loses this ability 1 round after leaving the hand of the stormlord. This effect stacks with that of the stormlord’s D Domain spell. Domains: Destruction (smite 1/day, +4 shock weapon ability.
+Thundering Weapon (Su) : For a stormlord of 5th level or higher, any spear or javelin he uses is treated as a thundering weapon (see page 225 of the Dungeon Master’s Guide). The weapon loses this ability 1 round after leaving the hand of the stormlord. This effect stacks with that of the stormlord’s shock weapon ability.
 
-Storm Ride (Sp) : At 6th level, a stormlord gains the ability to fly during any storm as if using the fly spell. Adverse Possessions: +1 breastplate, +1 spear, 10 javelins, periapt of wind conditions do not affect him; for example, even hurricane-force winds cannot knock him down or blow him away when flying.
+Storm Ride (Sp) : At 6th level, a stormlord gains the ability to fly during any storm as if using the fly spell. Adverse wind conditions do not affect him; for example, even hurricane-force winds cannot knock him down or blow him away when flying.
 
 Table 2–21: The Stormlord
 
-| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +2 | +0 | +2 | Enhanced javelins +1,<br>resistance to electricity 5 | +1 level of existing divine spellcasting class |
-| 2nd | +1 | +3 | +0 | +3 | Shock weapon | +1 level of existing divine spellcasting class |
-| 3rd | +2 | +3 | +1 | +3 | Storm walk | +1 level of existing divine spellcasting class |
-| 4th | +3 | +3 | +1 | +3 | Resistance to electricity 10 | +1 level of existing divine spellcasting class |
-| 5th | +3 | +4 | +1 | +4 | Thundering weapon | +1 level of existing divine spellcasting class |
-| 6th | +4 | +5 | +2 | +5 | Storm ride, enhanced javelins +2 | +1 level of existing divine spellcasting class |
-| 7th | +5 | +5 | +2 | +5 | Resistance to electricity 15 | +1 level of existing divine spellcasting class |
-| 8th | +6 | +6 | +2 | +6 | Shocking burst weapon | +1 level of existing divine spellcasting class |
-| 9th | +6 | +6 | +3 | +6 | Immunity to electricity, | +1 level of existing divine spellcasting class |
-|  |  |  |  |  | Enhanced javelins +3 |  |
-| 10th | +7 | +7 | +3 | +7 | Elemental conflagration | +1 level of existing divine spellcasting class |
+| Class Base Fort Ref Will |  |
+| --- | --- |
+| Level Attack Bonus Save Save Save | Special |
+| 1st +0 +2 +0 +2 | Enhanced javelins |
 
 Shocking Burst Weapon (Su) : For a stormlord of 8th level or higher, any spear or javelin he uses is treated as a shocking burst weapon. The weapon loses this ability 1 round after leaving the hand of the stormlord. This effect stacks with that of the stormlord’s thundering weapon ability.
 
 Storm of Elemental Fury (Sp) : At 10th level, a stormlord can summon a storm of great magnitude and power. Once per day, a stormlord can use storm of elemental fury as if he were a 17th-level cleric.
+
+## SAMPLE STORMLORD
 
 Krotan the Stormlord: Male human cleric 5/stormlord 3; CR 8; Medium humanoid; HD 5d8+10 plus 3d8+6; hp 56; Init +1; Spd 20 ft.; AC 17, touch 11, flat-footed 16; Base Atk +5; Grp +7; Atk +9 melee (1d8+4/×3 plus 1d6 electricity, +1 spear) or +8 ranged (1d6+3 plus 1d6 electricity, javelin); Full Atk +9 melee (1d8+4/×3 plus 1d6 electricity, +1 spear) or +8 ranged (1d6+3 plus 1d6 electricity, javelin); SA enhanced javelins, rebuke undead 3/day (+0, 2d6+5, 5th), shock weapon; SQ resistance to electricity 5, storm walk; AL CN; SV Fort +12, Ref +4, Will +12; Str 14, Dex 12, Con 14, Int 8, Wis 18, Cha 10.
 
@@ -3076,9 +3173,54 @@ Skills and Feats: Concentration +13, Intimidate +3, Knowledge (religion) +7; End
 
 Cleric Spells Prepared (6/6/5/5/4; save DC 14 + spell level): 0—cure minor wounds, detect magic (2), light, read magic, resistance; 1st—bane, cause fear, cure light wounds, detect good, doom, protection from goodD; 2nd—align weapon, bull’s strength, cure moderate wounds, death knell, shatterD; 3rd—contagionD, cure serious wound, dispel magic, searing light, wind walk; 4th—control water, cure critical wounds, divine power, unholy blightD.
 
-attack, extra +5 damage), Evil (cast evil spells at +1 caster level).
+D Domain spell. Domains: Destruction (smite 1/day, +4 attack, extra +5 damage), Evil (cast evil spells at +1 caster level).
 
-Wisdom +2, cloak of resistance +1, wand of cure light wounds (50 charges).
+Possessions: +1 breastplate, +1 spear, 10 javelins, periapt of Wisdom +2, cloak of resistance +1, wand of cure light wounds (50 charges).
+
+Spells per Day +1, +1 level of existing divine spellcasting class
+
+electricity
+
+resistance to
+
+| 2nd | +1 | +3 | +0 | +3 | Shock weapon |
+| --- | --- | --- | --- | --- | --- |
+| 3rd | +2 | +3 | +1 | +3 | Storm walk |
+
+| 4th | +3 | +3 | +1 | +3 | Resistance to |
+| --- | --- | --- | --- | --- | --- |
+| 5th | +3 | +4 | +1 | +4 | Thundering weapon |
+| 6th | +4 | +5 | +2 | +5 | Storm ride, |
+
+5 +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+
+electricity
+
+10 +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+
+enhanced
+
+| 7th | +5 | +5 | +2 | +5 | Resistance to |
+| --- | --- | --- | --- | --- | --- |
+| 8th | +6 | +6 | +2 | +6 | Shocking burst |
+
+javelins +2 +1 level of existing divine spellcasting class
+
+electricity
+
+15 +1 level of existing divine spellcasting class weapon +1 level of existing divine spellcasting class
+
+electricity,
+
+9th +6 +6 +3 +6 Immunity to Enhanced javelins
+
++1 level of existing divine spellcasting class +3
+
+conflagration
+
+10th +7 +7 +3 +7 Elemental
+
++1 level of existing divine spellcasting class
 
 Enhanced Javelins: Javelins thrown by Krotan count as +1 weapons. This bonus is factored into the statistics above.
 
@@ -3215,52 +3357,58 @@ above 1st (to +2 at 4th level,
 
 a temple raider gains the This functions identically
 
-SAMPLE TEMPLE RAIDER Animal Companion (Ex): Jernit has an owl named
-
-## OF OLIDAMMARA
+## SAMPLE TEMPLE RAIDER OF OLIDAMMARA
 
 Jernit: Male half-elf ranger 5/temple raider of Olidammara 3; CR 8; Medium humanoid (elf); HD 5d8+10 plus 3d6+6; hp 52; Init +4; Spd 30 ft.; AC 19, touch 15, flat-footed 15; Base Atk +7; Grp +8; Atk +13 melee (1d4+2, dagger); Full Atk +11/+11/+6 melee (1d4+2, dagger); SA combat style (two-weapon combat), favored enemy giants +4, favored enemy monstrous humanoids +2, sneak attack +1d6; SQ animal companion (link, share spells), half-elf traits, trap sense +1, uncanny dodge, wild empathy +4; AL CN; SV Fort +7, Ref +11, Will +5; Str 14, Dex 18, Con 14, Int 10, Wis 12, Cha 8.
 
-Skills and Feats: Disable Device +4, Hide +17, Knowledge (religion) +1, Move Silently +17, Open Lock +15, Search +11, Trap Sense (Ex): Jernit has a +1 bonus on Reflex saves Spot +12, Survival +7; Dodge, Endurance, Stealthy, TrackB, Two-Weapon FightingB, Weapon Finesse; Weapon Focus (dagger). Uncanny Dodge (Ex): Jernit can react to danger before
+Skills and Feats: Disable Device +4, Hide +17, Knowledge (religion) +1, Move Silently +17, Open Lock +15, Search +11, Spot +12, Survival +7; Dodge, Endurance, Stealthy, TrackB, Two-Weapon FightingB, Weapon Finesse; Weapon Focus (dagger).
 
 Favored Enemy (Ex): Jernit gains the indicated bonus on his Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against this type of creature. He gets the same bonus on weapon damage rolls against creatures of this type.
 
 Sneak Attack (Ex): An extra 1d6 points of damage against flat-footed opponents within 30 feet, or against targets Jernit is flanking. Creatures without discernible anatomies or that are immune to critical hits are immune to sneak attacks.
 
-# Sewer Hideout of Olidammara
+Locked grate (DC 30) deathblade wall scythe (CR 8).
 
-Locked grate (DC 30) has •
+3 invisible• stalkers (CR
 
-| deathblade wall scythe trap •<br>(CR 8). | Half-orc cleric 9 / rogue 3 |
-| --- | --- |
-| 3 invisible•<br>stalkers (CR 7) | Cave has password •<br>version of forbiddance |
-| 5 ft. high ceiling | Halfling rogue 5 / assassin 6 |
+5 ft. high ceiling
 
-Prismatic spray trap• (CR 8) down Shallow• • water in• Locked chests (DC 35) have• trench three 8th-level treasures.
+Prismatic spray trap• (CR 8)
 
-277). The ranger and Vanya enjoy the link and share spells special qualities.
+Shallow• water in• trench
+
+Animal Companion (Ex): Jernit has an owl named Vanya as an animal companion (see Monster Manual, page 277). The ranger and Vanya enjoy the link and share spells special qualities.
 
 Link (Ex): Jernit can handle Vanya as a free action. He also gains a +4 circumstance bonus on all wild empathy checks and Handle Animal checks made regarding his owl.
 
 Share Spells (Ex): Jernit may have any spell he casts on himself also affect his animal companion if the latter is within 5 feet at the time. He may also cast a spell with a target of “You” on his animal companion.
 
-Half-Elf Traits: Half-elves have immunity to magic sleep
+Half-Elf Traits: Half-elves have immunity to magic sleep effects. For all effects related to race, a half-elf is considered an elf.
 
-his senses would normally allow him to do so. He retains his Dexterity bonus to Armor Class even when caught flatfooted.
+Trap Sense (Ex): Jernit has a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks by traps.
+
+Uncanny Dodge (Ex): Jernit can react to danger before his senses would normally allow him to do so. He retains his Dexterity bonus to Armor Class even when caught flatfooted.
 
 Ranger Spells Prepared (1; save DC 11 + spell level): 1st— longstrider.
 
 Temple Raider Spells Prepared (2; save DC 11 + spell level): 1st—obscuring mist, invisibility to undead.
 
-Possessions: +1 studded leather, ring of protection +1, 3 masterwork daggers, gloves of Dexterity +2, wand of cure light wounds
+Possessions: +1 studded leather, ring of protection +1, 3 masterwork daggers, gloves of Dexterity +2, wand of cure light wounds (25 charges), potion of bear’s endurance, 6 pp, 5 gp.
 
-Vanya as an animal companion (see Monster Manual, page
+# Sewer Hideout of Olidammara
 
-effects. For all effects related to race, a half-elf is considered an elf.
+has •
 
-made to avoid traps and a +1 dodge bonus to AC against attacks by traps.
+| trap • | Half-orc cleric 9 / rogue 3 |
+| --- | --- |
+|  | Cave has password • |
+| 7) | version of forbiddance |
 
-(25 charges), potion of bear’s endurance, 6 pp, 5 gp.
+Halfling rogue 5 / assassin 6
+
+down
+
+• Locked chests (DC 35) have• three 8th-level treasures.
 
 One square equals 5 feet
 
@@ -3373,40 +3521,49 @@ Ur-Priest Spells Prepared (6/4/3/2/1; save DC 14 + spell level): 0—detect magi
 
 E Evil spell (save DC 15 + spell level).
 
-## CLASS SKILLS
+# VOID DISCIPLE
 
-VOID DISCIPLE The void disciple’s class skills (and the key ability for each Of all the elemental forces that make up the universe, the most powerful and the most difficult to control is the one that lies between and joins the others: void. Void disciples understand that everything in the world contains all the basic elements, held together by the least tangible essence. Void is like the silence between notes of music, giving rhythm and shape to the whole. To those who understand CLASS FEATURES the relationship of void to all other things, and who have the innate ability to personally perceive that relationship, distance and form become inconsequential.
+Of all the elemental forces that make up the universe, the most powerful and the most difficult to control is the one that lies between and joins the others: void. Void disciples understand that everything in the world contains all the basic elements, held together by the least tangible essence. Void is like the silence between notes of music, giving rhythm and shape to the whole. To those who understand the relationship of void to all other things, and who have the innate ability to personally perceive that relationship, distance and form become inconsequential.
 
 Void disciples begin their training as spellcasters, and they continue to gain spellcasting ability as they rise in level. They are generally students of a particular school or adherents to particular faith or philosophy.
 
 Like other spellcasters, NPC void disciples play the role of wise elders or keepers of religious teachings and legends. Those who have mastered the path of void are charged with the task of listening across the world’s underlying stream of void for the births of those who have an innate affinity for void, and supervising the training of these individuals as they mature.
 
-Adaptation: The void disciple prestige class represents a wise master if not an outright hermit, so it’s a good choice for more solitary characters. Any group of void disciples is likely to be far-flung—and given their ability to scry on one another, distance poses less of an organizational problem skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (all skills, taken individually) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
+Adaptation: The void disciple prestige class represents a wise master if not an outright hermit, so it’s a good choice for more solitary characters. Any group of void disciples is likely to be far-flung—and given their ability to scry on one another, distance poses less of an organizational problem than it otherwise would.
 
-| than it otherwise |  | would. |  |  | most people rarely | experience. The void disciple’s con- |
-| --- | --- | --- | --- | --- | --- | --- |
-| Hit Die: d6. |  |  |  |  | sciousness actually departs<br>world, allowing her to use | her body and extends into the<br>her normal senses (sight, hear- |
-| REQUIREMENTS |  |  |  |  | ing, touch, taste, smell) | to perceive whatever area, person, |
-| To qualify to<br>all the following | become<br>criteria. | a void | disciple, | a | character must fulfill or thing she directs her<br>make a Spellcraft check, | attention to. The void disciple must<br>with the DC determined by dis- |
-| Alignment: | Any | neutral. |  |  | tance, not familiarity. |  |
-| Table 2–24: The | Void | Disciple |  |  |  |  |
-| Class | Base | Fort | Ref | Will |  |  |
-| Level Attack | Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +0 | +0 | +0 | +2 | Sense Void (physical senses, 1/day) |  |
-| 2nd | +1 | +0 | +0 | +3 | — | +1 level of existing class |
-| 3rd | +1 | +1 | +1 | +3 | Sense Void (2/day) |  |
-| 4th | +2 | +1 | +1 | +4 | Moment of clarity (2/day) | +1 level of existing class |
-| 5th | +2 | +1 | +1 | +4 | Sense Void (magical senses, 3/day) | +1 level of existing class |
-| 6th | +3 | +2 | +2 | +5 | — | +1 level of existing class |
-| 7th | +3 | +2 | +2 | +5 | Altering the course, sense void (4/day) |  |
-| 8th | +4 | +2 | +2 | +6 | Moment of clarity (3/day) | +1 level of existing class |
-| 9th | +4 | +3 | +3 | +6 | Sense Void (empathic senses, 5/day) |  |
-| 10th | +5 | +3 | +3 | +7 | Void release | +1 level of existing class |
-| 11th | +5 | +3 | +3 | +7 | Sense Void (6/day) | +1 level of existing class |
-| 12th | +6 | +4 | +4 | +8 | Void suppression,<br>moment of clarity (4/day) | +1 level of existing class |
-| 13th | +6 | +4 | +4 | +8 | Sense Void (mental senses, 7/day), Void strike |  |
+Hit Die: d6.
+
+## REQUIREMENTS
+
+To qualify to become a void disciple, a character must fulfill all the following criteria.
+
+Alignment: Any neutral.
+
+Table 2–24: The Void Disciple Class Base Fort Ref Will Level Attack Bonus Save Save Save Special
+
+| 1st | +0 | +0 | +0 | +2 | Sense Void |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +1 | +1 | +1 | +3 | Sense Void (2/day) |
+| 4th | +2 | +1 | +1 | +4 | Moment of clarity |
+| 5th | +2 | +1 | +1 | +4 | Sense Void (magical |
+| 6th | +3 | +2 | +2 | +5 | — |
+| 7th | +3 | +2 | +2 | +5 | Altering the course, |
+| 8th | +4 | +2 | +2 | +6 | Moment of clarity |
+
+Skill: Spellcraft 10 ranks.
+
+Feats: Heighten Spell, Spell Penetration.
+
+Spells: Able to cast 3rd-level arcane or divine spells.
+
+## CLASS SKILLS
+
+The void disciple’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (all skills, taken individually) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
 Skill Points at Each Level: 2 + Int modifier.
+
+## CLASS FEATURES
 
 The following are class features of the void disciple.
 
@@ -3414,13 +3571,26 @@ Weapon and Armor Proficiency: Void disciples gain no weapon or armor proficienci
 
 Spells per Day/Spells Known: A void disciple continues her magical training while mastering the powers of void. At 2nd, 4th, 5th, 6th, 8th, 10th, 11th, and 12th level, the character gains new spells per day (and spells known, if applicable) as if she had also gained one level in a previous spellcasting class. She does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, metamagic or item creation feats, and so on). If the character had more than one spellcasting class in which she could cast 3rd-level spells before becoming a void disciple, the player must decide to which class to add each void disciple level for the purpose of determining spells per day and spells known.
 
-Sense Void (Su): The first technique taught to the void disciple is the ability to reach out with the mind and sense the world around, exploring the unseen layer of reality
+Sense Void (Su): The first technique taught to the void disciple is the ability to reach out with the mind and sense the world around, exploring the unseen layer of reality most people rarely experience. The void disciple’s consciousness actually departs her body and extends into the world, allowing her to use her normal senses (sight, hearing, touch, taste, smell) to perceive whatever area, person, or thing she directs her attention to. The void disciple must make a Spellcraft check, with the DC determined by distance, not familiarity.
 
-Skill: Spellcraft 10 ranks.
+Spells per Day
 
-Feats: Heighten Spell, Spell Penetration.
+(physical
 
-Spells: Able to cast 3rd-level arcane or divine spells.
+| 9th | +4 | +3 | +3 | +6 | Sense Void |
+| --- | --- | --- | --- | --- | --- |
+| 10th | +5 | +3 | +3 | +7 | Void release |
+| 11th | +5 | +3 | +3 | +7 | Sense Void (6/day) |
+| 12th | +6 | +4 | +4 | +8 | Void suppression,<br>moment of clarity |
+| 13th | +6 | +4 | +4 | +8 | Sense Void (mental |
+
+senses, 1/day) +1 level of existing class
+
+(2/day) +1 level of existing class senses, 3/day) +1 level of existing class +1 level of existing class sense void (4/day) (3/day) +1 level of existing class
+
+(empathic
+
+senses, 5/day) +1 level of existing class +1 level of existing class +1 level of existing class (4/day) senses, 7/day), Void strike
 
 | Distance | DC |
 | --- | --- |
@@ -4155,25 +4325,30 @@ DM Expectations: The DM should expect a player with a faith feat to generally fo
 
 Awarding faith points is really no different that the unspoken agreement all players have with their DM: “make things challenging but not impossible for us, and show us a good time.” But because faith feats involve moral and ethical issues, this agreement is sometimes thrown into sharper relief. The faith feats aren’t for everyone, but they can enrich the roleplaying experience as long as player and DM respect the goal of fun at the game table.
 
-Many legendary heroes are defined in literature by their When an epic-level character advances a prestige class strong connections to the divine. In some cases, the connection is a physical one. Both Hercules and Gilgamesh were of divine blood, the semidivine children of the gods themselves. Other examples of the children of deities (usually born of union between deity and mortal) exist in most religions. Such heroes may start out as “more than human,” with special powers that mark them as different from those around them, but in other cases, these individuals must undergo great tests or trials to claim their birthright of power. Another common story element in tales about such heroes is the redemptive quest; a hero of divine blood whose great power has led to hubris and an equally great downfall bonus don’t increase after 20th character level. Since must atone for his wrongs by completing a selfless task of you can’t achieve 11th level or higher in a prestige class great magnitude. without being at least a 21st-level character, there are no The connection of other heroes to the divine is a philo- columns for base saves or base attacks for these classes sophical one, based in great devotion to a holy (or unholy) beyond 10th level. Instead, use Table 6–18: Epic Save and cause. Sir Galahad’s devotion to a holy cause marked him Epic Attack Bonuses, page 206 of the Dungeon Master’s as unique among the Knights of the Round Table. This Guide, to determine the character’s epic bonus on saving connection is perhaps simpler to apply to a typical D&D throws and attacks. game—most paladins and clerics fall into this category, as does any other character who associates himself strongly beyond 10th level. with a particular deity or faith. Such characters are marked by their strong devotion to a difficult life-path, which level as part of a mathematical formula, such as a loremasmight include celibacy, poverty, or simply unquestioning ter’s lore check, continues to increase as normal by class service to a higher power. These characters might achieve level. However, any prestige class feature that calculates a epic levels only after passing one or more great tests of their save DC using the class level (such as the assassin’s death devotion. attack) should add only half the character’s class levels
+Many legendary heroes are defined in literature by their strong connections to the divine. In some cases, the connection is a physical one. Both Hercules and Gilgamesh were of divine blood, the semidivine children of the gods themselves. Other examples of the children of deities (usually born of union between deity and mortal) exist in most religions. Such heroes may start out as “more than human,” with special powers that mark them as different from those around them, but in other cases, these individuals must undergo great tests or trials to claim their birthright of power. Another common story element in tales about such heroes is the redemptive quest; a hero of divine blood whose great power has led to hubris and an equally great downfall must atone for his wrongs by completing a selfless task of great magnitude.
 
-EPIC-LEVEL PRESTIGE-CLASS would have a DC of 27 + Intelligence modifier (10 + class CHARACTERS level up to 10th + 1/2 class levels above 10th). Without this The Dungeon Master’s Guide has information on advancing adjustment, the save DC for epic-level character prestige the core classes beyond 20th level. You can also advance the class abilities increases at a much greater rate than those class level of a ten-level prestige class beyond 10th level, but of normal class abilities. only if your character level is already 20th or higher. You cannot advance the class level of a class with fewer than 10 after 10th level at the same rate it did during the 10 levels levels beyond the maximum described for that class, regard- of your prestige class. Thus, a 13th-level loremaster adds less of your character level. 13 to his caster level derived from another class to deter-
+The connection of other heroes to the divine is a philosophical one, based in great devotion to a holy (or unholy) cause. Sir Galahad’s devotion to a holy cause marked him as unique among the Knights of the Round Table. This connection is perhaps simpler to apply to a typical D&D game—most paladins and clerics fall into this category, as does any other character who associates himself strongly with a particular deity or faith. Such characters are marked by their strong devotion to a difficult life-path, which might include celibacy, poverty, or simply unquestioning service to a higher power. These characters might achieve epic levels only after passing one or more great tests of their devotion.
 
-BEHIND THE CURTAIN: in a prestige class, those levels represent a smaller fraction of EPIC LEVELS AND PRESTIGE CLASSES your character’s identity. The epic rules allow you to go beyond the normal level limit in a prestige class, but only if it is a ten-level class. Why can’t you add to guide you, it’s hard to determine what an appropriate progreslevels to a prestige class with fewer than ten levels? sion of class features would be for the class. The rate of improve- It’s Too Easy: Maxing out a ten-level prestige class takes a ment of a special ability might be too fast to extrapolate over an lot of time and effort, detracting significantly from your pursuit infinite number of levels, or there might simply be too few class of the core classes. Even after maxing out a prestige class with features to build a unique epic progression. only five levels, for instance, you haven’t taken more than a short detour from your main class or classes. epic levels in a prestige class with fewer than ten levels in its It’s Not Significant Enough: Characters with ten levels in the progression, that’s okay. Work together with your DM to create blackguard prestige class undoubtedly think of themselves as an epic progression for the class (see the Behind the Curtain: blackguards, regardless of the fact that they also have ten levels Building An Epic Progression on page 210 of the Dungeon in one or more other classes. If you’ve taken fewer than ten levels Master’s Guide).
+## EPIC-LEVEL PRESTIGE-CLASS CHARACTERS
 
-beyond 10th level, he follows all the rules presented in the Dungeon Master’s Guide. In addition, you must create an epiclevel progression for your prestige class, just as the Dungeon Master’s Guide presents epic-level progressions for the classes from the Player’s Handbook. Many, but not all, class features continue to accumulate after 10th level. The following guidelines describe how to create an epic class progression, and are followed by a sample epic progression for the holy liberator prestige class (presented in Chapter 2).
+The Dungeon Master’s Guide has information on advancing the core classes beyond 20th level. You can also advance the class level of a ten-level prestige class beyond 10th level, but only if your character level is already 20th or higher. You cannot advance the class level of a class with fewer than 10 levels beyond the maximum described for that class, regardless of your character level.
 
-- As noted earlier, your base save bonuses and base attack
-- You continue to gain Hit Dice and skill points as normal
-- Generally speaking, any class feature that uses your class
+When an epic-level character advances a prestige class beyond 10th level, he follows all the rules presented in the Dungeon Master’s Guide. In addition, you must create an epiclevel progression for your prestige class, just as the Dungeon Master’s Guide presents epic-level progressions for the classes from the Player’s Handbook. Many, but not all, class features continue to accumulate after 10th level. The following guidelines describe how to create an epic class progression, and are followed by a sample epic progression for the holy liberator prestige class (presented in Chapter 2).
 
-above 10th. Thus, a 34th-level assassin’s death attack
+- As noted earlier, your base save bonuses and base attack bonus don’t increase after 20th character level. Since you can’t achieve 11th level or higher in a prestige class without being at least a 21st-level character, there are no columns for base saves or base attacks for these classes beyond 10th level. Instead, use Table 6–18: Epic Save and Epic Attack Bonuses, page 206 of the Dungeon Master’s Guide, to determine the character’s epic bonus on saving throws and attacks.
+- You continue to gain Hit Dice and skill points as normal beyond 10th level.
+- Generally speaking, any class feature that uses your class level as part of a mathematical formula, such as a loremaster’s lore check, continues to increase as normal by class level. However, any prestige class feature that calculates a save DC using the class level (such as the assassin’s death attack) should add only half the character’s class levels above 10th. Thus, a 34th-level assassin’s death attack would have a DC of 27 + Intelligence modifier (10 + class level up to 10th + 1/2 class levels above 10th). Without this adjustment, the save DC for epic-level character prestige class abilities increases at a much greater rate than those of normal class abilities.
+- For spellcasters, your caster level continues to increase after 10th level at the same rate it did during the 10 levels of your prestige class. Thus, a 13th-level loremaster adds 13 to his caster level derived from another class to deter-
 
-- For spellcasters, your caster level continues to increase
+BEHIND THE CURTAIN: EPIC LEVELS AND PRESTIGE CLASSES The epic rules allow you to go beyond the normal level limit in a prestige class, but only if it is a ten-level class. Why can’t you add levels to a prestige class with fewer than ten levels?
 
-It’s Hard to Build an Epic Progression: With only a few levels
+It’s Too Easy: Maxing out a ten-level prestige class takes a lot of time and effort, detracting significantly from your pursuit of the core classes. Even after maxing out a prestige class with only five levels, for instance, you haven’t taken more than a short detour from your main class or classes.
 
-That said, if your DM wants to allow a character to gain
+It’s Not Significant Enough: Characters with ten levels in the blackguard prestige class undoubtedly think of themselves as blackguards, regardless of the fact that they also have ten levels in one or more other classes. If you’ve taken fewer than ten levels in a prestige class, those levels represent a smaller fraction of your character’s identity.
+
+It’s Hard to Build an Epic Progression: With only a few levels to guide you, it’s hard to determine what an appropriate progression of class features would be for the class. The rate of improvement of a special ability might be too fast to extrapolate over an infinite number of levels, or there might simply be too few class features to build a unique epic progression.
+
+That said, if your DM wants to allow a character to gain epic levels in a prestige class with fewer than ten levels in its progression, that’s okay. Work together with your DM to create an epic progression for the class (see the Behind the Curtain: Building An Epic Progression on page 210 of the Dungeon Master’s Guide).
 
 mine total caster level. However, your spells per day don’t increase after caster level 20th.
 
@@ -6358,22 +6533,13 @@ clerics of Pholtus have a massive bureaucracy that directly controls trade, the 
 
 Structure: Theocracies have religious versions of any of the secular government types; absolute authority can rest with a single person or a small group of oligarchs. Clerics dominate the hierarchy, but the expertise of other classes is valued when it’s in the service of the deity.
 
-Theocracies generally have complex bureaucracies. Most officials have to answer to two bosses: their superior in the bureaucracy and another boss responsible for religious matters. Because loyalty to the state is connected to loyalty to the deity, the state security agency often takes an inquisitorial bent. The theocracy’s military has far more clerics than to a religious war. you’d expect in an ordinary army.
+Theocracies generally have complex bureaucracies. Most officials have to answer to two bosses: their superior in the bureaucracy and another boss responsible for religious matters. Because loyalty to the state is connected to loyalty to the deity, the state security agency often takes an inquisitorial bent. The theocracy’s military has far more clerics than you’d expect in an ordinary army.
 
-PC Roles: Low-level PCs who live in a theocracy might GLOBAL CHURCHES be assigned to root out local corruption if they’re believers (or escape the inquisition if they worship a deity other than the theocracy’s deity). Mid-level PCs make good evangelists, sent beyond the theocracy to help grow a community of believers. High-level PCs might take a role in the leadership
+PC Roles: Low-level PCs who live in a theocracy might be assigned to root out local corruption if they’re believers (or escape the inquisition if they worship a deity other than the theocracy’s deity). Mid-level PCs make good evangelists, sent beyond the theocracy to help grow a community of believers. High-level PCs might take a role in the leadership
 
-| Roadside Shrine to Fharlanghn | One square equals 5 feet |
-| --- | --- |
-| Common House | Stable |
-| Halfling bard 2 2nd-level treasure•<br>under altar•<br>(search DC 15 to find) |  |
+# Roadside Shrine to Fharlanghn
 
-Satyr (CR 2)
-
-Human cleric 3
-
-Rooms rent for 1 gp/night, including• Shrine sells light warhorses, including tack,• a hearty dinner brought over from a • for 180 gp and heavy horses with pack saddle • villager's kitchen. for 200 gp. They rent horses to trustworthy•
-
-- customers for 40 gp and 50 gp per day, respectively.
+## Common House
 
 of the nation themselves, leading armies to fight the hordes of unbelievers that threaten the theocracy.
 
@@ -6383,9 +6549,29 @@ Adventure Seeds: The nature of a theocracy would be an important part of the fol
 
 - The characters must enter a theocracy to deliver a secret message to an underground faith
 - Corruption is rampant in the theocracy’s leadership, and the characters must stamp it out.
-- The rivalry between two gods spreads to war between their respective theocracies, and the PCs must bring peace
+- The rivalry between two gods spreads to war between their respective theocracies, and the PCs must bring peace to a religious war.
+
+## GLOBAL CHURCHES
 
 World-spanning churches have a greater reach than theocracies, but they don’t wield control over secular aspects of life such as agriculture, trade, and the military. They may have great power, but they exist in a particular place because the government permits their worship. Because
+
+One square equals 5 feet
+
+## Stable
+
+2nd-level
+
+Halfling bard 2 under (search
+
+Rooms rent for 1 gp/night, including• a hearty dinner brought over from a • villager's kitchen.
+
+• treasure• altar• DC 15 to find)
+
+Satyr (CR 2)
+
+Human cleric 3
+
+Shrine sells light warhorses, including tack,• for 180 gp and heavy horses with pack saddle • for 200 gp. They rent horses to trustworthy• customers for 40 gp and 50 gp per day, respectively.
 
 their organization stretches across national boundaries, they can coordinate efforts in several nations to bring about a desired end.
 
@@ -11619,44 +11805,50 @@ Domain: Magic.
 
 Special: The candidate must have created at least one magic item, whether of a permanent nature or not.
 
-CLASS SKILLS A dweomerkeeper’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (any) (Int), Profes- Arcane Sight (Su): Upon attaining 2nd level, a sion (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
+CLASS SKILLS A dweomerkeeper’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (any) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
 Skill Points at Each Level: 2 + Int modifier.
 
-The Dweomerkeeper
+The Dweomerkeeper Class Level Base Attack Bonus Fort Save Ref Save Will Save
 
-| Class Level | Base Attack | Bonus Fort Save | Ref Save | Will Save | Special | Spells per Day/Spells Known |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +0 | +2 | Mantle of spells 1 | +1 level of existing spellcasting class |
-| 2nd | +1 | +0 | +0 | +3 | Arcane sight | +1 level of existing spellcasting class |
-| 3rd | +1 | +1 | +1 | +3 | Mantle of spells 2 | +1 level of existing spellcasting class |
-| 4th | +2 | +1 | +1 | +4 | Supernatural spell 1/day | +1 level of existing spellcasting class |
-| 5th | +2 | +1 | +1 | +4 | Mantle of spells 3 | +1 level of existing spellcasting class |
-| 6th | +3 | +2 | +2 | +5 | Supernatural spell 2/day | +1 level of existing spellcasting class |
-| 7th | +3 | +2 | +2 | +5 | Mantle of spells 4 | +1 level of existing spellcasting class |
-| 8th | +4 | +2 | +2 | +6 | Supernatural spell 3/day | +1 level of existing spellcasting class |
-| 9th | +4 | +3 | +3 | +6 | Mantle of spells 5 | +1 level of existing spellcasting class |
-| 10th | +5 | +3 | +3 | +7 | Cloak of mysteries,<br>supernatural spell 4/day | +1 level of existing spellcasting class |
+| 1st | +0 | +0 | +0 | +2 |
+| --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 |
+| 3rd | +1 | +1 | +1 | +3 |
+| 4th | +2 | +1 | +1 | +4 |
+| 5th | +2 | +1 | +1 | +4 |
+| 6th | +3 | +2 | +2 | +5 |
+| 7th | +3 | +2 | +2 | +5 |
+| 8th | +4 | +2 | +2 | +6 |
+| 9th | +4 | +3 | +3 | +6 |
+| 10th | +5 | +3 | +3 | +7 |
 
-CLASS FEATURES Supernatural Spell (Su): At 4th level, the All the following are features of the dweomerkeeper prestige class.
+CLASS FEATURES All the following are features of the dweomerkeeper prestige class.
 
 Weapon and Armor Proficiency: Dweomerkeepers gain no proficiency with any weapon, armor, or shield.
 
 Spells per Day/Spells Known: When a new level of dweomerkeeper is gained, the character gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class to which she belonged before she added the prestige class. She does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or rebuking undead, metamagic or item creation feats, and so on). The level of dweomerkeeper is added to the level of whatever other spellcasting class the character has, then spells per day, spells known, and caster level are determined accordingly. If the character had more than one spellcasting class before she became a dweomerkeeper, the player must decide to which class to add each level of dweomerkeeper for the purpose of determining spells per day and spells known.
 
-Mantle of Spells: At 1st level, a dweomerkeeper creates a personal mantle of arcane and/or divine spells. She chooses one arcane or divine spell that she can cast, and thereafter she can convert prepared spells of that spell’s type (arcane or divine) into the chosen spell, so be one that is currently available to the dweomerkeeper (that is, one that she has prepared or that she knows and has a spell slot of the appropriate level available to cast), but she can decide at the moment of casting to use this ability. The spell functions as it normally would and is expended normally, but the dweomerkeeper does not require any components, does not provoke attacks of opportunity, and ignores the target’s spell resistance, just as if she were using a supernatural ability instead of a spell. At every even-numbered level after the 4th, the dweomerkeeper gains one additional use of this ability per day.
+Mantle of Spells: At 1st level, a dweomerkeeper creates a personal mantle of arcane and/or divine spells. She chooses one arcane or divine spell that she can cast, and thereafter she can convert prepared spells of that spell’s type (arcane or divine) into the chosen spell, so long as the level of the spell to be converted is equal to or greater than that of the chosen spell. This ability functions just like a good cleric’s ability to spontaneously convert prepared spells into cure spells. At every odd-numbered dweomerkeeper level after 1st, the character chooses another spell to add to her mantle.
 
-Cloak of Mysteries (Su): At 10th level, a dweomerkeeper is wrapped in a mantle of ever-flowing magic, and all metamagic feats that she currently knows or learns in the future become easier to use. The
+Arcane Sight (Su): Upon attaining 2nd level, a dweomerkeeper can use arcane sight at will. This ability functions like the spell of the same name, except that its duration is concentration.
 
-spell drops by 1 (minimum +1 level, or +0 level if the feat already has a +0 level adjustment). For example, a quickened fireball uses a 6th-level slot (+3 levels) instead of the usual 7th-level slot (+4 levels), but a silent fireball still uses a 4th-level slot (+1 level). A spell
+| Special | Spells per Day/Spells Known |
+| --- | --- |
+| Mantle of spells 1 | +1 level of existing spellcasting class |
+| Arcane sight | +1 level of existing spellcasting class |
+| Mantle of spells 2 | +1 level of existing spellcasting class |
+| Supernatural spell 1/day | +1 level of existing spellcasting class |
+| Mantle of spells 3 | +1 level of existing spellcasting class |
+| Supernatural spell 2/day | +1 level of existing spellcasting class |
+| Mantle of spells 4 | +1 level of existing spellcasting class |
+| Supernatural spell 3/day | +1 level of existing spellcasting class |
+| Mantle of spells 5 | +1 level of existing spellcasting class |
+| Cloak of mysteries,<br>supernatural spell 4/day | +1 level of existing spellcasting class |
 
-long as the level of the spell to be converted is equal to or greater than that of the chosen spell. This ability functions just like a good cleric’s ability to spontaneously convert prepared spells into cure spells. At every odd-numbered dweomerkeeper level after 1st, the character chooses another spell to add to her mantle.
+Supernatural Spell (Su): At 4th level, the dweomerkeeper is so attuned to the fabric of magic that she can manifest spell effects with almost no effort whatsoever. Once per day as a standard action, she can use any one spell with a casting time of up to 1 standard action as a supernatural ability. The spell chosen must be one that is currently available to the dweomerkeeper (that is, one that she has prepared or that she knows and has a spell slot of the appropriate level available to cast), but she can decide at the moment of casting to use this ability. The spell functions as it normally would and is expended normally, but the dweomerkeeper does not require any components, does not provoke attacks of opportunity, and ignores the target’s spell resistance, just as if she were using a supernatural ability instead of a spell. At every even-numbered level after the 4th, the dweomerkeeper gains one additional use of this ability per day.
 
-dweomerkeeper can use arcane sight at will. This ability functions like the spell of the same name, except that its duration is concentration.
-
-dweomerkeeper is so attuned to the fabric of magic that she can manifest spell effects with almost no effort whatsoever. Once per day as a standard action, she can use any one spell with a casting time of up to 1 standard action as a supernatural ability. The spell chosen must
-
-spell level increase for applying a metamagic feat to any
+Cloak of Mysteries (Su): At 10th level, a dweomerkeeper is wrapped in a mantle of ever-flowing magic, and all metamagic feats that she currently knows or learns in the future become easier to use. The spell level increase for applying a metamagic feat to any spell drops by 1 (minimum +1 level, or +0 level if the feat already has a +0 level adjustment). For example, a quickened fireball uses a 6th-level slot (+3 levels) instead of the usual 7th-level slot (+4 levels), but a silent fireball still uses a 4th-level slot (+1 level). A spell
 
 affected by the Heighten Spell feat is unaffected by this ability.
 
@@ -11817,9 +12009,7 @@ Cleric Spells Prepared (5/4+1/4+1/3+1; save DC 14 + spell level): 0—cure minor
 
 Possessions: +1 studded leather armor, +1 heavy wooden shield, masterwork longsword, longbow, ring of protection +1, amulet of natural armor +1, cloak of elvenkind, scroll of magic weapon, scroll of cure moderate wounds. DD Orestel Evenfall (Wolf Form): Male gray elf werewolf cleric 5/moon guardian 3; CR 12; Medium humanoid (shapechanger); HD 5d8+5 plus 2d8+6 plus 3d8+3; hp 57; Init +2; Spd 30 ft.; AC 15, touch 13, flatfooted 13; Base Atk +7; Grp +9; Atk +10 melee (1d6+3, bite); Full Atk +10 melee (1d6+3, bite); SA trip; SQ alternate form, damage reduction 5/silver, elf traits, low-light vision, rapid change, scent, voluntary change, wolf empathy; AL CG; SV Fort +13, Ref +9, Will +11; Str 15, Dex 14, Con 16, Int 10, Wis 19, Cha 12.
 
-Skills and Feats: Concentration +7, Control Shape +10, Heal +10, Hide +7, Listen +8, Search +2, Spellcraft +4,
-
-Spot +6, Survival +12; Iron Will, Natural Spell, Scribe Scroll, Self-Sufficient, Track, Weapon Focus (bite).
+Skills and Feats: Concentration +7, Control Shape +10, Heal +10, Hide +7, Listen +8, Search +2, Spellcraft +4, Spot +6, Survival +12; Iron Will, Natural Spell, Scribe Scroll, Self-Sufficient, Track, Weapon Focus (bite).
 
 Trip (Ex): If Orestel hits with a bite attack, he can attempt to trip the opponent as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip Orestel.
 
@@ -11927,9 +12117,7 @@ Fascinate (Sp): Marlissa can cause a single creature within 90 feet that can see
 
 Inspire Courage (Su): Any ally who can hear the bard receives a +2 morale bonus on saves against charm and fear effects and a +1 morale bonus on attack and weapon damage rolls. The effect lasts for 5 rounds after the ally can no longer hear her.
 
-Eyes of Night (Ex): Marlissa’s eyes are totally black, granting her darkvision to a 60-foot range. She can see through magical darkness to a range of 10 feet with
-
-the same black-and-white vision that darkvision provides. Marlissa also cannot be blinded by magical effects.
+Eyes of Night (Ex): Marlissa’s eyes are totally black, granting her darkvision to a 60-foot range. She can see through magical darkness to a range of 10 feet with the same black-and-white vision that darkvision provides. Marlissa also cannot be blinded by magical effects.
 
 Might of Darkness (Ex): Marlissa casts any spell with the darkness descriptor at +2 caster level.
 

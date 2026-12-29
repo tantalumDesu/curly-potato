@@ -198,17 +198,27 @@ Neutral Good: Scoundrels of this alignment use their talents to do what they jud
 
 regard for legal niceties . They work within the law if doing so is the easiest path, but they are not beholden to it . Neutral good scoundrels are often kind people who get by on their charm or help others through the use of extraordinary skill .
 
-Examples: Zorro and Spider-Man . Examples: Malcolm Reynolds from Firefly, Starbuck
+Examples: Zorro and Spider-Man .
 
-Neutral: Scoundrels of this alignment are opportunists . They are concerned with themselves above all others, Chaotic Neutral: Scoundrels of this alignment have no taking whatever they can get, although not purposely trying to hurt anyone else . Tomb robbers, wheeler-dealer merchants, and other purely selfish scoundrels typify this alignment .
+Neutral: Scoundrels of this alignment are opportunists . They are concerned with themselves above all others, taking whatever they can get, although not purposely trying to hurt anyone else . Tomb robbers, wheeler-dealer merchants, and other purely selfish scoundrels typify this alignment .
 
-Examples: Lara Croft, Han Solo (at least in his early appearances), and Lucy Westerna from Dracula . Examples: Captain Jack Sparrow from the Pirates of
+Examples: Lara Croft, Han Solo (at least in his early appearances), and Lucy Westerna from Dracula .
 
-Neutral Evil: Scoundrels of this alignment are selfish, taking whatever they can from whomever they wish whenever they can get away with it . Exploiting the needs and fears of others, these scoundrels are remorseless liars Chaotic Evil: Scoundrels of this alignment take and cheaters . Some realize that patience can yield a greater reward than immediate action, and thus might slowly milk a patron or community over a long period . Snake-oil hawkers, cheating gamblers, and cruel brigands represent a few scoundrels of this alignment .
+Neutral Evil: Scoundrels of this alignment are selfish, taking whatever they can from whomever they wish whenever they can get away with it . Exploiting the needs and fears of others, these scoundrels are remorseless liars and cheaters . Some realize that patience can yield a greater reward than immediate action, and thus might slowly milk a patron or community over a long period . Snake-oil hawkers, cheating gamblers, and cruel brigands represent a few scoundrels of this alignment .
 
 Examples: Mystique from X-Men and Sawyer from the Lost television show .
 
-Chaotic Good: Chaotic good scoundrels use their skills Examples: Carl Denham from the King Kong film and to help others regardless of the consequences . They act as
+Chaotic Good: Chaotic good scoundrels use their skills to help others regardless of the consequences . They act as their conscience dictates without concern for the laws, traditions, or beliefs of others . Such scoundrels are likely to make sacrifices in the hope of attaining some future good . Benevolent brigands, revolutionaries, and other noble rogues possess this alignment .
+
+Examples: Malcolm Reynolds from Firefly, Starbuck from Battlestar Galactica, and Robin Hood .
+
+Chaotic Neutral: Scoundrels of this alignment have no concept of possession, right, or wrong . They take and do what they want on the slightest whim . They are concerned with their own needs and freedoms over those of anyone else . Chaotic neutral scoundrels are often mercenaries, pirates, or smugglers .
+
+Examples: Captain Jack Sparrow from the Pirates of the Caribbean films, Al Swearengen from the Deadwood television show, and Snake Plissken from Escape from New York .
+
+Chaotic Evil: Scoundrels of this alignment take whatever they can, disregarding the needs of others . Unlikely to plan, they don’t think about future necessities or gains but take what’s immediately available . Because these scoundrels care for nothing, sometimes not even themselves, they risk everything for even the slightest gain . Such scoundrels might be incorrigible con artists, assassins, or cat burglars .
+
+Examples: Carl Denham from the King Kong film and Riddick from Pitch Black .
 
 ## behInd The Throne
 
@@ -226,19 +236,25 @@ The two governors bickered on and on, just as they had for nearly an hour. With 
 
 His Majesty sat upon one of the overstuffed leather chairs surrounding the hall’s large, circular conference table. He doffed his crown and laid his forehead against the cool, polished wood. “I should have the whole lot of them axed,” he sighed.
 
-their conscience dictates without concern for the laws, traditions, or beliefs of others . Such scoundrels are likely to make sacrifices in the hope of attaining some future good . Benevolent brigands, revolutionaries, and other noble rogues possess this alignment .
+“Then who would send you all those shiny bribes—er, gifts?” came a hissing voice.
 
-from Battlestar Galactica, and Robin Hood .
+The king didn’t even look up until he felt a buffet of air and heard the click of tiny claws upon the table. He rolled his head to behold a reptilian visage covered with deep purple scales, fixing him with a pair of cunning, slitted eyes. The cat-sized dragonling had stretched over his crown, propping its long neck over one bejeweled crest, a snakelike tongue flitting from its wide mouth.
 
-concept of possession, right, or wrong . They take and do what they want on the slightest whim . They are concerned with their own needs and freedoms over those of anyone else . Chaotic neutral scoundrels are often mercenaries, pirates, or smugglers .
+“You know I don’t care about their baubles.” He sighed again. “They keep the best for themselves anyway. The rest of it’s just junk they steal from their peasants.” The king sat up and flopped against the back of his chair. “I just wish they’d stop fighting and leave. There are better ways for me to waste my time.”
 
-the Caribbean films, Al Swearengen from the Deadwood television show, and Snake Plissken from Escape from New York .
+“Let them fight,” came the sibilant response.
 
-whatever they can, disregarding the needs of others . Unlikely to plan, they don’t think about future necessities or gains but take what’s immediately available . Because these scoundrels care for nothing, sometimes not even themselves, they risk everything for even the slightest gain . Such scoundrels might be incorrigible con artists, assassins, or cat burglars .
+“What?” scoffed the king.
 
-Riddick from Pitch Black .
+“Go ahead. Why not?”
 
-“Then who would send you all those shiny bribes—er, gifts?” came a hissing voice. The king didn’t even look up until he felt a buffet of air and heard the click of tiny claws upon the table. He rolled his head to behold a reptilian visage covered with deep purple scales, fixing him with a pair of cunning, slitted eyes. The cat-sized dragonling had stretched over his crown, propping its long neck over one bejeweled crest, a snakelike tongue flitting from its wide mouth. “You know I don’t care about their baubles.” He sighed again. “They keep the best for themselves anyway. The rest of it’s just junk they steal from their peasants.” The king sat up and flopped against the back of his chair. “I just wish they’d stop fighting and leave. There are better ways for me to waste my time.” “Let them fight,” came the sibilant response. “What?” scoffed the king. “Go ahead. Why not?” “They’ll be at each other’s throats and on to civil war, that’s why not.” “So? Rivton is an incompetent, and Ird seeks to put his grandson on the throne. Both are nothing now, but they could soon become threats.” The pseudodragon flicked its tongue before continuing. “Let them war against each other. Then, when they’re both weakened, sweep them away.” The king’s knitted brow slowly unfurrowed. Without a word, His Majesty stood and purposefully strode from the chamber. Smiling broadly, the draconic schemer took to the air, looking for a sunny spot to lie. It was a good day not to be the king.
+“They’ll be at each other’s throats and on to civil war, that’s why not.”
+
+“So? Rivton is an incompetent, and Ird seeks to put his grandson on the throne. Both are nothing now, but they could soon become threats.” The pseudodragon flicked its tongue before continuing. “Let them war against each other. Then, when they’re both weakened, sweep them away.”
+
+The king’s knitted brow slowly unfurrowed. Without a word, His Majesty stood and purposefully strode from the chamber. Smiling broadly, the draconic schemer took to the air, looking for a sunny spot to lie.
+
+It was a good day not to be the king.
 
 # sCoundrels of anY Class
 
@@ -809,41 +825,47 @@ Persistent Attacker (page 80): Once you’ve delivered a sneak attack, this feat
 
 all the ambush feats introduced in Chapter 3 are excellent choices for a stealthy scoundrel .
 
-Best Spells: Although you rarely use spells to accomplish your missions, you are as unpredictable as any other scoundrel . A high-level wizard, for example, 9th—etherealness: This spell gives the benefit of ethereal makes a formidable and nigh undetectable stealthy scoundrel . Best Multiclass Combination: Spellcasting classes The following spells, particularly the lower-level ones, are vitally important to a spellcasting stealthy scoundrel . However, the ability to cast higher-level spells requires a substantial commitment to a spellcasting class . Keep in mind that your class choice might prohibit some options . All spells appear in the Player’s Handbook unless otherwise noted .
+Best Spells: Although you rarely use spells to accomplish your missions, you are as unpredictable as any other scoundrel . A high-level wizard, for example, makes a formidable and nigh undetectable stealthy scoundrel .
+
+The following spells, particularly the lower-level ones, are vitally important to a spellcasting stealthy scoundrel . However, the ability to cast higher-level spells requires a substantial commitment to a spellcasting class . Keep in mind that your class choice might prohibit some options . All spells appear in the Player’s Handbook unless otherwise noted .
 
 0—ghost sound: Do not overlook the importance of distracting guards with phantom noises .
 
-1st—expeditious retreat: You can move only half your Best Prestige Classes: Stealth-focused prestige classes speed without taking a penalty on Hide and Move Silently checks . Why not boost your speed and make that half go farther?
+1st—expeditious retreat: You can move only half your speed without taking a penalty on Hide and Move Silently checks . Why not boost your speed and make that half go farther?
 
 2nd—invisibility: By far the most important spell in a stealthy scoundrel’s arsenal, invisibility lets you concentrate on moving soundlessly while remaining comfortably concealed behind a veil of magic .
 
 3rd—nondetection: Even the stealthiest scoundrel can be spotted with the aid of magic . This spell helps even out things a little .
 
-4th—greater invisibility: If a little invisibility is good, a lot is better . Launch those sneak attacks without fear of blowing your cover . The avenging executioner, cloaked dancer, and master of 5th—symbol of sleep: If you fear guards discovering that you passed by a certain area, ward it with this excellent nonlethal deterrent .
+4th—greater invisibility: If a little invisibility is good, a lot is better . Launch those sneak attacks without fear of blowing your cover .
 
-6th—mislead: All the benefits of invisibility plus a built-in distraction . Variant Options: Clerics with access to the Trickery 7th—ethereal jaunt: Walls? What walls? The spell also grants the benefit of invisibility .
+5th—symbol of sleep: If you fear guards discovering that you passed by a certain area, ward it with this excellent nonlethal deterrent .
 
-8th—greater celerity (PH II): Whether in a desperate fight after being caught or attempting a time-consuming
+6th—mislead: All the benefits of invisibility plus a built-in distraction .
+
+7th—ethereal jaunt: Walls? What walls? The spell also grants the benefit of invisibility .
+
+8th—greater celerity (PH II): Whether in a desperate fight after being caught or attempting a time-consuming act when time is running low, greater celerity grants you an immediate edge . The drawback (being dazed for a round) might mean your doom, however, so use this spell carefully .
+
+9th—etherealness: This spell gives the benefit of ethereal jaunt, plus it lasts longer and you can bring backup .
+
+Best Multiclass Combination: Spellcasting classes can deliver a vital boost to the capabilities of a stealthy scoundrel, and the wizard excels at the role of stealthy spellcaster . The class’s main strength is flexibility: A wizard can cast a wider variety of spells than a sorcerer, letting you adapt to rapidly changing or worsening conditions . Wizards gain higher-level spells faster than sorcerers as well, so if you merely dabble in wizardry, you need just three class levels to gain the all-important invisibility.
+
+Best Prestige Classes: Stealth-focused prestige classes abound, from the assassin and shadowdancer in the Dungeon Master’s Guide to the whisperknife from Races of the Wild. Any prestige class that focuses on stealth makes an excellent choice; the difficulty lies not in finding an appropriate prestige class but in finding the one that does exactly what you wish to do . In addition to those above, Complete Adventurer provides the daggerspell mage, dungeon delver, ghost-faced killer, highland stalker, nightsong enforcer, nightsong infiltrator, shadowbane stalker, shadowmind, spymaster, and thief-acrobat . For a slightly different take, turn to Complete Warrior’s darkwood stalker or invisible blade .
+
+The avenging executioner, cloaked dancer, and master of masks from Chapter 2 all represent a different take on the stealthy scoundrel . Rather than lurking in the shadows, these characters specialize in unexpected strikes made from behind a carefully crafted veneer .
+
+Variant Options: Clerics with access to the Trickery domain are surprisingly effective stealthy scoundrels .
 
 ## fIve feaTs for everY sCoundrel
 
 In addition to the specific feats in this chapter’s scoundrel archetype descriptions, a few feats bear mention as good choices for all scoundrels. Regardless of your character’s predilection, these feats should be on your short list of options. Dash (Complete Warrior): Every scoundrel has, at one time or another, found himself 5 feet away from his ideal spot. This feat lets you turn those dreams of perfect position into reality.
 
-Improved Initiative: Winning initiative is crucial, whether to neutralize an enemy before the fight begins or to flee safely from an unwanted battle. This feat can make the difference between a quick victory and an ugly defeat. Force of Personality (Complete Adventurer): Ironically, scoundrels share a weakness against enemies that mess
+Improved Initiative: Winning initiative is crucial, whether to neutralize an enemy before the fight begins or to flee safely from an unwanted battle. This feat can make the difference between a quick victory and an ugly defeat.
 
-act when time is running low, greater celerity grants you an immediate edge . The drawback (being dazed for a round) might mean your doom, however, so use this spell carefully .
+Force of Personality (Complete Adventurer): Ironically, scoundrels share a weakness against enemies that mess with their heads. If you’re sick of your silver-tongued charmer being controlled by the DM, this feat (which lets you add your Charisma modifier instead of your Wisdom modifier to saves against mind-affecting spells and abilities) might be what you need. In the long run, it’s a better option than Iron Will.
 
-jaunt, plus it lasts longer and you can bring backup .
-
-can deliver a vital boost to the capabilities of a stealthy scoundrel, and the wizard excels at the role of stealthy spellcaster . The class’s main strength is flexibility: A wizard can cast a wider variety of spells than a sorcerer, letting you adapt to rapidly changing or worsening conditions . Wizards gain higher-level spells faster than sorcerers as well, so if you merely dabble in wizardry, you need just three class levels to gain the all-important invisibility.
-
-abound, from the assassin and shadowdancer in the Dungeon Master’s Guide to the whisperknife from Races of the Wild. Any prestige class that focuses on stealth makes an excellent choice; the difficulty lies not in finding an appropriate prestige class but in finding the one that does exactly what you wish to do . In addition to those above, Complete Adventurer provides the daggerspell mage, dungeon delver, ghost-faced killer, highland stalker, nightsong enforcer, nightsong infiltrator, shadowbane stalker, shadowmind, spymaster, and thief-acrobat . For a slightly different take, turn to Complete Warrior’s darkwood stalker or invisible blade .
-
-masks from Chapter 2 all represent a different take on the stealthy scoundrel . Rather than lurking in the shadows, these characters specialize in unexpected strikes made from behind a carefully crafted veneer .
-
-domain are surprisingly effective stealthy scoundrels .
-
-with their heads. If you’re sick of your silver-tongued charmer being controlled by the DM, this feat (which lets you add your Charisma modifier instead of your Wisdom modifier to saves against mind-affecting spells and abilities) might be what you need. In the long run, it’s a better option than Iron Will. Open Minded (Complete Adventurer, Expanded Psionics Handbook): If you’re trying to play a scoundrel with fewer than 5 or 6 skill points per level, this feat is incredibly useful. Even someone with plenty of skill points can see the value of 5 more.
+Open Minded (Complete Adventurer, Expanded Psionics Handbook): If you’re trying to play a scoundrel with fewer than 5 or 6 skill points per level, this feat is incredibly useful. Even someone with plenty of skill points can see the value of 5 more.
 
 Weapon Finesse: Scoundrels aren’t the strongest characters around, but good Dexterity scores are pretty common. This feat is an efficient way to boost your melee accuracy.
 
@@ -938,15 +960,23 @@ Sudden Strike (Ex): If you can catch an opponent when he is unable to defend him
 
 Rapid Intimidation (Ex): Beginning at 2nd level, you can attempt to demoralize an opponent as a move action instead of a standard action . See the Intimidate skill (PH 77) for details .
 
-If you have the favored enemy class feature, you can add your favored enemy bonus to Intimidate checks made to demoralize foes of the chosen type (and subtype, if applicable) . As an avenging executioner, you are driven by a thirst
+If you have the favored enemy class feature, you can add your favored enemy bonus to Intimidate checks made to demoralize foes of the chosen type (and subtype, if applicable) .
 
 Dread Blade (Ex): Starting at 4th level, you can exploit the terror you inspire to further brutalize your target . You treat shaken, frightened, or panicked creatures as flat-footed for the purpose of dealing sudden strike damage .
 
-Bloody Murder (Ex): Starting at 5th level, if you deal enough damage with a melee attack to drop a creature (typically by reducing it to below 0 hit points or killing it), all enemies within 30 feet of you who can see the Your past is gone, and many fear you . You operate on target become frightened for 1 round . A successful Will save (DC 10 + your avenging executioner level + your Cha modifier) lessens the effect to shaken . Creatures whose HD exceed your character level are not affected . Bloody murder is a mind-affecting fear ability .
+Bloody Murder (Ex): Starting at 5th level, if you deal enough damage with a melee attack to drop a creature (typically by reducing it to below 0 hit points or killing it), all enemies within 30 feet of you who can see the target become frightened for 1 round . A successful Will save (DC 10 + your avenging executioner level + your Cha modifier) lessens the effect to shaken . Creatures whose HD exceed your character level are not affected . Bloody murder is a mind-affecting fear ability .
+
+## PlaYIng an avengIng exeCuTIoner
+
+You are a warrior of dark passions and an agent of your own brand of justice . Your path is not one of wanton bloodletting, but a search for righteousness where none exists, a measure of punishment no court would dare impose, and a way to finally silence screams that long have gone unanswered . By your blade you are judge and executioner in a world where innocence is yours alone to decide and forgiveness is weakness . And for your prey there can never be restitution .
+
+As an avenging executioner, you are driven by a thirst for revenge, whether against a person, a group, or even a whole race . You seek to share your fear and suffering with those you perceive as responsible . You are often alone in your quest—few understand your obsession . Occasionally you find others as impassioned as you and together strive for vengeance against a common enemy, but such kindred spirits are rare .
+
+Your past is gone, and many fear you . You operate on the fringes of society . In darkened alleys, dank sewers, and lonely moors, you build your reputation and grow in strength .
 
 ## skIrMIsh and sudden sTrIke
 
-Many of the prestige class examples presented in this chapter, as well as new feats presented in Chapter 3, refer to the ninja and scout from the Complete Adventurer supplement. Each of those classes has a signature special attack (sudden strike and skirmish, respectively). For ease of reference, these class features are summarized here. defense. She deals an extra 1d6 points of damage on all attacks
+Many of the prestige class examples presented in this chapter, as well as new feats presented in Chapter 3, refer to the ninja and scout from the Complete Adventurer supplement. Each of those classes has a signature special attack (sudden strike and skirmish, respectively). For ease of reference, these class features are summarized here.
 
 ## sudden sTrIke (ex)
 
@@ -954,23 +984,11 @@ If a ninja can catch an opponent when it is unable to defend itself effectively 
 
 A ninja can’t use sudden strike to deliver nonlethal damage. Weapons capable of dealing only nonlethal damage don’t deal extra damage when used as part of a sudden strike.
 
-The extra damage from the sudden strike ability stacks with the extra damage from sneak attack whenever both would apply to the same target. For the purpose of qualifying for feats,
-
-## PlaYIng an avengIng exeCuTIoner
-
-You are a warrior of dark passions and an agent of your own brand of justice . Your path is not one of wanton bloodletting, but a search for righteousness where none exists, a measure of punishment no court would dare impose, and a way to finally silence screams that long have gone unanswered . By your blade you are judge and executioner in a world where innocence is yours alone to decide and forgiveness is weakness . And for your prey there can never be restitution .
-
-for revenge, whether against a person, a group, or even a whole race . You seek to share your fear and suffering with those you perceive as responsible . You are often alone in your quest—few understand your obsession . Occasionally you find others as impassioned as you and together strive for vengeance against a common enemy, but such kindred spirits are rare .
-
-the fringes of society . In darkened alleys, dank sewers, and lonely moors, you build your reputation and grow in strength .
-
-prestige classes, and similar options that require a minimum number of extra damage dice, treat the ninja’s sudden strike ability as the equivalent of sneak attack.
+The extra damage from the sudden strike ability stacks with the extra damage from sneak attack whenever both would apply to the same target. For the purpose of qualifying for feats, prestige classes, and similar options that require a minimum number of extra damage dice, treat the ninja’s sudden strike ability as the equivalent of sneak attack.
 
 ## skIrMIsh (ex)
 
-A scout relies on mobility to deal extra damage and improve her
-
-she makes during any round in which she moves at least 10 feet. The extra damage applies only to attacks taken during the scout’s turn. This extra damage increases by 1d6 for every four levels gained above 1st (2d6 at 5th, 3d6 at 9th, 4d6 at 13th, and 5d6 at 17th level).
+A scout relies on mobility to deal extra damage and improve her defense. She deals an extra 1d6 points of damage on all attacks she makes during any round in which she moves at least 10 feet. The extra damage applies only to attacks taken during the scout’s turn. This extra damage increases by 1d6 for every four levels gained above 1st (2d6 at 5th, 3d6 at 9th, 4d6 at 13th, and 5d6 at 17th level).
 
 The extra damage applies only against living creatures that have a discernible anatomy. Undead, constructs, oozes, plants, incorporeal creatures, and creatures immune to extra damage from critical hits are not vulnerable to this additional damage. The scout must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. Scouts can apply this extra damage to ranged attacks made while skirmishing, but only if the target is within 30 feet.
 
@@ -2379,11 +2397,11 @@ A single rule binds masters of masks: One cannot use his abilities against anoth
 
 Thieves, spies, truth-benders, and mysterious figures, masters of masks cloak themselves within their roles and hide behind their elegant personas . Those who do not belong to their shrouded and ancient tradition have tremendous difficulty learning anything about their ranks or true powers . Thus, these master impersonators add new layers of intrigue to any campaign, as well as a strange new kind of magic . of masks organization Masters of masks rarely form substantial organizations: Disputes over personal expression and technique, as well as clashes between egos, are barriers to cooperation . Those initiated into the class’s secrets acknowledge a loose fellowship defined by their shared abilities . Still, many masters of masks see others as threats, rivals who could reveal their complex subterfuges to further their own ends . Masters 
 
-of masks usually ingratiate themselves with groups of wandering performers, con artists, or adventuring parties that need their duplicitous abilities . Masters of masks are difficult to find . PCs wishing to
+of masks usually ingratiate themselves with groups of wandering performers, con artists, or adventuring parties that need their duplicitous abilities .
 
-nPC reactions Few know that masters of masks even exist, so the average person has no preexisting attitude toward them, even if one declares himself openly . Those who are aware of these MasTers of Masks In The gaMe truth-shapers treat them as exceptionally skilled actors, or perhaps as spies or assassins, and react accordingly .
+nPC reactions Few know that masters of masks even exist, so the average person has no preexisting attitude toward them, even if one declares himself openly . Those who are aware of these truth-shapers treat them as exceptionally skilled actors, or perhaps as spies or assassins, and react accordingly .
 
-Bards usually know of masters of masks and see them as incredibly talented performers . Their admiration borders on awe, so their attitude toward members of this class is As an NPC, a master of masks might be a consummate typically friendly . Other spellcasters usually treat masters of masks with respect, out of interest in the strange magic these roguish actors possess, and seek interviews and demonstrations at every opportunity . Their attitudes too adaptation tend toward friendly, though out of personal interest and curiosity .
+Bards usually know of masters of masks and see them as incredibly talented performers . Their admiration borders on awe, so their attitude toward members of this class is typically friendly . Other spellcasters usually treat masters of masks with respect, out of interest in the strange magic these roguish actors possess, and seek interviews and demonstrations at every opportunity . Their attitudes too tend toward friendly, though out of personal interest and curiosity .
 
 Those who hold positions of political or military authority consider masters of masks to be dangerous spies . Any member of a lawful organization or of a secretive group fears and distrusts them, with a starting attitude no better than unfriendly .
 
@@ -2391,41 +2409,39 @@ Those who hold positions of political or military authority consider masters of 
 
 Characters with ranks in Knowledge (local) can research masters of masks to learn more about them . When a character succeeds on a skill check, the following lore is revealed, including the information from lower DCs .
 
-DC 10: Masters of masks are actors and disguise artists sample encounter who use masks in their performances and deceptions .
+DC 10: Masters of masks are actors and disguise artists who use masks in their performances and deceptions .
 
 DC 15: Masters of masks are spies just as often as they are entertainers .
 
-DC 20: A master of masks relies on different personas to use a wide repertoire of abilities, including many potent EL 10: Five years ago Rilvivin Baralstol, son of the magical effects .
+DC 20: A master of masks relies on different personas to use a wide repertoire of abilities, including many potent magical effects .
 
-DC 30: Characters who achieve this level of success can learn important details about specific masters of masks in your campaign, including a notable individual and the title
+DC 30: Characters who achieve this level of success can learn important details about specific masters of masks in your campaign, including a notable individual and the title he goes by, the area in which he operates, and what masks he wears .
 
-## fIresIde Tale
+Masters of masks are difficult to find . PCs wishing to make contact might inquire through the criminal underworld or at local playhouses . A master of masks follows up if he is interested, or remains elusive otherwise .
 
-“Sit. Sit down and hear my tale. I swear to you it is the honest truth, and Olidammara take my tongue if I stray but a few dozen “This foolish lad put up nary a struggle as I led him into a yards from actual fact.
-
-“It was not long ago that I was a prettier girl—don’t snicker, you!—and could work my way into a nobleman’s house and go through his cabinets with nothing more than a wink, a smile, and a generously padded corset. Ah, those were the days.
-
-“During my youth I spent as many nights in the arms of noblemen as I could—I did not often sleep alone, I can tell you that! “That sword now hangs there, above the fireplace, released One night, I caught the eye of a particularly wealthy and foolish young lord (how often those traits coincide!). Lured by his os-
-
-he goes by, the area in which he operates, and what masks he wears .
-
-make contact might inquire through the criminal underworld or at local playhouses . A master of masks follows up if he is interested, or remains elusive otherwise .
+## MasTers of Masks In The gaMe
 
 The master of masks is perfect for players who are not satisfied with just one party role . Since each mask bestows a different ability, the prestige class is as versatile and varied as the player customizes it to be .
 
-impersonator who is nearly impossible to pin down, or an expert agent in the employ of rivals .
+As an NPC, a master of masks might be a consummate impersonator who is nearly impossible to pin down, or an expert agent in the employ of rivals .
 
-The master of masks is flexible enough to fit a variety of roles in nearly any campaign setting . One interpretation of the class might have a more sinister nature, with each mask drawing its abilities from trapped outsiders bound within . Masters of masks might be members of an organized group of spies or assassins in the service of an unscrupulous government, arcane organization, or deceptive religion . Alternatively, masters of masks and their signature disguises might be far rarer than suggested above . Perhaps each mask is unique, and a handful of masters compete to find a legendary mask, each hoping to make its powers his alone .
+adaptation The master of masks is flexible enough to fit a variety of roles in nearly any campaign setting . One interpretation of the class might have a more sinister nature, with each mask drawing its abilities from trapped outsiders bound within . Masters of masks might be members of an organized group of spies or assassins in the service of an unscrupulous government, arcane organization, or deceptive religion . Alternatively, masters of masks and their signature disguises might be far rarer than suggested above . Perhaps each mask is unique, and a handful of masters compete to find a legendary mask, each hoping to make its powers his alone .
 
-PCs might become embroiled in the plots of a master of masks for a variety of reasons, whether allied with him in pursuit of a shared goal, intrigued by his strange magic, or opposing some deception or infiltration .
+sample encounter PCs might become embroiled in the plots of a master of masks for a variety of reasons, whether allied with him in pursuit of a shared goal, intrigued by his strange magic, or opposing some deception or infiltration .
 
-infamous crime lord Rosscoul “Clamp” Baralstol, decided to seek his own fortune away from his family’s felonious business . A recent heist has put the criminal boss in possession of embarrassing documents that implicate a local noble in some tawdry affair or caper, and now he is extort-
+EL 10: Five years ago Rilvivin Baralstol, son of the infamous crime lord Rosscoul “Clamp” Baralstol, decided to seek his own fortune away from his family’s felonious business . A recent heist has put the criminal boss in possession of embarrassing documents that implicate a local noble in some tawdry affair or caper, and now he is extort-
 
-tentatious display of finery, I approached him and sent him into a world of joy with a slight brush of my lips.
+## fIresIde Tale
 
-place quieter and lonelier than the furious press of the ballroom. As time wore on and he wore down, I coaxed him into gentle sleep before regaining my adornments of the evening. Once more able to endure public scrutiny, I brought with me the silly boy’s sword, hidden in the folds and bustles of my now-bulky dress.
+“Sit. Sit down and hear my tale. I swear to you it is the honest truth, and Olidammara take my tongue if I stray but a few dozen yards from actual fact.
 
-from the drudgery of service rendered to such an easily swayed man-child.”
+“It was not long ago that I was a prettier girl—don’t snicker, you!—and could work my way into a nobleman’s house and go through his cabinets with nothing more than a wink, a smile, and a generously padded corset. Ah, those were the days.
+
+“During my youth I spent as many nights in the arms of noblemen as I could—I did not often sleep alone, I can tell you that! One night, I caught the eye of a particularly wealthy and foolish young lord (how often those traits coincide!). Lured by his ostentatious display of finery, I approached him and sent him into a world of joy with a slight brush of my lips.
+
+“This foolish lad put up nary a struggle as I led him into a place quieter and lonelier than the furious press of the ballroom. As time wore on and he wore down, I coaxed him into gentle sleep before regaining my adornments of the evening. Once more able to endure public scrutiny, I brought with me the silly boy’s sword, hidden in the folds and bustles of my now-bulky dress.
+
+“That sword now hangs there, above the fireplace, released from the drudgery of service rendered to such an easily swayed man-child.”
 
 ing that prominent citizen . The noble has hired Beriel, an egotistical but incredibly skilled actor, to pose as the newly returned Rilvivin and gain Rosscoul’s trust to steal back the documents . The PCs accompany Beriel to complete his disguise as authentic-looking adventuring companions . Beriel’s face has never been seen in public, and not even the actor’s employer knows whether the master of masks is a male or a female .
 
@@ -4369,35 +4385,47 @@ A spell of the polymorph subschool changes the target’s form from one shape to
 
 In all other ways, the target’s normal game statistics are effectively replaced by those of the new form . The target loses all the special abilities it has in its normal form, including its class features (even if the new form would normally be able to use those class features) . If the new form’s size is different from the target’s normal size, its new space must share as much of the original form’s space as possible, 1
 
-squeezing into the available space (PH 148) if neces- sWIfT and IMMedIaTe aCTIons sary . If insufficient space exists for the new form, the spell fails .
+squeezing into the available space (PH 148) if necessary . If insufficient space exists for the new form, the spell fails .
 
-Any gear worn or carried by the target melds into the new form and becomes nonfunctional . When the target reverts to its true form, any objects previously melded into Swift Action: A swift action consumes a very small the new form reappear in the same location on its body they previously occupied and are once again functional . Any new items worn in the assumed form fall off and land at the target’s feet .
+Any gear worn or carried by the target melds into the new form and becomes nonfunctional . When the target reverts to its true form, any objects previously melded into the new form reappear in the same location on its body they previously occupied and are once again functional . Any new items worn in the assumed form fall off and land at the target’s feet .
 
-The spellcaster can freely designate the new form’s minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind . The new form’s significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s Casting a quickened spell or manifesting a quickened control, but they must fall within the norms for the new form’s kind . The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create Immediate Action: Much like a swift action, an immea disguise .
+The spellcaster can freely designate the new form’s minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind . The new form’s significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s control, but they must fall within the norms for the new form’s kind . The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise .
 
 If the target of a polymorph spell is slain or rendered unconscious, the spell ends . Any part of the body that is separated from the whole remains polymorphed until the effect ends .
 
 Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type . A creature with the shapechanger subtype (such as a lycanthrope or doppelganger) can revert to its natural form as a standard action .
 
-spells that have Come before For the purpose of adjudicating effects that apply to polymorph spells, any spell whose effect is based on either alter self or polymorph should be considered to have neW assassIn sPells the polymorph subschool . However, the spells’ existing rules text takes priority over that of the subschool . Alter 1st level self, for instance, does not change the target’s ability scores (unlike normal for spells of the polymorph attack and damage on sneak attacks . subschool) .
+spells that have Come before For the purpose of adjudicating effects that apply to polymorph spells, any spell whose effect is based on either alter self or polymorph should be considered to have the polymorph subschool . However, the spells’ existing rules text takes priority over that of the subschool . Alter self, for instance, does not change the target’s ability scores (unlike normal for spells of the polymorph subschool) .
 
-## ThefT rePorT
-
-To Lord Kikosomi, Head of the Royal Guard: My lord, I have terrible news to report. Four of the five crown jewels have been stolen. The thieves must have employed magic of some sort, for the fields of alarm wards remain undisturbed. None of the guards saw anyone enter or leave. Our mages have confirmed this with multiple spells of the appropriate kind. As best I can ascertain, the thieves (I refer to the culprits in the plural because I do not believe a single being could have gotten past all our defenses) brought with them a spellcaster of some kind. They must also have included someone able to contort himself in such a way as to slip through the bars surrounding the jewels, since the zone of antimagic that encom-
+## sWIfT and IMMedIaTe aCTIons
 
 Many feats, skill tricks, and spells presented in this book use two new kinds of actions: the swift and immediate action, originally introduced in Miniatures Handbook and Expanded Psionics Handbook, respectively .
 
-amount of time, but represents a larger expenditure of effort and energy than a free action . You can perform one swift action per turn without affecting your ability to perform other actions . In that regard, a swift action is like a free action . However, you can perform only a single swift action per turn, regardless of what other actions you take . You can take a swift action any time you would normally be allowed to take a free action .
+Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action . You can perform one swift action per turn without affecting your ability to perform other actions . In that regard, a swift action is like a free action . However, you can perform only a single swift action per turn, regardless of what other actions you take . You can take a swift action any time you would normally be allowed to take a free action .
 
-power is a swift action . In addition, casting any spell or manifesting any power with a casting time or manifesting time of 1 swift action is a swift action .
+Casting a quickened spell or manifesting a quickened power is a swift action . In addition, casting any spell or manifesting any power with a casting time or manifesting time of 1 swift action is a swift action .
 
-diate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action . Unlike a swift action, an immediate action can be performed at any time—even it it’s not your turn . Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn . You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn) . You also cannot use an immediate action if you are currently flat-footed .
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action . Unlike a swift action, an immediate action can be performed at any time—even it it’s not your turn . Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn . You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn) . You also cannot use an immediate action if you are currently flat-footed .
 
-Healer’s Vision: Gain +5 bonus on Heal checks, and +2
+## neW assassIn sPells
+
+1st level
+
+Healer’s Vision: Gain +5 bonus on Heal checks, and +2 attack and damage on sneak attacks .
 
 Mimicry: Perfectly mimic familiar sounds, voices, or accents .
 
-passes them yet remains. (It is remotely possible that the thieves somehow lowered the zone of antimagic, then raised another in its place.) I think one of the thieves might have had a blade made of a rare material known as adamantine, which I understand can penetrate most materials with ease. That would explain the cleanly cut hole in the outside wall of the room. I can think of no other solution that does not involve magic—and, as I mentioned, the zone of antimagic still holds. I pray to St. Cuthbert that we might yet find the culprits.
+## ThefT rePorT
+
+To Lord Kikosomi, Head of the Royal Guard:
+
+My lord, I have terrible news to report. Four of the five crown jewels have been stolen. The thieves must have employed magic of some sort, for the fields of alarm wards remain undisturbed. None of the guards saw anyone enter or leave. Our mages have confirmed this with multiple spells of the appropriate kind.
+
+As best I can ascertain, the thieves (I refer to the culprits in the plural because I do not believe a single being could have gotten past all our defenses) brought with them a spellcaster of some kind. They must also have included someone able to contort himself in such a way as to slip through the bars surrounding the jewels, since the zone of antimagic that encompasses them yet remains. (It is remotely possible that the thieves somehow lowered the zone of antimagic, then raised another in its place.)
+
+I think one of the thieves might have had a blade made of a rare material known as adamantine, which I understand can penetrate most materials with ease. That would explain the cleanly cut hole in the outside wall of the room. I can think of no other solution that does not involve magic—and, as I mentioned, the zone of antimagic still holds.
+
+I pray to St. Cuthbert that we might yet find the culprits.
 
 Sincerely, Hetlan Croft, Royal Guard Inquisitor
 
@@ -5967,61 +5995,73 @@ In addition, the new organizations and contacts presented here offer more opport
 
 Inside a vault hidden deep within Citadel Gashgnaw rests the Hyacinth of Inestimable Beauty, the greatest work of art the world has ever known . The Brotherhood of the Bloody Palm stole the masterpiece five years ago . This army of brigands claimed Citadel Gashgnaw, an ancient, cursed fortress, to keep the Hyacinth their prisoner . To ensure this, they have stocked the citadel with countless traps, insidious magic, and monstrous creatures from throughout the planes . The vault itself is warded against all forms of penetration and teleportation, and the sole magic key dangles around the neck of the legendary bandit-gladiator-turned-warden,
 
-Rotmaw the Reeking . The fortress is impenetrable, and only a siege lasting months could ever hope to claim the Hyacinth . Ultimately, when the time comes to turn against the One scoundrel, some successful Disguise and Bluff checks, and a little bit of Knowledge (local)—for some good gladiatorial stories—has Rotmaw fooled and the Hyacinth out of its vault in less than a half-hour . Thus, years of Brotherhood planning and hours of DM preparation were cast aside with a jaunty smile and a few simple dice rolls .
+Rotmaw the Reeking . The fortress is impenetrable, and only a siege lasting months could ever hope to claim the Hyacinth .
 
-This nightmare scenario is every Dungeon Master’s fear . But adventures including scoundrels don’t have to save The PrInCess end this way, nor do they need to be all about tricks and PCs talking themselves out of danger . Rather, they should focus on compelling problems that demand solutions A number of variations on this theme make it a more most likely to succeed with the resources at hand—or at least minimizing the loss of resources and blood . Such adventures should be fraught with twists and mounting developments, giving characters the opportunity to improvise and be creative . They should challenge the scoundrel’s ingenuity and resourcefulness, outside the dungeon and within, allowing her to shine as both a cad and a charmer, as a clever combatant and quick thinker able to surmount any obstacle .
+One scoundrel, some successful Disguise and Bluff checks, and a little bit of Knowledge (local)—for some good gladiatorial stories—has Rotmaw fooled and the Hyacinth out of its vault in less than a half-hour . Thus, years of Brotherhood planning and hours of DM preparation were cast aside with a jaunty smile and a few simple dice rolls .
 
-Take the following four stereotypical adventure seeds, In another variation, perhaps the princess doesn’t want for example . Any one of these could easily be the basis of a standard D&D adventure, but with a simple shift in perspective or situation adjustment, they become perfect challenges for scoundrels .
+This nightmare scenario is every Dungeon Master’s fear . But adventures including scoundrels don’t have to end this way, nor do they need to be all about tricks and PCs talking themselves out of danger . Rather, they should focus on compelling problems that demand solutions most likely to succeed with the resources at hand—or at least minimizing the loss of resources and blood . Such adventures should be fraught with twists and mounting developments, giving characters the opportunity to improvise and be creative . They should challenge the scoundrel’s ingenuity and resourcefulness, outside the dungeon and within, allowing her to shine as both a cad and a charmer, as a clever combatant and quick thinker able to surmount any obstacle .
+
+Take the following four stereotypical adventure seeds, for example . Any one of these could easily be the basis of a standard D&D adventure, but with a simple shift in perspective or situation adjustment, they become perfect challenges for scoundrels .
 
 ## defeaT The CulT
 
-The party must track down a group of demon worshipers and defeat them and their minions before they can summon their dark patron . This mission could easily be a simple hack-and-slash strike, but to challenge a scoundrel, Indeed, the “princess” might not be a humanoid at all, adopt a different approach and additional obstacles .
+The party must track down a group of demon worshipers and defeat them and their minions before they can summon their dark patron . This mission could easily be a simple hack-and-slash strike, but to challenge a scoundrel, adopt a different approach and additional obstacles .
 
-In a scoundrelly variation of this adventure, the PCs might need to infiltrate the cult and sabotage it from within . The initial challenge lies in discovering the cult’s location and a way to contact it . Once they overcome that barrier, the PCs must meet with and convince the cultists that they’re willing and worthy to join, which might exPlore The dungeon force them to devise some reason to avoid a foul initiation . This entire process could be made more difficult by the introduction of a cult member or kidnapped victim whom
+In a scoundrelly variation of this adventure, the PCs might need to infiltrate the cult and sabotage it from within . The initial challenge lies in discovering the cult’s location and a way to contact it . Once they overcome that barrier, the PCs must meet with and convince the cultists that they’re willing and worthy to join, which might force them to devise some reason to avoid a foul initiation . This entire process could be made more difficult by the introduction of a cult member or kidnapped victim whom the PCs know, and whom they must silence or convince of their sincerity .
 
-## adaPTable advenTure sITes
+Ultimately, when the time comes to turn against the cult, the PCs risk being sacrificed themselves in the final rite, or could unleash a greater danger as a result of their disruption . Interrupting the cult’s summoning might open a portal that unleashes a stream of lesser fiends that grows and tries to consume the world . In either instance, only quick thinking and immediate action can avert catastrophe .
 
-Adaptable adventure sites were first introduced in the Monster Manual IV supplement. Instead of being associated with a particular adventure, they depict some archetypal adventuring venues. The adaptable adventure sites in this chapter are locations suitable for scoundrel activities: a speakeasy in a rough part of town (page 127), a black market and thieves’ den in the sewers of a great city (page 145), and a rebel encampment
-
-the PCs know, and whom they must silence or convince of their sincerity .
-
-cult, the PCs risk being sacrificed themselves in the final rite, or could unleash a greater danger as a result of their disruption . Interrupting the cult’s summoning might open a portal that unleashes a stream of lesser fiends that grows and tries to consume the world . In either instance, only quick thinking and immediate action can avert catastrophe .
+## save The PrInCess
 
 This fantasy cliché sees the adventurers rescuing a damsel in distress from some foul villain .
 
-compelling scoundrel adventure . Perhaps the PCs are entreated to bargain with the villain to win the princess back . Finding out what the kidnapper wants and dealing with his demands, or conducting hostage negotiations, could make for an interesting series of adventures . If the villain has already made his demands clear, the PCs might have to convince him that they have what he wants, make the trade, and escape with the princess before their deception is discovered .
+A number of variations on this theme make it a more compelling scoundrel adventure . Perhaps the PCs are entreated to bargain with the villain to win the princess back . Finding out what the kidnapper wants and dealing with his demands, or conducting hostage negotiations, could make for an interesting series of adventures . If the villain has already made his demands clear, the PCs might have to convince him that they have what he wants, make the trade, and escape with the princess before their deception is discovered .
 
-to return with the PCs, or isn’t a princess at all (or even a female) . The PCs might need to accompany a hotheaded adventurer out to make her name, or bargain with her or otherwise convince her to return home . Alternatively, the “prisoner” might have actually eloped with her supposed captor . In such a case, the PCs might have to resort to especially convincing trickery or even abduction to ensure her return—or help the lovers remain free, if her story touches their hearts .
+In another variation, perhaps the princess doesn’t want to return with the PCs, or isn’t a princess at all (or even a female) . The PCs might need to accompany a hotheaded adventurer out to make her name, or bargain with her or otherwise convince her to return home . Alternatively, the “prisoner” might have actually eloped with her supposed captor . In such a case, the PCs might have to resort to especially convincing trickery or even abduction to ensure her return—or help the lovers remain free, if her story touches their hearts .
 
-but rather a royal pet or prized guardian, such as a gorgon, griffon, dragonne, or wyvern . When the subject of their mission is even more dangerous than the villain who stole it, the PCs need to use all their skill and guile to survive the rescue .
+Indeed, the “princess” might not be a humanoid at all, but rather a royal pet or prized guardian, such as a gorgon, griffon, dragonne, or wyvern . When the subject of their mission is even more dangerous than the villain who stole it, the PCs need to use all their skill and guile to survive the rescue .
+
+## exPlore The dungeon
 
 A D&D staple, dungeons feature an endless variety of lethal traps, cruel monsters, and fantastic treasure .
 
-in a ruined temple (page 136). In addition, an overview map of the gatetown of Tradegate (page 131) supports the organization known as the Free League. Each of these maps can be used “out of the box”—all you, as the DM, need to do is populate them with appropriate characters, monsters, and rewards. Any of them, of course, can be modified to suit the needs of a particular story that’s being played out in the campaign.
+## adaPTable advenTure sITes
+
+Adaptable adventure sites were first introduced in the Monster Manual IV supplement. Instead of being associated with a particular adventure, they depict some archetypal adventuring venues. The adaptable adventure sites in this chapter are locations suitable for scoundrel activities: a speakeasy in a rough part of town (page 127), a black market and thieves’ den in the sewers of a great city (page 145), and a rebel encampment in a ruined temple (page 136). In addition, an overview map of the gatetown of Tradegate (page 131) supports the organization known as the Free League.
+
+Each of these maps can be used “out of the box”—all you, as the DM, need to do is populate them with appropriate characters, monsters, and rewards. Any of them, of course, can be modified to suit the needs of a particular story that’s being played out in the campaign.
 
 Scoundrels use their wits to overcome even the deadliest challenges
 
-To challenge scoundrels, though, a dungeon must be more than room after room of monsters and traps . Yet this requirement doesn’t have to make dungeons more com- Also, try stocking your dungeon with monsters that plicated . Present the occasional encounter that challenges the wit rather than the sword . Riddles and puzzles can be fun, but the dungeon’s variety can extend beyond these . Laying a wide chasm in the path of the PCs forces them to look for ways to climb or swing over, use materials from previous areas to create a bridge, or otherwise innovate . The hazards in the Dungeon Master’s Guide and books such as the Frostburn, Sandstorm, and Stormwrack supplements also present obstacles that take planning to surmount . A room filled with hurricane-force winds, in the path of crushing water, or tainted by brown mold makes a far more interesting barrier than a mere magically locked door . With some simple additions, even basic traps and hazards can become challenges suited to scoundrels . Perhaps a falling-block trap can be disabled only by reaching its The easiest way to make this plot better suit scoundrels controls atop a crumbling statue, or the flame jets in the walls might actually be hidden kobold sorcerers . Even the most normal-looking floor becomes dangerous if it’s an illusion . Occasionally deceive the characters; if everything isn’t always what it seems, scoundrels have the opportunity to be daring and think fast to survive .
+To challenge scoundrels, though, a dungeon must be more than room after room of monsters and traps . Yet this requirement doesn’t have to make dungeons more complicated . Present the occasional encounter that challenges the wit rather than the sword . Riddles and puzzles can be fun, but the dungeon’s variety can extend beyond these . Laying a wide chasm in the path of the PCs forces them to look for ways to climb or swing over, use materials from previous areas to create a bridge, or otherwise innovate . The hazards in the Dungeon Master’s Guide and books such as the Frostburn, Sandstorm, and Stormwrack supplements also present obstacles that take planning to surmount . A room filled with hurricane-force winds, in the path of crushing water, or tainted by brown mold makes a far more interesting barrier than a mere magically locked door . With some simple additions, even basic traps and hazards can become challenges suited to scoundrels . Perhaps a falling-block trap can be disabled only by reaching its controls atop a crumbling statue, or the flame jets in the walls might actually be hidden kobold sorcerers . Even the most normal-looking floor becomes dangerous if it’s an illusion . Occasionally deceive the characters; if everything isn’t always what it seems, scoundrels have the opportunity to be daring and think fast to survive .
 
-Your “dungeon” doesn’t need to be the typical multileveled castle or crypt . Maybe it’s a series of burrows still inhabited by the creatures that dug them, or a tall building fallen onto its side . Try making the dungeon itself a Even after the defeat of the dragon, the creature’s hoard hazard: Fill the location with fast-moving water, expose it to extreme temperatures, or even slant it wildly so PCs need to climb in order to explore . Innovations such as these compel the characters to put additional thought into
+Your “dungeon” doesn’t need to be the typical multileveled castle or crypt . Maybe it’s a series of burrows still inhabited by the creatures that dug them, or a tall building fallen onto its side . Try making the dungeon itself a hazard: Fill the location with fast-moving water, expose it to extreme temperatures, or even slant it wildly so PCs need to climb in order to explore . Innovations such as these compel the characters to put additional thought into their delve and make preparations beyond merely bashing in the next door .
 
-## beknIghTed
-
-My Most Dread And Favored Master: I have the misfortune to report to you a most unpleasant turn of events during our recruitment and disciplinary expedition of two nights past in Old Town. I know that failure is unacceptable to She Who Will Not Be Denied, and I humbly offer my unworthy head. I ask only that those who followed my ill-advised command not suffer my much deserved fate. I was leading a patrol of six initiates into the less traveled areas of the district, especially those near taverns and other institutions of ill repute, to spread the news of Her coming and to induct new servants of Her will. We were also charged with eliminating obvious enemies of our great mission. We had just enlightened a downtrodden victim of this heartless kingdom and were transporting him back to base when a lookout spotted a small band of that sort of ruffians who call themselves adventurers. These brutes, led by an insufferable so-called champion of the light, were clearly spoiling for a fight, with weapons drawn and bellicose demeanors. I decided to further Her cause as well as remove this stain from the streets. Directing two followers to the rooftops, I led the remaining forces to an alley bordering the intruders’ most likely path (depositing our newest recruit farther within for
-
-their delve and make preparations beyond merely bashing in the next door .
-
-require skill or cleverness to defeat: After only one slash, an adventurer should realize that attacking a black pudding in melee probably isn’t the wisest method of defeating it . Consider using monsters with gaze attacks, evil fey vulnerable only to cold iron, ethereal foes, or creatures with unusual forms of movement that require PCs to be creative with their tactics . Such creatures require a few Knowledge checks or trial and error to defeat and can make an otherwise simple encounter much more rewarding .
+Also, try stocking your dungeon with monsters that require skill or cleverness to defeat: After only one slash, an adventurer should realize that attacking a black pudding in melee probably isn’t the wisest method of defeating it . Consider using monsters with gaze attacks, evil fey vulnerable only to cold iron, ethereal foes, or creatures with unusual forms of movement that require PCs to be creative with their tactics . Such creatures require a few Knowledge checks or trial and error to defeat and can make an otherwise simple encounter much more rewarding .
 
 ## slaY The dragon
 
 This iconic D&D adventure sees a brave band of adventurers face one of the most awesome monsters in existence and claim a dozen royal ransoms in treasure .
 
-is to choose a dragon whose Challenge Rating is substantially higher than the average level of the PCs . Characters who expect to defeat a foe merely by having their full hit points and a full complement of spells have little reason to innovate . Those who know that their only hope for victory—and survival—depends on unfair advantage, clever traps, quick thinking, fast action, and a bit of luck, are much more likely to seek creative answers and tactics for their impending confrontation .
+The easiest way to make this plot better suit scoundrels is to choose a dragon whose Challenge Rating is substantially higher than the average level of the PCs . Characters who expect to defeat a foe merely by having their full hit points and a full complement of spells have little reason to innovate . Those who know that their only hope for victory—and survival—depends on unfair advantage, clever traps, quick thinking, fast action, and a bit of luck, are much more likely to seek creative answers and tactics for their impending confrontation .
 
-can trigger more adventures . Thieves, jealous aristocrats, and other dragons might make plays to kill the PCs and take their new wealth . Any number of causes and religions might harass the party for donations . Victims of the dragon
+Even after the defeat of the dragon, the creature’s hoard can trigger more adventures . Thieves, jealous aristocrats, and other dragons might make plays to kill the PCs and take their new wealth . Any number of causes and religions might harass the party for donations . Victims of the dragon
 
-safety). When they drew into range, the snipers opened fire and scattered the approaching party. Our squad then surged from the alley and isolated two of them, including the paladin. The fight initially went well. We focused on the armor-plated paladin first and quickly dropped him, then turned our attention to the other adventurer. Our snipers were coming under some pressure from the others, but we would be able to relieve them momentarily. But just as I was about to strike the killing blow, I was staggered by a mighty stroke from behind me—the paladin had only feigned death! I was forced to turn my attention toward him, which gave the other adventurers an opening to relieve their companion. Within seconds the battle had turned, and in the interests of preserving as many of Her followers as possible, I ordered a retreat. In all, we lost three loyal servants as well as the newest recruit, who apparently fled the scene without striking a blow. I regret that I did not anticipate such action, and I accept full responsibility for the injury to Her cause. I only pray She will not devour my soul.
+## beknIghTed
+
+My Most Dread And Favored Master:
+
+I have the misfortune to report to you a most unpleasant turn of events during our recruitment and disciplinary expedition of two nights past in Old Town. I know that failure is unacceptable to She Who Will Not Be Denied, and I humbly offer my unworthy head. I ask only that those who followed my ill-advised command not suffer my much deserved fate.
+
+I was leading a patrol of six initiates into the less traveled areas of the district, especially those near taverns and other institutions of ill repute, to spread the news of Her coming and to induct new servants of Her will. We were also charged with eliminating obvious enemies of our great mission.
+
+We had just enlightened a downtrodden victim of this heartless kingdom and were transporting him back to base when a lookout spotted a small band of that sort of ruffians who call themselves adventurers. These brutes, led by an insufferable so-called champion of the light, were clearly spoiling for a fight, with weapons drawn and bellicose demeanors.
+
+I decided to further Her cause as well as remove this stain from the streets. Directing two followers to the rooftops, I led the remaining forces to an alley bordering the intruders’ most likely path (depositing our newest recruit farther within for safety). When they drew into range, the snipers opened fire and scattered the approaching party. Our squad then surged from the alley and isolated two of them, including the paladin.
+
+The fight initially went well. We focused on the armor-plated paladin first and quickly dropped him, then turned our attention to the other adventurer. Our snipers were coming under some pressure from the others, but we would be able to relieve them momentarily. But just as I was about to strike the killing blow, I was staggered by a mighty stroke from behind me—the paladin had only feigned death! I was forced to turn my attention toward him, which gave the other adventurers an opening to relieve their companion. Within seconds the battle had turned, and in the interests of preserving as many of Her followers as possible, I ordered a retreat.
+
+In all, we lost three loyal servants as well as the newest recruit, who apparently fled the scene without striking a blow. I regret that I did not anticipate such action, and I accept full responsibility for the injury to Her cause. I only pray She will not devour my soul.
 
 Your repentful servant, Delthan
 
@@ -6902,39 +6942,55 @@ Duration: The benefits of Olidammara’s shell are both temporary and whim- Olid
 
 Variation: Olidammara’s shell might appear anywhere that is exotic, that is considered to be lucky, or that requires extraordinary skill or luck to reach . Such a location might be a patch of four-leafed clovers, a tiny island in the middle of the ocean, the top of an earthen spire jutting from a
 
-flat plain, the peak of a ruined tower, or the depths of a The most feared punishment within a prison, castle, wyvern’s lair, as long as it appeals to Olidammara’s sense or torturer’s tower, an otyugh hole is a wretched solitaryof humor . The bard of the gods enjoys watching the drama confinement pit meant to disgust and break the hardest surrounding his shell play out . He might even appear in convict . Any who enter face torments of darkness, silence, disguise to start spreading rumors of the shell’s latest and dread, but those who survive this ordeal become location . underworld legends . For even greater enjoyment, sometimes Olidammara Lore: Characters with ranks in Knowledge (local) can surrounds the shell with magical effects in addition to research an otyugh hole to learn more about it . When a antimagic field . Spells such as antipathy, blade barrier, fire character succeeds on a skill check, the following lore is shield, prismatic wall, and sympathy are favorites of the revealed, including the information from lower DCs . trickster deity . DC 10: An otyugh hole is a prison cesspit where the foulest
+flat plain, the peak of a ruined tower, or the depths of a wyvern’s lair, as long as it appeals to Olidammara’s sense of humor . The bard of the gods enjoys watching the drama surrounding his shell play out . He might even appear in disguise to start spreading rumors of the shell’s latest location .
 
-Ability Value: 1,000 gp . prisoners are punished .
+For even greater enjoyment, sometimes Olidammara surrounds the shell with magical effects in addition to antimagic field . Spells such as antipathy, blade barrier, fire shield, prismatic wall, and sympathy are favorites of the trickster deity .
 
-oTYugh hole simply disappear . Those who emerge intact are heroes Beneath the cells and barred yards of Saint’s Cudgel among their fellow felons . prison, below even its darkest, most secret torture pit, lies DC 20: Some jailers purposely or knowingly allow creaan unfinished earthen basement that holds a crumbling, tures such as ghouls, slimes, or otyughs access to prisoners ruined well . This fetid ditch is more than just a filthy thrown into otyugh holes . oubliette—it’s the otyugh hole, the bottomless black, the Description: An otyugh hole is a disgusting, lightless pit “O” hole, a fearful legend among those who claim to fear about 30 feet deep, usually covered with a rusting metal nothing, and its threat can snap even the maddest rabble- hatch . Crudely dug to serve its purpose or converted from rouser back into line . some other ruined shaft, it reeks with the debris and waste
+### Ability Value: 1,000 gp .
+
+## oTYugh hole
+
+Beneath the cells and barred yards of Saint’s Cudgel prison, below even its darkest, most secret torture pit, lies an unfinished earthen basement that holds a crumbling, ruined well . This fetid ditch is more than just a filthy oubliette—it’s the otyugh hole, the bottomless black, the “O” hole, a fearful legend among those who claim to fear nothing, and its threat can snap even the maddest rabblerouser back into line .
+
+The most feared punishment within a prison, castle, or torturer’s tower, an otyugh hole is a wretched solitaryconfinement pit meant to disgust and break the hardest convict . Any who enter face torments of darkness, silence, and dread, but those who survive this ordeal become underworld legends .
+
+Lore: Characters with ranks in Knowledge (local) can research an otyugh hole to learn more about it . When a character succeeds on a skill check, the following lore is revealed, including the information from lower DCs .
+
+DC 10: An otyugh hole is a prison cesspit where the foulest prisoners are punished .
+
+DC 15: Many forced into otyugh holes go mad, die, or simply disappear . Those who emerge intact are heroes among their fellow felons .
+
+DC 20: Some jailers purposely or knowingly allow creatures such as ghouls, slimes, or otyughs access to prisoners thrown into otyugh holes .
+
+Description: An otyugh hole is a disgusting, lightless pit about 30 feet deep, usually covered with a rusting metal hatch . Crudely dug to serve its purpose or converted from some other ruined shaft, it reeks with the debris and waste that trickles down from above . No sensory stimuli reach
 
 ## PreY
 
-“Don’t look back!” Ahead he could see a new wisp of steam starting to rise from Rolands turned to look, slowing for just an instant. That was enough. A terrible, huge maw with teeth like swords, enough to supply an entire legion, snapped shut. Rolands—or at least, all You’re not going to make it. You have to make it. Do it. Do it. Do of him from the knees up—was gone in a warm, wet spray.
+“Don’t look back!”
 
-Keel flinched briefly but didn’t slow, his fear driving him on faster and faster. The ache in his pounding legs grew to a dull Ten feet wide? Fifteen feet wide? More? The gap seemed wider burn, but any fire he felt, he knew, would be a thousand times more forgiving than the titanic thing that pursued. The monstrous beast, all claws and scales and massive teeth, made the ground pitch with its furious pursuit.
+Rolands turned to look, slowing for just an instant. That was enough. A terrible, huge maw with teeth like swords, enough to supply an entire legion, snapped shut. Rolands—or at least, all of him from the knees up—was gone in a warm, wet spray.
 
-Have to keep running. Have to keep going. Almost there, he A sizzling hiss rose from the rock ahead, growing louder, chanted to himself, a mantra that became harder to believe with each step. Avoiding thick jungle vines and jumping gnarled roots, he ran on. Behind, he could hear trees crack as they tore from the ground, splintering at the terrible lizard’s passage. Bounding, tumbling, and dodging, Keel sprinted through the dense vegetation. In bursts, he ran even faster at the close sound of snapping teeth and a powerful, too-near buffet of reeking breath. Keel hit the jagged ground, rolling hard over slicing rocks, as the A mighty hiss from up ahead gave Keel a rush of hope. As he broke from the tree line, a black expanse of charred and split earth spread before him. From deep red cracks in the scarred land billowed clouds of thick steam. Long, low sighs issued from the earth as though from something angry breathing below.
+Keel flinched briefly but didn’t slow, his fear driving him on faster and faster. The ache in his pounding legs grew to a dull burn, but any fire he felt, he knew, would be a thousand times more forgiving than the titanic thing that pursued. The monstrous beast, all claws and scales and massive teeth, made the ground pitch with its furious pursuit.
 
-He had to run even harder now. The thing behind him wasn’t being slowed by the jungle; out here it could move even more swiftly. Faster! His exhausted legs nearly gave way at the very thought, threatening to pitch him into one of the firelit cre- When finally the geyser settled and the steam cleared, Keel vasses. His arms beat the air ahead of him as he threw his body forward with each step. He could hear the thunderous footsteps picking up speed, each bringing with it the sound of shattering Yeah, Keel thought as he tested his legs and awkwardly gained obsidian.
+Have to keep running. Have to keep going. Almost there, he chanted to himself, a mantra that became harder to believe with each step. Avoiding thick jungle vines and jumping gnarled roots, he ran on. Behind, he could hear trees crack as they tore from the ground, splintering at the terrible lizard’s passage. Bounding, tumbling, and dodging, Keel sprinted through the dense vegetation. In bursts, he ran even faster at the close sound of snapping teeth and a powerful, too-near buffet of reeking breath.
 
-DC 15: Many forced into otyugh holes go mad, die, or
+A mighty hiss from up ahead gave Keel a rush of hope. As he broke from the tree line, a black expanse of charred and split earth spread before him. From deep red cracks in the scarred land billowed clouds of thick steam. Long, low sighs issued from the earth as though from something angry breathing below.
 
-that trickles down from above . No sensory stimuli reach
+He had to run even harder now. The thing behind him wasn’t being slowed by the jungle; out here it could move even more swiftly. Faster! His exhausted legs nearly gave way at the very thought, threatening to pitch him into one of the firelit crevasses. His arms beat the air ahead of him as he threw his body forward with each step. He could hear the thunderous footsteps picking up speed, each bringing with it the sound of shattering obsidian.
 
-a wide gap in the uneven rock. Turning slightly, he ran directly for it. The gash grew closer with terrible slowness.
+Ahead he could see a new wisp of steam starting to rise from a wide gap in the uneven rock. Turning slightly, he ran directly for it. The gash grew closer with terrible slowness.
 
-it! His exhausted mind argued with itself. He didn’t even care. It was all instinct now.
+You’re not going to make it. You have to make it. Do it. Do it. Do it! His exhausted mind argued with itself. He didn’t even care. It was all instinct now.
 
-as he neared, the steam from within getting thicker and billowing out faster. Too late to run for another one. It was this or the thing’s gut, and Keel wasn’t even sure that he’d get the chance to try his luck.
+Ten feet wide? Fifteen feet wide? More? The gap seemed wider as he neared, the steam from within getting thicker and billowing out faster. Too late to run for another one. It was this or the thing’s gut, and Keel wasn’t even sure that he’d get the chance to try his luck.
 
-more urgent—the sound of something coming to a head. Seeing the broken rim of the gap, partially obscured by steam, Keel threw all his focus into his final steps. Though the hot mist scalded his face, he called on every reserve of will and terror and launched himself into the air above the gap. As he dove for the other side, something slammed against his legs, a shearing snap that rent the sole from his boot and threw him farther.
+A sizzling hiss rose from the rock ahead, growing louder, more urgent—the sound of something coming to a head. Seeing the broken rim of the gap, partially obscured by steam, Keel threw all his focus into his final steps. Though the hot mist scalded his face, he called on every reserve of will and terror and launched himself into the air above the gap. As he dove for the other side, something slammed against his legs, a shearing snap that rent the sole from his boot and threw him farther.
 
-hissing behind exploded into the air. A deafening roar of frustration and terrible pain split the steam like a physical presence as the geyser erupted beneath the snapping titan lizard. Its neck and head scorched by the superheated water, the beast reared back and crashed to the ground. Keel barreled as far from the noise as he could, then collapsed himself, his lungs screaming, his legs useless. He lay there for a long time, ignoring the light spray of hot water.
+Keel hit the jagged ground, rolling hard over slicing rocks, as the hissing behind exploded into the air. A deafening roar of frustration and terrible pain split the steam like a physical presence as the geyser erupted beneath the snapping titan lizard. Its neck and head scorched by the superheated water, the beast reared back and crashed to the ground. Keel barreled as far from the noise as he could, then collapsed himself, his lungs screaming, his legs useless. He lay there for a long time, ignoring the light spray of hot water.
 
-rose on his arms and looked back. The massive lizard still lay there, its scaled chest heaving slowly as it breathed its last.
+When finally the geyser settled and the steam cleared, Keel rose on his arms and looked back. The massive lizard still lay there, its scaled chest heaving slowly as it breathed its last.
 
-his footing, just like I planned.
+Yeah, Keel thought as he tested his legs and awkwardly gained his footing, just like I planned.
 
 those forced into an otyugh hole except the warm wetness and gagging reek of its knee-deep putridity .
 
@@ -7070,19 +7126,7 @@ Characters who make the lieutenant a contact find her willing to spar and offer 
 
 Characters trying to make Moira a contact gain a +2 circumstance bonus on their Diplomacy checks if they express a technical knowledge of combat or fine weaponry . This bonus rises to +5 if they’ve helped bring a criminal to justice .
 
-Joul the Eye: A strange half-orc with a missing eye—which he frequently replaces with a variety of disturbing baubles—Joul (CE male half-orc adept 3) is dramatic and quick to anger . He claims to foresee the future by interpreting the positions of items moved by his “pet” monstrous spider, Zhul . Although he is largely a con artist, the half-orc’s knowledge of mystical forces
-
-## under The InfluenCe
-
-The following excerpts come from the diary of young Princess Triela, begun shortly after her arranged wedding to the darkhearted King Xethor of Aram. The fourth day of the third month, two days after Triela took
-
-up residence in the palace: “There is a particular creature of draconic appearance but no more than the size of a cat who roams the halls of this castle. I have spoken to her, and to my utter joy and amazement, she responded in kind. She calls herself Zoetebak, a pseudodragon and advisor to my husband. I asked her what she advises him on, and she said, ‘Being a good man.’ I only hope he heeds her advice.”
-
-The ninth day of the third month: “Today my lord proclaimed himself protector of children of the realm, and declared that no child would go hungry. The people cheered. The nobles glowered. Zoetebak sat smugly atop a wardrobe, nodding as my lord spoke. I believe this must have been her idea.”
-
-The twenty-third day of the fourth month: “I fear the count of
-
-and of the criminal underworld allows him to imbue his fortune-telling with an element of illicit truth .
+Joul the Eye: A strange half-orc with a missing eye—which he frequently replaces with a variety of disturbing baubles—Joul (CE male half-orc adept 3) is dramatic and quick to anger . He claims to foresee the future by interpreting the positions of items moved by his “pet” monstrous spider, Zhul . Although he is largely a con artist, the half-orc’s knowledge of mystical forces and of the criminal underworld allows him to imbue his fortune-telling with an element of illicit truth .
 
 Characters who make Joul a contact can ask him to divine their futures or interpret their paths once per month . His answer might merely be a Bluff attempt but usually includes veiled information using Knowledge (arcana), Knowledge (local), or Knowledge (the planes) . Joul has a +5 bonus on his Bluff check and a +8 bonus on checks involving these three Knowledge skills .
 
@@ -7093,6 +7137,18 @@ Mid-level Contacts The following mid-level contacts expand on two of the charact
 Farhaan Nicabar: A grandfatherly cleric of Pelor, Farhaan Nicabar (NG male human cleric 6) is a well-known local figure, having treated many in times of sickness and presided over the births and weddings of the majority of folk in town . An ever-open ear, a welcoming smile, and an uncanny ability to remember faces and names make the patient priest easy to love, while his years of experience and even temper make him convincing in counsel .
 
 Ever forgiving, Farhaan is willing to use his influence to help people extricate themselves from unseemly circumstances . Employing a wide number of contacts about town, calling in personal favors, and noting his own past aid, the soft-spoken cleric can often calm flaring tempers without even needing to make a Diplomacy check (if one is needed, he has a +13 modifier on the check) .
+
+## under The InfluenCe
+
+The following excerpts come from the diary of young Princess Triela, begun shortly after her arranged wedding to the darkhearted King Xethor of Aram.
+
+The fourth day of the third month, two days after Triela took
+
+up residence in the palace: “There is a particular creature of draconic appearance but no more than the size of a cat who roams the halls of this castle. I have spoken to her, and to my utter joy and amazement, she responded in kind. She calls herself Zoetebak, a pseudodragon and advisor to my husband. I asked her what she advises him on, and she said, ‘Being a good man.’ I only hope he heeds her advice.”
+
+The ninth day of the third month: “Today my lord proclaimed himself protector of children of the realm, and declared that no child would go hungry. The people cheered. The nobles glowered. Zoetebak sat smugly atop a wardrobe, nodding as my lord spoke. I believe this must have been her idea.”
+
+The twenty-third day of the fourth month: “I fear the count of
 
 Sithran, and have brought him to the attention of Zoetebak. She says she will speak with my lord.”
 

@@ -485,6 +485,7 @@ When you are running a published adventure, this preparation often amounts to re
 If you are designing an adventure on your own, your preparation requires (obviously) a lot more time. This preparation might include any of the following elements.
 
 - Maps of the area (large scale) and of specific smaller areas where encounters are likely to occur. These can be as simple and sketchy or as detailed as you like.
+
 - A key to the map or maps detailing special areas and what might be encountered in each one, including foes, allies, treasure, traps, environmental situations, and possibly even descriptions of what the PCs see, hear, and experience upon entering an area.
 - NPC listings that include their statistics and notes on their potential reactions.
 - Bookmarks in the rulebooks (or notes listing page numbers) for rules that might need to be referenced.
@@ -834,23 +835,25 @@ Maneuverability and Example Creature
 
 # BONUS TYPES
 
-Many racial abilities, class features, spells, and magic items offer Profane: A profane bonus represents the power of evil, such as bonuses on attack rolls, damage rolls, saving throws, Armor Class, ability scores, or skill checks. These bonuses are classified by type, Racial: Creatures gain racial bonuses—usually to skill and each type is briefly described below.
+Many racial abilities, class features, spells, and magic items offer bonuses on attack rolls, damage rolls, saving throws, Armor Class, ability scores, or skill checks. These bonuses are classified by type, and each type is briefly described below.
 
-Bonuses of different types always stack. So a cloak of resistance +1 (adds a resistance bonus on saving throws) works with a paladin’s Resistance: A resistance bonus is a general bonus against bonus on saving throws from the divine grace class feature. Identical types of bonuses do not stack, so a +3 longsword (+3 enhancement bonus for a +3 to attack, +3 to damage) would not be affected Sacred: The opposite of a profane bonus, a sacred bonus relates by a magic weapon spell that grants a weapon a +1 enhancement bonus on attack and damage rolls. Shield: Much like an armor bonus, a shield bonus to AC repre- Different named bonus types all stack, but usually a named bonus does not stack with another bonus of the same name, except for dodge bonuses and some circumstance bonuses.
+Bonuses of different types always stack. So a cloak of resistance +1 (adds a resistance bonus on saving throws) works with a paladin’s bonus on saving throws from the divine grace class feature. Identical types of bonuses do not stack, so a +3 longsword (+3 enhancement bonus for a +3 to attack, +3 to damage) would not be affected by a magic weapon spell that grants a weapon a +1 enhancement bonus on attack and damage rolls.
 
-Alchemical: An alchemical bonus represents the benefit from Size: When a character gets bigger (such as through the effect a chemical compound, usually one ingested prior to receiving the bonus. Antitoxin, for example, provides a +5 alchemical bonus on Fortitude saving throws against poison.
+Different named bonus types all stack, but usually a named bonus does not stack with another bonus of the same name, except for dodge bonuses and some circumstance bonuses.
 
-Armor: This is the bonus that nonmagical armor gives a char- COMBAT acter. A spell that gives an armor bonus typically creates an invisible, tangible field of force around the affected character.
+Alchemical: An alchemical bonus represents the benefit from a chemical compound, usually one ingested prior to receiving the bonus. Antitoxin, for example, provides a +5 alchemical bonus on Fortitude saving throws against poison.
+
+Armor: This is the bonus that nonmagical armor gives a character. A spell that gives an armor bonus typically creates an invisible, tangible field of force around the affected character.
 
 Circumstance: This is a bonus or penalty based on situational factors, which may apply either to a check or the DC for that check. Circumstance modifiers stack with each other, unless they arise from essentially the same circumstance.
 
-Competence: When a character has a competence bonus, he actually gets better at what he’s doing, such as with the guidance spell. Combat is a big part of what makes the D&D game exciting.
+Competence: When a character has a competence bonus, he actually gets better at what he’s doing, such as with the guidance spell.
 
 Deflection: A deflection bonus increases a character’s AC by making attacks veer off, such as with the shield of faith spell.
 
 Dodge: A dodge bonus enhances a character’s ability to get out of the way quickly. Dodge bonuses do stack with other dodge bonuses. Spells and magic items occasionally grant dodge bonuses.
 
-Enhancement: An enhancement bonus represents an increase LINE OF SIGHT in the strength or effectiveness of a character’s armor or weapon, as with the magic vestment and magic weapon spells, or a general bonus to an ability score, such as with the cat’s grace spell.
+Enhancement: An enhancement bonus represents an increase in the strength or effectiveness of a character’s armor or weapon, as with the magic vestment and magic weapon spells, or a general bonus to an ability score, such as with the cat’s grace spell.
 
 Inherent: An inherent bonus is a bonus to an ability score that results from powerful magic, such as a wish spell. A character is limited to a total inherent bonus of +5 to any ability score.
 
@@ -858,37 +861,37 @@ Insight: An insight bonus makes a character better at what he’s doing because 
 
 Luck: A luck bonus is a general bonus that represents good fortune, such as from the divine favor spell.
 
-Morale: A morale bonus represents the effects of greater hope, If line of sight is completely blocked, a character can’t cast spells courage, and determination, such as from the bless spell.
+Morale: A morale bonus represents the effects of greater hope, courage, and determination, such as from the bless spell.
 
-Natural Armor: A natural armor bonus is the type of bonus that many monsters get because of their tough or scaly hides. An
+Natural Armor: A natural armor bonus is the type of bonus that many monsters get because of their tough or scaly hides. An enhancement to natural armor bonus bestowed by a spell (such as barkskin) indicates that the subject’s skin has become tougher.
 
-BEHIND THE CURTAIN: STACKING BONUSES Keeping track of the different types of bonuses a character gets from different sources may seem like a real bother. There are good reasons to do this, however.
+Profane: A profane bonus represents the power of evil, such as granted by the desecrate spell.
 
-Balance: The main reason to keep track of what stacks and what doesn’t stack is to keep total bonuses from getting out of hand. If a character wears a belt of giant Strength, it’s unbalancing to allow the cleric to cast bull’s strength on her as well and allow both bonuses to add up. Likewise, a character with mage armor, magic plate armor, a ring of protection, and a divine favor spell would be unbalanced if all his bonuses were cumulative. Stacking restrictions keep the game within manageable limits, while still allowing characters to benefit from
+Racial: Creatures gain racial bonuses—usually to skill checks—based on the kind of creature they are. Eagles receive a +8 racial bonus on Spot checks, for example.
 
-enhancement to natural armor bonus bestowed by a spell (such as barkskin) indicates that the subject’s skin has become tougher.
+Resistance: A resistance bonus is a general bonus against magic or harm. Resistance bonuses almost always affect saving throws.
 
-granted by the desecrate spell.
+Sacred: The opposite of a profane bonus, a sacred bonus relates to the power of good, such as granted by the consecrate spell.
 
-checks—based on the kind of creature they are. Eagles receive a +8 racial bonus on Spot checks, for example.
+Shield: Much like an armor bonus, a shield bonus to AC represents the protection a nonmagical shield affords. A spell that gives a shield bonus usually represents an invisible, tangible shield of force that moves to protect the character.
 
-magic or harm. Resistance bonuses almost always affect saving throws.
+Size: When a character gets bigger (such as through the effect of an enlarge person spell), his Strength increases (as might his Constitution). That’s a size bonus.
 
-to the power of good, such as granted by the consecrate spell.
-
-sents the protection a nonmagical shield affords. A spell that gives a shield bonus usually represents an invisible, tangible shield of force that moves to protect the character.
-
-of an enlarge person spell), his Strength increases (as might his Constitution). That’s a size bonus.
+# COMBAT
 
 The brave party of adventurers smashes through the wooden door and into an ambush of bloodthirsty hobgoblins with spears and rusted blades. The trio of knights charges through the forest on their gallant mounts, their lances plunging into the scaly flesh of the horrible hydra that waits near the river’s edge. The dragon takes to the air and chases the elf lord and his retinue, jaws snapping behind them as they run in terror.
 
-There are few better ways to test your mettle against your foes than in pitched battle. Your most important job as DM is running combats—making things move quickly and smoothly, and adjudicating what happens during each round of the action.
+Combat is a big part of what makes the D&D game exciting. There are few better ways to test your mettle against your foes than in pitched battle. Your most important job as DM is running combats—making things move quickly and smoothly, and adjudicating what happens during each round of the action.
+
+## LINE OF SIGHT
 
 Line of sight establishes whether a particular character can see something else represented on the grid. When using a grid, draw an imaginary line (or use a ruler or a piece of string) from the square the character is in to the object in question. If nothing blocks this line, the character has line of sight (and can thus see it to cast a spell on it, target it with a bow, and so forth). If the object in question is actually another creature, measure line of sight from the square the character is in to the square that the creature occupies. If a character can see a portion of a large creature that occupies more than one square, she can target that creature for a spell or any other attack.
 
-or use ranged weapons against the target. If it’s partially blocked, such as by the corner of a building, spells work normally but the target’s AC increases due to the cover.
+If line of sight is completely blocked, a character can’t cast spells or use ranged weapons against the target. If it’s partially blocked, such as by the corner of a building, spells work normally but the target’s AC increases due to the cover.
 
-multiple magic items. For instance, note that some of the items from the previous example—the magic plate armor, the ring, and the divine favor spell, for example—could work together, because they provide bonuses of different types.
+BEHIND THE CURTAIN: STACKING BONUSES Keeping track of the different types of bonuses a character gets from different sources may seem like a real bother. There are good reasons to do this, however.
+
+Balance: The main reason to keep track of what stacks and what doesn’t stack is to keep total bonuses from getting out of hand. If a character wears a belt of giant Strength, it’s unbalancing to allow the cleric to cast bull’s strength on her as well and allow both bonuses to add up. Likewise, a character with mage armor, magic plate armor, a ring of protection, and a divine favor spell would be unbalanced if all his bonuses were cumulative. Stacking restrictions keep the game within manageable limits, while still allowing characters to benefit from multiple magic items. For instance, note that some of the items from the previous example—the magic plate armor, the ring, and the divine favor spell, for example—could work together, because they provide bonuses of different types.
 
 Consistency and Logic: The system of bonus types provides a way to make sense out of what can work together and what can’t. At some point, when adding types of protection together, a reasonable player realizes that some protections are just redundant. This system logically portrays how it all makes sense together.
 
@@ -990,29 +993,43 @@ VARIANT: STRIKING THE COVER INSTEAD OF A MISSED TARGET In ranged combat against 
 
 If the covering creature has a Dexterity bonus to AC or a dodge bonus, and this bonus keeps the covering creature from being hit, then the original target is hit instead. The covering creature has dodged out of the way and didn’t provide cover after all. A covering creature can choose not to apply his Dexterity bonus to AC and/or his dodge bonus, if his intent is to try to take the damage in order to keep the covered character from being hit.
 
-COMBAT ACTIONS for him to determine whether the beholder’s antimagic ray is A troll with a longspear mounted on a purple worm can reach currently active.) That means, however, that the rays need to opponents 4 squares away. Surrounded by enemies, it can guide its have actually fired before the spell is cast (the spell can’t go mount’s attacks against the same foe that it attacks, hoping to take before the rays in this case). Still, the sorcerer needs to know if him out of the combat entirely, or it can attack one foe and encour- he gets his spell cast before he’s struck by the dangerous rays. age the worm to bite (and try to swallow) another while it stings a You rule that if the sorcerer can beat the beholder in an opposed third enemy with its venomous tail. Combat can be a tactical game check, he can get the spell off. The sorcerer makes a Wisdom in and of itself, filled with good and bad decisions. check, and the beholder opposes that with a Dexterity check. You need to play each NPC appropriately. A combat-savvy fighter with a fair Intelligence score isn’t going to allow his opponents Combat Actions outside Combat to get attacks of opportunity unless he has to, but a stupid goblin might. A phase spider with an Intelligence of 7 might figure that phasing in behind the dexterous wizard he’s fighting is the best course of action (since the wizard blasted him with a magic missile spell last round), but an ankheg (Intelligence 1) might not know which character is the biggest threat.
+## COMBAT ACTIONS
 
-Adjudicating Actions Not Covered While the combat actions defined in the Player’s Handbook are Consider the following situation: Outside combat, Lidda denumerous and fairly comprehensive, they cannot begin to cover every possible action that a character might want to take. Your job is to make up rules on the spot to handle such things. In general, use the rules for combat actions as guidelines, and apply ability checks, skill checks, and (rarely) saving throws when they are appropriate.
+A troll with a longspear mounted on a purple worm can reach opponents 4 squares away. Surrounded by enemies, it can guide its mount’s attacks against the same foe that it attacks, hoping to take him out of the combat entirely, or it can attack one foe and encourage the worm to bite (and try to swallow) another while it stings a third enemy with its venomous tail. Combat can be a tactical game in and of itself, filled with good and bad decisions.
+
+You need to play each NPC appropriately. A combat-savvy fighter with a fair Intelligence score isn’t going to allow his opponents to get attacks of opportunity unless he has to, but a stupid goblin might. A phase spider with an Intelligence of 7 might figure that phasing in behind the dexterous wizard he’s fighting is the best course of action (since the wizard blasted him with a magic missile spell last round), but an ankheg (Intelligence 1) might not know which character is the biggest threat.
+
+Adjudicating Actions Not Covered While the combat actions defined in the Player’s Handbook are numerous and fairly comprehensive, they cannot begin to cover every possible action that a character might want to take. Your job is to make up rules on the spot to handle such things. In general, use the rules for combat actions as guidelines, and apply ability checks, skill checks, and (rarely) saving throws when they are appropriate.
 
 The following are a few examples of ad hoc rules decisions.
 
-- Reinforcements show up to help the bugbears that the adventurers are fighting. Tordek can hear these newcomers attempting to open the door to get in. He races to the door and tries to hold it shut while the others finish off the foes in the room. If it were a normal door, you might call for an opposed Strength check between Tordek and the bugbears pushing on the door. Adjudicating the Ready Action Since the door is already stuck, however, you decide that the bugbears must first push it open and then (if they succeed) make an opposed check against Tordek.
-- A monk wants to jump up, grab a chandelier, and swing on it into an enemy. You rule that a DC 13 Dexterity check allows the monk to grab the chandelier and swing. The player asks if the monk can use his Tumble skill, and you let him. Ruling that the swing is somewhat like a charge, you give the monk a +2 bonus If a character specifies a readied action and then decides not to on the roll to see if his dramatic swinging attack succeeds.
+- Reinforcements show up to help the bugbears that the adventurers are fighting. Tordek can hear these newcomers attempting to open the door to get in. He races to the door and tries to hold it shut while the others finish off the foes in the room. If it were a normal door, you might call for an opposed Strength check between Tordek and the bugbears pushing on the door. Since the door is already stuck, however, you decide that the bugbears must first push it open and then (if they succeed) make an opposed check against Tordek.
+- A monk wants to jump up, grab a chandelier, and swing on it into an enemy. You rule that a DC 13 Dexterity check allows the monk to grab the chandelier and swing. The player asks if the monk can use his Tumble skill, and you let him. Ruling that the swing is somewhat like a charge, you give the monk a +2 bonus on the roll to see if his dramatic swinging attack succeeds.
 - A sorcerer readies a spell so that he casts it as soon as he sees a beholder’s small eyes shoot rays. (He decides this is the best way
 
-VARIANT: AUTOMATIC HITS AND MISSES force) characters to make defense rolls. Every time a character is The Player’s Handbook says that an attack roll of natural 1 (the d20 attacked, rather than just using his never-changing, static AC, he comes up 1) is always a miss. A natural 20 (the d20 comes up 20) is makes a d20 roll and adds it to all his AC modifiers. Every attack always a hit. becomes an opposed roll, with attacker and defender matching their This rule means that the lowliest kobold can strike the most modified rolls against one another. (One way to look at it is that withmagically protected, armored, dexterous character on a roll of 20. out the defense roll, characters are “taking 10” on the roll each round, It also means that regardless of a warrior’s training, experience, and thus are using a base of 10 for Armor Class.) and magical assistance, he still misses a given foe at least 5% of the time. 1d20 + (AC – 10) A different way to handle this is to say that a natural 1 is treated as For example, a paladin attacks an evil fighter. The paladin rolls a 13 and a roll of –10. Someone with an attack bonus of +6 nets a –4 result, adds his attack bonus of +10 for a result of 23. The fighter makes his which can’t hit anything. Someone with a +23 attack bonus rolling a 1 defense roll and gets a 9. He adds his defensive bonuses (all the things would hit AC 13 or lower. At the other extreme, a natural 20 is treated that modify AC, including armor), which amount to +11. The fighter’s as a roll of 30. Even someone with a –2 attack penalty would hit AC 28 result is 20, less than 23, so the paladin hits. with such a roll. level fighters always hit with their primary attacks, and other characters VARIANT: DEFENSE ROLL rarely do. Unfortunately, it can slow down play, almost doubling the More randomness can sometimes eliminate the foregone conclusion number of rolls in any given combat. A compromise might be to have of a high-level character who always hits, or a low-level one who never each defender make a defense roll once in a round, using that same has a chance. A good way to introduce this randomness is to allow (or total for all attacks made against him in that round.
+for him to determine whether the beholder’s antimagic ray is currently active.) That means, however, that the rays need to have actually fired before the spell is cast (the spell can’t go before the rays in this case). Still, the sorcerer needs to know if he gets his spell cast before he’s struck by the dangerous rays. You rule that if the sorcerer can beat the beholder in an opposed check, he can get the spell off. The sorcerer makes a Wisdom check, and the beholder opposes that with a Dexterity check.
 
-As a general rule, combat actions should only be performed in combat—when you’re keeping track of rounds and the players are acting in initiative order. You’ll find obvious exceptions to this rule. For example, a cleric doesn’t need to roll initiative to cast cure light wounds on a friend after the battle’s over. Spellcasting and skill use are often used outside combat, and that’s fine. Attacks, readied actions, charges, and other actions are meant to simulate combat, however, and are best used within the round structure.
+Combat Actions outside Combat As a general rule, combat actions should only be performed in combat—when you’re keeping track of rounds and the players are acting in initiative order. You’ll find obvious exceptions to this rule. For example, a cleric doesn’t need to roll initiative to cast cure light wounds on a friend after the battle’s over. Spellcasting and skill use are often used outside combat, and that’s fine. Attacks, readied actions, charges, and other actions are meant to simulate combat, however, and are best used within the round structure.
 
-cides to pull a mysterious lever that she has found in a dungeon room. Mialee, standing right next to her, thinks that Lidda’s sudden plan is a bad one. Mialee tries to stop Lidda. The best way to handle this situation is by using the combat rules as presented. Lidda and Mialee roll initiative. If Lidda wins, she pulls the lever. If Mialee wins, she grabs Lidda, requiring a melee touch attack (as if starting a grapple). If Mialee hits, Lidda needs to determine whether or not she resists. (Since Mialee is a good friend, grabbing Lidda’s arm might be enough to make her stop.) If Lidda keeps trying to pull the lever, use the grapple rules to determine whether Mialee can hold Lidda back.
+Consider the following situation: Outside combat, Lidda decides to pull a mysterious lever that she has found in a dungeon room. Mialee, standing right next to her, thinks that Lidda’s sudden plan is a bad one. Mialee tries to stop Lidda. The best way to handle this situation is by using the combat rules as presented. Lidda and Mialee roll initiative. If Lidda wins, she pulls the lever. If Mialee wins, she grabs Lidda, requiring a melee touch attack (as if starting a grapple). If Mialee hits, Lidda needs to determine whether or not she resists. (Since Mialee is a good friend, grabbing Lidda’s arm might be enough to make her stop.) If Lidda keeps trying to pull the lever, use the grapple rules to determine whether Mialee can hold Lidda back.
 
-The ready action is particularly open-ended and requires that you make the players using it be as specific as possible about what their characters are doing. If a character readies a spell so that it will be cast when a foe comes at her, the player needs to specify the exact spell—and you’re justified in making the player identify a specific foe, either one that the character is currently aware of or one that might come at her from a certain direction.
+Adjudicating the Ready Action The ready action is particularly open-ended and requires that you make the players using it be as specific as possible about what their characters are doing. If a character readies a spell so that it will be cast when a foe comes at her, the player needs to specify the exact spell—and you’re justified in making the player identify a specific foe, either one that the character is currently aware of or one that might come at her from a certain direction.
 
-perform the action when the conditions are met, the standard rule is that the character can keep his action readied. Because combat is often confusing and fast, however, you’re within your rights to
+If a character specifies a readied action and then decides not to perform the action when the conditions are met, the standard rule is that the character can keep his action readied. Because combat is often confusing and fast, however, you’re within your rights to
+
+VARIANT: AUTOMATIC HITS AND MISSES The Player’s Handbook says that an attack roll of natural 1 (the d20 comes up 1) is always a miss. A natural 20 (the d20 comes up 20) is always a hit.
+
+This rule means that the lowliest kobold can strike the most magically protected, armored, dexterous character on a roll of 20. It also means that regardless of a warrior’s training, experience, and magical assistance, he still misses a given foe at least 5% of the time.
+
+A different way to handle this is to say that a natural 1 is treated as a roll of –10. Someone with an attack bonus of +6 nets a –4 result, which can’t hit anything. Someone with a +23 attack bonus rolling a 1 would hit AC 13 or lower. At the other extreme, a natural 20 is treated as a roll of 30. Even someone with a –2 attack penalty would hit AC 28 with such a roll.
+
+VARIANT: DEFENSE ROLL More randomness can sometimes eliminate the foregone conclusion of a high-level character who always hits, or a low-level one who never has a chance. A good way to introduce this randomness is to allow (or force) characters to make defense rolls. Every time a character is attacked, rather than just using his never-changing, static AC, he makes a d20 roll and adds it to all his AC modifiers. Every attack becomes an opposed roll, with attacker and defender matching their modified rolls against one another. (One way to look at it is that without the defense roll, characters are “taking 10” on the roll each round, and thus are using a base of 10 for Armor Class.)
 
 The defense roll can be expressed like this:
 
-This variant rule really comes in handy at high levels, where high-
+1d20 + (AC – 10) For example, a paladin attacks an evil fighter. The paladin rolls a 13 and adds his attack bonus of +10 for a result of 23. The fighter makes his defense roll and gets a 9. He adds his defensive bonuses (all the things that modify AC, including armor), which amount to +11. The fighter’s result is 20, less than 23, so the paladin hits.
+
+This variant rule really comes in handy at high levels, where highlevel fighters always hit with their primary attacks, and other characters rarely do. Unfortunately, it can slow down play, almost doubling the number of rolls in any given combat. A compromise might be to have each defender make a defense roll once in a round, using that same total for all attacks made against him in that round.
 
 make it a little harder on the character who readies an action and doesn’t take that action when the opportunity presents itself. You have two options.
 
@@ -1655,41 +1672,45 @@ Sometimes, there’s nothing more that can be achieved with a critical success, 
 
 You should also ignore this variant whenever a character takes 10 or takes 20. It’s not possible to achieve a critical success when all you’re trying to do is complete a task without worrying about completing it as well as possible, and it’s not possible to get a critical failure if you’re not under pressure when you’re making the check.
 
-The Player Could Learn Too Much: The strategic use of a When creating a new spell, use the existing spells as benchdivination spell could put too much information into the hands of the players, ruining a mystery or revealing a surprise too soon. The way to avoid this problem is to keep in mind the capabilities of the PCs when you create adventures. Don’t forget that the cleric might be able to use her commune spell to learn the identity of the king’s murderer. While you shouldn’t allow a divination to give a player more information than you want her to have, you shouldn’t cheat a player out of the effects of her spells just for the sake of the plot. Remember also that certain spells can protect someone from divinations such as detect evil and discern lies—but that’s not really the point. Don’t design sit- Here are some pieces of advice to consider. uations that make the PCs’ divinations worthless—design situations to take divinations into account. Assume that the cleric it all the time, it’s either too powerful or too low in level. learns the identity of the king’s murderer. That’s fine, but the adventure is about apprehending him, not just identifying him, expensive material component is only a moderately good and it’s especially important to stop him before he kills the balancing force. (Money can be easy to come by; an XP loss queen as well. almost always hurts.) In short, you should control information, but don’t deny it to the character who has earned it. (or area) to other spells to balance. A long duration or a large
+The Player Could Learn Too Much: The strategic use of a divination spell could put too much information into the hands of the players, ruining a mystery or revealing a surprise too soon. The way to avoid this problem is to keep in mind the capabilities of the PCs when you create adventures. Don’t forget that the cleric might be able to use her commune spell to learn the identity of the king’s murderer. While you shouldn’t allow a divination to give a player more information than you want her to have, you shouldn’t cheat a player out of the effects of her spells just for the sake of the plot. Remember also that certain spells can protect someone from divinations such as detect evil and discern lies—but that’s not really the point. Don’t design situations that make the PCs’ divinations worthless—design situations to take divinations into account. Assume that the cleric learns the identity of the king’s murderer. That’s fine, but the adventure is about apprehending him, not just identifying him, and it’s especially important to stop him before he kills the queen as well.
 
-Needing Answers on the Fly: Most likely you won’t know area can make up for a lesser effect, depending on the spell. that a character is going to use a divination spell until the spell is cast, and so you often need to come up with an answer on the fly. could conceivably be one level lower than it would be if it had One of the ways to get around this problem is obvious. To an- a more general application. Even at a low level, this is the sort of swer a question about what lies at the bottom of the dark staircase, spell a sorcerer or bard never takes, and other casters would you have to know what’s there. Chances are you already do know prepare it only if they knew in advance it would be worthwhile. what’s there, or the character using the divination wouldn’t consider the question worth asking. If you don’t know, then you need should have the best offensive spells. If the spell is flashy or to make something up in a hurry. dramatic, it should probably be a wizard/sorcerer spell. More difficult is coming up with a way to convey the information. For example, the description of the divination spell best selection of curative and repair spells. They also have the notes that “The advice can be as simple as a short phrase, or it best selection of information-gathering spells, such as might take the form of a cryptic rhyme or omen.” Cryptic commune and divination. rhymes are often difficult to come up with in the middle of a game. One trick is to create a rhyme ahead of time that can fit just about any question, such as “If X is the seed you sow, reap the manner of magic missile and fireball. you will Y and know,” where X is an action and Y is the result. Or “If into X fate doth thee send, thou wilt find Y in the end,” spells, and a mixture of other kinds of spells, but do not include where X is a place and Y is a result or consequence, such as powerful offensive spells such as cone of cold. “danger” or “treasure.”
+In short, you should control information, but don’t deny it to the character who has earned it.
 
-Damage Caps for Spells
+Needing Answers on the Fly: Most likely you won’t know that a character is going to use a divination spell until the spell is cast, and so you often need to come up with an answer on the fly. One of the ways to get around this problem is obvious. To answer a question about what lies at the bottom of the dark staircase, you have to know what’s there. Chances are you already do know what’s there, or the character using the divination wouldn’t consider the question worth asking. If you don’t know, then you need to make something up in a hurry.
+
+More difficult is coming up with a way to convey the information. For example, the description of the divination spell notes that “The advice can be as simple as a short phrase, or it might take the form of a cryptic rhyme or omen.” Cryptic rhymes are often difficult to come up with in the middle of a game. One trick is to create a rhyme ahead of time that can fit just about any question, such as “If X is the seed you sow, reap you will Y and know,” where X is an action and Y is the result. Or “If into X fate doth thee send, thou wilt find Y in the end,” where X is a place and Y is a result or consequence, such as “danger” or “treasure.”
 
 ## CREATING NEW SPELLS
 
 Introducing an unbalanced spell does more damage to your game than handing out an unbalanced magic item. A magic item can get stolen, destroyed, sold, or otherwise taken away— but once a character knows a spell, she’s going to want to keep using it.
 
-VARIANT: SAVES WITH DIFFERENT ABILITIES To model unusual situations, you can change the ability score that Will, since Charisma reflects force of personality. modifies a save, just as you can do with a skill (see the sidebar on page 33). This is purely a variant, however, since not all DMs want this ity that best represents discernment. degree of complication.
+When creating a new spell, use the existing spells as benchmarks, and use common sense. Creating a spell is actually fairly easy—it’s assigning a level to the new spell that’s hard. If the “best” 2nd-level spell is invisibility, and the “best” 1st-level spell is charm person or sleep, and the new spell seems to fall between those spells in power, it’s probably a 2nd-level spell. (Sleep, however, is a strange example, because it’s a spell that gets less useful as the caster gains levels—compared to a spell such as magic missile or fireball, which gets better, up to a point, for higher-level casters. Make sure spells that only affect low-level creatures are low-level spells.)
 
-Fortitude saves against mental attacks (such as phantasmal killer) handled on a case-by-case basis. Unless you institute changes to could be based on Wisdom, making it a cross between a Fortitude and saving throws as a house rule, these changes are very rare. a Will save. (Apply the character’s Fortitude save bonus from class and level, then add his Will modifier instead of his Constitution modifier.) in this fashion, you should dictate when the change comes into The DM may allow a character to cast a quickened dimension door play—it’s not up to a player to make this sort of decision. Players spell in response to falling into a pit trap. Reacting quickly to a trap may try to rationalize why they should get to use their best ability requires a Reflex save, but in this case the DM might make this a Reflex modifier on a saving throw that doesn’t normally use that ability, save based on Wisdom rather than Dexterity, since casting the spell is but you shouldn’t allow this sort of rule change unles you happen mainly a mental action. to agree with it.
+Here are some pieces of advice to consider.
 
-marks, and use common sense. Creating a spell is actually fairly easy—it’s assigning a level to the new spell that’s hard. If the “best” 2nd-level spell is invisibility, and the “best” 1st-level spell is charm person or sleep, and the new spell seems to fall between those spells in power, it’s probably a 2nd-level spell. (Sleep, however, is a strange example, because it’s a spell that gets less useful as the caster gains levels—compared to a spell such as magic missile or fireball, which gets better, up to a point, for higher-level casters. Make sure spells that only affect low-level creatures are low-level spells.)
-
-- If a spell is so good that you can’t imagine a caster not wanting
-- An experience point (XP) cost is a good balancing force. An
-- When determining level, compare range, duration, and target
-- A spell with a very limited use (only works against red dragons)
-- Wizards and sorcerers should not cast healing spells, but they
-- Clerics are best at spells that deal with alignment and have the
+- If a spell is so good that you can’t imagine a caster not wanting it all the time, it’s either too powerful or too low in level.
+- An experience point (XP) cost is a good balancing force. An expensive material component is only a moderately good balancing force. (Money can be easy to come by; an XP loss almost always hurts.)
+- When determining level, compare range, duration, and target (or area) to other spells to balance. A long duration or a large area can make up for a lesser effect, depending on the spell.
+- A spell with a very limited use (only works against red dragons) could conceivably be one level lower than it would be if it had a more general application. Even at a low level, this is the sort of spell a sorcerer or bard never takes, and other casters would prepare it only if they knew in advance it would be worthwhile.
+- Wizards and sorcerers should not cast healing spells, but they should have the best offensive spells. If the spell is flashy or dramatic, it should probably be a wizard/sorcerer spell.
+- Clerics are best at spells that deal with alignment and have the best selection of curative and repair spells. They also have the best selection of information-gathering spells, such as commune and divination.
 - Druids are best at spells that deal with plants and animals.
-- Rangers and paladins should not have flashy attack spells in
-- Bard spells include enchantments, information-gathering
+- Rangers and paladins should not have flashy attack spells in the manner of magic missile and fireball.
+- Bard spells include enchantments, information-gathering spells, and a mixture of other kinds of spells, but do not include powerful offensive spells such as cone of cold.
 
-For spells that deal damage, use the tables below (one for arcane spells, one for divine spells) to determine approximately how much damage a spell should deal. Remember that some spells (such as burning hands) use a d4 for damage, but fireball uses a d6. For clerics, a d8 damage die counts as 2d6 for determining the maximum damage a divine spell can deal.
+Damage Caps for Spells For spells that deal damage, use the tables below (one for arcane spells, one for divine spells) to determine approximately how much damage a spell should deal. Remember that some spells (such as burning hands) use a d4 for damage, but fireball uses a d6. For clerics, a d8 damage die counts as 2d6 for determining the maximum damage a divine spell can deal.
 
-Will saves against enchantments could use Charisma instead of
+VARIANT: SAVES WITH DIFFERENT ABILITIES To model unusual situations, you can change the ability score that modifies a save, just as you can do with a skill (see the sidebar on page 33). This is purely a variant, however, since not all DMs want this degree of complication.
 
-Will saves against illusions could be keyed to Intelligence, the abil-
+Fortitude saves against mental attacks (such as phantasmal killer) could be based on Wisdom, making it a cross between a Fortitude and a Will save. (Apply the character’s Fortitude save bonus from class and level, then add his Will modifier instead of his Constitution modifier.) The DM may allow a character to cast a quickened dimension door spell in response to falling into a pit trap. Reacting quickly to a trap requires a Reflex save, but in this case the DM might make this a Reflex save based on Wisdom rather than Dexterity, since casting the spell is mainly a mental action.
 
-As with skills, changes to a saving throw’s key ability are always
+Will saves against enchantments could use Charisma instead of Will, since Charisma reflects force of personality.
 
-Remember that when you change the way a saving throw works
+Will saves against illusions could be keyed to Intelligence, the ability that best represents discernment.
+
+As with skills, changes to a saving throw’s key ability are always handled on a case-by-case basis. Unless you institute changes to saving throws as a house rule, these changes are very rare.
+
+Remember that when you change the way a saving throw works in this fashion, you should dictate when the change comes into play—it’s not up to a player to make this sort of decision. Players may try to rationalize why they should get to use their best ability modifier on a saving throw that doesn’t normally use that ability, but you shouldn’t allow this sort of rule change unles you happen to agree with it.
 
 Maximum Damage for Arcane Spells
 
@@ -1954,39 +1975,43 @@ VARIANT: FREE-FORM EXPERIENCE Instead of calculating experience points, just han
 
 It’s very simple to track how quickly characters gain levels using this system. The drawback is that it generalizes PC rewards, rather than granting them based on specific accomplishments. You risk players becoming dissatisfied by gaining the same reward every session.
 
-your 10th-level party since it caused them to waste some major Mission Goals spells, so you give them half the XP an EL 3 encounter would have earned them, or 125 XP. Or you might judge that a large quantity of CR 1 monsters is indeed an appropriate challenge for a 10thlevel party because the group had lost all their equipment before the fight started. Such rewards should be fairly large—large enough to seem sig-
+your 10th-level party since it caused them to waste some major spells, so you give them half the XP an EL 3 encounter would have earned them, or 125 XP. Or you might judge that a large quantity of CR 1 monsters is indeed an appropriate challenge for a 10thlevel party because the group had lost all their equipment before the fight started.
 
 ## STORY AWARDS
 
 The PCs have rescued the constable’s son from the troll lair. They leave the lair and stop their current quest so they can return the young boy to his home and parents. Do they get experience points for this?
 
-Some DMs want the answer to be “Of course they do.” To accomplish this, you need to set up a system in which you can award XP for accomplishing goals and for actions and encounters It’s possible that in a single adventure a party can have multiple that don’t involve combat.
+Some DMs want the answer to be “Of course they do.” To accomplish this, you need to set up a system in which you can award XP for accomplishing goals and for actions and encounters that don’t involve combat.
 
 Sometimes you may want to estimate experience point awards for actions that normally don’t result in an XP award under the standard system. These are called story awards, and they should only be used by an experienced DM.
 
-CRs for Noncombat Encounters Some players will want to set up personal goals for their char- You could award experience points for solving a puzzle, learning a secret, convincing an NPC to help, or escaping from a powerful foe. Mysteries, puzzles, and roleplaying encounters (such as negotiations) can be assigned Challenge Ratings, but these sorts of awards require more ad hoc ruling on the DM’s part.
+CRs for Noncombat Encounters You could award experience points for solving a puzzle, learning a secret, convincing an NPC to help, or escaping from a powerful foe. Mysteries, puzzles, and roleplaying encounters (such as negotiations) can be assigned Challenge Ratings, but these sorts of awards require more ad hoc ruling on the DM’s part.
 
-Challenge Ratings for noncombat encounters are even more of a variable than traps. A roleplaying encounter should only be considered a challenge at all if there’s some risk involved and success or failure really matters. For example, the PCs encounter an NPC who knows the secret password to get into a magical prison that holds their companion. The PCs must get the information out of Remember: A goal that’s easy to accomplish is worth little or no her—if they don’t, their friend remains trapped forever. In another instance, the characters must cross a raging river by wading, swimming, or climbing across a rope. If they fail, they can’t get to where the magic gem lies, and if they fail spectacularly, they are washed away down the river. Roleplaying Awards You might see such situations as having a Challenge Rating equal to the level of the party. Simple puzzles and minor encounters should have a CR lower than the party’s level, if they are worth an award at all. They should never have a CR higher than the party’s level. As a rule, you probably don’t want to hand out a lot of experience for these kinds of encounters unless you intentionally want to run a low-combat game.
+Challenge Ratings for noncombat encounters are even more of a variable than traps. A roleplaying encounter should only be considered a challenge at all if there’s some risk involved and success or failure really matters. For example, the PCs encounter an NPC who knows the secret password to get into a magical prison that holds their companion. The PCs must get the information out of her—if they don’t, their friend remains trapped forever. In another instance, the characters must cross a raging river by wading, swimming, or climbing across a rope. If they fail, they can’t get to where the magic gem lies, and if they fail spectacularly, they are washed away down the river.
+
+You might see such situations as having a Challenge Rating equal to the level of the party. Simple puzzles and minor encounters should have a CR lower than the party’s level, if they are worth an award at all. They should never have a CR higher than the party’s level. As a rule, you probably don’t want to hand out a lot of experience for these kinds of encounters unless you intentionally want to run a low-combat game.
 
 In the end, this kind of story award feels pretty much like a standard award. Don’t ever feel obligated to give out XP for an encounter that you don’t feel was much of a challenge. Remember that the key word in “experience award” is award. The PCs should have to do something impressive to get an award.
+
+Mission Goals Often an adventure has a mission or a goal that pulls the PCs into the action. Should the PCs accomplish their goal, they may get a story award. No Challenge Ratings are involved here: The XP award is entirely up to you.
+
+Such rewards should be fairly large—large enough to seem significant when compared to the standard awards earned along the way toward achieving the mission goal. The mission award should be more than the XP for any single encounter on the mission, but not more than all standard awards for encounters for the mission put together (see Story Awards and Standard Awards, below). Potentially, you could give out only story awards and no standard awards. In this nonstandard game, the mission award would be the main contributor to the PCs’ experience point totals.
+
+It’s possible that in a single adventure a party can have multiple goals. Sometimes the goals are all known at the outset: Unchain the gold dragon, destroy or imprison the two black dragons, and find the lost staff of healing. Sometimes the next goal is discovered when the first one is accomplished: Now that the illithid is dead, find the people who were under its mental control and bring them back to town.
+
+Some players will want to set up personal goals for their characters. Perhaps the PC paladin holds a grudge against the night hag from when they encountered her before. Although not critical to the adventure at hand, it becomes his personal goal to avenge the wrongs she committed by destroying her. Or, another character wants to find the magic item that will enable her to return to her home village and stop the plague. These are worthy goals, and the individual character who achieves them should get a special award. “I want to get more powerful” is not an individual goal, since that’s what just about everyone wants to accomplish.
+
+Remember: A goal that’s easy to accomplish is worth little or no award. Likewise, goals that merely reflect standard awards (such as “Kill all the monsters in this cavern complex”) should be treated as standard awards.
+
+Roleplaying Awards A player who enjoys playing a role well may sometimes make decisions that fit his or her character but don’t necessarily lead to the most favorable outcome for that character. Good roleplayers might perform some deeds that seem particularly fitting for their characters. Someone playing a bard might compose a short poem about events in the campaign. A smart-aleck sorcerer might crack an in-game joke that sends the other players to the floor laughing. Another player might have his character fall in love with an NPC and then devote some portion of his time to playing out that love affair. Such roleplaying should be rewarded, since it enhances the game. (If it doesn’t enhance the game, don’t give an award.)
 
 VARIANT: FASTER OR SLOWER EXPERIENCE You control the pace of character progress, and the easiest way to do that is through experience point awards. Obviously, if you want the characters to progress faster, simply make every award 10%, 20%, or even 50% larger. If you want characters to progress more slowly, give awards that are some suitable fraction of the original award.
 
 When modifying awards in this way, keep track of the amount of change you impose on the PCs’ progress. You need to balance this with the pace of treasure awarded. For example, if you increase the amount of experience earned by the characters by 20% across the board, treasure also needs to increase by 20%, or else the PCs end up poor and underequipped for their level.
 
-Often an adventure has a mission or a goal that pulls the PCs into the action. Should the PCs accomplish their goal, they may get a story award. No Challenge Ratings are involved here: The XP award is entirely up to you.
+Modifying Challenge Ratings The other way to modify character progress is to modify the Challenge Ratings of monsters encountered. If you increase the CRs, you increase the experience awards and speed up advancement.
 
-nificant when compared to the standard awards earned along the way toward achieving the mission goal. The mission award should be more than the XP for any single encounter on the mission, but not more than all standard awards for encounters for the mission put together (see Story Awards and Standard Awards, below). Potentially, you could give out only story awards and no standard awards. In this nonstandard game, the mission award would be the main contributor to the PCs’ experience point totals.
-
-goals. Sometimes the goals are all known at the outset: Unchain the gold dragon, destroy or imprison the two black dragons, and find the lost staff of healing. Sometimes the next goal is discovered when the first one is accomplished: Now that the illithid is dead, find the people who were under its mental control and bring them back to town.
-
-acters. Perhaps the PC paladin holds a grudge against the night hag from when they encountered her before. Although not critical to the adventure at hand, it becomes his personal goal to avenge the wrongs she committed by destroying her. Or, another character wants to find the magic item that will enable her to return to her home village and stop the plague. These are worthy goals, and the individual character who achieves them should get a special award. “I want to get more powerful” is not an individual goal, since that’s what just about everyone wants to accomplish.
-
-award. Likewise, goals that merely reflect standard awards (such as “Kill all the monsters in this cavern complex”) should be treated as standard awards.
-
-A player who enjoys playing a role well may sometimes make decisions that fit his or her character but don’t necessarily lead to the most favorable outcome for that character. Good roleplayers might perform some deeds that seem particularly fitting for their characters. Someone playing a bard might compose a short poem about events in the campaign. A smart-aleck sorcerer might crack an in-game joke that sends the other players to the floor laughing. Another player might have his character fall in love with an NPC and then devote some portion of his time to playing out that love affair. Such roleplaying should be rewarded, since it enhances the game. (If it doesn’t enhance the game, don’t give an award.)
-
-Modifying Challenge Ratings The other way to modify character progress is to modify the Challenge Ratings of monsters encountered. If you increase the CRs, you increase the experience awards and speed up advancement. Of course, whether or not you want to change character progress, you may decide to modify various Challenge Ratings. If you think that a certain monster is worth more (or less) than its Monster Manual rating, feel free to change it. Keep in mind, however, that just because the PCs in your campaign happen to all have bane weapons useful against aberrations, that doesn’t necessarily make beholders a lesser challenge overall. It just means that your party is particularly well equipped to deal with their challenge.
+Of course, whether or not you want to change character progress, you may decide to modify various Challenge Ratings. If you think that a certain monster is worth more (or less) than its Monster Manual rating, feel free to change it. Keep in mind, however, that just because the PCs in your campaign happen to all have bane weapons useful against aberrations, that doesn’t necessarily make beholders a lesser challenge overall. It just means that your party is particularly well equipped to deal with their challenge.
 
 XP awards for roleplaying are purely ad hoc. That is, no system exists for assigning Challenge Ratings to bits of roleplaying. The awards should be just large enough for the player to notice them, probably no more than 50 XP per character level per adventure.
 
@@ -2024,44 +2049,44 @@ With this information in mind, you can roughly gauge how quickly the PCs in your
 
 Published adventures always provide a guideline for which levels of characters are appropriate to play. Keep in mind that this information is based on character power as well as expected treasure. Table 5–1: Character Wealth by Level gives a guideline for about how much treasure a character of a certain level should possess. This guideline is based on the (slightly more than) thirteen-encountersper-level formula and assumes average treasures were given out. If you use a published adventure but tend to be generous with experience points, you might find that the characters in your group don’t have as much treasure as the scenario assumes. Likewise, if you’re stingy with experience points, the characters will probably gain treasure faster than levels. Of course, if you’re stingy or generous with both treasure and experience points, it might just all even out.
 
-Casting time is a full 10 minutes. It heals the character completely when cast, but the character suffers the same level loss or Constitution loss as with raise dead. Paying someone to cast resurrection costs Under most circumstances, a new character should begin play 910 gp (assuming a 13th-level caster) plus 10,000 gp for expensive material components.
+Casting time is a full 10 minutes. It heals the character completely when cast, but the character suffers the same level loss or Constitution loss as with raise dead. Paying someone to cast resurrection costs 910 gp (assuming a 13th-level caster) plus 10,000 gp for expensive material components.
 
-True resurrection, like resurrection, can be cast on a character who has been dead for up to 10 years per caster level. No part of the deceased is required for the spell. Casting time is a full 10 minutes. True resurrection restores a character completely, with no loss of level or Constitution. This is the most expensive of these spells to In some circumstances, you might want to be more lenient. If have cast. Paying someone to cast true resurrection costs 1,530 gp (assuming a 17th-level caster) plus 25,000 gp for expensive material components.
+True resurrection, like resurrection, can be cast on a character who has been dead for up to 10 years per caster level. No part of the deceased is required for the spell. Casting time is a full 10 minutes. True resurrection restores a character completely, with no loss of level or Constitution. This is the most expensive of these spells to have cast. Paying someone to cast true resurrection costs 1,530 gp (assuming a 17th-level caster) plus 25,000 gp for expensive material components.
 
 ## MAKING A NEW CHARACTER
 
-A player may decide that she wants to make a new character rather than continue adventuring with her existing one. Or maybe you’ve recruited a new player for your campaign. When a player You also need to tell the player creating the new character how makes a new character for your game, you have an important choice to make: What level will the new character be?
+A player may decide that she wants to make a new character rather than continue adventuring with her existing one. Or maybe you’ve recruited a new player for your campaign. When a player makes a new character for your game, you have an important choice to make: What level will the new character be?
 
-In general, D&D encourages continuity of characters in the adventuring group. Players get a greater sense of accomplishment if they develop their characters over time. The group is more effective—and has more fun—if they learn the strengths, weaknesses, and quirks of the PCs they’re adventuring with. A As long as your campaign is reasonably close to the PC gear sense of teamwork is hard to develop if the roster of PCs is always shifting.
+In general, D&D encourages continuity of characters in the adventuring group. Players get a greater sense of accomplishment if they develop their characters over time. The group is more effective—and has more fun—if they learn the strengths, weaknesses, and quirks of the PCs they’re adventuring with. A sense of teamwork is hard to develop if the roster of PCs is always shifting.
 
 But there are times when making a new character is the best option. Under the following circumstances, a new character may be warranted.
 
 - A new player joins the campaign.
 - An existing PC dies, and the party doesn’t have access to magic that brings her back to life.
-- An existing PC is unable to adventure for an extended period of time. Perhaps he was turned to stone by a medusa cult, which If the new character is replacing an old PC, reduce the treathen absconded with the statue. The rest of the party intends to rescue him, but until that happens, he should have another character to play so he’s not left out.
+- An existing PC is unable to adventure for an extended period of time. Perhaps he was turned to stone by a medusa cult, which then absconded with the statue. The rest of the party intends to rescue him, but until that happens, he should have another character to play so he’s not left out.
 - The players find they don’t have a character to cover a key party role. If the player of the sole PC cleric moves away, another player might make up a new cleric so the party still has access to healing magic.
-- An existing PC has become difficult to play, and the player is amenable to a new character. Perhaps you allowed an ogre barbarian PC into your game, but the players find they prefer political intrigues and urban adventures. As a general rule, a new character can spend no more than half
+- An existing PC has become difficult to play, and the player is amenable to a new character. Perhaps you allowed an ogre barbarian PC into your game, but the players find they prefer political intrigues and urban adventures.
 - A player is eager to try a new race or class.
 
-How you handle each of these situations is up to you. Choosing a level for the new character is matter of finding the balance point
+How you handle each of these situations is up to you. Choosing a level for the new character is matter of finding the balance point where a new character is viable and fun to play without outshining the other PCs.
+
+Under most circumstances, a new character should begin play at the beginning of the level lower than the player’s previous PC. For example, if a player wants his 9th-level paladin to ride off into the sunset, his new character starts with 28,000 XP, the beginning of 8th level. A new player should create his first character at the beginning of the level where the lowest-level existing PC is.
+
+In some circumstances, you might want to be more lenient. If the lowest-level PC is magically imprisoned, you can let that player create a new, temporary character at the same level until the original PC is rescued. But avoid situations where a player would be punished for sticking with an existing PC rather than creating a new one. It’s bad for continuity if a player picks a brand-new 10th-level character over a longtime PC who will come back from the dead at 9th level.
+
+You also need to tell the player creating the new character how much gear to have. The new PC should have the proper equipment to be an effective character, but his weapons, armor, and magic items shouldn’t be so good that they inspire jealousy among the other players. Two factors determine how much gear to allow: the average amount of gear among the other PCs and whether the new PC will have access to an old PC’s gear.
+
+As long as your campaign is reasonably close to the PC gear guidelines outlined in Creating PCs above 1st Level (page 199), you can use Table 5–1: Character Wealth by Level to set the gear. For example, a new 13th-level character should have 110,000 gp in gear. If your characters are more than 20% higher or lower than the values on the table, adjust the gear value for the new character by the same percentage. If the three 12th-level characters each have 132,000 gp in equipment (50% above the norm of 88,000), give a new 11th-level character 99,000 gp (50% above the norm of 66,000).
+
+If the new character is replacing an old PC, reduce the treasure amount by whatever the old PC leaves behind. For example, if a player creates a new 3rd-level druid because her 4th-level druid died, she can just pick up the old PC’s gear and use it, rather than getting a gear allowance from you. But if the player makes a 3rd-level rogue instead, the gear of a 4th-level druid won’t be as useful. If the party sells the druid’s gear for 1,000 gp, give the new 3rd-level rogue a gear allowance of 1,700 gp so the character will have a total of 2,700 gp in equipment. If the party instead buries the druid with her equipment, give the rogue 2,700 gp worth of equipment.
+
+As a general rule, a new character can spend no more than half her total wealth on a single item, and no more than one quarter the total wealth on consumables such as ammunition, scrolls, potions, wands, or alchemical items.
 
 BEHIND THE CURTAIN: WHEN A PC FALLS BEHIND D&D works best when all the PCs are within a level or two of each other. The classes are carefully balanced against each other at each level, and the Challenge Rating system gives you great freedom to design appropriate challenges that are fun for everyone at the table. But often an unlucky PC—or the PC of a sometimes-absent player— will fall behind the rest of the party. If the difference is one or two levels, you don’t need to do anything special. The experience point system gives bigger awards to lower-level PCs, so a character who’s behind by a level or two will naturally catch up over time. For example, if a party of three 9th-level PCs and one 7th-level PC defeat a CR 9 vrock, the 9thlevel PCs each get 675 XP (2,700 ÷ 4), but the 7th-level PC gets (4,200 ÷ 4) 1,050 XP.
 
-where a new character is viable and fun to play without outshining the other PCs.
+The experience point system will diminish a three-level gap over time, but it might not erase it. And a PC four or more levels behind the rest of the party is a recipe for trouble. An encounter challenging to the rest of the party is overwhelming to the lowest-level character, increasing the likelihood that character will die—and thus fall further behind. The player of the lowest-level character might feel like his character can’t do anything useful, and the other players might resent having to keep the lowest-level character out of harm’s way.
 
-at the beginning of the level lower than the player’s previous PC. For example, if a player wants his 9th-level paladin to ride off into the sunset, his new character starts with 28,000 XP, the beginning of 8th level. A new player should create his first character at the beginning of the level where the lowest-level existing PC is.
-
-the lowest-level PC is magically imprisoned, you can let that player create a new, temporary character at the same level until the original PC is rescued. But avoid situations where a player would be punished for sticking with an existing PC rather than creating a new one. It’s bad for continuity if a player picks a brand-new 10th-level character over a longtime PC who will come back from the dead at 9th level.
-
-much gear to have. The new PC should have the proper equipment to be an effective character, but his weapons, armor, and magic items shouldn’t be so good that they inspire jealousy among the other players. Two factors determine how much gear to allow: the average amount of gear among the other PCs and whether the new PC will have access to an old PC’s gear.
-
-guidelines outlined in Creating PCs above 1st Level (page 199), you can use Table 5–1: Character Wealth by Level to set the gear. For example, a new 13th-level character should have 110,000 gp in gear. If your characters are more than 20% higher or lower than the values on the table, adjust the gear value for the new character by the same percentage. If the three 12th-level characters each have 132,000 gp in equipment (50% above the norm of 88,000), give a new 11th-level character 99,000 gp (50% above the norm of 66,000).
-
-sure amount by whatever the old PC leaves behind. For example, if a player creates a new 3rd-level druid because her 4th-level druid died, she can just pick up the old PC’s gear and use it, rather than getting a gear allowance from you. But if the player makes a 3rd-level rogue instead, the gear of a 4th-level druid won’t be as useful. If the party sells the druid’s gear for 1,000 gp, give the new 3rd-level rogue a gear allowance of 1,700 gp so the character will have a total of 2,700 gp in equipment. If the party instead buries the druid with her equipment, give the rogue 2,700 gp worth of equipment.
-
-her total wealth on a single item, and no more than one quarter the total wealth on consumables such as ammunition, scrolls, potions, wands, or alchemical items.
-
-The experience point system will diminish a three-level gap over time, but it might not erase it. And a PC four or more levels behind the rest of the party is a recipe for trouble. An encounter challenging to the rest of the party is overwhelming to the lowest-level character, increasing the likelihood that character will die—and thus fall further behind. The player of the lowest-level character might feel like his character can’t do anything useful, and the other players might resent having to keep the lowest-level character out of harm’s way. If a PC falls that far behind the rest of the party, take action to restore a semblance of balance. You can discuss a new character with the player, write a solo adventure for that character to earn the XP needed to catch up, or design encounters that simultaneously provide challenges appropriate for the low-level player and the rest of the PCs.
+If a PC falls that far behind the rest of the party, take action to restore a semblance of balance. You can discuss a new character with the player, write a solo adventure for that character to earn the XP needed to catch up, or design encounters that simultaneously provide challenges appropriate for the low-level player and the rest of the PCs.
 
 reating adventures is one of the great benefits of being a Dungeon Master. It’s a way to express yourself creatively, designing fantastic places and events filled with monsters and imaginative elements of all kinds. When you design an adventure, you call the shots. You do things exactly the way you want to. Designing an adventure can be a lot of work, but the rewards are great. Your players will thrill at the challenges and mysteries you have created for them. Experienced DMs pride themselves on masterful adventures, creative new situations and locales, and intriguing NPCs. A well-honed encounter—whether it’s a monster, a trap, or an NPC who must be reasoned with—can be a thing of beauty.
 
@@ -2544,17 +2569,27 @@ continued from previous page
 </tr>
 </table>
 
-PCs as Spectators: In this kind of bad adventure, NPCs accomplish all the important tasks. There might be an interesting story going on, but it’s going on around the PCs, and they have very little to do with it. As much as you might like one of your In some situations, the PCs know everything they need to NPCs, resist the urge to have him or her accomplish everything instead of letting the PCs do the work. As great as it might be to have your big NPC hero fight the evil wizard (also an NPC) threatening the land, it’s not much fun for the players if all they get to do is watch.
+PCs as Spectators: In this kind of bad adventure, NPCs accomplish all the important tasks. There might be an interesting story going on, but it’s going on around the PCs, and they have very little to do with it. As much as you might like one of your NPCs, resist the urge to have him or her accomplish everything instead of letting the PCs do the work. As great as it might be to have your big NPC hero fight the evil wizard (also an NPC) threatening the land, it’s not much fun for the players if all they get to do is watch.
 
-Deus ex Machina: Similar to the “PCs as spectators” problem is the potential pitfall of the deus ex machina, a term used to describe the ending to a story in which the action is resolved by the intervention of some outside agency rather than by the characters’ own actions. Don’t put the PCs in situations in which they can only survive through the intervention of others. Sometimes it’s interesting to be rescued, but using this sort of “escape hatch” gets frustrating for the players quickly. Players would rather defeat a young dragon on their own than face an ancient wyrm and only defeat it because Divination Magic a high-level NPC teleports in to help them.
+Deus ex Machina: Similar to the “PCs as spectators” problem is the potential pitfall of the deus ex machina, a term used to describe the ending to a story in which the action is resolved by the intervention of some outside agency rather than by the characters’ own actions. Don’t put the PCs in situations in which they can only survive through the intervention of others. Sometimes it’s interesting to be rescued, but using this sort of “escape hatch” gets frustrating for the players quickly. Players would rather defeat a young dragon on their own than face an ancient wyrm and only defeat it because a high-level NPC teleports in to help them.
 
-Preempting the Characters’ Abilities: It’s good to know the PCs’ capabilities, but you shouldn’t design adventures that continually countermand or foil what they can do. If the wizard just learned fireball, don’t continually throw fire-resistant foes at him. Don’t create dungeons where fly and teleport spells don’t work, just because it’s more difficult to design challenging encounters for characters with those capabilities. Use the PCs’ abilities to allow them to have more interesting encounters—don’t arbitrarily rule SITE-BASED ADVENTURES that their powers suddenly don’t work.
+Preempting the Characters’ Abilities: It’s good to know the PCs’ capabilities, but you shouldn’t design adventures that continually countermand or foil what they can do. If the wizard just learned fireball, don’t continually throw fire-resistant foes at him. Don’t create dungeons where fly and teleport spells don’t work, just because it’s more difficult to design challenging encounters for characters with those capabilities. Use the PCs’ abilities to allow them to have more interesting encounters—don’t arbitrarily rule that their powers suddenly don’t work.
 
 ## THE FLOW OF INFORMATION
 
 Much of the structure of an adventure depends on what the PCs know and when they learn it. If they know that there’s a dragon at the bottom of the dungeon, they will conserve their strength for that encounter and have proper spells and strategies prepared. When they learn the identity of a traitor, they will probably act on this information immediately. If they learn too late that their actions will cause a cavern complex to collapse, they won’t be able to keep it from happening.
 
-Don’t give away the whole plot in one go, but do give the play- Creating a site-based adventure involves two steps: drawing a ers some new bit of knowledge every so often. For example, if the drow elves are the secret masters behind an uprising of giants, Draw a Map: Graph paper is useful for mapping out dungeons, slowly reveal clues to that fact. Information gained while fighting the hill giants leads the PCs to the frost giants, which in turn garners them clues that take them to the fire giants. Only among the
+Don’t give away the whole plot in one go, but do give the players some new bit of knowledge every so often. For example, if the drow elves are the secret masters behind an uprising of giants, slowly reveal clues to that fact. Information gained while fighting the hill giants leads the PCs to the frost giants, which in turn garners them clues that take them to the fire giants. Only among the fire giants do the PCs encounter information that leads them to understand that the drow are involved. And thus the final encounter with those drow masters is made all the more dramatic. In some situations, the PCs know everything they need to know before the adventure begins. That’s okay. Occasionally, there is no mystery. For example, the adventurers learn that a haunted tower in the woods is inhabited by a vampire and her minions. They go in with stakes and holy water, slay a bunch of undead, and finally meet up with the vampire and take her out. That’s a fine adventure. Sometimes, however, a surprise that the PCs never could have seen coming makes it all the more interesting—the vampire turns out to be a good-aligned undead resisting her bloodlust but slowly succumbing to the temptation of an erinyes devil who lives under the church back in town. Both the “no surprises” and the “unexpected twist” structures work well, so long as you avoid overusing either.
+
+Divination Magic Keep divination magic in mind when predetermining how you’re going to control the flow of information. Don’t deny the spells their potency. Instead, learn what they can and cannot do, and plan for the PCs to use them. (See Handling Divinations, page 34). After all, if you have assumed that they would cast the proper spells and they don’t use what’s available to them, they deserve to fail.
+
+# SITE-BASED ADVENTURES
+
+The Tomb of Horrors, the Temple of Elemental Evil, the Ghost Tower of Inverness—these are places of legend, mystery, and adventure. If you create an adventure based around some place—a dungeon, a ruin, a mountain, a valley, a cave complex, a wilderness, a town—then you have created a site-based adventure. Site-based adventures revolve around a map with a key, detailing important spots on that map. Encounters in the adventure are triggered when the PCs enter a new location at the site. The implication is that each encounter describes what occurs at that site when the PCs arrive (or arrive for the first time).
+
+Creating a site-based adventure involves two steps: drawing a map and keying the encounters.
+
+Draw a Map: Graph paper is useful for mapping out dungeons, because you can assign a scale for the squares, such as 5 feet or 10 feet per square. The printed gridlines also aid in drawing straight lines (particularly useful when you’re mapping the interior of a
 
 ADVENTURE WRITER’S CHECKLIST If you want to write an adventure but aren’t sure where to start, just work your way down the checklist below. Each entry corresponds to a section found later in this chapter.
 
@@ -2563,22 +2598,7 @@ ADVENTURE WRITER’S CHECKLIST If you want to write an adventure but aren’t su
 - If it’s a site-based adventure, imagine where the adventure will take place. You don’t need to know every detail yet, just a broad sense of what the place is like.
 - If it’s an event-based adventure, imagine the starting scene, a likely climax scene, and a few “set piece” intermediate scenes you think would be fun.
 - Choose the most important antagonists for the PCs. If allies, patrons, or other NPCs are important, think about them too.
-- Begin assembling your adventure. If it’s a site-based adventure, sketch out the site and decide where your important NPCs spend most of their time. If it’s an event-based adventure, identify the most
-
-fire giants do the PCs encounter information that leads them to understand that the drow are involved. And thus the final encounter with those drow masters is made all the more dramatic.
-
-know before the adventure begins. That’s okay. Occasionally, there is no mystery. For example, the adventurers learn that a haunted tower in the woods is inhabited by a vampire and her minions. They go in with stakes and holy water, slay a bunch of undead, and finally meet up with the vampire and take her out. That’s a fine adventure. Sometimes, however, a surprise that the PCs never could have seen coming makes it all the more interesting—the vampire turns out to be a good-aligned undead resisting her bloodlust but slowly succumbing to the temptation of an erinyes devil who lives under the church back in town. Both the “no surprises” and the “unexpected twist” structures work well, so long as you avoid overusing either.
-
-Keep divination magic in mind when predetermining how you’re going to control the flow of information. Don’t deny the spells their potency. Instead, learn what they can and cannot do, and plan for the PCs to use them. (See Handling Divinations, page 34). After all, if you have assumed that they would cast the proper spells and they don’t use what’s available to them, they deserve to fail.
-
-The Tomb of Horrors, the Temple of Elemental Evil, the Ghost Tower of Inverness—these are places of legend, mystery, and adventure. If you create an adventure based around some place—a dungeon, a ruin, a mountain, a valley, a cave complex, a wilderness, a town—then you have created a site-based adventure. Site-based adventures revolve around a map with a key, detailing important spots on that map. Encounters in the adventure are triggered when the PCs enter a new location at the site. The implication is that each encounter describes what occurs at that site when the PCs arrive (or arrive for the first time).
-
-map and keying the encounters.
-
-because you can assign a scale for the squares, such as 5 feet or 10 feet per square. The printed gridlines also aid in drawing straight lines (particularly useful when you’re mapping the interior of a
-
-likely sequences of events that take the PCs from the beginning scene to the climax, hitting one or more of the important intermediate scenes along the way.
-
+- Begin assembling your adventure. If it’s a site-based adventure, sketch out the site and decide where your important NPCs spend most of their time. If it’s an event-based adventure, identify the most likely sequences of events that take the PCs from the beginning scene to the climax, hitting one or more of the important intermediate scenes along the way.
 - Fill in the details. Create the areas and scenes that aren’t integral to the adventure but may be fun or challenging nonetheless. Draw the maps you’ll need, build the NPCs, and create any random encounters you want for the adventure.
 - Check your work. Examine what you’ve done, but think like your players. Is there a clever way to bypass many of the adventure’s challenges? Think of ways to reward cleverness without rendering the adventure obsolete.
 
@@ -3294,37 +3314,41 @@ Ruined Structure: Once occupied, this place is now abandoned (completely or in p
 
 Areas within the ruined structure usually contain clues to their original intended use. What is now the lair of a family of rust monsters might once have been an old barracks, the rotting remains of the beds and other furnishings now arranged to make nests for the
 
-creatures. An ancient throne room, adorned with the tatters of The safe storage type of dungeon is the most likely to have traps once-beautiful tapestries, might be empty and quiet—the ancient curse that struck down the queen still hanging in the air before the verdigris-encrusted bronze throne.
+creatures. An ancient throne room, adorned with the tatters of once-beautiful tapestries, might be empty and quiet—the ancient curse that struck down the queen still hanging in the air before the verdigris-encrusted bronze throne.
 
-A ruined structure dungeon is a place that cries out to be explored. Adventurers might hear tales of treasure still lingering in the abandoned labyrinth, leading them to brave the dangers to uncover it. This is the simplest and most straightforward of the dungeon types, and it usually balances danger (the inhabitants) with reward (the treasure). The creatures dwelling in a ruined structure Sometimes, however, a vault or a crypt is constructed in such a aren’t necessarily organized, so PCs can usually come and go as they please, making it easy to start and stop an adventure.
+A ruined structure dungeon is a place that cries out to be explored. Adventurers might hear tales of treasure still lingering in the abandoned labyrinth, leading them to brave the dangers to uncover it. This is the simplest and most straightforward of the dungeon types, and it usually balances danger (the inhabitants) with reward (the treasure). The creatures dwelling in a ruined structure aren’t necessarily organized, so PCs can usually come and go as they please, making it easy to start and stop an adventure.
 
-Occupied Structure: This type of dungeon is still in use. Creatures (usually intelligent) live there, although they may not be the dungeon’s creators. An occupied structure might be a home, a for- Even if there’s no way anything living can survive in a safe stortress, a temple, an active mine, a prison, or a headquarters. This type of dungeon is less likely to have traps or wandering beasts, and more likely to have organized guards—both on watch and on patrol. Traps or wandering beasts that might be encountered are usually under the control of the occupants. Occupied structures have furnishings to suit the inhabitants, as well as decorations, supplies, and the ability for occupants to move around (doors they can open, hallways large enough for them to pass through, and so Natural Cavern Complex: Underground caves provide homes on). The inhabitants might have a communication system, and they almost certainly control an access to the outside.
+Occupied Structure: This type of dungeon is still in use. Creatures (usually intelligent) live there, although they may not be the dungeon’s creators. An occupied structure might be a home, a fortress, a temple, an active mine, a prison, or a headquarters. This type of dungeon is less likely to have traps or wandering beasts, and more likely to have organized guards—both on watch and on patrol. Traps or wandering beasts that might be encountered are usually under the control of the occupants. Occupied structures have furnishings to suit the inhabitants, as well as decorations, supplies, and the ability for occupants to move around (doors they can open, hallways large enough for them to pass through, and so on). The inhabitants might have a communication system, and they almost certainly control an access to the outside.
 
-Some dungeons are partially occupied and partially empty or in ruins. In such cases, the occupants are typically not the original builders but instead a group of intelligent creatures that have set up their base, lair, or fortification within an abandoned Fungi of all sorts thrive in caves, sometimes growing in huge dungeon.
+Some dungeons are partially occupied and partially empty or in ruins. In such cases, the occupants are typically not the original builders but instead a group of intelligent creatures that have set up their base, lair, or fortification within an abandoned dungeon.
 
-Use an occupied structure dungeon for the lair of a goblin tribe, a secret underground fortress, or an occupied castle. This is one of the most challenging types of dungeons for adventurers to enter and explore, if the occupants are hostile. The challenge comes from the organized nature of the inhabitants. It’s always harder to fight a foe on his own terms in an area he knows well and is pre- Often, a natural cavern complex connects with another type pared to defend.
+Use an occupied structure dungeon for the lair of a goblin tribe, a secret underground fortress, or an occupied castle. This is one of the most challenging types of dungeons for adventurers to enter and explore, if the occupants are hostile. The challenge comes from the organized nature of the inhabitants. It’s always harder to fight a foe on his own terms in an area he knows well and is prepared to defend.
 
 Safe Storage: When people want to protect something, they might bury it underground. Whether the item they want to protect is a fabulous treasure, a forbidden artifact, or the dead body of an important figure, these valuable objects are placed within a dungeon and surrounded by barriers, traps, and guardians.
+
+The safe storage type of dungeon is the most likely to have traps but the least likely to have wandering beasts. The crypt of an ancient lich may be filled with all manner of magic traps and guardians, but it’s unlikely that any subterranean monsters have moved in and made a part of the dungeon their lair—the traps and guardians will have held them at bay. This type of dungeon normally is built for function rather than appearance, but sometimes it has ornamentation in the form of statuary or painted walls. This is particularly true of the tombs of important people.
+
+Sometimes, however, a vault or a crypt is constructed in such a way as to house living guardians. The problem with this strategy is that something must be done to keep the creatures alive between intrusion attempts. Magic is usually the best solution to provide food and water for these creatures.
+
+Even if there’s no way anything living can survive in a safe storage dungeon, certain monsters can still serve as guardians. Builders of vaults or tombs often place undead creatures or constructs, both of which which have no need for sustenance or rest, to guard their dungeons. Magic traps can attack intruders by summoning monsters into the dungeon. These guardians also need no sustenance, since they appear only when they’re needed and disappear when their task is done.
+
+Natural Cavern Complex: Underground caves provide homes for all sorts of subterranean monsters. Created naturally and connected by a labyrinthine tunnel system, these caverns lack any sort of pattern, order, or decoration. With no intelligent force behind its construction, this type of dungeon is the least likely to have traps or even doors.
+
+Fungi of all sorts thrive in caves, sometimes growing in huge forests of mushrooms and puffballs. Subterranean predators prowl these forests, looking for those feeding upon the fungi. Some varieties of fungus give off a phosphorescent glow, providing a natural cavern complex with its own limited light source. In other areas, a daylight spell or similar magical effect can provide enough light for green plants to grow.
+
+Often, a natural cavern complex connects with another type of dungeons, the caves having been discovered when the manufactured dungeon was delved. A cavern complex can connect two otherwise unrelated dungeons, sometimes creating a strange mixed environment. A natural cavern complex joined with another dungeon often provides a route by which subterranean creatures find their way into a manufactured dungeon
 
 BEHIND THE CURTAIN: WHY DUNGEONS? Dungeons facilitate game play. Being underground, they set apart the “adventure” from the rest of the world in a clean way. The idea of walking down a corridor, opening a door, and entering an encounter—while a gross oversimplification and generalization of what can happen in a dungeon—facilitates the flow of the game by reducing things down to easily grasped and digestible concepts.
 
 You have an easy way to control the adventure in a dungeon without leading the characters by the nose. In a dungeon, the parameters are clearly defined for the PCs—they can’t walk through walls (not at first, anyway) or go into rooms that aren’t there. Aside from those limits, they can go wherever they like in whatever order they like. The limited environment of the dungeon grants players a feeling of control over their characters’ destiny.
 
-A dungeon is really nothing but an adventure flowchart. The rooms are encounters, and the corridors are connections between the encounters, showing which encounters should (or could) follow which other ones. You could design a dungeonlike flowchart for an adventure that didn’t take place in a dungeon and accomplish the same thing. One encounter leads to two more, which in turn lead to others, some of which double back on previous encounters. The
+A dungeon is really nothing but an adventure flowchart. The rooms are encounters, and the corridors are connections between the encounters, showing which encounters should (or could) follow which other ones. You could design a dungeonlike flowchart for an adventure that didn’t take place in a dungeon and accomplish the same thing. One encounter leads to two more, which in turn lead to others, some of which double back on previous encounters. The dungeon becomes a model, in this way, for all adventures.
 
-but the least likely to have wandering beasts. The crypt of an ancient lich may be filled with all manner of magic traps and guardians, but it’s unlikely that any subterranean monsters have moved in and made a part of the dungeon their lair—the traps and guardians will have held them at bay. This type of dungeon normally is built for function rather than appearance, but sometimes it has ornamentation in the form of statuary or painted walls. This is particularly true of the tombs of important people.
+Academic analysis aside, dungeons are fun. Deep, dark underground places are mysterious and frightening. Dungeons have many encounters crammed into one small space. Nothing is more exciting than anticipating what’s on the other side of the next door. Dungeons offer many kinds of challenges—combat, tactics, navigation, overcoming obstacles, traps, and more. They encourage players to pay close attention to their environment, since everything in a dungeon is a potential danger.
 
-way as to house living guardians. The problem with this strategy is that something must be done to keep the creatures alive between intrusion attempts. Magic is usually the best solution to provide food and water for these creatures.
+In the DUNGEONS & DRAGONS game, the classes, spells, magic items, and many other facets of the game have been designed with dungeons in mind. That’s not to say that the dungeon is the only possible adventuring environment, but it is the default setting. Many of the tasks that characters can do well, such as a rogue’s Open Lock skill or an elf’s ability to notice secret doors, are centered around dungeon adventuring.
 
-age dungeon, certain monsters can still serve as guardians. Builders of vaults or tombs often place undead creatures or constructs, both of which which have no need for sustenance or rest, to guard their dungeons. Magic traps can attack intruders by summoning monsters into the dungeon. These guardians also need no sustenance, since they appear only when they’re needed and disappear when their task is done.
-
-for all sorts of subterranean monsters. Created naturally and connected by a labyrinthine tunnel system, these caverns lack any sort of pattern, order, or decoration. With no intelligent force behind its construction, this type of dungeon is the least likely to have traps or even doors.
-
-forests of mushrooms and puffballs. Subterranean predators prowl these forests, looking for those feeding upon the fungi. Some varieties of fungus give off a phosphorescent glow, providing a natural cavern complex with its own limited light source. In other areas, a daylight spell or similar magical effect can provide enough light for green plants to grow.
-
-of dungeons, the caves having been discovered when the manufactured dungeon was delved. A cavern complex can connect two otherwise unrelated dungeons, sometimes creating a strange mixed environment. A natural cavern complex joined with another dungeon often provides a route by which subterranean creatures find their way into a manufactured dungeon
-
-dungeon becomes a model, in this way, for all adventures. Academic analysis aside, dungeons are fun. Deep, dark underground places are mysterious and frightening. Dungeons have many encounters crammed into one small space. Nothing is more exciting than anticipating what’s on the other side of the next door. Dungeons offer many kinds of challenges—combat, tactics, navigation, overcoming obstacles, traps, and more. They encourage players to pay close attention to their environment, since everything in a dungeon is a potential danger. In the DUNGEONS & DRAGONS game, the classes, spells, magic items, and many other facets of the game have been designed with dungeons in mind. That’s not to say that the dungeon is the only possible adventuring environment, but it is the default setting. Many of the tasks that characters can do well, such as a rogue’s Open Lock skill or an elf’s ability to notice secret doors, are centered around dungeon adventuring. When in doubt while creating the setting for an adventure, use a dungeon. However, despite opportunities for exploration and the combat-intensive nature of dungeons, don’t neglect to include chances for PCs to interact with NPCs such as dwarf strike teams, other adventuring parties, or weird denizens that are happier to talk than to fight.
+When in doubt while creating the setting for an adventure, use a dungeon. However, despite opportunities for exploration and the combat-intensive nature of dungeons, don’t neglect to include chances for PCs to interact with NPCs such as dwarf strike teams, other adventuring parties, or weird denizens that are happier to talk than to fight.
 
 and populate it. Rumors in some places speak of the Underdark, a subterranean world that is one enormous natural cavern complex running under the surface of entire continents.
 
@@ -3973,63 +3997,67 @@ Pits: Falling into a pit deals 1d6 points of damage per 10 feet of depth.
 
 Ranged Attack Traps: These traps deal whatever damage their ammunition normally would. A trap that fires longbow arrows, for example, deals 1d8 points of damage per hit. If a trap is constructed with a high strength rating, it has a correspon-
 
-ding bonus on damage. For example, a ranged attack trap (+4 Str Poison: Traps that employ poison are deadlier than their nonbonus) that fires shortspears could deal up to 1d8+4 points of damage per successful hit.
+ding bonus on damage. For example, a ranged attack trap (+4 Str bonus) that fires shortspears could deal up to 1d8+4 points of damage per successful hit.
 
-Melee Attack Traps: These traps deal the same damage as the melee weapons they “wield.” In the case of a falling stone block, you can assign any amount of bludgeoning damage you like, but remem- Some traps, such as a table covered with contact poison, simply ber that whoever resets the trap has to lift that stone back into place. A melee attack trap can be constructed with a built-in bonus on damage rolls, just as if the trap itself had a high Strength score. Pit Spikes: Treat spikes at the bottom of a pit as daggers, each
+Melee Attack Traps: These traps deal the same damage as the melee weapons they “wield.” In the case of a falling stone block, you can assign any amount of bludgeoning damage you like, but remember that whoever resets the trap has to lift that stone back into place. A melee attack trap can be constructed with a built-in bonus on damage rolls, just as if the trap itself had a high Strength score.
 
 Spell Traps: Spell traps produce the spell’s effect, as described in the appropriate entry in the Player’s Handbook. Like all spells, a spell trap that allows a saving throw has a save DC of 10 + spell level + caster’s relevant ability modifier.
 
-Magic Device Traps: These traps produce the effects of any Pit Bottom: If something other than spikes waits at the bottom spells included in their construction, as described in the appropriate entries in the Player’s Handbook. If the spell in a magic device trap allows a saving throw, its save DC is 10 + spell level × 1.5. Some spells make attack rolls instead.
+Magic Device Traps: These traps produce the effects of any spells included in their construction, as described in the appropriate entries in the Player’s Handbook. If the spell in a magic device trap allows a saving throw, its save DC is 10 + spell level × 1.5. Some spells make attack rolls instead.
 
-Special: Some traps have miscellaneous features that produce Touch Attack: This feature applies to any trap that needs only a special effects, such as drowning for a water trap or ability damage for poison. Saving throws and damage depend on the poison (see Table 8–3: Poisons, page 297) or are set by the builder, SAMPLE TRAPS as appropriate.
+Special: Some traps have miscellaneous features that produce special effects, such as drowning for a water trap or ability damage for poison. Saving throws and damage depend on the poison (see Table 8–3: Poisons, page 297) or are set by the builder, as appropriate.
 
 Miscellaneous Trap Features Some traps include optional features that can make them considerably more deadly. The most common such features are discussed below.
 
-Alchemical Item: Mechanical traps may incorporate alchemical devices or other special substances or items, such as tanglefoot bags, alchemist’s fire, thunderstones, and the like. Some such CR 1 Traps items mimic spell effects. For example, the effect of a tanglefoot Basic Arrow Trap: CR 1; mechanical; proximity trigger; bag is similar to that of an entangle spell, and the effect of a thunderstone is similar to that of a deafness spell. If the item mimics a spell effect, it increases the CR as shown on Table 3–13. Camouflaged Pit Trap: CR 1; mechanical; location trigger;
+Alchemical Item: Mechanical traps may incorporate alchemical devices or other special substances or items, such as tanglefoot bags, alchemist’s fire, thunderstones, and the like. Some such items mimic spell effects. For example, the effect of a tanglefoot bag is similar to that of an entangle spell, and the effect of a thunderstone is similar to that of a deafness spell. If the item mimics a spell effect, it increases the CR as shown on Table 3–13.
 
-Gas: With a gas trap, the danger is in the inhaled poison it delivers. Traps employing gas usually have the never miss and onset delay features (see below). Deeper Pit Trap: CR 1; mechanical; location trigger; manual
+Gas: With a gas trap, the danger is in the inhaled poison it delivers. Traps employing gas usually have the never miss and onset delay features (see below).
 
 Liquid: Any trap that involves a danger of drowning (such as a locked room filling with water or a patch of quicksand that characters can fall into) is in this category. Traps employing liquid usually have the never miss and onset delay features (see below).
 
-Multiple Target: Traps with this feature can affect more than Doorknob Smeared with Contact Poison: CR 1; mechanical; one character.
+Multiple Target: Traps with this feature can affect more than one character.
 
-Never Miss: When the entire dungeon wall moves to crush you, your quick reflexes won’t help, since the wall can’t possibly miss. A trap with this feature has neither an attack bonus nor a Fusillade of Darts: CR 1; mechanical; location trigger; manual saving throw to avoid, but it does have an onset delay (see below). Most traps involving liquid or gas are of the never miss variety.
+Never Miss: When the entire dungeon wall moves to crush you, your quick reflexes won’t help, since the wall can’t possibly miss. A trap with this feature has neither an attack bonus nor a saving throw to avoid, but it does have an onset delay (see below). Most traps involving liquid or gas are of the never miss variety.
 
-Onset Delay: An onset delay is the amount of time between when the trap is sprung and when it deals damage. A never miss Poison Dart Trap: CR 1; mechanical; location trigger; manual trap always has an onset delay.
+Onset Delay: An onset delay is the amount of time between when the trap is sprung and when it deals damage. A never miss trap always has an onset delay.
 
-VARIANT: WHAT DISABLING A DEVICE MEANS So a character makes her Disable Device check against a trap. What does go off again until someone repairs it using the Craft (trapmaking) skill. that success do to the trap? With this variant rule, the answer to that This repair costs 1d8×10% of the trap’s total construction cost. question depends on the amount by which the character beat the DC. Check the paragraph below that corresponds to the margin of success. trap (as above) or succeeded in adding or discovering a bypass
+Poison: Traps that employ poison are deadlier than their nonpoisonous counterparts, so they have correspondingly higher CRs. To determine the CR modifier for a given poison, consult Table 3–13 (page 74). Only injury, contact, and inhaled poisons are suitable for traps; ingested types are not.
 
-Check Result = DC +0–3: The next time the trigger would spring the element. This latter option enables characters to either get past the trap, it doesn’t. After that, however, the trigger operates normally, and trap without triggering it or avoid its effect, but the trap remains another Disable Device check is required to disarm it again. active. For example, a character who achieves this degree of success
+Some traps, such as a table covered with contact poison, simply deal the poison’s damage. Others, such as a poisoned arrow or sword blade, deal damage with ranged or melee attacks as well.
 
-Check Result = DC +4–6: The character messed up the trap’s work- on a Disable Device check could manage to prop open a springings. It won’t function again until it’s reset. If it’s a trap that resets loaded trap so that it can’t fire, or could notice the niche in the wall automatically, use the next result below. that provides refuge from the rolling boulder.
+Pit Spikes: Treat spikes at the bottom of a pit as daggers, each with a +10 attack bonus. The damage bonus for each spike is +1 per 10 feet of pit depth (to a maximum of +5). Each character who falls into the pit is attacked by 1d4 spikes. Pit spikes do not add to the average damage of the trap (see Average Damage, page 75).
 
-poisonous counterparts, so they have correspondingly higher CRs. To determine the CR modifier for a given poison, consult Table 3–13 (page 74). Only injury, contact, and inhaled poisons are suitable for traps; ingested types are not.
+Pit Bottom: If something other than spikes waits at the bottom of a pit, it’s best to treat that as a separate trap (see Multiple Traps, page 75) with a location trigger that activates on any significant impact, such as a falling character. Possibilities for pit bottom traps include acid, monsters, and water.
 
-deal the poison’s damage. Others, such as a poisoned arrow or sword blade, deal damage with ranged or melee attacks as well.
+Touch Attack: This feature applies to any trap that needs only a successful touch attack (melee or ranged) to hit.
 
-with a +10 attack bonus. The damage bonus for each spike is +1 per 10 feet of pit depth (to a maximum of +5). Each character who falls into the pit is attacked by 1d4 spikes. Pit spikes do not add to the average damage of the trap (see Average Damage, page 75).
-
-of a pit, it’s best to treat that as a separate trap (see Multiple Traps, page 75) with a location trigger that activates on any significant impact, such as a falling character. Possibilities for pit bottom traps include acid, monsters, and water.
-
-successful touch attack (melee or ranged) to hit.
+## SAMPLE TRAPS
 
 The following traps are suitable for protecting a dungeon, merchant guildhouse, or military complex. The costs listed for mechanical traps are market prices; those for magic traps are raw material costs. Caster level and class for the spells used to produce the trap effects are provided in the entries for magic device traps and spell traps. For all other spells used (in triggers, for example), the caster level is assumed to be the minimum required.
 
-manual reset; Atk +10 ranged (1d6/×3, arrow); Search DC 20; Disable Device DC 20. Market Price: 2,000 gp.
+CR 1 Traps
 
-manual reset; DC 20 Reflex save avoids; 10 ft. deep (1d6, fall); Search DC 24; Disable Device DC 20. Market Price: 1,800 gp.
+Basic Arrow Trap: CR 1; mechanical; proximity trigger; manual reset; Atk +10 ranged (1d6/×3, arrow); Search DC 20; Disable Device DC 20. Market Price: 2,000 gp.
 
-reset; hidden switch bypass (Search DC 25); DC 15 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Search DC 20; Disable Device DC 23. Market Price: 1,300 gp.
+Camouflaged Pit Trap: CR 1; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 10 ft. deep (1d6, fall); Search DC 24; Disable Device DC 20. Market Price: 1,800 gp.
 
-touch trigger (attached), manual reset; poison (carrion crawler brain juice, DC 13 Fortitude save resists, paralysis/0); Search DC 19; Disable Device DC 19. Market Price: 900 gp.
+Deeper Pit Trap: CR 1; mechanical; location trigger; manual reset; hidden switch bypass (Search DC 25); DC 15 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Search DC 20; Disable Device DC 23. Market Price: 1,300 gp.
 
-reset; Atk +10 ranged (1d4+1, dart); multiple targets (fires 1d4 darts at each target in two adjacent 5-ft. squares); Search DC 14; Disable Device DC 20. Market Price: 500 gp.
+Doorknob Smeared with Contact Poison: CR 1; mechanical; touch trigger (attached), manual reset; poison (carrion crawler brain juice, DC 13 Fortitude save resists, paralysis/0); Search DC 19; Disable Device DC 19. Market Price: 900 gp.
 
-reset; Atk +8 ranged (1d4 plus poison, dart); poison (bloodroot, DC
+Fusillade of Darts: CR 1; mechanical; location trigger; manual reset; Atk +10 ranged (1d4+1, dart); multiple targets (fires 1d4 darts at each target in two adjacent 5-ft. squares); Search DC 14; Disable Device DC 20. Market Price: 500 gp.
 
-Check Result = DC +7–9: The character really broke the trap. It won’t
+Poison Dart Trap: CR 1; mechanical; location trigger; manual reset; Atk +8 ranged (1d4 plus poison, dart); poison (bloodroot, DC
 
-Check Result = DC +10 or more: The character either broke the
+VARIANT: WHAT DISABLING A DEVICE MEANS So a character makes her Disable Device check against a trap. What does that success do to the trap? With this variant rule, the answer to that question depends on the amount by which the character beat the DC. Check the paragraph below that corresponds to the margin of success.
+
+Check Result = DC +0–3: The next time the trigger would spring the trap, it doesn’t. After that, however, the trigger operates normally, and another Disable Device check is required to disarm it again.
+
+Check Result = DC +4–6: The character messed up the trap’s workings. It won’t function again until it’s reset. If it’s a trap that resets automatically, use the next result below.
+
+Check Result = DC +7–9: The character really broke the trap. It won’t go off again until someone repairs it using the Craft (trapmaking) skill. This repair costs 1d8×10% of the trap’s total construction cost.
+
+Check Result = DC +10 or more: The character either broke the trap (as above) or succeeded in adding or discovering a bypass element. This latter option enables characters to either get past the trap without triggering it or avoid its effect, but the trap remains active. For example, a character who achieves this degree of success on a Disable Device check could manage to prop open a springloaded trap so that it can’t fire, or could notice the niche in the wall that provides refuge from the rolling boulder.
 
 12 Fortitude save resists, 0/1d4 Con plus 1d3 Wis); Search DC 20; Disable Device DC 18. Market Price: 700 gp.
 
@@ -6906,8 +6934,6 @@ Sample 10th-Level NPC Barbarian: Half-orc Bbn 10; CR 10; Medium humanoid (orc); 
 
 Table 4–12: NPC Barbarian
 
-Skill
-
 | Level | hp | AC | Melee | Ranged | F/R/W |
 | --- | --- | --- | --- | --- | --- |
 | 1st | 13 | 16 | +4 | +3 | +3/+2/+1 |
@@ -6948,15 +6974,7 @@ Starting Ability Scores: Str 10, Dex 13, Con 12, Int 14, Wis 8, Cha 15.
 
 Increased Ability Scores: 4th, Cha 16; 8th, Cha 17 (19); 12th, Cha 18 (20); 16th, Cha 19 (21); 17th, Cha 19 (23); 18th, Cha 19 (25); 20th, Cha 20 (26).
 
-Sample 15th-Level NPC Bard: Human Brd 15; CR 15; Medium humanoid; HD 15d6+15; hp 70; Init +5; Spd 30 ft.; AC 19, touch 14, flat-footed 18; Base Atk +11; Grp +11; Atk +14 melee (1d8+2/19–20, +2 longsword) or +13 ranged (1d8/19–20, masterwork light crossbow); Full Atk +14/+9/+4 melee (1d8+2/19–20, +2 longsword) or +13 ranged (1d8/19–20, masterwork light crossbow); SA —; SQ bardic knowledge 17, countersong 15/day, fascinate 15/day, inspire competence 15/day, inspire courage 15/day, inspire greatness 15/day, 80/6 +4 breastplate, amulet +3, ring +2, +4 melee, +2 ranged, gauntlets of ogre power +2, 3,000 gp 84/7 +5 breastplate, amulet +3, ring +3, +4 melee, +3 ranged, gauntlets +2, 17,000 gp 88/7 +5 breastplate, amulet +3, ring +3, +4 melee, +3 ranged, belt of giant Strength +6, gloves of Dexterity +2, 16,000 gp 92/7 As 19th level, except 66,000 gp
-
-song of freedom 15/day, suggestion; AL NE; SV Fort +6, Ref +10, Will +8; Str 10, Dex 13, Con 12, Int 14, Wis 8, Cha 20.
-
-Skills and Feats: Balance +3, Bluff +23, Decipher Script +20, Diplomacy +30, Gather Information +23, Intimidate +7, Jump +2, Perform +26, Sense Motive +17, Spellcraft +23, Tumble +19, Use Magic Device +5; Dodge, Improved Initiative, Mobility, Skill Focus (Diplomacy), Skill Focus (Perform), Skill Focus (Spellcraft), Weapon Focus (longsword).
-
-round, up to three creatures within 30 feet (including the bard, if desired) gain +2 Hit Dice (d10s that grant temporary hit points), a +2 competence bonus on attacks, and a +1 competence bonus on Fortitude saves. The effect lasts until 5 rounds after the creature can no longer hear the bard.
-
-Pts./
+Sample 15th-Level NPC Bard: Human Brd 15; CR 15; Medium humanoid; HD 15d6+15; hp 70; Init +5; Spd 30 ft.; AC 19, touch 14, flat-footed 18; Base Atk +11; Grp +11; Atk +14 melee (1d8+2/19–20, +2 longsword) or +13 ranged (1d8/19–20, masterwork light crossbow); Full Atk +14/+9/+4 melee (1d8+2/19–20, +2 longsword) or +13 ranged (1d8/19–20, masterwork light crossbow); SA —; SQ bardic knowledge 17, countersong 15/day, fascinate 15/day, inspire competence 15/day, inspire courage 15/day, inspire greatness 15/day, Skill Pts./
 
 | Feats | Gear |
 | --- | --- |
@@ -6978,8 +6996,15 @@ Pts./
 | 72/6 | +3 breastplate, amulet +2, ring +2, +3 melee, +1 ranged, |
 |  | 14,000 gp |
 | 76/6 | +3 breastplate, amulet +2, ring +2, +4 melee, +2 ranged, |
+|  | 25,000 gp |
+| 80/6 | +4 breastplate, amulet +3, ring +2, +4 melee, +2 ranged,<br>gauntlets of ogre power +2, 3,000 gp |
+| 84/7 | +5 breastplate, amulet +3, ring +3, +4 melee, +3 ranged,<br>gauntlets +2, 17,000 gp |
+| 88/7 | +5 breastplate, amulet +3, ring +3, +4 melee, +3 ranged, belt of<br>giant Strength +6, gloves of Dexterity +2, 16,000 gp |
+| 92/7<br>song of freedom 15/day, suggestion; AL NE; SV Fort +6, Ref +10, Will | As 19th level, except 66,000 gp |
 
-25,000 gp
++8; Str 10, Dex 13, Con 12, Int 14, Wis 8, Cha 20.
+
+Skills and Feats: Balance +3, Bluff +23, Decipher Script +20, Diplomacy +30, Gather Information +23, Intimidate +7, Jump +2, Perform +26, Sense Motive +17, Spellcraft +23, Tumble +19, Use Magic Device +5; Dodge, Improved Initiative, Mobility, Skill Focus (Diplomacy), Skill Focus (Perform), Skill Focus (Spellcraft), Weapon Focus (longsword).
 
 Countersong (Su): This bard can counter magical effects that depend on sound by making a Perform check for each round of countersong. Any creature within 30 feet of the bard who is affected by a sonic or language-dependent magical attack may use the bard’s Perform check result in place of his or her saving throw if desired. Countersong lasts for 10 rounds.
 
@@ -6989,7 +7014,7 @@ Inspire Competence (Su): An ally within 30 feet who can see and hear this bard g
 
 Inspire Courage (Su): Allies (including the bard) who can hear this bard receive a +3 morale bonus on saves against charm and fear effects and a +3 morale bonus on attack and weapon damage rolls. The effect lasts for 5 rounds after the ally can no longer hear the bard.
 
-Inspire Greatness (Su): After hearing this bard sing for a full
+Inspire Greatness (Su): After hearing this bard sing for a full round, up to three creatures within 30 feet (including the bard, if desired) gain +2 Hit Dice (d10s that grant temporary hit points), a +2 competence bonus on attacks, and a +1 competence bonus on Fortitude saves. The effect lasts until 5 rounds after the creature can no longer hear the bard.
 
 Table 4–13: NPC Bard
 
@@ -7828,23 +7853,15 @@ Skill Pts./ magical trap has a DC of at least 20, higher if it is well hidden. F
 
 Uncanny Dodge (Ex): This rogue can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to AC even when caught flat-footed.
 
-Small +1 shortbow); Full Atk +13/+8 melee (1d4/18–20, Small +1 rapier) or +13/+8 ranged (1d4/×3, Small +1 shortbow); SA sneak attack +5d6; SQ evasion, improved evasion, improved uncanny dodge, trapfinding, trap sense +3, uncanny dodge; AL N; SV Fort +4, Ref +11, Will +3; Str 10, Dex 19, Con 13, Int 14, Wis 10,
-
-allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw.
-
-Improved Evasion (Ex): This ability works like evasion, except that while this rogue still takes no damage on a successful Reflex save against spells such as fireball or a breath weapon, she now
-
 Possessions: Masterwork leather armor, masterwork buckler, masterwork dagger, masterwork shortbow, 10 normal arrows, 5 cold iron arrows, 5 silvered arrows, cloak of resistance +1, 6 potions of cure light wounds, 2 potions of neutralize poison, masterwork thieves’ tools.
 
-Sample 10th-Level NPC Rogue: Goblin Rog 10; CR 10; Small humanoid (goblinoid); HD 10d6+10; hp 47; Init +8; Spd 30 ft.; AC 21, touch 16, flat-footed 21; Base Atk +11; Grp +7; Atk +13 melee (1d4/18–20, Small +1 rapier) or +13 ranged (1d4/×3,
-
-Cha 6.
+Sample 10th-Level NPC Rogue: Goblin Rog 10; CR 10; Small humanoid (goblinoid); HD 10d6+10; hp 47; Init +8; Spd 30 ft.; AC 21, touch 16, flat-footed 21; Base Atk +11; Grp +7; Atk +13 melee (1d4/18–20, Small +1 rapier) or +13 ranged (1d4/×3, Small +1 shortbow); Full Atk +13/+8 melee (1d4/18–20, Small +1 rapier) or +13/+8 ranged (1d4/×3, Small +1 shortbow); SA sneak attack +5d6; SQ evasion, improved evasion, improved uncanny dodge, trapfinding, trap sense +3, uncanny dodge; AL N; SV Fort +4, Ref +11, Will +3; Str 10, Dex 19, Con 13, Int 14, Wis 10, Cha 6.
 
 Skills and Feats: Appraise +10, Balance +12, Disable Device +10, Hide +20, Jump +2, Listen +8, Move Silently +14, Open Lock +12, Ride (worg) +10, Search +8, Spot +6, Tumble +12, Use Magic Device +4; Dodge, Improved Initiative, Point Blank Shot, Weapon Finesse.
 
-Evasion (Ex): If this rogue is exposed to any effect that normally
+Evasion (Ex): If this rogue is exposed to any effect that normally allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw.
 
-takes only half damage on a failed save.
+Improved Evasion (Ex): This ability works like evasion, except that while this rogue still takes no damage on a successful Reflex save against spells such as fireball or a breath weapon, she now takes only half damage on a failed save.
 
 Improved Uncanny Dodge (Ex): This rogue cannot be flanked except by a rogue of at least 14th level.
 
@@ -8326,11 +8343,13 @@ Once you have a fictional game world and an adventure for the characters to star
 
 You will know you have succeeded when the players ask you increasingly probing questions, questions not just of the depth of “What’s beyond those woods?” but such as “If the rangers around the wood keep such a close watch on the edges of the
 
-forest, how can the orc raiders keep attacking the nearby vil- BEGINNING THE CAMPAIGN lages without warning?” When the players ask questions of that sort, they’re thinking in character. Don’t ever answer such a question with “Because I said so” or “Because I’m the DM.” Doing that encourages metagame thinking (see page 11). Either provide an answer, or ask how the character is going to go about finding out.
+forest, how can the orc raiders keep attacking the nearby villages without warning?” When the players ask questions of that sort, they’re thinking in character. Don’t ever answer such a question with “Because I said so” or “Because I’m the DM.” Doing that encourages metagame thinking (see page 11). Either provide an answer, or ask how the character is going to go about finding out.
 
-Occasionally, a player will see a loophole or inconsistency in what you have created. Use such an observation to your advan- A great moment in any DM’s career is when the players begin to tage rather than admitting that you’ve made a mistake. Make the quest for the answer a part of the adventure. When the players discover that the leader of the rangers is taking bribes from the orcs to look the other way, they will feel rewarded for asking the right questions, and they will trust the verisimilitude of your world that much more.
+Occasionally, a player will see a loophole or inconsistency in what you have created. Use such an observation to your advantage rather than admitting that you’ve made a mistake. Make the quest for the answer a part of the adventure. When the players discover that the leader of the rangers is taking bribes from the orcs to look the other way, they will feel rewarded for asking the right questions, and they will trust the verisimilitude of your world that much more.
 
-THEBringingADVENTURINGthe group of adventurersPARTY(the party) together can be a MAINTAINING A CAMPAIGN challenge. Not for the players—they are all sitting around the table—but for the characters. What brings such a disparate group of races and professions together and makes them a team that goes on adventures together? The objective when answering this question is to avoid the dissatisfaction players feel when they sense that they are adventuring with their comrades only because these folks are the other PCs. One way to prevent this feeling is to have the players create their characters together CONTEXT and put the burden of determining how they have come together on them before the first adventure ever starts. Here are a few other suggestions. Consistency: The way to make your campaign consistent is to
+## THE ADVENTURING PARTY
+
+Bringing the group of adventurers (the party) together can be a challenge. Not for the players—they are all sitting around the table—but for the characters. What brings such a disparate group of races and professions together and makes them a team that goes on adventures together? The objective when answering this question is to avoid the dissatisfaction players feel when they sense that they are adventuring with their comrades only because these folks are the other PCs. One way to prevent this feeling is to have the players create their characters together and put the burden of determining how they have come together on them before the first adventure ever starts. Here are a few other suggestions.
 
 Happenstance: The first adventure is set up so that someone is putting out a call for mercenaries or adventurers to do some task, and the characters are the men and women who happened to answer the call. Alternatively, all the characters meet and discover that they are headed to the same place.
 
@@ -8338,9 +8357,27 @@ History: The characters are lifelong friends who have met in the past. Despite t
 
 Mutual Acquaintances: The characters don’t start as friends but are introduced as trusted friends of mutual friends.
 
-Outside Intervention: The characters are called together by Calendars and Timekeeping: Keep close track of time. Track an outside force—someone with authority enough to get them to do as she says—and are commanded to work together, at least on the first adventure.
+Outside Intervention: The characters are called together by an outside force—someone with authority enough to get them to do as she says—and are commanded to work together, at least on the first adventure.
 
 The Cliché: The characters all meet in a tavern over mugs of ale and decide to work together.
+
+## BEGINNING THE CAMPAIGN
+
+Start small. Set the first adventure in whatever locale you desire, give the players the information they need for that adventure, and let them know just a little about the surrounding area. Later, you can expand on this information, or the PCs can explore and find out more firsthand. With each successive playing session, give the players a little more information about the campaign setting. Slowly, it will blossom before them into what seems to be a real world.
+
+A great moment in any DM’s career is when the players begin to refer to places and people you have created in the campaign as if they were real: “They’d never let you get away with that in the City of Greyhawk!” “I wonder what Lord Nosh is up to these days? He was looking for an apprentice when we saw him last.” When those sorts of comments start to flow, you can bask in the glow of a successful campaign.
+
+# MAINTAINING A CAMPAIGN
+
+Once it’s going, maintaining a campaign becomes as much work as preparing adventures. Keep track of everything that happens, everything that you tell the players about the setting, and work to make it all into a fully actualized world. Build each adventure upon those that came before. Learn from what’s happened—both the good and the bad.
+
+## CONTEXT
+
+The most important facet of a campaign is a context in which you can set adventures and players can place their characters.
+
+Consistency: The way to make your campaign consistent is to keep accurate notes. If the Inn of the Blue Boar had a creaky door when the PCs visit the place, make sure it has a creaky door when they return (unless you have a reason for why it doesn’t creak anymore). Once the players notice consistent details (minor ones, such as the creaking door, or major ones, such as a high priestess’s name), they begin to feel that the world you have created is a real place. Keep a notebook or binder with all your notes for the campaign, so that everything is at your fingertips during a game session. If a player asks for the name of the place that someone her character met said was under siege, you should have the answer for her.
+
+Calendars and Timekeeping: Keep close track of time. Track the passing of each season so you can describe the weather. Mark the coming and going of holy days and other dates of importance. This practice helps you organizationally, as well as encouraging you to establish a calendar for your setting. It is another way to give your world verisimilitude.
 
 VARIANT: UPKEEP Instead of worrying about meal prices, lodging, replacing torn clothing, and other miscellaneous costs, as well as to represent the kinds of costs that turn up in daily life that aren’t reflected on the tables in Chapter 7 of the Player’s Handbook, you can require each player to pay a monthly upkeep cost based on the lifestyle of the character.
 
@@ -8350,21 +8387,7 @@ From most modest to priciest, the levels of upkeep are selfsufficient, meager, p
 
 Self-Sufficient: Cost 2 gp per month. Even if you own your home (or live with someone else), raise your own food, make your own clothes, and so on, you occasionally need to purchase a new pair of shoes, pay a road toll, or buy staples such as salt. Common laborers earn about 3 gp per month, so they usually have to be self-sufficient just to survive.
 
-Meager: Cost 5 gp per month. A meager upkeep assumes that you
-
-Start small. Set the first adventure in whatever locale you desire, give the players the information they need for that adventure, and let them know just a little about the surrounding area. Later, you can expand on this information, or the PCs can explore and find out more firsthand. With each successive playing session, give the players a little more information about the campaign setting. Slowly, it will blossom before them into what seems to be a real world.
-
-refer to places and people you have created in the campaign as if they were real: “They’d never let you get away with that in the City of Greyhawk!” “I wonder what Lord Nosh is up to these days? He was looking for an apprentice when we saw him last.” When those sorts of comments start to flow, you can bask in the glow of a successful campaign.
-
-Once it’s going, maintaining a campaign becomes as much work as preparing adventures. Keep track of everything that happens, everything that you tell the players about the setting, and work to make it all into a fully actualized world. Build each adventure upon those that came before. Learn from what’s happened—both the good and the bad.
-
-The most important facet of a campaign is a context in which you can set adventures and players can place their characters.
-
-keep accurate notes. If the Inn of the Blue Boar had a creaky door when the PCs visit the place, make sure it has a creaky door when they return (unless you have a reason for why it doesn’t creak anymore). Once the players notice consistent details (minor ones, such as the creaking door, or major ones, such as a high priestess’s name), they begin to feel that the world you have created is a real place. Keep a notebook or binder with all your notes for the campaign, so that everything is at your fingertips during a game session. If a player asks for the name of the place that someone her character met said was under siege, you should have the answer for her.
-
-the passing of each season so you can describe the weather. Mark the coming and going of holy days and other dates of importance. This practice helps you organizationally, as well as encouraging you to establish a calendar for your setting. It is another way to give your world verisimilitude.
-
-eat little (or hunt and gather a fair amount of your food in the wild) and sleep in flophouses and occasionally in the street or in the wild.
+Meager: Cost 5 gp per month. A meager upkeep assumes that you eat little (or hunt and gather a fair amount of your food in the wild) and sleep in flophouses and occasionally in the street or in the wild.
 
 Poor: Cost 12 gp per month. Poor upkeep means providing for yourself from the most basic of travelers’ accommodations, which are nevertheless better than living on the street or in the woods.
 
@@ -9955,6 +9978,7 @@ Hades has the following traits.
 
 - Divinely morphic. Entities of at least lesser deity status can alter Hades, though few deities care to reign in Hades. The Gray Waste has the alterable morphic trait for less powerful creatures; Hades responds normally to spells and physical effort.
 - Strongly evil-aligned.
+
 - Entrapping. This is a special trait unique to Hades (although Elysium has a similar entrapping trait). A nonoutsider in Hades experiences increasing apathy and despair while there. Colors become grayer and less vivid, sounds duller, and even the demeanor of companions seems to be more hateful. At the conclusion of every week spent in Hades, any nonoutsider must succeed on a Will saving throw (DC 10 + the number of consecutive weeks in Hades). Failure indicates that the individual has fallen entirely under the control of the plane, becoming a petitioner of Hades.
 
 Travelers entrapped by the inherent evil of Hades cannot leave the plane of their own volition and have no desire to do so. Memories of any previous life fade into nothingness, and it takes a wish or miracle spell to return such characters to normal.
@@ -17144,6 +17168,7 @@ Robe of Stars: This garment is typically black or dark blue and embroidered with
 
 - It enables its wearer to travel physically to the Astral Plane, along with all that she is wearing or carrying.
 - It gives its wearer a +1 luck bonus on all saving throws.
+
 - Its wearer can use up to six of the embroidered stars on the chest portion of the robe as +5 shuriken. The robe grants its wearer proficiency with such weapons. Each shuriken disappears after it is used.
 
 Strong varied; CL 15th; Craft Wondrous Item, magic missile, astral projection or plane shift; Price 58,000 gp; Weight 1 lb.
@@ -18161,7 +18186,15 @@ turning, they serve the wielder as if called by a summon monster V spell cast at
 
 The Shield of Prator: A hero of old, the paladin Prator bore this relic in many a valiant battle. The Shield of Prator disappeared when Prator fell in the Battle of the Three Hells, although it has reportedly surfaced briefly from time to time since then. This +5 large shield, emblazoned with the symbol of the sun, allows the wielder to cast spells as if she were a 20th-level paladin with a Wisdom score of 20. The spells gained are cumulative with any existing spells per day that the character might have, even if she’s already a paladin. The Shield of Prator also grants spell resistance 15 to its wielder. It absorbs the first 10 points of damage from any energy attack (fire, cold, acid, electricity, or sonic). In return for all this, once per year the shield’s owner must undertake a quest (no saving throw to avoid) at the behest of a lawful good deity. A character who is evil or chaotic (LE, NE, CE, CN, CG) gains four negative levels if she attempts to use this artifact. Although these negative levels never results in actual level loss, they remain as long as the shield is in hand and cannot be overcome in any way (including restoration spells). The negative levels disappear when the shield is stowed or leaves the wearer’s possession.
 
-The Sword of Kas: The vampire Kas was the dreaded lieutenant of Vecna. He used this mighty blade, created by his master, to betray and attack the archlich, cutting off his hand and eye in a
+The Sword of Kas: The vampire Kas was the dreaded lieutenant of Vecna. He used this mighty blade, created by his master, to betray and attack the archlich, cutting off his hand and eye in a terrible battle before Vecna destroyed him. Only his sword survived, and it is said to forever seek vengeance against Vecna. The Sword of Kas is a +6 unholy keen vorpal longsword. It grants the wielder a +10 enhancement bonus to Strength. The sword is intelligent (Int 15, Wis 13, Cha 16, Ego 34) and chaotic evil. It can be used to cast the following spells, once per day each: call lightning (10d6 points of damage, Reflex DC 14 half), blasphemy, and unhallow. Once per week it can be used to slay living.
+
+# CREATING MAGIC ITEMS
+
+To create magic items, spellcasters use special feats. They invest time, money, and their own personal energy (in the form of experience points) in an item’s creation. For details on creating the different types of magic items, see the appropriate section below as well as the information on item creation feats in Chapter 5: Feats, in the Player’s Handbook.
+
+Note that all items have prerequisites in their descriptions. These prerequisites must be met for the item to be created. Most of the time, they take the form of spells that must be known by the item’s creator (although access through another magic item or spellcaster is allowed).
+
+While item creation costs are handled in detail elsewhere, note that normally the two primary factors are the caster level of the creator and the level of the spell or spells put into the item. A creator can create an item at a lower caster level than her own, but never lower than the minimum level needed to cast the needed spell. For example, a 15th-level wizard could craft a wand of fireball at 10th caster level, or even as low as 5th level (the minimum caster level for fireball, a 3rd-level spell), but no lower. If she did this, the fireball would in all ways be treated as if the caster was of the lower specified level (for damage, range, and so on). Using metamagic feats, a caster can place spells in items at a higher level than normal. For example, a caster could heighten a spell’s level to
 
 BEHIND THE CURTAIN: MAGIC ITEM GOLD PIECE VALUES Many factors must be considered when determining the price of magic items you invent. The easiest way to come up with a price is to match the new item to an item priced in this chapter and use its price as a guide. Otherwise, use the guidelines summarized on Table 7–33: Estimating Magic Item Gold Piece Values.
 
@@ -18175,19 +18208,11 @@ Other Considerations: Once you have a final cost figure, reduce that number if e
 
 —Item Requires Skill to Use: Some items require a specific skill (such as Perform for a musical instrument) to get them to function. This factor should reduce the cost about 10%.
 
-terrible battle before Vecna destroyed him. Only his sword survived, and it is said to forever seek vengeance against Vecna. The Sword of Kas is a +6 unholy keen vorpal longsword. It grants the wielder a +10 enhancement bonus to Strength. The sword is intelligent (Int 15, Wis 13, Cha 16, Ego 34) and chaotic evil. It can be used to cast the following spells, once per day each: call lightning (10d6 points of damage, Reflex DC 14 half), blasphemy, and unhallow. Once per week it can be used to slay living.
-
-# CREATING MAGIC ITEMS
-
-To create magic items, spellcasters use special feats. They invest time, money, and their own personal energy (in the form of experience points) in an item’s creation. For details on creating the different types of magic items, see the appropriate section below as well as the information on item creation feats in Chapter 5: Feats, in the Player’s Handbook.
-
-Note that all items have prerequisites in their descriptions. These prerequisites must be met for the item to be created. Most of the time, they take the form of spells that must be known by the item’s creator (although access through another magic item or spellcaster is allowed).
-
-While item creation costs are handled in detail elsewhere, note that normally the two primary factors are the caster level of the creator and the level of the spell or spells put into the item. A creator can create an item at a lower caster level than her own, but never lower than the minimum level needed to cast the needed spell. For example, a 15th-level wizard could craft a wand of fireball at 10th caster level, or even as low as 5th level (the minimum caster level for fireball, a 3rd-level spell), but no lower. If she did this, the fireball would in all ways be treated as if the caster was of the lower specified level (for damage, range, and so on). Using metamagic feats, a caster can place spells in items at a higher level than normal. For example, a caster could heighten a spell’s level to
-
 —Item Requires Specific Class or Alignment to Use: Even more restrictive than requiring a skill, this limitation cuts the cost by 30%. Prices presented in the magic item descriptions in this book (the gold piece value following the item’s caster level) are the market value, which is generally twice what it costs the creator to make the item.
 
-Since different classes get access to certain spells at different levels, the prices for two characters to make the same item might actually be different. Take hold person, for example. A cleric casts it as a 2nd-level spell, so a cleric-created wand of hold person costs 2 (2ndlevel spell) × 3 (3rd-level caster) × 750 gp, divided in half, or 2,250 gp. However, a wizard casts hold person as a 3rd-level spell, so her wand costs 3 (3rd-level spell) × 5 (5th-level caster) × 750 gp, divided in half, or 5,625 gp. A sorcerer also casts hold person as a 3rd-level spell, but he doesn’t get the spell until 6th level, so his wand costs 3 (3rd-level spell) × 6 (6th-level caster) × 750 gp, divided in half, or 6,750 gp. The wand is only worth two times what the caster of lowest possible level (in this case, the cleric) can make it for, however, so the market price of a wand of hold person is 4,500 gp, no matter who makes it. You’ll notice, however, that not all the items presented here adhere to these formulas directly. The reasons for this are several. First and foremost, these few formulas aren’t enough to truly gauge the exact differences between, say, a ring of fire resistance and boots of speed—two very dissimilar items. Each of the magic items presented here was examined and modified based on its actual worth. The formulas only provide a starting point. The pricing of scrolls assumes that, whenever possible, a wizard or cleric created it. Potions and wands follow the formulas exactly. Staffs follow the formulas closely, and other items require at least some DM judgment calls. Use good sense when assigning prices, using the items in this book as examples.
+Since different classes get access to certain spells at different levels, the prices for two characters to make the same item might actually be different. Take hold person, for example. A cleric casts it as a 2nd-level spell, so a cleric-created wand of hold person costs 2 (2ndlevel spell) × 3 (3rd-level caster) × 750 gp, divided in half, or 2,250 gp. However, a wizard casts hold person as a 3rd-level spell, so her wand costs 3 (3rd-level spell) × 5 (5th-level caster) × 750 gp, divided in half, or 5,625 gp. A sorcerer also casts hold person as a 3rd-level spell, but he doesn’t get the spell until 6th level, so his wand costs 3 (3rd-level spell) × 6 (6th-level caster) × 750 gp, divided in half, or 6,750 gp. The wand is only worth two times what the caster of lowest possible level (in this case, the cleric) can make it for, however, so the market price of a wand of hold person is 4,500 gp, no matter who makes it.
+
+You’ll notice, however, that not all the items presented here adhere to these formulas directly. The reasons for this are several. First and foremost, these few formulas aren’t enough to truly gauge the exact differences between, say, a ring of fire resistance and boots of speed—two very dissimilar items. Each of the magic items presented here was examined and modified based on its actual worth. The formulas only provide a starting point. The pricing of scrolls assumes that, whenever possible, a wizard or cleric created it. Potions and wands follow the formulas exactly. Staffs follow the formulas closely, and other items require at least some DM judgment calls. Use good sense when assigning prices, using the items in this book as examples.
 
 increase its effectiveness, or quicken a spell to allow it to be used as a free action, placing it within an item at the higher metamagic level. See Chapter 5: Feats in the Player’s Handbook for more on metamagic feats.
 
@@ -18506,7 +18531,7 @@ Base Magic Supplies and XP Cost to Craft a Wand (By Crafter’s Class)
 | 4th | 10,500 gp | 12,000 gp | 15,000 gp | 10,500 gp |
 |  | +840 XP | +960 XP | +1,200 XP | +840 XP |
 
-The creator must have prepared the spell to be stored (or must know the spell, in the case of a sorcerer or bard) and must provide any focuses the spell requires. Fifty of each needed material component are required, one for each charge. If casting the spell would reduce the caster’s XP total, she pays the cost (multiplied by 50) upon beginning the wand in addition to the XP cost for making the wand itself. Likewise, material components are consumed when she begins working, but focuses are not. (A focus Crafting a wondrous item requires one day for each 1,000 gp of used in creating a wand can be reused.) The act of working on the wand triggers the prepared spell, making it unavailable for casting Item Creation Feat Required: Craft Wondrous Item. during each day devoted to the wand’s creation. (That is, that spell slot is expended from her currently prepared spells, just as if it had INTELLIGENT ITEM CREATION been cast.)
+The creator must have prepared the spell to be stored (or must know the spell, in the case of a sorcerer or bard) and must provide any focuses the spell requires. Fifty of each needed material component are required, one for each charge. If casting the spell would reduce the caster’s XP total, she pays the cost (multiplied by 50) upon beginning the wand in addition to the XP cost for making the wand itself. Likewise, material components are consumed when she begins working, but focuses are not. (A focus used in creating a wand can be reused.) The act of working on the wand triggers the prepared spell, making it unavailable for casting during each day devoted to the wand’s creation. (That is, that spell slot is expended from her currently prepared spells, just as if it had been cast.)
 
 Crafting a wand requires one day per each 1,000 gp of the base price. A wand of stoneskin and a wand of charm monster each take twenty-one days to create.
 
@@ -18514,25 +18539,29 @@ Item Creation Feat Required: Craft Wand.
 
 ## CREATING WONDROUS ITEMS
 
-To create a wondrous item, a character usually needs some sort of equipment or tools to work on the item. She also needs a supply of ADDING NEW ABILITIES materials, the most obvious being the item itself or the pieces of the item to be assembled. The cost for the materials is subsumed in the cost for creating the item. Wondrous item costs are difficult to formularize. Refer to Table 7–33 on page 285 and use the item prices in this chapter as a guideline. Creating an item costs half the market value listed.
+To create a wondrous item, a character usually needs some sort of equipment or tools to work on the item. She also needs a supply of materials, the most obvious being the item itself or the pieces of the item to be assembled. The cost for the materials is subsumed in the cost for creating the item. Wondrous item costs are difficult to formularize. Refer to Table 7–33 on page 285 and use the item prices in this chapter as a guideline. Creating an item costs half the market value listed.
 
 If spells are involved in the prerequisites for making the item, the creator must have prepared the spells to be cast (or must know the spells, in the case of a sorcerer or bard) but need not provide any material components or focuses the spells require, nor are any XP costs inherent in a prerequisite spell incurred in the creation of the item. The act of working on the item triggers the prepared spells, making them unavailable for casting during each day of the item’s creation. (That is, those spell slots are expended from his currently prepared spells, just as if they had been cast.)
 
-Creating some items may entail other prerequisites beyond or other than spellcasting. See the individual descriptions beginning
+Creating some items may entail other prerequisites beyond or other than spellcasting. See the individual descriptions beginning on page 246 for details.
+
+Crafting a wondrous item requires one day for each 1,000 gp of the base price.
+
+Item Creation Feat Required: Craft Wondrous Item.
+
+## INTELLIGENT ITEM CREATION
+
+To create an intelligent item, a character must have a caster level of 15th or higher. Time and creation cost are based on the normal item creation rules, with the market price values on Table 7–30: Item Intelligence, Wisdom, Charisma, and Capabilities (page 269) treated as additions to time, gp cost, and XP cost. The item’s alignment is the same as its creator’s. Determine other features randomly, following the guidelines in the relevant sections of this chapter.
+
+## ADDING NEW ABILITIES
 
 A creator can add new magical abilities to a magic item with no restrictions. The cost to do this is the same as if the item was not magical. Thus, a +1 longsword can be made into a +2 vorpal longsword, with the cost to create it being equal to that of a +2 vorpal sword minus the cost of a +1 sword.
 
 If the item is one that occupies a specific place on a character’s body (see Magic Items on the Body, page 214), the cost of adding any additional ability to that item increases by 50%. For example, if a character adds the power to confer invisibility to her ring of protection +2, the cost of adding this ability is the same as for creating a ring of invisibility multiplied by 1.5.
 
-on page 246 for details.
-
-the base price.
-
-To create an intelligent item, a character must have a caster level of 15th or higher. Time and creation cost are based on the normal item creation rules, with the market price values on Table 7–30: Item Intelligence, Wisdom, Charisma, and Capabilities (page 269) treated as additions to time, gp cost, and XP cost. The item’s alignment is the same as its creator’s. Determine other features randomly, following the guidelines in the relevant sections of this chapter.
-
 BEHIND THE CURTAIN: BODY SLOT AFFINITIES A character who already has winged boots wants the haste effect provided by boots of speed. The player asks, “Can I make a hat of speed instead?” What’s your answer?
 
-The question comes up with some frequency because some parts of the body can accommodate many more kinds of magic items than others. Almost every character gets a magic cloak of some kind early in her career, even if it’s a simple cloak of resistance +1. But magic vests are few in number, and almost all the magic robes are too expensive for low-level characters. Characters who have “empty” spaces on their bodies are naturally eager to fill them with useful items that would ordi- necklace, periapt, scarab narily go in spots where they already have magic.
+The question comes up with some frequency because some parts of the body can accommodate many more kinds of magic items than others. Almost every character gets a magic cloak of some kind early in her career, even if it’s a simple cloak of resistance +1. But magic vests are few in number, and almost all the magic robes are too expensive for low-level characters. Characters who have “empty” spaces on their bodies are naturally eager to fill them with useful items that would ordinarily go in spots where they already have magic.
 
 Some magic items strain credulity if they’re placed in an unusual location on the body. It’s much easier to imagine gauntlets of ogre power than goggles of ogre power. Other changes seem straightforward enough; for instance, a cloak of blending makes just as much sense as a robe of blending.
 
@@ -18540,15 +18569,28 @@ Each location on the body, or body slot, has one or more affinities: a word or p
 
 You can use the affinities in the list below to guide your decisions on which magic items you’ll allow in which body slots. And when you design your own magic items, the affinities give you some guidance for what form a particular item should take.
 
-Some body slots have different affinities for different specific
+Some body slots have different affinities for different specific items. Gloves and gauntlets occupy the same body slot, for example, but have the affinities of quickness and destructive power respectively.
 
-items. Gloves and gauntlets occupy the same body slot, for example, but have the affinities of quickness and destructive power respectively.
+| Body Slot | Affinity |
+| --- | --- |
+| Headband, helmet | Mental improvement, ranged attacks |
+| Hat | Interaction |
+| Phylactery | Morale, alignment |
+| Eye lenses, goggles | Vision |
+| Cloak, cape, mantle | Transformation, protection |
+| Amulet, brooch, medallion,<br>necklace, periapt, scarab | Protection, discernment |
+| Robe | Multiple effects |
+| Shirt | Physical improvement |
+| Vest, vestment | Class ability improvement |
+| Bracers | Combat |
+| Bracelets | Allies |
+| Gloves | Quickness |
+| Gauntlets | Destructive power |
+| Belt | Physical improvement |
+| Boots | Movement |
+| Wondrous items that don’t<br>slot should cost 50% more than wondrous items that match the<br>affinity. Compare the boots of teleportation with the helm of teleporta-<br>tion. Unless you are intentionally aiming for a truly oddball game,<br>avoid patently absurd combinations such as eyeglasses of giant | match the affinity for a particular body |
 
-Body Slot Affinity Headband, helmet Mental improvement, ranged attacks Hat Interaction Phylactery Morale, alignment Eye lenses, goggles Vision Cloak, cape, mantle Transformation, protection Amulet, brooch, medallion, Protection, discernment
-
-Robe Multiple effects Shirt Physical improvement Vest, vestment Class ability improvement Bracers Combat Bracelets Allies Gloves Quickness Gauntlets Destructive power Belt Physical improvement Boots Movement
-
-Wondrous items that don’t match the affinity for a particular body slot should cost 50% more than wondrous items that match the affinity. Compare the boots of teleportation with the helm of teleportation. Unless you are intentionally aiming for a truly oddball game, avoid patently absurd combinations such as eyeglasses of giant Strength at any price.
+Strength at any price.
 
 his chapter has three parts: Special Abilities, Condition Summary, and The Environment. Throughout the game, you’ll find references to special abilities of all kinds—rays of energy, life-numbing touches, and the ability to become insubstantial, to name a few. This section identifies the most significant abilities and provides details on how to use them and what they look like.
 
@@ -19551,59 +19593,92 @@ NPC 124 structure (of an adventure) 44 role in society 132 style of play 7 speci
 
 Behind the Curtain: Experience Points......................................................41 Behind the Curtain: When a PC Falls Behind..........................................42 One Hundred Adventure Ideas.....................................................................44 Adventure Writer’s Checklist ........................................................................46 Behind the Curtain: Treasure Values...........................................................54 Behind the Curtain: Why Dungeons?.........................................................58 Walls, Doors, and Detect Spells.......................................................................60 Behind the Curtain: Traps...............................................................................67 Variant: What Disabling a Device Means...................................................70 Variant: Upkeep...............................................................................................130 Behind the Curtain: How Real Is Your Fantasy?...................................136 Variant: No Sidebars for Variant Rules.....................................................171 Behind the Curtain: Why Mess around with Character Classes?....175 Behind the Curtain: A Limit to Attacks and Saves...............................207 Behind the Curtain: Building an Epic Progression..............................210 Variant: New Magic Items............................................................................214 Behind the Curtain: Putting Cursed Items in Your Game.................274 Behind the Curtain: Magic Item Gold Piece Vaules ............................282 Behind the Curtain: Special Weapons Materials...................................283 Behind the Curtain: Body Slot Affinities.................................................288 Variant: Separate Ability Loss......................................................................290 Variant: Nonmagical Psionics......................................................................297 Variant: Less Lethal Falls...............................................................................303
 
-| traps 67–76, 82 | types of 55 | walls and gates (urban) 99 | Wee Jas 143 |
-| --- | --- | --- | --- |
-| Challenge Rating of 75<br>cost 75<br>designing 74<br>elements of 68<br>magic 67<br>mechanical 67<br>sample 70–74<br>treasure 51<br>building 53<br>for cohorts 105<br>custom 54<br>per encounter 51<br>magic items as 56, 212<br>monsters with 51 | wizards and 54<br>trees (terrain feature) 87<br>tremorsense 299<br>trench (terrain feature) 91<br>tribe (political system) 140<br>trigger (trap element) 68<br>turn resistance 299<br>undergrowth (terrain feature) 87<br>underwater combat 92, 93<br>upkeep 130<br>upper class 142<br>urban encounters 101<br>use activated items 213<br>Vecna 143 | wandering monsters 77<br>wands, magic 211, 245–246<br>activation 245<br>creating 287<br>war 133<br>warrior (NPC class) 109<br>water dangers 304<br>wealth by level 135<br>weapon size and damage 28<br>weapons, magic 211, 221–229<br>creating 285<br>and critical hits 222<br>hardness and hit points 222<br>light generation 221 | weight (of magic items) 215<br>wilderness adventures 86<br>wilderness encounters, random<br>95–98<br>wind effects 95<br>windstorm 94<br>witch (variant spell list) 175<br>wizard, epic 209<br>NPC 124<br>role in society 132<br>wizards and treasure 54<br>wondrous items 211, 246–268<br>creating 288<br>world-building 135 |
-| NPCs with 55<br>other 55<br>random 53 | villains 104<br>walls (in dungeons) 59<br>and detect spells 60 | for unusually sized creatures<br>223<br>weather 93 | yellow mold 76<br>Yondalla 143<br>Ysgard 148 |
-| List of Numbered Tables | Table 4–5: The | Expert..................................109 Table 7–1: | Random Magic Item |
-| Table 2–1: Maneuverability..........................20 | Table 4–6: The | Warrior................................110 | Generation ............................216 |
-| Table 2–2: Increasing Weapon | Table 4–7: Random NPC | Alignment......110 Table 7–2: | Armor and Shields ..................216 |
-| Damage by Size ......................28 | Table 4–8: Random NPC | Class ................110 Table 7–3: | Random Armor Type ..............216 |
-| Table 2–3: Decreasing Weapon | Table 4–9: Good NPC Race | or Kind........111 Table 7–4: | Random Shield Type ..............216 |
-| Damage by Size ......................28 | Table 4–10: Neutral NPC | Race Table 7–5: | Armor Special Abilities ..........217 |
-| Table 2–4: Creature Sizes..............................29 | or | Kind..................................111 Table 7–6: | Shield Special Abilities ..........218 |
-| Table 2–5: Difficulty Class Examples........31 | Table 4–11: Evil NPC Race | or Kind ........112 Table 7–7: | Specific Armors ........................220 |
-| Table 2–6: Experience Point Awards<br>(Single Monster)....................38 | Table 4–12: NPC<br>Table 4–13: NPC | Barbarian........................113 Table 7–8:<br>Bard..................................114 Table 7–9: | Specific Shields ........................221<br>Weapons......................................222 |
-| Table 3–1: Encounter Numbers..................49 | Table 4–14: NPC Cleric | ..............................115 Table 7–10: | Weapon Type |
-| Table 3–2: Encounter Difficulty ................49 | Table 4–15: NPC Druid | ..............................116 | Determination....................222 |
-| Table 3–3: Treasure Values<br>per Encounter ........................51 | Table 4–16: NPC Fighter<br>Table 4–17: NPC Monk | ............................117 Table 7–11:<br>..............................119 | Common Melee<br>Weapons ..............................222 |
-| Table 3–4: Average Treasure Results..........51 | Table 4–18: NPC Paladin | ............................120 Table 7–12: | Uncommon Weapons ..........222 |
-| Table 3–5: Treasure..........................................52 | Table 4–19: NPC Ranger | ............................122 Table 7–13: | Common Ranged |
-| Table 3–6: Gems ..............................................55 | Table 4–20: NPC | Rogue..............................123 | Weapons ..............................223 |
-| Table 3–7: Art Objects....................................55 | Table 4–21: NPC | Sorcerer..........................125 Table 7–14: | Melee Weapon |
-| Table 3–8: Mundane Items ..........................56 | Table 4–22: NPC Wizard | ............................126 | Special Abilities ................223 |
-| Table 3–9: Walls ..............................................60 | Table 4–23: NPC Gear | Value......................127 Table 7–15: | Ranged Weapon |
-| Table 3–10: Doors............................................61 | Table 4–24: One Hundred | Traits..............128 | Special Abilities ................223 |
-| Table 3–11: Major Features and | Table 5–1: Character Wealth | by Level....135 Table 7–16: | Specific Weapons..................227 |
-| Furnishings............................65 | Table 5–2: Random Town | Generation....137 Table 7–17: | Potions and Oils ....................230 |
-| Table 3–12: Minor Features and | Table 5–3: Asian | Weapons..........................145 Table 7–18: | Rings..........................................231 |
-| Furnishings............................66 | Table 5–4: Renaissance | Weapons ............145 Table 7–19: | Rods............................................234 |
-| Table 3–13: CR Modifiers for | Table 5–5: Modern Era | Weapons ............146 Table 7–20: | Scroll Types..............................238 |
-| Mechanical Traps ................74 | Table 5–6: Futuristic | Weapons..................146 Table 7–21: | Number of Spells |
-| Table 3–14: CR Modifiers for | Table 5–7: Random Planar |  | on a Scroll............................238 |
-| Magic Traps............................75 | Destinations | ..........................151 Table 7–22: | Scroll Spell Levels..................238 |
-| Table 3–15: Cost Modifiers for | Table 6–1: The Arcane | Archer ..................176 Table 7–23: | Arcane Spell Scrolls ..............239 |
-| Mechanical Traps ................75 | Table 6–2: The Arcane | Trickster ..............178 Table 7–24: | Divine Spell Scrolls ..............241 |
-| Table 3–16: Cost Modifiers for | Table 6–3: The Archmage | ..........................179 Table 7–25: | Staffs ..........................................243 |
-| Magic Device Traps | ............75 Table 6–4: The Assassin | ..............................180 Table 7–26: | Wands........................................246 |
-| Table 3–17: Random Door Types................78 | Table 6–5: Assassin Spells | Known ..........181 Table 7–27: | Minor Wondrous Items ......247 |
-| Table 3–18: Random Room Contents | ......78 Table 6–6: The Blackguard | ........................182 Table 7–28: | Medium Wondrous Items ..249 |
-| Table 3–19: Random Traps CR 1–3............82 | Table 6–7: The Dragon | Disciple................184 Table 7–29: | Major Wondrous Items........251 |
-| Table 3–20: Random Traps CR 4–6............82 | Table 6–8: The Duelist | ................................185 Table 7–30: | Item Intelligence, |
-| Table 3–21: Random Traps CR 7–10..........82 | Table 6–9: The Dwarven | Defender..........187 | Wisdom, Charisma, |
-| Table 3–22: Combat Adjustments | Table 6–10: The Eldritch | Knight..............187 | and Capabilities..................269 |
-| Underwater ..........................92 | Table 6–11: The | Hierophant......................189 Table 7–31: | Specific Cursed Items ..........274 |
-| Table 3–23: Random Weather......................94 | Table 6–12: The Horizon | Walker..............190 Table 7–32: | Summary of Magic Item |
-| Table 3–24: Wind Effects..............................95 | Table 6–13: The Loremaster | ......................191 | Creation Costs....................284 |
-| Table 3–25: Wilderness Encounter | Lists..96 Table 6–14: The Mystic | Theurge ..............193 Table 7–33: | Estimating Magic Item |
-| Table 3–26: Siege Engines..........................100 | Table 6–15: The Red | Wizard......................193 | Gold Piece Values..............285 |
-| Table 3–27: Buildings ..................................101 | Table 6–16: The Shadowdancer | ................195 Table 8–1: | Special Ability Types ..............290 |
-| Table 3–28: Urban Encounters ................102 | Table 6–17: The Thaumaturgist | ................198 Table 8–2: | Diseases ......................................292 |
-| Table 4–1: Prices for Hireling | Table 6–18: Epic Save and | Table 8–3: | Poisons ........................................297 |
-| Services ..................................105 | Epic Attack | Bonuses ........206 Table 8–4: | Damage from Falling |
-| Table 4–2: The Adept....................................107 | Table 6–19: Epic Experience | and | Objects....................................303 |
-| Table 4–3: The Aristocrat............................108 | Level-Dependent |  |  |
-| Table 4–4: The Commoner ........................109 | Benefits | ................................206 |  |
+| traps 67–76, 82 | types of 55 | walls and gates (urban) |
+| --- | --- | --- |
+| Challenge Rating of 75<br>cost 75<br>designing 74<br>elements of 68<br>magic 67<br>mechanical 67<br>sample 70–74<br>treasure 51<br>building 53<br>for cohorts 105<br>custom 54<br>per encounter 51<br>magic items as 56, 212<br>monsters with 51 | wizards and 54<br>trees (terrain feature) 87<br>tremorsense 299<br>trench (terrain feature) 91<br>tribe (political system) 140<br>trigger (trap element) 68<br>turn resistance 299<br>undergrowth (terrain feature) 87<br>underwater combat 92, 93<br>upkeep 130<br>upper class 142<br>urban encounters 101<br>use activated items 213<br>Vecna 143 | wandering monsters<br>wands, magic 211,<br>activation 245<br>creating 287<br>war 133<br>warrior (NPC class)<br>water dangers 304<br>wealth by level 135<br>weapon size and damage<br>weapons, magic 211,<br>creating 285<br>and critical hits 222<br>hardness and hit<br>light generation 221 |
+| NPCs with 55<br>other 55<br>random 53 | villains 104<br>walls (in dungeons) 59<br>and detect spells 60 | for unusually sized<br>223<br>weather 93 |
+| List of Numbered Tables | Table 4–5: The | Expert..................................109 |
+| Table 2–1: Maneuverability..........................20 | Table 4–6: The | Warrior................................110 |
+| Table 2–2: Increasing Weapon | Table 4–7: Random NPC | Alignment......110 |
+| Damage by Size ......................28 | Table 4–8: Random NPC | Class ................110 |
+| Table 2–3: Decreasing Weapon | Table 4–9: Good NPC Race | or Kind........111 |
+| Damage by Size ......................28 | Table 4–10: Neutral NPC | Race |
+| Table 2–4: Creature Sizes..............................29 | or | Kind..................................111 |
+| Table 2–5: Difficulty Class Examples........31 | Table 4–11: Evil NPC Race | or Kind ........112 |
+| Table 2–6: Experience Point Awards<br>(Single Monster)....................38 | Table 4–12: NPC<br>Table 4–13: NPC | Barbarian........................113<br>Bard..................................114 |
+| Table 3–1: Encounter Numbers..................49 | Table 4–14: NPC Cleric | ..............................115 |
+| Table 3–2: Encounter Difficulty ................49 | Table 4–15: NPC Druid | ..............................116 |
+| Table 3–3: Treasure Values<br>per Encounter ........................51 | Table 4–16: NPC Fighter<br>Table 4–17: NPC Monk | ............................117<br>..............................119 |
+| Table 3–4: Average Treasure Results..........51 | Table 4–18: NPC Paladin | ............................120 |
+| Table 3–5: Treasure..........................................52 | Table 4–19: NPC Ranger | ............................122 |
+| Table 3–6: Gems ..............................................55 | Table 4–20: NPC | Rogue..............................123 |
+| Table 3–7: Art Objects....................................55 | Table 4–21: NPC | Sorcerer..........................125 |
+| Table 3–8: Mundane Items ..........................56 | Table 4–22: NPC Wizard | ............................126 |
+| Table 3–9: Walls ..............................................60 | Table 4–23: NPC Gear | Value......................127 |
+| Table 3–10: Doors............................................61 | Table 4–24: One Hundred | Traits..............128 |
+| Table 3–11: Major Features and | Table 5–1: Character Wealth | by Level....135 |
+| Furnishings............................65 | Table 5–2: Random Town | Generation....137 |
+| Table 3–12: Minor Features and | Table 5–3: Asian | Weapons..........................145 |
+| Furnishings............................66 | Table 5–4: Renaissance | Weapons ............145 |
+| Table 3–13: CR Modifiers for | Table 5–5: Modern Era | Weapons ............146 |
+| Mechanical Traps ................74 | Table 5–6: Futuristic | Weapons..................146 |
+| Table 3–14: CR Modifiers for | Table 5–7: Random Planar |  |
+| Magic Traps............................75 | Destinations | ..........................151 |
+| Table 3–15: Cost Modifiers for | Table 6–1: The Arcane | Archer ..................176 |
+| Mechanical Traps ................75 | Table 6–2: The Arcane | Trickster ..............178 |
+| Table 3–16: Cost Modifiers for | Table 6–3: The Archmage | ..........................179 |
+| Magic Device Traps | ............75 Table 6–4: The Assassin | ..............................180 |
+| Table 3–17: Random Door Types................78 | Table 6–5: Assassin Spells | Known ..........181 |
+| Table 3–18: Random Room Contents | ......78 Table 6–6: The Blackguard | ........................182 |
+| Table 3–19: Random Traps CR 1–3............82 | Table 6–7: The Dragon | Disciple................184 |
+| Table 3–20: Random Traps CR 4–6............82 | Table 6–8: The Duelist | ................................185 |
+| Table 3–21: Random Traps CR 7–10..........82 | Table 6–9: The Dwarven | Defender..........187 |
+| Table 3–22: Combat Adjustments | Table 6–10: The Eldritch | Knight..............187 |
+| Underwater ..........................92 | Table 6–11: The | Hierophant......................189 |
+| Table 3–23: Random Weather......................94 | Table 6–12: The Horizon | Walker..............190 |
+| Table 3–24: Wind Effects..............................95 | Table 6–13: The Loremaster | ......................191 |
+| Table 3–25: Wilderness Encounter | Lists..96 Table 6–14: The Mystic | Theurge ..............193 |
+| Table 3–26: Siege Engines..........................100 | Table 6–15: The Red | Wizard......................193 |
+| Table 3–27: Buildings ..................................101 | Table 6–16: The Shadowdancer | ................195 |
+| Table 3–28: Urban Encounters ................102 | Table 6–17: The Thaumaturgist | ................198 |
+| Table 4–1: Prices for Hireling | Table 6–18: Epic Save and |  |
+| Services ..................................105 | Epic Attack | Bonuses ........206 |
+| Table 4–2: The Adept....................................107 | Table 6–19: Epic Experience | and |
+| Table 4–3: The Aristocrat............................108 | Level-Dependent |  |
+| Table 4–4: The Commoner ........................109 | Benefits | ................................206 |
+
+| 99 | Wee Jas 143 |
+| --- | --- |
+| 77 | weight (of magic items) 215 |
+| 245–246 | wilderness adventures 86<br>wilderness encounters, random |
+
+95–98 wind effects 95 109 windstorm 94 witch (variant spell list) 175 wizard, epic 209 28 NPC 124 221–229 role in society 132 wizards and treasure 54 wondrous items 211, 246–268 points 222 creating 288 world-building 135 creatures yellow mold 76
+
+Yondalla 143
+
+Ysgard 148
+
+Table 7–1: Random Magic Item
+
+Generation ............................216 Table 7–2: Armor and Shields ..................216 Table 7–3: Random Armor Type ..............216 Table 7–4: Random Shield Type ..............216 Table 7–5: Armor Special Abilities ..........217 Table 7–6: Shield Special Abilities ..........218 Table 7–7: Specific Armors ........................220 Table 7–8: Specific Shields ........................221 Table 7–9: Weapons......................................222 Table 7–10: Weapon Type
+
+Determination....................222 Table 7–11: Common Melee
+
+Weapons ..............................222 Table 7–12: Uncommon Weapons ..........222 Table 7–13: Common Ranged
+
+Weapons ..............................223 Table 7–14: Melee Weapon
+
+Special Abilities ................223 Table 7–15: Ranged Weapon
+
+Special Abilities ................223 Table 7–16: Specific Weapons..................227 Table 7–17: Potions and Oils ....................230 Table 7–18: Rings..........................................231 Table 7–19: Rods............................................234 Table 7–20: Scroll Types..............................238 Table 7–21: Number of Spells on a Scroll............................238 Table 7–22: Scroll Spell Levels..................238 Table 7–23: Arcane Spell Scrolls ..............239 Table 7–24: Divine Spell Scrolls ..............241 Table 7–25: Staffs ..........................................243 Table 7–26: Wands........................................246 Table 7–27: Minor Wondrous Items ......247 Table 7–28: Medium Wondrous Items ..249 Table 7–29: Major Wondrous Items........251 Table 7–30: Item Intelligence,
+
+Wisdom, Charisma, and Capabilities..................269 Table 7–31: Specific Cursed Items ..........274 Table 7–32: Summary of Magic Item
+
+Creation Costs....................284 Table 7–33: Estimating Magic Item
+
+Gold Piece Values..............285 Table 8–1: Special Ability Types ..............290 Table 8–2: Diseases ......................................292 Table 8–3: Poisons ........................................297 Table 8–4: Damage from Falling
+
+Objects....................................303
 
 # BUILDING A CITY
 
@@ -19752,29 +19827,25 @@ Total Pop. Bbn Brd Clr Drd Ftr Mnk 550 5 9 12 5 25 2 550 — — 2 — 8 — 550
 
 Total Pop. Bbn Brd Clr Drd Ftr Mnk 45 — — 2 — 4 — 70 — — 7 — 6 — 100 — — 5 — 5 1 350 — — 1 1 8 — 350 4 3 2 — 24 2 350 3 1 1 — 18 —
 
-District Type: Some districts, such as a waterfront or shop district, represent neighborhoods that have many similar types of buildings. Others, such as a lord’s keep or a garrison, may feature single buildings or complexes that occupy an entire district and house Buildings: Council hall (vacant), bureaucratic large numbers of residents and staff.
+District Type: Some districts, such as a waterfront or shop district, represent neighborhoods that have many similar types of buildings. Others, such as a lord’s keep or a garrison, may feature single buildings or complexes that occupy an entire district and house large numbers of residents and staff.
 
-Total Pop.: This figure represents the total population of the district. The remaining columns (Bbn, Brd, Clr, and so forth) show how many single-class characters of each character class (both PC and NPC classes) First Impression: The crumbling edifice that dwell in the district. Temple districts have many clerics, obviously, while most aristocrats are found in upper-class districts.
+Total Pop.: This figure represents the total population of the district. The remaining columns (Bbn, Brd, Clr, and so forth) show how many single-class characters of each character class (both PC and NPC classes) dwell in the district. Temple districts have many clerics, obviously, while most aristocrats are found in upper-class districts.
 
 LOW POPULATION DISTRICTS The districts with the lowest populations tend to be upper or middle class. They often feature fine landscaping and ornate buildings.
 
-Civic District The day-to-day business of governing the city is carried out from the offices in this district, which is usually dominated by one massive government building. First Impression: The neighborhood has more
+Civic District The day-to-day business of governing the city is carried out from the offices in this district, which is usually dominated by one massive government building.
 
-Buildings: Council hall, bureaucratic offices, monument/memorial, guardpost, temple (Heironeous, Pelor, or St. Cuthbert), upscale lodging (4), upscale Social Class: Upper class. food (6), exotic trades (10), upscale trades (15), average trades (15), upscale services (15).
+Buildings: Council hall, bureaucratic offices, monument/memorial, guardpost, temple (Heironeous, Pelor, or St. Cuthbert), upscale lodging (4), upscale food (6), exotic trades (10), upscale trades (15), average trades (15), upscale services (15).
 
-First Impression: Robed bureaucrats scurry from appointment to appointment, and nobles travel with their retinues. The main building is a stately struc- Buildings: Embassies (7), diplomatic residences ture with plenty of statuary and inscriptions.
+First Impression: Robed bureaucrats scurry from appointment to appointment, and nobles travel with their retinues. The main building is a stately structure with plenty of statuary and inscriptions.
 
 Social Class: Upper class.
 
-BUILD A CITY IN 5 MINUTES military commander in charge of the toll roads. Many PCs use cities simply as bases of operations Forghul is a metropolis where rival thanes from for adventuring. They may visit their home city surrounding provinces engage in intrigues, unitbriefly between adventures, or occasionally even ing only when giants attack from the north. during an extended mission. Accordingly, they rarely see more than a few locations—their favorite inn, visit. Inns, magic shops, guilds, libraries, the magic-item dealers on Tentacle Street, and Lord temples, and government buildings are all logical Rhial’s citadel, for example. choices. If you’re pressed for time, it’s a good idea to pick a few districts you like and assume that the rest of the places and sketch out an intersection or two, placcity is a mix of residential and commercial districts. ing buildings according to the guidelines below. Here are the steps for building a city in about 5 minutes. walls that surround it, placing the important dis-
-
-- Jot down what makes the city special in a sen- tricts, and then dividing the rest of the city into a tence or two. For example, Sumberton is a rainy dozen or so wards. Give each ward a name, such city where the trade guilds are at war with the as “Merchant’s Quarter,” or “Temple Ward.”
-
 Civic District, Ruined This district is like the one above, except that the rulers of the city have abandoned the massive structure that once dominated the area.
 
-offices (possibly vacant), monument/memorial, guardpost, temple (Heironeous, Pelor, or St. Cuthbert), upscale lodging (4), upscale food (6), exotic trades (10), upscale trades (15), average trades (15), upscale services (15).
+Buildings: Council hall (vacant), bureaucratic offices (possibly vacant), monument/memorial, guardpost, temple (Heironeous, Pelor, or St. Cuthbert), upscale lodging (4), upscale food (6), exotic trades (10), upscale trades (15), average trades (15), upscale services (15).
 
-dominates the streetscape once housed the power center in this city. The surrounding businesses have also fallen on hard times.
+First Impression: The crumbling edifice that dominates the streetscape once housed the power center in this city. The surrounding businesses have also fallen on hard times.
 
 Social Class: Middle class.
 
@@ -19782,17 +19853,24 @@ Elf Neighborhood This district, found only in cities dominated by nonelf races, 
 
 Buildings: Temple (Corellon Larethian), druidic site, upscale lodging, upscale food (4), exotic trades (3), upscale trades (15), upscale services (5), upscale residences (30).
 
-than its share of trees, bushes, and flowers. Even the more modest homes feature flowering windowboxes.
+First Impression: The neighborhood has more than its share of trees, bushes, and flowers. Even the more modest homes feature flowering windowboxes.
+
+Social Class: Upper class.
 
 Embassy District Usually found only in a capital city, an embassy district houses ambassadors, diplomats, and their staffs.
 
-(15), upscale lodging (9), upscale food (12), exotic trades (5), upscale trades (10), upscale residences (10).
+Buildings: Embassies (7), diplomatic residences (15), upscale lodging (9), upscale food (12), exotic trades (5), upscale trades (10), upscale residences (10).
 
-- Decide which places your characters are likely to
-- Decide which districts feature those important
-- Sketch an overall map of the city by drawing the
+BUILD A CITY IN 5 MINUTES Many PCs use cities simply as bases of operations for adventuring. They may visit their home city briefly between adventures, or occasionally even during an extended mission. Accordingly, they rarely see more than a few locations—their favorite inn, the magic-item dealers on Tentacle Street, and Lord Rhial’s citadel, for example.
 
-First Impression: Fancy buildings in wildly First Impression: This once-proud castle is clashing architectural styles dominate the street, each trying to outdo the other in ostentatiousness. Most such buildings feature coats of arms and flags identify- Social Class: Middle class. ing the nations they represent.
+If you’re pressed for time, it’s a good idea to pick a few districts you like and assume that the rest of the city is a mix of residential and commercial districts. Here are the steps for building a city in about 5 minutes.
+
+- Jot down what makes the city special in a sentence or two. For example, Sumberton is a rainy city where the trade guilds are at war with the military commander in charge of the toll roads. Forghul is a metropolis where rival thanes from surrounding provinces engage in intrigues, uniting only when giants attack from the north.
+- Decide which places your characters are likely to visit. Inns, magic shops, guilds, libraries, temples, and government buildings are all logical choices.
+- Decide which districts feature those important places and sketch out an intersection or two, placing buildings according to the guidelines below.
+- Sketch an overall map of the city by drawing the walls that surround it, placing the important districts, and then dividing the rest of the city into a dozen or so wards. Give each ward a name, such as “Merchant’s Quarter,” or “Temple Ward.”
+
+First Impression: Fancy buildings in wildly clashing architectural styles dominate the street, each trying to outdo the other in ostentatiousness. Most such buildings feature coats of arms and flags identifying the nations they represent.
 
 Social Class: Upper class.
 
@@ -19804,17 +19882,15 @@ First Impression: The city watch is augmented by private guards, making this a p
 
 Social Class: Upper class.
 
-Fine Shops Shopping districts such as this one often feature store- Social Class: Upper class. fronts of interest to adventurers. The city’s best armorers, weaponsmiths, sages, and magic-dealers offer their services here.
+Fine Shops Shopping districts such as this one often feature storefronts of interest to adventurers. The city’s best armorers, weaponsmiths, sages, and magic-dealers offer their services here.
 
 Buildings: Upscale lodging (4), upscale food (6), exotic trades (10), upscale trades (30), upscale residences (20).
 
-First Impression: The hubbub of commerce is omnipresent here, but the high prices discourage the
+First Impression: The hubbub of commerce is omnipresent here, but the high prices discourage the crowds found in less tony shopping districts.
 
-| crowds found in less tony shopping districts. | their genteel counterparts. |
-| --- | --- |
-| Social Class: Upper class. | Social Class: Upper class. |
-| Lord’s Keep | Park District |
-| A fortress, usually the castle where the city’s ruler lives,<br>dominates this district. |  |
+Social Class: Upper class.
+
+Lord’s Keep A fortress, usually the castle where the city’s ruler lives, dominates this district.
 
 Buildings: Manor house, servants’ quarters (2), garrison post, chapel (Kord, Heironeous, or St. Cuthbert), average trades (15).
 
@@ -19824,61 +19900,59 @@ Social Class: Upper class.
 
 Lord’s Keep, Vacant This district is similar to the one above, except that no one is living in the fortress. Perhaps the lord is on a crusade, or maybe a more mysterious fate has befallen the city’s ruler.
 
-Buildings: Manor house, servants’ quarters (2), garrison post, chapel (Heironeous, Kord, or St. Cuth- Buildings: University buildings, including bert), average trades (15).
+Buildings: Manor house, servants’ quarters (2), garrison post, chapel (Heironeous, Kord, or St. Cuthbert), average trades (15).
 
-an arrangement also helps the rulers and constabulary keep an eye on some of the city’s most powerful residents.
+First Impression: This once-proud castle is beginning to show signs of neglect, though it is still an imposing fortress.
+
+Social Class: Middle class.
+
+Magic District Many cities segregate users of magic into their own ward to protect the rest of the city from errant spellcasting. Such an arrangement also helps the rulers and constabulary keep an eye on some of the city’s most powerful residents.
 
 Buildings: Magic item dealers (2), spellcasters for hire (6), temple (Boccob), shrine, upscale food (5), exotic trades (10), upscale trades (15), upscale services (10), upscale residences (20).
 
-First Impression: Continual flames illuminate
+First Impression: Continual flames illuminate the streets, and entertaining, artistic illusions decorate some of the buildings. The berobed citizens frequently display flashy magic—typically glamers. Useful magic items abound.
 
-splendor in the manors of this district.
+Social Class: Upper class.
+
+Noble Estates The wealthy, highborn residents of the city live in splendor in the manors of this district.
 
 Buildings: Estates (30).
 
-First Impression: This district is quieter and cleaner than the rest of the city. Servants scurry about on their errands, and nobles travel by carriage to call on
+First Impression: This district is quieter and cleaner than the rest of the city. Servants scurry about on their errands, and nobles travel by carriage to call on their genteel counterparts.
 
-For those who love the outdoors, this district provides a respite from the hustle and bustle of the city.
+Social Class: Upper class.
+
+Park District For those who love the outdoors, this district provides a respite from the hustle and bustle of the city.
 
 Buildings: Parks (1 large or 3 small), temple (Corellon Larethian, Ehlonna, or Obad-Hai), druidic site, upscale taverns (5), exotic trades (5), upscale trades (8), upscale services (17), upscale residences (30).
 
-First Impression: Clusters of trees, landscaped flowerbeds, and lawns of trimmed grass dominate the
-
-beginning to show signs of neglect, though it is still an imposing fortress.
-
-Magic District Many cities segregate users of magic into their own ward to protect the rest of the city from errant spellcasting. Such
-
-the streets, and entertaining, artistic illusions decorate some of the buildings. The berobed citizens frequently display flashy magic—typically glamers. Useful magic items abound.
-
-Noble Estates The wealthy, highborn residents of the city live in
-
-landscape. The air smells fresher here than it does elsewhere in the city.
+First Impression: Clusters of trees, landscaped flowerbeds, and lawns of trimmed grass dominate the landscape. The air smells fresher here than it does elsewhere in the city.
 
 Social Class: Upper class.
 
 University The colleges in this district teach everything from Knowledge and Profession skills to the secrets of divine and arcane magic. Adventurers can find esoteric lore and answers to obscure riddles here.
 
-instruction and faculty offices) (4), library, temple
+Buildings: University buildings, including instruction and faculty offices) (4), library, temple
 
-(Boccob or Pelor), shrine, upscale lodging (5), upscale Social Class: Middle class. food (8), upscale literary trades (booksellers, stationers, mapsellers, sealmakers, and the like) (10), upscale literary services (scribe, sage, translator, cartographer, and the like) (10), dormitories (5), upscale residences (25).
+(Boccob or Pelor), shrine, upscale lodging (5), upscale food (8), upscale literary trades (booksellers, stationers, mapsellers, sealmakers, and the like) (10), upscale literary services (scribe, sage, translator, cartographer, and the like) (10), dormitories (5), upscale residences (25).
 
 First Impression: Young, well-dressed students carrying armfuls of scrolls and books hustle to their classes. Others sit or stand in circles, discussing the day’s lessons.
 
 Social Class: Upper class.
 
-Wealthy Residential These residences belong to successful merchants First Impression: Some soldiers march to and and high-level bureaucrats in political or religious organizations.
+Wealthy Residential These residences belong to successful merchants and high-level bureaucrats in political or religious organizations.
 
-Buildings: Upscale residences (60), average residences (10). Social Class: Middle class.
+Buildings: Upscale residences (60), average residences (10).
 
 First Impression: Well-appointed buildings line the quiet streets of this district. Servants or guards are posted at many of the front doors.
 
 Social Class: Upper class.
 
-AVERAGE POPULATION DISTRICTS Buildings: Temple (Garl Glittergold), upscale These districts are where the middle class and merchants live and work.
+AVERAGE POPULATION DISTRICTS These districts are where the middle class and merchants live and work.
 
-Average Residential Shopkeepers, artisans, and other skilled workers dwell First Impression: This neighborhood looks like in these modest homes.
+Average Residential Shopkeepers, artisans, and other skilled workers dwell in these modest homes.
 
-Buildings: Upscale residences (10), average resi- Social Class: Middle class. dences (70), poor residences (10).
+Buildings: Upscale residences (10), average residences (70), poor residences (10).
 
 First Impression: Children play in the streets of this district, and the younger ones are often chased by older siblings. Neat rows of houses line the thoroughfares.
 
@@ -19888,31 +19962,33 @@ Dwarf Neighborhood Because clan and family are important to dwarven culture, man
 
 Buildings: Temple (Moradin), average lodging (2), upscale food, average food (9), poor food (2), exotic trades (2), upscale trades (7), average trades (15), poor trades (6), upscale services (5), average services (10), poor services (5), upscale residences (5), average residences (45).
 
-First Impression: All the structures in this neighborhood are slightly smaller than normal because Social Class: Middle class. they’re sized for dwarves. Stonework, much of it finely carved, dominates the architecture.
+First Impression: All the structures in this neighborhood are slightly smaller than normal because they’re sized for dwarves. Stonework, much of it finely carved, dominates the architecture.
 
-This district is essentially a military encampment. The soldiers who dwell here are charged with guarding the city and the surrounding countryside.
+Social Class: Middle class.
 
-Buildings: Garrison building, temple (Heironeous, Kord, or St. Cuthbert), average lodging (4), poor
+Garrison This district is essentially a military encampment. The soldiers who dwell here are charged with guarding the city and the surrounding countryside.
 
-Buildings: Guild halls (3), average lodging (5), average food (10), upscale trades (5), average trades (15), poor trades (4), upscale services (5), average services (10), poor services (3), average residences (30).
+Buildings: Garrison building, temple (Heironeous, Kord, or St. Cuthbert), average lodging (4), poor lodging, upscale food (2), average food (4), poor food (3), upscale trades (4), average trades (8), poor trades (2), average services (10), average residences (40), poor residences (10).
 
-First Impression: Each of the massive guildhalls in this district is emblazoned with a symbol representative of its craft, such as a massive hammer and
+First Impression: Some soldiers march to and fro in groups, while others stand at attention, and still others drill for combat. Shouted commands and marching songs fill the air.
 
-Garrison
-
-lodging, upscale food (2), average food (4), poor food (3), upscale trades (4), average trades (8), poor trades (2), average services (10), average residences (40), poor residences (10).
-
-fro in groups, while others stand at attention, and still others drill for combat. Shouted commands and marching songs fill the air.
+Social Class: Middle class.
 
 Gnome Neighborhood Gnomes find comfort in buildings sized for them, so this district features architecture that humans and other Medium races would find cramped.
 
-lodging (1), average lodging (4), upscale food (3), average food (5), exotic trades (2), upscale trades (4), average trades (6), poor trades (3), upscale services (4), average services (6), average residences (50).
+Buildings: Temple (Garl Glittergold), upscale lodging (1), average lodging (4), upscale food (3), average food (5), exotic trades (2), upscale trades (4), average trades (6), poor trades (3), upscale services (4), average services (6), average residences (50).
 
-any average residential area, but on a smaller scale.
+First Impression: This neighborhood looks like any average residential area, but on a smaller scale.
+
+Social Class: Middle class.
 
 Guildhall District This district is home to organizations of skilled workers, such as the mason’s guild, the cobbler’s guild, and the jeweler’s guild. Depending on the city, more exotic guilds devoted to sages, wizards, or mercenaries may also have facilities here. Illicit guilds may exist for thieves and assassins, but these rarely have publicly known guildhalls.
 
-anvil for the blacksmith’s guild, and a welcoming sign in every known tongue for the Scribe’s Union.
+Buildings: Guild halls (3), average lodging (5), average food (10), upscale trades (5), average trades (15), poor trades (4), upscale services (5), average services (10), poor services (3), average residences (30).
+
+First Impression: Each of the massive guildhalls in this district is emblazoned with a symbol representative of its craft, such as a massive hammer and anvil for the blacksmith’s guild, and a welcoming sign in every known tongue for the Scribe’s Union.
+
+Social Class: Middle class.
 
 Guildhall District, Former For some reason, the guilds have moved out of this district, but commercial interests still dominate its streets.
 
@@ -19942,15 +20018,9 @@ Professionals This district is home to a variety of specialists the PCs might wa
 
 Buildings: Temple (any), shrine, average lodging (3), upscale food (3), average food (7), exotic trades (2), upscale trades (3), average trades (10), upscale services (10), average services (20), upscale residences (10), average residences (20).
 
-upon row of quiet shops and offices. Their signs advertise everything from translation services to wilderness guides to architectural design.
+First Impression: This district features row upon row of quiet shops and offices. Their signs advertise everything from translation services to wilderness guides to architectural design.
 
 Social Class: Middle class.
-
-ally a pretty seedy place. No “respectable” resident would think of coming here.
-
-Buildings: Temples (Olidammara and any 3 others), average lodging (5), poor lodging (10), average food (5), poor food (15), average trades (6), poor trades (15), average services (5), poor services (15), average res-
-
-First Impression: This district features row
 
 Shops A few businesses in this district cater to the well-to-do, but most serve the city’s middle and lower classes. Such a district is more common in a smaller city that doesn’t have multiple shopping districts.
 
@@ -19970,9 +20040,9 @@ Social Class: Middle class.
 
 HIGH POPULATION DISTRICTS These districts cater to the lower classes and to transients, such as adventurers. Prices are generally lower in these areas.
 
-Adventurer’s Quarter This district has a little bit of everything, but it’s gener-
+Adventurer’s Quarter This district has a little bit of everything, but it’s generally a pretty seedy place. No “respectable” resident would think of coming here.
 
-idences (5), poor residences (20).
+Buildings: Temples (Olidammara and any 3 others), average lodging (5), poor lodging (10), average food (5), poor food (15), average trades (6), poor trades (15), average services (5), poor services (15), average residences (5), poor residences (20).
 
 First Impression: This district is noticeably more diverse than the surrounding neighborhoods. Various humanoids wearing a wide variety of garb rub shoulders and chat in the streets. The buildings look somewhat rundown, but most are quite serviceable.
 
@@ -20002,17 +20072,7 @@ First Impression: This district has fewer buildings than most, but animal pens, 
 
 Social Class: Lower class.
 
-If a city allows goblinoid residents at all, its other inhabitants usually prefer to keep them at arm’s length. The goblinoids who live here eke out a squalid existence, taking on jobs that no other city resident will
-
-First Impression: Music and laughter wafts from the open doors of half a dozen inns and commonhouses. Each offers the promise of food, drink, dancing, or perhaps even more exotic diversions.
-
-black-market businesses that thrive here, a red-light district tends to attract adventurers like flies.
-
-Buildings: Temple (Olidammara), average lodging (2), poor lodging (17), average food (5), poor food
-
-Goblinoid Ghetto
-
-accept.
+Goblinoid Ghetto If a city allows goblinoid residents at all, its other inhabitants usually prefer to keep them at arm’s length. The goblinoids who live here eke out a squalid existence, taking on jobs that no other city resident will accept.
 
 Buildings: Temple (Gruumsh or Maglubiyet), poor lodging (1), poor food (8), poor trades (20), poor services (10), poor residences (60).
 
@@ -20024,11 +20084,13 @@ Inn District Inns are scattered across most cities, but sometimes a cluster of t
 
 Buildings: Temples (any 2), average lodging (8), poor lodging (25), average food (5), poor food (20), average trades (5), poor trades (15), average services (5), poor services (15).
 
+First Impression: Music and laughter wafts from the open doors of half a dozen inns and commonhouses. Each offers the promise of food, drink, dancing, or perhaps even more exotic diversions.
+
 Social Class: Lower class.
 
-Red-Light District Notorious for the prostitution, narcotics, and other
+Red-Light District Notorious for the prostitution, narcotics, and other black-market businesses that thrive here, a red-light district tends to attract adventurers like flies.
 
-(20), poor trades (20), poor services (gambling halls, houses of ill repute, pawnshops, and the like) (35).
+Buildings: Temple (Olidammara), average lodging (2), poor lodging (17), average food (5), poor food (20), poor trades (20), poor services (gambling halls, houses of ill repute, pawnshops, and the like) (35).
 
 First Impression: A visitor can hardly walk 30 feet in this rundown district without being propositioned for something illegal. Some passersby scurry furtively past, while others beckon visitors toward some illicit pleasure.
 
@@ -20040,55 +20102,57 @@ poorest of the poor live here in decrepit buildings, refugee colonies, and squat
 
 Buildings: Poor residences (100).
 
-First Impression: Lean-tos, smoky fires, and makeshift hovels crowd in among the debris and rubble of the dirty, destitute streets. Buildings: Temple (Fharlanghn or Olidammara),
+First Impression: Lean-tos, smoky fires, and makeshift hovels crowd in among the debris and rubble of the dirty, destitute streets.
 
 Social Class: Lower class.
 
 Slave Quarter Slaves merit slightly better huts than those who live in a shantytown, if only because their masters care about their welfare to some small degree. Districts such as this are rare, since good-aligned societies find slavery abhorrent.
 
-Buildings: Overseer’s station, poor services (5), poor residences (94). Social Class: Lower class.
+Buildings: Overseer’s station, poor services (5), poor residences (94).
 
 First Impression: Whip-wielding masters lead chained slaves in threadbare robes from place to place. Few of the slaves are bold enough to meet the gaze of a bystander.
 
 Social Class: Lower class.
 
-Slum Buildings: Poor residences (60). This district is clearly for the down-and-out. A slum First Impression: Crammed together like so falls somewhere between poor apartments and a shantytown on the scale of poverty and misery.
+Slum This district is clearly for the down-and-out. A slum falls somewhere between poor apartments and a shantytown on the scale of poverty and misery.
 
-Buildings: Temple (Olidammara or Pelor), poor lodging (1), poor food (3), poor trades (10), poor serv- Social Class: Lower class. ices (5), poor residences (70).
+Buildings: Temple (Olidammara or Pelor), poor lodging (1), poor food (3), poor trades (10), poor services (5), poor residences (70).
 
 First Impression: Home to the destitute, this neighborhood features a mix of shanties, hovels, and tenements in disrepair. Trash fills the streets and alleys, and the stench of offal mixed with rotting flesh and even less wholesome substances hangs heavy in the air.
 
 Social Class: Lower class.
 
-Tannery District Buildings: Theaters (4), temple (Olidammara), Tanneries—businesses that turn animal hides into leather—are typically in lower-class neighborhoods simply because they smell unbelievably bad. No one who can afford to do otherwise lives near a tannery.
+Tannery District Tanneries—businesses that turn animal hides into leather—are typically in lower-class neighborhoods simply because they smell unbelievably bad. No one who can afford to do otherwise lives near a tannery.
 
-Buildings: Temple (any, especially poorer or more obscure faiths), poor lodging (2), poor food (7), poor trades (tanners, dyers, and other folk who practice odiferous trades) (60), poor services (30). Social Class: Lower class.
+Buildings: Temple (any, especially poorer or more obscure faiths), poor lodging (2), poor food (7), poor trades (tanners, dyers, and other folk who practice odiferous trades) (60), poor services (30).
 
 First Impression: The acrid smell of tanning hides would reveal the nature of this district even to a blindfolded person. A cluster of small, dingy shops caters to the unfortunate denizens of this nauseating district.
 
 Social Class: Lower class.
 
-First Impression: By night, inebriated revelers stumble forth into the crowded streets from literally dozens of taverns. By day, this district is a virtual ghost town, with only cleanup crews, delivery personnel, and
-
-Theaters tend to spring up in lower-class neighborhoods because rent is cheaper there. Drama patrons rarely linger for long, although nearby pubs and shops entice some to stay and celebrate a fine performance.
-
-poor lodging (10), poor food (20), poor trades (20), poor services (30), poor residences (15).
-
-First Impression: Each theater features a large sign promising comedy, tragedy, and inspiration—often all in the same play. Lines of people wait outside the box offices, and periodically a large crowd emerges from a theater, heatedly discussing the play that has just ended.
-
 Tavern District Adventurers spend a lot of time in taverns, and most cities of any size feature at least one. Inns sandwiched among the bars provide revelers with relatively safe places in which to sleep off their intoxication.
 
-average lodging (3), poor lodging (20), average food (6), poor food (30), poor trades (10), poor services (10), poor residences (20).
+Buildings: Temple (Fharlanghn or Olidammara), average lodging (3), poor lodging (20), average food (6), poor food (30), poor trades (10), poor services (10), poor residences (20).
 
-the occasional determined drunk to liven up the streetscape.
+First Impression: By night, inebriated revelers stumble forth into the crowded streets from literally dozens of taverns. By day, this district is a virtual ghost town, with only cleanup crews, delivery personnel, and the occasional determined drunk to liven up the streetscape.
+
+Social Class: Lower class.
 
 Tenement District This district is similar to a slum, but without any nearby businesses to support its poverty-stricken populace. This district must be placed close to one in which even the desperately poor can acquire staples.
 
-many sardines, the poor residents of this district cluster on stoops, in their rat-infested apartments, and in the streets and alleys.
+Buildings: Poor residences (60).
 
-Theater District
+First Impression: Crammed together like so many sardines, the poor residents of this district cluster on stoops, in their rat-infested apartments, and in the streets and alleys.
 
-This district can serve as a musician’s quarter or a dancehall district with only a name change.
+Social Class: Lower class.
+
+Theater District Theaters tend to spring up in lower-class neighborhoods because rent is cheaper there. Drama patrons rarely linger for long, although nearby pubs and shops entice some to stay and celebrate a fine performance. This district can serve as a musician’s quarter or a dancehall district with only a name change.
+
+Buildings: Theaters (4), temple (Olidammara), poor lodging (10), poor food (20), poor trades (20), poor services (30), poor residences (15).
+
+First Impression: Each theater features a large sign promising comedy, tragedy, and inspiration—often all in the same play. Lines of people wait outside the box offices, and periodically a large crowd emerges from a theater, heatedly discussing the play that has just ended.
+
+Social Class: Lower class.
 
 Undercity This district, typically situated underneath the city’s streets, is a combination of a dungeon and a neighborhood. The residents of the city may or may not be aware of the undercity’s existence.
 
@@ -20120,14 +20184,6 @@ Remnant Neighborhood This district is the last vestige of an older culture that 
 
 Buildings: Temple (any 1, especially to an unusual deity), upscale trade, upscale residences (5), vacant buildings (3).
 
-First Impression: Boats of every size and shape bob on the water, connected by a baffling web of piers, gangplanks, and rope bridges.
-
-Social Class: Lower class.
-
-A massive arena dominates this neighborhood. Its existence leaves little space for actual residents.
-
-Buildings: Coliseum/arena/hippodrome, associated buildings (gladiators’ barracks, stables, and the
-
 First Impression: The architecture here looks out of place, as do some of the residents. They eye visitors strangely, evidently regarding them as interlopers on their turf.
 
 Social Class: Middle Class
@@ -20152,13 +20208,17 @@ Boat Town This district is completely afloat. The residents live in houseboats a
 
 Buildings: Temple (Fharlanghn), average lodging (1), poor food (3), poor trades (10), poor services (10), poor residences (45).
 
-Coliseum/Arena District
+First Impression: Boats of every size and shape bob on the water, connected by a baffling web of piers, gangplanks, and rope bridges.
 
-like) (3), temple (Heironeous, Kord, or Olidammara),
+Social Class: Lower class.
 
-average lodging (5), average food (15), exotic trades (2), average trades (13), poor trades (5), average services (10), average residences (15). Social Class: Lower class.
+Coliseum/Arena District A massive arena dominates this neighborhood. Its existence leaves little space for actual residents.
 
-First Impression: A crowd waits to be let into the coliseum for the day’s events. Buskers hawk their SOCIAL CLASS AND wares, and periodically a chant or cheer emerges from particularly devoted fans in the crowd. NEIGHBORHOODS
+Buildings: Coliseum/arena/hippodrome, associated buildings (gladiators’ barracks, stables, and the like) (3), temple (Heironeous, Kord, or Olidammara),
+
+average lodging (5), average food (15), exotic trades (2), average trades (13), poor trades (5), average services (10), average residences (15).
+
+First Impression: A crowd waits to be let into the coliseum for the day’s events. Buskers hawk their wares, and periodically a chant or cheer emerges from particularly devoted fans in the crowd.
 
 Social Class: Middle class.
 
@@ -20166,53 +20226,62 @@ Prison District An immense, forbidding-looking fortress dominates this district.
 
 Buildings: Prison building, guards’ barracks.
 
-First Impression: Guards are everywhere in this district. Most are standing watch, but occasionally
+First Impression: Guards are everywhere in this district. Most are standing watch, but occasionally a small group of them escort a chained inmate to or from the massive prison walls.
 
-EXAMPLE BUILDINGS The following businesspeople and organizations occupy the various building types noted in the descriptions above.
+Social Class: Lower class.
 
-Trades, Exotic: Alchemist, art dealer, calligrapher, Trades, Poor: Bait & tackle dealer, basketweaver, costumer, imported goods dealer, magic armor dealer, magic item dealer (general), magic weapon dealer, pet merchant, potion dealer, rare wood merchant, scroll merchant, soap maker, spice merchant, trapmaker, wand merchant.
-
-Trades, Upscale: Antique dealer, bookbinder, bookseller, candy maker, clockmaker, cosmetics Services, Upscale: Animal trainer, apothecary, dealer, curio dealer, dice maker, distiller, fine clothier, gemcutter, glassblower, glazier, goldsmith, inkmaker, jeweler, mapseller, papermaker, perfumer, pewterer, sculptor, sealmaker, silversmith, slave trader, toymaker, trinkets purveyor, Services, Average: Auctioneer, barber, bookkeeper, vintner, wiresmith. Also found here are average trades performed at fine quality and increased cost (masterwork).
-
-Trades, Average: Armorer, baker, bazaar merchant, blacksmith, bonecarver, bowyer, brewer, butcher, carpenter, carpet maker, cartwright, chan- Services, Poor: Acrobat, actor, boater, buffoon, dler, cheesemaker, cobbler, cooper, coppersmith, dairy merchant, fletcher, florist, furniture maker, furrier, grocer, haberdasher, hardware seller, herbalist, joiner, lampmaker, locksmith, mason, merchant, music dealer, outfitter, potter, provi- Lodging: Almshouse, boarding house, hostel, inn. sioner, religious items dealer, roofer, ropemaker, Food: Club, eatery, restaurant, tavern. saddler, sailmaker, seamstress, shipwright, stone- Temples and Shrines: Any deity, or sometimes a cutter, tailor, tapestry maker, taxidermist, thatcher, tilemaker, tinker, weaponsmith, weaver, wheelwright, whipmaker, wigmaker, woodworker. Also
-
-a small group of them escort a chained inmate to or from the massive prison walls.
+# SOCIAL CLASS AND NEIGHBORHOODS
 
 Most cities are made up primarily of lower-class districts, simply because they have more lower-class residents than any other sort. An average small city (twenty districts) has two upper-class districts, six middle-class districts, and twelve lower-class districts. In larger cities, the upper class grows while the lower class shrinks in proportion. A typical large city (forty districts) has six upperclass, twelve middle-class, and twenty-two lower-class
 
-found here are poor trades performed at fine quality and increased cost (masterwork), and upscale trades at lower quality and lower cost (80% of normal).
+EXAMPLE BUILDINGS The following businesspeople and organizations occupy the various building types noted in the descriptions above.
 
-brickmaker, broom maker, candlemaker, charcoal burner, dyer, firewood seller, fishmonger, fuller, leatherworker, livestock handler, lumberer, miller, netmaker, tanner. Also found here are average trades performed at lower quality and lower cost (80% of normal).
+Trades, Exotic: Alchemist, art dealer, calligrapher, costumer, imported goods dealer, magic armor dealer, magic item dealer (general), magic weapon dealer, pet merchant, potion dealer, rare wood merchant, scroll merchant, soap maker, spice merchant, trapmaker, wand merchant.
 
-architect, assassin, banker, barrister, bounty hunter, cartographer, dentist, engraver, illuminator, kennel master, masseur, mewskeeper, moneychanger, sage, scribe, spellcaster for hire, tutor.
+Trades, Upscale: Antique dealer, bookbinder, bookseller, candy maker, clockmaker, cosmetics dealer, curio dealer, dice maker, distiller, fine clothier, gemcutter, glassblower, glazier, goldsmith, inkmaker, jeweler, mapseller, papermaker, perfumer, pewterer, sculptor, sealmaker, silversmith, slave trader, toymaker, trinkets purveyor, vintner, wiresmith. Also found here are average trades performed at fine quality and increased cost (masterwork).
 
-brothel owner, clerk, engineer, fortuneteller, freight shipper, guide, healer, horse trainer, interpreter, laundress, messenger, minstrel, navigator, painter, physician, public bath owner, sharpener, stable owner, tattooer, undertaker, veterinarian.
+Trades, Average: Armorer, baker, bazaar merchant, blacksmith, bonecarver, bowyer, brewer, butcher, carpenter, carpet maker, cartwright, chandler, cheesemaker, cobbler, cooper, coppersmith, dairy merchant, fletcher, florist, furniture maker, furrier, grocer, haberdasher, hardware seller, herbalist, joiner, lampmaker, locksmith, mason, merchant, music dealer, outfitter, potter, provisioner, religious items dealer, roofer, ropemaker, saddler, sailmaker, seamstress, shipwright, stonecutter, tailor, tapestry maker, taxidermist, thatcher, tilemaker, tinker, weaponsmith, weaver, wheelwright, whipmaker, wigmaker, woodworker. Also found here are poor trades performed at fine quality and increased cost (masterwork), and upscale trades at lower quality and lower cost (80% of normal).
 
-building painter, burglar, carter, fence, gambling hall owner, juggler, laborer, limner, linkboy, moneylender, nursemaid, pawnshop, porter, ship painter, teamster, warehouse owner.
+Trades, Poor: Bait & tackle dealer, basketweaver, brickmaker, broom maker, candlemaker, charcoal burner, dyer, firewood seller, fishmonger, fuller, leatherworker, livestock handler, lumberer, miller, netmaker, tanner. Also found here are average trades performed at lower quality and lower cost (80% of normal).
 
-group of allied or related deities. Most cities in civilized lands have few obvious temples to evil deities, but exceptions do exist.
+Services, Upscale: Animal trainer, apothecary, architect, assassin, banker, barrister, bounty hunter, cartographer, dentist, engraver, illuminator, kennel master, masseur, mewskeeper, moneychanger, sage, scribe, spellcaster for hire, tutor.
+
+Services, Average: Auctioneer, barber, bookkeeper, brothel owner, clerk, engineer, fortuneteller, freight shipper, guide, healer, horse trainer, interpreter, laundress, messenger, minstrel, navigator, painter, physician, public bath owner, sharpener, stable owner, tattooer, undertaker, veterinarian.
+
+Services, Poor: Acrobat, actor, boater, buffoon, building painter, burglar, carter, fence, gambling hall owner, juggler, laborer, limner, linkboy, moneylender, nursemaid, pawnshop, porter, ship painter, teamster, warehouse owner.
+
+Lodging: Almshouse, boarding house, hostel, inn.
+
+Food: Club, eatery, restaurant, tavern.
+
+Temples and Shrines: Any deity, or sometimes a group of allied or related deities. Most cities in civilized lands have few obvious temples to evil deities, but exceptions do exist.
 
 districts, while an average metropolis (eighty districts) has forty-two lower-class, twenty-four middle-class, and fourteen upper-class districts.
 
-One way to distinguish your city from others of similar size is to adjust how many districts of each social ———————— GP Limit in ——————— class are present. A particularly wealthy city might have more upper- and middle-class districts and fewer lower-class districts than normal, while a poor city would have the opposite ratio. A city heavily engaged in trade would have a larger middle class (and more middle-class districts) than one that is mostly isolated and self-sufficient.
+One way to distinguish your city from others of similar size is to adjust how many districts of each social class are present. A particularly wealthy city might have more upper- and middle-class districts and fewer lower-class districts than normal, while a poor city would have the opposite ratio. A city heavily engaged in trade would have a larger middle class (and more middle-class districts) than one that is mostly isolated and self-sufficient.
 
-Generally, districts appear adjacent to others of the same social class, forming neighborhoods that share a single social class. In some cases, a neighborhood may include one or two districts whose social class is one step higher or lower than that of the other districts nearby. A ABOUT THE AUTHORS neighborhood typically consists of five to eight districts, and its total population ranges from 1,750 to 4,400. It is rare, but not unknown, for upper-class and lower-class districts or neighborhoods to appear side by side. When such a situation does occur, some geographical or artificial feature, such as a small cliff, a river, or a wall, usually separates them from each other. James Wyatt is also a game designer at Wizards of
+Generally, districts appear adjacent to others of the same social class, forming neighborhoods that share a single social class. In some cases, a neighborhood may include one or two districts whose social class is one step higher or lower than that of the other districts nearby. A neighborhood typically consists of five to eight districts, and its total population ranges from 1,750 to 4,400. It is rare, but not unknown, for upper-class and lower-class districts or neighborhoods to appear side by side. When such a situation does occur, some geographical or artificial feature, such as a small cliff, a river, or a wall, usually separates them from each other.
 
 # COMMUNITY WEALTH
 
-As a rule, the most expensive items are available only in upper-class districts of a city. Districts with lower social
-
-David Noonan, a game designer at Wizards of the Coast, Inc. was one of the developers of the revised DUNGEON MASTER’s Guide. His other work includes Manual of the Planes, Stronghold Builder’s Guidebook, and the forthcoming Unearthed Arcana.
-
-classes have lower gp limits, as shown on Table 1–2: GP Limit By Social Class.
+As a rule, the most expensive items are available only in upper-class districts of a city. Districts with lower social classes have lower gp limits, as shown on Table 1–2: GP Limit By Social Class.
 
 Table 1–2: GP Limit By Social Class
 
-Social Class Small City Large City Metropolis Upper 15,000 40,000 100,000 Middle 6,000 16,000 40,000 Lower 1,500 4,000 10,000
+———————— GP Limit in ———————
 
-Items priced below a city’s gp limit are usually available immediately, though in some cases a would-be purchaser might have to wait as much as a week to get a particularly unusual item. Often, some of the more expensive items available in a given city also require waiting periods.
+| Social Class | Small City | Large City | Metropolis |
+| --- | --- | --- | --- |
+| Upper | 15,000 | 40,000 | 100,000 |
+| Middle | 6,000 | 16,000 | 40,000 |
+| Lower | 1,500 | 4,000 | 10,000 |
+| Items priced below<br>immediately, though in some cases a would-be pur-<br>chaser might have to wait as much as a week to get a<br>particularly unusual item. Often, some of the more<br>expensive items available in a given city also require<br>waiting periods. | a city’s gp | limit are usually | available |
 
-the Coast, Inc. Best known for designing Oriental Adventures, James recently worked on the Fiend Folio, the D&D Arms and Equipment Guide, and the forthcoming Book of Exalted Deeds. He worked on D&D v.3.5 as a designated kibitzer.
+# ABOUT THE AUTHORS
+
+David Noonan, a game designer at Wizards of the Coast, Inc. was one of the developers of the revised DUNGEON MASTER’s Guide. His other work includes Manual of the Planes, Stronghold Builder’s Guidebook, and the forthcoming Unearthed Arcana.
+
+James Wyatt is also a game designer at Wizards of the Coast, Inc. Best known for designing Oriental Adventures, James recently worked on the Fiend Folio, the D&D Arms and Equipment Guide, and the forthcoming Book of Exalted Deeds. He worked on D&D v.3.5 as a designated kibitzer.
 
 # Dungeon Master's
 

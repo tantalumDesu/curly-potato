@@ -36,35 +36,37 @@ All her caution or suspicion still doesn’t undermine a good character’s resp
 
 others without reward or even thanks is part of a good character’s daily work.
 
-So who are these “others” a good character is supposed to help? Again, the “good is not necessarily stupid” rule comes into play. Obviously, a good character is not required by her align- PERSONAL SACRIFICE ment to help evil characters or those who are working at crosspurposes to a good character’s own goals. However, altruism often blends into mercy in situations where a villain asks for quarter and aid (see Mercy below). In any case, altruism is tempered by respect for life and concern for the dignity of sentient beings, and good characters balance their desire to help others with their desire to promote goodness and life. Forfeiting any claim on a reward for one’s deeds is a simple
+So who are these “others” a good character is supposed to help? Again, the “good is not necessarily stupid” rule comes into play. Obviously, a good character is not required by her alignment to help evil characters or those who are working at crosspurposes to a good character’s own goals. However, altruism often blends into mercy in situations where a villain asks for quarter and aid (see Mercy below). In any case, altruism is tempered by respect for life and concern for the dignity of sentient beings, and good characters balance their desire to help others with their desire to promote goodness and life.
 
 ### CHARITY
 
 One specific aspect of helping others is charity: providing material assistance to those in need, particularly those whose situation in life robs them of pride and respect. Offering food to the hungry, clothes to the naked, lodging to the homeless, care for orphans and widows, and hope to the hopeless are among the simplest and yet most profound of good deeds. Good characters offer this sort of assistance to needy people without regard for their moral character and with the utmost concern for their dignity.
 
-The idea that creatures too weak to better themselves deserve their low position is a hallmark of evil dogma. Good characters WORSHIPING GOOD DEITIES reject this notion completely, recognizing that most poor and needy people are the victims of circumstance, not of their own weakness or failings.
+The idea that creatures too weak to better themselves deserve their low position is a hallmark of evil dogma. Good characters reject this notion completely, recognizing that most poor and needy people are the victims of circumstance, not of their own weakness or failings.
 
 ### HEALING
 
-Healing wounds, removing disease, and neutralizing poison are a concrete embodiment of a good character’s respect for life. These deeds are not inherently good, since they can be per- Not all good characters worship good deities. Some serve formed selfishly or in the interests of evil. Even so, healing magic involves positive energy, which is closely linked to holy power. Many good characters devote their lives to healing as an expression of their morality. Pelor is a god of healing, and his clerics with the Healing domain make it their mission to share Pelor’s beneficence with others through healing. Even paladins, Unlike evil deities, good deities usually have temples and whose mission is primarily to smite evildoers, have the innate ability to heal wounds and remove disease as a reflection of their pure goodness. A character devoted to healing views the power to heal as a gift of celestial powers and is generally careful never to use that gift in a way that would cheapen or taint it—by healing evil characters, for example. On the other hand, some view
+Healing wounds, removing disease, and neutralizing poison are a concrete embodiment of a good character’s respect for life. These deeds are not inherently good, since they can be performed selfishly or in the interests of evil. Even so, healing magic involves positive energy, which is closely linked to holy power. Many good characters devote their lives to healing as an expression of their morality. Pelor is a god of healing, and his clerics with the Healing domain make it their mission to share Pelor’s beneficence with others through healing. Even paladins, whose mission is primarily to smite evildoers, have the innate ability to heal wounds and remove disease as a reflection of their pure goodness. A character devoted to healing views the power to heal as a gift of celestial powers and is generally careful never to use that gift in a way that would cheapen or taint it—by healing evil characters, for example. On the other hand, some view healing as a means of grace, believing that every cure light wounds cast on a blackguard cannot help but lead the villain closer to repentance and redemption.
 
-EXALTED DEEDS AND VILE DARKNESS Your gaming group will make the best use of this book if your DM, at least, also has a copy of the Book of Vile Darkness. Nothing in here requires you to have another book, but a party of exalted player characters shines brightest when pitted against truly vile villains. Some of the spells, feats, items, and other offerings in this book are specifically designed to counteract similar bits of vileness. The spell ease pain was written specifically with angry ache in mind, for example. However, they all have broad enough application that you can use them even without another book (since, in the case of ease pain, a number of other spells and effects create pain).
-
-The Book of Vile Darkness includes an appendix concerning
-
-healing as a means of grace, believing that every cure light wounds cast on a blackguard cannot help but lead the villain closer to repentance and redemption.
+### PERSONAL SACRIFICE
 
 A good character doesn’t just help others or fight evil when it’s convenient for him to do so. Even the most generous altruism, when it comes without sacrifice or even serves one’s own selfinterest, is neutral at best. A character committed to the cause of good champions that cause in any circumstance, often at great personal risk or cost.
 
-form of sacrifice touched upon in the previous section. Voluntarily donating money, goods, or even magic items to a temple, charitable institution (an orphanage or aid society), or other organization is another financial sacrifice often practiced by good characters. Exceptionally virtuous characters might swear sacred vows, forever sacrificing the enjoyment of some worldly pleasure—alcohol or stimulants, sex, or material possessions— or course of action, including violence. True heroes of righteousness, all too often, sacrifice their own lives to save the lives of others.
+Forfeiting any claim on a reward for one’s deeds is a simple form of sacrifice touched upon in the previous section. Voluntarily donating money, goods, or even magic items to a temple, charitable institution (an orphanage or aid society), or other organization is another financial sacrifice often practiced by good characters. Exceptionally virtuous characters might swear sacred vows, forever sacrificing the enjoyment of some worldly pleasure—alcohol or stimulants, sex, or material possessions— or course of action, including violence. True heroes of righteousness, all too often, sacrifice their own lives to save the lives of others.
+
+### WORSHIPING GOOD DEITIES
 
 The deities of good are the highest exemplars of the principles of virtue, righteousness, and purity. By offering them worship, sacrifice, and service, good characters cultivate their own personal virtue, assist the cause of good in concrete ways (supporting the charitable work of the church and strengthening the clerics and paladins who serve as the deity’s agents), and extend the deity’s reach in the world.
 
-neutral deities like St. Cuthbert, Obad-Hai, or Olidammara, while others put the claims of good above the dogma of any deity. Nevertheless, virtually all good characters are willing to cooperate with the churches of good deities, recognizing them as allies with a common cause.
+Not all good characters worship good deities. Some serve neutral deities like St. Cuthbert, Obad-Hai, or Olidammara, while others put the claims of good above the dogma of any deity. Nevertheless, virtually all good characters are willing to cooperate with the churches of good deities, recognizing them as allies with a common cause.
 
-shrines in open, public places—often at or near the center of bustling cities. In fact, the worship of good deities is one of the forces that often helps to cement humanoid communities together, serving to unite the populace in a common activity and a common set of ideals. This is particularly common among nonhuman races of good alignment, including halflings,
+Unlike evil deities, good deities usually have temples and shrines in open, public places—often at or near the center of bustling cities. In fact, the worship of good deities is one of the forces that often helps to cement humanoid communities together, serving to unite the populace in a common activity and a common set of ideals. This is particularly common among nonhuman races of good alignment, including halflings,
 
-evil player characters. If you are part of a campaign with evil player characters (PCs), then the function of this book might shift somewhat. In that case, the Book of Exalted Deeds becomes a source of opponents and enemies—good creatures to fight and good spells for those good nonplayer characters (NPCs) to cast against your characters. That’s a perfectly fine use of this book. On the other hand, if all the new tricks—spells, feats, prestige classes—in Book of Vile Darkness tempted you to explore evil characters, then have a look at the material in Book of Exalted Deeds. Maybe you’ll be inspired to return to the side of good!
+EXALTED DEEDS AND VILE DARKNESS Your gaming group will make the best use of this book if your DM, at least, also has a copy of the Book of Vile Darkness. Nothing in here requires you to have another book, but a party of exalted player characters shines brightest when pitted against truly vile villains. Some of the spells, feats, items, and other offerings in this book are specifically designed to counteract similar bits of vileness. The spell ease pain was written specifically with angry ache in mind, for example. However, they all have broad enough application that you can use them even without another book (since, in the case of ease pain, a number of other spells and effects create pain).
+
+The Book of Vile Darkness includes an appendix concerning evil player characters. If you are part of a campaign with evil player characters (PCs), then the function of this book might shift somewhat. In that case, the Book of Exalted Deeds becomes a source of opponents and enemies—good creatures to fight and good spells for those good nonplayer characters (NPCs) to cast against your characters. That’s a perfectly fine use of this book.
+
+On the other hand, if all the new tricks—spells, feats, prestige classes—in Book of Vile Darkness tempted you to explore evil characters, then have a look at the material in Book of Exalted Deeds. Maybe you’ll be inspired to return to the side of good!
 
 dwarves, and elves, where good alignment is the norm and a single deity often claims the allegiance of an entire community. However, it is common for even human cities to be drawn together in the worship of Pelor, who commands at least the respect of neutral citizens as well as good. Of course, in evil cultures, the worship of good deities can be both a crime and an act of rebellion.
 
@@ -88,29 +90,27 @@ trations to arise once in a while, but if they happen every time, the players wi
 
 ### FORGIVENESS
 
-Closely tied to mercy, forgiveness is still a separate act. Mercy means respecting the life of an enemy, treating him like a being worthy of kindness. Forgiveness is an act of faith, a willingness to believe that even the vilest evildoer is capable of change. Good characters are not enjoined to “forgive and forget” every time someone harms them. At the simplest level, forgiveness means abdicating one’s right to vengeance. On a deeper level, if REDEEMING EVIL an evil character makes an effort to repent, turn away from evil, and lead a better life, a good character is called upon to encourage the reformed villain, let the past be past, and not to hold the character’s evil deeds against her.
+Closely tied to mercy, forgiveness is still a separate act. Mercy means respecting the life of an enemy, treating him like a being worthy of kindness. Forgiveness is an act of faith, a willingness to believe that even the vilest evildoer is capable of change. Good characters are not enjoined to “forgive and forget” every time someone harms them. At the simplest level, forgiveness means abdicating one’s right to vengeance. On a deeper level, if an evil character makes an effort to repent, turn away from evil, and lead a better life, a good character is called upon to encourage the reformed villain, let the past be past, and not to hold the character’s evil deeds against her.
 
-Forgiveness is essential to redemption. If those she has harmed refuse to forgive her, a character seeking to turn away from evil faces nothing but hatred and resentment from those who should be her new allies. Isolated from both her former allies and her former enemies, she nurses resentment and Holding a sword to a captured villain’s throat and shouting, quickly slides back into her evil ways. By extending forgiveness to those who ask it, good characters actively spread good, both by encouraging those who are trying to turn away from evil and by demonstrating to evildoers that the path of redemption is possible.
+Forgiveness is essential to redemption. If those she has harmed refuse to forgive her, a character seeking to turn away from evil faces nothing but hatred and resentment from those who should be her new allies. Isolated from both her former allies and her former enemies, she nurses resentment and quickly slides back into her evil ways. By extending forgiveness to those who ask it, good characters actively spread good, both by encouraging those who are trying to turn away from evil and by demonstrating to evildoers that the path of redemption is possible.
 
 ### BRINGING HOPE
 
-If the most soullessly evil villains relish spreading despair and devouring every last shred of hope, it naturally follows that the cause of good involves rekindling hope in the face of despair. Of course, good characters recognize that some creatures are This might be the most nebulous of all good deeds, hard to define or measure, but it also might be the heart and essence of good. All the other good deeds discussed in this section, in addition to their often concrete and physical benefits to people in need, have the additional intangible benefit of increasing hope. A man whose body is wasting away from disease actually has two illnesses: the physical disease that consumes his flesh and the despair that gnaws at his soul. Healing him not only heals On the other hand, a good character approaches every his body, it also restores his lost hope. A woman who throws herself on a paladin’s mercy and turns from her evil ways struggles along the difficult road to redemption. The paladin’s mercy and forgiveness offer the most important assistance along that road: hope, a vision of the reward that lies ahead.
+If the most soullessly evil villains relish spreading despair and devouring every last shred of hope, it naturally follows that the cause of good involves rekindling hope in the face of despair. This might be the most nebulous of all good deeds, hard to define or measure, but it also might be the heart and essence of good. All the other good deeds discussed in this section, in addition to their often concrete and physical benefits to people in need, have the additional intangible benefit of increasing hope. A man whose body is wasting away from disease actually has two illnesses: the physical disease that consumes his flesh and the despair that gnaws at his soul. Healing him not only heals his body, it also restores his lost hope. A woman who throws herself on a paladin’s mercy and turns from her evil ways struggles along the difficult road to redemption. The paladin’s mercy and forgiveness offer the most important assistance along that road: hope, a vision of the reward that lies ahead.
 
-Hope in its truest form is more than just a vague wish for things to be better than they are; it is a taste of things as they might be. When an exalted bard comes to a city that groans under the oppressive rule of a pit fiend, he may inspire hope by singing tales of liberation or by demonstrating force of arms
+Hope in its truest form is more than just a vague wish for things to be better than they are; it is a taste of things as they might be. When an exalted bard comes to a city that groans under the oppressive rule of a pit fiend, he may inspire hope by singing tales of liberation or by demonstrating force of arms against the pit fiend’s diabolic minions. But the best hope available to the oppressed residents of the city is when the bard simply shows them kindness, thereby reminding them of what it was like to live under a more benign rule. He brings them together in community, whereas the devils have been turning them against each other, sowing distrust alongside despair. By experiencing a taste of kindness and freedom, however small, the citizens are inspired with hope. That hope empowers them to resist the devils, with or without the bard’s force of arms.
 
-EXALTED VERSUS EPIC The words “epic” and “exalted” are similar in meaning as well as reminiscent of each other in sound. In the context of the D&D game, however, their meanings are completely unrelated to each other. Epic characters are those who have exceeded 20th level, entering territory beyond that explored in the Player’s Handbook. Exalted characters are simply those, of any
-
-against the pit fiend’s diabolic minions. But the best hope available to the oppressed residents of the city is when the bard simply shows them kindness, thereby reminding them of what it was like to live under a more benign rule. He brings them together in community, whereas the devils have been turning them against each other, sowing distrust alongside despair. By experiencing a taste of kindness and freedom, however small, the citizens are inspired with hope. That hope empowers them to resist the devils, with or without the bard’s force of arms.
+### REDEEMING EVIL
 
 Perhaps the greatest act of good one could ever hope to accomplish is the redemption of an evil soul. Bringing an evil character to see the error of her ways not only stops her from preying on innocent victims, but helps her as well, winning her a place in the blessed afterlife of the Upper Planes instead of an eternity of torment and damnation in the Lower. While acts of charity and healing might help a person’s body, redeeming an evil character helps her soul.
 
-“Worship Heironeous or die!” is not a means of redemption. Sword-point conversion might be a useful political tool, but it is almost entirely without impact on the souls of the “converts.” Worse, it stinks of evil, robbing the victim of the freedom to choose and echoing the use of torture to extract the desired behavior. True redemption is a much more difficult and involved process, but truly virtuous characters consider the reward worth the effort involved. The process of redemption is described in Chapter 2: Variant Rules.
+Holding a sword to a captured villain’s throat and shouting, “Worship Heironeous or die!” is not a means of redemption. Sword-point conversion might be a useful political tool, but it is almost entirely without impact on the souls of the “converts.” Worse, it stinks of evil, robbing the victim of the freedom to choose and echoing the use of torture to extract the desired behavior. True redemption is a much more difficult and involved process, but truly virtuous characters consider the reward worth the effort involved. The process of redemption is described in Chapter 2: Variant Rules.
 
-utterly beyond redemption. Most creatures described in the Monster Manual as “always evil” are either completely irredeemable or so intimately tied to evil that they are almost entirely hopeless. Certainly demons and devils are best slain, or at least banished, and only a naïve fool would try to convert them. Evil dragons might not be entirely beyond salvation, but there is truly only the barest glimmer of hope.
+Of course, good characters recognize that some creatures are utterly beyond redemption. Most creatures described in the Monster Manual as “always evil” are either completely irredeemable or so intimately tied to evil that they are almost entirely hopeless. Certainly demons and devils are best slain, or at least banished, and only a naïve fool would try to convert them. Evil dragons might not be entirely beyond salvation, but there is truly only the barest glimmer of hope.
 
-encounter with orcs, goblinoids, and even the thoroughly evil drow with heart and mind open to the possibility, however remote, that his opponents might some day be transformed into allies. Creatures that are “usually evil” can be redeemed. This is not to say that a good character’s first thought in an ambush should be, “How can I redeem these poor orcs?” However, if the ambushing orcs end up surrendering, there is ample opportunity to seek their redemption.
+On the other hand, a good character approaches every encounter with orcs, goblinoids, and even the thoroughly evil drow with heart and mind open to the possibility, however remote, that his opponents might some day be transformed into allies. Creatures that are “usually evil” can be redeemed. This is not to say that a good character’s first thought in an ambush should be, “How can I redeem these poor orcs?” However, if the ambushing orcs end up surrendering, there is ample opportunity to seek their redemption.
 
-level, who are devoted to the highest ideals of good (whether lawful, neutral, or chaotic in bent). Exalted characters may become epic, like any other character. Exalted deeds may often have an epic scope, without necessarily involving characters of epic level. The terms are distinct, and it’s important to remember that the material in this book is applicable to characters of any level and their adventures.
+EXALTED VERSUS EPIC The words “epic” and “exalted” are similar in meaning as well as reminiscent of each other in sound. In the context of the D&D game, however, their meanings are completely unrelated to each other. Epic characters are those who have exceeded 20th level, entering territory beyond that explored in the Player’s Handbook. Exalted characters are simply those, of any level, who are devoted to the highest ideals of good (whether lawful, neutral, or chaotic in bent). Exalted characters may become epic, like any other character. Exalted deeds may often have an epic scope, without necessarily involving characters of epic level. The terms are distinct, and it’s important to remember that the material in this book is applicable to characters of any level and their adventures.
 
 # THE STRAIGHT AND NARROW
 
@@ -490,11 +490,11 @@ Exalted Feat Choices: Animal Friend, Exalted Companion, Exalted Wild Shape, Favo
 
 ance, Nimbus of Light, Nymph’s Kiss, Sanctify Martial Strike, Sanctify Natural Attack.
 
-Prestige Class Options: apostle of peace, beloved of Valarian, lion of Talisid, risen martyr, sentinel of Bharrai, skylord, swanmay, Exalted Feat Choices: Celestial Mount, Exalted Smite, Exalted wonderworker.
+Prestige Class Options: apostle of peace, beloved of Valarian, lion of Talisid, risen martyr, sentinel of Bharrai, skylord, swanmay, wonderworker.
 
 ### THE EXALTED FIGHTER
 
-Not every soldier of righteousness is a paladin. Many fighters march into battle in good’s name. Without the divine power of Prestige Class Options: anointed knight, defender of Sealtiel, a paladin to support them, exalted fighters rely primarily on the martial prowess reflected in their extensive selection of combat feats, and only secondarily on any supernatural exalted feats they might acquire. Particularly to neutral good and chaotic THE EXALTED RANGER good characters, the way of the fighter has distinct advantages over the paladin’s difficult calling.
+Not every soldier of righteousness is a paladin. Many fighters march into battle in good’s name. Without the divine power of a paladin to support them, exalted fighters rely primarily on the martial prowess reflected in their extensive selection of combat feats, and only secondarily on any supernatural exalted feats they might acquire. Particularly to neutral good and chaotic good characters, the way of the fighter has distinct advantages over the paladin’s difficult calling.
 
 Exalted Feat Choices: Favored of the Companions, Fist of the Heavens, Holy Subdual, Knight of Stars, Quell the Profane, Resounding Blow, Sacred Vow, Sanctify Martial Strike, Servant of the Heavens.
 
@@ -502,47 +502,46 @@ Prestige Class Options: anointed knight, defender of Sealtiel, risen martyr, sky
 
 ### THE EXALTED MONK
 
-Disciplined ascetics who devote themselves to spiritual perfec- Exalted Feat Choices: Animal Friend, Exalted Companion, tion, good monks are natural candidates for the extreme demands of the exalted path. It is a small step from a monk’s unarmed and unarmored fighting style to a vow of poverty that rejects all accoutrements of battle. Likewise, many monks practice ascetic extremities that lead naturally into other lifelong sacred vows. Good monks stand easily beside paladins among the finest examples of exalted characters. THE EXALTED ROGUE Exalted Feat Choices: Holy Ki Strike, Fist of the Heavens, Nimbus of Light, Resounding Blow, Sacred Vow, Sanctify Ki Strike, Sanctify Martial Strike, Servant of the Heavens, Touch of Golden Ice.
+Disciplined ascetics who devote themselves to spiritual perfection, good monks are natural candidates for the extreme demands of the exalted path. It is a small step from a monk’s unarmed and unarmored fighting style to a vow of poverty that rejects all accoutrements of battle. Likewise, many monks practice ascetic extremities that lead naturally into other lifelong sacred vows. Good monks stand easily beside paladins among the finest examples of exalted characters.
+
+Exalted Feat Choices: Holy Ki Strike, Fist of the Heavens, Nimbus of Light, Resounding Blow, Sacred Vow, Sanctify Ki Strike, Sanctify Martial Strike, Servant of the Heavens, Touch of Golden Ice.
 
 Prestige Class Options: celestial mystic, defender of Sealtiel, initiate of Pistis Sophia, risen martyr, sword of righteousness.
 
 ### THE EXALTED PALADIN
 
-If an exalted barbarian seems a bit like an oxymoron, then “exalted paladin” probably sounds redundant. All paladins, of
+If an exalted barbarian seems a bit like an oxymoron, then “exalted paladin” probably sounds redundant. All paladins, of course, are called to be exemplars of the lawful good alignment, and to the extent that they succeed, they are among the finest examples of exalted player characters as well.
+
+Exalted Feat Choices: Celestial Mount, Exalted Smite, Exalted Turning, Gift of Grace, Hands of a Healer, Holy Radiance, Nimbus of Light, Quell the Profane, Ranged Smite Evil, Resounding Blow, Sacred Vow, Sanctify Martial Strike, Servant of the Heavens.
+
+Prestige Class Options: anointed knight, defender of Sealtiel, emissary of Barachiel, fist of Raziel, prophet of Erathaol, risen martyr, sword of righteousness, vassal of Bahamut.
+
+### THE EXALTED RANGER
+
+Depending on their alignment, exalted rangers may end up similar in many ways to paladins, druids, or barbarians. Like druids, they are at home in the natural world (more so than in the lofty contemplation of the celestial planes), and are very down-toearth in the figurative sense as well. For an exalted ranger, good is not an abstract cosmic principle, but very concretely manifested in how a person lives and treats others around him, whether sentient or not. Exalted rangers always choose favored enemies that are evil—they may have neutral opponents (such as lizardfolk), but cannot devote their extensive training to fighting opponents who are not actually evil.
+
+Exalted Feat Choices: Animal Friend, Exalted Companion, Nemesis, Nimbus of Light, Quell the Profane, Resounding Blow, Sanctify Martial Strike.
+
+Prestige Class Options: beloved of Valarian, defender of Sealtiel, lion of Talisid, prophet of Erathaol, risen martyr, skylord, stalker of Kharash, swanmay, sword of righteousness.
+
+### THE EXALTED ROGUE
+
+Exalted rogues, while they share the same class skills and abilities as their nongood kin, are as a rule not roguish in the descriptive sense. A lawful good rogue is as dependable as a paladin, and a chaotic good rogue might sing with the eladrin Court of Stars. Even lawful good rogues are not bound to an abstract and impractical code of honor that would limit their use of sneak attacks beyond the general limitations on violence discussed earlier in this chapter. The use of sneak attacks is no more evil than the use of a bull rush or trampling maneuver: when engaged in a life-or-death struggle against the
 
 CELESTIAL MONSTER CLASSES The Savage Species sourcebook contains rules for treating monsters as character classes—an alternative system to the monster advancement system presented in the Monster Manual.
 
 Unlike other classes, a monster class has a maximum number of levels equal to the creature’s starting ECL. For example, a hound archon’s starting ECL is 11, so the hound archon monster class has 11 levels. As a monster attains a new level in its class, it becomes gradually more powerful (just as a member of any other class does) until it attains the maximum level in its class and thereby gains all of the abilities of the creature described in the Monster Manual.
 
-When using the rules in Savage Species to create a character
+When using the rules in Savage Species to create a character with one or more levels in a monster class, you can ignore level adjustment. This is replaced by your character’s monster class level.
 
-Depending on their alignment, exalted rangers may end up similar in many ways to paladins, druids, or barbarians. Like druids, they are at home in the natural world (more so than in the lofty contemplation of the celestial planes), and are very down-toearth in the figurative sense as well. For an exalted ranger, good is not an abstract cosmic principle, but very concretely manifested in how a person lives and treats others around him, whether sentient or not. Exalted rangers always choose favored
-
-Nemesis, Nimbus of Light, Quell the Profane, Resounding Blow, Sanctify Martial Strike.
-
-Prestige Class Options: beloved of Valarian, defender of Sealtiel, lion of Talisid, prophet of Erathaol, risen martyr, skylord, stalker of Kharash, swanmay, sword of righteousness.
-
-Exalted rogues, while they share the same class skills and abilities as their nongood kin, are as a rule not roguish in the descriptive sense. A lawful good rogue is as dependable as a paladin, and a chaotic good rogue might sing with the eladrin Court of Stars. Even lawful good rogues are not bound to an abstract and impractical code of honor that would limit their
-
-adjustment. This is replaced by your character’s monster class level. A monster character may not multiclass until it completes the full progression in its monster class. This rule keeps characters from gaining the benefits of a monster’s type and then quickly switching to a standard class.
+A monster character may not multiclass until it completes the full progression in its monster class. This rule keeps characters from gaining the benefits of a monster’s type and then quickly switching to a standard class.
 
 Appendix I in Savage Species includes various good-aligned monster classes such as centaurs, djinnis, and treants, as well as the following celestial monster classes:
 
-course, are called to be exemplars of the lawful good alignment, and to the extent that they succeed, they are among the finest examples of exalted player characters as well.
-
-Turning, Gift of Grace, Hands of a Healer, Holy Radiance, Nimbus of Light, Quell the Profane, Ranged Smite Evil, Resounding Blow, Sacred Vow, Sanctify Martial Strike, Servant of the Heavens.
-
-emissary of Barachiel, fist of Raziel, prophet of Erathaol, risen martyr, sword of righteousness, vassal of Bahamut.
-
-enemies that are evil—they may have neutral opponents (such as lizardfolk), but cannot devote their extensive training to fighting opponents who are not actually evil.
-
-use of sneak attacks beyond the general limitations on violence discussed earlier in this chapter. The use of sneak attacks is no more evil than the use of a bull rush or trampling maneuver: when engaged in a life-or-death struggle against the
-
-with one or more levels in a monster class, you can ignore level
-
-- Astral deva • Hound archon
-- Avoral guardinal • Lillend
-- Ghaele eladrin • Trumpet archon
+| • Astral deva | • Hound archon |
+| --- | --- |
+| • Avoral guardinal | • Lillend |
+| • Ghaele eladrin | • Trumpet archon |
 
 forces of evil, use tactics that help ensure your victory. That said, a rogue’s ability to deal sneak attack damage with a subdual weapon (a sap, or a normal weapon if the rogue has the Subduing Strike feat) makes her very well suited to capturing foes alive, showing the mercy that good demands.
 
@@ -1018,7 +1017,7 @@ Part of the ethos of good is respect for life, a respect that often leads good c
 
 Entangling Pole: The entangling pole is a highly specialized weapon, used to catch and entangle an opponent without causing great harm. It is normally used to hook and catch the clothing of an opponent. When you use an entangling pole in this way, you make a grapple attack without provoking an attack of opportunity. You make a melee touch attack with the weapon to “grab” the target’s clothing. This attack does not work against a character in heavy armor, or against most monsters that do not wear clothing (though it does work against a monster with shaggy fur). If the touch attack is successful, you make an opposed grapple check, using the size modifier for the entangling pole (+4 for a two-handed weapon) instead of your own size. If you win the opposed check, you have a hold on the target, but you do not deal any damage. If you lose, you fail to start the grapple.
 
-To maintain the grapple, you do not need to move into your opponent’s space. The entangling pole holds your opponent 10 feet away from you. While you maintain the grapple, you do not have the option to damage or pin your opponent. Your oppo- RAVAGES AND AFFLICTIONS nent can try to escape or wriggle free, attack with a light weapon, or cast a spell with no somatic components and a casting time of 1 standard action.
+To maintain the grapple, you do not need to move into your opponent’s space. The entangling pole holds your opponent 10 feet away from you. While you maintain the grapple, you do not have the option to damage or pin your opponent. Your opponent can try to escape or wriggle free, attack with a light weapon, or cast a spell with no somatic components and a casting time of 1 standard action.
 
 An entangling pole can also be used as a normal weapon, dealing the damage shown on Table 3–1 but not entangling the opponent.
 
@@ -1026,18 +1025,18 @@ An entangling pole has reach. You can strike opponents 10 feet away with it, but
 
 Grasping Pole: The grasping pole is a pole arm designed to capture opponents with a minimum of harm. A wielder who hits a Small or Medium opponent with a grasping pole can
 
-Table 3–1: Nonlethal Weapons alent of a trip attack, though no attack roll is necessary).
+Table 3–1: Nonlethal Weapons immediately initiate a grapple (as a free action) without provoking an attack of opportunity. (See Grapple in Chapter 8: Combat of the Player’s Handbook for more information.) In addition to the normal options available to a grappler, the wielder of a grasping pole can attempt to pull his target to the ground (the equivalent of a trip attack, though no attack roll is necessary).
 
-| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Dmg (L) | Critical | Range Increment | Weight[^p34-3] | Type |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| One-Handed Melee Weapon |  |  |  |  |  |  |  |  |
-| Truncheon | 2 gp | 1d6[^p34-2] | 1d8[^p34-2] | 2d6[^p34-2] | ×2 | — | 12 lb. | Bludgeoning |
-| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Dmg (L) | Critical | Range Increment | Weight[^p34-3] | Type |
-| Two-Handed Melee Weapon |  |  |  |  |  |  |  |  |
-| Entangling Pole[^p34-1] | 4 gp | 1d3 | 1d4 | 1d6 | ×2 | — | 5 lb. | Piercing |
-| Grasping Pole[^p34-1] | 8 gp | 1d3[^p34-2] | 1d4[^p34-2] | 1d6[^p34-2] | ×2 | — | 8 lb. | Bludgeoning |
-| Ranged Weapon |  |  |  |  |  |  |  |  |
-| Lasso | 1 gp | — | — | — | — | 10 ft. | 3 lb. | — |
+| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Dmg |
+| --- | --- | --- | --- | --- |
+| One-Handed Melee Weapon |  |  |  |  |
+| Truncheon | 2 gp | 1d6[^p34-2] | 1d8[^p34-2] | 2d6 |
+| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Dmg |
+| Two-Handed Melee Weapon |  |  |  |  |
+| Entangling Pole[^p34-1] | 4 gp | 1d3 | 1d4 | 1d6 |
+| Grasping Pole[^p34-1] | 8 gp | 1d3[^p34-2] | 1d4[^p34-2] | 1d6 |
+| Ranged Weapon |  |  |  |  |
+| Lasso | 1 gp | — | — | — |
 
 A grasping pole has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
 
@@ -1045,13 +1044,20 @@ Lasso: A lasso is an entangling weapon that deals no damage, but it entangles on
 
 The lassoed creature can escape with a DC 20 Escape Artist check as a full-round action. The lasso has 2 hp and can be broken with a DC 23 Strength check—also a full-round action. Alternatively, you can use a lasso to make trip attacks. If you are tripped during your own trip attempt, you can drop the lasso to avoid being tripped.
 
-Truncheon: A truncheon is essentially a heavier version of the sap—a one-handed martial weapon that deals nonlethal damage. As with a sap, a rogue wielding a truncheon can deal
+Truncheon: A truncheon is essentially a heavier version of the sap—a one-handed martial weapon that deals nonlethal damage. As with a sap, a rogue wielding a truncheon can deal extra nonlethal damage with a sneak attack, but only if she is proficient in its use.
+
+# RAVAGES AND AFFLICTIONS
 
 Poison and disease are generally the tools of evil monsters and characters, implements of corruption and destruction. If snakes and vermin are associated with evil, as they are in many cultures, it is usually because of their venom that they are viewed in such a negative light despite their neutral alignment. Using poison that deals ability damage is an evil act because it causes undue suffering in the process of incapacitating or killing an opponent. Of the poisons described in the Dungeon Master’s Guide, only one is acceptable for good characters to use: oil of taggit, which deals no damage but causes unconsciousness. Ironically, the poison favored by the evil drow, which causes
 
-immediately initiate a grapple (as a free action) without provoking an attack of opportunity. (See Grapple in Chapter 8: Combat of the Player’s Handbook for more information.) In addition to the normal options available to a grappler, the wielder of a grasping pole can attempt to pull his target to the ground (the equiv-
+| (L) | Critical | Range Increment | Weight[^p34-3] | Type |
+| --- | --- | --- | --- | --- |
+| 2<br>(L) | ×2<br>Critical | —<br>Range Increment | 12 lb.<br>Weight[^p34-3] | Bludgeoning<br>Type |
+|  | ×2 | — | 5 lb. | Piercing |
+| 2 | ×2 | — | 8 lb. | Bludgeoning |
+|  | — | 10 ft. | 3 lb. | — |
 
-extra nonlethal damage with a sneak attack, but only if she is proficient in its use.
+half as much, and a Large weapon weighs twice as much.
 
 Table 3–2: Ravages
 
@@ -3075,52 +3081,72 @@ Skills: Knowledge (arcana) 8 ranks, Knowledge (nature) 8 ranks, Spellcraft 8 ran
 
 Feats: Sacred Vow, Vow of Obedience.
 
-Table 5–15: The Sentinel of Bharrai
+Table 5–15: The Sentinel of Bharrai Base Fort Ref Will Level Attack Bonus Save Save Save Special
 
-|  | Base | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +0 | +0 | +0 | +2 | Nature-friendly spells, Track | +1 level of existing class |
-| 2nd | +1 | +0 | +0 | +3 | Energy resistance 10 (choose type) | +1 level of existing class |
-| 3rd | +1 | +1 | +1 | +3 | Bear shape, quickened call lightning 1/day | +1 level of existing class |
-| 4th | +2 | +1 | +1 | +4 | Energy resistance 10 (choose type) | +1 level of existing class |
-| 5th | +2 | +1 | +1 | +4 | Nature’s veil | +1 level of existing class |
-| 6th | +3 | +2 | +2 | +5 | Energy resistance 10 (choose type) | +1 level of existing class |
-| 7th | +3 | +2 | +2 | +5 | Dire bear shape, ursinal’s touch | +1 level of existing class |
-| 8th | +4 | +2 | +2 | +6 | Energy resistance 10 (choose type) | +1 level of existing class |
-| 9th | +4 | +3 | +3 | +6 | Cavalry of dire bears 1/week | +1 level of existing class |
-| 10th | +5 | +3 | +3 | +7 | Quickened lightning storm 1/day | +1 level of existing class |
-| CLASS | SKILLS |  |  |  | This ability functions as the polymorph | spell, except as noted |
-| The sentinel<br>skill) are<br>(Int,<br>(Cha),<br>(Int), | of Bharrai’s class<br>Alchemy (Int),<br>exclusive skill), Gather<br>Heal (Wis), Knowledge<br>Profession (Wis), | skills<br>Concentration<br>Information<br>(all<br>Read/Write | (and the<br>(Con),<br>(Cha),<br>skills<br>Language, | key ability for<br>Decipher<br>Handle<br>taken<br>Speak | each here. Changing form is a standard<br>Script attacks of opportunity. The sentinel<br>Animal form (and change back) at will and<br>individually) long as he wishes.<br>Language, The sentinel of Bharrai retains the | action and doesn’t provoke<br>of Bharrai may assume<br>may remain in bear form<br>ability to speak while |
-| Spellcraft<br>exclusive<br>descriptions. | (Int), Survival<br>skill). See Chapter | (Wis), and<br>4 of the | Use<br>Player’s | Magic Device<br>Handbook | (Cha, bear form and may communicate<br>for skill Quickened Call Lightning (Sp): At<br>rai can cast a quickened call lightning | with other bears.<br>3rd level, a sentinel of Bhar-<br>spell once per day, |
-| Skill | Points at Each Level: | 4 + | Int modifier. |  | though using the Quicken Spell feat.<br>rai’s character level to determine the | Use the sentinel of Bhar-<br>number of lightning |
-| CLASS | FEATURES |  |  |  | and the spell’s duration. |  |
-| All of the<br>prestige | following are class<br>class. | features | of the | sentinel of | Bharrai Nature’s Veil (Su): At 5th level, as<br>tinel of Bharrai can attempt to hide in | a standard action, the<br>the outdoors. The sentinel |
-| Weapon<br>no proficiency | and Armor<br>with any | Proficiency:<br>weapon or | Sentinels<br>armor. | of Bharrai | gain of Bharrai must be standing within 10<br>includes features such as trees, sand | feet of natural terrain<br>dunes, mounds of snow, |
-| Spells | per Day/Spells | Known: | At each | level, a sentinel | of large rocks, tall grasses, or thickets. | The sentinel of Bharrai |
-| Bharrai<br>ble) as if<br>belonged<br>ever, gain any other benefit a character of that class would have<br>gained (improved chance of turning or destroying undead,<br>metamagic or item creation feats, and so on), except for an<br>increased effective level of spellcasting. If the character had<br>more than one spellcasting class before becoming a sentinel of | gains new spells per<br>she had also gained<br>to before adding | day<br>a level<br>the prestige | (and spells<br>in a<br>class. | known, if<br>spellcasting<br>She does not, | applica- a +10 insight bonus on his Hide<br>class she stances.<br>how- Dire Bear Shape (Su): At 7th level, | check under these circum-<br>a sentinel of Bharrai |
+| 1st | +0 | +0 | +0 | +2 |  |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 | Energy |
+| 3rd | +1 | +1 | +1 | +3 | Bear |
+| 4th | +2 | +1 | +1 | +4 | Energy |
+| 5th | +2 | +1 | +1 | +4 | Nature’s |
+| 6th | +3 | +2 | +2 | +5 | Energy |
+| 7th | +3 | +2 | +2 | +5 | Dire |
+| 8th | +4 | +2 | +2 | +6 | Energy |
+| 9th | +4 | +3 | +3 | +6 | Cavalry |
 
-Bharrai, she must decide to which class she adds each sentinel level for the purpose of determining spells per day.
+Spells per Day
+
+Nature-friendly
+
+spells, Track resistance 10 (choose type) shape, quickened call lightning 1/day resistance 10 (choose type) veil resistance 10 (choose type) bear shape, ursinal’s touch resistance 10 (choose type) of dire bears 1/week
+
++1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class
+
+Quickened
+
+10th +5 +3 +3 +7
+
+### CLASS SKILLS
+
+The sentinel of Bharrai’s class skills (and the key ability for each skill) are Alchemy (Int), Concentration (Con), Decipher Script (Int, exclusive skill), Gather Information (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Profession (Wis), Read/Write Language, Speak Language, Spellcraft (Int), Survival (Wis), and Use Magic Device (Cha, exclusive skill). See Chapter 4 of the Player’s Handbook for skill descriptions.
+
+Skill Points at Each Level: 4 + Int modifier.
+
+### CLASS FEATURES
+
+All of the following are class features of the sentinel of Bharrai prestige class.
+
+Weapon and Armor Proficiency: Sentinels of Bharrai gain no proficiency with any weapon or armor.
+
+Spells per Day/Spells Known: At each level, a sentinel of Bharrai gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class. She does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, metamagic or item creation feats, and so on), except for an increased effective level of spellcasting. If the character had more than one spellcasting class before becoming a sentinel of Bharrai, she must decide to which class she adds each sentinel level for the purpose of determining spells per day.
 
 Nature-Friendly Spells (Su): Starting at 1st level, a sentinel of Bharrai can change the composition of any energy-based spell he casts to something that is not destructive to nature. The spell must have the acid, cold, electricity, or fire subtype, and the sentinel of Bharrai may choose to deal nonlethal damage instead of lethal damage against animals and plants that are either targeted or otherwise affected by the spell.
 
 Track: A 1st-level sentinel of Bharrai gains the Track feat as a bonus feat.
 
-Energy Resistance 10 (Ex): A sentinel of Bharrai is resistant to certain forces of nature and the damage they wreak. At 2nd This ability works only on the Material Plane and on goodlevel, and again at 4th level, 6th level, and 8th level, a sentinel of Bharrai chooses a specific type of energy—acid, cold, electricity, Quickened Lightning Storm (Sp): At 10th level, a sentinel of or fire—and gains resistance 10 against the selected energy type.
+Energy Resistance 10 (Ex): A sentinel of Bharrai is resistant to certain forces of nature and the damage they wreak. At 2nd level, and again at 4th level, 6th level, and 8th level, a sentinel of Bharrai chooses a specific type of energy—acid, cold, electricity, or fire—and gains resistance 10 against the selected energy type.
 
 Bear Shape (Su): At 3rd level, the sentinel of Bharrai gains the ability to turn himself into a black bear, brown bear, or polar bear (and back again). The selected bear form’s Hit Dice cannot exceed the sentinel of Bharrai’s character level.
 
-turn himself into a dire bear and back again. This ability is otherwise the same as the bear form ability gained at 3rd level.
+lightning storm 1/day +1 level of existing class
+
+This ability functions as the polymorph spell, except as noted here. Changing form is a standard action and doesn’t provoke attacks of opportunity. The sentinel of Bharrai may assume bear form (and change back) at will and may remain in bear form as long as he wishes.
+
+The sentinel of Bharrai retains the ability to speak while in bear form and may communicate with other bears.
+
+Quickened Call Lightning (Sp): At 3rd level, a sentinel of Bharrai can cast a quickened call lightning spell once per day, as though using the Quicken Spell feat. Use the sentinel of Bharrai’s character level to determine the number of lightning bolts and the spell’s duration.
+
+Nature’s Veil (Su): At 5th level, as a standard action, the sentinel of Bharrai can attempt to hide in the outdoors. The sentinel of Bharrai must be standing within 10 feet of natural terrain that includes features such as trees, sand dunes, mounds of snow, large rocks, tall grasses, or thickets. The sentinel of Bharrai gains a +10 insight bonus on his Hide check under these circumstances.
+
+Dire Bear Shape (Su): At 7th level, a sentinel of Bharrai can turn himself into a dire bear and back again. This ability is otherwise the same as the bear form ability gained at 3rd level.
 
 Ursinal’s Touch (Su): A sentinel of Bharrai gains great healing powers at 7th level. This ability works just like the paladin’s lay on hands ability, except that the sentinel of Bharrai can heal as much damage per day as his own undamaged hit point total.
 
-Cavalry of Dire Bears (Sp): Once per week beginning at 9th level, a sentinel of Bharrai may call 1d6 dire bears with maximum hit points (147 hp each) to aid him in battle. The dire bears appear instantly and remain until the battle has ended, at which point they disperse into the wild. If a dire bear falls in battle, the animal’s corpse remains, and the sentinel of Bharrai is expected to use whatever parts of the animal he can (such as the meat, skin, and bones) and commit the rest to the earth. Failing to properly honor a fallen dire bear results in a 20% cumulative
+Cavalry of Dire Bears (Sp): Once per week beginning at 9th level, a sentinel of Bharrai may call 1d6 dire bears with maximum hit points (147 hp each) to aid him in battle. The dire bears appear instantly and remain until the battle has ended, at which point they disperse into the wild. If a dire bear falls in battle, the animal’s corpse remains, and the sentinel of Bharrai is expected to use whatever parts of the animal he can (such as the meat, skin, and bones) and commit the rest to the earth. Failing to properly honor a fallen dire bear results in a 20% cumulative chance that the animals do not come the next time they are called.
 
-chance that the animals do not come the next time they are called.
+This ability works only on the Material Plane and on goodaligned outer planes.
 
-aligned outer planes.
-
-Bharrai can cast a quickened lightning storm spell once per day, as though using the Quicken Spell feat. Use the sentinel of Bharrai’s character level to determine the number of lightning bolts and the spell’s duration.
+Quickened Lightning Storm (Sp): At 10th level, a sentinel of Bharrai can cast a quickened lightning storm spell once per day, as though using the Quicken Spell feat. Use the sentinel of Bharrai’s character level to determine the number of lightning bolts and the spell’s duration.
 
 # SKYLORD
 
@@ -3163,61 +3189,59 @@ The skylord often serves as an aerial scout, watching the movements of evil armi
 
 All of the following are class features of the skylord prestige class.
 
-SKYLORD’S MOUNTS Bonus Feat: The mount gains one of the following feats as a A skylord’s mount is superior to a normal creature of its kind and has special powers, as described below.
+SKYLORD’S MOUNTS A skylord’s mount is superior to a normal creature of its kind and has special powers, as described below.
 
-Skylord Bonus Natural Str
+| Skylord<br>Level | Bonus<br>HD | Natural<br>Armor Adj. | Str<br>Adj. | Special |
+| --- | --- | --- | --- | --- |
+| 1st–3rd | +2 | +4 | +1 | Empathic link, share<br>spells, improved<br>natural attacks |
+| 4th–6th | +4 | +6 | +2 | Improved fly speed,<br>deadly charge +2d6 |
+| 7th–9th | +6 | +8 | +3 | Spell resistance,<br>immunities |
+| 10th | +8 | +10 | +4 | Bonus feat |
+| Skylord’s<br>ture of the mount’s kind (see Sample Skylord’s Mounts side-<br>bar, below), but make changes to take into account the attrib-<br>utes and characteristics summarized on the table and<br>described below. | Mount | Basics: Use | the | base statistics for a crea- |
 
-Level HD Armor Adj. Adj. Special
-
-1st–3rd +2 +4 +1 Empathic link, share spells, improved natural attacks
-
-4th–6th +4 +6 +2 Improved fly speed, deadly charge +2d6
-
-7th–9th +6 +8 +3 Spell resistance, immunities
-
-10th +8 +10 +4 Bonus feat
-
-Skylord’s Mount Basics: Use the base statistics for a creature of the mount’s kind (see Sample Skylord’s Mounts sidebar, below), but make changes to take into account the attributes and characteristics summarized on the table and Skills and Feats: Knowledge (nature) +2, Listen +6, Sense described below.
-
-Bonus HD: Extra 10-sided (d10) Hit Dice, each of which Evasion (Ex): If the giant eagle is exposed to any effect that gains a Constitution modifier, as normal. Extra Hit Dice improve the mount’s base attack bonus, base save bonuses, and celestial creature special qualities (damage reduction, Smite Evil (Su): Once per day, a celestial giant eagle can energy resistance, and spell resistance). A mount’s base attack bonus is equal to that of a fighter of a level equal to the mount’s Hit Dice. A mount has good Fortitude and Reflex saves (treat it as a character whose level equals the mount’s HD). The mount doesn’t gain any extra skills or feats for bonus Hit Dice.
+Bonus HD: Extra 10-sided (d10) Hit Dice, each of which gains a Constitution modifier, as normal. Extra Hit Dice improve the mount’s base attack bonus, base save bonuses, and celestial creature special qualities (damage reduction, energy resistance, and spell resistance). A mount’s base attack bonus is equal to that of a fighter of a level equal to the mount’s Hit Dice. A mount has good Fortitude and Reflex saves (treat it as a character whose level equals the mount’s HD). The mount doesn’t gain any extra skills or feats for bonus Hit Dice.
 
 Natural Armor Adj.: The number on the table is an improvement to the mount’s existing natural armor bonus.
 
 Str Adj.: Add this value to the mount’s Strength score.
 
-Empathic Link (Su): A skylord has an empathic link with his mount out to a distance of up to 1 mile. The skylord cannot see through the mount’s eyes, but they can communicate empathically. Because of this empathic link, the skylord has the same connection to an item or place that his mount does, just as Skills and Feats: Knowledge (nature) +2, Listen +17, Move with a master and his familiar (see Familiars in the Player’s Handbook). Smite Evil (Su): Once per day, a celestial giant owl can make Share Spells: At the skylord’s option, he may have any spell (but not any spell-like ability) he casts on himself also affect his mount. The mount must be within 5 feet at the time of casting Superior Low-Light Vision (Ex): The giant owl can see five to receive the benefit. If the spell or effect has a duration other than instantaneous, it stops affecting the mount if it moves farther than 5 feet away and will not affect the mount again even if it returns to the skylord before the duration expires. Additionally, the skylord may cast a spell with a target of “You” on his mount (as a touch range spell) instead of on himself. A skylord and his mount can share spells even if the spells normally do not affect magical beasts.
+Empathic Link (Su): A skylord has an empathic link with his mount out to a distance of up to 1 mile. The skylord cannot see through the mount’s eyes, but they can communicate empathically. Because of this empathic link, the skylord has the same connection to an item or place that his mount does, just as with a master and his familiar (see Familiars in the Player’s Handbook).
 
-Improved Natural Attacks: The damage dealt by each of the mount’s natural attacks increases by one step. For example, a giant eagle mount with this ability would roll 1d8 instead of 1d6 for claw damage and 1d10 instead of 1d8 for bite damage. Improved Fly Speed (Ex): The mount’s fly speed increases by Skills and Feats: Diplomacy +3, Listen +8, Sense Motive +9, 10 feet.
+Share Spells: At the skylord’s option, he may have any spell (but not any spell-like ability) he casts on himself also affect his mount. The mount must be within 5 feet at the time of casting to receive the benefit. If the spell or effect has a duration other than instantaneous, it stops affecting the mount if it moves farther than 5 feet away and will not affect the mount again even if it returns to the skylord before the duration expires. Additionally, the skylord may cast a spell with a target of “You” on his mount (as a touch range spell) instead of on himself. A skylord and his mount can share spells even if the spells normally do not affect magical beasts.
 
-Deadly Charge (Ex): The skylord’s mount deals an extra 2d6 Smite Evil (Su): Once per day, a celestial pegasus can make points of damage on a successful attack made during a charge. Spell Resistance (Su): A mount’s spell resistance equals the skylord’s character level + 5. Spell-Like Abilities: At will, a pegasus can detect good and Immunities (Su): A skylord’s mount is immune to hold, paralysis, sleep, charms, and compulsions.
+Improved Natural Attacks: The damage dealt by each of the mount’s natural attacks increases by one step. For example, a giant eagle mount with this ability would roll 1d8 instead of 1d6 for claw damage and 1d10 instead of 1d8 for bite damage. Improved Fly Speed (Ex): The mount’s fly speed increases by 10 feet.
 
-bonus feat, provided it meets the prerequisites for the feat: Flyby Attack, Hover, Multiattack, or Wingover.
+Deadly Charge (Ex): The skylord’s mount deals an extra 2d6 points of damage on a successful attack made during a charge. Spell Resistance (Su): A mount’s spell resistance equals the skylord’s character level + 5.
+
+Immunities (Su): A skylord’s mount is immune to hold, paralysis, sleep, charms, and compulsions.
+
+Bonus Feat: The mount gains one of the following feats as a bonus feat, provided it meets the prerequisites for the feat: Flyby Attack, Hover, Multiattack, or Wingover.
 
 SAMPLE SKYLORD’S MOUNTS These values are for normal creatures of the appropriate kinds; they do not include the modifications given on the table above.
 
 Celestial Giant Eagle: CR 4; Large magical beast; HD 4d10+4; hp 26; Init +3; Spd 10 ft., fly 80 ft. (average); AC 15, touch 12, flat-footed 12 (–1 size, +3 Dex, +3 natural); Base Atk +4; Grp +12; Atk +7 melee (1d6+4, claw); Full Atk +7 melee (1d6+4, 2 claws) and +2 melee (1d8+2, bite); Space/Reach 10 ft./5 ft.; SA smite evil; SQ acid resistance 5, cold resistance 5, damage reduction 5/magic, darkvision 60 ft., electricity resistance 5, low-light vision, evasion, spell resistance 9; SV Fort +5, Ref +7, Will +3; AL NG or as skylord; Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10.
 
-Motive +4, Spot +15, Survival +3; Alertness, Flyby Attack.
+Skills and Feats: Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3; Alertness, Flyby Attack.
 
-normally allows it to attempt a Reflex saving throw for half damage, it takes no damage with a successful saving throw.
+Evasion (Ex): If the giant eagle is exposed to any effect that normally allows it to attempt a Reflex saving throw for half damage, it takes no damage with a successful saving throw.
 
-make a normal attack to deal extra damage equal to its HD total against an evil foe.
+Smite Evil (Su): Once per day, a celestial giant eagle can make a normal attack to deal extra damage equal to its HD total against an evil foe.
 
 Celestial Giant Owl: CR 4; Large magical beast; HD 4d10+4; hp 26; Init +3; Spd 10 ft., fly 70 ft. (average); AC 15, touch 12, flatfooted 12 (–1 size, +3 Dex, +3 natural); Base Atk +4; Grp +12; Atk +7 melee (1d6+4, claw); Full Atk +7 melee (1d6+4, 2 claws) and +2 melee (1d8+2, bite); Space/Reach 10 ft./5 ft.; SA smite evil; SQ acid resistance 5, cold resistance 5, damage reduction 5/magic, darkvision 60 ft., electricity resistance 5, spell resistance 9, superior low-light vision; SV Fort +5, Ref +7, Will +3; AL NG or as skylord; Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10.
 
-Silently +8 (+16 when in flight), Spot +10; Alertness, Wingover.
+Skills and Feats: Knowledge (nature) +2, Listen +17, Move Silently +8 (+16 when in flight), Spot +10; Alertness, Wingover.
 
-a normal attack to deal extra damage equal to its HD total against an evil foe.
+Smite Evil (Su): Once per day, a celestial giant owl can make a normal attack to deal extra damage equal to its HD total against an evil foe.
 
-times as far as a human in dim light.
+Superior Low-Light Vision (Ex): The giant owl can see five times as far as a human in dim light.
 
 Celestial Pegasus: CR 4; Large magical beast; HD 4d10+12; hp 34; Init +2; Spd 60 ft., fly 120 ft. (average); AC 14, touch 11, flatfooted 12 (–1 size, +2 Dex, +3 natural); Base Atk +4; Grp +12; Atk +7 melee (1d6+4, hoof); Full Atk +7 melee (1d6+4, 2 hooves) and +2 melee (1d3+2, bite); Space/Reach 10 ft./5 ft.; SA smite evil; SQ acid resistance 5, cold resistance 5, damage reduction 5/magic, darkvision 60 ft., electricity resistance 5, low-light vision, scent, spell-like abilities, spell resistance 9; SV Fort +7, Ref +6, Will +4; AL CG or as skylord; Str 18, Dex 15, Con 16, Int 10, Wis 13, Cha 13.
 
-Spot +8; Flyby Attack, Iron Will.
+Skills and Feats: Diplomacy +3, Listen +8, Sense Motive +9, Spot +8; Flyby Attack, Iron Will.
 
-a normal attack to deal extra damage equal to its HD total against an evil foe.
+Smite Evil (Su): Once per day, a celestial pegasus can make a normal attack to deal extra damage equal to its HD total against an evil foe.
 
-detect evil within a 60-yard radius, as the spells from a 5th-level caster.
+Spell-Like Abilities: At will, a pegasus can detect good and detect evil within a 60-yard radius, as the spells from a 5th-level caster.
 
 giant owl, or celestial pegasus (consult the Skylord’s sidebar for details). The mount remains with the skylord until it is slain or dismissed. It requires food and rest, and the skylord is responsible for tending to its needs.
 
@@ -3320,69 +3344,91 @@ With a sap or an unarmed strike, a slayer of Domiel can make a sneak attack that
 
 A stalker of Kharash
 
-deal nonlethal damage in a sneak attack, not even with the usual Stalkers of Kharash prefer to work in small groups such as –4 penalty, because she must make optimal use of her weapon in order to execute the sneak attack.
+deal nonlethal damage in a sneak attack, not even with the usual –4 penalty, because she must make optimal use of her weapon in order to execute the sneak attack.
 
-A slayer of Domiel can only sneak attack living creatures with discernible anatomies—undead, constructs, oozes, plants, and incorporeal creatures lack vital areas to attack. Any creature that is immune to critical hits is not vulnerable to sneak attacks. The Hit Die: d8. slayer must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A slayer of REQUIREMENTS Domiel cannot sneak attack while striking a creature with concealment or striking the limbs of a creature whose vitals are beyond reach. Alignment: Neutral good. If a slayer of Domiel gets a sneak attack bonus from another Skills: Hide 8 ranks, Move Silently 8 ranks. source (such as rogue levels), the extra damage stacks. Feats: Alertness, Favored of the Companions, Track.
+A slayer of Domiel can only sneak attack living creatures with discernible anatomies—undead, constructs, oozes, plants, and incorporeal creatures lack vital areas to attack. Any creature that is immune to critical hits is not vulnerable to sneak attacks. The slayer must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A slayer of Domiel cannot sneak attack while striking a creature with concealment or striking the limbs of a creature whose vitals are beyond reach.
 
-Divine Grace (Su): A 2nd-level slayer of Domiel applies her Charisma bonus as a bonus on all saving throws. CLASS SKILLS
+If a slayer of Domiel gets a sneak attack bonus from another source (such as rogue levels), the extra damage stacks.
+
+Divine Grace (Su): A 2nd-level slayer of Domiel applies her Charisma bonus as a bonus on all saving throws.
 
 Improved Evasion (Ex): At 6th level, a slayer of Domiel’s evasion ability improves. When subjected to an attack that normally allows a Reflex saving throw for half damage, the slayer takes no damage if she makes a successful saving throw and half damage if the saving throw fails.
 
 ### SLAYER OF DOMIEL SPELL LIST
 
-Slayers of Domiel choose their spells from the following list: Skill Points at Each Level: 6 + Int modifier.
+Slayers of Domiel choose their spells from the following list:
 
-1st Level: bless weapon, change self, deathwatch, divine favor, ghost sound, obscuring mist, spider climb, vision of heaven*. CLASS FEATURES
+1st Level: bless weapon, change self, deathwatch, divine favor, ghost sound, obscuring mist, spider climb, vision of heaven*.
 
 2nd Level: alter self, darkness, gentle repose, pass without trace.
 
-3rd Level: blessed sight*, deeper darkness, invisibility, misdirection, nondetection, speak with dead. Weapon and Armor Proficiency: A stalker of Kharash is
+3rd Level: blessed sight*, deeper darkness, invisibility, misdirection, nondetection, speak with dead.
 
-4th Level: death ward, dimension door, freedom of movement, holy sword, greater invisibility, sword of conscience*. Spells per Day: Starting at 1st level, and at each stalker of *New spell described in Chapter 6 of this book.
+4th Level: death ward, dimension door, freedom of movement, holy sword, greater invisibility, sword of conscience*.
+
+*New spell described in Chapter 6 of this book.
 
 # STALKER OF KHARASH
 
 Kharash, one of the Five Companions of Talisid, is the greatest of the wolflike lupinal guardinals. As a fierce opponent of evil, Kharash acts as patron to those who use stealth to track and hunt evildoers. The stalkers of Kharash are a loose-knit order of rangers, rogues, and other characters devoted to fighting evil under Kharash’s patronage.
 
-Rangers predominate among the stalkers, bringing a combi- A stalker of Kharash’s caster level is one-half the sum of his nation of stealth and martial prowess to the class at the outset. Rogues also commonly adopt the class, and bards occasionally Scent of Evil (Su): A stalker of Kharash has an unusual abiltake it up. Few other characters, except multiclass rangers or rogues, can meet the skill requirements to become stalkers.
+Rangers predominate among the stalkers, bringing a combination of stealth and martial prowess to the class at the outset. Rogues also commonly adopt the class, and bards occasionally take it up. Few other characters, except multiclass rangers or rogues, can meet the skill requirements to become stalkers.
 
 Table 5–18: The Stalker of Kharash
 
-|  | Base | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +1 | +0 | +2 | +0 | Scent of evil | +1 level of ranger |
-| 2nd | +2 | +0 | +3 | +0 | Favored enemy—evil | +1 level of ranger |
-| 3rd | +3 | +1 | +3 | +1 |  | +1 level of ranger |
-| 4th | +4 | +1 | +4 | +1 | Hide in plain sight | +1 level of ranger |
-| 5th | +5 | +1 | +4 | +1 | Track evil | +1 level of ranger |
-| 6th | +6 | +2 | +5 | +2 | Smite evil 1/day | +1 level of ranger |
-| 7th | +7 | +2 | +5 | +2 |  | +1 level of ranger |
-| 8th | +8 | +2 | +6 | +2 | Smite evil 2/day | +1 level of ranger |
-| 9th | +9 | +3 | +6 | +3 |  | +1 level of ranger |
-| 10th | +10 | +3 | +7 | +3 | Smite evil 3/day | +1 level of ranger |
+|  | Base | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +1 | +0 | +2 | +0 | Scent |
+| 2nd | +2 | +0 | +3 | +0 | Favored |
+| 3rd | +3 | +1 | +3 | +1 |  |
+| 4th | +4 | +1 | +4 | +1 | Hide |
+| 5th | +5 | +1 | +4 | +1 | Track |
+| 6th | +6 | +2 | +5 | +2 | Smite |
+| 7th | +7 | +2 | +5 | +2 |  |
+| 8th | +8 | +2 | +6 | +2 | Smite |
+| 9th | +9 | +3 | +6 | +3 |  |
+| 10th | +10 | +3 | +7 | +3 | Smite |
 
-The stalker of Kharash’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Handle Animal (Cha), Heal (Wis), Hide (Dex), Jump (Str), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move
+Stalkers of Kharash prefer to work in small groups such as adventuring parties. Some prefer the company of other stealthy characters, while others enjoy working as a scout for a group of normal, noisy characters. Whether PCs or NPCs, stalkers are usually found in the wilderness, wherever evil foes can be found.
 
-acter had no ranger levels before becoming a 1st-level stalker of Kharash, he gains the spellcasting ability of a 1st-level ranger— that is, no spellcasting ability—when he takes his first stalker level. When he becomes a 4th-level stalker, he gains spellcasting ability (as a 4th-level ranger) assuming his Wisdom score is high
+Hit Die: d8.
 
-adventuring parties. Some prefer the company of other stealthy characters, while others enjoy working as a scout for a group of normal, noisy characters. Whether PCs or NPCs, stalkers are usually found in the wilderness, wherever evil foes can be found.
+### REQUIREMENTS
 
 To qualify to become a stalker of Kharash, a character must fulfill all the following criteria.
 
-Silently (Dex), Ride (Dex), Search (Int), Spot (Wis), Survival (Wis), Swim (Str), and Use Rope (Dex). See Chapter 4 of the Player’s Handbook for skill descriptions.
+Alignment: Neutral good.
+
+Skills: Hide 8 ranks, Move Silently 8 ranks.
+
+Feats: Alertness, Favored of the Companions, Track.
+
+### CLASS SKILLS
+
+The stalker of Kharash’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Handle Animal (Cha), Heal (Wis), Hide (Dex), Jump (Str), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Ride (Dex), Search (Int), Spot (Wis), Survival (Wis), Swim (Str), and Use Rope (Dex). See Chapter 4 of the Player’s Handbook for skill descriptions.
+
+Skill Points at Each Level: 6 + Int modifier.
+
+### CLASS FEATURES
 
 All of the following are class features of the stalker of Kharash prestige class.
 
-proficient with all martial weapons, but no armor or shield.
+Weapon and Armor Proficiency: A stalker of Kharash is proficient with all martial weapons, but no armor or shield.
 
-Kharash level thereafter, the character gains new spells per day as if she had also gained a level in the ranger class. He does not, however, gain any other benefit a character of that class would have gained (improved favored enemies and so on). If the char-
+Spells per Day: Starting at 1st level, and at each stalker of Kharash level thereafter, the character gains new spells per day as if she had also gained a level in the ranger class. He does not, however, gain any other benefit a character of that class would have gained (improved favored enemies and so on). If the character had no ranger levels before becoming a 1st-level stalker of Kharash, he gains the spellcasting ability of a 1st-level ranger— that is, no spellcasting ability—when he takes his first stalker level. When he becomes a 4th-level stalker, he gains spellcasting ability (as a 4th-level ranger) assuming his Wisdom score is high enough to grant him a bonus 1st-level spell.
 
-enough to grant him a bonus 1st-level spell.
+A stalker of Kharash’s caster level is one-half the sum of his ranger levels and his stalker levels.
 
-ranger levels and his stalker levels.
+Scent of Evil (Su): A stalker of Kharash has an unusual ability that combines the scent special quality with the detect evil spell. The stalker can detect evil opponents within 30 feet by their scent of evil. If the opponent is upwind, the range
 
-ity that combines the scent special quality with the detect evil spell. The stalker can detect evil opponents within 30 feet by their scent of evil. If the opponent is upwind, the range
+Spells per Day of evil +1 level of ranger enemy—evil +1 level of ranger
+
++1 level of ranger in plain sight +1 level of ranger evil +1 level of ranger evil 1/day +1 level of ranger
+
++1 level of ranger evil 2/day +1 level of ranger
+
++1 level of ranger evil 3/day +1 level of ranger
 
 increases to 60 feet; if downwind, it drops to 15 feet. A strong aura of evil (an evil outsider or evil cleric of 5–10 HD, an evil elemental or undead of 10–21 HD, an evil creature of 25–54 HD, or an evil magic item or spell with a caster level of 10–21) can be detected at twice these ranges. An overwhelming aura of evil (an evil outsider or evil cleric with 11 HD or more, an evil elemental or undead with 22 HD or more, an evil creature with 55 HD or more, or an evil magic item or spell with a caster level of 22 or higher) can be detected at triple normal range.
 
@@ -7055,65 +7101,90 @@ Spell Resistance: Yes a warding gem; the energy is released as a purple-white ar
 
 A single creature can have no more tures do not completely ignore other than five warding gems encircling it at threats, but attack evil creatures in prefone time. A warding gem has AC 24, erence to any other foes. hardness 10, and 10 hp; if it’s destroyed, frain from intoxicants and stimulants for any healing power contained within is one week before casting this spell. lost.
 
-Material Components: One 500-gp gem grant the mount a fly speed of 60 feet, Saving Throw: Will negates for each warding gem created. with good maneuverability. The mount Spell Resistance: No is slowed as normal for weight carried, Winged Mount barding worn, and environmental fac- This spell compels a creature up to 4 HD Transmutation tors. more than the caster’s level to fight in a
+Material Components: One 500-gp gem grant the mount a fly speed of 60 feet, Saving Throw: Will negates
 
-Level: Paladin 4 merciful manner. Specifically, the crea-
+| for each warding gem created. | with good<br>is slowed as normal |
+| --- | --- |
+| Winged Mount | barding worn, and |
+| Transmutation | tors. |
+| Level: Paladin 4 |  |
+| Components: V, S, DF | Yoke of Mercy |
+| Casting Time: 1 standard action | Enchantment |
 
-Components: V, S, DF Yoke of Mercy ture deals nonlethal damage with its
+maneuverability.
 
-Casting Time: 1 standard action Enchantment (Compulsion) [Good, attacks, avoids using damaging spells or
+The mount for weight carried, environmental fac-
 
-Range: Touch Mind-Affecting] spell-like abilities, and does not deliver a
+Spell Resistance: No
 
-Target: Special mount touched Level: Apostle of peace 2, coup de grace to a helpless foe.
+This spell compels a creature up to 4 HD more than the caster’s level to fight in a merciful manner. Specifically, the creature deals nonlethal damage with its attacks, avoids using damaging spells or
 
-Duration: 10 minutes/level sorcerer/wizard 2 Abstinence Component: You must not
+(Compulsion)
 
-Saving Throw: None Components: V, Abstinence have dealt damage, by spell or any other
+| Range: Touch | Mind-Affecting] |
+| --- | --- |
+| Target: Special mount touched | Level: Apostle of |
+| Duration: 10 minutes/level | sorcerer/wizard 2 |
+| Saving Throw: None | Components: V, |
+| Spell Resistance: No | Casting Time: 1 |
+|  | Range: Close (25 ft. |
+| This spell causes your mount to sprout<br>giant, feathery white wings. The wings | Target: One creature<br>Duration: 1 |
 
-Spell Resistance: No Casting Time: 1 standard action means, to another living creature within
+[Good,
 
-Range: Close (25 ft. + 5 ft./2 levels) the last 8 hours before casting this spell. This spell causes your mount to sprout Target: One creature giant, feathery white wings. The wings Duration: 1 round/level
+peace 2,
 
-MAGIC ITEMS Sacred: A suit of armor or a shield with this quality assists The forces of good are constantly struggling to match the battle readiness of the forces of darkness. When faced with wellarmed minions of evil, exalted characters need special items to help them to victory. Several such magic items are described below.
+Abstinence standard action
+
++ 5 ft./2 levels)
+
+spell-like abilities, and does not deliver a coup de grace to a helpless foe.
+
+Abstinence Component: You must not have dealt damage, by spell or any other means, to another living creature within the last 8 hours before casting this spell.
+
+round/level
+
+# MAGIC ITEMS
+
+The forces of good are constantly struggling to match the battle readiness of the forces of darkness. When faced with wellarmed minions of evil, exalted characters need special items to help them to victory. Several such magic items are described below.
 
 ### ARMOR AND SHIELD SPECIAL ABILITIES
 
-These armor special abilities are available in addition to the spe- Soulfire: This armor’s wearer is immune to all death spells, cial abilities given in the Dungeon Master’s Guide and other sources.
+These armor special abilities are available in addition to the special abilities given in the Dungeon Master’s Guide and other sources.
 
-Angelic: This armor or shield is adorned with featherlike pat- Moderate abjuration; CL 7th; Craft Magic Arms and Armor, terns and other heavenly motifs. The armor or shield increases the wearer’s enhancement bonus to AC by +1 against attacks from evil creatures. It also grants its user a +4 sacred bonus on saving throws against spells with the evil descriptor. An evil creature that dons the armor or uses the shield does not gain its benefits. Faint abjuration; CL 5th; Craft Magic Arms and Armor; Price Moderate abjuration; CL 9th; Craft Magic Arms and Armor, dispel evil, Phieran’s resolve, creator must be good; Price +2 bonus.
+Angelic: This armor or shield is adorned with featherlike patterns and other heavenly motifs. The armor or shield increases the wearer’s enhancement bonus to AC by +1 against attacks from evil creatures. It also grants its user a +4 sacred bonus on saving throws against spells with the evil descriptor. An evil creature that dons the armor or uses the shield does not gain its benefits.
 
-Empyreal: This exquisitely crafted armor or shield, favored SPECIFIC ARMORS AND SHIELDS by celestial champions of good, is often set with precious gems and adorned with images of powerful archons, eladrins, or guardinals. The wearer can transfer all or part of its enhancement bonus to a sacred bonus on saving throws. The wearer decides to make the transfer on his turn, and the choice remains in effect until his next turn. Any evil creature wearing empyreal armor or holding an empyreal shield is sickened (–2 penalty on attack rolls, saving throws, ability checks, and skill checks) for as long as the armor is worn or the shield is held (no saving throw). Simply touching the blazing shield deals 1d6 points of fire Moderate abjuration and necromancy [good]; CL 9th; Craft Magic Arms and Armor, resistance, shield of faith, sicken evil; Price +2 bonus. Moderate transmutation; CL 9th; Craft Magic Arms and
+Moderate abjuration; CL 9th; Craft Magic Arms and Armor, dispel evil, Phieran’s resolve, creator must be good; Price +2 bonus.
 
-Exalted: The wearer of this pristine armor, if good, takes only half of the extra damage dealt by an unholy weapon (+1d6 instead of +2d6) and gains the benefits of a constant protection Devilhusk: This suit of +5 hide armor is fashioned from the from evil spell. Furthermore, the armor negates the vile damage dealt by a vile melee, ranged, or natural weapon (described in the Book of Vile Darkness).
+Empyreal: This exquisitely crafted armor or shield, favored by celestial champions of good, is often set with precious gems and adorned with images of powerful archons, eladrins, or guardinals. The wearer can transfer all or part of its enhancement bonus to a sacred bonus on saving throws. The wearer decides to make the transfer on his turn, and the choice remains in effect until his next turn. Any evil creature wearing empyreal armor or holding an empyreal shield is sickened (–2 penalty on attack rolls, saving throws, ability checks, and skill checks) for as long as the armor is worn or the shield is held (no saving throw). Moderate abjuration and necromancy [good]; CL 9th; Craft Magic Arms and Armor, resistance, shield of faith, sicken evil; Price +2 bonus.
+
+Exalted: The wearer of this pristine armor, if good, takes only half of the extra damage dealt by an unholy weapon (+1d6 instead of +2d6) and gains the benefits of a constant protection from evil spell. Furthermore, the armor negates the vile damage dealt by a vile melee, ranged, or natural weapon (described in the Book of Vile Darkness).
 
 Moderate abjuration; CL 9th; Craft Magic Arms and Armor, protection from evil, creator must be good; Price +3 bonus.
 
-only wearers who have the ability to turn or rebuke undead. Sacred armor or a sacred shield increases the owner’s effective level for the turning check by +2. Armor and shields with this ability are always specific to a deity and predominantly feature
-
-death ward; Price +4 bonus.
-
-Twilight: This suit of armor, favored by eladrin spellcasters, becomes semi-incorporeal and translucent when donned. It also possesses a faint sunset-colored sheen. The twilight armor reduces the chance of arcane spell failure by –10%.
-
-The following specific suits of armor and shields usually are preconstructed with exactly the qualities described here.
-
-Asura Shield: Elite asura soldiers are known to bear this shield in times of war. Wreathed in holy flames, this +2 bashing heavy spiked steel shield deals regular bashing damage (2d6+2 points for a Medium spiked shield) plus 1d6 points of fire damage, plus 1d6 points of damage of divine origin that affects
-
-the god’s holy symbol.
+Sacred: A suit of armor or a shield with this quality assists only wearers who have the ability to turn or rebuke undead. Sacred armor or a sacred shield increases the owner’s effective level for the turning check by +2. Armor and shields with this ability are always specific to a deity and predominantly feature the god’s holy symbol.
 
 Moderate conjuration; CL 8th; Craft Magic Arms and Armor, ability to turn or rebuke undead; Price +2 bonus.
 
-magical death effects, and energy drain, and any negative energy effects (such as from chill touch or inflict spells).
+Soulfire: This armor’s wearer is immune to all death spells, magical death effects, and energy drain, and any negative energy effects (such as from chill touch or inflict spells).
 
-+1 bonus.
+Moderate abjuration; CL 7th; Craft Magic Arms and Armor, death ward; Price +4 bonus.
 
-only evil creatures.
+Twilight: This suit of armor, favored by eladrin spellcasters, becomes semi-incorporeal and translucent when donned. It also possesses a faint sunset-colored sheen. The twilight armor reduces the chance of arcane spell failure by –10%.
 
-damage, plus 1d6 of additional damage (of divine origin) that affects only evil creatures.
+Faint abjuration; CL 5th; Craft Magic Arms and Armor; Price +1 bonus.
 
-Armor, bull’s strength, flamestrike; Price 27,180 gp; Cost to Create: 13,680 gp + 1,080 XP.
+### SPECIFIC ARMORS AND SHIELDS
 
-skinned hide of a barbed devil. Barbs covering the armor allow the wearer to deal 3d8 points of damage plus 1-1/2 times its Strength modifier to a grabbed opponent with a successful grapple check.
+The following specific suits of armor and shields usually are preconstructed with exactly the qualities described here.
+
+Asura Shield: Elite asura soldiers are known to bear this shield in times of war. Wreathed in holy flames, this +2 bashing heavy spiked steel shield deals regular bashing damage (2d6+2 points for a Medium spiked shield) plus 1d6 points of fire damage, plus 1d6 points of damage of divine origin that affects only evil creatures.
+
+Simply touching the blazing shield deals 1d6 points of fire damage, plus 1d6 of additional damage (of divine origin) that affects only evil creatures.
+
+Moderate transmutation; CL 9th; Craft Magic Arms and Armor, bull’s strength, flamestrike; Price 27,180 gp; Cost to Create: 13,680 gp + 1,080 XP.
+
+Devilhusk: This suit of +5 hide armor is fashioned from the skinned hide of a barbed devil. Barbs covering the armor allow the wearer to deal 3d8 points of damage plus 1-1/2 times its Strength modifier to a grabbed opponent with a successful grapple check.
 
 Strong transmutation; CL 15th; Craft Magic Arms and Armor; Price 33,165 gp; Cost to Create 16,655 gp + 1,320 XP.
 
@@ -7608,6 +7679,7 @@ Each willing mortal participant in the spell gains certain attributes of the par
 - Each participant gains a singular spell-like ability, usable at will unless otherwise indicated on Table 7–1.
 - Participants channeling a paragon of the Celestial Hebdomad (Barachiel, Domiel, Erathaol, Pistis Sophia, Raziel, Sealtiel, or Zaphkiel) gain the archon subtype.
 - Participants channeling a paragon of the Five Companions (Bharrai, Kharash, Manath, Sathia, Talisid, or Vhara) gain the guardinal subtype.
+
 - Participants channeling a paragon of the Court of Stars (Faerinaal, Gwynharwyf, or Morwel) gain the eladrin subtype.
 - As a move action, each participant can use greater teleport at will (caster level 14th), except that it can transport only himself and up to 100 pounds of objects.
 - Each participant can speak with any creature that has a language, as though using a tongues spell cast by a 20th-level cleric. This ability is always active.
@@ -9577,6 +9649,7 @@ Traits
 - Cannot use the run action.
 - Uses Charisma modifier for Concentration checks.
 - Not at risk of death from massive damage, but when reduced to 0 hp or less, it is immediately destroyed.
+
 - Not affected by raise dead and reincarnate spells or abilities. Resurrection and true resurrection can affect the deathless if they are willing. These spells turn deathless creatures back into the living creatures they were before becoming deathless.
 - Evil clerics can turn or destroy deathless creatures as good clerics turn or destroy undead. Good clerics and paladins can rebuke, command, or bolster deathless creatures as evil clerics rebuke, command, or bolster undead.
 - Deathless creatures gain the same benefits from consecrate and hallow as undead do from desecrate and unhallow, and they are hindered by desecrate and unhallow as undead are by consecrate and hallow. Hide from undead and undeath to death also work against deathless. Detect undead and deathwatch also reveal deathless, and allow the caster to distinguish deathless creatures from undead. Evil casters can be stunned by overwhelming auras of deathless creatures as good casters can be stunned by overwhelming undead auras. Use the “undead” line in the detect evil spell description when deathless are in the area of a detect good spell. Deathless are healed by disrupt undead and damaged by unholy water as undead are by holy water. Deathless are not affected by disrupting weapons. Spells that have greater than normal effect against undead creatures—including chill touch, magic stone, searing light, sunbeam, sunburst, and wall of fire—do not have these enhanced effects against deathless creatures. Deathless take only 1d6 points of damage per two caster levels from searing light. Spells such as command undead, control undead, create un- Aleax dead, create greater undead, and halt undead do not affect or create deathless creatures.
@@ -11945,7 +12018,9 @@ Smite Evil (Su): Once per day, Armorplate can make a normal melee attack to deal
 
 Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, Armorplate takes no damage if he makes a successful saving throw and half damage if the saving throw fails.
 
-Share Saving Throws: For each of his saving throws, Armorplate uses his own base save bonus or Chuud’s, whichever is higher. Possessions: Full plate armor.
+Share Saving Throws: For each of his saving throws, Armorplate uses his own base save bonus or Chuud’s, whichever is higher.
+
+Possessions: Full plate armor.
 
 # DWAECOR, CHAMPION OF FAERINAAL
 
@@ -11963,65 +12038,67 @@ Skills and Feats: Appraise +14, Concentration +12, Craft (alchemy) +12, Diplomac
 
 Air Mastery (Ex): An airborne creature takes a –1 penalty on attack and damage rolls against Dwaecor.
 
-Spell-Like Abilities: At will—invisibility (self Ancestral Weapon Benefits: Artilf, Dwaecor’s only); 1/day—create food and water, create wine (as create water, but wine instead), gaseous form (1 hour), major creation (created vegetable matter is permanent), persist- Sunder Resistance: The scimitar has an extra 10 points ent image (DC 18), wind walk. Caster level 10th. The save DCs are Charisma-based. Unicorn’s Blood (Su): Any evil creature wounded by
+Spell-Like Abilities: At will—invisibility (self only); 1/day—create food and water, create wine (as create water, but wine instead), gaseous form (1 hour), major creation (created vegetable matter is permanent), persistent image (DC 18), wind walk. Caster level 10th. The save DCs are Charisma-based.
 
-Whirlwind (Su): Dwaecor can transform himself into a whirlwind once every 10 minutes and remain in that form for up to 7 rounds. In this form, he can move through the air or along a surface at his fly speed. The whirlwind is 5 feet wide at the base up to 30 feet wide at Deep Strike: Three times per day, on a successful the top, and up to 50 feet tall (at least 10 feet).
+Whirlwind (Su): Dwaecor can transform himself into a whirlwind once every 10 minutes and remain in that form for up to 7 rounds. In this form, he can move through the air or along a surface at his fly speed. The whirlwind is 5 feet wide at the base up to 30 feet wide at the top, and up to 50 feet tall (at least 10 feet).
 
-Dwaecor’s movement while in whirlwind form does Inspired Strike: Three times per day, Dwaecor not provoke attacks of opportunity, even if he enters another creature’s space. Another creature might be caught in the whirlwind if it touches or enters it, or if Outsider Traits: Darkvision 60 ft.; cannot be Dwaecor moves into or through the creature’s space. Any Medium or smaller creature might take damage when caught in the whirlwind and be lifted into the air. Plane Shift (Sp): Dwaecor can enter any of the An affected creature must succeed on a DC 23 Reflex save upon coming into contact with the whirlwind or take 3d6 points of damage. It must also succeed on a DC 23 Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking 1d8 points of damage each round. A creature with a fly Possessions: Artilf, +2 holy scimitar (sunder resistance**, speed is allowed a DC 23 Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The save DC is Strength-based and includes a +3 racial adjustment. HODARUN, A creature trapped in the whirlwind cannot move except to go where Dwaecor carries it or to escape the CHAMPION OF VHARA whirlwind. It can otherwise act normally but must make a Concentration check (DC 15 + spell level) to cast a spell. A creature caught in the whirlwind takes a –4 penalty to Dexterity and a –2 penalty on attack rolls. Hodarun was never quite like the other centaurs of Dwaecor can have only as many creatures trapped inside a whirlwind at one time as will fit inside the whirlwind’s volume. Dwaecor can eject any carried creatures whenever he wishes, depositing them wherever the whirlwind happens to be.
+Dwaecor’s movement while in whirlwind form does not provoke attacks of opportunity, even if he enters another creature’s space. Another creature might be caught in the whirlwind if it touches or enters it, or if Dwaecor moves into or through the creature’s space. Any Medium or smaller creature might take damage when caught in the whirlwind and be lifted into the air. An affected creature must succeed on a DC 23 Reflex save upon coming into contact with the whirlwind or take 3d6 points of damage. It must also succeed on a DC 23 Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking 1d8 points of damage each round. A creature with a fly speed is allowed a DC 23 Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The save DC is Strength-based and includes a +3 racial adjustment.
 
-If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on Dwaecor and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total Once fateful day, Hodarun and his fellows were concealment. Anyone caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. While in whirlwind form, Dwaecor cannot make melee attacks and does not threaten the area around him.
+A creature trapped in the whirlwind cannot move except to go where Dwaecor carries it or to escape the whirlwind. It can otherwise act normally but must make a Concentration check (DC 15 + spell level) to cast a spell. A creature caught in the whirlwind takes a –4 penalty to Dexterity and a –2 penalty on attack rolls. Dwaecor can have only as many creatures trapped inside a whirlwind at one time as will fit inside the whirlwind’s volume. Dwaecor can eject any carried creatures whenever he wishes, depositing them wherever the whirlwind happens to be.
 
-ancestral scimitar has the following abilities in addition to being a holy weapon.
+If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on Dwaecor and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Anyone caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. While in whirlwind form, Dwaecor cannot make melee attacks and does not threaten the area around him.
 
-of hardness.
+Ancestral Weapon Benefits: Artilf, Dwaecor’s ancestral scimitar has the following abilities in addition to being a holy weapon.
 
-Dwaecor’s scimitar must make a DC 17 Fortitude save or suffer the weakening effects of unicorn’s blood (Injury DC 17, initial damage 1d3 Str, secondary damage 1d4 Str).
+Sunder Resistance: The scimitar has an extra 10 points of hardness.
 
-attack, Dwaecor deals an extra 2d6 points of damage.
+Unicorn’s Blood (Su): Any evil creature wounded by Dwaecor’s scimitar must make a DC 17 Fortitude save or suffer the weakening effects of unicorn’s blood (Injury DC 17, initial damage 1d3 Str, secondary damage 1d4 Str).
 
-can take a single extra attack at his highest attack bonus as a free action.
+Deep Strike: Three times per day, on a successful attack, Dwaecor deals an extra 2d6 points of damage.
 
-raised or resurrected (though a wish or miracle spell can restore life).
+Inspired Strike: Three times per day, Dwaecor can take a single extra attack at his highest attack bonus as a free action.
 
-elemental planes, the Astral Plane, or the Material Plane. This ability transports him and up to eight other creatures, provided they all link hands with him. This effect is otherwise similar to the spell of the same name (caster level 13th).
+Outsider Traits: Darkvision 60 ft.; cannot be raised or resurrected (though a wish or miracle spell can restore life).
 
-unicorn’s blood**), bracers of armor +5, ring of protection +5, belt of giant strength +4, cloak of Charisma +2, horn of fog.
+Plane Shift (Sp): Dwaecor can enter any of the elemental planes, the Astral Plane, or the Material Plane. This ability transports him and up to eight other creatures, provided they all link hands with him. This effect is otherwise similar to the spell of the same name (caster level 13th).
+
+Possessions: Artilf, +2 holy scimitar (sunder resistance**, unicorn’s blood**), bracers of armor +5, ring of protection +5, belt of giant strength +4, cloak of Charisma +2, horn of fog.
+
+# HODARUN, CHAMPION OF VHARA
 
 Hodarun is dedicated to Vhara. He can be called with a planar ally or planar binding spell.
 
-his tribe. Though they were all good of heart, Hodarun somehow seemed better than the others—smarter, wiser, and much more good. It was he who would aid others in any enterprise, from righteous battle to hauling water in a drought. He learned the arts of war like many others of his tribe, but he refused to fight other intelligent creatures unless he considered the battle just. All the while, he had occasional visions of the Duchess of the Fields, who told him he was destined for greater things.
+Hodarun was never quite like the other centaurs of his tribe. Though they were all good of heart, Hodarun somehow seemed better than the others—smarter, wiser, and much more good. It was he who would aid others in any enterprise, from righteous battle to hauling water in a drought. He learned the arts of war like many others of his tribe, but he refused to fight other intelligent creatures unless he considered the battle just. All the while, he had occasional visions of the Duchess of the Fields, who told him he was destined for greater things.
 
-captured by a hobgoblin warband. The hobgoblins also held nearly one hundred human prisoners from a nearby town they had sacked. The humans were being kept as slaves, and one was slain and eaten each day. The hobgoblins let their prisoners know that the most
+Once fateful day, Hodarun and his fellows were captured by a hobgoblin warband. The hobgoblins also held nearly one hundred human prisoners from a nearby town they had sacked. The humans were being kept as slaves, and one was slain and eaten each day. The hobgoblins let their prisoners know that the most
 
-troublesome would be eaten first. Hodarun, unable to Skills and Feats: Concentration +7, Handle Animal sit by and watch such evil, overcame his guard and freed the remaining humans. When the hobgoblins discovered the escape, he blocked their way in a narrow mountain pass, determined to hold them off long enough for the humans to make good their escape. He succeeded in his goal, but fell from his own wounds.
+troublesome would be eaten first. Hodarun, unable to sit by and watch such evil, overcame his guard and freed the remaining humans. When the hobgoblins discovered the escape, he blocked their way in a narrow mountain pass, determined to hold them off long enough for the humans to make good their escape. He succeeded in his goal, but fell from his own wounds.
 
-Not content to allow him a hero’s death, the hobgob- Holy Power (Su): The save DCs of all Hodarun’s lins took the dying Hodarun back to their camp and healed some of his wounds. For weeks, they tortured him daily, then partially healed him at night. Just when Holy Touch (Su): Hodarun’s melee and natural he thought he could bear no more, Vhara appeared to him and said, “Over and over you have placed others above yourself. Such a giving heart is worthy of reward.” When he awoke, a nimbus of light surrounded him. The hobgoblins, recognizing the light as a mani- Spell-Like Abilities: At will—bless, guidance, festation of the higher powers of good, decided not to risk attracting further notice from the good deities. So Fast Healing (Ex): Hodarun regains hit points at they bound Hodarun and his fellows and moved their camp elsewhere, abandoning the centaurs. With his newfound saintly powers in addition to his many talents, Hodarun freed his companions, healed their Protective Aura (Su): As a free action, Hodarun wounds, and found them food. He then brought them back to the tribe, whose members hailed him as a saint. After that incident, Hodarun took up the mantle of cleric and devoted himself to Vhara as her personal champion. He continues to fight evil wherever he finds Tongues (Su): Hodarun can speak with any creait, and to listen to his inner voice at all times.
+Not content to allow him a hero’s death, the hobgoblins took the dying Hodarun back to their camp and healed some of his wounds. For weeks, they tortured him daily, then partially healed him at night. Just when he thought he could bear no more, Vhara appeared to him and said, “Over and over you have placed others above yourself. Such a giving heart is worthy of reward.” When he awoke, a nimbus of light surrounded him. The hobgoblins, recognizing the light as a manifestation of the higher powers of good, decided not to risk attracting further notice from the good deities. So they bound Hodarun and his fellows and moved their camp elsewhere, abandoning the centaurs. With his newfound saintly powers in addition to his many talents, Hodarun freed his companions, healed their wounds, and found them food. He then brought them back to the tribe, whose members hailed him as a saint. After that incident, Hodarun took up the mantle of cleric and devoted himself to Vhara as her personal champion. He continues to fight evil wherever he finds it, and to listen to his inner voice at all times.
 
-Hodarun resembles a well-muscled centaur, but his coat is white and his hair is golden and braided with red Cleric Spells Prepared (5/6/5; save DC 18 + phoenix feathers. His eyes are a deep brown with golden glints. An aura of white light surrounds either his whole body or just his head, as he wishes.
+Hodarun resembles a well-muscled centaur, but his coat is white and his hair is golden and braided with red phoenix feathers. His eyes are a deep brown with golden glints. An aura of white light surrounds either his whole body or just his head, as he wishes.
 
-D Hodarun: Male centaur saint fighter 4/cleric 4; CR 13; Large outsider (augmented monstrous Domain spell. Deity: Vhara**. Domains: Good (cast humanoid, native); HD 4d8+12 plus 4d10+12 plus 4d8+12; hp 94; Init +0; Spd 50 ft.; AC 30, touch 16, flat- Possessions: +3 angelic** full plate armor, +2 heavenly footed 30; Base Atk +11; Grp +19; Atk +17 melee (2d6+8/19–20, +2 heavenly burst longsword) or +10 ranged (2d6+4/•3, composite longbow [+4 Str bonus]); Full Atk +17/+12/+7 melee (2d6+8/19–20, +2 heavenly burst longsword) and +10 melee (2d6+2, 2 hooves) or +10/+5/+0 ranged (2d6+4/•3, composite longbow [+4 ABOUT THE AUTHOR Str bonus]); Space/Reach 10 ft. • 0 ft./5 ft.; SA holy power, holy touch, spell-like abilities, turn undead 5/day; SQ +4 racial bonus on Fortitude saves against poison, damage reduction 10/evil, darkvision 60 ft., fast healing 6, fire resistance 10, immunities (acid, cold, electricity, petrification), low-light vision, protective aura, tongues; AL NG; SV Fort +12, Ref +6, Will +15; Str 19, Dex 10, Con 17, Int 10, Wis 22, Cha 15.
+D Hodarun: Male centaur saint fighter 4/cleric 4; CR 13; Large outsider (augmented monstrous humanoid, native); HD 4d8+12 plus 4d10+12 plus 4d8+12; hp 94; Init +0; Spd 50 ft.; AC 30, touch 16, flatfooted 30; Base Atk +11; Grp +19; Atk +17 melee (2d6+8/19–20, +2 heavenly burst longsword) or +10 ranged (2d6+4/•3, composite longbow [+4 Str bonus]); Full Atk +17/+12/+7 melee (2d6+8/19–20, +2 heavenly burst longsword) and +10 melee (2d6+2, 2 hooves) or +10/+5/+0 ranged (2d6+4/•3, composite longbow [+4 Str bonus]); Space/Reach 10 ft. • 0 ft./5 ft.; SA holy power, holy touch, spell-like abilities, turn undead 5/day; SQ +4 racial bonus on Fortitude saves against poison, damage reduction 10/evil, darkvision 60 ft., fast healing 6, fire resistance 10, immunities (acid, cold, electricity, petrification), low-light vision, protective aura, tongues; AL NG; SV Fort +12, Ref +6, Will +15; Str 19, Dex 10, Con 17, Int 10, Wis 22, Cha 15.
 
-+3, Heal +8, Hide –9, Intimidate +9, Knowledge (religion) +2, Listen +10, Move Silently –1, Spot +10, Survival +8; Favored of the Companions**, Nimbus of Light**, Power Attack, Resounding Blow**, Stigmata**, Weapon Focus (longsword), Weapon Focus (hoof), Weapon Specialization (longsword).
+Skills and Feats: Concentration +7, Handle Animal +3, Heal +8, Hide –9, Intimidate +9, Knowledge (religion) +2, Listen +10, Move Silently –1, Spot +10, Survival +8; Favored of the Companions**, Nimbus of Light**, Power Attack, Resounding Blow**, Stigmata**, Weapon Focus (longsword), Weapon Focus (hoof), Weapon Specialization (longsword).
 
-special attacks (including spells and supernatural abilities) increase by +2 (already figured into his statistics).
+Holy Power (Su): The save DCs of all Hodarun’s special attacks (including spells and supernatural abilities) increase by +2 (already figured into his statistics).
 
-attacks deal an extra 1d6 points of holy damage against evil creatures, and 1d8 points against evil undead and evil outsiders. Any evil creature that strikes Hodarun with a natural weapon takes holy damage as if hit by his attack.
+Holy Touch (Su): Hodarun’s melee and natural attacks deal an extra 1d6 points of holy damage against evil creatures, and 1d8 points against evil undead and evil outsiders. Any evil creature that strikes Hodarun with a natural weapon takes holy damage as if hit by his attack.
 
-resistance, virtue. Caster level 12th.
+Spell-Like Abilities: At will—bless, guidance, resistance, virtue. Caster level 12th.
 
-the rate of 6 per round. Fast healing does not restore hit points lost from starvation, thirst, or suffocation, and it does not allow him to regrow or reattach lost body parts.
+Fast Healing (Ex): Hodarun regains hit points at the rate of 6 per round. Fast healing does not restore hit points lost from starvation, thirst, or suffocation, and it does not allow him to regrow or reattach lost body parts.
 
-can surround himself with a 20-foot-radius nimbus of light. This effect acts as a double-strength magic circle against evil and as a lesser globe of invulnerability (both caster level 12th).
+Protective Aura (Su): As a free action, Hodarun can surround himself with a 20-foot-radius nimbus of light. This effect acts as a double-strength magic circle against evil and as a lesser globe of invulnerability (both caster level 12th).
 
-ture that has a language, as though using a tongues spell (caster level 14th). This ability is always active.
+Tongues (Su): Hodarun can speak with any creature that has a language, as though using a tongues spell (caster level 14th). This ability is always active.
 
-spell level): 0—detect magic, mending, purify food and drink (2), read magic; 1st—divine inspiration**, protection from evil*, ray of hope**, remove fear, sanctuary, shield of faith; 2nd—aid*, augury, bull’s strength, ease pain**, shield other.
-
-good spells at +1 caster level), Sun (greater turning 1/day).
-
-burst** longsword, periapt of Wisdom +4, ring of protection +1, composite longbow (+4 Str bonus), 20 arrows.
+Cleric Spells Prepared (5/6/5; save DC 18 + spell level): 0—detect magic, mending, purify food and drink (2), read magic; 1st—divine inspiration**, protection from evil*, ray of hope**, remove fear, sanctuary, shield of faith; 2nd—aid*, augury, bull’s strength, ease pain**, shield other. Domain spell. Deity: Vhara**. Domains: Good (cast good spells at +1 caster level), Sun (greater turning 1/day). Possessions: +3 angelic** full plate armor, +2 heavenly burst** longsword, periapt of Wisdom +4, ring of protection +1, composite longbow (+4 Str bonus), 20 arrows.
 
 **From Book of Exalted Deeds.
+
+# ABOUT THE AUTHOR
 
 Penny Williams keeps busy with freelance projects for several different game companies. Prior to starting her freelance career, Penny worked on the managing editor team in the RPG R&D Department at Wizards of the Coast, Inc. When not enhancing the cruelty of D&D and d20 MODERN adventures, Penny enjoys jigsaw puzzles, crafts, and reading.
 
@@ -12035,7 +12112,7 @@ Penny Williams keeps busy with freelance projects for several different game com
 [^7]: From Monster Manual II.
 [^p34-1]: Reach weapon.
 [^p34-2]: The weapon deals nonlethal damage rather than lethal damage.
-[^p34-3]: Weight figures are for Medium weapons. A Small weapon weighs half as much, and a Large weapon weighs twice as much.
+[^p34-3]: Weight figures are for Medium weapons. A Small weapon weighs
 [^p41-1]: A fighter may select this feat as one of his fighter bonus feats.
 [^p41-2]: You can gain this feat multiple times. Its effects do not stack. Each
 [^p41-1-2]: Apply the celestial template to any animal from the standard familiar list. Unlike other celestial familiars, a celestial animal grants its master the standard benefit for having an animal familiar of that type.

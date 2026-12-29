@@ -102,11 +102,13 @@ Asmodeus smiled, and a venomous moth flew out from between his sharpened teeth. 
 
 # Introduction
 
-The dwarf sat at the bar, smiling as he surveyed the group of adventurers who gathered around a table. Only the rapid tapping For players, Fiendish Codex II offers new options for charof his fingers upon his hand axe’s adamantine head betrayed his calm manner. His eyes lingered on the map the adventurers pored over. He recognized the Dwarven runes even from across the room, symbols foretelling great treasure at the cost of little danger.
+The dwarf sat at the bar, smiling as he surveyed the group of adventurers who gathered around a table. Only the rapid tapping of his fingers upon his hand axe’s adamantine head betrayed his calm manner. His eyes lingered on the map the adventurers pored over. He recognized the Dwarven runes even from across the room, symbols foretelling great treasure at the cost of little danger.
 
 The bartender leaned over the bar to whisper in the dwaf’s ear. An observant patron might have noticed that his eyes gleamed red for the briefest moment. The dwarf didn’t. His eyes were on only the map.
 
-“It can be yours,” whispered the bartender. “It would be a simple thing to drip a few drops of spider venom in their drinks.” DEVILS IN THE CAMPAIGN “That’s Sir Geldar in that group. I wouldn’t want to mess with him,” replied the dwarf.
+“It can be yours,” whispered the bartender. “It would be a simple thing to drip a few drops of spider venom in their drinks.”
+
+“That’s Sir Geldar in that group. I wouldn’t want to mess with him,” replied the dwarf.
 
 “True enough. But that map does look like it leads to the last hidden vault of King Urga Orcsplitter. It would be a shame for such treasures to fall out of dwarven hands.”
 
@@ -114,13 +116,27 @@ The bartender leaned over the bar to whisper in the dwaf’s ear. An observant p
 
 The barkeep’s eyes flared red again for the briefest moment.
 
-“I’m sure I have what you need, my friend, as I’m sure you have Most important, Fiendish Codex II focuses on the lawful something I want. Perhaps we can make a deal.”
+“I’m sure I have what you need, my friend, as I’m sure you have something I want. Perhaps we can make a deal.”
 
 # ABANDON ALL HOPE
 
-Since the earliest days of D&D, devils have loomed as the mightiest opponents adventurers can face. The Fiendish Codex II: Tyrants of the Nine Hells™ supplement provides a travel guide for those foolish, brave, or unfortunate enough to enter the Nine Hells. This book contains options for both DMs and players, expanding the scope of D&D while offering new options for characters and adventures. WHAT YOU NEED TO PLAY For DMs, Fiendish Codex II gives details on a variety of new devils along with feats and other options to modify existing ones. With the background material given in this book, you can make devils even more frightening and threatening than ever before.
+Since the earliest days of D&D, devils have loomed as the mightiest opponents adventurers can face. The Fiendish Codex II: Tyrants of the Nine Hells™ supplement provides a travel guide for those foolish, brave, or unfortunate enough to enter the Nine Hells. This book contains options for both DMs and players, expanding the scope of D&D while offering new options for characters and adventures.
 
-In terms of campaign design, the information on the Nine Hells gives you new playgrounds of adventure. Rather than send the characters into another dungeon or untamed wilderness, the very depths of Hell itself are now open to adventure. Characters can bargain with devils for the soul
+For DMs, Fiendish Codex II gives details on a variety of new devils along with feats and other options to modify existing ones. With the background material given in this book, you can make devils even more frightening and threatening than ever before.
+
+In terms of campaign design, the information on the Nine Hells gives you new playgrounds of adventure. Rather than send the characters into another dungeon or untamed wilderness, the very depths of Hell itself are now open to adventure. Characters can bargain with devils for the soul of an innocent person. They can launch a raid on a devil’s palace to recover a powerful artifact of evil, or track down and defeat an evil conspiracy at its source.
+
+For players, Fiendish Codex II offers new options for characters who want to battle the forces of evil. A batch of new feats and four new prestige classes expand the choices that heroes can make to face down the minions of evil. A new character race allows a player to adopt the role of a tragic figure, an evil soul who has one last shot at redemption. With the powers of Hell eager to claim his soul, such a character must fight long and hard to earn his place in the exalted heavens.
+
+## DEVILS IN THE CAMPAIGN
+
+Fiendish Codex II serves as a complete guide to devils. It aims to make it possible for such enemies to become the centerpiece of a campaign. As DM, you can thrust devils into a starring role as villains or use them as just another monster that the PCs face. In either case, Fiendish Codex II has options you can use to customize devils. In particular, this book presents new devils at a variety of CRs to make them viable opponents for any adventuring group.
+
+Most important, Fiendish Codex II focuses on the lawful nature of devils. A lone devil is a representative of the will and goals of a creature further up Hell’s chain of command. When adventurers take on a devil, they fight not only the creature but the entire system of tyranny and corruption that it serves. This book emphasizes the strange politics and cruel order of Hell. A single demon represents a rampant, physical threat. A lone devil is the advance scout for a hidden, malevolent agenda.
+
+# WHAT YOU NEED TO PLAY
+
+Fiendish Codex I: Hordes of the Abyss makes use of the information in the three D&D core rulebooks—Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and Monster Manual (MM). In addition, it includes references to other D&D supplements, among them Fiend Folio (FF), Monster Manual II (MM2), Monster Manual III (MM3), Epic Level Handbook (ELH), and Miniatures Handbook. Although possession of any or all of these supplements will enhance your enjoyment of this book, no other sources beyond the core rulebooks are strictly necessary.
 
 ## SWIFT AND IMMEDIATE ACTIONS
 
@@ -128,17 +144,9 @@ Some of the special abilities, feats, spells, and items in Fiendish Codex II use
 
 Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. Casting a quickened spell is a swift action. In addition, casting any spell with a casting time of 1 swift action (such as devil’s ego; see page 101) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
 
-of an innocent person. They can launch a raid on a devil’s palace to recover a powerful artifact of evil, or track down and defeat an evil conspiracy at its source.
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn.
 
-acters who want to battle the forces of evil. A batch of new feats and four new prestige classes expand the choices that heroes can make to face down the minions of evil. A new character race allows a player to adopt the role of a tragic figure, an evil soul who has one last shot at redemption. With the powers of Hell eager to claim his soul, such a character must fight long and hard to earn his place in the exalted heavens.
-
-Fiendish Codex II serves as a complete guide to devils. It aims to make it possible for such enemies to become the centerpiece of a campaign. As DM, you can thrust devils into a starring role as villains or use them as just another monster that the PCs face. In either case, Fiendish Codex II has options you can use to customize devils. In particular, this book presents new devils at a variety of CRs to make them viable opponents for any adventuring group.
-
-nature of devils. A lone devil is a representative of the will and goals of a creature further up Hell’s chain of command. When adventurers take on a devil, they fight not only the creature but the entire system of tyranny and corruption that it serves. This book emphasizes the strange politics and cruel order of Hell. A single demon represents a rampant, physical threat. A lone devil is the advance scout for a hidden, malevolent agenda.
-
-Fiendish Codex I: Hordes of the Abyss makes use of the information in the three D&D core rulebooks—Player’s Handbook (PH), Dungeon Master’s Guide (DMG), and Monster Manual (MM). In addition, it includes references to other D&D supplements, among them Fiend Folio (FF), Monster Manual II (MM2), Monster Manual III (MM3), Epic Level Handbook (ELH), and Miniatures Handbook. Although possession of any or all of these supplements will enhance your enjoyment of this book, no other sources beyond the core rulebooks are strictly necessary.
-
-Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn. Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
+Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 young man named Egil walks through a foggy field, pitchfork in hand. Circling through freshly stacked bales of hay, he looks up at the hills around him. The sheep grazing on these verdant hummocks look like tiny dots on their deep green surfaces.
 
@@ -184,37 +192,37 @@ It is no accident that the typical Faustian pact with a devil (see page 23) exch
 
 Devils collect treasure on the Material Plane and either transport it to Baator for later redistribution or use it to finance their own operations. Their superiors credit them for every copper piece they kick back into the chain of command. Financial contributions to the hierarchy count for less than the souls reaped, but for advancement-hungry devils, every little bit helps.
 
-Soul shells are not insubstantial wisps—they’re creatures of flesh, blood, and bone. Resembling bedraggled, slightly rubbery versions of their former selves, they still bear any wounds and infirmities they suffered during their last THE INFERNAL HIERARCHY moments of life. Those that were ambulatory immediately before death can still move around under their own steam, but the maimed and disabled remain so. These crude physical forms render the souls vulnerable to the astoundingly varied array of torture techniques awaiting them in the chambers of the damned.
+Soul shells are not insubstantial wisps—they’re creatures of flesh, blood, and bone. Resembling bedraggled, slightly rubbery versions of their former selves, they still bear any wounds and infirmities they suffered during their last moments of life. Those that were ambulatory immediately before death can still move around under their own steam, but the maimed and disabled remain so. These crude physical forms render the souls vulnerable to the astoundingly varied array of torture techniques awaiting them in the chambers of the damned.
 
-When a shipment of soul shells arrives at a torture station, Above the least devils are the lesser devils, a more select ink-drenched bureaucratic devils called amnizu read each one’s mark and record the name of the devil responsible for harvesting the soul in a massive ledger. Torture stations are typically supervised by erinyes, who file regular reports to Near the top of the hierarchy are the greater devils, which their lords listing the top soul harvesters. These reports are essential to the promotion prospects of devils at work on the Material Plane.
+When a shipment of soul shells arrives at a torture station, ink-drenched bureaucratic devils called amnizu read each one’s mark and record the name of the devil responsible for harvesting the soul in a massive ledger. Torture stations are typically supervised by erinyes, who file regular reports to their lords listing the top soul harvesters. These reports are essential to the promotion prospects of devils at work on the Material Plane.
 
-Once their paperwork has been compiled, copied, and filed, the soul shells undergo an awful program of torture, the gruesome details of which are best left to the imagination. While slowly peeling away every last iota of the petitioner’s individuality, the process releases magical energy, which flows to the local lord as specified in the Pact Primeval. Tor- While entertaining forbidden thoughts of ultimate power, ture teams composed of chain-slinging kytons and masked pain devils mercilessly terrorize and mutilate the souls of the damned until every scintilla of extractable magic has been wrung from them.
+Once their paperwork has been compiled, copied, and filed, the soul shells undergo an awful program of torture, the gruesome details of which are best left to the imagination. While slowly peeling away every last iota of the petitioner’s individuality, the process releases magical energy, which flows to the local lord as specified in the Pact Primeval. Torture teams composed of chain-slinging kytons and masked pain devils mercilessly terrorize and mutilate the souls of the damned until every scintilla of extractable magic has been wrung from them.
 
 After the last glimmer of humanity has been violently torn from a soul shell’s physical form, the quivering husk that remains is dropped into a processing crater, such as Avernus’s dreaded Maggot Pit. There it quickly perishes and is reborn as a lemure, the lowliest of the various devil forms. Mindless, shivering, and in constant physical agony, lemures no longer retain even the merest hint of their mortal identities.
 
-While these wretched creatures are incapable of conscious thought, they somehow dimly recognize that the opportunity for advancement awaits them. All they need do is find a way to distinguish themselves from all the other brainless, writhing
-
-## lemures around them. PROCEDURES FOR ADVANCEMENT
+While these wretched creatures are incapable of conscious thought, they somehow dimly recognize that the opportunity for advancement awaits them. All they need do is find a way to distinguish themselves from all the other brainless, writhing lemures around them.
 
 # PROMOTION AND DEMOTION
 
-The only devil that does not covet a promotion is Hell’s master of masters, Asmodeus. Any of the other eight lords would be
+The only devil that does not covet a promotion is Hell’s master of masters, Asmodeus. Any of the other eight lords would be happy to topple him from his seat of power in Baator’s deepest pit and take over, should the opportunity present itself.
+
+## THE INFERNAL HIERARCHY
+
+Devils recognize three broad divisions of status. At the bottom of the heap are the least devils—the hordes of minor baatezu, few of which ever advance from their state of supreme wretchedness. Victimized by all above them, they rarely find opportunities to prove themselves and rise through the ranks.
+
+Above the least devils are the lesser devils, a more select group that enjoys greater autonomy. Through their roles in the soul trade, lesser devils tend to have regular opportunities for advancement.
+
+Near the top of the hierarchy are the greater devils, which occupy positions of authority in the infernal power structure. The most powerful of the greater devils are the pit fiends, which manage diabolical forces in every enterprise from the Blood War to the corruption of entire nations. Just below the nine Lords of Hell are a handful of unique devils known as dukes. Whether presently scheming in this direction or not, all dukes of Hell dream of the day when they can displace one of the current Lords of Hell and rule an entire layer.
+
+While entertaining forbidden thoughts of ultimate power, dukes and pit fiends must in turn look out for their own positions. Other greater devils are always scheming to advance through the hierarchy, and the elevation of a new pit fiend is usually accompanied by the demotion of its disfavored counterpart. Furthermore, while the most powerful devils have frequent chances to prove themselves and continue their upward ascent, they are also exposed to the direct scrutiny of their lords. Punishment for failure is invariably swift and terrible, so greater devils live in constant terror of summary demotion. They take their fears out on their inferiors, who in turn bully those below them, and so on. This chain of merciless subordination continues all the way down to the pathetic, mindless lemures, which have no inferiors to lash out at.
+
+## PROCEDURES FOR ADVANCEMENT
+
+The typical advancement up the infernal hierarchy is from lower to higher form, as outlined on the following table. (This table does not include every kind of devil that exists, but is provided to give an idea of the basic rank structure. As a general rule, two kinds of devils that have the same Challenge Rating occupy the same rank in the hierarchy.)
 
 ## DEVILS OF THE FUGUE PLAIN
 
 In the cosmology of the FORGOTTEN REALMS setting, the devils of the Nine Hells acquire some of their souls in the various ways described above. In addition, small enclaves of devils lurk on the Fugue Plane, where all souls go to await assignment to their respective deities. By agreement with Kelemvor, the god of the dead, devils cannot harm or trick these waiting souls. It is permitted, however, for the devils to explain to the new arrivals that they are dead and must await the arrival of divine messengers to take them to their deities’ realms. During that time, the devils can attempt to bargain with the souls.
-
-happy to topple him from his seat of power in Baator’s deepest pit and take over, should the opportunity present itself.
-
-Devils recognize three broad divisions of status. At the bottom of the heap are the least devils—the hordes of minor baatezu, few of which ever advance from their state of supreme wretchedness. Victimized by all above them, they rarely find opportunities to prove themselves and rise through the ranks.
-
-group that enjoys greater autonomy. Through their roles in the soul trade, lesser devils tend to have regular opportunities for advancement.
-
-occupy positions of authority in the infernal power structure. The most powerful of the greater devils are the pit fiends, which manage diabolical forces in every enterprise from the Blood War to the corruption of entire nations. Just below the nine Lords of Hell are a handful of unique devils known as dukes. Whether presently scheming in this direction or not, all dukes of Hell dream of the day when they can displace one of the current Lords of Hell and rule an entire layer.
-
-dukes and pit fiends must in turn look out for their own positions. Other greater devils are always scheming to advance through the hierarchy, and the elevation of a new pit fiend is usually accompanied by the demotion of its disfavored counterpart. Furthermore, while the most powerful devils have frequent chances to prove themselves and continue their upward ascent, they are also exposed to the direct scrutiny of their lords. Punishment for failure is invariably swift and terrible, so greater devils live in constant terror of summary demotion. They take their fears out on their inferiors, who in turn bully those below them, and so on. This chain of merciless subordination continues all the way down to the pathetic, mindless lemures, which have no inferiors to lash out at.
-
-The typical advancement up the infernal hierarchy is from lower to higher form, as outlined on the following table. (This table does not include every kind of devil that exists, but is provided to give an idea of the basic rank structure. As a general rule, two kinds of devils that have the same Challenge Rating occupy the same rank in the hierarchy.)
 
 Some souls—especially those pledged to evil deities and those that fear the punishments they might suffer in their deities’ realms—jump at the opportunity to avoid their fates. In exchange for consigning themselves to the Nine Hells, such souls might be offered early promotion from lemure form, material riches for friends and family in Faerûn, or the services of devilish attacks on their still-living enemies. Especially powerful souls can even bargain for automatic promotion into a form other than that of a lemure. Once such a bargain is signed, the newly acquired soul is carried directly back to a station in the Nine Hells for torture and transshipment.
 
@@ -304,25 +312,25 @@ While the clash between the Nine Hells and various good deities is an obvious pl
 
 Innumerable times in the past, the gods of evil have made war against Hell, though rarely with the scope and intensity of the Abyss or the servants of good. These conflicts remain limited only because both Hell and the evil deities both face the might of good. Even if good should fall, the epic battle between the gods of evil and the lords of Hell still awaits its resolution.
 
-can demote any subordinates under their direct command, The benefit of such changes for the lord is twofold. Every but they cannot demote the servants of colleagues—even those in service to the same lord. The same holds for lesser devils; they can demote only those least devils under their direct supervision.
+can demote any subordinates under their direct command, but they cannot demote the servants of colleagues—even those in service to the same lord. The same holds for lesser devils; they can demote only those least devils under their direct supervision.
 
 Most demotions are punishments for failure. No meritocracy is more demanding or ruthless than Baator. Those who fail to perform soon find themselves trapped in the forms of wretched nupperibos and assigned to the most degrading duties available. (The exact nature of those tasks is best left to the imagination.)
 
 Because the Nine Hells are resolutely lawful, violations of the multitudinous prohibitions in effect on the plane might, at minimum, call for demotion. Transgressions that undermine existing authority generally result in severe demotion or even death.
 
-However, even devils that perform their duties in exemplary fashion and obey all the rules can still be unfairly Once promoted out of such a form, a devil retains faint demoted. Political demotions occur when a devil’s superiors fear its ascent. Thus, the secret to successful advancement lies in the careful flattery and cultivation of one’s superiors. A clever devil reveals the true extent of its ambition only after its knife, metaphorical or literal, has been plunged between its former patron’s vertebrae. SOUL HARVESTING When hard times strike their layer of Hell, individual devils can suffer demotion through no fault of their own. Promoting an underling uses up a supply of the divine, soul-derived energy on which Baator runs. Demotions, on the other hand, free up a quantity of that corrupt force. The greater the drop in CR between forms, the more energy is regained.
+However, even devils that perform their duties in exemplary fashion and obey all the rules can still be unfairly demoted. Political demotions occur when a devil’s superiors fear its ascent. Thus, the secret to successful advancement lies in the careful flattery and cultivation of one’s superiors. A clever devil reveals the true extent of its ambition only after its knife, metaphorical or literal, has been plunged between its former patron’s vertebrae.
+
+When hard times strike their layer of Hell, individual devils can suffer demotion through no fault of their own. Promoting an underling uses up a supply of the divine, soul-derived energy on which Baator runs. Demotions, on the other hand, free up a quantity of that corrupt force. The greater the drop in CR between forms, the more energy is regained.
 
 Thus, a lord whose soul-collecting operation has slowed might be forced to demote otherwise fervent lackeys to free up energy for other purposes. This well-known fact serves as a powerful motivator, spurring worried devils to greater heights of productivity.
 
 Lateral Demotions Some promotions into more powerful devil forms are greeted with dread. Certain powerful denizens of Baator, such as the xerfilstyx and the ronwe, display terrifying physical prowess but are short on the cunning required to advance in the hierarchy. Thus, no devil, given a choice between a position as a soul-harvesting fallen angel or a mindless, infernal predator, would choose the latter option. Promotion to a tougher but mindless or less influential devil form is referred to among devils as a lateral demotion.
 
-## THE REVENGE PLOT
+The benefit of such changes for the lord is twofold. Every archduke has occasional need of monstrous marauders, and the so-called promotion of underlings into such forms temporarily strips the affected devils of will and personality. Thus, a lateral demotion can serve as a means of putting a useful but troublesome servitor temporarily on hold. A lord might also impose a lateral demotion as a form of punishment or to make room for a more vital candidate. Lateral demotions often happen when a lord suspects that a servitor is working against him or is considering jumping ship to a rival’s kingdom. If the wronged lord has proof of such perfidy, he issues a demotion or kills the suspect outright. If not, he often shunts the miscreant into a mindless form until the crisis has resolved itself. Should his suspicions turn out to be groundless, he can argue that he did not treat the underling falsely; he simply needed that devil for another task. The victim is expected to swallow the indignity and be grateful that it suffered no worse.
 
-Devils are not known for admitting their own faults. When they fail, their immediate impulse is to find someone else to blame. The target of such blame might be a rival devil or another creature altogether, depending upon the nature of the failure that brought about the demotion. Woe betide mortal adventurers who actually bring about a devil’s demotion. Though the demoted devil is certainly less formidable, it harbors a burning hatred of the creatures that brought about its downfall. Its schemes to regain its lost status often take the form of a vendetta that incorporates the deaths of its new enemies as an appealing side benefit. The devil might
+Once promoted out of such a form, a devil retains faint recollections of a timeless, animalistic existence. Notable events, such as fights against significant opposition, are the most likely to be remembered.
 
-archduke has occasional need of monstrous marauders, and the so-called promotion of underlings into such forms temporarily strips the affected devils of will and personality. Thus, a lateral demotion can serve as a means of putting a useful but troublesome servitor temporarily on hold. A lord might also impose a lateral demotion as a form of punishment or to make room for a more vital candidate. Lateral demotions often happen when a lord suspects that a servitor is working against him or is considering jumping ship to a rival’s kingdom. If the wronged lord has proof of such perfidy, he issues a demotion or kills the suspect outright. If not, he often shunts the miscreant into a mindless form until the crisis has resolved itself. Should his suspicions turn out to be groundless, he can argue that he did not treat the underling falsely; he simply needed that devil for another task. The victim is expected to swallow the indignity and be grateful that it suffered no worse.
-
-recollections of a timeless, animalistic existence. Notable events, such as fights against significant opposition, are the most likely to be remembered.
+# SOUL HARVESTING
 
 Lesser devils covet no mission more fervently than traveling to the Material Plane to corrupt mortal souls. First and foremost, such a mission offers the swiftest path to promotion. As an added bonus, devils assigned to soul-harvesting duty often operate virtually independently, far from the ever-watchful eyes of their bullying superiors back on Baator.
 
@@ -334,101 +342,115 @@ The diabolical right to claim lawful evil souls, punish them, and ultimately con
 
 Although least devils are sometimes dispatched to the Material Plane as guardians and lackeys for soul harvesters, the first chance a devil gets to take direct credit for soul corruptions occurs at the imp stage. This is the primary reason why
 
-dispatch allies to attack the party, scheme behind the scenes to undermine the PCs’ plans, or—most delicious of all—work to corrupt their souls, or those of their loved ones. Members of the infernal hierarchy possess an infinite capacity for holding grudges. Thus, they often continue their schemes for vengeance long after regaining their lost ranks. Devils have also been known to extend vendettas down through the generations. Adventurers can be targeted for diabolical vengeance because their fathers or grandfathers indirectly brought about a devil’s demotion. Alternatively, they might encounter plots against patrons or other prominent NPCs that have been launched on the same basis.
+## THE REVENGE PLOT
 
-bearded devils anxiously seek promotion to a physically less formidable form. Changing from a fearsome infernal foot soldier into the diabolical equivalent of a house pet might Pacts are a soul harvester’s most reliable tool. Pact writers rankle a bit, but such momentary blows to a devil’s pride mean little when its future advancement hangs in the balance.
+Devils are not known for admitting their own faults. When they fail, their immediate impulse is to find someone else to blame. The target of such blame might be a rival devil or another creature altogether, depending upon the nature of the failure that brought about the demotion.
 
-The best assignment an imp can hope for is to become a free-roaming agent so that it can devote its time to trawling for To make their tasks easier, soul harvesters embed themvulnerable souls. More often, however, these low-ranking devils are loaned out to lawful evil potentates to serve as spies or advisors. Imps find such postings infinitely less attractive because only rarely does a mortal who has not already consigned herself to the Nine Hells receive the services of an imp. Imps might be loaned to mortals as a part of a package of inducements designed to lead their souls to perdition, but the credit for these transactions goes to the higher-ranking devil that negotiated them, not to the imp that sticks around to do the drudge work.
+Woe betide mortal adventurers who actually bring about a devil’s demotion. Though the demoted devil is certainly less formidable, it harbors a burning hatred of the creatures that brought about its downfall. Its schemes to regain its lost status often take the form of a vendetta that incorporates the deaths of its new enemies as an appealing side benefit. The devil might dispatch allies to attack the party, scheme behind the scenes to undermine the PCs’ plans, or—most delicious of all—work to corrupt their souls, or those of their loved ones.
 
-Even imps stuck in such positions can still chalk up a few damnations on the side. For example, servitor imps might scheme forthesoulsofthehumanoidsaround theirmasters—be Corrupters of souls can work in isolation or in larger teams. they lowly servants or heirs to the throne. Through whispered counsel, an imp in service to an influential master might also be able to persuade him to change the social conditions of his village, city, or kingdom in a way that encourages the locals to drift toward lawful evil alignments.
+Members of the infernal hierarchy possess an infinite capacity for holding grudges. Thus, they often continue their schemes for vengeance long after regaining their lost ranks. Devils have also been known to extend vendettas down through the generations. Adventurers can be targeted for diabolical vengeance because their fathers or grandfathers indirectly brought about a devil’s demotion. Alternatively, they might encounter plots against patrons or other prominent NPCs that have been launched on the same basis.
 
-Whether fancy-free or fettered in service, an imp must rely solely on persuasion as a means of securing souls. Too weak to bully its targets effectively, it must cajole, trick, or lure its victims into performing actions of a lawful evil nature. Unlike its superiors, an imp isn’t authorized to negotiate Faustian bargains. However, if it has access to treasure or Soul stealers with enviable track records must often information, it can certainly provide such inducements to its targets to hasten their corruption and make it easier for them to go forth and commit lawful evil deeds.
+bearded devils anxiously seek promotion to a physically less formidable form. Changing from a fearsome infernal foot soldier into the diabolical equivalent of a house pet might rankle a bit, but such momentary blows to a devil’s pride mean little when its future advancement hangs in the balance.
 
-An imp’s advancement to the next rank (that of steel devil) is not necessarily tied to collecting a particular number of souls. An imp might win advancement after corrupting a single, highly coveted soul, or it might advance for performing other services of great value to its superior, such as informing against traitors in the ranks. Typically, though, an HUNTING GROUNDS imp is expected to claim somewhere in the neighborhood of nine souls to qualify for higher rank.
+The best assignment an imp can hope for is to become a free-roaming agent so that it can devote its time to trawling for vulnerable souls. More often, however, these low-ranking devils are loaned out to lawful evil potentates to serve as spies or advisors. Imps find such postings infinitely less attractive because only rarely does a mortal who has not already consigned herself to the Nine Hells receive the services of an imp. Imps might be loaned to mortals as a part of a package of inducements designed to lead their souls to perdition, but the credit for these transactions goes to the higher-ranking devil that negotiated them, not to the imp that sticks around to do the drudge work.
+
+Even imps stuck in such positions can still chalk up a few damnations on the side. For example, servitor imps might scheme forthesoulsofthehumanoidsaround theirmasters—be they lowly servants or heirs to the throne. Through whispered counsel, an imp in service to an influential master might also be able to persuade him to change the social conditions of his village, city, or kingdom in a way that encourages the locals to drift toward lawful evil alignments.
+
+Whether fancy-free or fettered in service, an imp must rely solely on persuasion as a means of securing souls. Too weak to bully its targets effectively, it must cajole, trick, or lure its victims into performing actions of a lawful evil nature. Unlike its superiors, an imp isn’t authorized to negotiate Faustian bargains. However, if it has access to treasure or information, it can certainly provide such inducements to its targets to hasten their corruption and make it easier for them to go forth and commit lawful evil deeds.
+
+An imp’s advancement to the next rank (that of steel devil) is not necessarily tied to collecting a particular number of souls. An imp might win advancement after corrupting a single, highly coveted soul, or it might advance for performing other services of great value to its superior, such as informing against traitors in the ranks. Typically, though, an imp is expected to claim somewhere in the neighborhood of nine souls to qualify for higher rank.
 
 ## MASTERS OF THE DOTTED LINE
 
-Both harvester devils and erinyes are assigned the coveted task of recruiting mortals to active damnation through the signing However, only a tiny fraction of the wracked souls streamof Faustian pacts (see page 23). Other devils of higher rank
+Both harvester devils and erinyes are assigned the coveted task of recruiting mortals to active damnation through the signing of Faustian pacts (see page 23). Other devils of higher rank sometimes offer such bargains as well, often as a side activity designed to inflate their entries in the diabolical ledgers.
+
+Pacts are a soul harvester’s most reliable tool. Pact writers are empowered to dole out a dazzling array of inducements that make such bargains extremely attractive to would-be soul sellers.
+
+To make their tasks easier, soul harvesters embed themselves to varying degrees in mortal society. Harvester devils possess the innate ability to pass as mortals, but erinyes and more outlandishly awful-looking devils must use magic if they wish to walk among humanoids. Some patently inhuman devils wait in dungeons, at haunted crossroads, or in other places on the fringe of mortal society for aspiring soul sellers to come to them. In avowedly evil societies, devils might openly walk the streets. However, since finding individuals who haven’t already dedicated themselves to lawful evil in such a civilization can be difficult, this openness is less advantageous than it might seem at first glance.
+
+Corrupters of souls can work in isolation or in larger teams. Whether a devil’s superior is close at hand on the Material Plane or back in the pits of Baator, credit for all damned souls accrues upward, to the harvester’s boss and its boss’s boss. Soul collectors that fail to produce sufficient damned souls face considerable pressure from higher-ranking devils, whose own promotions depend on their achievements. Since the number of eager candidates to perform soul-harvesting duty always exceeds the available positions, a devil that botches an easy contract or gives away too much to claim a soul can face shockingly swift reassignment—or worse.
+
+Soul stealers with enviable track records must often confront temptations of their own. Bosses from other teams pursue them, offering speedy advancement as an inducement to switch organizations. Thus, a productive soul harvester must weigh the advantages of easier promotion against the dangers of offending its present superior. Moving to a new team under the same archdevil is dangerous, but swearing fealty to a different overlord is doubly so.
+
+## HUNTING GROUNDS
+
+Faustian pacts and active corruption of souls by imps should play a major role in any campaign that pits player characters against devils. Soul harvesting can take many fun and dramatic forms and create plenty of entertaining story possibilities.
+
+However, only a tiny fraction of the wracked souls streaming into Baator on a daily basis were condemned to spend
 
 ## CORRUPT NOW, ADVANCE LATER
 
 Devils are rewarded for causing mortals to shift to lawful evil alignment. Credit for a particular mortal’s corruption goes to the devil most responsible for the action finalizing that shift. However, a soul harvester earns credit, and thus a greater chance for advancement, only when the subject dies and is conveyed to a torture chamber for processing. Thus, a devil can gain credit for a mortal it tempted long ago, while in a previous form. An ice devil might, for example, gain the final nudge toward promotion to horned devil status when a soul it harvested decades ago, while in the form of an imp, finally expires and is conveyed to its proper place in the Nine Hells.
 
-sometimes offer such bargains as well, often as a side activity designed to inflate their entries in the diabolical ledgers.
+As if this delay in receiving credit were not incentive enough, devils have an even more compelling reason to bring about their victims’ deaths as soon as possible after conversion—namely, the dread possibility of subsequent atonement. Nothing frustrates a devil more than a soul that refuses to stay damned.
 
-are empowered to dole out a dazzling array of inducements that make such bargains extremely attractive to would-be soul sellers.
+Even so, powerful lawful evil mortals are often more valuable to devilkind as living beings operating on the Material Plane. While alive, they can bring about the damnations of hosts of other souls, or pursue other goals of the hellish hierarchy. Devils must therefore seek authorization from the hierarchy before scheming for the premature demise of potentially useful minions.
 
-selves to varying degrees in mortal society. Harvester devils possess the innate ability to pass as mortals, but erinyes and more outlandishly awful-looking devils must use magic if they wish to walk among humanoids. Some patently inhuman devils wait in dungeons, at haunted crossroads, or in other places on the fringe of mortal society for aspiring soul sellers to come to them. In avowedly evil societies, devils might openly walk the streets. However, since finding individuals who haven’t already dedicated themselves to lawful evil in such a civilization can be difficult, this openness is less advantageous than it might seem at first glance.
+eternity there by the active participation of devils. The vast majority of the damned became lawful evil early in life and stayed that way until they died, without ever getting within miles of a devil.
 
-Whether a devil’s superior is close at hand on the Material Plane or back in the pits of Baator, credit for all damned souls accrues upward, to the harvester’s boss and its boss’s boss. Soul collectors that fail to produce sufficient damned souls face considerable pressure from higher-ranking devils, whose own promotions depend on their achievements. Since the number of eager candidates to perform soul-harvesting duty always exceeds the available positions, a devil that botches an easy contract or gives away too much to claim a soul can face shockingly swift reassignment—or worse.
+Nevertheless, many such souls are still marked and claimed by particular devils even before reaching Baator. Exceptions include thosesoulsmarked as the property of lawful evil deities or the rare few souls that owe their choice of alignment to no creature, region, or religion. The apportionment occurs through a system of “hunting grounds,” After selling his soul for the in which individual devils stake out collector Odiphaunt is territories on various Material Plane worlds. All mortals who become lawful evil within a given territory arrive in Baator with the mark of a diabolical owner on their souls—unless they were actively turned by another devil. Because these territories can produce large numbers of souls without the active participation of the devil that claims them, they are highly coveted—and what devils covet, they fight for. Thus, while the owners of territories need to expend little or no effort securing individual damnations, they must constantly struggle to fend off other devils trying to encroach on their turf.
 
-confront temptations of their own. Bosses from other teams pursue them, offering speedy advancement as an inducement to switch organizations. Thus, a productive soul harvester must weigh the advantages of easier promotion against the dangers of offending its present superior. Moving to a new team under the same archdevil is dangerous, but swearing fealty to a different overlord is doubly so.
+For this reason, much diabolical activity on the Material Plane consists of internecine conflict between cadres of devils. Vassals of rival lords struggle to control territory rich in lawful evil souls. Devils within organizations scheme to oust their superiors and ascend to the vacant positions. Cultists and other mortal minions are drawn into these struggles, along with lesser devils serving the local bosses.
 
-Faustian pacts and active corruption of souls by imps should play a major role in any campaign that pits player characters against devils. Soul harvesting can take many fun and dramatic forms and create plenty of entertaining story possibilities.
+At the same time, the Lords of Hell who control these areas must ensure that their hunting grounds remain fertile sources of damned souls. It does no good to drive off rivals if at the same time the forces of good are turning ordinary people away from evil, or demons are inducing a taste for chaos among the populace.
 
-ing into Baator on a daily basis were condemned to spend
+The Lords of Hell assign territories within rich hunting grounds to favored greater devils called undercontrollers or factotums. Such assignments are always highly political in nature. For example, an ambitious but troublesome servitor might be granted dominion over an area securely controlled by a vassal of a rival archdevil. In such a case, the underhanded lord wins, no Sapphire of Vrams, the gem matter what happens. If the pesky felled by a curious freak servitor prevails over the rival, the lord’s soul intake increases. If not, she rids herself of an annoying underling while escaping accusations of unfair treatment. After all, the destroyed minion was granted an enviable opportunity, wasn’t it?
 
-As if this delay in receiving credit were not incentive enough, devils have an even more compelling reason to bring about their victims’ deaths as soon as possible after conversion—namely, the dread possibility of subsequent atonement. Nothing frustrates a devil more than a soul that refuses to stay damned. Even so, powerful lawful evil mortals are often more valuable to devilkind as living beings operating on the Material Plane. While alive, they can bring about the damnations of hosts of other souls, or pursue other goals of the hellish hierarchy. Devils must therefore seek authorization from the hierarchy before scheming for the premature demise of potentially useful minions.
+Some undercontrollers spend the bulk of their time within the boundaries of their assigned areas, but most prefer to operate as absentee lords, governing from Baator while trusted lieutenants monitor the situation on the ground.
 
-eternity there by the active participation of devils. The vast majority of the damned became lawful evil early in life and stayed that way until they died, without ever getting within miles of a devil. The Lords of Hell assign Nevertheless, many such territories within rich huntsouls are still marked ing grounds to favored and claimed by particu- greater devils called underlar devils even before controllers or factotums. reaching Baator. Ex- Such assignments are ceptions include always highly pothosesoulsmarked litical in nature. as the property of For example, an lawful evil deities ambitious but or the rare few troublesome sersouls that owe vitor might be their choice granted dominof alignment ion over an area to no creature, securely controlled region, or religion. by a vassal of a rival The apportionment archdevil. In such a case, occurs through a sys- the underhanded lord wins, no tem of “hunting grounds,” After selling his soul for the Sapphire of Vrams, the gem matter what happens. If the pesky in which individual devils stake out collector Odiphaunt is felled by a curious freak servitor prevails over the rival, the territories on various Material Plane lord’s soul intake increases. If not, worlds. All mortals who become lawful evil within a given territory arrive in Baator with the mark of a diabolical owner on their souls—unless they were actively turned by another devil. Because these territories can produce large numbers of Some undercontrollers spend the bulk of their time souls without the active participation of the devil that claims them, they are highly coveted—and what devils covet, they fight for. Thus, while the owners of territories need to expend little or no effort securing individual damnations, they must In keeping with the tendency of devils to delegate, underconstantly struggle to fend off other devils trying to encroach on their turf.
+In keeping with the tendency of devils to delegate, undercontrollers often carve their territories into portions, which they dole out to loyal inferiors. Depending on the size of a given territory, it might be further parceled, with shares consisting of neighborhoods or villages going to followers of the followers.
 
-For this reason, much diabolical activity on the Material Plane consists of internecine conflict between cadres of devils. Vassals of rival lords struggle to control territory rich in lawful evil souls. Devils within organizations scheme to The minions of factotums jockey for position, hoping for oust their superiors and ascend to the vacant positions. Cultists and other mortal minions are drawn into these struggles, along with lesser devils serving the local bosses.
-
-At the same time, the Lords of Hell who control these areas must ensure that their hunting grounds remain fertile sources of damned souls. It does no good to drive off rivals
+The minions of factotums jockey for position, hoping for the chunks of territory with the highest concentrations of damnation-bound mortals. Some undercontrollers allow their subordinates to battle each other for turf, so that the fittest prevail. Others, especially those pressed by rivals of their own, forbid infighting, preserving resources for turf wars that might cost them a share of their souls.
 
 ## THE MOMENT OF DAMNATION
 
-A mortal’s soul is condemned to Hell at the very moment she becomes lawful evil. The devil most responsible for inspiring the mortal’s ultimate, defining act of lawful evil gets the credit for her soul’s acquisition. If the mortal later undergoes a change of heart and drifts into a new alignment, her soul is no longer considered damned. An attentive devil might notice this loss and return, hoping to nudge its previous victim back to her old ways and thus reclaim her soul. Credit for the soul of a mortal who drifts between alignments throughout her life but finally winds up in Baator goes to the devil that originally led her into temptation. The assumption behind this policy is that the original corrupter laid the groundwork for the soul’s final damnation. This arrangement is much
+A mortal’s soul is condemned to Hell at the very moment she becomes lawful evil. The devil most responsible for inspiring the mortal’s ultimate, defining act of lawful evil gets the credit for her soul’s acquisition. If the mortal later undergoes a change of heart and drifts into a new alignment, her soul is no longer considered damned. An attentive devil might notice this loss and return, hoping to nudge its previous victim back to her old ways and thus reclaim her soul.
 
-if at the same time the forces of good are turning ordinary people away from evil, or demons are inducing a taste for chaos among the populace.
+Credit for the soul of a mortal who drifts between alignments throughout her life but finally winds up in Baator goes to the devil that originally led her into temptation. The assumption behind this policy is that the original corrupter laid the groundwork for the soul’s final damnation. This arrangement is much cleaner and easier to enforce than any system requiring case-bycase examination, and devils like their distinctions clear-cut.
 
-she rids herself of an annoying underling while escaping accusations of unfair treatment. After all, the destroyed minion was granted an enviable opportunity, wasn’t it?
+Individuals raised in lawful evil societies typically take the decisive step toward damnation upon reaching the age of reason. However, one must actually commit evil acts to suffer the torments of Baator; merely thinking bad thoughts does not incur damnation. Thus, lawful evil societies often employ coming-of-age rituals designed to force their young men and women to commit evil deeds to win full adult status. Young men, for example, are often placed in barracks and encouraged to beat and torment weaker boys. The devilish advisors of the local rulers are often the ultimate authors of such customs, though some develop spontaneously in an environment already predisposed toward evil.
 
-within the boundaries of their assigned areas, but most prefer to operate as absentee lords, governing from Baator while trusted lieutenants monitor the situation on the ground.
-
-controllers often carve their territories into portions, which they dole out to loyal inferiors. Depending on the size of a given territory, it might be further parceled, with shares consisting of neighborhoods or villages going to followers of the followers.
-
-the chunks of territory with the highest concentrations of damnation-bound mortals. Some undercontrollers allow their subordinates to battle each other for turf, so that the fittest prevail. Others, especially those pressed by rivals of their own, forbid infighting, preserving resources for turf wars that might cost them a share of their souls.
-
-cleaner and easier to enforce than any system requiring case-bycase examination, and devils like their distinctions clear-cut. Individuals raised in lawful evil societies typically take the decisive step toward damnation upon reaching the age of reason. However, one must actually commit evil acts to suffer the torments of Baator; merely thinking bad thoughts does not incur damnation. Thus, lawful evil societies often employ coming-of-age rituals designed to force their young men and women to commit evil deeds to win full adult status. Young men, for example, are often placed in barracks and encouraged to beat and torment weaker boys. The devilish advisors of the local rulers are often the ultimate authors of such customs, though some develop spontaneously in an environment already predisposed toward evil.
-
-Tending Damnation’s Garden Expansionist Aims: Believing fervently in their manifest Undercontrollers take an acute interest in the customs and structures of the societies based in their assigned hunting grounds. Most mortals are only weakly aligned. They go about their daily business without thinking too much about the big issues, and they rarely take actions dramatic enough to register as good, evil, lawful, or chaotic.
+Tending Damnation’s Garden Undercontrollers take an acute interest in the customs and structures of the societies based in their assigned hunting grounds. Most mortals are only weakly aligned. They go about their daily business without thinking too much about the big issues, and they rarely take actions dramatic enough to register as good, evil, lawful, or chaotic.
 
 Devils use their behind-the-scenes influence, whether as political advisors, cult leaders, or purchasers of souls, to force the vast majority of ordinary folks to take a stand—on their side.
 
-Thus, devil-influenced societies tend to display the following characteristics. In theory, devils can live forever, so they tend to think in an
+Thus, devil-influenced societies tend to display the following characteristics.
 
 Unquestioning Deference to Authority: Rulers are loved and obeyed because they are rulers.
 
 Worship of Strength: Benevolence is considered undesirable and a sign of weakness, both in leaders and in neighbors. People grow up hoping to prove both their strength and their ability to dominate others.
 
-Strict Rules: Conformity to a single identity is harshly THE BLOOD WAR enforced. Citizens strive to prove that they belong to a mass whose collective wisdom is greater than individual will. Foreigners and minorities are oppressed when weak and seen as threats when strong. All endeavors, no matter how innocuous, must express the prevailing ideology.
+Strict Rules: Conformity to a single identity is harshly enforced. Citizens strive to prove that they belong to a mass whose collective wisdom is greater than individual will. Foreigners and minorities are oppressed when weak and seen as threats when strong. All endeavors, no matter how innocuous, must express the prevailing ideology.
 
 Intrusive Control: The authorities monitor all pursuits and activities, ensuring that strict rules are followed to the letter. Ordinary people are expected to be strong, pure, militant, and self-denying.
 
-Harsh Punishments: Tough punishments are routinely Devils engaged in the Blood War participate in soul meted out for even minor infractions. The common person enthusiastically supports public humiliation, floggings, torture, and related forms of corporal punishment. Ordinary folk view such measures as essential to the maintenance of social discipline.
+Harsh Punishments: Tough punishments are routinely meted out for even minor infractions. The common person enthusiastically supports public humiliation, floggings, torture, and related forms of corporal punishment. Ordinary folk view such measures as essential to the maintenance of social discipline.
 
-Bureaucratic Precision: All transactions, especially those of enforcement authorities, are tracked and recorded with obsessive attention to detail. No official act is too sadistic or gruesome to engender shame; all must be entered accurately The diabolical forces in the Blood War are headed by into the annals, for posterity’s sake.
+Bureaucratic Precision: All transactions, especially those of enforcement authorities, are tracked and recorded with obsessive attention to detail. No official act is too sadistic or gruesome to engender shame; all must be entered accurately into the annals, for posterity’s sake.
 
 Exemptions for Rulers: The rules are meant for everyone except figures of high authority, who are by definition so important that their actions cannot be contained in a rules set. They deserve all the comfort, pleasure, and aggrandizement they can get. Anyone who says this attitude represents a contradiction in terms is arrested, imprisoned, and tortured.
 
-## KRETOR: A SAMPLE TERRITORY
-
-The city-state of Kretor serves as a textbook example of a soulharvesting territory. Home to an austere society of lawful evil militarists, its dead citizens have gone reliably to Hell for more than six generations. The fact that nine in ten of its people are lawful evil at the time of death has earned it a place among its world’s most lucrative soul-harvesting areas. The territory is controlled by a paeliryon named Nimruku, which received the assignment from its lord, Mephistopheles. Nimruku is credited whenever a citizen of Kretor goes to hell. Nimruku has divided the city into six sectors, each of which is controlled by a horned devil loyal to it—and through it,
-
-superiority, citizens of this culture cannot bear the thought of other societies that are organized differently or that adhere to other values. Such decadent cultures must be conquered, subjugated, and turned into reflections (though inevitably inferior ones) of the lawful evil society.
+Expansionist Aims: Believing fervently in their manifest superiority, citizens of this culture cannot bear the thought of other societies that are organized differently or that adhere to other values. Such decadent cultures must be conquered, subjugated, and turned into reflections (though inevitably inferior ones) of the lawful evil society.
 
 Devils wholly embrace the above values, which mirror those of Baator itself. At the same time, they recognize that societies based on these principles function as damnation machines, sending more souls to Baator than cultures functioning on any other ideology.
 
-extended time scale. Some of their best schemes take several generations to pay off. Any act that corrupts a society toward the above model can eventually turn it into a fertile territory for soul collection and is thus eminently worthwhile.
+In theory, devils can live forever, so they tend to think in an extended time scale. Some of their best schemes take several generations to pay off. Any act that corrupts a society toward the above model can eventually turn it into a fertile territory for soul collection and is thus eminently worthwhile.
+
+# THE BLOOD WAR
 
 The other primary activity in Baator, besides the harvesting of souls, is fighting the eternal Blood War against the demonic horde, which is collectively called the tanar’ri. (Although other demonic races besides the tanar’ri exist, devils tend to lump them all into this one category for convenience.) Each layer of the Nine Hells boasts its own army, large portions of which are deployed permanently to Avernus, Baator’s bloodsoaked first layer, where the bulk of the Blood War battles in devilish territory are fought.
 
-harvesting only as the recipients of divine energy, which is granted to them by their superiors. Devils engaged in either activity take great pleasure in sneering at those occupied with the other. Soul harvesters claim that without them, the Blood War combatants would wither and die. Their martial colleagues respond that without them, demons would lay waste to all of the Nine Hells, bringing about an even swifter demise.
+Devils engaged in the Blood War participate in soul harvesting only as the recipients of divine energy, which is granted to them by their superiors. Devils engaged in either activity take great pleasure in sneering at those occupied with the other. Soul harvesters claim that without them, the Blood War combatants would wither and die. Their martial colleagues respond that without them, demons would lay waste to all of the Nine Hells, bringing about an even swifter demise.
 
-Bel, Archduke of Avernus. Demonic invasions into Baator have never gotten farther than this layer, primarily because powerful magic inherent in the plane prevents demons from teleporting to any layer lower than one that they currently control. So to truly invade the Nine Hells, the tanar’ri would first have to occupy and reconsecrate the entirety of Avernus, then do the same to Dis, and so forth. To date, they have never
+The diabolical forces in the Blood War are headed by Bel, Archduke of Avernus. Demonic invasions into Baator have never gotten farther than this layer, primarily because powerful magic inherent in the plane prevents demons from teleporting to any layer lower than one that they currently control. So to truly invade the Nine Hells, the tanar’ri would first have to occupy and reconsecrate the entirety of Avernus, then do the same to Dis, and so forth. To date, they have never
 
-to Mephistopheles. Each of these horned devils gets partial credit for every soul from its sector that arrives on the Shelves of Despond. In turn, each horned devil has assigned several lieutenants to oversee the various neighborhoods in its section of Kretor. Each of these underlings receives a share of the credit for the appropriate souls when they arrive in Baator. The lieutenants work mostly through human devil worshipers and sell-souls to ensure that the laws of cruelty remain strong against the forces of good, chaos, and neutrality. Their primary duty is to look out for other devils attempting to horn in on their turf and take credit for their damnations.
+## KRETOR: A SAMPLE TERRITORY
+
+The city-state of Kretor serves as a textbook example of a soulharvesting territory. Home to an austere society of lawful evil militarists, its dead citizens have gone reliably to Hell for more than six generations. The fact that nine in ten of its people are lawful evil at the time of death has earned it a place among its world’s most lucrative soul-harvesting areas.
+
+The territory is controlled by a paeliryon named Nimruku, which received the assignment from its lord, Mephistopheles. Nimruku is credited whenever a citizen of Kretor goes to hell. Nimruku has divided the city into six sectors, each of which is controlled by a horned devil loyal to it—and through it, to Mephistopheles. Each of these horned devils gets partial credit for every soul from its sector that arrives on the Shelves of Despond.
+
+In turn, each horned devil has assigned several lieutenants to oversee the various neighborhoods in its section of Kretor. Each of these underlings receives a share of the credit for the appropriate souls when they arrive in Baator. The lieutenants work mostly through human devil worshipers and sell-souls to ensure that the laws of cruelty remain strong against the forces of good, chaos, and neutrality. Their primary duty is to look out for other devils attempting to horn in on their turf and take credit for their damnations.
 
 occupied territory on Avernus for more than a day, to the exceptional martial prowess of Bel and his forces.
 
@@ -513,35 +535,47 @@ Unique devils are capable of sexual reproduction among their own kind and with m
 
 Although dukes and archdukes can reproduce, they do so only rarely. In the cutthroat politics of Baator, a child born to a diabolical couple is a tenuous ally at best, and an active enemy or useful pawn of its parents’ foes at worst.
 
-Intoxication Regardless of the acuity of a devil’s senses, all its percep- Because they lack organic digestive systems, devils can’t become intoxicated by alcohol or other substances that have such effects on humanoids. To enter an altered state, a devil must ingest magical substances created for this purpose.
+Intoxication Because they lack organic digestive systems, devils can’t become intoxicated by alcohol or other substances that have such effects on humanoids. To enter an altered state, a devil must ingest magical substances created for this purpose.
 
-The sweet, ropy liquid called gughalaki (produced in Maladomini from the scent glands of fiendish centipedes) serves this purpose well, delivering a potent, nearly hallucinogenic punch. Infernal wine, distilled from the fire grapes of Phlegethos, packs a somewhat subtler jolt. Screecher, a concoction recently DEVILS AND DEMONS discovered in the refurbished layer of Malbolge, provides a dulling, acrid tipple for the lowliest of devils.
+The sweet, ropy liquid called gughalaki (produced in Maladomini from the scent glands of fiendish centipedes) serves this purpose well, delivering a potent, nearly hallucinogenic punch. Infernal wine, distilled from the fire grapes of Phlegethos, packs a somewhat subtler jolt. Screecher, a concoction recently discovered in the refurbished layer of Malbolge, provides a dulling, acrid tipple for the lowliest of devils.
 
 Considered an expression of chaotic impulses, intoxication is barely tolerated in most diabolical organizations. It is occasionally permitted as a reward, or in ritualized circumstances, such as a trip to Maladomini’s Carnival Eternal. High-ranking devils, however, are happy to indulge in the same transgressions they forbid to their underlings.
 
-Mortality Devils do not die of old age. Most are ageless; in fact, some can trace their origins to a mythic past, before time was measured as it is now. Regardless of when they were created, most devils display no outward signs of aging. However, some especially tough and wrinkly specimens appear visibly decrepit, usually —Conner Smithson, Seeker of Virtue due to a curse, supernatural ailment, or general depletion of divine energy.
+Mortality Devils do not die of old age. Most are ageless; in fact, some can trace their origins to a mythic past, before time was measured as it is now. Regardless of when they were created, most devils display no outward signs of aging. However, some especially tough and wrinkly specimens appear visibly decrepit, usually due to a curse, supernatural ailment, or general depletion of divine energy.
 
-A devil slain in the Nine Hells stays dead. A devil slain outside Baator devolves into a puddle of foamy, stinking ooze over a period of 3 to 9 minutes. This residual soul essence registers as both magical and evil. Any mortal ingesting it must make a successful DC 20 Fortitude save or become sickened for 2d4 hours. But demons and devils do differ in several important ways. Whether or not its residue is disturbed, a slain devil returns to Baator 99 years later, in its original form, at full hit points. This method of transport leaves behind any physical possessions the devil might have carried, including magic items and treasure, even if they originated in Baator. Depending on the nature of its defeat, the devil might experience no Players are often confused by the differences between repercussions, or it might face demotion for failure. Lowly devils are the likeliest to suffer demotion.
+A devil slain in the Nine Hells stays dead. A devil slain outside Baator devolves into a puddle of foamy, stinking ooze over a period of 3 to 9 minutes. This residual soul essence registers as both magical and evil. Any mortal ingesting it must make a successful DC 20 Fortitude save or become sickened for 2d4 hours.
 
-Senses Almost all devils can see in darkness, even that created by a greater darkness spell. The acuity of their other senses varies Demons want to destroy the world; devils want to conby form.
+Whether or not its residue is disturbed, a slain devil returns to Baator 99 years later, in its original form, at full hit points. This method of transport leaves behind any physical possessions the devil might have carried, including magic items and treasure, even if they originated in Baator. Depending on the nature of its defeat, the devil might experience no repercussions, or it might face demotion for failure. Lowly devils are the likeliest to suffer demotion.
 
-## FALLEN ANGELS
+Senses Almost all devils can see in darkness, even that created by a greater darkness spell. The acuity of their other senses varies by form.
 
-Even a place as rigidly ordered as the Nine Hells is rife with exceptions and special cases. At the top of the list are the erinyes, a cadre of hideously beautiful, winged, elite devils that flutter slightly apart from their infernal brethren. Erinyes are the descendants of fallen angels that became corrupt and plummeted into Baator. Some of them fell with Asmodeus; others were corrupted in later eons. A few of these former angels still survive today as advanced pleasure devils. While all devils can mate with and impregnate mortals, only erinyes, pleasure devils, and unique female devils are capable of becoming pregnant. (Whether they possessed this ability in
+Regardless of the acuity of a devil’s senses, all its perceptions are tinged by its natural affinity for destruction and despair. The most beautiful flower appears slightly wilted at the edges. An innocent child looks like a bag of flesh loosely covering soft and unformed bones. While a bottle of perfume seems more pleasant than a reeking cesspit, all scents seem to some degree foul.
 
-tions are tinged by its natural affinity for destruction and despair. The most beautiful flower appears slightly wilted at the edges. An innocent child looks like a bag of flesh loosely covering soft and unformed bones. While a bottle of perfume seems more pleasant than a reeking cesspit, all scents seem to some degree foul.
+# DEVILS AND DEMONS
 
 “The first lesson you need to learn is that devils and demons are not at all alike. See, demons—they’re predictable. They come right at you, like bundles of white-hot rage given fangs and claws. But a devil—he’ll be your friend, and like a friend, he’ll help you out of a jam, see. Need a few coins to get by? The devil’s got a few to spare. Need a warm body to fill your bed? The devil knows the best ladies. Want status? Riches? Property? Magic? Power? The devil has the answers. He’ll give you all you want and more. And what does he want in exchange? Just a little thing—a trifle, really. And it won’t affect you in the slightest. All he wants is your soul. You just have to sign your name on the dotted line in your own blood, and you’ll be set for life. But if you ever do it—and you’ll be tempted in our line of work—you let me know. Because I’ll be waiting in line to send your no-good, damned soul straight to your new master—guaranteed.”
 
+—Conner Smithson, Seeker of Virtue
+
 A layman’s assumption that demon and devil are just different names for the same creature is partly correct. Both are beings of pure evil, and both are enemies of virtue and morality. Furthermore, both creatures are keenly interested in the affairs of mortals, at least to the extent that they prey on, exploit, and sometimes kill mortals.
 
-Demons are destroyers. They use their abilities to ruin, smash, and end all things. Devils, on the other hand, are deceivers, liars, charlatans, and thieves bent on luring mortals into damnation. A devil will use any trick at its disposal to finagle a mortal into signing over his soul.
+But demons and devils do differ in several important ways. Demons are destroyers. They use their abilities to ruin, smash, and end all things. Devils, on the other hand, are deceivers, liars, charlatans, and thieves bent on luring mortals into damnation. A devil will use any trick at its disposal to finagle a mortal into signing over his soul.
 
-devils and demons, and many tend to use the terms interchangeably. Because the differences are important, DMs should structure the noncombat elements of evil outsider encounters to reinforce the contrasts between the two forces of evil. These opposing attitudes are outlined below.
+Players are often confused by the differences between devils and demons, and many tend to use the terms interchangeably. Because the differences are important, DMs should structure the noncombat elements of evil outsider encounters to reinforce the contrasts between the two forces of evil. These opposing attitudes are outlined below.
 
-quer it.
+Demons want to destroy the world; devils want to conquer it.
 
-the Upper Planes or gained it during their descent remains an unanswered question.) Because they retain this capacity only in these forms, they often resist promotion into other forms. These female devils standoffishly view themselves as superior to those formed from the souls of the damned. The animosity they feel toward full-blown baatezu is reciprocal. Despite the orders of their superiors, this enmity occasionally breaks out into outright violence. At the same time, though, other devils envy, lust after, and idolize erinyes and their ilk. Young erinyes are the only true offspring raised in Baator. Their parents are fiercely protective of them and keep their colonies well hidden from interlopers.
+## FALLEN ANGELS
+
+Even a place as rigidly ordered as the Nine Hells is rife with exceptions and special cases. At the top of the list are the erinyes, a cadre of hideously beautiful, winged, elite devils that flutter slightly apart from their infernal brethren.
+
+Erinyes are the descendants of fallen angels that became corrupt and plummeted into Baator. Some of them fell with Asmodeus; others were corrupted in later eons. A few of these former angels still survive today as advanced pleasure devils.
+
+While all devils can mate with and impregnate mortals, only erinyes, pleasure devils, and unique female devils are capable of becoming pregnant. (Whether they possessed this ability in the Upper Planes or gained it during their descent remains an unanswered question.) Because they retain this capacity only in these forms, they often resist promotion into other forms.
+
+These female devils standoffishly view themselves as superior to those formed from the souls of the damned. The animosity they feel toward full-blown baatezu is reciprocal. Despite the orders of their superiors, this enmity occasionally breaks out into outright violence. At the same time, though, other devils envy, lust after, and idolize erinyes and their ilk.
+
+Young erinyes are the only true offspring raised in Baator. Their parents are fiercely protective of them and keep their colonies well hidden from interlopers.
 
 Demons act on impulse. Even those that harbor long-term ambitions are easily distracted from them. Devils think, scheme, think again, and finally take action when circumstances reach a point of maximum favorability.
 
@@ -669,23 +703,7 @@ Because slain devils rematerialize in Baator, killing a devil on the Material Pl
 
 The means used to track down targets of reprisals varies depending on the accessibility of the party’s home base. In an area thoroughly penetrated by diabolical agents, mortal pawns can conduct the necessary investigative work. But where the agents of evil fear to tread, devils must resort to supernatural methods of pursuit, including using specially trained hellcats to track enemies.
 
-Devils attack intelligently and in a coordinated fashion. In heavily good-dominated areas, they might strike from the shadows, attempting assassination by poisoning, booby-traps, or other covert means. More typically, they try to stage a very public assault on an inn where the PCs are staying or on their permanent headquarters. These retaliatory strikes typically
-
-| MASTERS OF | TORMENT | Upon |
-| --- | --- | --- |
-| Most groups prefer to<br>session to the imagination,<br>quantified. The rules<br>ine the screams emanating from behind the closed door of a session<br>torture chamber without<br>violent coercion. | leave the details of a<br>but the end results<br>provided here allow your<br>dwelling on the appalling | diabolical torture check<br>can still be has<br>group to imag- the<br>specifics of bonus, |
-| Torture is as much<br>is a physical act. Thus,<br>torturer must render a<br>controlled by the enemy. | a matter of theater and<br>to conduct a proper torture<br>victim utterly helpless in<br>A torture session of any | psychology as it demands.<br>session, a er’s<br>a location fully the<br>intensity takes the |
-| 1 hour to perform. |  |  |
-| During a torture<br>chooses the intensity | session, a devil administering<br>of the torture (see the table | the coercion amount<br>below). of<br>fully |
-| Intensity | Damage | conceivably |
-| Intimidating | Nil | sessions |
-| Painful | 1d4 |  |
-| Cruel | 1d6+1 | news |
-| Excruciating | 1d8+2 | upset |
-| Sadistic | 2d10+3 | to |
-| Indescribable<br> | 2d20+5 | ment |
-
-occur under cover of darkness, while targets are sleeping, because a fair fight is not the objective.
+Devils attack intelligently and in a coordinated fashion. In heavily good-dominated areas, they might strike from the shadows, attempting assassination by poisoning, booby-traps, or other covert means. More typically, they try to stage a very public assault on an inn where the PCs are staying or on their permanent headquarters. These retaliatory strikes typically occur under cover of darkness, while targets are sleeping, because a fair fight is not the objective.
 
 Such strikes are geared to attract plenty of attention because they serve a dual purpose—to gain vengeance on the PCs and serve as a deterrent to others who might consider interfering with a devil’s plans. Because they know that mortals are often more concerned for their loved ones’ safety than their own, devils cruelly target any noncombatant bystanders unlucky enough to be present at a reprisal attack. They happily slay the elderly, the infirm, and even children.
 
@@ -701,7 +719,30 @@ These retaliations continue only as long as they serve the purposes of the offen
 
 It is difficult to imagine why anyone would deal with devils when their motives are so clear. Regardless of their slippery words and cunning phrases, a devil has no camaraderie in
 
-completing the session, a devil attempts an Intimidate opposed by the victim’s Will saving throw. A victim that been helpless for fewer than 12 hours gains a +4 bonus on Will save. Furthermore, a victim who is subjected to a second fewer than 6 hours after the first gains an additional +4 since the shock has a desensitizing effect. On a failed save, the victim capitulates utterly to the torturer’s If unable to provide the correct answers to the torturquestions, the victim instead supplies whatever information interrogator seems to want to hear. A successful save allows victim to resist if desired. Regardless of the saving throw result, the victim takes the full of damage indicated on the table, based on the intensity the torture. Thus, devils that specialize in torture must caregauge the damage they deal to ensure that their victims can survive it. Some actually heal their victims between so that they can inflict renewed torments. Torture is an all-too-real part of the world that we see on the every night, so many players become understandably if their characters are imprisoned—much less subjected torture. Thus, a wise DM might wish to keep this sort of treatoffstage and confine its effects to NPCs.
+## MASTERS OF TORMENT
+
+Most groups prefer to leave the details of a diabolical torture session to the imagination, but the end results can still be quantified. The rules provided here allow your group to imagine the screams emanating from behind the closed door of a torture chamber without dwelling on the appalling specifics of violent coercion.
+
+Torture is as much a matter of theater and psychology as it is a physical act. Thus, to conduct a proper torture session, a torturer must render a victim utterly helpless in a location fully controlled by the enemy. A torture session of any intensity takes 1 hour to perform.
+
+During a torture session, a devil administering the coercion chooses the intensity of the torture (see the table below).
+
+| Intensity | Damage |
+| --- | --- |
+| Intimidating | Nil |
+| Painful | 1d4 |
+| Cruel | 1d6+1 |
+| Excruciating | 1d8+2 |
+| Sadistic | 2d10+3 |
+| Indescribable | 2d20+5 |
+
+Upon completing the session, a devil attempts an Intimidate check opposed by the victim’s Will saving throw. A victim that has been helpless for fewer than 12 hours gains a +4 bonus on the Will save. Furthermore, a victim who is subjected to a second session fewer than 6 hours after the first gains an additional +4 bonus, since the shock has a desensitizing effect.
+
+On a failed save, the victim capitulates utterly to the torturer’s demands. If unable to provide the correct answers to the torturer’s questions, the victim instead supplies whatever information the interrogator seems to want to hear. A successful save allows the victim to resist if desired.
+
+Regardless of the saving throw result, the victim takes the full amount of damage indicated on the table, based on the intensity of the torture. Thus, devils that specialize in torture must carefully gauge the damage they deal to ensure that their victims can conceivably survive it. Some actually heal their victims between sessions so that they can inflict renewed torments.
+
+Torture is an all-too-real part of the world that we see on the news every night, so many players become understandably upset if their characters are imprisoned—much less subjected to torture. Thus, a wise DM might wish to keep this sort of treatment offstage and confine its effects to NPCs.
 
 mind when it approaches a mortal. It offers no love and no respect—just a simple agenda of damnation.
 
@@ -861,55 +902,76 @@ contracts
 
 Damned souls wishing to dispute the terms of their Faustian must appear before the unforgiving baatezu justice Ashkult
 
-perform foul rites in honor of their infernal masters. During the day, cultists might lead ordinary lives, working shoulderto-shoulder with their fellow citizens, with no one the wiser about their nocturnal ventures. Most Asmodeus cultists use the organization as a stepping Every Lord of Hell except Bel has a cult. Small or large, widespread or working in isolated pockets, these mortal servants pose as much a threat to society as the devils themselves. The reason is simple: Though cultists believe they will somehow be exempt from the torment of other lawful evil souls, they realize that if found wanting, they stand to face the same fate as anyone else consigned to the Pit. Foes with nothing to lose are the most dangerous of all.
+perform foul rites in honor of their infernal masters. During the day, cultists might lead ordinary lives, working shoulderto-shoulder with their fellow citizens, with no one the wiser about their nocturnal ventures.
 
-Devil-worshiping cults serve as major vehicles for diabolical activities in the Material Plane. Any mortal cultists who willingly serve devils have by definition already consigned their souls to Baator. Even better, these deluded, glassy-eyed, and eminently expendable fanatics can be employed to advance Symbols of the Cult of Asmodeus include a clawed fist diabolical agendas on the Material Plane. Such schemes usually aim, with varying degrees of directness, to steer less overtly cooperative mortals to spiritual doom.
+Every Lord of Hell except Bel has a cult. Small or large, widespread or working in isolated pockets, these mortal servants pose as much a threat to society as the devils themselves. The reason is simple: Though cultists believe they will somehow be exempt from the torment of other lawful evil souls, they realize that if found wanting, they stand to face the same fate as anyone else consigned to the Pit. Foes with nothing to lose are the most dangerous of all.
+
+Devil-worshiping cults serve as major vehicles for diabolical activities in the Material Plane. Any mortal cultists who willingly serve devils have by definition already consigned their souls to Baator. Even better, these deluded, glassy-eyed, and eminently expendable fanatics can be employed to advance diabolical agendas on the Material Plane. Such schemes usually aim, with varying degrees of directness, to steer less overtly cooperative mortals to spiritual doom.
 
 Devils support two types of cults: revealed and hidden. These cult types are described below.
 
-Revealed Cults Revealed cults consist of worshipers who knowingly pay homage to one of the Lords of Hell—usually Asmodeus. The membership of such cults is primarily monstrous or humanoid. In societies where lawful evil alignments predominate, these cults typically operate openly. In societies dedicated to other alignments, even the so-called revealed cults keep their activities secret, revealing their true natures only to As might be expected for such treasure troves, Mammon’s their followers.
+Revealed Cults Revealed cults consist of worshipers who knowingly pay homage to one of the Lords of Hell—usually Asmodeus. The membership of such cults is primarily monstrous or humanoid. In societies where lawful evil alignments predominate, these cults typically operate openly. In societies dedicated to other alignments, even the so-called revealed cults keep their activities secret, revealing their true natures only to their followers.
 
-While Asmodeus unquestionably dominates the arena of revealed cults, all archdevils participate in a network of hidden Like Asmodeus cultists, acolytes of Mammon prosper by cults to bolster their yields of harvested souls.
+While Asmodeus unquestionably dominates the arena of revealed cults, all archdevils participate in a network of hidden cults to bolster their yields of harvested souls.
 
 The Revealed Cults of Hell, ranked from most to least influential, are described below.
 
-Cult of Asmodeus: By far the largest of the Baatorian Clerics of Mammon, often called covetors, wear gold-trimmed cults, the Cult of Asmodeus is the first choice of civilized
+Cult of Asmodeus: By far the largest of the Baatorian cults, the Cult of Asmodeus is the first choice of civilized devil worshipers everywhere. Though the cult claims some monstrous adherents, most of its sects are based in the towns and cities of humans, dwarves, elves, gnomes, and halflings. Most Asmodeus cultists use the organization as a stepping stone to wealth and power. Devoted to might and oppression, the cult functions as a sort of sinister mutual aid society. Members form secret alliances, employing their wealth and connections to bootstrap each other into positions of power. In cities and kingdoms thoroughly devoted to the worship of Asmodeus, all persons of ambition must join the cult to advance socially, politically, or economically. In areas hostile to the lawful evil alignment, a hidden cult (see page 28) might feed recruits into the sect proper. Temples are hidden in subterranean complexes beneath ideologically hostile cities, but they dominate the landscape in lawful evil settlements.
 
-## THE BAATOR DOMAIN
-
-Clerics of any archdevil can choose access to the Baator domain, 4 Deeper Darkness: Object sheds supernatural shadow in 60- described below, instead of the standard domain choices given in the cult descriptions. The Baator domain takes the place of both of the cleric’s normal domain choices. 5 Spell Resistance: Subject gains SR 12 + level.
-
-Requirement: Must be lawful evil.
-
-Granted Power (Su): You gain the ability to see perfectly in darkness of any kind, even that created by a deeper darkness spell. 6 Dominate Person: Controls humanoid telepathically. Add Bluff to your list of cleric class skills.
-
-|  | Baator Domain Spells 7 Repulsion: Creatures can’t approach you. |
-| --- | --- |
-| 1 | Bane: Enemies take –1 on attack rolls and saves against fear. Summon Monster VII: Calls extraplanar creature to fight<br>Disguise Self: Changes your appearance. for you.* |
-| 2 | Darkness: 20-ft. radius of supernatural shadow. 8 Demand: As sending, plus you can send suggestion.<br>Fox’s Cunning: Subject gains +4 to Intelligence for 1 minute/ Spell Turning: Reflect 1d4+6 spell levels back at caster.<br>level. 9 Imprisonment: Entombs subject beneath the earth. |
-| 3 | Detect Thoughts: Allows “listening” to surface thoughts. Summon Monster IX: Calls extraplanar creature to fight<br>Summon Monster III: Calls extraplanar creature to fight for you.*<br>for you.* * Lawful evil creatures only. |
-
-devil worshipers everywhere. Though the cult claims some monstrous adherents, most of its sects are based in the towns and cities of humans, dwarves, elves, gnomes, and halflings.
-
-stone to wealth and power. Devoted to might and oppression, the cult functions as a sort of sinister mutual aid society. Members form secret alliances, employing their wealth and connections to bootstrap each other into positions of power. In cities and kingdoms thoroughly devoted to the worship of Asmodeus, all persons of ambition must join the cult to advance socially, politically, or economically. In areas hostile to the lawful evil alignment, a hidden cult (see page 28) might feed recruits into the sect proper. Temples are hidden in subterranean complexes beneath ideologically hostile cities, but they dominate the landscape in lawful evil settlements.
-
-gripping a skull (popular in devil-dominated societies) and the more subtle ruby-tipped rod that Asmodeus uses as his emblem. The cult’s favored weapon is the heavy mace, and the domains available to its clerics are Diabolic (see page 100), Evil, and Law.
+Symbols of the Cult of Asmodeus include a clawed fist gripping a skull (popular in devil-dominated societies) and the more subtle ruby-tipped rod that Asmodeus uses as his emblem. The cult’s favored weapon is the heavy mace, and the domains available to its clerics are Diabolic (see page 100), Evil, and Law.
 
 Cult of Mammon: Enthusiastic practitioners of the sins of greed and lust flock to worship Mammon. His temples are ostentatious displays of obscene wealth that tower over the landscape. These lavishly appointed edifices, dripping with gems and precious metals, aren’t so much fortresses housing treasure as treasures shaped like fortresses. All implements within them, from altars to sacrificial knives, are made of gold and encrusted with precious gems.
 
-temples bristle with traps and are guarded by fearsome servitors, including dragons, beholders, and mind flayers.
+As might be expected for such treasure troves, Mammon’s temples bristle with traps and are guarded by fearsome servitors, including dragons, beholders, and mind flayers.
 
-carrying alliances made within the temple out into the wider world. In Mammon’s case, these alliances are primarily of a commercial nature.
+Like Asmodeus cultists, acolytes of Mammon prosper by carrying alliances made within the temple out into the wider world. In Mammon’s case, these alliances are primarily of a commercial nature.
 
-red robes and can choose from the domains of Diabolic (see
+Clerics of Mammon, often called covetors, wear gold-trimmed red robes and can choose from the domains of Diabolic (see
 
-ft. radius.
+## THE BAATOR DOMAIN
 
-Suggestion: Compels subject to follow stated course of action.
+Clerics of any archdevil can choose access to the Baator domain, described below, instead of the standard domain choices given in the cult descriptions. The Baator domain takes the place of both of the cleric’s normal domain choices.
 
-Summon Monster V: Calls extraplanar creature to fight for you.*
+Requirement: Must be lawful evil.
 
-Fox’s Cunning, Mass: As fox’s cunning, but affects one subject/level.
+Granted Power (Su): You gain the ability to see perfectly in darkness of any kind, even that created by a deeper darkness spell. Add Bluff to your list of cleric class skills.
+
+Baator Domain Spells
+
+| 1 | Bane: Enemies take –1 on attack rolls and saves against fear. |
+| --- | --- |
+|  | Disguise Self: Changes your appearance. |
+| 2 | Darkness: 20-ft. radius of supernatural shadow. |
+|  | Fox’s Cunning: Subject gains +4 to Intelligence for 1 minute/<br>level. |
+| 3 | Detect Thoughts: Allows “listening” to surface thoughts. |
+|  | Summon Monster III: Calls extraplanar creature to fight<br>for you.* |
+
+<table>
+<tr>
+<td>4</td>
+<td>Deeper Darkness: Object sheds supernatural shadow in 60-<br>ft. radius.<br>Suggestion: Compels subject to follow stated course of action.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Spell Resistance: Subject gains SR 12 + level.<br>Summon Monster V: Calls extraplanar creature to fight for<br>you.*</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Dominate Person: Controls humanoid telepathically.<br>Fox’s Cunning, Mass: As fox’s cunning, but affects one<br>subject/level.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Repulsion: Creatures can’t approach you.<br>Summon Monster VII: Calls extraplanar creature to fight<br>for you.*</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Demand: As sending, plus you can send suggestion.<br>Spell Turning: Reflect 1d4+6 spell levels back at caster.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Imprisonment: Entombs subject beneath the earth.<br>Summon Monster IX: Calls extraplanar creature to fight<br>for you.*</td>
+</tr>
+</table>
 
 page 100), Evil, and Trickery. Mammon’s unholy symbol is a medallion-sized coin emblazoned with his snake-bodied image. His followers favor the short spear as a weapon.
 
@@ -945,39 +1007,41 @@ In a few rare cases, an exceptionally evil person might receive an automatic pro
 
 materials, and its worshipers are a motley group of outcasts, malcontents, and exiles.
 
-Clerics of Fierna favor the scimitar and can choose from the Evil, Fire, and Trickery domains. Fierna’s symbol is identical Cult leaders, called hellfire masters or hellfire stewards, to Belial’s.
+Clerics of Fierna favor the scimitar and can choose from the Evil, Fire, and Trickery domains. Fierna’s symbol is identical to Belial’s.
 
-Cult of Glasya: Cultists of Glasya, the seductive, recently elevated daughter of Asmodeus, operate bordellos and brothels as fronts for their temples. They tend to cluster in Cult of Bel: Bel has yet to establish a cult. He remains areas of political unrest, where nations teeter on the verge of wholesale conversion to lawful evil. Glasya has also shown an interest in societies that uphold traditional gender roles. In such places, her cultists recruit the mothers, daughters, and His clerics favor the greatsword and can choose from the consorts of mighty men and teach them to how to become the power behind the throne.
+Cult of Glasya: Cultists of Glasya, the seductive, recently elevated daughter of Asmodeus, operate bordellos and brothels as fronts for their temples. They tend to cluster in areas of political unrest, where nations teeter on the verge of wholesale conversion to lawful evil. Glasya has also shown an interest in societies that uphold traditional gender roles. In such places, her cultists recruit the mothers, daughters, and consorts of mighty men and teach them to how to become the power behind the throne.
 
-Glasya’s clerics can choose from the Diabolic (see page 100), Hidden Cults Evil, and Trickery domains. (DMs using Spell Compendium can substitute the Domination domain described on page 273 of that book for Diabolic.) As a weapon, they favor the scourge, which is not only Glasya’s preferred weapon, but also, in a copper-colored representation, her holy symbol.
+Glasya’s clerics can choose from the Diabolic (see page 100), Evil, and Trickery domains. (DMs using Spell Compendium can substitute the Domination domain described on page 273 of that book for Diabolic.) As a weapon, they favor the scourge, which is not only Glasya’s preferred weapon, but also, in a copper-colored representation, her holy symbol.
 
-Cult of Levistus: Followers of the frozen, vengeful Archduke Levistus seem more like swashbuckling bravos than dour priests of evil. They generally pursue agendas of Typically a hidden cult targets particular alignments— vengeance and betrayal so dreadful that bards sing of their actions for generations to come.
+Cult of Levistus: Followers of the frozen, vengeful Archduke Levistus seem more like swashbuckling bravos than dour priests of evil. They generally pursue agendas of vengeance and betrayal so dreadful that bards sing of their actions for generations to come.
 
 Known as bladereavers, Levistus’s clerics lead solitary, nomadic existences and worship at portable shrines. They wield his weapon of choice, the rapier, and have access to the Cold, Evil, Trickery, and War domains. The holy symbol of Levistus is an iron cauldron in which chunks of ice are melted for rituals.
 
-Cult of Mephistopheles: Until recently, the subtle, fiery Mephistopheles operated cults for Asmodeus as part of his vassalage to the greatest of the archdukes. Now Mephistopheles is slowly relinquishing these subcontracted duties to build a peculiar cult of his own that promises its members control of hellfire—a relatively new magical substance of his design. This sect, which does not restrict its membership to Surprisingly few cultists turn away from devil worship at lawful evil adherents, has hidden cult aspects because it’s as much a soul-harvesting operation as a means of entrenching diabolical power in the Material Plane.
+Cult of Mephistopheles: Until recently, the subtle, fiery Mephistopheles operated cults for Asmodeus as part of his vassalage to the greatest of the archdukes. Now Mephistopheles is slowly relinquishing these subcontracted duties to build a peculiar cult of his own that promises its members control of hellfire—a relatively new magical substance of his design. This sect, which does not restrict its membership to lawful evil adherents, has hidden cult aspects because it’s as much a soul-harvesting operation as a means of entrenching diabolical power in the Material Plane.
 
-Temples to Mephistopheles feature massive fire pits in which sacrificial victims are burned alive. Favored initiates are granted access to the spells hellfire and hellfire storm (see Chapter 3) in exchange for the performance of corrupt or
+Temples to Mephistopheles feature massive fire pits in which sacrificial victims are burned alive. Favored initiates are granted access to the spells hellfire and hellfire storm (see Chapter 3) in exchange for the performance of corrupt or obeisant acts (see Corrupt Acts, page 30). They can use these spells regardless of class and at a level predetermined by the corrupting cleric.
+
+Cult leaders, called hellfire masters or hellfire stewards, favor the ranseur as a weapon and have access to the Diabolic (see page 100), Evil, and Fire domains. The symbol of Mephistopheles is a flame rendered in copper and gold.
+
+Cult of Bel: Bel has yet to establish a cult. He remains more interested in advancing Baator’s agenda in the Blood War than in complicated intrigues outside of the Nine Hells. A few warriors here and there still worship him.
+
+His clerics favor the greatsword and can choose from the Destruction, Strength, and War domains.
+
+Hidden Cults Only the highest-ranking leaders of a hidden cult realize that their religious fervor is devoted to diabolical ends. Most of the members know only that great secrets await the most dedicated followers of their small, exclusive sect. A revealed cult organizes mortals who are already among the damned to further infernal power; hidden cults exist to corrupt currently untainted souls.
+
+Typically a hidden cult targets particular alignments— especially lawful good—for recruiting. Clerics, paladins, and others with access to evil-detecting magic are carefully screened out of the membership, so that they never get the chance to examine the cult’s artifacts, inner sanctums, or leaders. As lay people move up through the hierarchy to greater degrees of responsibility, cult leaders attempt to pervert their beliefs gradually. At the same time, they’re encouraged to recruit friends, family members, business associates, and others of influence within the community. When favored hidden cultists finally ascend to the cult’s inner circle, they attend a grand ceremony at which the truth is finally revealed. Typically, such a ceremony involves a sacrifice made on a terrible altar, after which a slavering greater devil appears and lays eternal claim to the new initiate’s soul.
+
+Surprisingly few cultists turn away from devil worship at this point. Why bother, after the devil explains—falsely—that the new initiate is already beyond redemption? More important, the cultist has already invested so much in the process, and been so carefully corrupted along the way, that she usually feels she can’t turn back. Those few who do openly turn on their supposed new masters are killed, either on the spot or later, after their wavering loyalties become apparent.
 
 ## THE INFERNAL TONGUE
 
-Devils speak and write Infernal, a painfully rigorous language that formed spontaneously on Asmodeus’s stern lips when he landed at the bottom of the Pit. Best pronounced with a forked or wriggling tongue, Infernal uses a mathematically rigid grammar. Only one correct way exists to construct any given statement in Infernal. Thus, devils are quick to mock nonnative speakers. Except when in disguise, they find the urge to correct errors in spoken or written Infernal nearly impossible to resist. The language’s alphabet uses thirty-three geometric glyphs composed entirely of straight lines, plus a second character set for numbers and mathematical symbols. It is an ideal language
+Devils speak and write Infernal, a painfully rigorous language that formed spontaneously on Asmodeus’s stern lips when he landed at the bottom of the Pit. Best pronounced with a forked or wriggling tongue, Infernal uses a mathematically rigid grammar. Only one correct way exists to construct any given statement in Infernal. Thus, devils are quick to mock nonnative speakers. Except when in disguise, they find the urge to correct errors in spoken or written Infernal nearly impossible to resist.
 
-obeisant acts (see Corrupt Acts, page 30). They can use these spells regardless of class and at a level predetermined by the corrupting cleric.
+The language’s alphabet uses thirty-three geometric glyphs composed entirely of straight lines, plus a second character set for numbers and mathematical symbols. It is an ideal language for accounting and recordkeeping, but a poor one for philosophy or poetry.
 
-favor the ranseur as a weapon and have access to the Diabolic (see page 100), Evil, and Fire domains. The symbol of Mephistopheles is a flame rendered in copper and gold.
+Demons, who have little interest in the written word, use a devolved form of the Infernal alphabet. Devils can’t look at the demented scrawlings of such beings without wincing at the degradation that their fine, logical script has suffered at the claws of demonkind.
 
-more interested in advancing Baator’s agenda in the Blood War than in complicated intrigues outside of the Nine Hells. A few warriors here and there still worship him.
-
-Destruction, Strength, and War domains.
-
-Only the highest-ranking leaders of a hidden cult realize that their religious fervor is devoted to diabolical ends. Most of the members know only that great secrets await the most dedicated followers of their small, exclusive sect. A revealed cult organizes mortals who are already among the damned to further infernal power; hidden cults exist to corrupt currently untainted souls.
-
-especially lawful good—for recruiting. Clerics, paladins, and others with access to evil-detecting magic are carefully screened out of the membership, so that they never get the chance to examine the cult’s artifacts, inner sanctums, or leaders. As lay people move up through the hierarchy to greater degrees of responsibility, cult leaders attempt to pervert their beliefs gradually. At the same time, they’re encouraged to recruit friends, family members, business associates, and others of influence within the community. When favored hidden cultists finally ascend to the cult’s inner circle, they attend a grand ceremony at which the truth is finally revealed. Typically, such a ceremony involves a sacrifice made on a terrible altar, after which a slavering greater devil appears and lays eternal claim to the new initiate’s soul.
-
-this point. Why bother, after the devil explains—falsely—that the new initiate is already beyond redemption? More important, the cultist has already invested so much in the process, and been so carefully corrupted along the way, that she usually feels she can’t turn back. Those few who do openly turn on their supposed new masters are killed, either on the spot or later, after their wavering loyalties become apparent.
-
-for accounting and recordkeeping, but a poor one for philosophy or poetry. Demons, who have little interest in the written word, use a devolved form of the Infernal alphabet. Devils can’t look at the demented scrawlings of such beings without wincing at the degradation that their fine, logical script has suffered at the claws of demonkind. The Lords of the Nine, the Dark Eight, and most unique devils also speak an archaic form of Infernal known as Mabrahoring (High Infernal). This rarefied tongue is rarely spoken outside the citadels of Baator. Only unique devils can learn and speak this language. Other creatures are incapable of learning it, though magic such as comprehend languages can decipher it as normal.
+The Lords of the Nine, the Dark Eight, and most unique devils also speak an archaic form of Infernal known as Mabrahoring (High Infernal). This rarefied tongue is rarely spoken outside the citadels of Baator. Only unique devils can learn and speak this language. Other creatures are incapable of learning it, though magic such as comprehend languages can decipher it as normal.
 
 Adherents of a hidden cult do not progress as clerics until they reach the final initiation. At this point, in a ritual of exceptional sadism and gruesomeness, those with enough experience points gain a cleric level.
 
@@ -1088,37 +1152,39 @@ members with vows of loyalty and secrecy. Groups such as the Knights of the Chal
 
 Characters who vow to fight devils are choosing to deal with those opponents above all others. Certainly goblins and their ilk might be evil, but they are just pawns. A devilhunting character instead scours the land for infernal agents, destroying cults, wicked conjurers, and devils whenever possible. As an optional rule for groups using Book of Exalted Deeds, any character who takes the Sacred Vow feat and commits her life to fighting devils gains a +1 bonus on attack rolls and damage rolls against lawful evil outsiders.
 
-Atonement A single rash act can lead an otherwise virtuous character to disgrace. Indeed, some adventurers get caught in situations in which someone suffers no matter which choice they make. Occasionally, a character simply gives in to temptation to sate Power some secret lust or appease an ambitious craving for power. Sometimes guilt overwhelms these characters; other times they become caught in their misdeeds and must face other significant consequences, such as a loss of power or status. From the moment of their fall, these characters face a hard choice. Should they continue on the path of corruption and become that which they detest, or struggle against the evil to torture unfairly, but most work on mortals directly, ferreting out their weaknesses and presenting temptations that specifically target a given mortal’s character flaws. Most of the time they succeed, but the possibility of failure drives them to distraction. When a mortal resists their offers, devils can lose their charm and become spiteful, vengeful, and malevolent. Some even seek to harm others around the resistant mortal to make his life more difficult.
+Atonement A single rash act can lead an otherwise virtuous character to disgrace. Indeed, some adventurers get caught in situations in which someone suffers no matter which choice they make. Occasionally, a character simply gives in to temptation to sate some secret lust or appease an ambitious craving for power. Sometimes guilt overwhelms these characters; other times they become caught in their misdeeds and must face other significant consequences, such as a loss of power or status. From the moment of their fall, these characters face a hard choice. Should they continue on the path of corruption and become that which they detest, or struggle against the evil that seeks to destroy them?
 
-| that seeks to destroy them? | hoping to recover some powerful artifact | or relic |
-| --- | --- | --- |
-| Fallen paladins, disgraced clerics, and antiheroes all have<br>cause to seek redemption. Those wishing to strive for expiation<br>can choose no better path than taking the fight to the devils<br>themselves. By doing so, they might someday restore their places<br>as the champions of their gods, churches, or organizations. | infernal stronghold. |  |
-|  | Hells. Thus, characters who fight devils for | no reason |
-| Revenge | than greed risk attracting the attention of | demonic |
-| Baatezu claim souls in a variety of ways. Some purchase<br>stolen souls from night hags and bring them back to Baator<br> | that might very well wish to enlist their<br>attention almost always ends in tragedy.<br>time. More important, the caster can use | aid directly.<br>objects that |
-| GETTING RID OF A DEVIL | find distasteful to make the spell harder to | resist. The |
-| As extraplanar creatures, devils are subject to a subset of abjura-<br>tion spells, of which dismissal and the more potent banishment<br>are the most common. Although dismissal works well against caster level and the spell’s save DC. Bonuses from these items<br>a single creature, banishment can remove several devils at a | table offers a selection of objects and substances<br>can incorporate into a banishment spell to<br>are cumulative. | that<br>increase his |
-| Banishment Modifiers | Caster Level Check |  |
-| Item or Substance | to Overcome SR | Save DC |
-| Silver holy symbol of a good-aligned deity | +1 | +2 |
-| Good spell components (Book of Exalted Deeds 37) | +1 | +2 |
-| Holy water | +1 | +2 |
-| Silver weapon | +1 | +2 |
-| Good-aligned weapon | +1 | +2 |
-| Angel feather freely given | +1 | +2 |
-| On hallowed ground | +1 | +2 |
-| Angel radiance (Book of Exalted Deeds 37) | +2 | +3 |
-| Relic (Book of Exalted Deeds 36) | +2 | +4 |
-| Channeling a celestial (Book of Exalted Deeds 23) | +2 | +4 |
-| Magic relic of a good-aligned deity (Complete Divine 91)<br> | +3 | +6 |
+Fallen paladins, disgraced clerics, and antiheroes all have cause to seek redemption. Those wishing to strive for expiation can choose no better path than taking the fight to the devils themselves. By doing so, they might someday restore their places as the champions of their gods, churches, or organizations.
 
-If a character or his loved one has been manipulated or harmed by a vengeful devil, he might choose to fight baatezu for revenge. Such a character generally hates devils and wants nothing less than to destroy them all. A character operating on the basis of revenge might mount a personal crusade or assemble a sprawling army to march into Baator and free lost souls that have been unjustly
+Revenge Baatezu claim souls in a variety of ways. Some purchase stolen souls from night hags and bring them back to Baator to torture unfairly, but most work on mortals directly, ferreting out their weaknesses and presenting temptations that specifically target a given mortal’s character flaws. Most of the time they succeed, but the possibility of failure drives them to distraction. When a mortal resists their offers, devils can lose their charm and become spiteful, vengeful, and malevolent. Some even seek to harm others around the resistant mortal to make his life more difficult.
 
-Devils wield incredible power. As members of a truly ancient race, they know many of the great secrets of the planes, including forbidden lore, potent spells, and the locations of ancient relics. Thus, some adventurers fight devils to gain power. Heedless of the dangers, they seek out and destroy devil-worshiping cults, thwart fiendish plots, and even mount expeditions to the Nine Hells,
+If a character or his loved one has been manipulated or harmed by a vengeful devil, he might choose to fight baatezu for revenge. Such a character generally hates devils and wants nothing less than to destroy them all. A character operating on the basis of revenge might mount a personal crusade or assemble a sprawling army to march into Baator and free lost souls that have been unjustly stolen. Occasionally, a character even offers up his own soul to free someone he knows has been wrongly confined to Baator, then commits himself to battling devils for the rest of his days in the hope of gaining salvation through good works.
 
-Characters who fight devils for power indirectly serve both the cause of good and the cause of demonkind. After all, stealing infernal artifacts and weakening diabolical defenses indirectly helps the demonic armies trying to seize the Nine
+Power Devils wield incredible power. As members of a truly ancient race, they know many of the great secrets of the planes, including forbidden lore, potent spells, and the locations of ancient relics. Thus, some adventurers fight devils to gain power. Heedless of the dangers, they seek out and destroy devil-worshiping cults, thwart fiendish plots, and even mount expeditions to the Nine Hells, hoping to recover some powerful artifact or relic from an infernal stronghold.
 
-stolen. Occasionally, a character even offers up his own soul to free someone he knows has been wrongly confined to Baator, then commits himself to battling devils for the rest of his days in the hope of gaining salvation through good works.
+Characters who fight devils for power indirectly serve both the cause of good and the cause of demonkind. After all, stealing infernal artifacts and weakening diabolical defenses indirectly helps the demonic armies trying to seize the Nine Hells. Thus, characters who fight devils for no reason other than greed risk attracting the attention of demonic agencies that might very well wish to enlist their aid directly. Such attention almost always ends in tragedy.
+
+## GETTING RID OF A DEVIL
+
+As extraplanar creatures, devils are subject to a subset of abjuration spells, of which dismissal and the more potent banishment are the most common. Although dismissal works well against a single creature, banishment can remove several devils at a
+
+Banishment Modifiers Item or Substance Silver holy symbol of a good-aligned deity Good spell components (Book of Exalted Deeds 37) Holy water Silver weapon Good-aligned weapon Angel feather freely given On hallowed ground Angel radiance (Book of Exalted Deeds 37) Relic (Book of Exalted Deeds 36) Channeling a celestial (Book of Exalted Deeds 23) Magic relic of a good-aligned deity (Complete Divine 91) time. More important, the caster can use objects that devils find distasteful to make the spell harder to resist. The following table offers a selection of objects and substances that a caster can incorporate into a banishment spell to increase his effective caster level and the spell’s save DC. Bonuses from these items are cumulative.
+
+Caster Level Check
+
+| to Overcome SR | Save DC |
+| --- | --- |
+| +1 | +2 |
+| +1 | +2 |
+| +1 | +2 |
+| +1 | +2 |
+| +1 | +2 |
+| +1 | +2 |
+| +1 | +2 |
+| +2 | +3 |
+| +2 | +4 |
+| +2 | +4 |
+| +3 | +6 |
 
 he nine layers of Baator are arranged atop one another in a funnel-shaped stack, with the largest layer (Avernus) on top, and the smallest (Nessus) on the bottom. Diabolical scholars speculate that the layers exist in a featureless void of pure law and malice, but such an outer region is undetectable from anywhere within Baator. Each of the layers has its own sky, through which the layer above (if any) can be seen as a dim and distant shadow. Access points, such as the cascading River Styx between Cania and Nessus, are sometimes visible, but otherwise each layer functions independently of the rest and even has its own unique climate conditions. In fact, most exhibit strange magical weather effects that make the most extreme Material Plane weather conditions seem mild by comparison.
 
@@ -1134,71 +1200,89 @@ Despite Baator’s perils and generally unwelcoming nature, a few mortals do mak
 
 In truth, any mortal who proves sufficiently useful can find a place in Baator, since devils—though irrevocably evil—tend to refrain from mindless destruction. Furthermore, the plane is perhaps the best place to find safety from good-aligned enemies. Thus, for example, a cabal of evil wizards being hunted on the Material Plane might provide the devils with useful spells and magic items in return for safe harbor within the bounds of Baator.
 
-Layer 1: Avernus In a way, Bel’s position is more secure than those of his The entryway to Baator seethes with danger. Devil armies muster on Avernus’s stony wasteland, and its primary waterway, the River Styx, robs intelligent creatures of their identities within moments of exposure. Other pools and rivers run thick with the blood shed in a million battles, ready to claim the lives of any who slip from their rocky, gore-slicked banks. Fireballs careen through the atmosphere, ROLEPLAYING BEL randomly incinerating those who are not immune to their effects. Toothy mountains loom on every side, offering fatal obstacles to those unwise enough to scale them, and sharp edges of crystalline rock tear at flesh and clothing. A realist at heart, Bel knows that demonkind is infinite and Blood and viscera coat the entire surface of Avernus. That lump underfoot might be a rock, or it could be a stray bit of bone or horn ripped from the body of a devil or a demon. Although Bel, archduke and chief general of the Nine Hells, does his best to fight his battles against demonkind in enemy territory, his layer is invaded by tanar’ri on a regular basis. He has pushed them back after every incursion, but only after his territory has been spattered afresh with gore.
+# Layer 1: Avernus
+
+The entryway to Baator seethes with danger. Devil armies muster on Avernus’s stony wasteland, and its primary waterway, the River Styx, robs intelligent creatures of their identities within moments of exposure. Other pools and rivers run thick with the blood shed in a million battles, ready to claim the lives of any who slip from their rocky, gore-slicked banks. Fireballs careen through the atmosphere, randomly incinerating those who are not immune to their effects. Toothy mountains loom on every side, offering fatal obstacles to those unwise enough to scale them, and sharp edges of crystalline rock tear at flesh and clothing.
+
+Blood and viscera coat the entire surface of Avernus. That lump underfoot might be a rock, or it could be a stray bit of bone or horn ripped from the body of a devil or a demon. Although Bel, archduke and chief general of the Nine Hells, does his best to fight his battles against demonkind in enemy territory, his layer is invaded by tanar’ri on a regular basis. He has pushed them back after every incursion, but only after his territory has been spattered afresh with gore.
 
 # THE LORD OF AVERNUS
 
 Bel rose through the ranks from a quivering, mindless lemure to full pit fiend status. He led the diabolical armies against the demons and, through a combination of guile and power, smeared himself over and over in bloody glory. At long last, he was elevated by Asmodeus to Lord of the First, displacing an archduke called Zariel.
 
-Bel is an inspiration to all devilkind. Every devil in Baator DUKES OF AVERNUS wants to do as he did, then kill him and take his place.
+Bel is an inspiration to all devilkind. Every devil in Baator wants to do as he did, then kill him and take his place.
 
-The archduke does not concern himself much with diabolical politics, since his duties as commander of the diabolical armies fighting the Blood War keep him well occupied. An
+The archduke does not concern himself much with diabolical politics, since his duties as commander of the diabolical armies fighting the Blood War keep him well occupied. An arrangement dictated by Asmodeus decrees that the other archdukes must pay Bel in soldiers, equipment, and souls for his martial efforts on behalf of all Baator. As long as Bel keeps his flaring red nose out of their affairs and his attention fixed on victories against the tanar’ri, his peers are almost happy to fulfill the terms of this bargain. Though they look down on Bel as a pretender, they appreciate his successes and are glad that they don’t have to lead their own troops into battle, as they did eons ago.
 
-## FORGED PAPERS
+In a way, Bel’s position is more secure than those of his colleagues. The Dark Eight—the pit fiend generals that command the diabolical armies—hold Bel in high esteem and thus are unlikely to try to unseat him. As long as he keeps winning engagements, they continue to support him loyally and enthusiastically. Bel’s goal, then, is to manage the devils’ participation in the Blood War successfully.
 
-Astute hellwalkers can acquire good-quality letters of transit drafted by specialists, but forgers who are intimately familiar with the paperwork of the Nine Hells are difficult to find. Usually former cultists or fiendish exiles from Baator, they’re always marked individuals who are avidly hunted by squadrons of bone devils. Their justifiable paranoia prompts them to deal through trusted go-betweens. Making contact with a qualified forger requires at least a DC 25 Gather Information check, though the DC increases in isolated or devil-haunted locations. A forged document that allows short-term travel between two points in Baator, with legal paths laid out in an attached map, sells for 2,000 gp per person named within it. For unlimited access
-
-arrangement dictated by Asmodeus decrees that the other archdukes must pay Bel in soldiers, equipment, and souls for his martial efforts on behalf of all Baator. As long as Bel keeps his flaring red nose out of their affairs and his attention fixed on victories against the tanar’ri, his peers are almost happy to fulfill the terms of this bargain. Though they look down on Bel as a pretender, they appreciate his successes and are glad that they don’t have to lead their own troops into battle, as they did eons ago.
-
-colleagues. The Dark Eight—the pit fiend generals that command the diabolical armies—hold Bel in high esteem and thus are unlikely to try to unseat him. As long as he keeps winning engagements, they continue to support him loyally and enthusiastically. Bel’s goal, then, is to manage the devils’ participation in the Blood War successfully.
+## ROLEPLAYING BEL
 
 Bel is a cool, calculating military genius, as well as a careful plotter of risks and rewards. Despite his calm demeanor, however, he can display flashes of volcanic rage when he’s thwarted.
 
-at best he can hope to do no more than contain the tanar’ri. Every day they’re held at bay is a victory for him, so Bel is willing to take any useful help he can get—even from mortals. If adventurers approach him with a credible offer to fight the demon horde, he gives them an honest hearing and might agree to provide aid and protection in return for services rendered. Allies who continue to deliver for him might be rewarded with letters of safe passage, treasure, or information.
+A realist at heart, Bel knows that demonkind is infinite and at best he can hope to do no more than contain the tanar’ri. Every day they’re held at bay is a victory for him, so Bel is willing to take any useful help he can get—even from mortals. If adventurers approach him with a credible offer to fight the demon horde, he gives them an honest hearing and might agree to provide aid and protection in return for services rendered. Allies who continue to deliver for him might be rewarded with letters of safe passage, treasure, or information.
 
 Bel is difficult to fool, but he can prove a reliable ally if treated with respect. Though he’s as enthusiastic about corruption and torture as any other devil, he doesn’t try to corrupt the souls of demonstrably useful adventurers. However, simply spending time with him and doing his bidding can lead all but the most stalwart of souls astray without any conscious effort on Bel’s part.
 
+# DUKES OF AVERNUS
+
 Avernus has no actual dukes. The cruelly magnificent pit fiends known as the Dark Eight play much the same role, though they eschew the title of duke, preferring the rank of general.
 
-within an entire layer or divine realm, adventurers can expect to pay 8,000 gp each. A letter granting access to all of Baator (except Nessus) begins at 16,000 gp per person. Adventurers traveling to the Nine Hells on quests for powerful patrons might have papers supplied to them as part of the mission. The unseen forger who supplies the necessary papers has a total Forgery modifier of 1d12+6. In all cases, you as DM secretly determine the quality of the forgery. Assume that the forger takes 10 on his check to draft the documents. Diabolical secret policemen always have skill ranks in Forgery so that they can detect false papers. If this skill does not appear in a given creature’s standard skill list, swap out other skills to give the devil at least 5 ranks, and treat Forgery as a class skill for that devil.
+## FORGED PAPERS
+
+Astute hellwalkers can acquire good-quality letters of transit drafted by specialists, but forgers who are intimately familiar with the paperwork of the Nine Hells are difficult to find. Usually former cultists or fiendish exiles from Baator, they’re always marked individuals who are avidly hunted by squadrons of bone devils.
+
+Their justifiable paranoia prompts them to deal through trusted go-betweens. Making contact with a qualified forger requires at least a DC 25 Gather Information check, though the DC increases in isolated or devil-haunted locations. A forged document that allows short-term travel between two points in Baator, with legal paths laid out in an attached map, sells for 2,000 gp per person named within it. For unlimited access within an entire layer or divine realm, adventurers can expect to pay 8,000 gp each. A letter granting access to all of Baator (except Nessus) begins at 16,000 gp per person. Adventurers traveling to the Nine Hells on quests for powerful patrons might have papers supplied to them as part of the mission.
+
+The unseen forger who supplies the necessary papers has a total Forgery modifier of 1d12+6. In all cases, you as DM secretly determine the quality of the forgery. Assume that the forger takes 10 on his check to draft the documents.
+
+Diabolical secret policemen always have skill ranks in Forgery so that they can detect false papers. If this skill does not appear in a given creature’s standard skill list, swap out other skills to give the devil at least 5 ranks, and treat Forgery as a class skill for that devil.
 
 ## THE DARK EIGHT
 
-Legend holds that the Dark Eight have been leading troops against the demons in the Blood War for eons, but any character who makes a successful DC 25 Knowledge (the planes) check recognizes this claim as just another diabolical deception. Members of the Dark Eight die quite regularly—either on the battlefield or as the result of internecine struggle. The other Sometimes outcast dukes lure mortals to Baator in hopes members of the Dark Eight conceal this fact by quickly finding replacements for deceased generals. Each new pit fiend takes on the name of the old and reshapes its appearance as needed to pass for its predecessor. This bit of deception helps maintain the fiction of a cadre of immortal commanders who are unquestionably united in the struggle against demonkind.
+Legend holds that the Dark Eight have been leading troops against the demons in the Blood War for eons, but any character who makes a successful DC 25 Knowledge (the planes) check recognizes this claim as just another diabolical deception. Members of the Dark Eight die quite regularly—either on the battlefield or as the result of internecine struggle. The other members of the Dark Eight conceal this fact by quickly finding replacements for deceased generals. Each new pit fiend takes on the name of the old and reshapes its appearance as needed to pass for its predecessor. This bit of deception helps maintain the fiction of a cadre of immortal commanders who are unquestionably united in the struggle against demonkind.
 
-In truth, the deceptively calm Baalzephon is the only founding member of the Dark Eight who survives today. The latest addition to the crew is a restless pit fiend who has taken on the mantle of Furcas. Other generals include the thundering Zimimar, the cold-hearted Zaebos, and the RESIDENT DEVILS haughty and contemptuous Dagos. Zapan is reviled by all for his fawning demeanor when dealing with archdukes and deities, and Corin paces endlessly in his chambers, fretting over reams of intelligence reports and always predicting the worst. Though he commands the armies of Archduchess Fierna, the magic-obsessed Pearza has recently been cozying up to Mephistopheles because he is intrigued by the possibilities Furthermore, in its capacity as the entry point to Baator of his ongoing research into a new kind of fire magic.
+In truth, the deceptively calm Baalzephon is the only founding member of the Dark Eight who survives today. The latest addition to the crew is a restless pit fiend who has taken on the mantle of Furcas. Other generals include the thundering Zimimar, the cold-hearted Zaebos, and the haughty and contemptuous Dagos. Zapan is reviled by all for his fawning demeanor when dealing with archdukes and deities, and Corin paces endlessly in his chambers, fretting over reams of intelligence reports and always predicting the worst. Though he commands the armies of Archduchess Fierna, the magic-obsessed Pearza has recently been cozying up to Mephistopheles because he is intrigued by the possibilities of his ongoing research into a new kind of fire magic.
 
 # UNIQUE DEVILS
 
-The only unique devils in the hierarchy of the Nine Hells who make their home in Avernus are Amduscias and Malphas, both of whom are servitors of Tiamat. OTHER DENIZENS
+The only unique devils in the hierarchy of the Nine Hells who make their home in Avernus are Amduscias and Malphas, both of whom are servitors of Tiamat.
 
 # OUTCAST DEVILS
 
-Avernus is home to the outcasts of Baator, also known as “the rabble of devilkin.” Few lesser devils survive more than a few moments as outcasts, so this group is composed almost exclusively of unique devils who are the equals of any duke. IMPORTANT LOCATIONS Outcasts of note residing in Avernus include Amon, Armaros, Azazel, Bist, Cahor, Caim, Dagon, Duskur, Herodias, Kochbiel, Malarea, Moloch, Nergal, Nisroch, and Rumjal. Some outcast devils, such as Azazel and Dagon, have been stripped THE BRONZE CITADEL of their original names to reduce the chances that they will be summoned to the Material Plane. If this punishment does not suffice, as was the case with Azazel, any Lord of the Nine can forcibly assign the planar commitment trait (see sidebar, page 37) to an outcast devil.
+Avernus is home to the outcasts of Baator, also known as “the rabble of devilkin.” Few lesser devils survive more than a few moments as outcasts, so this group is composed almost exclusively of unique devils who are the equals of any duke. Outcasts of note residing in Avernus include Amon, Armaros, Azazel, Bist, Cahor, Caim, Dagon, Duskur, Herodias, Kochbiel, Malarea, Moloch, Nergal, Nisroch, and Rumjal. Some outcast devils, such as Azazel and Dagon, have been stripped of their original names to reduce the chances that they will be summoned to the Material Plane. If this punishment does not suffice, as was the case with Azazel, any Lord of the Nine can forcibly assign the planar commitment trait (see sidebar, page 37) to an outcast devil.
 
-Treacherous and scheming, the outcast dukes constantly The fortress is surrounded by fourteen concentric rings, each seek ways to either reclaim their former positions in the ranks
+Treacherous and scheming, the outcast dukes constantly seek ways to either reclaim their former positions in the ranks of the Nine Hells or to destroy and displace the current order. To further their plans, these outcasts often try to manipulate both mortals and other devils. Because their powers remain intact, the outcasts can be ferocious enemies or useful allies. Either way, they serve as important pawns between feuding archdukes and dukes.
+
+Sometimes outcast dukes lure mortals to Baator in hopes of using them as weapons against their foes. For example, a heroic paladin might find a map of a certain section of Baator that was placed on the Material Plane by an outcast duke. The map conveniently allows the paladin and his friends to sneak into a duke’s fortress and slay him—or at least disrupt his efforts. A mortal unwittingly caught between two devils in this way might discover that his actions lead to a far greater evil than the one he sought to destroy.
+
+# RESIDENT DEVILS
+
+Because it serves as the staging area for the Blood War, Avernus bristles with warrior devils of all description, from expendable lemure foot soldiers to the mightiest pit fiends. Since Tiamat’s realm is also located on this layer, legions of abishai, which maintain an ancient affiliation with the dragon queen, reside here as well.
+
+Furthermore, in its capacity as the entry point to Baator for damned souls, Avernus is inhabited by devils serving not only Bel but all the other archdukes as well. These functionaries range from barbazu soul handlers to imp and spinagon messengers.
+
+# OTHER DENIZENS
+
+In the core D&D campaign setting, the realms of the patron deities of kobolds and evil dragons all lie within the bounds of Avernus. Fiendish versions of their various mortal worshipers might be found outside the boundaries of those realms.
+
+# IMPORTANT LOCATIONS
+
+The famous sites within Avernus mark its function as Baator’s entry point.
+
+## THE BRONZE CITADEL
+
+Bel’s ever-expanding fortress, known as the Bronze Citadel, serves as Baator’s principal bulwark against demonic invasion. Work crews of least devils continually slave over the structure, building new walls and war machines in circles around the original citadel.
+
+The fortress is surrounded by fourteen concentric rings, each with its own gate guarded by fearsome devils. A formidable
 
 ## GREAT BALLS OF FIRE
 
 Legend has it that the fireballs that detonate across Avernus in a seemingly random pattern are generated by Zariel, a trapped former archduke from whom Bel parasitically draws his power. This tale might be true, since the fireballs aren’t really random. Close examination of the phenomenon reveals that they spitefully seek out victims, apparently drawn by motion.
 
-of the Nine Hells or to destroy and displace the current order. To further their plans, these outcasts often try to manipulate both mortals and other devils. Because their powers remain intact, the outcasts can be ferocious enemies or useful allies. Either way, they serve as important pawns between feuding archdukes and dukes.
+During any combat, a fireball might (5% chance per round) home in on the melee, centered on a random combatant. Roll 1d8+8 to determine the fireball’s effective caster level.
 
-of using them as weapons against their foes. For example, a heroic paladin might find a map of a certain section of Baator that was placed on the Material Plane by an outcast duke. The map conveniently allows the paladin and his friends to sneak into a duke’s fortress and slay him—or at least disrupt his efforts. A mortal unwittingly caught between two devils in this way might discover that his actions lead to a far greater evil than the one he sought to destroy.
-
-Because it serves as the staging area for the Blood War, Avernus bristles with warrior devils of all description, from expendable lemure foot soldiers to the mightiest pit fiends. Since Tiamat’s realm is also located on this layer, legions of abishai, which maintain an ancient affiliation with the dragon queen, reside here as well.
-
-for damned souls, Avernus is inhabited by devils serving not only Bel but all the other archdukes as well. These functionaries range from barbazu soul handlers to imp and spinagon messengers.
-
-In the core D&D campaign setting, the realms of the patron deities of kobolds and evil dragons all lie within the bounds of Avernus. Fiendish versions of their various mortal worshipers might be found outside the boundaries of those realms.
-
-The famous sites within Avernus mark its function as Baator’s entry point.
-
-Bel’s ever-expanding fortress, known as the Bronze Citadel, serves as Baator’s principal bulwark against demonic invasion. Work crews of least devils continually slave over the structure, building new walls and war machines in circles around the original citadel.
-
-with its own gate guarded by fearsome devils. A formidable
-
-During any combat, a fireball might (5% chance per round) home in on the melee, centered on a random combatant. Roll 1d8+8 to determine the fireball’s effective caster level. During battles between devils and demons, the fireballs exact a heavy toll on the demons, which are only resistant to fire. The devils, which are immune to fire, are not inconvenienced at all.
+During battles between devils and demons, the fireballs exact a heavy toll on the demons, which are only resistant to fire. The devils, which are immune to fire, are not inconvenienced at all.
 
 Avernus
 
@@ -1268,45 +1352,47 @@ The Serpentine Order: Cania’s fanatical spy network reports grudgingly to Gene
 
 The Nessian Guard: Each member of this elite force was born directly from the weeping wounds of Asmodeus himself. This legion is not involved in the Blood War; Asmodeus keeps it in reserve for the even more apocalyptic battle to come.
 
-into lemures, though they do face the usual risk of drowning. In addition, the goo within the pit acts like a poison that affects the awareness and confidence of a living creature. Maggot Goo: Contact, Fortitude DC 25, initial and secondary damage 1d6 Wis. Because they are free from hunger here, kobolds consider
+into lemures, though they do face the usual risk of drowning. In addition, the goo within the pit acts like a poison that affects the awareness and confidence of a living creature. Maggot Goo: Contact, Fortitude DC 25, initial and secondary damage 1d6 Wis.
 
 ## RIVER STYX
 
-The polluted, oil-slicked River Styx (known as the River of Blood in the FORGOTTEN REALMS setting) gives off a nauseainducing stench of death and decay. This horrid waterway runs like a disease through the Nine Hells, entering in Avernus, reappearing in the frozen sea of Stygia, and then cascading down from Cania into Nessus. Jutting from the Draukari’s hideous reptilian stench can overwhelm nonwater along a half-mile path of the River Styx are the Shelves of Despond, the clammy rocks where the souls of the damned first appear in Baator.
+The polluted, oil-slicked River Styx (known as the River of Blood in the FORGOTTEN REALMS setting) gives off a nauseainducing stench of death and decay. This horrid waterway runs like a disease through the Nine Hells, entering in Avernus, reappearing in the frozen sea of Stygia, and then cascading down from Cania into Nessus. Jutting from the water along a half-mile path of the River Styx are the Shelves of Despond, the clammy rocks where the souls of the damned first appear in Baator.
 
-Extraplanar creatures are immune to the effects of the River Styx, but mortals and disembodied souls fear its TIAMAT’S FORTRESS memory-stealing powers. To fall under its spell, a mortal need only place a hand or foot in its greasy waters. The more extensive the immersion, the more likely it is that permanent eradication of the self will occur.
+Extraplanar creatures are immune to the effects of the River Styx, but mortals and disembodied souls fear its memory-stealing powers. To fall under its spell, a mortal need only place a hand or foot in its greasy waters. The more extensive the immersion, the more likely it is that permanent eradication of the self will occur.
 
 Any living mortal who comes into contact with the Styx must make a successful DC 25 Fortitude saving throw or be afflicted with temporary amnesia. The DC increases to 30 if more than half the character’s body is immersed, and to 35 for full immersion. The amnesia lasts for 3d6 days.
 
-A soul shell sprayed with or immersed in the waters of the Like Baator’s other divine realms, the fortress appears Styx is afflicted with permanent amnesia (no saving throw).
+A soul shell sprayed with or immersed in the waters of the Styx is afflicted with permanent amnesia (no saving throw).
 
 # DIVINE REALMS
 
-In a core D&D campaign setting, Avernus is home to Kurtulmak, the patron deity of the kobold race. This deity refrains from engaging in diabolical politics, focusing instead on Nondragon worshipers of Tiamat incarnate in her realm providing his dead worshipers with the afterlives they were promised. Though the rewards these creatures garner for lifetimes of service might appear distinctly unappealing to outside observers, the kobolds seem to find them eminently satisfying.
+In a core D&D campaign setting, Avernus is home to Kurtulmak, the patron deity of the kobold race. This deity refrains from engaging in diabolical politics, focusing instead on providing his dead worshipers with the afterlives they were promised. Though the rewards these creatures garner for lifetimes of service might appear distinctly unappealing to outside observers, the kobolds seem to find them eminently satisfying.
 
 The accompanying map of the Nine Hells (page 34) shows the main entrance point to Baator’s various divine realms. Each is a gateway into a separate and nearly infinite extraplanar domain that is not part of Baator proper.
 
 ## DRAUKARI
 
-Draukari, the realm of the kobold deity Kurtulmak, is a snaking network of tunnels and catacombs filled to bursting with
+Draukari, the realm of the kobold deity Kurtulmak, is a snaking network of tunnels and catacombs filled to bursting with fiendish kobolds. Blood seeps from the surface above and drops down onto the inhabitants, covering their skins completely. This ghastly lubricant helps them writhe and wriggle through the mass of fellow fiends more effectively.
 
-## AMNESIA
+Because they are free from hunger here, kobolds consider Draukari an absolute paradise. Periodically, however, the overcrowding becomes intolerable even for them, and a fiendish civil war ensues. Such a conflict culls out the weakest of the fiends and gives the strongest some momentary breathing room. However, given the vast population of kobolds in the multiple worlds of the Material Plane, it is never long before Draukari fills up once again.
 
-Characters afflicted with amnesia forget their names and histories, including all information about their friends, enemies, and other relationships. However, they keep all benefits gained from class levels—even learned ones such as spells known, feats, and skills. In essence, their personalities are wiped away while their skills and abilities remain. An amnesiac usually adopts the alignment and attitudes of any new friends he meets after losing his memory. For example, a paladin might become lawful evil if he fell into the River Styx
+Draukari’s hideous reptilian stench can overwhelm nonkobolds as soon as they enter its claustrophobic passageways. Any character who fails a DC 25 Fortitude save upon initial exposure is sickened for 1d4 minutes.
 
-fiendish kobolds. Blood seeps from the surface above and drops down onto the inhabitants, covering their skins completely. This ghastly lubricant helps them writhe and wriggle through the mass of fellow fiends more effectively.
-
-Draukari an absolute paradise. Periodically, however, the overcrowding becomes intolerable even for them, and a fiendish civil war ensues. Such a conflict culls out the weakest of the fiends and gives the strongest some momentary breathing room. However, given the vast population of kobolds in the multiple worlds of the Material Plane, it is never long before Draukari fills up once again.
-
-kobolds as soon as they enter its claustrophobic passageways. Any character who fails a DC 25 Fortitude save upon initial exposure is sickened for 1d4 minutes.
+## TIAMAT’S FORTRESS
 
 The realm of the Dragon Queen appears as a jagged, crownshaped mountain redoubt. Five watchtowers, each carved to resemble the head and neck of a watchful dragon, curve up and out from the main structure. Because the fortress’s primary entrance is through its roof, it is accessible only to flying creatures, such as the abishai and the fiendish dragons that populate Tiamat’s realm. The secondary entrance is a cave in the sheer rock wall abutting the Maggot Pit (see page 37).
 
-finite from the outside but nearly infinite from within. Its upper floors resemble a sumptuously appointed royal castle, scaled to accomodate a dragon of Colossal size. Beneath it are trackless miles of winding corridors and treasure caverns, and every coin in the fortress is guarded by a jealous fiendish dragon.
+Like Baator’s other divine realms, the fortress appears finite from the outside but nearly infinite from within. Its upper floors resemble a sumptuously appointed royal castle, scaled to accomodate a dragon of Colossal size. Beneath it are trackless miles of winding corridors and treasure caverns, and every coin in the fortress is guarded by a jealous fiendish dragon.
 
-as wriggling soul forms upon death. Those she deems especially worthy become white abishai after a token interval of unspeakable torment. The rest she sells to eager devilish buyers in exchange for gold and gems. Even so, Tiamat has far more abishai than she needs, so she permanently indentures platoons of them to various archdevils in return for cash payments. She has also sold the archdevils the secrets of abishai physiology so that they can promote those who work for them according to their merit. Tiamat’s avaricious disinterest in her devilish spawn reinforces both their servile need to please her and the arrogant bluster they display toward the rest of Hell’s minions as a compensation mechanism for their lowly status.
+Nondragon worshipers of Tiamat incarnate in her realm as wriggling soul forms upon death. Those she deems especially worthy become white abishai after a token interval of unspeakable torment. The rest she sells to eager devilish buyers in exchange for gold and gems. Even so, Tiamat has far more abishai than she needs, so she permanently indentures platoons of them to various archdevils in return for cash payments. She has also sold the archdevils the secrets of abishai physiology so that they can promote those who work for them according to their merit. Tiamat’s avaricious disinterest in her devilish spawn reinforces both their servile need to please her and the arrogant bluster they display toward the rest of Hell’s minions as a compensation mechanism for their lowly status.
 
-and was then fished out and recruited by a band of devils seeking to hunt and slay demons. A character in this situation takes all the normal penalties for changing alignment. Thus, the paladin in the above example would lose his relevant class abilities for changing alignment and would not automatically recover them even after regaining his memory. In most cases, a creature reverts to its normal alignment when its memories return, but in some cases the new personality that emerges overwhelms the old one. Such a change can become permanent at the DM’s discretion.
+## AMNESIA
+
+Characters afflicted with amnesia forget their names and histories, including all information about their friends, enemies, and other relationships. However, they keep all benefits gained from class levels—even learned ones such as spells known, feats, and skills. In essence, their personalities are wiped away while their skills and abilities remain.
+
+An amnesiac usually adopts the alignment and attitudes of any new friends he meets after losing his memory. For example, a paladin might become lawful evil if he fell into the River Styx and was then fished out and recruited by a band of devils seeking to hunt and slay demons.
+
+A character in this situation takes all the normal penalties for changing alignment. Thus, the paladin in the above example would lose his relevant class abilities for changing alignment and would not automatically recover them even after regaining his memory. In most cases, a creature reverts to its normal alignment when its memories return, but in some cases the new personality that emerges overwhelms the old one. Such a change can become permanent at the DM’s discretion.
 
 # AVERNUS ENCOUNTERS
 
@@ -1364,19 +1450,17 @@ Dis, the second layer of Baator, is taken up almost entirely by the city of the 
 
 # THE LORD OF DIS
 
-Dispater, ruler of both the city and the layer, is famous as the most cautious and calculating of the archdukes. But though his supremely unruffled manner would never betray any anxiety, recent upheavals in Baator have left him fearful about his power. The ease with which Asmodeus’s daughter Glasya eliminated the ruler of another layer, seemingly with her RESIDENT DEVILS father’s collusion, has the already cautious Dispater doublechecking his escape routes and quadrupling his guards. Notorious for never venturing out of his fortress, Dispater has now retreated even farther into the depths of his inner sanctum. He now sees only his most trusted advisors and issues commands through multiple layers of intermediaries. OTHER DENIZENS Once an ally of Mephistopheles and an avowed foe of Baalzebul, Dispater has recently altered his political course in hopes of making himself a friend to all and an enemy to none. To that end, Dispater has politely distanced himself from former allies and made peace overtures to old rivals. None of his counselors dare to point out that making peace To become a spectre of Dis, a damned soul must be found with everyone is impossible in Baator.
+Dispater, ruler of both the city and the layer, is famous as the most cautious and calculating of the archdukes. But though his supremely unruffled manner would never betray any anxiety, recent upheavals in Baator have left him fearful about his power. The ease with which Asmodeus’s daughter Glasya eliminated the ruler of another layer, seemingly with her father’s collusion, has the already cautious Dispater doublechecking his escape routes and quadrupling his guards. Notorious for never venturing out of his fortress, Dispater has now retreated even farther into the depths of his inner sanctum. He now sees only his most trusted advisors and issues commands through multiple layers of intermediaries.
+
+Once an ally of Mephistopheles and an avowed foe of Baalzebul, Dispater has recently altered his political course in hopes of making himself a friend to all and an enemy to none. To that end, Dispater has politely distanced himself from former allies and made peace overtures to old rivals. None of his counselors dare to point out that making peace with everyone is impossible in Baator.
 
 Dispater’s overriding goal, as always, is to protect the realm he already commands. At present, he’s pursuing this goal in the following ways.
 
-Slowly Clamping down on Dis’s Safe Zones: Portions of Dis have always been relatively hospitable to planar travelers, some of whom have elected to take up residence therein. Now Dispater worries that these half-crazed voluntary occupants of his city are natural sources of betrayal. Afraid to provoke Because these souls can now empathize with their victims them openly lest they spring some kind of trap on him, he has resolved to squeeze them out slowly, through incremental harassment, taxation, and heightened surveillance.
+Slowly Clamping down on Dis’s Safe Zones: Portions of Dis have always been relatively hospitable to planar travelers, some of whom have elected to take up residence therein. Now Dispater worries that these half-crazed voluntary occupants of his city are natural sources of betrayal. Afraid to provoke them openly lest they spring some kind of trap on him, he has resolved to squeeze them out slowly, through incremental harassment, taxation, and heightened surveillance.
 
-Reorganizing Operations: Dispater has ordered a topto-bottom survey of his soul-harvesting operations on the Material Plane. He has been trying some relatively new The other archdukes jealously covet the occult secret that schemes and has offered to trade territories or even minions with more ambitious archdukes. Dispater is reinforcing old territories that reliably send him souls with minimal effort and rewarding the devils that find ways to increase their yields.
+Reorganizing Operations: Dispater has ordered a topto-bottom survey of his soul-harvesting operations on the Material Plane. He has been trying some relatively new schemes and has offered to trade territories or even minions with more ambitious archdukes. Dispater is reinforcing old territories that reliably send him souls with minimal effort and rewarding the devils that find ways to increase their yields.
 
-Rooting out Traitors: Convinced that his ranks are Dis’s spectres yearn for the comforting embrace of the packed with potential betrayers, Dispater has half of his devils spying on the other half, and vice versa.
-
-## DRAGON’S EYRIE IN THE REALMS
-
-In the FORGOTTEN REALMS setting, Tiamat’s domain lies on a separate plane known as Dragon’s Eyrie. Nevertheless, the Dragon Queen’s role in the Great Tree cosmology is similar to the one she plays in the Great Wheel cosmology. Specifically, her Cave of Greed (also known as Azarhul, the Dragonspawn Pits) can be reached by way of several soft borders linking Dragon’s Eyrie
+Rooting out Traitors: Convinced that his ranks are packed with potential betrayers, Dispater has half of his devils spying on the other half, and vice versa.
 
 ## ROLEPLAYING DISPATER
 
@@ -1386,19 +1470,25 @@ The Lord of the Second affects a calm, controlled demeanor at all times. He make
 
 Several unique devils, including Lilis (Dispater’s consort), Arioch the Iron Avenger, Biffant (Provost of the Iron City), and Titivilus (Nuncio of Dispater), are members of Dispater’s court. The armies of Dis are commanded by pit fiends and a few unique devils, including Alocer, Bitru, and Merodach.
 
+# RESIDENT DEVILS
+
 Few kinds of devils are absent from Dis. The varieties most commonly observed by visitors to the city include abishai, lemures, spinagons, and imps.
+
+# OTHER DENIZENS
 
 A legion of spectres haunts Dis’s iron laneways. These damned souls have been excused from the usual cycle of torture, flaying, and diabolical rebirth to suffer a much worse fate, and thereby generate even greater quantities of divine energy for the archduke who owns them.
 
-in a spiritual condition called anagnorisis. Souls in this state have experienced a revelation about their identity and their situation that tragically, for them, came too late. Just as they arrive on the Shelves of Despond, they sincerely repent of their misdeeds, achieving true understanding of the harm they committed while alive. If they had repented just moments before, these souls might have been granted a second chance and been reborn as hellbred. But now they face eternal doom.
+To become a spectre of Dis, a damned soul must be found in a spiritual condition called anagnorisis. Souls in this state have experienced a revelation about their identity and their situation that tragically, for them, came too late. Just as they arrive on the Shelves of Despond, they sincerely repent of their misdeeds, achieving true understanding of the harm they committed while alive. If they had repented just moments before, these souls might have been granted a second chance and been reborn as hellbred. But now they face eternal doom.
 
-and fully understand the consequences of their actions, they are converted to spectral form to lament them until the end of time. The weepings and wailings of these creatures give off huge quantities of evil divine energy, which is collected by a system of metallic rods erected on the towers and bridges of Dis.
+Because these souls can now empathize with their victims and fully understand the consequences of their actions, they are converted to spectral form to lament them until the end of time. The weepings and wailings of these creatures give off huge quantities of evil divine energy, which is collected by a system of metallic rods erected on the towers and bridges of Dis.
 
-allows Dispater to utilize spectres in this way. Any underling could gain swift promotion by stealing this closely guarded formula. In the meantime, agents of Dis trade with other archdukes, swapping garden-variety damned souls for a few precious anagnorisis sufferers.
+The other archdukes jealously covet the occult secret that allows Dispater to utilize spectres in this way. Any underling could gain swift promotion by stealing this closely guarded formula. In the meantime, agents of Dis trade with other archdukes, swapping garden-variety damned souls for a few precious anagnorisis sufferers.
 
-virtuous—a fact that makes them quite dangerous to adventurers. The pathetic creatures advance on living visitors with
+Dis’s spectres yearn for the comforting embrace of the virtuous—a fact that makes them quite dangerous to adventurers. The pathetic creatures advance on living visitors with
 
-to Avernus. The known soft borders include the mountain redoubt known as Tiamat’s Fortress, the cave mouth in the rock wall behind the Maggot Pit, and the depths of certain sinkholes scattered across Avernus, which are known as the Mouths of Azarhul. Access to Dis is restricted to a second soft border leading from Dragon’s Eyrie back into the Nine Hells. This border is guarded by a powerful aspect of Tiamat.
+## DRAGON’S EYRIE IN THE REALMS
+
+In the FORGOTTEN REALMS setting, Tiamat’s domain lies on a separate plane known as Dragon’s Eyrie. Nevertheless, the Dragon Queen’s role in the Great Tree cosmology is similar to the one she plays in the Great Wheel cosmology. Specifically, her Cave of Greed (also known as Azarhul, the Dragonspawn Pits) can be reached by way of several soft borders linking Dragon’s Eyrie to Avernus. The known soft borders include the mountain redoubt known as Tiamat’s Fortress, the cave mouth in the rock wall behind the Maggot Pit, and the depths of certain sinkholes scattered across Avernus, which are known as the Mouths of Azarhul. Access to Dis is restricted to a second soft border leading from Dragon’s Eyrie back into the Nine Hells. This border is guarded by a powerful aspect of Tiamat.
 
 open arms, pathetically sobbing and flailing out for human contact. However, their energy-draining touch is just as potent as that of their earth-bound counterparts. The spectres leave devils and their minions alone because they know that no comfort can be found in the arms of such creatures.
 
@@ -1536,45 +1626,43 @@ Play Mammon as a two-faced, insecure, vindictive being who is always sniffing th
 
 # DUKES OF MINAUROS
 
-Mammon is served by a host of dukes, each of whom To gain some protection from the layer’s punishing hailconstantly tries to curry favor at the expense of his rivals. Mammon’s generals include the unique devils Bael, Caarcrinolaas, and Melchon. Focalur, also a unique devil, serves as Mammon’s ever-loyal seneschal, and the little-known Glwa is Mammon’s new consort.
+Mammon is served by a host of dukes, each of whom constantly tries to curry favor at the expense of his rivals. Mammon’s generals include the unique devils Bael, Caarcrinolaas, and Melchon. Focalur, also a unique devil, serves as Mammon’s ever-loyal seneschal, and the little-known Glwa is Mammon’s new consort.
 
 # RESIDENT DEVILS
 
-Mammon promotes more devils than any other archduke. But this fact gladdens no hearts in Minauros because he also The Sinking City’s major industry is the soul trade. Souls demotes his servitors at the slightest provocation.
+Mammon promotes more devils than any other archduke. But this fact gladdens no hearts in Minauros because he also demotes his servitors at the slightest provocation.
 
-To create a ready talent pool for his ferocious whirlwind of elevations and banishments, Mammon keeps a ready supply Fat-bellied amnizus gather in cafes, swilling flagons of of lesser demons on hand. Thus, lemures and spinagons are more common here than on other layers, and a visitor can’t even slog through a swamp without tripping over woeful, demoted nupperibos. Other common devil types native to Minauros include barbed devils and chain devils. Mammon’s gnawing need for absolute loyalty prompts him to surround himself with narzugons, so his barbazu often trade with other layers for souls suitable for elevation to that status. JANGLING HITER Rarer residents include ice devils, who find the swampy damp of Minauros inhospitable, and paeliryons, whose conspiratorial natures arouse Mammon’s paranoia.
+To create a ready talent pool for his ferocious whirlwind of elevations and banishments, Mammon keeps a ready supply of lesser demons on hand. Thus, lemures and spinagons are more common here than on other layers, and a visitor can’t even slog through a swamp without tripping over woeful, demoted nupperibos. Other common devil types native to Minauros include barbed devils and chain devils. Mammon’s gnawing need for absolute loyalty prompts him to surround himself with narzugons, so his barbazu often trade with other layers for souls suitable for elevation to that status.
+
+Rarer residents include ice devils, who find the swampy damp of Minauros inhospitable, and paeliryons, whose conspiratorial natures arouse Mammon’s paranoia.
 
 # OTHER DENIZENS
 
-Minauros’s perpetual hailstorms make it a difficult place for those who lack diabolical damage reduction to live. However, its cities attract a small handful of evil mortals and wayward fiends that gain precarious citizenship rights by proving Jangling Hiter is populated mostly by chain devils. Pain devils, themselves useful to Mammon. Most of these interlopers serve as functionaries in the soul trade, and almost all are crazier and more evil than their devilish masters.
+Minauros’s perpetual hailstorms make it a difficult place for those who lack diabolical damage reduction to live. However, its cities attract a small handful of evil mortals and wayward fiends that gain precarious citizenship rights by proving themselves useful to Mammon. Most of these interlopers serve as functionaries in the soul trade, and almost all are crazier and more evil than their devilish masters.
 
 # IMPORTANT LOCATIONS
 
-Even though it is steadily collapsing into a gigantic sinkhole of muck and filth, much of Minauros is urbanized. Two of its most notable sites are cities, and the third is an isolated So many souls are tormented here that their agonized fortress stocked with secrets.
+Even though it is steadily collapsing into a gigantic sinkhole of muck and filth, much of Minauros is urbanized. Two of its most notable sites are cities, and the third is an isolated fortress stocked with secrets.
 
 ## THE SINKING CITY
 
-The city of Minauros, which dominates much of the layer of the same name, is also called the Sinking City because its foundations are slowly disappearing into the shifting muck below. Ooze rises between the paving stones, and entire streets regularly buckle and shift, becoming impassable for
+The city of Minauros, which dominates much of the layer of the same name, is also called the Sinking City because its foundations are slowly disappearing into the shifting muck below. Ooze rises between the paving stones, and entire streets regularly buckle and shift, becoming impassable for wheeled vehicles. Buildings shudder, teeter, and occasionally collapse, killing their inhabitants.
 
-## HAILSTORMS
+To gain some protection from the layer’s punishing hailstorms, city builders construct huge stone canopies across the streets and laneways. Held up by precarious columns, these dilapidated canopies add to the continual danger of falling debris. As soon as a chunk of rock or brick falls from its place, a work detail of lowly devils scurries out to grab it for one of the city’s countless reclamation projects. Reclaimed stones are used to shore up the city’s sinking foundations. Sometimes multiple crews run for the same stones, resulting in fights that can end in death or serious injury.
 
-The incessant rains of Minauros are frequently augmented by skin-flaying hail. Examination reveals the hailstones to be balls of polluted ice, sometimes containing hooks, shards of metal, or the still-sharp teeth of long-departed devils. Hailstorms rain down without warning, dealing 1d4 points of damage per round
+The Sinking City’s major industry is the soul trade. Souls are carted here from the layer’s other major metropolis, Jangling Hiter, for transmutation to lemure form.
 
-wheeled vehicles. Buildings shudder, teeter, and occasionally collapse, killing their inhabitants.
+Fat-bellied amnizus gather in cafes, swilling flagons of noxious beverages and selling soul futures (see the sidebar). Barbazu carters toss themselves onto benches to rest their weary muscles momentarily. Occasionally, numerous soul shells escape from a holding tank, kicking off a frantic stampede when all the devils within half a mile scramble to claim merit points by recapturing them.
 
-storms, city builders construct huge stone canopies across the streets and laneways. Held up by precarious columns, these dilapidated canopies add to the continual danger of falling debris. As soon as a chunk of rock or brick falls from its place, a work detail of lowly devils scurries out to grab it for one of the city’s countless reclamation projects. Reclaimed stones are used to shore up the city’s sinking foundations. Sometimes multiple crews run for the same stones, resulting in fights that can end in death or serious injury.
-
-are carted here from the layer’s other major metropolis, Jangling Hiter, for transmutation to lemure form.
-
-noxious beverages and selling soul futures (see the sidebar). Barbazu carters toss themselves onto benches to rest their weary muscles momentarily. Occasionally, numerous soul shells escape from a holding tank, kicking off a frantic stampede when all the devils within half a mile scramble to claim merit points by recapturing them.
+## JANGLING HITER
 
 Colloquially known as the City of Chains or Torture City, Jangling Hiter has hit upon a bizarre solution to its infirm foundations. A network of jagged, razor-augmented chains rises from a series of slimy posts positioned throughout the city to the underside of Dis, the layer above Minauros. The residents of Jangling Hiter regard this feat of engineering with a remarkable lack of curiosity. To ask what holds the posts in place or how exactly the other ends were attached to Dis is to reveal oneself as a foreigner and therefore a potential victim.
 
-their chief rivals as torture masters, are distinctly unwelcome here. In massive, factory-style installations, kytons fillet the souls of the damned with long-honed precision. Hiter’s kytons are so famously skilled at their craft that other archdukes—most notably Asmodeus and Levistus—farm out much of their soul-torturing work to them. Thus, tumbrels bearing raw or processed souls teeter regularly into and out of the city. In Jangling Hiter, transport is an industry second only to torture.
+Jangling Hiter is populated mostly by chain devils. Pain devils, their chief rivals as torture masters, are distinctly unwelcome here. In massive, factory-style installations, kytons fillet the souls of the damned with long-honed precision. Hiter’s kytons are so famously skilled at their craft that other archdukes—most notably Asmodeus and Levistus—farm out much of their soul-torturing work to them. Thus, tumbrels bearing raw or processed souls teeter regularly into and out of the city. In Jangling Hiter, transport is an industry second only to torture. So many souls are tormented here that their agonized shrieks constitute a harrowing form of noise pollution. Undercover adventurers traveling in the city risk exposing themselves by reacting to the screams with fear or pity. Once every 1d6 hours, the combined groans of the tortured rise to a crescendo, necessitating a Will save from any nonevil characters. On a failure, the character is visibly horrified, and any observer can readily penetrate her guise. (These checks need not be attempted if the characters are safely unobserved
 
-shrieks constitute a harrowing form of noise pollution. Undercover adventurers traveling in the city risk exposing themselves by reacting to the screams with fear or pity. Once every 1d6 hours, the combined groans of the tortured rise to a crescendo, necessitating a Will save from any nonevil characters. On a failure, the character is visibly horrified, and any observer can readily penetrate her guise. (These checks need not be attempted if the characters are safely unobserved
+## HAILSTORMS
 
-to any creatures exposed to them. Any single storm lasts for 2d12 rounds, and the interval between storms is 1d20+4 minutes. Hail pellets are treated as lawful and evil weapons for the purpose of overcoming damage reduction. Devils seem to be bitterly pained by these hailstorms, even though their damage reduction protects them from actual hit point loss.
+The incessant rains of Minauros are frequently augmented by skin-flaying hail. Examination reveals the hailstones to be balls of polluted ice, sometimes containing hooks, shards of metal, or the still-sharp teeth of long-departed devils. Hailstorms rain down without warning, dealing 1d4 points of damage per round to any creatures exposed to them. Any single storm lasts for 2d12 rounds, and the interval between storms is 1d20+4 minutes. Hail pellets are treated as lawful and evil weapons for the purpose of overcoming damage reduction. Devils seem to be bitterly pained by these hailstorms, even though their damage reduction protects them from actual hit point loss.
 
 at the time a check is called for.) The DCs for these saves by alignment, as given on the following table.
 
@@ -2134,107 +2222,119 @@ Hardly accustomed to the life of a pack animal, Kisruk is exhausted. However, in
 
 The cabinet is made of Baatorian green steel (see page 99) and incised with an image of Levistus as a free warrior atop a krakenlike mount. It is locked, but Kisruk has a key hidden
 
-in its loincloth. Although the devil’s story might lead the PCs Onemorning,theHagCountesshadjustdodgedanoncoming to think that the records contain valuable information, they are in fact just routine listings of demotions, promotions, and expenditures.
+in its loincloth. Although the devil’s story might lead the PCs to think that the records contain valuable information, they are in fact just routine listings of demotions, promotions, and expenditures.
 
 ## THE SCULPTOR
 
 A 12-foot-tall insectoid being, as blue and white as the ice itself, is visible from miles away across a flat expanse of iceberg. It seems to be constructing a peculiar monolith from some frozen, pink-red globes. “Approach, mortals, and behold my work,” the creature says in a grand tone.
 
-When not traveling to various Material Plane worlds to engage foolish mortals in Faustian pacts, Harchura the ice devil (MM 56) achieves inner calm through its artistic endeavors. Here, on The Hag Countess began to swell. First she grew as large a blasted and desolate patch of Stygian ice, the devil eternally builds, alters, and rebuilds a teetering, multiarmed obelisk from frozen blocks. Up close, these blocks are identifiable as the icy heads of dozens of dead humanoids. Whenever Harchura claims a soul, it also takes its victim’s head, which it spirits back to Baator. This sculpture, which serves as a physical reminder of the devil’s accomplishments, is its greatest pride and joy.
+When not traveling to various Material Plane worlds to engage foolish mortals in Faustian pacts, Harchura the ice devil (MM 56) achieves inner calm through its artistic endeavors. Here, on a blasted and desolate patch of Stygian ice, the devil eternally builds, alters, and rebuilds a teetering, multiarmed obelisk from frozen blocks. Up close, these blocks are identifiable as the icy heads of dozens of dead humanoids. Whenever Harchura claims a soul, it also takes its victim’s head, which it spirits back to Baator. This sculpture, which serves as a physical reminder of the devil’s accomplishments, is its greatest pride and joy.
 
-Harchura anxiously urges any visitor, devil or mortal, to comment on the masterpiece. The ice devil is interested Clearly, some force was using the Hag Countess’s own body only in sincere critiques that include suggestions on ways to improve its sculpture—that is, to make it still grander and more terrifying. Thus, it brushes aside noncommittal answers and politely thanks those who provide useful artistic comments, as long as they’re phrased in a constructive manner. If rudely criticized, the ice devil flies into an immediate killing rage. Kinder critics fare only slightly better—Harchura lets them choose whether to be killed by its spear or its claws.
+Harchura anxiously urges any visitor, devil or mortal, to comment on the masterpiece. The ice devil is interested only in sincere critiques that include suggestions on ways to improve its sculpture—that is, to make it still grander and more terrifying. Thus, it brushes aside noncommittal answers and politely thanks those who provide useful artistic comments, as long as they’re phrased in a constructive manner. If rudely criticized, the ice devil flies into an immediate killing rage. Kinder critics fare only slightly better—Harchura lets them choose whether to be killed by its spear or its claws.
 
 # Layer 6: Malbolge
 
-Until recently, Malbolge was the hardest layer of Baator to When the convulsions of the land began to wane and the Hag traverse—a never-ending slope bouncing with eternally rolling boulders. Since its recent change in management, it has been transformed to the point of unrecognizability.
+Until recently, Malbolge was the hardest layer of Baator to traverse—a never-ending slope bouncing with eternally rolling boulders. Since its recent change in management, it has been transformed to the point of unrecognizability.
 
-Less than a year ago, Malbolge was the only layer of the Nine Hells not ruled by a devil. Instead, it was governed by Malagarde, the Hag Countess—a powerful night hag chosen as ruler by Asmodeus himself. The appointment of such a creature to rule overdevilsoccasionedmuchquietgrumblingfrommanydiabolical entities who considered themselves infinitely more suited When the Hag Countess’s chancellor, a paeliryon named to the post. Why would Asmodeus name a nondevil to rule in Baator? The answer, as it turned out, lay in his volatile relationship with his insolent and mischievous daughter, Glasya.
+Less than a year ago, Malbolge was the only layer of the Nine Hells not ruled by a devil. Instead, it was governed by Malagarde, the Hag Countess—a powerful night hag chosen as ruler by Asmodeus himself. The appointment of such a creature to rule overdevilsoccasionedmuchquietgrumblingfrommanydiabolical entities who considered themselves infinitely more suited to the post. Why would Asmodeus name a nondevil to rule in Baator? The answer, as it turned out, lay in his volatile relationship with his insolent and mischievous daughter, Glasya.
 
-## FOOD FOR MALBOLGE
+Onemorning,theHagCountesshadjustdodgedanoncoming boulder and eviscerated a squirming lemure that had displeased her when she was wracked by terrible spasms. She collapsed to the eternal slope, shrieking in agony, and for a moment it looked as if the Lord of the Sixth would simply roll off the layer and into the devouring void just past its edge. Then the land, too, began to convulse with earthquakes, and the tunnels beneath its surface turned themselves inside out. The Hag Countess’s most loyal lieutenants were crushed by falling rock or swallowed up by the hungry earth. Then the infertile soil of Malbolge seized the countess herself by the wrists and ankles and held her fast while she underwent a transformation even more shattering than the one destroying her land.
 
-Dying characters in Malbolge risk being absorbed into the layer as fodder for its corrupt growth. Any character with a negative hit point total who is in contact with any physical element of the layer—including its ground as well as its vegetation, buildings, or waters—might be affected. Those elements form grasping tendrils that seek additional contact with the victim’s flesh. A successful DC 25 Fortitude save (DC 35 in Glasya’s line of sight) allows a fallen character to resist absorption. On a failed save, the character’s flesh, veins, and blood flow into the tendrils and are exchanged for the substance of Malbolge.
+The Hag Countess began to swell. First she grew as large as a giant, then as big as a titan. Shuddering and howling, she kept on growing, but not all of her grew at the same pace. Her skull ballooned in size, and her bones distended, bent, and finally popped out of her torn flesh. After exploding concussively from her chest, her ribs became a weird, arching pair of mountain ranges that encircled the layer like a looming cage. Meanwhile, her head bones continued to mushroom until they reached the size of a vast fortress.
 
-boulder and eviscerated a squirming lemure that had displeased her when she was wracked by terrible spasms. She collapsed to the eternal slope, shrieking in agony, and for a moment it looked as if the Lord of the Sixth would simply roll off the layer and into the devouring void just past its edge. Then the land, too, began to convulse with earthquakes, and the tunnels beneath its surface turned themselves inside out. The Hag Countess’s most loyal lieutenants were crushed by falling rock or swallowed up by the hungry earth. Then the infertile soil of Malbolge seized the countess herself by the wrists and ankles and held her fast while she underwent a transformation even more shattering than the one destroying her land.
-
-as a giant, then as big as a titan. Shuddering and howling, she kept on growing, but not all of her grew at the same pace. Her skull ballooned in size, and her bones distended, bent, and finally popped out of her torn flesh. After exploding concussively from her chest, her ribs became a weird, arching pair of mountain ranges that encircled the layer like a looming cage. Meanwhile, her head bones continued to mushroom until they reached the size of a vast fortress.
-
-as the foundation for a new, utterly different kind of terrain. When the slope of Malbolge buckled, shifted, and found a new level,theHagCountess’sinnardswereburiedbeneathit,forming a twisting maze of subterranean passageways. Her organs burst to the surface as lakes of bile and viscera, and her fingers became white towers. Each strand of her coarse gray hair converted itself into a greasy, hellish tree, and her teeth sank into the earth, later to be mined as an inexhaustible source of ivory.
+Clearly, some force was using the Hag Countess’s own body as the foundation for a new, utterly different kind of terrain. When the slope of Malbolge buckled, shifted, and found a new level,theHagCountess’sinnardswereburiedbeneathit,forming a twisting maze of subterranean passageways. Her organs burst to the surface as lakes of bile and viscera, and her fingers became white towers. Each strand of her coarse gray hair converted itself into a greasy, hellish tree, and her teeth sank into the earth, later to be mined as an inexhaustible source of ivory.
 
 Through it all, the Hag Countess screamed and screamed. Even after her death should have been a certainty, her tortured cries kept echoing throughout Malbolge.
 
-Countess’scriesatlastfadedaway,thelayer’ssurvivinginhabitants began to claw their way free of their earthen tombs and climb precariously from the layer’s newly grown mountains. As they blinked in surprise at the new landscape, a golden litter floated up from the layers below. Winged devils held it aloft on straining shoulders, and snake-headed imps capered on its canopy. Lounging on silken pillows was the new ruler of Malbolge—Glasya, the cruel, beautiful daughter of Asmodeus.
+When the convulsions of the land began to wane and the Hag Countess’scriesatlastfadedaway,thelayer’ssurvivinginhabitants began to claw their way free of their earthen tombs and climb precariously from the layer’s newly grown mountains. As they blinked in surprise at the new landscape, a golden litter floated up from the layers below. Winged devils held it aloft on straining shoulders, and snake-headed imps capered on its canopy. Lounging on silken pillows was the new ruler of Malbolge—Glasya, the cruel, beautiful daughter of Asmodeus.
 
-Axacrusis, dared to challenge the newcomer’s presence, Glasya sashayed insouciantly from her litter and unfurled the letter of authority from her father investing her as Archduchess of
+When the Hag Countess’s chancellor, a paeliryon named Axacrusis, dared to challenge the newcomer’s presence, Glasya sashayed insouciantly from her litter and unfurled the letter of authority from her father investing her as Archduchess of
 
-The dying victim takes an extra 2 points of damage per round from this influx of pure diabolical substance and cannot be stabilized except by a cure spell (or equivalent effect) of sufficient potency to restore the character to full hit points. Characters who die in this manner can’t be raised or resurrected. Their souls remain trapped on Malbolge, bound to their writhing bodily remains. Neither alive nor undead, these feasts for Malbolge retain their memories and are capable of limited speech between moans of unspeakable agony. Most go irretrievably mad in a matter of hours.
+## FOOD FOR MALBOLGE
+
+Dying characters in Malbolge risk being absorbed into the layer as fodder for its corrupt growth. Any character with a negative hit point total who is in contact with any physical element of the layer—including its ground as well as its vegetation, buildings, or waters—might be affected. Those elements form grasping tendrils that seek additional contact with the victim’s flesh. A successful DC 25 Fortitude save (DC 35 in Glasya’s line of sight) allows a fallen character to resist absorption.
+
+On a failed save, the character’s flesh, veins, and blood flow into the tendrils and are exchanged for the substance of Malbolge.
+
+The dying victim takes an extra 2 points of damage per round from this influx of pure diabolical substance and cannot be stabilized except by a cure spell (or equivalent effect) of sufficient potency to restore the character to full hit points.
+
+Characters who die in this manner can’t be raised or resurrected. Their souls remain trapped on Malbolge, bound to their writhing bodily remains. Neither alive nor undead, these feasts for Malbolge retain their memories and are capable of limited speech between moans of unspeakable agony. Most go irretrievably mad in a matter of hours.
 
 Malbolge
 
 Malbolge. She then demanded that Axacrusis eviscerate itself and invited her imps and bearers to feast on the remains. Axacrusis has yet to die, and Glasya’s followers dine on the former chancellor still.
 
-Since its dramatic change in leadership, Malbolge has become What exactly Asmodeus’s plans are for his daughter after the layer of corrupt and bloated growth. Those who die on its cancerous ground are absorbed into it. Malbolge nourishes itself on these corpses, taking what it wants and leaving the Glasya enjoys a special relationship with erinyes and rest as desiccated remnants to linger on in undying agony.
+Since its dramatic change in leadership, Malbolge has become the layer of corrupt and bloated growth. Those who die on its cancerous ground are absorbed into it. Malbolge nourishes itself on these corpses, taking what it wants and leaving the rest as desiccated remnants to linger on in undying agony.
 
 # THE LORD OF MALBOLGE
 
-Glasya, the newly appointed Archduchess of Malbolge, has a long and twisted history with her father, Asmodeus. Often openly defiant of him, she has for centuries resisted his efforts to bring her under his control. Now it appears that their past acrimony has been conclusively laid to rest, and she has been Glasya carried on a lengthy affair with Mammon during rewarded with her own layer of Baator.
+Glasya, the newly appointed Archduchess of Malbolge, has a long and twisted history with her father, Asmodeus. Often openly defiant of him, she has for centuries resisted his efforts to bring her under his control. Now it appears that their past acrimony has been conclusively laid to rest, and she has been rewarded with her own layer of Baator.
 
-Asmodeus’s curious decision to place a night hag in control of Malbolge finally makes sense—the Hag Countess was a vulnerable placeholder who could keep the throne warm
+Asmodeus’s curious decision to place a night hag in control of Malbolge finally makes sense—the Hag Countess was a vulnerable placeholder who could keep the throne warm while father and daughter came to an understanding. Glasya’s elevation in status was accompanied by a similar boost in personal power, so she now possesses magical and combat prowess on a par with her competitors.
+
+What exactly Asmodeus’s plans are for his daughter after she cements her hold on the still-changing terrain of Malbolge remain to be seen.
+
+Glasya enjoys a special relationship with erinyes and paeliryons, which make up the nobility of her court. Her new responsibilities have forced her to give up her favorite pastime of days gone by—personally seducing mortals, then conducting them directly to Baator to inform them of their doom. She now pursues her conquests vicariously, urging her favorite erinyes to inveigle targets of her choosing. Glasya takes a particular interest in self-righteous paladins and corruptible church elders.
+
+Glasya carried on a lengthy affair with Mammon during her ne’er-do-well days, but Asmodeus forced her to end the relationship in the aftermath of the Reckoning. Some chattering devils contend that the two have covertly rekindled their awful union now that Glasya has removed herself from
 
 ## GOSSIP IS POWER
 
-Glasya’s new station and activities are the primary topics of gossip and intelligence in the Nine Hells. All the other archdukes have struggled to place spies and informants inside her nascent court. Characters who learn even trivial details about Glasya’s governance of Malbolge can easily trade that knowledge for
+Glasya’s new station and activities are the primary topics of gossip and intelligence in the Nine Hells. All the other archdukes have struggled to place spies and informants inside her nascent court. Characters who learn even trivial details about Glasya’s governance of Malbolge can easily trade that knowledge for a healthy amount of the currency of their choice—be it cash, advancement, or souls. Virtuous adventurers might be able to leverage useful intelligence into safe passage through Baator, the freedom of imprisoned souls, or other life-saving advantages.
 
-while father and daughter came to an understanding. Glasya’s elevation in status was accompanied by a similar boost in personal power, so she now possesses magical and combat prowess on a par with her competitors.
+her father’s watchful eye. Others claim that she harbors a burning resentment for the serpentine archduke because he failed to fight for her love. Given the labyrinthine nature of diabolical sexual politics, both could be true flames.
 
-she cements her hold on the still-changing terrain of Malbolge remain to be seen.
-
-paeliryons, which make up the nobility of her court. Her new responsibilities have forced her to give up her favorite pastime of days gone by—personally seducing mortals, then conducting them directly to Baator to inform them of their doom. She now pursues her conquests vicariously, urging her favorite erinyes to inveigle targets of her choosing. Glasya takes a particular interest in self-righteous paladins and corruptible church elders.
-
-her ne’er-do-well days, but Asmodeus forced her to end the relationship in the aftermath of the Reckoning. Some chattering devils contend that the two have covertly rekindled their awful union now that Glasya has removed herself from
-
-a healthy amount of the currency of their choice—be it cash, advancement, or souls. Virtuous adventurers might be able to leverage useful intelligence into safe passage through Baator, the freedom of imprisoned souls, or other life-saving advantages.
-
-her father’s watchful eye. Others claim that she harbors a burning resentment for the serpentine archduke because IMPORTANT LOCATIONS he failed to fight for her love. Given the labyrinthine nature of diabolical sexual politics, both could be true flames.
-
-## ROLEPLAYING GLASYA OSSIEA, FORTRESS OF GLASYA
+## ROLEPLAYING GLASYA
 
 Glasya is an articulate archdevil with a mocking attitude who loves to play verbal games with captured servants of virtue before dispatching them to her torture chambers. Helpless foes with high Charisma scores can prolong their lives by feigning openness to her corrupting sexual advances.
 
 # DUKES OF MALBOLGE
 
-Before the Reckoning, Malbolge’s dukes were all envoys from the court of Baalzebul, but these devils were all withdrawn after the fall of Moloch. No unique devils acquired the rank of duke during Malagarde’s brief rule, and none have yet achieved that rank under Glasya except Tartach, who has The five floors of luxurious chambers nestled within the abandoned Baalzebul to serve the daughter of Asmodeus.
+Before the Reckoning, Malbolge’s dukes were all envoys from the court of Baalzebul, but these devils were all withdrawn after the fall of Moloch. No unique devils acquired the rank of duke during Malagarde’s brief rule, and none have yet achieved that rank under Glasya except Tartach, who has abandoned Baalzebul to serve the daughter of Asmodeus.
 
 # RESIDENT DEVILS
 
-Though Glasya shows distinct favoritism toward erinyes and paeliryons, devils of all description fill the ranks of her servitors. She has even added special chambers in her fortress designed to cater to each variety. Even an ice devil could find HAIR FOREST a climate to its liking in the court of Glasya.
+Though Glasya shows distinct favoritism toward erinyes and paeliryons, devils of all description fill the ranks of her servitors. She has even added special chambers in her fortress designed to cater to each variety. Even an ice devil could find a climate to its liking in the court of Glasya.
 
-Glasya spared Malagarde’s most talented lackeys, after suitable groveling and debasement, and absorbed them into her circle. A few who have since attempted vengeance in their old mistress’s name are now undergoing a fiendishly innovative regimen of torments in the Tower of Pain (page 64). Because the Hair Forest is trackless, confusing, and Glasya aggressively recruited top servitors from the other archdukes, paying special attention to those who had been sidelined for excessive ambition. Each of these new members of her court is happy to conspire with her against the lords Fiendish vermin, many of them monstrous, dwell in the that held them back for so long.
+Glasya spared Malagarde’s most talented lackeys, after suitable groveling and debasement, and absorbed them into her circle. A few who have since attempted vengeance in their old mistress’s name are now undergoing a fiendishly innovative regimen of torments in the Tower of Pain (page 64).
 
-Although Asmodeus authorized Glasya to assemble a staff at the expense of the other archdukes, this blatant poaching has hardly endeared her to them. Many are now conspiring to destroy their former followers before they can plant knives in their erstwhile masters’ backs. HAG’S INNARDS
+Glasya aggressively recruited top servitors from the other archdukes, paying special attention to those who had been sidelined for excessive ambition. Each of these new members of her court is happy to conspire with her against the lords that held them back for so long.
+
+Although Asmodeus authorized Glasya to assemble a staff at the expense of the other archdukes, this blatant poaching has hardly endeared her to them. Many are now conspiring to destroy their former followers before they can plant knives in their erstwhile masters’ backs.
 
 # OTHER DENIZENS
 
 Malbolge crawls with fiendish vermin of all sorts. Monstrous spiders, centipedes, and wasps are especially common. Some of the larger and more intelligent specimens have learned not to attack powerful devils.
 
-## FLIGHT AND THE REACHES OF HELL
-
-Flying characters might be tempted to maneuver out across the boundaries of Baator’s layers and into the surrounding void. Such attempts tend to end badly. The void around the Nine Hells is a gnawing vacuum that pulls apart any creature that ventures into it. The effect resembles a drawing and quartering. For every round spent in the void, a
+# IMPORTANT LOCATIONS
 
 All the notable landmarks of Malbolge in some way recall the grossly swelled corpse of Malagarde.
 
+## OSSIEA, FORTRESS OF GLASYA
+
 Glasya constructed her fortress, which sits on the edge of the Hair Forest, from Malagarde’s hideously enlarged and distorted skull. This white, domelike structure has oval windows of red glass, each 20 feet across along its longer axis, covering the openings that were once Malagarde’s eye sockets. Glasya can often be seen behind these windows, entertaining party guests with a view of her gruesome domain. The red eyes also serve as a defense mechanism for the fortress. Once per round on command, each eye can discharge a line of flames extending out to long range that deals 12d6 points of fire damage (Reflex DC 30 half). The eyes can fire these lines at airborne as well as ground-based creatures.
 
-skull proper are Glasya’s well-guarded playrooms. Beneath them lies a long, tubular corridor reminiscent of an enormous windpipe. All the fortress’s administrative areas, from kitchens to servants’ quarters, can be accessed from this hallway. The pinkish surfaces of the walls still move eerily in and out, as if some immense creature were breathing shallowly.
+The five floors of luxurious chambers nestled within the skull proper are Glasya’s well-guarded playrooms. Beneath them lies a long, tubular corridor reminiscent of an enormous windpipe. All the fortress’s administrative areas, from kitchens to servants’ quarters, can be accessed from this hallway. The pinkish surfaces of the walls still move eerily in and out, as if some immense creature were breathing shallowly.
+
+## HAIR FOREST
 
 A gnarled forest of twisted trees and grasping briars densely covers the ground of the Hair Forest. The vegetation is so closely packed that movement is hampered. Close inspection reveals that each bit of rugged plant life is actually an enlarged, scaly piece of hair, rooted in the white, flaky soil.
 
-difficult to map, Glasya uses it as a cache for treasures and a hiding place for oubliettes—small prisons in which individual captives languish in cramped isolation.
+Because the Hair Forest is trackless, confusing, and difficult to map, Glasya uses it as a cache for treasures and a hiding place for oubliettes—small prisons in which individual captives languish in cramped isolation.
 
-Hair Forest and dine on its noxious secretions. The commonest of these are white lice, which can reach gigantic proportions. Regardless of their size, vermin native to the Hair Forest can move through it unhampered.
+Fiendish vermin, many of them monstrous, dwell in the Hair Forest and dine on its noxious secretions. The commonest of these are white lice, which can reach gigantic proportions. Regardless of their size, vermin native to the Hair Forest can move through it unhampered.
+
+## HAG’S INNARDS
 
 The bulk of Glasya’s minions dwell underground in this series of cramped and twisted passageways, which was formed from Malagarde’s intestinal tract. Though the walls of these catacombs are as sturdy and resistant as stone, they retain a disgusting, fleshy appearance, and acrid intestinal fluids expelled by puckering glands periodically sluice down their surfaces.
 
-creature takes 1d10+6 points of damage. An extraplanar creature or outsider takes half damage on successful DC 30 Fortitude save, but a creature of any other type gets no save at all. Once seized by the void, an airborne character loses maneuverability. Steering out of it requires a full-round action and a successful DC 25 Reflex save.
+## FLIGHT AND THE REACHES OF HELL
+
+Flying characters might be tempted to maneuver out across the boundaries of Baator’s layers and into the surrounding void. Such attempts tend to end badly.
+
+The void around the Nine Hells is a gnawing vacuum that pulls apart any creature that ventures into it. The effect resembles a drawing and quartering. For every round spent in the void, a creature takes 1d10+6 points of damage. An extraplanar creature or outsider takes half damage on successful DC 30 Fortitude save, but a creature of any other type gets no save at all.
+
+Once seized by the void, an airborne character loses maneuverability. Steering out of it requires a full-round action and a successful DC 25 Reflex save.
 
 The walls respond to nondevils as a living intestine would to food products in need of further digestion. A character traveling through the Hag’s Innards takes 1d6+4 points of acid damage per minute from the periodic jets of digestive fluid.
 
@@ -2487,21 +2587,23 @@ Though eventually Mephistopheles will reap a bumper crop of corrupt souls, his e
 
 Though Mephistopheles has kept the full political import of his hellfire project under wraps, his uncertain position hasn’t
 
-completely escaped notice. Hellish observers expect the jostling From a slowly melting throne, the Archduke of Cania for worshipers to heat up when the point of Mephistopheles’s scheme becomes clearer. At that point, his creditors might begin to sabotage his recruiting drive to keep him in their debt.
+completely escaped notice. Hellish observers expect the jostling for worshipers to heat up when the point of Mephistopheles’s scheme becomes clearer. At that point, his creditors might begin to sabotage his recruiting drive to keep him in their debt.
 
 ## ROLEPLAYING MEPHISTOPHELES
 
 Mephistophelesprojectsanimageofwit,intelligence,andcharm when talking with others. Urbane and sophisticated, he comes off as a perfect gentleman and a most pleasant companion.
 
-DUKES OF CANIA The key locations of Mephistar are marked on the accom- The court of Mephistopheles includes several unique devils, such as Adonides (Steward of Cania), Baalphegor (the lord’s Mephistopheles’s Court: The subtle intricacies of this consort), Barbas (Chamberlain of Mephistar), and Bele (Justiciar of Cania), plus a host of pit fiends, including Bechard, Buldumech, Guland, Silcharde, and Sphandor. The unique devils Bifrons and Hutijin command the armies stationed in The palace and all its contents—from walls to ceilings to Cania, in cooperation with the pit fiend Nexroth.
+# DUKES OF CANIA
+
+The court of Mephistopheles includes several unique devils, such as Adonides (Steward of Cania), Baalphegor (the lord’s consort), Barbas (Chamberlain of Mephistar), and Bele (Justiciar of Cania), plus a host of pit fiends, including Bechard, Buldumech, Guland, Silcharde, and Sphandor. The unique devils Bifrons and Hutijin command the armies stationed in Cania, in cooperation with the pit fiend Nexroth.
 
 # RESIDENT DEVILS
 
-Though they are currently self-exiled to the fringes of Cania, ice devils are still the most common greater devils here. Cania Frost Garden: This skillful recreation of an organic garden, also crawls with pain devils, and horned devils and pit fiends now make up Mephistopheles’s inner circle. Furthermore, hidden within ice caverns throughout the layer is a growing army of hellfire engines.
+Though they are currently self-exiled to the fringes of Cania, ice devils are still the most common greater devils here. Cania also crawls with pain devils, and horned devils and pit fiends now make up Mephistopheles’s inner circle. Furthermore, hidden within ice caverns throughout the layer is a growing army of hellfire engines.
 
 # OTHER DENIZENS
 
-Fiendish dire polar bears and fiendish dire wolves prowl the glaciers of Cania, feasting on one another, as well as on School of Hellfire: In this teetering, 99-story edifice hapless travelers.
+Fiendish dire polar bears and fiendish dire wolves prowl the glaciers of Cania, feasting on one another, as well as on hapless travelers.
 
 Creatures native to Cania, devilish or otherwise, always have immunity to cold.
 
@@ -2511,27 +2613,29 @@ Shocking cold, interspersed with the eerie steam of hellfire, characterizes the 
 
 ## CITADEL OF MEPHISTAR
 
-Towering above an expanse of sparkling whiteness is the glacier Nargus, a mountain of ice locked firmly in place by Toxic Zone: Airborne effluvia from the School of Hellfire surrounding glaciers. Carved from its gleaming, translucent ice is the oddly warm and inviting citadel known as Mephistar, which cradles the palatial manor of Mephistopheles.
+Towering above an expanse of sparkling whiteness is the glacier Nargus, a mountain of ice locked firmly in place by surrounding glaciers. Carved from its gleaming, translucent ice is the oddly warm and inviting citadel known as Mephistar, which cradles the palatial manor of Mephistopheles.
+
+From a slowly melting throne, the Archduke of Cania oversees the activities of a legion of obsequious servitors. From three terraced levels below, dozens of icy tenements containing thousands of living spaces vault improbably skyward. These structures echo devilish society in a microcosm. Lowly least devils are crammed into tiny warrens at the base of each structure, and swaggering hellfire masters enjoy vast suites at the top. Whenever a devil is promoted or demoted, its living assignment changes so that no devil must face the distress of living next to an inferior—or the terror of close proximity to a superior.
+
+The key locations of Mephistar are marked on the accompanying map and described below.
+
+Mephistopheles’s Court: The subtle intricacies of this frozen palatial estate are masked and muted by the creeping thaw that now grips it. The continuing hellfire experiments have established a foggy, thermal cloud around the city.
+
+The palace and all its contents—from walls to ceilings to furnishings—are made of ice. Recently, however, puddles have begun to appear, and the decorations and filigrees have taken on a damp and sagging look. As the palace deteriorates, it increasingly symbolizes the risks inherent in the archduke’s entire hellfire stratagem.
+
+Frost Garden: This skillful recreation of an organic garden, sculpted entirely from ice, is one of the few genuinely beautiful places in all of Baator. After gazing at if for too long, however, mortal viewers are often saddened by its cold, unliving nature. Its sarcastic gardener, a gelugon wizard named Yoggaa, maintains the garden against the steamy warmth of Mephistar by periodically blasting it with cone of cold spells. When attempting to seduce mortals to his side, Mephistopheles has been known to squire them personally around the Frost Garden.
+
+School of Hellfire: In this teetering, 99-story edifice constructed of Baatorian green steel, baatezu wizards continue their research into hellfire magic. A roomy central courtyard provides the space needed to conduct their blazing experiments, and hellfire engines protect its doorways from intruders. Fearful of the archduke’s wrath should his precious secrets be stolen, the school’s nervous denizens keep a perpetual watch against unauthorized entrants. Quagrem, a harried pit fiend, serves as the school’s dean. He is quick to pick the brains of visiting mortal magicians, and he efficiently murders any who provide him with useful insights so that he can take sole credit for their discoveries.
+
+Toxic Zone: Airborne effluvia from the School of Hellfire has drifted down onto nearby portions of the citadel, permanently poisoning those areas. These toxins have been absorbed into the ice and are released when it melts. Nondevil residents
 
 ## A SNOWBALL’S CHANCE
 
-Any visitor without immunity to cold takes 10d6 points of cold of a perpetual mantle of steam makes for a cozy and entirely damage per minute of exposure to Cania (no save). A creature safe environment. killed by this damage is quickly surrounded by a clear coffin of ice, and her features remain frozen in dismay forever. Characters safe passage that also grant their bearers immunity to Cania’s capable of melting large quantities of ice for extended periods of weather. This immunity applies only to the 10d6 points of cold time might be able to stop their fallen comrades from being so damage per minute, not to cold damage from spells and other enveloped, but the DM must adjudicate such attempts. effects. As with any other devilish transaction, this immunity is These conditions do not apply in most of the city of Mephistar. granted only when it profits the giver. On its second, third, and topmost terraces, the warm embrace
+Any visitor without immunity to cold takes 10d6 points of cold damage per minute of exposure to Cania (no save). A creature killed by this damage is quickly surrounded by a clear coffin of ice, and her features remain frozen in dismay forever. Characters capable of melting large quantities of ice for extended periods of time might be able to stop their fallen comrades from being so enveloped, but the DM must adjudicate such attempts.
 
-oversees the activities of a legion of obsequious servitors. From three terraced levels below, dozens of icy tenements containing thousands of living spaces vault improbably skyward. These structures echo devilish society in a microcosm. Lowly least devils are crammed into tiny warrens at the base of each structure, and swaggering hellfire masters enjoy vast suites at the top. Whenever a devil is promoted or demoted, its living assignment changes so that no devil must face the distress of living next to an inferior—or the terror of close proximity to a superior.
+These conditions do not apply in most of the city of Mephistar. On its second, third, and topmost terraces, the warm embrace of a perpetual mantle of steam makes for a cozy and entirely safe environment.
 
-panying map and described below.
-
-frozen palatial estate are masked and muted by the creeping thaw that now grips it. The continuing hellfire experiments have established a foggy, thermal cloud around the city.
-
-furnishings—are made of ice. Recently, however, puddles have begun to appear, and the decorations and filigrees have taken on a damp and sagging look. As the palace deteriorates, it increasingly symbolizes the risks inherent in the archduke’s entire hellfire stratagem.
-
-sculpted entirely from ice, is one of the few genuinely beautiful places in all of Baator. After gazing at if for too long, however, mortal viewers are often saddened by its cold, unliving nature. Its sarcastic gardener, a gelugon wizard named Yoggaa, maintains the garden against the steamy warmth of Mephistar by periodically blasting it with cone of cold spells. When attempting to seduce mortals to his side, Mephistopheles has been known to squire them personally around the Frost Garden.
-
-constructed of Baatorian green steel, baatezu wizards continue their research into hellfire magic. A roomy central courtyard provides the space needed to conduct their blazing experiments, and hellfire engines protect its doorways from intruders. Fearful of the archduke’s wrath should his precious secrets be stolen, the school’s nervous denizens keep a perpetual watch against unauthorized entrants. Quagrem, a harried pit fiend, serves as the school’s dean. He is quick to pick the brains of visiting mortal magicians, and he efficiently murders any who provide him with useful insights so that he can take sole credit for their discoveries.
-
-has drifted down onto nearby portions of the citadel, permanently poisoning those areas. These toxins have been absorbed into the ice and are released when it melts. Nondevil residents
-
-Mephistopheles and his top lieutenants can write letters of
+Mephistopheles and his top lieutenants can write letters of safe passage that also grant their bearers immunity to Cania’s weather. This immunity applies only to the 10d6 points of cold damage per minute, not to cold damage from spells and other effects. As with any other devilish transaction, this immunity is granted only when it profits the giver.
 
 who were vulnerable to poison relocated when this effect first began, but the current residents pay no attention to the contaminants they breathe. Any visitor, however, must make a Fortitude save for every 10 minutes of exposure or succumb to the poison (inhaled, Fortitude DC 25, 1 Con/1d4 Con).
 
@@ -2597,43 +2701,47 @@ The canyons intersect confusingly across the surface of Nessus. In a few places,
 
 In keeping with the layer’s utter hostility to travelers, the crevasses are completely unmarked. Maps of the surface have been cobbled together from sketches created by generations
 
-of suicidally brave cartographers. But even when accurate, these maps are difficult to match with conditions on the ground. Finding a particular point on Nessus’s surface As the unquestioned master of Baator, Asmodeus can work requires a suvvessful DC 30 Knowledge (geography) check. A map can grant a +1 to +4 bonus on this check, depending on its accuracy.
+of suicidally brave cartographers. But even when accurate, these maps are difficult to match with conditions on the ground. Finding a particular point on Nessus’s surface requires a suvvessful DC 30 Knowledge (geography) check. A map can grant a +1 to +4 bonus on this check, depending on its accuracy.
 
-Few bridges span the canyons, and those that do exist are either heavily guarded or trapped. Any seemingly unguarded bridge is likely to hurl travelers into the gorge below if the correct password is not uttered when they reach the midway Recently, Asmodeus achieved a long-standing goal that had point. Without exception, the gorges of Nessus are deeper than 200 feet, so anyone plummeting into one takes 20d6 points of damage.
+Few bridges span the canyons, and those that do exist are either heavily guarded or trapped. Any seemingly unguarded bridge is likely to hurl travelers into the gorge below if the correct password is not uttered when they reach the midway point. Without exception, the gorges of Nessus are deeper than 200 feet, so anyone plummeting into one takes 20d6 points of damage.
 
-Flightless devils are expected to remain in their home crevasses. In cases of emergency, though, they can travel up and Asmodeus currently enjoys a renewed sense of political down the walls either by holding tight to treacherous handholds (Climb DC 20) or by using the fraying rope ladders (Climb DC 10). Inhabitants with poor climbing skills tend to stick close to their caves or hovels, venturing forth only when their lives Now he seeks to expand that power to the Material Plane. depend on it. Indeed, devils plunge to their deaths from the canyon walls on an infrequent but regular basis.
+Flightless devils are expected to remain in their home crevasses. In cases of emergency, though, they can travel up and down the walls either by holding tight to treacherous handholds (Climb DC 20) or by using the fraying rope ladders (Climb DC 10). Inhabitants with poor climbing skills tend to stick close to their caves or hovels, venturing forth only when their lives depend on it. Indeed, devils plunge to their deaths from the canyon walls on an infrequent but regular basis.
 
-See the accompanying map for a key to the major canyons of Nessus. This map is much more accurate than those obtain- Asmodeus’s ultimate aim is to use this additional divine able by adventurers.
+See the accompanying map for a key to the major canyons of Nessus. This map is much more accurate than those obtainable by adventurers.
 
 # THE LORD OF NESSUS
 
-Asmodeus appears as a horned, red-skinned humanoid with a tall, lithe frame. He dresses in splendid robes and understated but elegant accoutrements. Half-healed wounds erupt from Eventually, Asmodeus plans to demolish the upper realms. his skin like the canyons that scar the Nessian landscape. These injuries are the result of an incident not usually recounted in the creation story.
+Asmodeus appears as a horned, red-skinned humanoid with a tall, lithe frame. He dresses in splendid robes and understated but elegant accoutrements. Half-healed wounds erupt from his skin like the canyons that scar the Nessian landscape. These injuries are the result of an incident not usually recounted in the creation story.
 
-In fact, Asmodeus’s parting from the lawful deities after the ROLEPLAYING ASMODEUS signing of the Pact Primeval was not amicable. Once he had committedhimselftoresidinginBaator,thedeitiesphysicallycast him out of the upper realms, and he fell—and fell, and fell. Upon reachingtheplainofBaator,heplungedthroughthenascentlayers he had begun to shape. (In some versions, his fall created the layers, breaking the formerly featureless plain into nine pieces, which then arranged themselves into floating tiers.) DUKES OF NESSUS At last he hit solid ground but continued to fall, spiraling through rock and soil. The protesting earth of Baator tore at his flesh, opening scores of gaping wounds. Still he fell, until he could fall no farther. The point where he finally stopped was the deepest part of Baator—the Pit.
+In fact, Asmodeus’s parting from the lawful deities after the signing of the Pact Primeval was not amicable. Once he had committedhimselftoresidinginBaator,thedeitiesphysicallycast him out of the upper realms, and he fell—and fell, and fell. Upon reachingtheplainofBaator,heplungedthroughthenascentlayers he had begun to shape. (In some versions, his fall created the layers, breaking the formerly featureless plain into nine pieces, which then arranged themselves into floating tiers.)
 
-The wounds that Asmodeus suffered in his dramatic fall have never healed. Though he manages to appear blithely
+At last he hit solid ground but continued to fall, spiraling through rock and soil. The protesting earth of Baator tore at his flesh, opening scores of gaping wounds. Still he fell, until he could fall no farther. The point where he finally stopped was the deepest part of Baator—the Pit.
+
+The wounds that Asmodeus suffered in his dramatic fall have never healed. Though he manages to appear blithely unperturbed by his injuries, they still weep blood every day, and he has been wracked by constant pain for millennia.
+
+As the unquestioned master of Baator, Asmodeus can work nearly any magic within its boundaries as an act of will. He can altertheformsofotherarchdukes,thoughhemightnotbeableto slay them outright. (Whether the demise of Malagarde the Hag Countess was the direct work of Asmodeus or simply a bizarre death remains an unanswered question.) He can also reach into other realms and reshape them with the merest thought.
+
+Recently, Asmodeus achieved a long-standing goal that had previously eluded him for eons—he tamed his daughter’s rebellious spirit and exacted new pledges of loyalty from her. In exchange, he made her ruler of her own layer—an event that has the other archdukes scrambling in reaction.
+
+Asmodeus currently enjoys a renewed sense of political supremacy. He has his archdukes right where he wants them—scared and anxious to please—and his grip over the Nine Hells has never been stronger.
+
+Now he seeks to expand that power to the Material Plane. More souls will give him still more divine power, and perhaps enable him to tip the alignment of the material world toward lawful evil.
+
+Asmodeus’s ultimate aim is to use this additional divine energy to heal the wounds he suffered when he was cast out of the upper realms. Once he has healed himself, he intends to broker a deal with the demons. He knows it won’t last for long, but it doesn’t have to—just long enough to tip the direction of the eternal warfare from its current law-versus-chaos axis to an apocalyptic struggle between good and evil.
+
+Eventually, Asmodeus plans to demolish the upper realms. Consulting the plans he first drew up a thousand years ago, he has determined that he’s running ahead of schedule.
+
+## ROLEPLAYING ASMODEUS
+
+Asmodeusisasoft-spoken,articulate,chillinglyreasonablefellow who is confident in his status as one of the multiverse’s most powerful entities. Even when surprised, he reacts with supreme poise, as if he were already three steps ahead of his adversaries.
+
+# DUKES OF NESSUS
+
+The court of Asmodeus encompasses both unique devils and pit fiends. The former group includes Adramalech (Chancellor of Hell), Phongor (Inquisitor of Nessus), and the commanders Buer, Bune, Morax, Rimmon, and Zagum. The latter group includes Alastor (Executioner of Nessus), Baalberith (Majordomo of the palace of Asmodeus), and Martinet (Constable of Nessus).
 
 ## DIRECTIONS IN BAATOR
 
 Like all the other Outer Planes, Baator lacks a natural reference to define its compass points. So in keeping with his lawful mindset, Asmodeus has decreed the orientation of directions in his realm based on an arbitrarily chosen point. Accordingly, all maps in this book use his chosen compass rose. Denizens of Baator have internalized this sense of direction and refer easily to north, east, south, and so on without reflecting on the lack of foundation underlying such directions.
-
-unperturbed by his injuries, they still weep blood every day, and he has been wracked by constant pain for millennia.
-
-nearly any magic within its boundaries as an act of will. He can altertheformsofotherarchdukes,thoughhemightnotbeableto slay them outright. (Whether the demise of Malagarde the Hag Countess was the direct work of Asmodeus or simply a bizarre death remains an unanswered question.) He can also reach into other realms and reshape them with the merest thought.
-
-previously eluded him for eons—he tamed his daughter’s rebellious spirit and exacted new pledges of loyalty from her. In exchange, he made her ruler of her own layer—an event that has the other archdukes scrambling in reaction.
-
-supremacy. He has his archdukes right where he wants them—scared and anxious to please—and his grip over the Nine Hells has never been stronger.
-
-More souls will give him still more divine power, and perhaps enable him to tip the alignment of the material world toward lawful evil.
-
-energy to heal the wounds he suffered when he was cast out of the upper realms. Once he has healed himself, he intends to broker a deal with the demons. He knows it won’t last for long, but it doesn’t have to—just long enough to tip the direction of the eternal warfare from its current law-versus-chaos axis to an apocalyptic struggle between good and evil.
-
-Consulting the plans he first drew up a thousand years ago, he has determined that he’s running ahead of schedule.
-
-Asmodeusisasoft-spoken,articulate,chillinglyreasonablefellow who is confident in his status as one of the multiverse’s most powerful entities. Even when surprised, he reacts with supreme poise, as if he were already three steps ahead of his adversaries.
-
-The court of Asmodeus encompasses both unique devils and pit fiends. The former group includes Adramalech (Chancellor of Hell), Phongor (Inquisitor of Nessus), and the commanders Buer, Bune, Morax, Rimmon, and Zagum. The latter group includes Alastor (Executioner of Nessus), Baalberith (Majordomo of the palace of Asmodeus), and Martinet (Constable of Nessus).
 
 Because of the arbitrary nature of Baator’s compass, senses and magical effects that determine directionality do not automatically work there. After determining where the local version of north lies, a visitor can orient himself to Baator’s directions by making a successful DC 15 Concentration check. Thereafter, his innate sense of direction (if any), and that of his spells or magic items, matches Asmodeus’s decreed orientation.
 
@@ -3479,44 +3587,52 @@ Table 3–3: The Hellfire Warlock Hit Die: d6
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Invoking |
-| 1st | +0 | +0 | +0 | +2 | Hellfire blast +2d6 | +1 level of existing invoking class |
-| 2nd | +1 | +0 | +0 | +3 | Hellfire blast +4d6, hellfire infusion,<br>resistance to fire 10 | +1 level of existing invoking class |
-| 3rd | +2 | +1 | +1 | +3 | Hellfire blast +6d6, hellfire shield | +1 level of existing invoking class |
+|  | Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +0 | +2 | Hellfire blast +2d6 |
+| 2nd | +1 | +0 | +0 | +3 | Hellfire blast +4d6,<br>resistance to fire |
+| 3rd | +2 | +1 | +1 | +3 | Hellfire blast +6d6, |
 
-Class Skills (2 + Int modifier per level): Concentration, Disguise, Intimidate, Knowledge (arcana), Knowledge (the planes), Knowledge (religion), Spellcraft, Use Magic Device.
+Class Skills (2 + Int modifier per level): Concentration, Disguise, Knowledge (religion), Spellcraft, Use Magic Device.
 
 ## CLASS FEATURES
 
-The hellfire warlock class offers great power at the expense of versatility. This prestige class presents a focused approach to tap the power of the Nine Hells, though often at a grave Each time you use this ability, you take 1 point of Constituprice. As they advance, these warlocks can access greater uses of hellfire, including the ability to infuse magic items with the power of hellfire and lash out with the fires of Hell against any foe that strikes them.
+The hellfire warlock class offers great power at the expense of versatility. This prestige class presents a focused approach to tap the power of the Nine Hells, though often at a grave price. As they advance, these warlocks can access greater uses of hellfire, including the ability to infuse magic items with the power of hellfire and lash out with the fires of Hell against any foe that strikes them.
 
-Hellfire Blast (Sp): Whenever you use your eldritch blast ability, you can change your eldritch blast into a hellfire blast. A hellfire blast deals your normal eldritch blast damage PLAYING A HELLFIRE WARLOCK plus an extra 2d6 points of damage per class level. If your blast hits multiple targets (for example, the eldritch chain or eldritch cone blast shape invocations), each target takes the extra damage. This damage is not fire damage. Hellfire burns hotter than any normal fire, as described in the sidebar on page 119.
+Hellfire Blast (Sp): Whenever you use your eldritch blast ability, you can change your eldritch blast into a hellfire blast. A hellfire blast deals your normal eldritch blast damage plus an extra 2d6 points of damage per class level. If your blast hits multiple targets (for example, the eldritch chain or eldritch cone blast shape invocations), each target takes the extra damage. This damage is not fire damage. Hellfire burns hotter than any normal fire, as described in the sidebar on page 119.
 
-Each time you use this ability, you take 1 point of Constitution damage. Because the diabolical forces behind the power of hellfire demand part of your essence in exchange for this Combat granted power, if you do not have a Constitution score or are somehow immune to Constitution damage, you cannot use this ability.
+Each time you use this ability, you take 1 point of Constitution damage. Because the diabolical forces behind the power of hellfire demand part of your essence in exchange for this granted power, if you do not have a Constitution score or are somehow immune to Constitution damage, you cannot use this ability.
 
 Invoking: At each level, you gain new invocations known, increased damage with eldritch blast, and an increase in invoker level as if you had also gained a level in the warlock class. You do not, however, gain any other benefit a character of that class would have gained.
 
 Resistance to Fire 10 (Ex): At 2nd level, you gain resistance to fire 10. This resistance stacks with any resistance to fire you have gained from warlock class levels.
 
-Hellfire Infusion (Su): Starting at 2nd level, you can Advancement infuse magic items that you wield with the power of hellfire. Whenever you use a charged magic item (such as a wand or a staff), you can apply one of the following metamagic effects to your next use of the item: empower, enlarge, widen, or energy substitution. These effects work just like the metamagic feats of the same name (the Energy Substitution feat is described on page 79 of Complete Arcane). Using Once you take your first level in this class, it’s best to invest hellfire infusion is a swift action. You can use this ability a number of times per day equal to your Charisma modifier (minimum one). When you infuse an item with hellfire, it glows briefly with fiery symbols that are disturbing to Resources look upon.
+Hellfire Infusion (Su): Starting at 2nd level, you can infuse magic items that you wield with the power of hellfire. Whenever you use a charged magic item (such as a wand or a staff), you can apply one of the following metamagic effects to your next use of the item: empower, enlarge, widen, or energy substitution. These effects work just like the metamagic feats of the same name (the Energy Substitution feat is described on page 79 of Complete Arcane). Using hellfire infusion is a swift action. You can use this ability a number of times per day equal to your Charisma modifier (minimum one). When you infuse an item with hellfire, it glows briefly with fiery symbols that are disturbing to look upon.
 
 Hellfire Shield (Sp): Starting at 3rd level, you can call up hellfire to surround yourself with a protective barrier. Whenever someone directs a melee attack against you, you can, as an immediate action, aim a blast of hellfire at that creature. This blast deals damage equal to your eldritch blast (including bonus damage from the hellfire blast ability). This
 
+Invoking
+
++1 level of existing invoking class hellfire infusion, +1 level of existing invoking class 10 hellfire shield +1 level of existing invoking class
+
+Intimidate, Knowledge (arcana), Knowledge (the planes),
+
 blast automatically strikes the target, which can attempt a Reflex saving throw for half damage (DC 10 + 1/2 your character level + your Cha modifier).
 
-tion damage. Because the diabolical forces behind the power of hellfire demand part of your essence in exchange for this granted power, if you do not have a Constitution score or are somehow immune to Constitution damage, you cannot use this ability.
+Each time you use this ability, you take 1 point of Constitution damage. Because the diabolical forces behind the power of hellfire demand part of your essence in exchange for this granted power, if you do not have a Constitution score or are somehow immune to Constitution damage, you cannot use this ability.
+
+## PLAYING A HELLFIRE WARLOCK
 
 You walk a dangerous path. Each use of hellfire brings you ever closer to death. You must be vigilant in your resolve and resist using this terrible magic recklessly. Since you wield the power of Hell itself, others are suspicious at best and downright hostile at worst. They fail to understand why you would use such power willingly and how you can resist its allure.
 
-Using the abilities granted by this prestige class carries dangerous consequences. The Consitution damage that results from the use of your powers can be healed, and many hellfire warlocks carry wands of lesser restoration to compensate for the draining nature of their power. However, the hit point loss that results from Constitution damage can be the difference between living and dying in a close-fought combat, so restrict use of these abilities to when you are confident doing so will have a meaningful effect on a battle’s outcome.
+Combat Using the abilities granted by this prestige class carries dangerous consequences. The Consitution damage that results from the use of your powers can be healed, and many hellfire warlocks carry wands of lesser restoration to compensate for the draining nature of their power. However, the hit point loss that results from Constitution damage can be the difference between living and dying in a close-fought combat, so restrict use of these abilities to when you are confident doing so will have a meaningful effect on a battle’s outcome.
 
-Hellfire warlocks enter this class after being exposed to some infernal agency. Witnessing the power inherent in hellfire creates a strong attraction many find too strong to resist. It’s possible you were one of these types, or maybe you stumbled across hellfire while experimenting with eldritch blast.
+Advancement Hellfire warlocks enter this class after being exposed to some infernal agency. Witnessing the power inherent in hellfire creates a strong attraction many find too strong to resist. It’s possible you were one of these types, or maybe you stumbled across hellfire while experimenting with eldritch blast.
 
-in the Use Magic Device skill so you can easily use items that heal the Constitution damage that you take.
+Once you take your first level in this class, it’s best to invest in the Use Magic Device skill so you can easily use items that heal the Constitution damage that you take.
 
-Hellfire warlocks lack any formal community, since they are often loners by nature, sequestering themselves away to further study and refine their techniques. Baatezu target you and your colleaques with promises of assistance, magic, and even combat support. Their motives are clear, but they offer great power and often compelling reasons to join them.
+Resources Hellfire warlocks lack any formal community, since they are often loners by nature, sequestering themselves away to further study and refine their techniques. Baatezu target you and your colleaques with promises of assistance, magic, and even combat support. Their motives are clear, but they offer great power and often compelling reasons to join them.
 
 ## HELLFIRE WARLOCKS IN THE WORLD
 
@@ -6474,6 +6590,7 @@ That said, directly confronting an archdevil in the seat of his power is a class
 
 - Advance the aspect’s Hit Dice by an amount appropriate for your campaign’s needs. The archdevil’s base attack bonus, saving throws, skills, feats, and ability score improvements should increase as appropriate for an outsider.
 - Add “epic” to the weapon qualities required to overcome the archdevil’s damage reduction.
+
 - The archdevil’s new spell resistance should equal its new CR +13.
 - Increase all the archdevil’s ability scores by 2 for every 5 Hit Dice you advance it by, in addition to any increases it might gain due to increased Hit Dice.
 - Archdevils gain the following spell-like abilities, if they don’t have them already, usable at will: blasphemy, create greater undead, plane shift, and unholy aura. Feel free to add a few new spell-like abilities over and above these, but keep in mind that adding too many can make the archdevil difficult to run. Increase an archdevil’s caster level for spell-like abilities by 1 for every 2 Hit Dice you advance it by, but remember that large increases in caster level can grossly overpower certain abilities (blasphemy, for example).
@@ -8079,6 +8196,7 @@ Robert Wiese entered the gaming hobby through the Boy Scouts and progressed from
 
 ---
 
+[^p26-star]: Lawful evil creatures only.
 [^p86-star]: New feat described above.
 [^p121-star]: Number given is for the smallest colony of that size category. Add 6 more instance, a Large colony containing twenty kalabons has 120 hit
 [^p164-star]: Spells are from Spell Compendium

@@ -16433,29 +16433,113 @@ Reality maelstrom has a primary area and a secondary area. The primary area is t
 
 hole in the cosmology of the planes
 
-The rip also creates a windstorm of mages as you prepare to absorb the spell air that affects objects and creatures energies you have targeted. Your body in the secondary area of the spell. The shakes uncontrollably, as if eagerly antici- You can still attempt to reave a spell secondary area is all the space farther pating the power behind those spells. than 20 feet from the spell’s point of origin but not farther than 40 feet This spell functions like dispel magic away. All unattended objects within the (PH 223), except that your caster level secondary area that weigh 50 pounds for your dispel check is a maximum of or less are drawn into the primary +20 instead of +10, and (as with greater area of the maelstrom. Individuals dispel magic) you have a chance to dispel within the secondary area must make a any effect that remove curse can remove, Reflex saving throw. Those who fail are even if dispel magic can’t dispel that sucked into the primary area and must effect. When casting a targeted dispel then make a Will saving throw to avoid or counterspell, you can choose to reave being drawn into the maelstrom. each spell you successfully dispel, steal- Individuals who succeed on either ing its power and effect for yourself. saving throw can move and attack as When making a targeted dispel, make normal. a Spellcraft check (DC 25 + spell level) A reality maelstrom is a one-way to identify the target spell or each If you choose to reave a spell you have portal, so nothing ever emerges from ongoing spell currently in effect on the hole the spell makes. the target creature or object.
+The rip also creates a windstorm of air that affects objects and creatures in the secondary area of the spell. The secondary area is all the space farther than 20 feet from the spell’s point of origin but not farther than 40 feet away. All unattended objects within the secondary area that weigh 50 pounds or less are drawn into the primary area of the maelstrom. Individuals within the secondary area must make a Reflex saving throw. Those who fail are sucked into the primary area and must then make a Will saving throw to avoid being drawn into the maelstrom.
 
-Material Component: A golden hoop Each spell you dispel with a targeted no less than 1 inch across. dispel can be reaved if you so desire, and the spell’s effects are redirected REAVING DISPEL to you, continuing as if cast on you by the original caster with no interruption Abjuration to or extension of duration. Once you
+Individuals who succeed on either saving throw can move and attack as normal.
 
-Level: Sorcerer/wizard 9 reave the spell, you identify it if you
+A reality maelstrom is a one-way portal, so nothing ever emerges from the hole the spell makes.
 
-Saving Throw: See text haven’t done so already (see below).
+Material Component: A golden hoop Each spell you dispel with a targeted no less than 1 inch across.
+
+## REAVING DISPEL
+
+Abjuration
+
+Level: Sorcerer/wizard 9
+
+Saving Throw: See text
 
 Spell Resistance: No
 
-If the subject was the caster and the spell is dismissible, you can dismiss it Bringing to your lips some of the most as if you had cast it yourself. Likewise, elemental words of arcane power, you feel if the subject was the caster and the stirring within you the spirits of ancient spell requires concentration, you must
+Bringing to your lips some of the most elemental words of arcane power, you feel stirring within you the spirits of ancient concentrate to maintain the spell’s effect as if you had cast it yourself.
 
-## RANDOM PLANAR DESTINATIONS Random Planar Destinations
+You can still attempt to reave a spell you didn’t identify with your Spellcraft check, but doing so can be risky if you don’t know the specifics of the spell’s effect. For example, if you fail to identity an ongoing spell effect on an enemy character and choose to reave anyway, you might find yourself under the influence of the dominate person effect that character was suffering from. Any spell resistance you might have has no effect against harmful spells you might inadvertently reave, but you get the same chance to save against those spell effects as the original target.
 
-d% Plane Spells such as prismatic spray, reality maelstrom, and scramble 01–05 Heroic Domains of Ysgard portal, and items such as an amulet of the planes and a staff 06–10 Ever-Changing Chaos of Limbo of power can send an individual to a random plane. The list 11–15 Windswept Depths of Pandemonium of available planes varies according to the cosmology you’ve 16–20 Infinite Layers of the Abyss chosen. An example using the D&D cosmology is presented 21–25 Tarterian Depths of Carceri 26–30 Gray Waste of Hades in the next column.
+If you choose to reave a spell you have successfully counterspelled with reaving dispel, you seize control of the spell after the enemy caster completes it, and you can redirect the spell to whatever targets or area you wish (including the original caster, if appropriate). Again, you must make a Spellcraft check (DC 25 + spell level) to identify the spell you intend to reave, but you are free to choose to redirect a spell whose effect, range, and area you don’t know. If the redirected spell’s correct casting conditions aren’t met (because you guess at an improper target or range, for example), the spell fails.
 
-31–35 Bleak Eternity of Gehenna Transitive Planes such as the Ethereal Plane, the Astral Plane, 36–40 Nine Hells of Baator and the Plane of Shadow should not be considered for such 41–45 Infernal Battlefield of Acheron random destinations. 46–50 Clockwork Nirvana of Mechanus The layer and exact location on the particular plane is up to 51–55 Peaceable Kingdoms of Arcadia the DM. Transportation to a random plane does not guarantee 56–60 Seven Mounting Heavens of Celestia survival there, and individuals who risk such effects should be 61–65 Twin Paradises of Bytopia 66–70 Blessed Fields of Elysium aware of the dangers. 71–75 Wilderness of the Beastlands If an individual is someplace other than the Material Plane 76–80 Olympian Glades of Arborea when randomly switching planes, simply replace the plane of 81–89 Concordant Domain of the Outlands origin’s entry on the table with the Material Plane. Thus, a staff 90–91 Elemental Plane of Fire of power broken on the Elemental Plane of Fire sends the wielder 92–93 Elemental Plane of Earth to the Material Plane if a 91 is rolled. 94–95 Elemental Plane of Air 96–97 Elemental Plane of Water 98 Positive Energy Plane 99 Negative Energy Plane 100 Demiplane of DM’s choice
+mages as you prepare to absorb the spell energies you have targeted. Your body shakes uncontrollably, as if eagerly anticipating the power behind those spells.
 
-concentrate to maintain the spell’s effect as if you had cast it yourself.
+This spell functions like dispel magic (PH 223), except that your caster level for your dispel check is a maximum of +20 instead of +10, and (as with greater dispel magic) you have a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect. When casting a targeted dispel or counterspell, you can choose to reave each spell you successfully dispel, stealing its power and effect for yourself. When making a targeted dispel, make a Spellcraft check (DC 25 + spell level) to identify the target spell or each ongoing spell currently in effect on the target creature or object.
 
-you didn’t identify with your Spellcraft check, but doing so can be risky if you don’t know the specifics of the spell’s effect. For example, if you fail to identity an ongoing spell effect on an enemy character and choose to reave anyway, you might find yourself under the influence of the dominate person effect that character was suffering from. Any spell resistance you might have has no effect against harmful spells you might inadvertently reave, but you get the same chance to save against those spell effects as the original target.
+dispel can be reaved if you so desire, and the spell’s effects are redirected to you, continuing as if cast on you by the original caster with no interruption to or extension of duration. Once you reave the spell, you identify it if you haven’t done so already (see below). If the subject was the caster and the spell is dismissible, you can dismiss it as if you had cast it yourself. Likewise, if the subject was the caster and the spell requires concentration, you must
 
-successfully counterspelled with reaving dispel, you seize control of the spell after the enemy caster completes it, and you can redirect the spell to whatever targets or area you wish (including the original caster, if appropriate). Again, you must make a Spellcraft check (DC 25 + spell level) to identify the spell you intend to reave, but you are free to choose to redirect a spell whose effect, range, and area you don’t know. If the redirected spell’s correct casting conditions aren’t met (because you guess at an improper target or range, for example), the spell fails.
+## RANDOM PLANAR DESTINATIONS Random Planar
+
+d% Plane Spells such as prismatic spray, reality maelstrom, and scramble 01–05 Heroic portal, and items such as an amulet of the planes and a staff 06–10
+
+Destinations
+
+Domains of Ysgard
+
+Ever-Changing
+
+Chaos of Limbo
+
+Windswept
+
+of power can send an individual to a random plane. The list 11–15 of available planes varies according to the cosmology you’ve 16–20 Infinite chosen. An example using the D&D cosmology is presented 21–25 Tarterian 26–30 Gray in the next column.
+
+31–35 Bleak Transitive Planes such as the Ethereal Plane, the Astral Plane, 36–40 Nine and the Plane of Shadow should not be considered for such 41–45 Infernal random destinations. 46–50
+
+Depths of Pandemonium Layers of the Abyss Depths of Carceri Waste of Hades Eternity of Gehenna Hells of Baator
+
+Battlefield of Acheron
+
+Clockwork
+
+Nirvana of Mechanus
+
+Peaceable
+
+The layer and exact location on the particular plane is up to 51–55 the DM. Transportation to a random plane does not guarantee 56–60 Seven survival there, and individuals who risk such effects should be 61–65 Twin 66–70 Blessed aware of the dangers. 71–75
+
+Kingdoms of Arcadia Mounting Heavens of Celestia Paradises of Bytopia Fields of Elysium
+
+Wilderness
+
+If an individual is someplace other than the Material Plane 76–80 of the Beastlands
+
+Olympian
+
+when randomly switching planes, simply replace the plane of 81–89
+
+Glades of Arborea
+
+Concordant
+
+Domain of the Outlands
+
+Elemental
+
+origin’s entry on the table with the Material Plane. Thus, a staff 90–91
+
+Plane of Fire
+
+Elemental
+
+of power broken on the Elemental Plane of Fire sends the wielder 92–93
+
+Plane of Earth
+
+Elemental
+
+to the Material Plane if a 91 is rolled. 94–95
+
+Plane of Air
+
+Elemental
+
+96–97
+
+| 98 | Positive |
+| --- | --- |
+| 99 | Negative |
+
+Plane of Water Energy Plane Energy Plane
+
+Demiplane
+
+100 of DM’s choice
 
 Reaving dispel can be used to cast an area dispel with the increased maximum caster level, but any magical effects so dispelled cannot be reaved.
 
@@ -17369,6 +17453,7 @@ Each version of this spell can target one of the hazards described below and “
 - A 5-foot-diameter hole is created in a wall of force, forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it might be able to wriggle free.
 - Acreaturethathasbeenpolymorphed, turned to stone, or otherwise transformed from its natural state is returned to its natural form.
 - A magic jar spell is dispelled if a ruby ray of reversal targets the crystal holding the caster’s soul.
+
 - Webs, slime, grease, and other substances that would hamper movement are destroyed in a 20-foot-radius spread.
 
 Focus: A ruby worth at least 500 gp.

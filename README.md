@@ -86,6 +86,17 @@ bulletins and academic papers.
   even when a folio shares its line with text. Table-of-contents and index
   blocks are removed, including multi-column contents pages whose entries
   share lines, since their page references mean nothing in a digital document.
+- **Two-column pages whose gutter is broken:** the column split is usually a
+  word-free band between the columns, but overhanging headings, italic
+  protrusions and small-caps sidebar titles can chop that band into fragments
+  too narrow to trust. The split is then recovered from where the rows stop and
+  start instead — where many rows end at one x and many begin at another, which
+  a word space never is — so the columns are read as two streams rather than
+  interleaved mid-sentence, and their column gap is not mistaken for a table
+  column. A page is only cut this way when both sides hold a quarter of the
+  page's words, average a column's worth of ink, and are not themselves
+  segmented, so a contents page's leader strip or a wide table's aligned cells
+  cannot be taken for columns.
 - **Floated sidebars and column breaks:** prose that wraps beside a sidebar
   box is read as its own stream after the main text, not interleaved with it
   line by line, and a paragraph that runs from the bottom of one column to
@@ -190,9 +201,9 @@ partial `.md` file behind.
   separate tables from text (rare, but it renders as prose when it happens);
   pages with three text streams — two narrow
   sub-columns beside a sidebar — can lose parts of the middle stream, and a
-  page whose columns have no clean gutter (a table whose value column
-  interleaves the prose column's ragged left edge, so no word-free corridor
-  runs between them) can fuse into one table.
+  page whose columns offer neither a word-free corridor nor a pair of aligned
+  row edges (a value column whose cells land at a different x in every line)
+  can still fuse into one table.
   A lore table whose fragment on one page has a single row, or a DC header of
   its own only on the following page, can still be read as prose or as a
   footnote definition.

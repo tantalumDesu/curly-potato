@@ -4,37 +4,47 @@ Multiclass Specialists and
 
 Epic Warlocks, Warmages,
 
-Almost every session of a D&D game will at some point turn on the power of arcane magic. Even if no players in a campaign are playing arcane spellcasters (as rare as that would be in most games), the heroes will inevitably encounter villains or NPC allies who do command arcane power, not to mention the wealth of monsters in the game that wield ARCANIST, MAGE, OR WIZARD? arcane spells or spell-like abilities of their own. Regardless of their own involvement with magic, heroes ignore the power of the arcane at their peril.
+# Introduction
 
-THE NATURE OF MAGIC Archmage: A character with levels in the archmage pres- While magic allows characters to perform many wondrous acts, it’s also important to roleplay the limitations of magic—exclusivity, mystery, and unpredictability.
+Almost every session of a D&D game will at some point turn on the power of arcane magic. Even if no players in a campaign are playing arcane spellcasters (as rare as that would be in most games), the heroes will inevitably encounter villains or NPC allies who do command arcane power, not to mention the wealth of monsters in the game that wield arcane spells or spell-like abilities of their own. Regardless of their own involvement with magic, heroes ignore the power of the arcane at their peril.
 
-Exclusivity refers to the idea that magic isn’t necessarily Mage: An arcane spellcaster whose primary talent is easily accessible to everyone who wants to use it. This might be the single most important difference between magic and technology, given that once it becomes common knowledge how to achieve some specific technological goal (creating a Sorcerer: A member of the sorcerer class. In general, if matchlock musket, for instance), anyone else should be able to obtain the same results by following the same steps in the technological creation process. Specialist: A wizard who has specialized in a school of Knowledge of magic and technical learning propagate in very different ways, though. In an average city in which a hundred people might have sufficient skill to build a matchlock musket, only a dozen mages might have sufficient Warlock: A member of the warlock class, described in knowledge and ability to master a new spell or reproduce a desired arcane effect. Even if magical knowledge is made Wizard: A member of the wizard class. The term includes available, a majority of people will always be incapable of making use of it, lacking either the required heritage, the blessing of a capricious deity, or a mind trained by years of exercise and meditation.
+# THE NATURE OF MAGIC
 
-Mystery is a natural consequence of exclusivity, for with WHAT YOU NEED TO PLAY magic, knowledge is power in a very literal sense. A wise mage thinks long and carefully before sharing knowledge of a spell with someone she doesn’t know well, and some magical innovations have been discovered and lost many times as a result. Likewise, countless fragments of learning and lore come to light again and again in the arcane world—innovations gleaned by individuals who then conceal their discoveries, or which are simply forgotten when their creators die.
+While magic allows characters to perform many wondrous acts, it’s also important to roleplay the limitations of magic—exclusivity, mystery, and unpredictability.
 
-SOURCES This book includes material from other sources, including Dragon Magazine, web articles previously published on the material are intended to create an improved version of that Wizards of the Coast website, and earlier publications such material—to help out prestige classes that were formerly as Oriental Adventures and Tome and Blood. This material suboptimal choices, to adjust feats or spells that were has been picked up and revised to v.3.5 based on feedback simply too good, or take whatever steps the D&D v.3.5 revifrom thousands of D&D players comparing and debating sion made necessary for each individual class, feat, spell, or the strengths and weaknesses of characters and options at item. Of course, if you’re playing with older material and it’s gaming conventions, on message boards, on email lists, and working fine in your game, you shouldn’t feel compelled to over the counters of their friendly local gaming stores. change.
+Exclusivity refers to the idea that magic isn’t necessarily easily accessible to everyone who wants to use it. This might be the single most important difference between magic and technology, given that once it becomes common knowledge how to achieve some specific technological goal (creating a matchlock musket, for instance), anyone else should be able to obtain the same results by following the same steps in the technological creation process.
 
-plete and imperfect nature. No single arcanist, no matter how powerful, knows all spells, all feats, and all methods of casting. In magic, not even the most powerful of spells is absolute, and exceptions and unforeseen complications come along with every arcane rule and law.
+Knowledge of magic and technical learning propagate in very different ways, though. In an average city in which a hundred people might have sufficient skill to build a matchlock musket, only a dozen mages might have sufficient knowledge and ability to master a new spell or reproduce a desired arcane effect. Even if magical knowledge is made available, a majority of people will always be incapable of making use of it, lacking either the required heritage, the blessing of a capricious deity, or a mind trained by years of exercise and meditation.
+
+Mystery is a natural consequence of exclusivity, for with magic, knowledge is power in a very literal sense. A wise mage thinks long and carefully before sharing knowledge of a spell with someone she doesn’t know well, and some magical innovations have been discovered and lost many times as a result. Likewise, countless fragments of learning and lore come to light again and again in the arcane world—innovations gleaned by individuals who then conceal their discoveries, or which are simply forgotten when their creators die.
+
+Finally, unpredictability refers to arcane magic’s incomplete and imperfect nature. No single arcanist, no matter how powerful, knows all spells, all feats, and all methods of casting. In magic, not even the most powerful of spells is absolute, and exceptions and unforeseen complications come along with every arcane rule and law.
+
+## ARCANIST, MAGE, OR WIZARD?
 
 A number of terms can be used to describe arcane spellcasters, some with specific meanings and others simply descriptive.
 
 Arcanist: Any character who can cast arcane spells. The term is essentially synonymous with “arcane spellcaster.”
 
-tige class (see the Dungeon Master’s Guide, page 179), though highly accomplished mages are often referred to as archmages even if they don’t have actual archmage levels.
+Archmage: A character with levels in the archmage prestige class (see the Dungeon Master’s Guide, page 179), though highly accomplished mages are often referred to as archmages even if they don’t have actual archmage levels.
 
-spellcasting. Bards, for example, are not referred to as mages (as sorcerers and wizards are) because spellcasting is simply one facet of their overall talents.
+Mage: An arcane spellcaster whose primary talent is spellcasting. Bards, for example, are not referred to as mages (as sorcerers and wizards are) because spellcasting is simply one facet of their overall talents.
 
-it’s not known whether a character is a sorcerer or a wizard, he or she is referred to as a mage or arcanist.
+Sorcerer: A member of the sorcerer class. In general, if it’s not known whether a character is a sorcerer or a wizard, he or she is referred to as a mage or arcanist.
 
-magic. A specialist should rightly be referred to by the name that goes along with her specialty—abjurer, conjurer, diviner, enchanter, evoker, illusionist, necromancer, or transmuter.
+Specialist: A wizard who has specialized in a school of magic. A specialist should rightly be referred to by the name that goes along with her specialty—abjurer, conjurer, diviner, enchanter, evoker, illusionist, necromancer, or transmuter.
 
-this book beginning on page 5.
+Warlock: A member of the warlock class, described in this book beginning on page 5.
 
-both specialized and nonspecialized wizards, but if a wizard’s school of specialty is known, he is referred to by the appropriate specific name.
+Wizard: A member of the wizard class. The term includes both specialized and nonspecialized wizards, but if a wizard’s school of specialty is known, he is referred to by the appropriate specific name.
+
+## WHAT YOU NEED TO PLAY
 
 Complete Arcane makes use of the information in the three D&D core rulebooks—Player’s Handbook, Dungeon Master’s Guide, and Monster Manual. In addition, it includes references to material in the Epic Level Handbook and the Underdark supplement for the FORGOTTEN REALMS Campaign Setting. Although possession of either or both of these supplements will enhance your enjoyment of this book, they are not strictly necessary.
 
-Most of the changes we made to previously published
+SOURCES This book includes material from other sources, including Dragon Magazine, web articles previously published on the Wizards of the Coast website, and earlier publications such as Oriental Adventures and Tome and Blood. This material has been picked up and revised to v.3.5 based on feedback from thousands of D&D players comparing and debating the strengths and weaknesses of characters and options at gaming conventions, on message boards, on email lists, and over the counters of their friendly local gaming stores.
+
+Most of the changes we made to previously published material are intended to create an improved version of that material—to help out prestige classes that were formerly suboptimal choices, to adjust feats or spells that were simply too good, or take whatever steps the D&D v.3.5 revision made necessary for each individual class, feat, spell, or item. Of course, if you’re playing with older material and it’s working fine in your game, you shouldn’t feel compelled to change.
 
 izards, sorcerers, and bards represent three approaches to classes based on arcane spellcasting. While they offer a tremendous amount of versatility, they’re not the only arcane spellcasters the game could feature. This chapter presents three new standard character classes: the warlock, the warmage, and the wu jen. Unlike a prestige class, a new standard character class is designed for use from a character’s first class level.
 
@@ -172,25 +182,27 @@ Some of a warlock’s invocations, such as frightful blast, modify the damage or
 
 A warlock can apply only one eldritch essence invocation to a single eldritch blast, choosing from any of the eldritch essence invocations that he knows. When a warlock applies an eldritch essence invocation to his eldritch blast, the spell level equivalent of the modified blast is equal to the spelllevel of the eldritch blast or of the eldritch essence invocation, whichever is higher. If a warlock targets a creature with an
 
-eldritch essence blast that has immunity to the invocation’s effect, it still takes the damage from the blast normally (provided it isn’t also immune to the eldritch blast). A warlock can apply a blast shape invocation and an eldritch A warlock can apply an eldritch essence invocation and a blast shape invocation (see below) to the same blast. When a warlock uses both kinds of invocations to alter an eldritch blast, the spell level equivalent is equal to the spell level of the eldritch blast, the level of the eldritch essence invocation, or the level of the blast shape invocation, whichever is higher. Example: Morthos decides to make his eldritch blast attack
+eldritch essence blast that has immunity to the invocation’s effect, it still takes the damage from the blast normally (provided it isn’t also immune to the eldritch blast).
+
+A warlock can apply an eldritch essence invocation and a blast shape invocation (see below) to the same blast. When a warlock uses both kinds of invocations to alter an eldritch blast, the spell level equivalent is equal to the spell level of the eldritch blast, the level of the eldritch essence invocation, or the level of the blast shape invocation, whichever is higher.
 
 Example: Morthos, a 1st-level warlock, decides to make his eldritch blast attack into a frightful blast. Morthos’s eldritch blast is the equivalent of a 1st-level spell, while frightful blast is an effect equivalent to a 2nd-level spell. His frightful blast is thus the equivalent of a 2nd-level spell.
 
-Least Eldritch Essence Invocations Least Blast Shape Invocations
+Least Eldritch Essence Invocations
 
-Frightful Blast: Target must make Will save or become Eldritch Spear: Blast range increases to 250 feet. shaken. Hideous Blow: Melee attack channels eldritch blast.
+Frightful Blast: Target must make Will save or become shaken.
 
-Sickening Blast: Target must make Fortitude save or become sickened. Lesser Blast Shape Invocation
+Sickening Blast: Target must make Fortitude save or become sickened.
 
 Lesser Eldritch Essence Invocations
 
-Beshadowed Blast: Target must make Fortitude save or become blind for 1 round. Greater Blast Shape Invocation
+Beshadowed Blast: Target must make Fortitude save or become blind for 1 round.
 
-Brimstone Blast: Blast deals fire damage and target must Eldritch Cone: Blast takes the shape of a cone. make Reflex save or catch fire.
+Brimstone Blast: Blast deals fire damage and target must make Reflex save or catch fire.
 
-Hellrime Blast: Blast deals cold damage and target must Dark Blast Shape Invocation make Fortitude save or take –2 penalty to Dexterity. Eldritch Doom: Blast affects all enemies within 20 feet.
+Hellrime Blast: Blast deals cold damage and target must make Fortitude save or take –2 penalty to Dexterity.
 
-Greater Eldritch Essence Invocations OTHER INVOCATIONS
+Greater Eldritch Essence Invocations
 
 Bewitching Blast: Target must make Will save or be confused for 1 round.
 
@@ -198,17 +210,51 @@ Noxious Blast: Target must make Fortitude save or be nauseated.
 
 Repelling Blast: Target must make Reflex save or be knocked back.
 
-Vitriolic Blast: Blast ignores spell resistance and deals Least Invocations acid damage for several rounds. Baleful Utterance: Speak word of the Dark Speech and
+Vitriolic Blast: Blast ignores spell resistance and deals acid damage for several rounds.
 
-Dark Eldritch Essence Invocation Beguiling Influence: Gain bonus on Bluff, Diplomacy,
+Dark Eldritch Essence Invocation
 
-Utterdark Blast: Target must make Fortitude save or gain two negative levels. Breath of the Night: Create a fog cloud as the spell.
+Utterdark Blast: Target must make Fortitude save or gain two negative levels.
 
 ## BLAST SHAPE INVOCATIONS
 
-Some of a warlock’s invocations, such as eldritch spear, modify the range, target(s), or area of a warlock’s eldritch blast. These are called blast shape invocations. Unless noted otherwise, eldritch blasts subject to blast shape invocations deal damage normally in addition to imparting the effects described in the invocation description. A warlock can apply only one blast shape at a time to an eldritch blast, and he can choose from any of the blast shape invocations that he knows. A warlock need not apply a blast shape invocation to his eldritch blast. When a warlock applies a blast shape invocation to his eldritch blast, the spell-level equivalent is equal to the spell level of essence invocation (see Eldritch Essence Invocations above) to the same blast. When a warlock uses an eldritch essence and a blast shape to alter an eldritch blast, the spell-level equivalent is equal to the spell level of the eldritch blast, the eldritch essence invocation, or the blast shape invocation,
+Some of a warlock’s invocations, such as eldritch spear, modify the range, target(s), or area of a warlock’s eldritch blast. These are called blast shape invocations. Unless noted otherwise, eldritch blasts subject to blast shape invocations deal damage normally in addition to imparting the effects described in the invocation description. A warlock can apply only one blast shape at a time to an eldritch blast, and he can choose from any of the blast shape invocations that he knows. A warlock need not apply a blast shape invocation to his eldritch blast. When a warlock applies a blast shape invocation to his eldritch blast, the spell-level equivalent is equal to the spell level of the eldritch blast or of the blast shape invocation, whichever is higher.
 
-a hellrime eldritch spear. As a 6th-level warlock, Morthos’s eldritch blast is the equivalent of a 3rd-level spell. Eldritch spear is the equivalent of a 2nd-level spell, while hellrime blast is the equivalent of a 4th-level spell. His hellrime eldritch spear
+A warlock can apply a blast shape invocation and an eldritch essence invocation (see Eldritch Essence Invocations above) to the same blast. When a warlock uses an eldritch essence and a blast shape to alter an eldritch blast, the spell-level equivalent is equal to the spell level of the eldritch blast, the eldritch essence invocation, or the blast shape invocation, whichever is higher.
+
+Example: Morthos decides to make his eldritch blast attack a hellrime eldritch spear. As a 6th-level warlock, Morthos’s eldritch blast is the equivalent of a 3rd-level spell. Eldritch spear is the equivalent of a 2nd-level spell, while hellrime blast is the equivalent of a 4th-level spell. His hellrime eldritch spear is therefore the equivalent of a 4th-level spell.
+
+Least Blast Shape Invocations
+
+Eldritch Spear: Blast range increases to 250 feet.
+
+Hideous Blow: Melee attack channels eldritch blast.
+
+Lesser Blast Shape Invocation
+
+Eldritch Chain: Blast jumps from initial target to secondary targets.
+
+Greater Blast Shape Invocation
+
+Eldritch Cone: Blast takes the shape of a cone.
+
+Dark Blast Shape Invocation
+
+Eldritch Doom: Blast affects all enemies within 20 feet.
+
+## OTHER INVOCATIONS
+
+In addition to the potent blast shape and eldritch essence invocations, warlocks learn a number of others that enable them to perform many tricks and attacks. These invocations are briefly described below, and their full descriptions can be found in Chapter 4: Spells and Invocations.
+
+Least Invocations
+
+Baleful Utterance: Speak word of the Dark Speech and shatter objects as the shatter spell.
+
+Beguiling Influence: Gain bonus on Bluff, Diplomacy, and Intimidate checks.
+
+Breath of the Night: Create a fog cloud as the spell.
+
+Dark One’s Own Luck: Gain a luck bonus on one type of saves.
 
 Darkness: Use darkness as the spell.
 
@@ -221,22 +267,6 @@ Entropic Warding: Deflect incoming ranged attacks, leave no trail, and prevent b
 Leaps and Bounds: Gain bonus on Balance, Jump, and Tumble checks.
 
 Miasmic Cloud: Create a cloud of mist that grants concealment and fatigues those who enter.
-
-the eldritch blast or of the blast shape invocation, whichever is higher.
-
-whichever is higher.
-
-is therefore the equivalent of a 4th-level spell.
-
-Eldritch Chain: Blast jumps from initial target to secondary targets.
-
-In addition to the potent blast shape and eldritch essence invocations, warlocks learn a number of others that enable them to perform many tricks and attacks. These invocations are briefly described below, and their full descriptions can be found in Chapter 4: Spells and Invocations.
-
-shatter objects as the shatter spell.
-
-and Intimidate checks.
-
-Dark One’s Own Luck: Gain a luck bonus on one type of saves.
 
 See the Unseen: Gain see invisibility as the spell and darkvision.
 
@@ -392,17 +422,17 @@ Background: Warmages are chosen (or apply) to attend special arcane war colleges
 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
-Races: Most warmages are humans or half-elves. But the Class Features toughness of spirit needed to survive a term at an arcane war college can manifest itself in any of the common races. It is Weapon and Armor Proficiency: Warmages are profirare for savage humanoids to be accepted into a war college, though some of the more organized societies might set up their own war colleges for arcane spellcasters.
+Races: Most warmages are humans or half-elves. But the toughness of spirit needed to survive a term at an arcane war college can manifest itself in any of the common races. It is rare for savage humanoids to be accepted into a war college, though some of the more organized societies might set up their own war colleges for arcane spellcasters.
 
-Other Classes: Warmages find they have little in common Spells: A warmage casts arcane spells (the same type of with sorcerers and wizards, who learn their craft without the rigors or discipline of a warmage’s apprenticeship. In fact, warmages are likely to be more comfortable with the regimented classes—those that appreciate military training—such as paladins, monks, and fighters.
+Other Classes: Warmages find they have little in common with sorcerers and wizards, who learn their craft without the rigors or discipline of a warmage’s apprenticeship. In fact, warmages are likely to be more comfortable with the regimented classes—those that appreciate military training—such as paladins, monks, and fighters.
 
-Role: The warmage’s spell selection is already determined. He is the ranged magical artillery that military troops rely on, or the center of a smaller adventuring company’s offensive power. An adventuring company with a warmage should strongly consider including a second spellcaster, such as a bard, cleric, druid, or even a wizard, to complement the warmage’s To cast a spell, a warmage must have a Charisma score of offensive focus with defensive and utilitarian abilities.
+Role: The warmage’s spell selection is already determined. He is the ranged magical artillery that military troops rely on, or the center of a smaller adventuring company’s offensive power. An adventuring company with a warmage should strongly consider including a second spellcaster, such as a bard, cleric, druid, or even a wizard, to complement the warmage’s offensive focus with defensive and utilitarian abilities.
 
 ## GAME RULE INFORMATION
 
 Warmages have the following game statistics.
 
-Abilities: Charisma determines how powerful a spell a warmage can cast, how many spells a warmage can cast per day, and how hard those spells are to resist (see Spells, below). A warmage’s Intelligence bonus is added to damage dealt by spells through his warmage edge ability. Like a sorcerer or wizard, a warmage benefits from high Dexterity Unlike a cleric or a wizard, a warmage need not prepare and Constitution scores.
+Abilities: Charisma determines how powerful a spell a warmage can cast, how many spells a warmage can cast per day, and how hard those spells are to resist (see Spells, below). A warmage’s Intelligence bonus is added to damage dealt by spells through his warmage edge ability. Like a sorcerer or wizard, a warmage benefits from high Dexterity and Constitution scores.
 
 Alignment: Any.
 
@@ -414,21 +444,23 @@ Skill Points at 1st Level: (2 + Int modifier) × 4.
 
 Skill Points at Each Additional Level: 2 + Int modifier.
 
-TARTH MOORDA In the arid hills of the Abbor-Alz stands the old fortress of Tarth Moorda, once used by the garrisons of Urnst where they guarded against gnoll and nomad raids from the Bright Desert, but falling into eventual abandonment and ruin when adventurers drove away the humanoid tribes. Fifteen years ago, the Duke of Urnst gave the fortress over to the Order of the Fire Hawk, a society of warmages loyal to the realm who desired an isolated stronghold where new initiates could be trained in solitude. With its dun-colored walls rising forbiddingly above the rockstrewn hills and the sweeping view of the Bright Desert to the south, Tarth Moorda is now the principal academy in which warmages loyal to the Duchy of Urnst are trained, and the emptiness around it rings with the sounds of martial exercises and mighty battle-magic. The uncomfortable climate of the citadel is seen
+Class Features All the following are class features of the warmage.
 
-All the following are class features of the warmage.
+Weapon and Armor Proficiency: Warmages are proficient with all simple weapons, light armor, and light shields. At 8th level, a warmage gains proficiency with medium armor (see Armored Mage, below).
 
-cient with all simple weapons, light armor, and light shields. At 8th level, a warmage gains proficiency with medium armor (see Armored Mage, below).
+Spells: A warmage casts arcane spells (the same type of spells available to sorcerers and wizards), which are drawn from the warmage spell list given below. He can cast any spell he knows without preparing it ahead of time the way a cleric or wizard must. When a warmage gains access to a new level of spells, he automatically knows all the spells for that level listed on the warmage’s spell list. Essentially, his spell list is the same as his spells known list. Warmages also have the option of adding to their existing spell list through their advanced learning ability as they increase in level (see below). See page 90 for the warmage’s spell list.
 
-spells available to sorcerers and wizards), which are drawn from the warmage spell list given below. He can cast any spell he knows without preparing it ahead of time the way a cleric or wizard must. When a warmage gains access to a new level of spells, he automatically knows all the spells for that level listed on the warmage’s spell list. Essentially, his spell list is the same as his spells known list. Warmages also have the option of adding to their existing spell list through their advanced learning ability as they increase in level (see below). See page 90 for the warmage’s spell list.
+To cast a spell, a warmage must have a Charisma score of 10 + the spell’s level (Cha 10 for 0-level spells, Cha 11 for 1stlevel spells, and so forth). The Difficulty Class for a saving throw against a warmage’s spell is 10 + the spell’s level + the warmage’s Charisma modifier. Like other spellcasters, a warmage can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table 1–1: The Warmage. In addition, he receives bonus spells for a high Charisma score (see Table 1–1, page 8 of the Player’s Handbook).
 
-10 + the spell’s level (Cha 10 for 0-level spells, Cha 11 for 1stlevel spells, and so forth). The Difficulty Class for a saving throw against a warmage’s spell is 10 + the spell’s level + the warmage’s Charisma modifier. Like other spellcasters, a warmage can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table 1–1: The Warmage. In addition, he receives bonus spells for a high Charisma score (see Table 1–1, page 8 of the Player’s Handbook).
-
-his spells in advance. He can cast any spell he knows at any time, assuming he has not yet used up his spells per day for that spell level.
+Unlike a cleric or a wizard, a warmage need not prepare his spells in advance. He can cast any spell he knows at any time, assuming he has not yet used up his spells per day for that spell level.
 
 Armored Mage (Ex): Normally, armor of any type interferes with an arcane spellcaster’s gestures, which can cause his spells to fail (if those spells have somatic components). A warmage’s limited focus and specialized training, however, allows him to avoid arcane spell failure as long as he sticks to light armor and light shields. This training does not extend to medium or heavier armors, nor to heavy shields. Nor does this ability apply to spells gained from a different spellcasting class.
 
-as a distinct advantage by the order; the heat and rugged terrain serve to increase the rigorous nature of the initiates’ exercises and training. The Fire Hawks adhere to a strictly ordered martial hierarchy and vigorously patrol the hills and sands near their stronghold. Initiates who have not yet learned to cast their first spells serve as footsoldiers and sentries under the command of more senior students. As High Warmaster, the formidable warmage Sereda Ostarte is head of the order, and six warmasters under her directly oversee the training of new initiates. Sereda is quite concerned with the rise of Rary’s sinister realm in the Bright Desert, and aggressively questions any adventurers found passing through her lands as she seeks word of events deep in the desert (even while hoping to ferret out any spies in the service of the fallen archmage).
+TARTH MOORDA In the arid hills of the Abbor-Alz stands the old fortress of Tarth Moorda, once used by the garrisons of Urnst where they guarded against gnoll and nomad raids from the Bright Desert, but falling into eventual abandonment and ruin when adventurers drove away the humanoid tribes. Fifteen years ago, the Duke of Urnst gave the fortress over to the Order of the Fire Hawk, a society of warmages loyal to the realm who desired an isolated stronghold where new initiates could be trained in solitude.
+
+With its dun-colored walls rising forbiddingly above the rockstrewn hills and the sweeping view of the Bright Desert to the south, Tarth Moorda is now the principal academy in which warmages loyal to the Duchy of Urnst are trained, and the emptiness around it rings with the sounds of martial exercises and mighty battle-magic. The uncomfortable climate of the citadel is seen as a distinct advantage by the order; the heat and rugged terrain serve to increase the rigorous nature of the initiates’ exercises and training.
+
+The Fire Hawks adhere to a strictly ordered martial hierarchy and vigorously patrol the hills and sands near their stronghold. Initiates who have not yet learned to cast their first spells serve as footsoldiers and sentries under the command of more senior students. As High Warmaster, the formidable warmage Sereda Ostarte is head of the order, and six warmasters under her directly oversee the training of new initiates. Sereda is quite concerned with the rise of Rary’s sinister realm in the Bright Desert, and aggressively questions any adventurers found passing through her lands as she seeks word of events deep in the desert (even while hoping to ferret out any spies in the service of the fallen archmage).
 
 PPoosstteerrnnPostern
 
@@ -798,31 +830,36 @@ Warlocks benefit in a specific way from prestige classes have “+1 level of exi
 
 # ACOLYTE OF THE SKIN
 
-The temptation of power drives some people to extreme lengths, regardless of the consequences. Replacing your own skin with that of a living demon is a goal that most couldn’t Hit Die: d8. even conceive of, let alone consider. But this ghastly fate is exactly what some spellcasters seek in their desperate REQUIREMENTS quest.
+The temptation of power drives some people to extreme lengths, regardless of the consequences. Replacing your own skin with that of a living demon is a goal that most couldn’t even conceive of, let alone consider. But this ghastly fate is exactly what some spellcasters seek in their desperate quest.
 
 The Ritual of Bonding is a blasphemy that was long ago eradicated from most arcane libraries, but a few barely legible copies—or at least references thereto—survive along with promises of great power. Spellcasters who happen upon such documents can choose to destroy or ignore the find, but the temptation has already occurred. Those who give in can eventually stumble upon the complete ritual, usually through extended contact with one or more summoned fiends that are all too eager to share their terrible knowledge.
 
-The Ritual of Bonding is painful and not to be undertaken CLASS SKILLS lightly. The ritual requires 10 rounds from initiation to completion, and, once begun, nothing can halt its progress. The fiendish essence consumes the caster’s own skin, an agonizing process that deals 1d4 points of damage in each round of the ritual—wise candidates keep some cure potions on hand. At the end of the rite, the acolyte’s skin sports an oily, almost unnoticeable sheen. However, as he gains additional levels CLASS FEATURES in the prestige class, his skin darkens, sprouts spikes, and gradually gives him a fiendish visage. The fiendish essence also begins to whisper foul secrets to its wearer, urging him to evil. (The wearer can accept or ignore this advice according to his temperament.)
+The Ritual of Bonding is painful and not to be undertaken lightly. The ritual requires 10 rounds from initiation to completion, and, once begun, nothing can halt its progress. The fiendish essence consumes the caster’s own skin, an agonizing process that deals 1d4 points of damage in each round of the ritual—wise candidates keep some cure potions on hand. At the end of the rite, the acolyte’s skin sports an oily, almost unnoticeable sheen. However, as he gains additional levels in the prestige class, his skin darkens, sprouts spikes, and gradually gives him a fiendish visage. The fiendish essence also begins to whisper foul secrets to its wearer, urging him to evil. (The wearer can accept or ignore this advice according to his temperament.)
 
 Acolytes of the skin are ill suited for any position other than one that provides temporal power. Although NPC acolytes might sometimes serve more powerful evil characters as sinister captains, they would rather be calling the shots. They prefer to remain safely ensconced in well-defended fortresses of evil, though sometimes an acolyte might lead an expedition to retrieve a rumored tome of evil arcane magic or other artifact of malign power.
 
 Adaptation: Almost any setting can accommodate the notion of those who go to any length to grab power for themselves, even so far as to bind demons to their own flesh. If your world does not include demons, per se, you could link
 
-Table 2–2: The Acolyte of the Skin fulfill all the following criteria.
+Table 2–2: The Acolyte of the Skin this class to some other malign force or race of supernatural evil creatures instead of demons. For instance, an acolyte of the skin could be a scholar who unearths an ancient treatise on the topic of humanoid interspecies blending.
 
-|  | Base Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
-| 1st | +0 | +2 | +0 | +2 | Wear fiend, poison 1/day | — |
-| 2nd | +1 | +3 | +0 | +3 | Flame resistant | +1 level of existing spellcasting class |
-| 3rd | +2 | +3 | +1 | +3 | Fiendish glare | — |
-| 4th | +3 | +4 | +1 | +4 | — | +1 level of existing spellcasting class |
-| 5th | +3 | +4 | +1 | +4 | Skin adaptation, poison 2/day | — |
-| 6th | +4 | +5 | +2 | +5 | Cold resistant | +1 level of existing spellcasting class |
-| 7th | +5 | +5 | +2 | +5 | Glare of the pit | — |
-| 8th | +6 | +6 | +2 | +6 | — | +1 level of existing spellcasting class |
-| 9th | +6 | +6 | +3 | +6 | Summon fiend | — |
-| 10th | +7 | +7 | +3 | +7 | Fiendish symbiosis | +1 level of existing spellcasting class |
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +2 | +0 | +2 | Wear fiend, |
+| 2nd | +1 | +3 | +0 | +3 | Flame resistant |
+| 3rd | +2 | +3 | +1 | +3 | Fiendish glare |
+| 4th | +3 | +4 | +1 | +4 | — |
+| 5th | +3 | +4 | +1 | +4 | Skin adaptation, |
+| 6th | +4 | +5 | +2 | +5 | Cold resistant |
+| 7th | +5 | +5 | +2 | +5 | Glare of the pit |
+| 8th | +6 | +6 | +2 | +6 | — |
+| 9th | +6 | +6 | +3 | +6 | Summon fiend |
+
+Hit Die: d8.
+
+## REQUIREMENTS
+
+To qualify to become an acolyte of the skin, a character must fulfill all the following criteria.
 
 Alignment: Any nongood.
 
@@ -832,11 +869,15 @@ Spells or Spell-Like Abilities: Caster level 5th.
 
 Special: Must have made peaceful contact with a summoned evil outsider.
 
-Special: Must undergo the Ritual of Bonding (see
+Special: Must undergo the Ritual of Bonding (see above).
+
+## CLASS SKILLS
 
 The acolyte of the skin’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Profession (Wis), and Spellcraft (Int).
 
 Skill Points at Each Level: 2 + Int modifier.
+
+## CLASS FEATURES
 
 All the following are class features of the acolyte of the skin prestige class.
 
@@ -846,11 +887,27 @@ Spells per Day/Spells Known: At each even-numbered level, an acolyte of the skin
 
 Wear Fiend (Su): An acolyte of the skin summons the essence of a fiend and wears it like a second skin. The bonded
 
-this class to some other malign force or race of supernatural evil creatures instead of demons. For instance, an acolyte of the skin could be a scholar who unearths an ancient treatise on the topic of humanoid interspecies blending.
+Spells per Day/Spells Known poison 1/day —
 
-To qualify to become an acolyte of the skin, a character must
++1 level of existing spellcasting class
 
-above).
+—
+
++1 level of existing spellcasting class poison 2/day —
+
++1 level of existing spellcasting class
+
+—
+
++1 level of existing spellcasting class
+
+—
+
+symbiosis
+
+10th +7 +7 +3 +7 Fiendish
+
++1 level of existing spellcasting class
 
 fiendish skin is for all intents and purposes the character’s own. It increases the acolyte of the skin’s natural armor bonus by 1 and grants a +2 inherent bonus to Dexterity. The acolyte also gains darkvision out to 60 feet.
 
@@ -894,7 +951,7 @@ Skills and Feats: Concentration +13, Intimidate +14, Knowledge (the planes) +12,
 
 Language: Common.
 
-Fiendish Glare (Su): Once per day, Vorta can attempt to unnerve opponents with a ferocious glare. Glaring is a standard action that affects any creature Vorta can see within 100 feet. The target becomes shaken for 10 minutes and must attempt a DC 15 Will save or be stunned. The duration of the stun effect depends on the target’s hit points, as described in Hit Die: d4. the fiendish glare ability above. Creatures with immunity to fear effects are immune to Vorta’s fiendish glare. Requirements
+Fiendish Glare (Su): Once per day, Vorta can attempt to unnerve opponents with a ferocious glare. Glaring is a standard action that affects any creature Vorta can see within 100 feet. The target becomes shaken for 10 minutes and must attempt a DC 15 Will save or be stunned. The duration of the stun effect depends on the target’s hit points, as described in the fiendish glare ability above. Creatures with immunity to fear effects are immune to Vorta’s fiendish glare.
 
 Poison (Sp): Once per day, Vorta can use poison as an 8thlevel caster (+5 melee touch; Fortitude DC 16 negates).
 
@@ -904,33 +961,30 @@ Possessions: +3 chain shirt, masterwork morningstar, ring of protection +1, poti
 
 # ALIENIST
 
-Alienists deal with powers and entities from terrifyingly Class Skills remote reaches of space and time. For them, magical power is the triumph of the mind over the rude boundaries of dimension, distance, and often, sanity. With knowledge and determination, they pierce the barrier at the edge of time itself. In the Far Realm, outside time, Herculean minds drift, absorbed in contemplations of madness. Unspeakable beings whisper terrifying secrets to those who dare communication. Class Features These secrets were not meant for mortals, but the alienist plunges into abysses of chaos and entropy that would blast a weaker mind. An alienist’s mad certainty is sometimes Weapon and Armor Proficiency: Alienists gain no
+Alienists deal with powers and entities from terrifyingly remote reaches of space and time. For them, magical power is the triumph of the mind over the rude boundaries of dimension, distance, and often, sanity. With knowledge and determination, they pierce the barrier at the edge of time itself. In the Far Realm, outside time, Herculean minds drift, absorbed in contemplations of madness. Unspeakable beings whisper terrifying secrets to those who dare communication. These secrets were not meant for mortals, but the alienist plunges into abysses of chaos and entropy that would blast a weaker mind. An alienist’s mad certainty is sometimes
 
 Table 2–3: The Alienist strong enough to sway others to believe in her own future transcendence.
 
-|  | Base Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
-| 1st | +0 | +0 | +0 | +2 | Familiar abilities, summon alien | +1 level of existing spellcasting class |
-| 2nd | +1 | +0 | +0 | +3 | Alien blessing | +1 level of existing spellcasting class |
-| 3rd | +1 | +1 | +1 | +3 | Metamagic secret | +1 level of existing spellcasting class |
-| 4th | +2 | +1 | +1 | +4 | Mad certainty | +1 level of existing spellcasting class |
-| 5th | +2 | +1 | +1 | +4 | Pseudonatural familiar | +1 level of existing spellcasting class |
-| 6th | +3 | +2 | +2 | +5 | Extra summoning | +1 level of existing spellcasting class |
-| 7th | +3 | +2 | +2 | +5 | Metamagic secret | +1 level of existing spellcasting class |
-| 8th | +4 | +2 | +2 | +6 | Insane certainty | +1 level of existing spellcasting class |
-| 9th | +4 | +3 | +3 | +6 | Timeless body | +1 level of existing spellcasting class |
-| 10th | +5 | +3 | +3 | +7 | Alien transcendence | +1 level of existing spellcasting class |
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +0 | +2 | Familiar abilities, |
+| 2nd | +1 | +0 | +0 | +3 | Alien blessing |
+
+| 3rd | +1 | +1 | +1 | +3 | Metamagic |
+| --- | --- | --- | --- | --- | --- |
+| 4th | +2 | +1 | +1 | +4 | Mad certainty |
+| 5th | +2 | +1 | +1 | +4 | Pseudonatural |
 
 Alienists might, on rare occasions, gather in secluded groups to enact some obscure ritual, but more often they are encountered singly. NPC alienists sometimes haunt libraries or specialty bookshops in large cities, skulking and mumbling among stacks of rare (and dangerous) volumes.
 
-Adaptation: The inclusion of the alienist in your campaign world, as printed here, requires that you make some basic assumptions about the cosmology of your campaign: Places
-
-drive the sanity from someone’s mind.
+Adaptation: The inclusion of the alienist in your campaign world, as printed here, requires that you make some basic assumptions about the cosmology of your campaign: Places far worse than Hell exist in the multiverse, and even demons have more in common with characters than the entities that exist outside what is known, a mere glimpse of which can drive the sanity from someone’s mind.
 
 If you prefer that demons and devils retain their top seat in the hierarchy of evil, you can adjust this prestige class so that the alienist has congress with demons instead of the nebulous entities of the Far Realm.
 
-To qualify to become an alienist, a character must fulfill all the following criteria.
+Hit Die: d4.
+
+Requirements To qualify to become an alienist, a character must fulfill all the following criteria.
 
 Alignment: Any nonlawful.
 
@@ -938,21 +992,46 @@ Skills: Knowledge (the planes) 8 ranks.
 
 Feat: Augment Summoning.
 
-Spells: Able to cast at least one summoning spell of 3rd
-
-The alienist’s class skills (and the key ability for each skill) are Concentration (Con), Gather Information (Cha), Knowledge (all skills, taken individually) (Int), Listen (Wis), Profession (Wis), Spellcraft (Int), and Spot (Wis).
-
-Skill Points at Each Level: 2 + Int modifier.
-
-far worse than Hell exist in the multiverse, and even demons have more in common with characters than the entities that exist outside what is known, a mere glimpse of which can
-
-level or higher.
+Spells: Able to cast at least one summoning spell of 3rd level or higher.
 
 Special: Must have made peaceful contact with an alienist or a pseudonatural creature.
 
-All the following are class features of the alienist prestige class.
+Class Skills The alienist’s class skills (and the key ability for each skill) are Concentration (Con), Gather Information (Cha), Knowledge (all skills, taken individually) (Int), Listen (Wis), Profession (Wis), Spellcraft (Int), and Spot (Wis).
 
-proficiency with any weapon or armor.
+Skill Points at Each Level: 2 + Int modifier.
+
+Class Features All the following are class features of the alienist prestige class.
+
+Weapon and Armor Proficiency: Alienists gain no proficiency with any weapon or armor.
+
+Spells per Day/Spells Known summon alien +1 level of existing spellcasting class
+
++1 level of existing spellcasting class
+
+secret
+
++1 level of existing spellcasting class +1 level of existing spellcasting class familiar +1 level of existing spellcasting class
+
+summoning
+
+6th +3 +2 +2 +5 Extra
+
+| 7th | +3 | +2 | +2 | +5 | Metamagic |
+| --- | --- | --- | --- | --- | --- |
+| 8th | +4 | +2 | +2 | +6 | Insane certainty |
+| 9th | +4 | +3 | +3 | +6 | Timeless body |
+
++1 level of existing spellcasting class
+
+secret
+
++1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class
+
+transcendence
+
+10th +5 +3 +3 +7 Alien
+
++1 level of existing spellcasting class
 
 Spells per Day/Spells Known: At each level, an alienist gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, a bonus feat, and so on). If she had more than one spellcasting class before becoming an alienist, she must decide to which class to add each level for the purpose of determining spells per day and spells known.
 
@@ -1155,33 +1234,51 @@ Spells per Day/Spells Known: At each level except 5th and 10th, a blood magus ga
 
 Blood Component (Su): A blood magus can substitute a drop of his own blood for a spell’s material components, if any, and in so doing increase the spell’s power. The pinprick or minor knife cut to draw the requisite blood is a free action
 
-(just like using material components) that becomes a normal part of casting the spell. Using this ability deals 1 point of damage to the blood magus but raises the spell’s caster level by 1. Damage reduction, if the character has any, doesn’t apply to this damage. All rules, XP costs, and expenses that apply to Scribe Scroll If a spell has a costly material component (greater than 1 gp), the component must still be provided. If a spell has no material component, a blood magus can still use this ability to enhance a spell if he desires.
+(just like using material components) that becomes a normal part of casting the spell. Using this ability deals 1 point of damage to the blood magus but raises the spell’s caster level by 1. Damage reduction, if the character has any, doesn’t apply to this damage.
 
-Durable Casting (Ex): A blood magus has a knack for being able to concentrate on casting spells and maintaining them despite taking damage while doing so. For the purpose Death Knell (Sp): At 3rd level and higher, a blood magus of making a Concentration check to cast, concentrate on, or direct a spell when he might be distracted by damage, a Blood Draught (Ex): At 4th level, a blood magus learns blood magus subtracts his level from any hit point damage dealt to him by an attack that strikes him during the action (or whenever he is subject to a source of continuous damage, such as Melf’s acid arrow). A blood magus still takes all the damage dealt to him, but the damage is less likely to affect his ability to cast, concentrate on, or direct spells successfully. Once “brewed,” a blood draught remains in circulation For example, a 1st-level blood magus can “ignore” 1 point of damage from each source that damages him while casting a spell for the purpose of determining the DC of his Concentration check to cast successfully. If struck for 5 points of damage while casting a spell, he must make a Concentration check to successfully cast, but the DC is only 10 + 4 (damage dealt minus 1) + the spell’s level. A 5th-level blood magus To consume a draught, a blood magus pricks his skin, could ignore up to 5 points of damage dealt from each source that damages him during casting (and thus wouldn’t have to make a Concentration check if struck for 5 points of damage or less).
+If a spell has a costly material component (greater than 1 gp), the component must still be provided. If a spell has no material component, a blood magus can still use this ability to enhance a spell if he desires.
+
+Durable Casting (Ex): A blood magus has a knack for being able to concentrate on casting spells and maintaining them despite taking damage while doing so. For the purpose of making a Concentration check to cast, concentrate on, or direct a spell when he might be distracted by damage, a blood magus subtracts his level from any hit point damage dealt to him by an attack that strikes him during the action (or whenever he is subject to a source of continuous damage, such as Melf’s acid arrow). A blood magus still takes all the damage dealt to him, but the damage is less likely to affect his ability to cast, concentrate on, or direct spells successfully. For example, a 1st-level blood magus can “ignore” 1 point of damage from each source that damages him while casting a spell for the purpose of determining the DC of his Concentration check to cast successfully. If struck for 5 points of damage while casting a spell, he must make a Concentration check to successfully cast, but the DC is only 10 + 4 (damage dealt minus 1) + the spell’s level. A 5th-level blood magus could ignore up to 5 points of damage dealt from each source that damages him during casting (and thus wouldn’t have to make a Concentration check if struck for 5 points of damage or less).
 
 Because of this ability, damage a blood magus takes from using his blood component and bloodseeking spell special abilities never requires him to make a Concentration check to finish the spell he is casting.
 
 Stanch (Ex): A blood magus automatically becomes stable when his hit points drop below 0. He still dies if he reaches –10 hit points or lower.
 
-Scarification (Ex): Beginning at 2nd level, a blood magus can inscribe spells on his own skin for later use. This process Homunculus (Su): From 5th level on, a blood magus can involves deeply scratching the skin (which deals no damage but often leaves scars). The scratches remain fresh until
+Scarification (Ex): Beginning at 2nd level, a blood magus can inscribe spells on his own skin for later use. This process involves deeply scratching the skin (which deals no damage but often leaves scars). The scratches remain fresh until
 
 Table 2–5: The Blood Magus
 
-Base Attack Fort Ref Will Level Bonus Save Save Save Special Spells per Day/Spells Known 1st +0 +2 +0 +0 Blood component, +1 level of existing arcane spellcasting class durable casting, stanch 2nd +1 +3 +0 +0 Scarification +1 level of existing arcane spellcasting class 3rd +1 +3 +1 +1 Death knell +1 level of existing arcane spellcasting class 4th +2 +4 +1 +1 Blood draught +1 level of existing arcane spellcasting class 5th +2 +4 +1 +1 Homunculus — 6th +3 +5 +2 +2 Bloodseeking spell +1 level of existing arcane spellcasting class 7th +3 +5 +2 +2 Thicker than water +1 level of existing arcane spellcasting class 8th +4 +6 +2 +2 Awaken blood +1 level of existing arcane spellcasting class 9th +4 +6 +3 +3 Infusion +1 level of existing arcane spellcasting class 10th +5 +7 +3 +3 Bloodwalk —
+Base Attack Fort Ref Will Level Bonus Save Save Save Special the inscribed spell is cast, at which time the wound heals normally. Effectively, a blood magus gains the Scribe Scroll feat (see page 99 of the Player’s Handbook) using an alternative medium.
 
-the inscribed spell is cast, at which time the wound heals normally. Effectively, a blood magus gains the Scribe Scroll feat (see page 99 of the Player’s Handbook) using an alternative medium.
+| 1st | +0 | +2 | +0 | +0 | Blood<br>durable casting, |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +3 | +0 | +0 | Scarification |
+| 3rd | +1 | +3 | +1 | +1 | Death knell |
+| 4th | +2 | +4 | +1 | +1 | Blood draught |
+| 5th | +2 | +4 | +1 | +1 | Homunculus |
+| 6th | +3 | +5 | +2 | +2 | Bloodseeking |
+| 7th | +3 | +5 | +2 | +2 | Thicker than |
+| 8th | +4 | +6 | +2 | +2 | Awaken blood |
+| 9th | +4 | +6 | +3 | +3 | Infusion |
+| 10th | +5 | +7 | +3 | +3 | Bloodwalk |
 
-also apply to this ability. Likewise, “reading” a scar follows the same rules as reading a scroll, but only a blood magus can decipher his own scars. One’s own skin leaves a limited amount of room to easily inscribe and “read” magical scars. Thus, a blood magus can have only six of these scars at any one time.
+All rules, XP costs, and expenses that apply to Scribe Scroll also apply to this ability. Likewise, “reading” a scar follows the same rules as reading a scroll, but only a blood magus can decipher his own scars. One’s own skin leaves a limited amount of room to easily inscribe and “read” magical scars. Thus, a blood magus can have only six of these scars at any one time.
 
-has the ability to use death knell as the spell once per day.
+Death Knell (Sp): At 3rd level and higher, a blood magus has the ability to use death knell as the spell once per day.
 
-how to store spells of up to 3rd level in his own blood. Effectively, he gains the Brew Potion feat (see page 89 of the Player’s Handbook) using an alternative medium. All rules, XP costs, and expenses that apply to Brew Potion also apply to this ability, with the following exceptions.
+Blood Draught (Ex): At 4th level, a blood magus learns how to store spells of up to 3rd level in his own blood. Effectively, he gains the Brew Potion feat (see page 89 of the Player’s Handbook) using an alternative medium. All rules, XP costs, and expenses that apply to Brew Potion also apply to this ability, with the following exceptions.
 
-within a magus’s body. The maximum number of draughts he can store at one time is equal to his blood magus level + his Con score, but if he is ever slain, they are all immediately ruined—even if he is subsequently returned to life. Blood draughts are never accidentally lost through major blood loss or by a blood-draining attack.
+Once “brewed,” a blood draught remains in circulation within a magus’s body. The maximum number of draughts he can store at one time is equal to his blood magus level + his Con score, but if he is ever slain, they are all immediately ruined—even if he is subsequently returned to life. Blood draughts are never accidentally lost through major blood loss or by a blood-draining attack.
 
-automatically bringing forth the desired effect. This is a standard action that provokes attacks of opportunity, like drinking a potion. Another individual can partake of a blood draught (if he or she has a strong stomach) by drinking 1 ounce of the blood magus’s blood as a full-round action. The blood magus must have an open wound to share the effects of a blood draught with another creature; if he lacks one, the creature can inflict a wound that deals 1 point of damage to the blood magus as part of the action to consume the draught. A blood magus cannot store his blood in a container to share at a later time. The blood draught must be drawn fresh from his body, or it loses potency within 1 round.
+To consume a draught, a blood magus pricks his skin, automatically bringing forth the desired effect. This is a standard action that provokes attacks of opportunity, like drinking a potion. Another individual can partake of a blood draught (if he or she has a strong stomach) by drinking 1 ounce of the blood magus’s blood as a full-round action. The blood magus must have an open wound to share the effects of a blood draught with another creature; if he lacks one, the creature can inflict a wound that deals 1 point of damage to the blood magus as part of the action to consume the draught. A blood magus cannot store his blood in a container to share at a later time. The blood draught must be drawn fresh from his body, or it loses potency within 1 round.
 
-use his blood to give life to a new companion creature—a homunculus (see page 154 of the Monster Manual). A blood
+Homunculus (Su): From 5th level on, a blood magus can use his blood to give life to a new companion creature—a homunculus (see page 154 of the Monster Manual). A blood
+
+Spells per Day/Spells Known
+
+component,
+
++1 level of existing arcane spellcasting class stanch +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class — spell +1 level of existing arcane spellcasting class water +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class —
 
 magus need not meet any of the given prerequisites to create the homunculus; however, a blood magus must permanently sacrifice 1 hit point as part of the creation process. The process requires 1 hour.
 
@@ -1259,43 +1356,62 @@ Scarification (Ex): Cotter can inscribe up to six spells on his own skin for lat
 
 Stanch (Ex): Cotter automatically becomes stable when his hit points drop below 0. He still dies if he reaches –10 hit points or below.
 
-Sorcerer Spells Known (6/7/7/6/4 per day; caster level 8th): 0—acid splash (+5 ranged touch), detect magic, disrupt undead (+5 ranged touch), flare (DC 15), light, mage hand, message, Hit Die: d4. read magic; 1st—alarm, chill touch (+5 melee touch; DC 15), mage armor (already cast), magic missile, mount; 2nd—bear’s Requirements endurance, blur, see invisibility; 3rd—fireball (DC 18), fly; 4th—enervation (+5 ranged touch).
+Sorcerer Spells Known (6/7/7/6/4 per day; caster level 8th): 0—acid splash (+5 ranged touch), detect magic, disrupt undead (+5 ranged touch), flare (DC 15), light, mage hand, message, read magic; 1st—alarm, chill touch (+5 melee touch; DC 15), mage armor (already cast), magic missile, mount; 2nd—bear’s endurance, blur, see invisibility; 3rd—fireball (DC 18), fly; 4th—enervation (+5 ranged touch).
 
-Possessions: Ring of protection +1, masterwork dagger, cloak Skills: Craft (leatherworking, metalworking, or woodof Charisma +2, potion of cure serious wounds, wand of cat’s grace (22 charges), gold amulet (600 gp), 10 pp.
+Possessions: Ring of protection +1, masterwork dagger, cloak of Charisma +2, potion of cure serious wounds, wand of cat’s grace (22 charges), gold amulet (600 gp), 10 pp.
 
 # EFFIGY MASTER
 
-Fascinated by the animating force of life itself, the effigy master is an expert in the imitation of true life. Through long Class Skills study and experimentation, he learns to infuse his creations with a pseudolife far more resilient and vital than that which animates similar creations of other spellcasters. The effigy master brings to life sculptures made of clay, snow, wax, or mud, and uses this ability to create guardians, defenses, and Skill Points at Each Level: 2 + Int modifier. even companions and cohorts. At the same time, the effigy master continues to study the secrets of magic, albeit at a Class Features slower pace.
+Fascinated by the animating force of life itself, the effigy master is an expert in the imitation of true life. Through long study and experimentation, he learns to infuse his creations with a pseudolife far more resilient and vital than that which animates similar creations of other spellcasters. The effigy master brings to life sculptures made of clay, snow, wax, or mud, and uses this ability to create guardians, defenses, and even companions and cohorts. At the same time, the effigy master continues to study the secrets of magic, albeit at a slower pace.
 
-Effigy masters are often wizards who seek the knowledge of imparting life to nonliving elements as a means to create Weapon and Armor Proficiency: Effigy masters gain no loyal minions that don’t require much maintenance. Sorcerers also sometimes become effigy masters, although they Spells per Day/Spells Known: At each class level after generally don’t pursue the class for long.
+Effigy masters are often wizards who seek the knowledge of imparting life to nonliving elements as a means to create loyal minions that don’t require much maintenance. Sorcerers also sometimes become effigy masters, although they generally don’t pursue the class for long.
 
 NPC effigy masters are unusual individuals. Some sell their services to wealthy lords or merchants who desire retinues of absolutely loyal guards who cannot be charmed or bought. Others are experimenters who indulge in the process of creating pseudolife to satisfy their own curiosity and inquisitiveness. A few are bitter and spiteful loners who delight in creating mockeries of the living or seek to attain power by replacing those who have what the effigy master desires.
 
-Adaptation: Those who really enjoy the concept of the Craft Effigy (Su): An effigy master can create constructs effigy master might wish the prestige class offered more than five levels of advancement. It would be a simple enough matter to extend the class for five more levels, continuing the implied progression in all areas. This means the class should gain an ability at 7th and 9th levels, at least, and perhaps another ability at 10th level. The 7th-level ability could allow new effigies to be created more cheaply. The 9th-level ability
+Adaptation: Those who really enjoy the concept of the effigy master might wish the prestige class offered more than five levels of advancement. It would be a simple enough matter to extend the class for five more levels, continuing the implied progression in all areas. This means the class should gain an ability at 7th and 9th levels, at least, and perhaps another ability at 10th level. The 7th-level ability could allow new effigies to be created more cheaply. The 9th-level ability
 
-Table 2–6: The Effigy Master
+Table 2–6: The Effigy Master could further improve an effigy’s attack, damage, and saving throws by an additional +1. The final ability (in return for not gaining +1 caster level at 10th level) might allow the effigy master to possess an effigy once per day for up to 10 minutes in a manner similar to the magic jar spell.
 
-Base Attack Fort Ref Will Level Bonus Save Save Save Special Spells per Day/Spells Known 1st +0 +0 +0 +2 Craft effigy — 2nd +1 +0 +0 +3 — +1 level of existing spellcasting class 3rd +1 +1 +1 +3 Improved effigy +1 level of existing spellcasting class 4th +2 +1 +1 +4 — +1 level of existing spellcasting class 5th +2 +1 +1 +4 Effigy link +1 level of existing spellcasting class
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +0 | +2 | Craft effigy |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +1 | +1 | +1 | +3 | Improved |
+| 4th | +2 | +1 | +1 | +4 | — |
+| 5th | +2 | +1 | +1 | +4 | Effigy link |
 
-could further improve an effigy’s attack, damage, and saving throws by an additional +1. The final ability (in return for not gaining +1 caster level at 10th level) might allow the effigy master to possess an effigy once per day for up to 10 minutes in a manner similar to the magic jar spell.
+Hit Die: d4.
 
-To qualify to become an effigy master, a character must fulfill all the following criteria.
+Requirements To qualify to become an effigy master, a character must fulfill all the following criteria.
 
-working) 10 ranks, Knowledge (arcana) 5 ranks, Spellcraft 5 ranks, Use Magic Device 2 ranks.
+Skills: Craft (leatherworking, metalworking, or woodworking) 10 ranks, Knowledge (arcana) 5 ranks, Spellcraft 5 ranks, Use Magic Device 2 ranks.
 
 Feat: Craft Wondrous Item.
 
 Special: Must have the simulacrum spell on a class spell list, whether or not the character is able to cast it.
 
-The effigy master’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), and Spellcraft (Int).
+Class Skills The effigy master’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), and Spellcraft (Int).
 
-All the following are class features of the effigy master prestige class.
+Skill Points at Each Level: 2 + Int modifier.
 
-proficiency with any weapon or armor.
+Class Features All the following are class features of the effigy master prestige class.
 
-1st, an effigy master gains new spells per day (and spells known, if applicable) as if he had also gained a level in a spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, a bonus feat, and so on). If he had more than one spellcasting class before becoming an effigy master, he must decide to which class to add each level for the purpose of determining spells per day and spells known.
+Weapon and Armor Proficiency: Effigy masters gain no proficiency with any weapon or armor.
 
-known as effigies (see page 151). Unlike other creators, he need not possess the Craft Construct feat to complete this task, nor does he need the feat or ranks in Knowledge (architecture and engineering) to repair an effigy he creates (see page 151 for details on repairing an effigy). An effigy master can add his class level to his caster level to determine the maximum Hit Dice of effigy that he can create.
+Spells per Day/Spells Known: At each class level after 1st, an effigy master gains new spells per day (and spells known, if applicable) as if he had also gained a level in a spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, a bonus feat, and so on). If he had more than one spellcasting class before becoming an effigy master, he must decide to which class to add each level for the purpose of determining spells per day and spells known.
+
+Craft Effigy (Su): An effigy master can create constructs known as effigies (see page 151). Unlike other creators, he need not possess the Craft Construct feat to complete this task, nor does he need the feat or ranks in Knowledge (architecture and engineering) to repair an effigy he creates (see page 151 for details on repairing an effigy). An effigy master can add his class level to his caster level to determine the maximum Hit Dice of effigy that he can create.
+
+Spells per Day/Spells Known
+
+—
+
++1 level of existing spellcasting class effigy +1 level of existing spellcasting class
+
++1 level of existing spellcasting class
+
++1 level of existing spellcasting class
 
 Crafting an effigy requires a body to be built from wood, leather, metal, and wire. This requires a DC 15 Craft (woodworking, leatherworking, or metalworking) check. The gp and XP required to create the effigy depends on its size, as described on page 155.
 
@@ -1680,24 +1796,27 @@ Empathic Link (Su): Raadi can communicate telepathically with his familiar at a 
 
 Share Spells (Su): Raadi may have any spell he casts on himself also affect his familiar if the latter is within 5 feet at the time. He may also cast a spell with a target of “You” on his familiar.
 
-Sorcerer Spells Known (6/7/7/7/6/3 per day; caster level 10th): 0—arcane mark, dancing lights, detect magic, detect poison, flare (DC 14), mage hand, ray of frost (+9 ranged touch), read magic, touch of fatigue (+4 melee touch; DC 14); Hit Die: d4. 1st—charm person (DC 15), comprehend languages, lesser orb of fire†, mage armor (already cast), true strike; 2nd—darkvision, Requirements Melf’s acid arrow (+9 ranged touch), mirror image, resist energy; 3rd—clairaudience/clairvoyance, dispel magic, ray of exhaustion (+9 ranged touch); 4th—confusion (DC 18), dimension door; Skills: Decipher Script 9 ranks, Disable Device 4 ranks, 5th—wall of force.
+Sorcerer Spells Known (6/7/7/7/6/3 per day; caster level 10th): 0—arcane mark, dancing lights, detect magic, detect poison, flare (DC 14), mage hand, ray of frost (+9 ranged touch), read magic, touch of fatigue (+4 melee touch; DC 14); 1st—charm person (DC 15), comprehend languages, lesser orb of fire†, mage armor (already cast), true strike; 2nd—darkvision, Melf’s acid arrow (+9 ranged touch), mirror image, resist energy; 3rd—clairaudience/clairvoyance, dispel magic, ray of exhaustion (+9 ranged touch); 4th—confusion (DC 18), dimension door; 5th—wall of force.
 
-† New spell described on page 116. Feat: Scribe Scroll. Possessions: Quarterstaff, cloak of Charisma +2, gloves of Dexter- Spells: Able to prepare and cast 3rd-level arcane spells. ity +2, amulet of natural armor +1, ring of protection +1, potion of cure serious wounds, 2 scrolls of lightning bolt (10th level), wand Class Skills of invisibility (10 charges), gold brooch (800 gp), 45 pp.
+† New spell described on page 116.
+
+Possessions: Quarterstaff, cloak of Charisma +2, gloves of Dexterity +2, amulet of natural armor +1, ring of protection +1, potion of cure serious wounds, 2 scrolls of lightning bolt (10th level), wand of invisibility (10 charges), gold brooch (800 gp), 45 pp.
 
 # GEOMETER
 
-Runes, glyphs, sigils, and symbols hold great magical power. Skill Points at Each Level: 2 + Int modifier. The geometer is the master of written magic and spells inscribed within a perfectly rendered diagram. While other Class Features spellcasters must record their spells in pages upon pages of cryptic formulae, the geometer knows that every spell has a perfect geometrical design, a figure whose angles and Weapon and Armor Proficiency: Geometers gain no intersections hint at the secrets hidden in the structure of the multiverse.
+Runes, glyphs, sigils, and symbols hold great magical power. The geometer is the master of written magic and spells inscribed within a perfectly rendered diagram. While other spellcasters must record their spells in pages upon pages of cryptic formulae, the geometer knows that every spell has a perfect geometrical design, a figure whose angles and intersections hint at the secrets hidden in the structure of the multiverse.
 
 Table 2–10: The Geometer
 
-|  | Base Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
-| 1st | +0 | +0 | +0 | +2 | Glyph of warding,<br>draw spellglyph | +1 level of existing arcane spellcasting class |
-| 2nd | +1 | +0 | +0 | +3 | Book of geometry | +1 level of existing arcane spellcasting class |
-| 3rd | +1 | +1 | +1 | +3 | Sigilsight | +1 level of existing arcane spellcasting class |
-| 4th | +2 | +1 | +1 | +4 | Pass sigil | +1 level of existing arcane spellcasting class |
-| 5th | +2 | +1 | +1 | +4 | Powerful spellglyph,<br>greater glyph of warding | +1 level of existing arcane spellcasting class |
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +0 | +2 | Glyph of warding<br>draw spellglyph |
+
+| 2nd | +1 | +0 | +0 | +3 | Book of |
+| --- | --- | --- | --- | --- | --- |
+| 3rd | +1 | +1 | +1 | +3 | Sigilsight |
+| 4th | +2 | +1 | +1 | +4 | Pass sigil |
 
 Geometers are almost always wizards. Many specialize in the school of abjuration, since spells of arcane geometry are often among the most potent magical defenses available. Sorcerers and bards do not prepare spells, and therefore rarely qualify for the class. In any event, they lack the meticulous and studious inclination to perform magic by scribing painstaking diagrams.
 
@@ -1705,15 +1824,35 @@ NPCs who take up the geometer class frequently hold meetings in which numerous m
 
 Adaptation: While this prestige class describes a geometer independent of any location, an interesting idea in any campaign that contains a geometer would be the inclusion of a location where a powerful glyph is permanently inscribed in a cliff face or at a mountain’s base (or apex). This special glyph, perhaps called the Perfect Geometry, would be important to geometers who learn of it, granting them some additional spell knowledge or versatility with their spells (perhaps, once the Perfect Geometry is visited and traced by a geometer, that geometer learns to cast one more glyph-related spell per day).
 
-To qualify to become a geometer, a character must fulfill all the following criteria.
+Hit Die: d4.
 
-Knowledge (arcana) 9 ranks, Search 4 ranks.
+Requirements To qualify to become a geometer, a character must fulfill all the following criteria.
 
-The geometer’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Disable Device (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Search (Int), and Spellcraft (Int).
+Skills: Decipher Script 9 ranks, Disable Device 4 ranks, Knowledge (arcana) 9 ranks, Search 4 ranks.
 
-All the following are class features of the geometer prestige class.
+Feat: Scribe Scroll.
 
-proficiency with any weapon or armor.
+Spells: Able to prepare and cast 3rd-level arcane spells.
+
+Class Skills The geometer’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Disable Device (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Search (Int), and Spellcraft (Int).
+
+Skill Points at Each Level: 2 + Int modifier.
+
+Class Features All the following are class features of the geometer prestige class.
+
+Weapon and Armor Proficiency: Geometers gain no proficiency with any weapon or armor.
+
+Spells per Day/Spells Known , +1 level of existing arcane spellcasting class
+
+geometry
+
++1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
+
+spellglyph,
+
+5th +2 +1 +1 +4 Powerful greater glyph of
+
++1 level of existing arcane spellcasting class warding
 
 Spells per Day/Spells Known: At each level, a geometer gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If he had more than one arcane spellcasting class before becoming a geometer, he must decide to which class to add each level for the purpose of determining spells per day and spells known.
 
@@ -2036,87 +2175,89 @@ Warding (Sp): Iaryo can create a personal warding (affects her space), an area w
 
 storm; 5th—dismissal (DC 20), hold monster (DC 18), teleport; 6th—acid fog, globe of invulnerability.
 
-Spellbook: as above plus 0—all others except detect undead, ghost sound, touch of fatigue; 1st—mage armor, shield; 2nd—arcane lock, resist energy, rope trick; 3rd—protection from energy; 4th—Evard’s black tentacles, remove curse, wall of ice; 5th—Bigby’s interposing hand, feeblemind, Mordenkainen’s private sanctum, teleport;
+Spellbook: as above plus 0—all others except detect undead, ghost sound, touch of fatigue; 1st—mage armor, shield; 2nd—arcane lock, resist energy, rope trick; 3rd—protection from energy; 4th—Evard’s black tentacles, remove curse, wall of ice; 5th—Bigby’s interposing hand, feeblemind, Mordenkainen’s private sanctum, teleport; 6th—greater dispel magic, summon monster VI.
 
-| 6th—greater dispel magic, summon monster VI. | draining the essence of this being. |
-| --- | --- |
-| Possessions: Amulet of natural armor +1, cloak of resistance | Hit Die: d4. |
+Possessions: Amulet of natural armor +1, cloak of resistance +2, bead of force, staff of abjuration (12 charges), scroll of Mordenkainen’s private sanctum, scroll of summon monster VI, spellbooks, spell component pouch, 27 pp.
 
-+2, bead of force, staff of abjuration (12 charges), scroll of Mordenkainen’s private sanctum, scroll of summon monster VI, Requirements spellbooks, spell component pouch, 27 pp.
+# MAGE OF THE ARCANE ORDER
 
-MAGE OF THE Skill: Knowledge (arcana) 8 ranks.
+Also called a “guildmage,” a member of this prestige class is a spellcaster who belongs to an academy and guild known as the Arcane Order. The academy is called the Order in casual conversation, or sometimes just “that college of wizardry.” It is both a school for fledgling spellcasters and a guild for those of advanced knowledge and power.
 
-# ARCANE ORDER
-
-Also called a “guildmage,” a member of this prestige class is Spells: Able to prepare and cast 2nd-level arcane spells. a spellcaster who belongs to an academy and guild known as Special: Prospective members must pay an initiation fee the Arcane Order. The academy is called the Order in casual conversation, or sometimes just “that college of wizardry.” It is both a school for fledgling spellcasters and a guild for those Class Skills of advanced knowledge and power.
-
-The Arcane Order’s charter is twofold. The group’s first objective is advancing magical knowledge through both ongoing research and archeological investigation of lost arcane disciplines. A good portion of research is centered around elucidating a “magical grammar” of the great power wielded in ages past, and this research has borne wondrous fruit: metamagic feats. The second tenet is the support and welfare Class Features of the Order’s membership, initially through arcane schooling and later through companionship, resources, boarding, and access to the Spellpool (see the sidebar on page 49). Although nonwizards can benefit somewhat from what the Order has to offer, its emphasis on wizardry deters most applicants. In fact, the Order boasts almost no sorcerers, bards, or other characters with significant talent as spontaneous casters.
+The Arcane Order’s charter is twofold. The group’s first objective is advancing magical knowledge through both ongoing research and archeological investigation of lost arcane disciplines. A good portion of research is centered around elucidating a “magical grammar” of the great power wielded in ages past, and this research has borne wondrous fruit: metamagic feats. The second tenet is the support and welfare of the Order’s membership, initially through arcane schooling and later through companionship, resources, boarding, and access to the Spellpool (see the sidebar on page 49). Although nonwizards can benefit somewhat from what the Order has to offer, its emphasis on wizardry deters most applicants. In fact, the Order boasts almost no sorcerers, bards, or other characters with significant talent as spontaneous casters.
 
 NPC guildmages often join adventuring companies of nonspellcasters who are not affiliated with the Order. Thus, they could be encountered anywhere adventure beckons. However, a guild member in good standing returns when he can to the campus, pays his required dues, and does his part in the upkeep of the Spellpool.
 
 Table 2–13: The Mage of the Arcane Order
 
-|  | Base Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
-| 1st | +0 | +0 | +0 | +2 | Guild member, Spellpool I | +1 level of existing arcane spellcasting class |
-| 2nd | +1 | +0 | +0 | +3 | Free metamagic feat | +1 level of existing arcane spellcasting class |
-| 3rd | +1 | +1 | +1 | +3 | Bonus language | +1 level of existing arcane spellcasting class |
-| 4th | +2 | +1 | +1 | +4 | Spellpool II | +1 level of existing arcane spellcasting class |
-| 5th | +2 | +1 | +1 | +4 | New spell | +1 level of existing arcane spellcasting class |
-| 6th | +3 | +2 | +2 | +5 | Bonus language | +1 level of existing arcane spellcasting class |
-| 7th | +3 | +2 | +2 | +5 | Spellpool III | +1 level of existing arcane spellcasting class |
-| 8th | +4 | +2 | +2 | +6 | New spell | +1 level of existing arcane spellcasting class |
-| 9th | +4 | +3 | +3 | +6 | Free metamagic feat | +1 level of existing arcane spellcasting class |
-| 10th | +5 | +3 | +3 | +7 | Regent | +1 level of existing arcane spellcasting class |
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +0 | +0 | +0 | +2 | Guild member, |
+| 2nd | +1 | +0 | +0 | +3 | Free metamagic |
+| 3rd | +1 | +1 | +1 | +3 | Bonus language |
+| 4th | +2 | +1 | +1 | +4 | Spellpool II |
+| 5th | +2 | +1 | +1 | +4 | New spell |
+| 6th | +3 | +2 | +2 | +5 | Bonus language |
+| 7th | +3 | +2 | +2 | +5 | Spellpool III |
+| 8th | +4 | +2 | +2 | +6 | New spell |
+| 9th | +4 | +3 | +3 | +6 | Free metamagic |
+| 10th | +5 | +3 | +3 | +7 | Regent |
 
-Adaptation: This prestige class can be tweaked by changing the premise of the Spellpool. Instead of a construct of stored spells that must always be paid back, lest debt be incurred (see below), perhaps the Order managed to subdue and chain a demigod of ancient days below their stronghold. What the Order members actually do when they call spells from the “Spellpool” is, perhaps unbeknownst to them, slowly
+Adaptation: This prestige class can be tweaked by changing the premise of the Spellpool. Instead of a construct of stored spells that must always be paid back, lest debt be incurred (see below), perhaps the Order managed to subdue and chain a demigod of ancient days below their stronghold. What the Order members actually do when they call spells from the “Spellpool” is, perhaps unbeknownst to them, slowly draining the essence of this being.
 
-ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Speak Language (n/a), and Spellcraft (Int).
+Hit Die: d4.
 
-Skill Points at Each Level: 2 + Int modifier.
+Requirements To qualify to become a mage of the Arcane Order, a character must fulfill all the following criteria.
 
-All the following are class features of the mage of the Arcane Order prestige class.
-
-Weapon and Armor Proficiency: Mages of the Arcane Order gain no proficiency with any weapon or armor.
-
-Spells per Day/Spells Known: At each level, a mage of the Arcane Order gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If he had more than one arcane spellcasting class before becoming a mage
-
-To qualify to become a mage of the Arcane Order, a character must fulfill all the following criteria.
+Skill: Knowledge (arcana) 8 ranks.
 
 Feats: Cooperative Spell and any one other metamagic feat.
 
-of 750 gp.
+Spells: Able to prepare and cast 2nd-level arcane spells.
 
-The mage of the Arcane Order’s class skills (and the key
+Special: Prospective members must pay an initiation fee of 750 gp.
 
-of the Arcane Order, he must decide to which class to add
+Class Skills The mage of the Arcane Order’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Speak Language (n/a), and Spellcraft (Int).
 
-each level for the purpose of determining spells per day and Spellpool (Su): Mages of the Arcane Order can call spells spells known.
+Skill Points at Each Level: 2 + Int modifier.
 
-Guild Member: A “guild-level” mage of the Arcane Order pays monetary dues and accepts various duties in return for member benefits. The dues are 30 gp per month. Duties include putting in an appearance on campus at least once every six months and accepting any special commissions handed down by senior members. A guildmage who falls into arrears on his dues by more than three months has his membership revoked and loses access to the Spellpool. Bonus Metamagic Feat: At 2nd level and again at 9th Reinstating membership is difficult. However, ex-members do not lose any spells or metamagic feats they had gained while in good standing.
+Class Features All the following are class features of the mage of the Arcane Order prestige class.
 
-A member in good standing can board at the Arcane Order campus between adventures, paying only 5 sp per day for Bonus Language: At 3rd level and again at 6th level, a common-quality meals and lodging. At his leisure, he can browse the Order’s well-respected library, which is stocked with tomes on both mundane and arcane lore (though no New Spell: When a mage of the Arcane Order reaches spellbooks are kept here). Likewise, he can use the Order’s common laboratory facilities when creating magic items (although material costs remain out-of-pocket). Furthermore, he is free to read and post notices to the “job board,” a mundane medium whereby fellow members of the Order pass information, advertise their interest in a research topic or adventure, or attempt to sell an interesting oddity, magical or otherwise. Last but not least, members form professional Regent: A 10th-level mage of the Arcane Order is awarded ties with their fellow wizards, possibly leading to lasting friendships or alliances.
+Weapon and Armor Proficiency: Mages of the Arcane Order gain no proficiency with any weapon or armor.
 
-THE SPELLPOOL A magical reservoir of spell energy is bound into a special matrix A member first joining the Order gains Spellpool I privileges, in a guarded vault on a sublevel of the Order’s headquarters. which grants access to spells of 1st to 3rd level. Spellpool II Using his guild focus, a mage of the Arcane Order can “call” allows access to 4th- to 6th-level spells, and Spellpool III grants spells from this common resource as needed. access to 7th- to 9th-level spells. No 0-level spells are available,
+Spells per Day/Spells Known: At each level, a mage of the Arcane Order gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If he had more than one arcane spellcasting class before becoming a mage of the Arcane Order, he must decide to which class to add
 
-Calling a Spell: Calling a spell from the Spellpool can be done but the Spellpool can provide any other spell on the wizard/sorat any distance but requires the caster to have an open, unused cerer spell list in the Player’s Handbook, as well as any additional spell slot of the appropriate level. Wizards preparing spells for spells designated by the DM. the day decide at that time whether to leave some spell slots open. A spellcaster can call only for a spell of a level that he could incurs a debt. He must return an “energy packet” to the Spellnormally cast. He can call a number of spells per day whose pool: a spell he has prepared of a level equal level to that of total levels are equal to or less than half his caster level (round the called spell, or a number of spells whose combined levels down, minimum one). For example, Turial Edemont, a 5th-level equal the level of the called spell. For instance, the Spellpool wizard/4th-level mage of the Arcane Order can call one 4th-level debt for a 5th-level spell is five levels, which could be paid off spell per day, two 2nd-level spells per day, or any other combina- with another 5th-level spell or any combination of spells whose tion of spells whose levels do not exceed four, assuming he has levels total five. Returning a spell is a full-round action, like slots available and his Spellpool debt isn’t too high (see below). calling a spell, and depletes a prepared spell slot as if the spell When a caster calls a spell, he takes a full-round action to had been cast. concentrate on his focus (which provokes attacks of opportunity). The spell appears in the caster’s mind at the beginning of the character’s class level; otherwise, the mage’s access to his next turn and can be used immediately. However, if he does the Spellpool is automatically suspended. Once the debt is not cast the called spell within a number of minutes equal to repaid, a suspended caster immediately regains access to the his caster level, it fades from his mind as though cast. A wizard Spellpool—except that failure to pay off a debt within one year cannot learn a called spell, despite its temporary presence in his results in a spellcaster’s expulsion from the Order. A mage consciousness, though of course he could later attempt to learn can’t run a “positive balance” with the Spellpool, paying off a the spell through standard means. debt before incurring it.
+Spellpool I feat
 
-from a common source: the Spellpool. New members receive a special focus (a trinket chosen by the spellcaster, such as a ring, brooch, scarf, or other portable item) at the time of their initiation. The focus allows access to the Spellpool and works only for its owner. If a mage of the Arcane Order loses his focus, he must undergo another initiation. The range of available spells increases at 4th and 7th levels. See the sidebar below for details.
+feat
 
-level, a mage of the Arcane Order gains sudden insight from studying the reconstructed texts of ancient magical grimoires. He gains a metamagic feat of his choice as a bonus feat. He must still meet the prerequisites of the feat.
+Spells per Day/Spells Known +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
-guildmage’s access to the Order’s superb library and resources allows him to learn a new language.
+each level for the purpose of determining spells per day and spells known.
 
-5th level, and again at 8th level, a fellow wizard allows the character to copy a spell from his or her spellbook (chosen by the player, subject to the DM’s approval). He does not need to make a Spellcraft check to copy the spell into his own spellbook, although specialist wizards still cannot learn spells from prohibited schools. Spellcasters who do not use spellbooks gain no benefit from this ability.
+Guild Member: A “guild-level” mage of the Arcane Order pays monetary dues and accepts various duties in return for member benefits. The dues are 30 gp per month. Duties include putting in an appearance on campus at least once every six months and accepting any special commissions handed down by senior members. A guildmage who falls into arrears on his dues by more than three months has his membership revoked and loses access to the Spellpool. Reinstating membership is difficult. However, ex-members do not lose any spells or metamagic feats they had gained while in good standing.
 
-the status of regent. A regent gains a +2 competence bonus on all Charisma-based interaction checks when dealing with lower-level members of the Order.
+A member in good standing can board at the Arcane Order campus between adventures, paying only 5 sp per day for common-quality meals and lodging. At his leisure, he can browse the Order’s well-respected library, which is stocked with tomes on both mundane and arcane lore (though no spellbooks are kept here). Likewise, he can use the Order’s common laboratory facilities when creating magic items (although material costs remain out-of-pocket). Furthermore, he is free to read and post notices to the “job board,” a mundane medium whereby fellow members of the Order pass information, advertise their interest in a research topic or adventure, or attempt to sell an interesting oddity, magical or otherwise. Last but not least, members form professional ties with their fellow wizards, possibly leading to lasting friendships or alliances.
 
-Spell Availability: Three stages of access to the Spellpool exist.
+Spellpool (Su): Mages of the Arcane Order can call spells from a common source: the Spellpool. New members receive a special focus (a trinket chosen by the spellcaster, such as a ring, brooch, scarf, or other portable item) at the time of their initiation. The focus allows access to the Spellpool and works only for its owner. If a mage of the Arcane Order loses his focus, he must undergo another initiation. The range of available spells increases at 4th and 7th levels. See the sidebar below for details.
 
-Spellpool Debt: Every time a spellcaster calls a spell, he
+Bonus Metamagic Feat: At 2nd level and again at 9th level, a mage of the Arcane Order gains sudden insight from studying the reconstructed texts of ancient magical grimoires. He gains a metamagic feat of his choice as a bonus feat. He must still meet the prerequisites of the feat.
 
-The debt must be repaid within a number of days equal to
+Bonus Language: At 3rd level and again at 6th level, a guildmage’s access to the Order’s superb library and resources allows him to learn a new language.
+
+New Spell: When a mage of the Arcane Order reaches 5th level, and again at 8th level, a fellow wizard allows the character to copy a spell from his or her spellbook (chosen by the player, subject to the DM’s approval). He does not need to make a Spellcraft check to copy the spell into his own spellbook, although specialist wizards still cannot learn spells from prohibited schools. Spellcasters who do not use spellbooks gain no benefit from this ability.
+
+Regent: A 10th-level mage of the Arcane Order is awarded the status of regent. A regent gains a +2 competence bonus on all Charisma-based interaction checks when dealing with lower-level members of the Order.
+
+THE SPELLPOOL A magical reservoir of spell energy is bound into a special matrix in a guarded vault on a sublevel of the Order’s headquarters. Using his guild focus, a mage of the Arcane Order can “call” spells from this common resource as needed.
+
+Calling a Spell: Calling a spell from the Spellpool can be done at any distance but requires the caster to have an open, unused spell slot of the appropriate level. Wizards preparing spells for the day decide at that time whether to leave some spell slots open. A spellcaster can call only for a spell of a level that he could normally cast. He can call a number of spells per day whose total levels are equal to or less than half his caster level (round down, minimum one). For example, Turial Edemont, a 5th-level wizard/4th-level mage of the Arcane Order can call one 4th-level spell per day, two 2nd-level spells per day, or any other combination of spells whose levels do not exceed four, assuming he has slots available and his Spellpool debt isn’t too high (see below). When a caster calls a spell, he takes a full-round action to concentrate on his focus (which provokes attacks of opportunity). The spell appears in the caster’s mind at the beginning of his next turn and can be used immediately. However, if he does not cast the called spell within a number of minutes equal to his caster level, it fades from his mind as though cast. A wizard cannot learn a called spell, despite its temporary presence in his consciousness, though of course he could later attempt to learn the spell through standard means.
+
+Spell Availability: Three stages of access to the Spellpool exist. A member first joining the Order gains Spellpool I privileges, which grants access to spells of 1st to 3rd level. Spellpool II allows access to 4th- to 6th-level spells, and Spellpool III grants access to 7th- to 9th-level spells. No 0-level spells are available, but the Spellpool can provide any other spell on the wizard/sorcerer spell list in the Player’s Handbook, as well as any additional spells designated by the DM.
+
+Spellpool Debt: Every time a spellcaster calls a spell, he incurs a debt. He must return an “energy packet” to the Spellpool: a spell he has prepared of a level equal level to that of the called spell, or a number of spells whose combined levels equal the level of the called spell. For instance, the Spellpool debt for a 5th-level spell is five levels, which could be paid off with another 5th-level spell or any combination of spells whose levels total five. Returning a spell is a full-round action, like calling a spell, and depletes a prepared spell slot as if the spell had been cast.
+
+The debt must be repaid within a number of days equal to the character’s class level; otherwise, the mage’s access to the Spellpool is automatically suspended. Once the debt is repaid, a suspended caster immediately regains access to the Spellpool—except that failure to pay off a debt within one year results in a spellcaster’s expulsion from the Order. A mage can’t run a “positive balance” with the Spellpool, paying off a debt before incurring it.
 
 The regents set the Arcane Order’s rules and policies, meeting each month in the Council of Regents. A regent must attend six council meetings in one year or be removed from the council and lose his regent status (he loses no other benefits of guild membership, nor does he lose his level in the prestige class). Enacting new policies or eradicating old ones requires a three-fifths majority vote to pass.
 
@@ -2334,29 +2475,31 @@ Weapon ciency: Mindbenders gain no proficiency with any weapon or armor.
 | Skill Boost (Ex): of Motive | A mindbender manipulation, at 2nd level, he can bonus on Bluff, checks. |
 | Push the Weak Mind (Sp): | can infl uence the |
 
-At each odd-numbered level, spells per day (and spells known, had also gained a level in an arcane he belonged before adding the not, however, gain any other benefiwould have gained (such as gained by a wizard). If he had more class before becoming a mindbender, to which class to add each level spells per day and spells unlocks one of the most basic craft at 1st level, gaining the ability with any creature within is a consummate student be it magical or mundane. Beginning add 1/2 his class level as a competence Diplomacy, Intimidate, and Sense
+level, spells per day (and spells known, arcane he belonged before adding the benefiwould have gained (such as gained by a wizard). If he had more class before becoming a mindbender, level spells per day and spells
 
-At 2nd level and higher, a mindbender actions of a living creature of Large or smaller size once per day. This ability functions like a suggestion spell, except that the range is 100 feet and the duration is 5 hours plus 1 hour per class level. The mindbender can communicate the suggested course of action telepathically if he chooses, which allows him to use the effect regardless of the target’s language. A successful Will save (DC 13 + primary spellcasting ability modifier) negates the effect. (Primary spellcasting ability is Intelligence for
+basic ability with any creature within
 
-Table 2–15: The Mindbender given time. If he attempts to use this power on a creature while he has another so charmed, the first charm is automatically broken (regardless of the success of the second attempt). The effect is also broken if a mindbender or one of his allies injures the target. Dispel magic has no effect on an eternal charm, though break enchantment frees the victim (treat the mindbender’s caster level as 5 + his class level for this purpose).
+student be it magical or mundane. Beginning competence Sense
+
+mindbender of Large or smaller size once per day. This ability functions like a suggestion spell, except that the range is 100 feet and the duration is 5 hours plus 1 hour per class level. The mindbender can communicate the suggested course of action telepathically if he chooses, which allows him to use the effect regardless of the target’s language. A successful Will save (DC 13 + primary spellcasting ability modifier) negates the effect. (Primary spellcasting ability is Intelligence for
+
+Table 2–15: The Mindbender wizards, Charisma for sorcerers and warlocks, Wisdom for clerics, and so forth.)
 
 |  | Base Attack | Fort | Ref | Will |  |
 | --- | --- | --- | --- | --- | --- |
 | Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Telepathy |
-| 2nd | +1 | +3 | +0 | +3 | Push the weak mind<br>skill boost |
+| 2nd | +1 | +3 | +0 | +3 | Push the weak<br>skill boost |
 | 3rd | +1 | +3 | +1 | +3 | Mindread 2/day |
-| 4th | +2 | +4 | +1 | +4 | Eternal charm (1) |
-| 5th | +2 | +4 | +1 | +4 | Push the weak mind |
-| 6th | +3 | +5 | +2 | +5 | Enchantment spell<br>eternal charm (2) |
-| 7th | +3 | +5 | +2 | +5 | Dominate, mindread |
-| 8th | +4 | +6 | +2 | +6 | Eternal charm (3),<br>weak mind 3/day |
+| 4th | +2 | +4 | +1 | +4 | Eternal charm |
+| 5th | +2 | +4 | +1 | +4 | Push the weak |
+| 6th | +3 | +5 | +2 | +5 | Enchantment<br>eternal charm |
+
+| 7th | +3 | +5 | +2 | +5 | Dominate, |
+| --- | --- | --- | --- | --- | --- |
+| 8th | +4 | +6 | +2 | +6 | Eternal charm<br>weak mind 3/day |
 | 9th | +4 | +6 | +3 | +6 | — |
-| 10th | +5 | +7 | +3 | +7 | Enchantment spell<br>eternal charm (4), |
-
-At 6th level and higher, a mindbender can have up to two creatures affected by this power at any given time; if he attempts to charm a third, the previous victim under his influence the longest is freed. At 8th level, he can control up to three creatures with this ability, and at 10th level up
-
-wizards, Charisma for sorcerers and warlocks, Wisdom for clerics, and so forth.)
+| 10th | +5 | +7 | +3 | +7 | Enchantment<br>eternal charm |
 
 A mindbender can use this ability one additional time per day per three class levels gained (two times per day at 5th and three times per day at 8th).
 
@@ -2366,24 +2509,37 @@ Maintaining the effect requires concentration; the maximum duration is 10 minute
 
 A mindbender can use this ability two times per day at 3rd level and four times per day at 7th level.
 
-Eternal Charm (Sp): At 4th level and higher, a mindbender can charm any single Large or smaller living creature within 100 feet (as charm monster) once per day. A successful Will save (DC 14 + primary spellcasting ability modifier) negates the effect. The duration is permanent; however, a mindbender can have only one creature so charmed at any
+Eternal Charm (Sp): At 4th level and higher, a mindbender can charm any single Large or smaller living creature within 100 feet (as charm monster) once per day. A successful Will save (DC 14 + primary spellcasting ability modifier) negates the effect. The duration is permanent; however, a mindbender can have only one creature so charmed at any given time. If he attempts to use this power on a creature while he has another so charmed, the first charm is automatically broken (regardless of the success of the second attempt). The effect is also broken if a mindbender or one of his allies injures the target. Dispel magic has no effect on an eternal charm, though break enchantment frees the victim (treat the mindbender’s caster level as 5 + his class level for this purpose).
 
-to four creatures.
+At 6th level and higher, a mindbender can have up to two creatures affected by this power at any given time; if he attempts to charm a third, the previous victim under his influence the longest is freed. At 8th level, he can control up to three creatures with this ability, and at 10th level up to four creatures.
 
 Spells per Day/Spells Known
 
-+1 level of existing arcane spellcasting class
++1 level of existing arcane spellcasting class mind 1/day, —
 
-1/day, —
++1 level of existing arcane spellcasting class (1) — mind 2/day +1 level of existing arcane spellcasting class spell power +2, — (2)
 
-+1 level of existing arcane spellcasting class
+At each odd-numbered
 
-—
+had also gained a level in an
 
-| 2/day<br>power +2, — | +1 level of existing arcane spellcasting class |
-| --- | --- |
-| 4/day<br>push the | +1 level of existing arcane spellcasting class<br>— |
-| power +4, —<br>thrall | +1 level of existing arcane spellcasting class |
+not, however, gain any other
+
+to which class to add each
+
+unlocks one of the most craft at 1st level, gaining the
+
+is a consummate
+
+add 1/2 his class level as a Diplomacy, Intimidate, and
+
+At 2nd level and higher, a actions of a living creature
+
+mindread
+
+4/day +1 level of existing arcane spellcasting class (3), push the —
+
++1 level of existing arcane spellcasting class spell power +4, — (4), thrall
 
 Enchantment Spell Power (Ex): At 6th level and higher, a mindbender casts more powerful enchantment spells: He adds 2 to his caster level when casting any enchantment spell. This increase improves to 4 at 10th level.
 
@@ -4000,35 +4156,41 @@ Unless the spell description says otherwise, a weaponlike spell threatens a crit
 
 Some weaponlike spells depend on a saving throw to determine the damage doubled on a critical hit. For example, disintegrate deals 2d6 points of damage per caster level on a failed Fortitude save, but only 5d6 points of damage on a successful save. If a critical hit is scored and the target makes its saving throw, it takes 10d6 points of damage; on a failed save, it takes 4d6 points of damage per caster level, and in both cases is disintegrated if reduced to 0 or fewer hit points by the spell.
 
-Extra damage from a critical hit is of the same type the spell Multiple Hits deals normally. For example, ray of frost deals 1d3 points of cold damage, so a critical hit deals 2d3 points of cold damage. Likewise, a critical hit with an energy-draining spell deals twice its normal damage. A critical hit with an enervation spell bestows 2d4 negative levels, for example. For example, a 7th-level sorcerer/3rd-level rogue with Point Spells that require attack rolls but do not deal actual damage cannot score critical hits. For example, ray of enfeeblement requires a ranged touch attack roll, but since the target of the spell takes a penalty to Strength (rather than Strength damage), the spell cannot score a critical hit. Chill touch, on the other hand, deals 1d6 points of damage and 1 point of Strength damage (not a Strength penalty) unless the target makes a Fortitude saving throw, and so would deal 2d6 points of damage plus 2 points of Strength damage on a critical hit with a failed save. SPELL LISTS
+Extra damage from a critical hit is of the same type the spell deals normally. For example, ray of frost deals 1d3 points of cold damage, so a critical hit deals 2d3 points of cold damage. Likewise, a critical hit with an energy-draining spell deals twice its normal damage. A critical hit with an enervation spell bestows 2d4 negative levels, for example.
+
+Spells that require attack rolls but do not deal actual damage cannot score critical hits. For example, ray of enfeeblement requires a ranged touch attack roll, but since the target of the spell takes a penalty to Strength (rather than Strength damage), the spell cannot score a critical hit. Chill touch, on the other hand, deals 1d6 points of damage and 1 point of Strength damage (not a Strength penalty) unless the target makes a Fortitude saving throw, and so would deal 2d6 points of damage plus 2 points of Strength damage on a critical hit with a failed save.
 
 ## SNEAK ATTACKS
 
-Any weaponlike spell can be used to make a sneak attack, including ranged spells used against targets within 30 feet * Any spell in the warmage and wu jen spell lists marked (just as with any other ranged sneak attack).
+Any weaponlike spell can be used to make a sneak attack, including ranged spells used against targets within 30 feet (just as with any other ranged sneak attack).
 
-A successful sneak attack with a weaponlike spell deals extra damage of the same type as the spell normally deals. For example, a 10th-level rogue/3rd-level wizard who makes a An M or F appearing at the end of a spell’s name in the spell successful sneak attack with Melf’s acid arrow deals 2d4 points of acid damage, plus an extra 5d6 points of acid damage for the sneak attack (with the spell continuing to deal acid damage as normal in subsequent rounds). The exception is spells that deal energy drain or ability damage, which deal negative energy Spell Name Changes: A few spells’ names have been damage on a sneak attack, not extra negative levels or ability damage. For example, a 5th-level rogue/8th-level sorcerer who makes a successful enervation sneak attack bestows 1d4 negative levels and deals 3d6 points of negative energy damage.
+A successful sneak attack with a weaponlike spell deals extra damage of the same type as the spell normally deals. For example, a 10th-level rogue/3rd-level wizard who makes a successful sneak attack with Melf’s acid arrow deals 2d4 points of acid damage, plus an extra 5d6 points of acid damage for the sneak attack (with the spell continuing to deal acid damage as normal in subsequent rounds). The exception is spells that deal energy drain or ability damage, which deal negative energy damage on a sneak attack, not extra negative levels or ability damage. For example, a 5th-level rogue/8th-level sorcerer who makes a successful enervation sneak attack bestows 1d4 negative levels and deals 3d6 points of negative energy damage.
 
 If a sneak attack with a weaponlike spell results in a critical hit, the spell damage is doubled, but not the extra damage (as with any sneak attack critical hit).
 
-SWIFT AND IMMEDIATE ACTIONS Some of the feats, spells, and items in Complete Arcane and other DUNGEONS & DRAGONS supplements use two new action types: the swift action and the immediate action. A description of how each works follows.
+Multiple Hits Some weaponlike spells can strike multiple times in the same round. When the caster gets a bonus on damage with such spells (including sneak attack damage), the extra damage applies only to the first attack, whether that attack hits or not.
 
-Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. You can take a swift action any time you would normally be allowed to take a free action. Swift actions usually involve spellcasting or the activation of magic items; many characters (especially those who don’t cast spells) never have an opportunity to take a swift action. Casting a quickened spell is a swift action (instead of a free action, as stated in the Quicken Spell feat description in the Player’s Handbook). In addition, casting any spell with a casting time
+For example, a 7th-level sorcerer/3rd-level rogue with Point Blank Shot makes a scorching ray attack at less than 30 feet (two rays, each requiring a ranged touch attack roll and dealing 4d6 points of fire damage). If the first ray hits, it deals 6d6+1 points of fire damage (4d6 normal + 2d6 sneak attack + 1 for Point Blank Shot), while each subsequent ray deals only 4d6 points of fire damage whether the first ray hits or not.
 
-Some weaponlike spells can strike multiple times in the same round. When the caster gets a bonus on damage with such spells (including sneak attack damage), the extra damage applies only to the first attack, whether that attack hits or not.
-
-Blank Shot makes a scorching ray attack at less than 30 feet (two rays, each requiring a ranged touch attack roll and dealing 4d6 points of fire damage). If the first ray hits, it deals 6d6+1 points of fire damage (4d6 normal + 2d6 sneak attack + 1 for Point Blank Shot), while each subsequent ray deals only 4d6 points of fire damage whether the first ray hits or not.
+# SPELL LISTS
 
 The following section presents new spells for assassins, bards, clerics, druids, rangers, sorcerers, and wizards. It also features complete spell lists for the warmage and wu jen.
 
-by an asterisk is a new spell, described in this chapter. For all other warmage and wu jen spells, see Chapter 11 of the Player’s Handbook.
+- Any spell in the warmage and wu jen spell lists marked by an asterisk is a new spell, described in this chapter. For all other warmage and wu jen spells, see Chapter 11 of the Player’s Handbook.
 
-lists denotes a spell with a material or focus component, respectively, that is not normally included in a spell component pouch. An X denotes a spell with an XP component paid by the caster.
+An M or F appearing at the end of a spell’s name in the spell lists denotes a spell with a material or focus component, respectively, that is not normally included in a spell component pouch. An X denotes a spell with an XP component paid by the caster.
 
-slightly changed from previous appearances to make them easier to find in the chapter. The lesser orb spells, previously found in Tome and Blood and Miniatures Handbook (lesser acid orb, lesser cold orb, etc.) are now listed as “lesser orb of [energy type],” while the orb spells, previously found in Tome and Blood (acid orb, cold orb, etc.), are now listed as “orb of [energy type].” Any reference to an older version of the spell name applies
+Spell Name Changes: A few spells’ names have been slightly changed from previous appearances to make them easier to find in the chapter. The lesser orb spells, previously found in Tome and Blood and Miniatures Handbook (lesser acid orb, lesser cold orb, etc.) are now listed as “lesser orb of [energy type],” while the orb spells, previously found in Tome and Blood (acid orb, cold orb, etc.), are now listed as “orb of [energy type].” Any reference to an older version of the spell name applies
 
-of 1 swift action (such as aiming at the target) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
+SWIFT AND IMMEDIATE ACTIONS Some of the feats, spells, and items in Complete Arcane and other DUNGEONS & DRAGONS supplements use two new action types: the swift action and the immediate action. A description of how each works follows.
 
-Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. However, unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn. Casting feather fall is an immediate action (instead of a free action, as stated in the spell description in the Player’s Handbook), since the spell can be cast at any time. Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
+Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. You can take a swift action any time you would normally be allowed to take a free action. Swift actions usually involve spellcasting or the activation of magic items; many characters (especially those who don’t cast spells) never have an opportunity to take a swift action.
+
+Casting a quickened spell is a swift action (instead of a free action, as stated in the Quicken Spell feat description in the Player’s Handbook). In addition, casting any spell with a casting time of 1 swift action (such as aiming at the target) is a swift action. Casting a spell with a casting time of 1 swift action does not provoke attacks of opportunity.
+
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. However, unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn. Casting feather fall is an immediate action (instead of a free action, as stated in the spell description in the Player’s Handbook), since the spell can be cast at any time.
+
+Using an immediate action on your turn is the same as using a swift action, and counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 equally to the new spell name. For example, a wizard with lesser fire orb in her spellbook should update that to lesser orb 6TH-LEVEL CLERIC SPELL of fire. Energy Immunity: Subject and equipment gain immu-
 
@@ -10602,57 +10764,55 @@ The restrictions of a nonlethal spell duel are voluntarily observed by each part
 
 A spell duel on Avernus
 
-The Grand Illusion
-
 ## TOURNAMENTS ARCANE
 
-Mages sometimes gather to test their skills in much the same way that knights and warriors meet to test themselves in contests of archery, jousting, or single combat. A tournament arcane is a great fair, festival, and bazaar that frequently causes all work in its host city to stop for a week or more, while both the highborn and the common folk flock to watch contests of magical might. Contests of grand illusion are judged on the size, sophis-
+Mages sometimes gather to test their skills in much the same way that knights and warriors meet to test themselves in contests of archery, jousting, or single combat. A tournament arcane is a great fair, festival, and bazaar that frequently causes all work in its host city to stop for a week or more, while both the highborn and the common folk flock to watch contests of magical might.
 
-The Spire Perilous The origin of this competition and the stories of its first appearances in tournaments arcane are lost to history, but the spire perilous remains a perennial crowd favorite. A brightly colored banner is fixed atop a high mast on the top of a tall tower (often a turret of a nearby castle or the bell tower of a local church), and all participating mages line up on the The Wizard’s Menagerie ground at the tower’s base with one simple objective—without setting foot inside the tower, be the first to return the banner to the ground by any means. Tactics range from the obvious (fly, levitate, or spider climb to scale the walls) to the forceful (simply grabbing the prize with telekinesis) to the grandiose (summoning a force of air elementals to retrieve the banner and fight off any casters threatening to do the same). Teleporting to the top of the tower is specifically prohibited in many versions of the challenge, and all contestants must begin with no functioning spell effects (though in some cases, persistent spells such as a contingent feather fall might When formally adjudicated, collections are judged not be approved by the presiding judge).
+The Spire Perilous The origin of this competition and the stories of its first appearances in tournaments arcane are lost to history, but the spire perilous remains a perennial crowd favorite. A brightly colored banner is fixed atop a high mast on the top of a tall tower (often a turret of a nearby castle or the bell tower of a local church), and all participating mages line up on the ground at the tower’s base with one simple objective—without setting foot inside the tower, be the first to return the banner to the ground by any means. Tactics range from the obvious (fly, levitate, or spider climb to scale the walls) to the forceful (simply grabbing the prize with telekinesis) to the grandiose (summoning a force of air elementals to retrieve the banner and fight off any casters threatening to do the same). Teleporting to the top of the tower is specifically prohibited in many versions of the challenge, and all contestants must begin with no functioning spell effects (though in some cases, persistent spells such as a contingent feather fall might be approved by the presiding judge).
 
-In most tournaments, overcoming the spire perilous is complicated by some formidable obstacle (a guardian for the banner, a nonlethal trap, or a spectacular barrier such as wall of fire). The real excitement, though, stems from the contestants quickly turning their magic on each other in an effort to prevent the competition from reaching the banner. In an evil or particularly bloodthirsty society, a wizard’s Specifically lethal spells are discouraged or banned outright according to the rules of the competition, but questionable curses or dispels that just happen to place a rival in danger (such as causing a fly spell to fail when its beneficiary is a hundred feet in the air) are fine.
+In most tournaments, overcoming the spire perilous is complicated by some formidable obstacle (a guardian for the banner, a nonlethal trap, or a spectacular barrier such as wall of fire). The real excitement, though, stems from the contestants quickly turning their magic on each other in an effort to prevent the competition from reaching the banner. Specifically lethal spells are discouraged or banned outright according to the rules of the competition, but questionable curses or dispels that just happen to place a rival in danger (such as causing a fly spell to fail when its beneficiary is a hundred feet in the air) are fine.
 
-IT JUST GOT AWAY FROM ME Knowing that any intentionally pulled or nonlethal melee attack can ask for the intention to deceive to be relayed clandestinely. spell has a random chance of dealing full lethal damage, duplici- The DM then rolls the Bluff and Sense Motive checks secretly so tous spellcasters sometimes attempt to deceive their opponent that a character who suddenly finds herself blasted by a spell’s and any witnesses as to their efforts to keep a duel nonlethal. The full power won’t automatically know whether the damage was duelist can attempt a Bluff check immediately prior to casting a intentional or whether the other character’s spell simply became spell for full lethal damage, and the opponent and any witnesses lethal accidentally. are entitled to Sense Motive checks (with a bonus equal to the level of the spell the duelist intends to cast) to see through the wants to conceal that he is trying not to kill his foe (useful in ruse. If the Bluff check is successful (and the spell deals damage duels when a high-level spellcaster wants to teach a talented successfully), it appears that the caster tried to pull or deal non- upstart a lesson but doesn’t want to run the risk of killing him). lethal damage with the spell he cast, but failed to do so because This tactic is only effective when pulling the damage from energy of an unforeseen movement on the part of his foe. spells (since taking nonlethal damage in a supposedly lethal duel In the case of duels involving two player characters, the DM is an obvious giveaway to the opponent).
+The Grand Illusion Another of the most popular arcane challenges is the contest of the grand illusion. Wielding powerful illusion spells, mages create the most spectacular or fanciful images they can imagine, ranging from the mundane (flattering portraits of noble ladies) to the epic (living recreations of great battles) to the impossible (great golden trees whose butterfly blooms leave faint gleams of faerie light in their wake).
 
-Another of the most popular arcane challenges is the contest of the grand illusion. Wielding powerful illusion spells, mages create the most spectacular or fanciful images they can imagine, ranging from the mundane (flattering portraits of noble ladies) to the epic (living recreations of great battles) to the impossible (great golden trees whose butterfly blooms leave faint gleams of faerie light in their wake).
+Contests of grand illusion are judged on the size, sophistication, fidelity, and imagination of each contestant’s entry. Master illusionists can become renowned throughout an entire kingdom for a single spectacular display, with the promise to perform even the simplest spells garnering the winner invitations to any banquet or ball in the land for years afterward.
 
-tication, fidelity, and imagination of each contestant’s entry. Master illusionists can become renowned throughout an entire kingdom for a single spectacular display, with the promise to perform even the simplest spells garnering the winner invitations to any banquet or ball in the land for years afterward.
+The Wizard’s Menagerie Arcane spellcasters are often associated with strange and wondrous beasts from all corners of the world (and sometimes beyond it), and a display of large and exotic menageries is another popular event during a tournament arcane. An arcanist wins great prestige for presenting the most outlandish and improbable collection of creatures. Menageries may be judged against each other in a formal review or simply displayed to public acclaim. Naturally, the master of the menagerie is expected to take steps to ensure the safety of all onlookers.
 
-Arcane spellcasters are often associated with strange and wondrous beasts from all corners of the world (and sometimes beyond it), and a display of large and exotic menageries is another popular event during a tournament arcane. An arcanist wins great prestige for presenting the most outlandish and improbable collection of creatures. Menageries may be judged against each other in a formal review or simply displayed to public acclaim. Naturally, the master of the menagerie is expected to take steps to ensure the safety of all onlookers.
+When formally adjudicated, collections are judged not only on the number of individual creatures but also on their rarity, appearance, and abilities. Large, unique, and visually striking specimens are regarded most highly. Anyone can catch a monstrous spider and present the foul creature for display, after all, but only the most skillful and daring wizards would presume to cage a bulette or an adult dragon.
 
-only on the number of individual creatures but also on their rarity, appearance, and abilities. Large, unique, and visually striking specimens are regarded most highly. Anyone can catch a monstrous spider and present the foul creature for display, after all, but only the most skillful and daring wizards would presume to cage a bulette or an adult dragon.
+In an evil or particularly bloodthirsty society, a wizard’s menagerie might serve as a stable from which the owner draws beasts and slaves for combat in gladiatorial contests against the menageries of other wizards. Gambling on such contests runs at a fever pace, and the wizard whose pets emerge triumphant from the bloody duels often claims a huge purse as his reward.
 
-menagerie might serve as a stable from which the owner draws beasts and slaves for combat in gladiatorial contests against the menageries of other wizards. Gambling on such contests runs at a fever pace, and the wizard whose pets emerge triumphant from the bloody duels often claims a huge purse as his reward.
+IT JUST GOT AWAY FROM ME Knowing that any intentionally pulled or nonlethal melee attack spell has a random chance of dealing full lethal damage, duplicitous spellcasters sometimes attempt to deceive their opponent and any witnesses as to their efforts to keep a duel nonlethal. The duelist can attempt a Bluff check immediately prior to casting a spell for full lethal damage, and the opponent and any witnesses are entitled to Sense Motive checks (with a bonus equal to the level of the spell the duelist intends to cast) to see through the ruse. If the Bluff check is successful (and the spell deals damage successfully), it appears that the caster tried to pull or deal nonlethal damage with the spell he cast, but failed to do so because of an unforeseen movement on the part of his foe.
 
-It’s also possible to run this bluff in reverse when an arcanist
+In the case of duels involving two player characters, the DM can ask for the intention to deceive to be relayed clandestinely. The DM then rolls the Bluff and Sense Motive checks secretly so that a character who suddenly finds herself blasted by a spell’s full power won’t automatically know whether the damage was intentional or whether the other character’s spell simply became lethal accidentally.
 
-The Dweomerlist The single most iconic event of a tournament arcane is the dweomerlist, a test of arcane skill and combative mettle between mages. A dweomerlist is an open contest in which all competing mages are paired against randomly chosen opponents for battle in nonlethal spell duels, to the delight and amazement of all onlookers. Dweomerlists are particularly common in feudal magocracies, lands in which the mage’s strength is an emblem of her right to govern and her Wizards Guilds readiness to serve her lord.
+It’s also possible to run this bluff in reverse when an arcanist wants to conceal that he is trying not to kill his foe (useful in duels when a high-level spellcaster wants to teach a talented upstart a lesson but doesn’t want to run the risk of killing him). This tactic is only effective when pulling the damage from energy spells (since taking nonlethal damage in a supposedly lethal duel is an obvious giveaway to the opponent).
+
+The Dweomerlist The single most iconic event of a tournament arcane is the dweomerlist, a test of arcane skill and combative mettle between mages. A dweomerlist is an open contest in which all competing mages are paired against randomly chosen opponents for battle in nonlethal spell duels, to the delight and amazement of all onlookers. Dweomerlists are particularly common in feudal magocracies, lands in which the mage’s strength is an emblem of her right to govern and her readiness to serve her lord.
 
 A dweomerlist is often structured in several tiers of competition so apprentices and archmages don’t face off against each other. The format of the contest is usually a double-elimination tournament with multiple rounds. While most dweomerlists restrict or forbid lethal spells, death and injury are not unheard of. A few notorious mages have gained reputations, in fact, for unwarranted savagery in their tournament duels.
 
-Dweomerlists are often seen by competitors and spectators alike as opportunities for fame and advancement, and ambitious mages seeking wealthy or noble patrons often enter as a means of demonstrating their skills to prospective Guilds usually charge a steep membership fee (often 10 to lords. In some kingdoms, a great dweomerlist is held every few years to decide who will be appointed Archmage, Royal Wizard, High Spellguard, or to some similar post. In other lands, dweomerlists are regarded as outdated and fatuous affectations, empty of any significance other than determining arcane bragging rights.
+Dweomerlists are often seen by competitors and spectators alike as opportunities for fame and advancement, and ambitious mages seeking wealthy or noble patrons often enter as a means of demonstrating their skills to prospective lords. In some kingdoms, a great dweomerlist is held every few years to decide who will be appointed Archmage, Royal Wizard, High Spellguard, or to some similar post. In other lands, dweomerlists are regarded as outdated and fatuous affectations, empty of any significance other than determining arcane bragging rights.
 
 # ARCANE ORGANIZATIONS
 
-In a world where a relative few possess the ability to slay Some of the most common sorts of wizards guilds include with a word, to bend the masses to their will, or to gather the secret intelligence that might topple thrones, it’s only natural Protective Guilds: Guilds formed in order to protect arcane for others to seek to steal that power for themselves or suppress its spread. In response, wizards and other spellcasters often find it advantageous to create associations dedicated to furthering their art and skill.
+In a world where a relative few possess the ability to slay with a word, to bend the masses to their will, or to gather the secret intelligence that might topple thrones, it’s only natural for others to seek to steal that power for themselves or suppress its spread. In response, wizards and other spellcasters often find it advantageous to create associations dedicated to furthering their art and skill.
 
-An arcane organization offers many advantages to a typical spellcaster, including its availability as a resource for study and research that allows wizards and other arcanists who keep
+An arcane organization offers many advantages to a typical spellcaster, including its availability as a resource for study and research that allows wizards and other arcanists who keep spellbooks to acquire new spells at no (or low) cost. For arcanists active in magical trade, an organization offers a potential network of buyers and sellers for weapons, wondrous items, and valuable arcane lore. More important, an organization can provide a spellcaster with protection. Powerful wizards guilds serve to shield mages from persecution by those who resent or fear their power.
 
-WHOSE ILLUSION WAS BEST? To determine the winning effort in a grand illusion contest, assign each entry an artistic value equal to the contestant’s Focus (illusion). She uses major image (3rd level) to create a caster level + the spell level of the illusion (figment) spell used fanciful scene of winged mice dancing with fairies, accompanied + the result of a Spellcraft check + the result of a suitable artistic by a lively tune. She gets a 24 on her Spellcraft check and a 19 on skill check +1 for Spell Focus (illusion) or +2 for Greater Spell her Perform (string instruments) check. The value of her illusion Focus (illusion). Suitable artistic skills include Craft (painting), is thus 13 + 3 + 24 + 19 + 1, or 60, and Therea is declared the Craft (sculpting), Perform for compositions with auditory com- winner. ponents, or other skills as determined by the DM. For example, Seras, a 10th-level illusionist with the Spell Focus impressive and artistically rendered the illusion was from the (illusion) feat, is participating in a grand illusion contest. He perspective of a neutral observer. Since grand illusion judges are uses persistent image (5th level) to recreate a famous dragon rarely neutral, though, hometown wizards often enjoy a signifislaying. He gets a result of 29 on his Spellcraft check and a 13 cant advantage over their rivals. The DM may decide to simulate on his Craft (painting) check, so the value of the illusion is 10 + this advantage by giving the hometown hero an additional bonus 5 + 29 + 13 + 1, or 58. of +1 to +5.
+Wizards Guilds In general terms, a guild is a professional association whose primary concern is fostering the best possible environment for those who follow a particular trade. Skilled artisans and experts of all kinds form guilds in various lands; while mages are fewer in number, their professional needs are much the same. While people generally refer to such organizations as “wizards guilds,” the term is often a misnomer; many guilds make no distinction between arcane spellcasters of different classes. Alternatively, some guilds are exclusively made up of a single type of nonwizard spellcaster, and are dedicated to that class’s specific needs.
 
-spellbooks to acquire new spells at no (or low) cost. For arcanists active in magical trade, an organization offers a potential network of buyers and sellers for weapons, wondrous items, and valuable arcane lore. More important, an organization can provide a spellcaster with protection. Powerful wizards guilds serve to shield mages from persecution by those who resent or fear their power.
+Guilds usually charge a steep membership fee (often 10 to 100 gp in monthly dues) in addition to a fee to join. In return, a new member gains the sanction of the guild when casting spells for pay, creating magic items for sale, and engaging in other commercial arcane enterprises. A guild often owns a hall, tower, or retreat where members can reside (at least on a temporary basis), store valuable but unwieldy laboratory equipment, or make use of a common library. Any mage belonging to a guild can use the guild’s facilities (generally at nominal cost) for magic item creation and spell research. Some of the most common sorts of wizards guilds include the following.
 
-In general terms, a guild is a professional association whose primary concern is fostering the best possible environment for those who follow a particular trade. Skilled artisans and experts of all kinds form guilds in various lands; while mages are fewer in number, their professional needs are much the same. While people generally refer to such organizations as “wizards guilds,” the term is often a misnomer; many guilds make no distinction between arcane spellcasters of different classes. Alternatively, some guilds are exclusively made up of a single type of nonwizard spellcaster, and are dedicated to that class’s specific needs.
+Protective Guilds: Guilds formed in order to protect arcane spellcasters against the suspicion and distrust of nonwizards are dedicated to the preservation of knowledge and the study of the art of magic. Guilds of this sort exist to check the otherwise overwhelming power that a crusading church or suspicious tyrant might bring to bear against the practicing arcanists of a realm.
 
-100 gp in monthly dues) in addition to a fee to join. In return, a new member gains the sanction of the guild when casting spells for pay, creating magic items for sale, and engaging in other commercial arcane enterprises. A guild often owns a hall, tower, or retreat where members can reside (at least on a temporary basis), store valuable but unwieldy laboratory equipment, or make use of a common library. Any mage belonging to a guild can use the guild’s facilities (generally at nominal cost) for magic item creation and spell research.
+WHOSE ILLUSION WAS BEST? To determine the winning effort in a grand illusion contest, assign each entry an artistic value equal to the contestant’s caster level + the spell level of the illusion (figment) spell used + the result of a Spellcraft check + the result of a suitable artistic skill check +1 for Spell Focus (illusion) or +2 for Greater Spell Focus (illusion). Suitable artistic skills include Craft (painting), Craft (sculpting), Perform for compositions with auditory components, or other skills as determined by the DM.
 
-the following.
+For example, Seras, a 10th-level illusionist with the Spell Focus (illusion) feat, is participating in a grand illusion contest. He uses persistent image (5th level) to recreate a famous dragon slaying. He gets a result of 29 on his Spellcraft check and a 13 on his Craft (painting) check, so the value of the illusion is 10 +
 
-spellcasters against the suspicion and distrust of nonwizards are dedicated to the preservation of knowledge and the study of the art of magic. Guilds of this sort exist to check the otherwise overwhelming power that a crusading church or suspicious tyrant might bring to bear against the practicing arcanists of a realm.
+His rival Therea is a 13th-level sorcerer who also has Spell Focus (illusion). She uses major image (3rd level) to create a fanciful scene of winged mice dancing with fairies, accompanied by a lively tune. She gets a 24 on her Spellcraft check and a 19 on her Perform (string instruments) check. The value of her illusion is thus 13 + 3 + 24 + 19 + 1, or 60, and Therea is declared the winner.
 
-His rival Therea is a 13th-level sorcerer who also has Spell
-
-The numeric value is simply an abstract measurement of how
+The numeric value is simply an abstract measurement of how impressive and artistically rendered the illusion was from the perspective of a neutral observer. Since grand illusion judges are rarely neutral, though, hometown wizards often enjoy a significant advantage over their rivals. The DM may decide to simulate this advantage by giving the hometown hero an additional bonus of +1 to +5.
 
 Regulatory Guilds: These guilds are formed to provide a legal and recognized forum for arcane study, most often in lands that have stern laws prohibiting the practice of arcane magic by those who don’t belong to a sanctioned organization. Under such systems, arcanists are strongly encouraged to police their own ranks, defending the prerogatives and entitlements of their guild as they fulfill their obligation to the ruling powers of the land that grant them the privilege to study magic.
 
@@ -11330,11 +11490,13 @@ hallway stretching from north to south, with five chambers on each side. Each of
 
 stacked piles of metal ingots and wood, and hooks
 
-The forge operates from dawn till dusk. From time to Creatures: Delkin is always here except when he time, one or two students may help Delkin in his forge in order to learn weaponcrafting. Delkin tolerates these intrusions with as much good grace as he can manage, Delkin: Male dwarf expert 6/fighter 3; hp 24. but he prefers to work alone or with well-trained help. Tactics: Should anyone try to attack him in his Behind the curtain are a bed, a nightstand with a lamp, and a chest of drawers. This area serves as Delkin’s bedroom.
+The forge operates from dawn till dusk. From time to time, one or two students may help Delkin in his forge in order to learn weaponcrafting. Delkin tolerates these intrusions with as much good grace as he can manage, but he prefers to work alone or with well-trained help. Behind the curtain are a bed, a nightstand with a lamp, and a chest of drawers. This area serves as Delkin’s bedroom.
 
-transports weapons to the armory or confers with the warmasters.
+Creatures: Delkin is always here except when he transports weapons to the armory or confers with the warmasters.
 
-forge, Delkin drops whatever he is working on and grabs the nearest sword to defend himself, bellowing for help as he does. The warmages in the complex are
+Delkin: Male dwarf expert 6/fighter 3; hp 24.
+
+Tactics: Should anyone try to attack him in his forge, Delkin drops whatever he is working on and grabs the nearest sword to defend himself, bellowing for help as he does. The warmages in the complex are
 
 quick to respond (five students respond in 1 round, five more the next, and the Warmasters’ Council the third), since their armorer is one of their most valuable resources.
 
@@ -11582,7 +11744,7 @@ DD Bendrik Sogoth: Male human fighter 4/sorcerer 3/Suel arcanamach 6; CR 13; Med
 
 Knowledge (arcana) +7, Ride +9, Search +12, Spellcraft +8, Swim +8, Tumble +6; Blind-FightB, Combat Casting, Extra Spell† (accuracy†), Extra Spell† (hail of stone†), Iron Will, Mage Slayer†, Soul of the North†, Weapon Focus (dagger)B, Weapon Specialization (dagger)B.
 
-Spell-Like Abilities: 1/day—chill touch (+10 melee touch, DC 14), ray of frost (+9 ranged touch), resistance. With his sorcerer spells, his Suel arcanamach spells,
+Spell-Like Abilities: 1/day—chill touch (+10 melee touch, DC 14), ray of frost (+9 ranged touch), resistance.
 
 Dispelling Strike (Su): Twice per day, Bendrik can attempt a dispelling strike with one normal melee attack. If he hits, he deals normal damage, and the victim is subject to a targeted greater dispel magic. If Bendrik makes a dispelling strike with no spells or effects to dispel, it has no effect, but that use of the ability is used up for the day.
 
@@ -11592,39 +11754,29 @@ Ignore Spell Failure Chance (Ex): Bendrik subtracts 10% from his total arcane sp
 
 Tenacious Spells (Ex): Add 6 to the DC required to dispel Bendrik’s Suel arcanamach spells.
 
-Suel Arcanamach Spells Known (4/4/3/1 per day; caster level 6th): 1st—expeditious retreat, fist of stone†, true strike; 2nd—cat’s grace, locate object, whirling blade†; 3rd—fly, DD Student: Male or female human warmage 1; CR 1; nondetection; 4th—greater invisibility.
+Suel Arcanamach Spells Known (4/4/3/1 per day; caster level 6th): 1st—expeditious retreat, fist of stone†, true strike; 2nd—cat’s grace, locate object, whirling blade†; 3rd—fly, nondetection; 4th—greater invisibility.
 
 Sorcerer Spells Known (6/6 per day; caster level 6th): 0—acid splash, detect magic, disrupt undead, light, read magic; 1st—accuracy†, burning hands (DC 15), hail of stone†, lesser orb of cold†, magic missile.
 
 Possessions: +1 leather armor, dagger of venom, ring of theurgy (lesser orb of acid, lesser orb of electricity, lesser orb of fire)†, hat of disguise, sending stone†, 2 scrolls of lesser orb of acid†, 2 scrolls of lesser orb of electricity†, 2 scrolls of lesser orb of fire†, 2 scrolls of lesser orb of sound†, 2 scrolls of shocking grasp.
 
-† New in Complete Arcane. Warmage Edge (Ex): Whenever a student casts a Description: Bendrik is a nondescript human about 35 years of age. With his hat of disguise, however, he appears as young as the 1st-level students. Bendrik has studied Warmage Spells Known (5/4 per day; caster level 1st): warmages for years, and the Order of the Fire Hawk is not the first group of them that he has infiltrated.
+Description: Bendrik is a nondescript human about 35 years of age. With his hat of disguise, however, he appears as young as the 1st-level students. Bendrik has studied warmages for years, and the Order of the Fire Hawk is not the first group of them that he has infiltrated.
 
-Bendrik has been responsible for all the deaths and disappearances the Fire Hawks have experienced in the past few weeks. He has used the benefits of his Mage 12 Slayer feat and his ability with weapons, as well as his own spells and his dagger of venom, to kill most of them quickly and quietly. Each night that he does not have guard duty, Bendrik prowls a portion of the complex invisibly, seeking information that he can transmit to
+Bendrik has been responsible for all the deaths and disappearances the Fire Hawks have experienced in the past few weeks. He has used the benefits of his Mage 12 Slayer feat and his ability with weapons, as well as his own spells and his dagger of venom, to kill most of them quickly and quietly. Each night that he does not have guard duty, Bendrik prowls a portion of the complex invisibly, seeking information that he can transmit to his employers via the sending stone with which they provided him.
 
-and his Extra Spell feats, Bendrik can actually cast most of the spells to which a 1st-level warmage has access. The rest he can simulate through his spell-like abilities and the spells stored within his ring of theurgy. When he uses his chill touch and ray of frost spell-like abilities, or produces a spell effect from his ring of
-
-observers’ Spot or Spellcraft checks to hide the fact that he is not actually casting the spell. He gains a +2 bonus on his Bluff check for his ranks in Spellcraft. The warmasters gain the same bonus on their Spot or Spellcraft checks to oppose.
+With his sorcerer spells, his Suel arcanamach spells, and his Extra Spell feats, Bendrik can actually cast most of the spells to which a 1st-level warmage has access. The rest he can simulate through his spell-like abilities and the spells stored within his ring of theurgy. When he uses his chill touch and ray of frost spell-like abilities, or produces a spell effect from his ring of theurgy, he makes a Bluff check opposed by the observers’ Spot or Spellcraft checks to hide the fact that he is not actually casting the spell. He gains a +2 bonus on his Bluff check for his ranks in Spellcraft. The warmasters gain the same bonus on their Spot or Spellcraft checks to oppose.
 
 Bendrik keeps his scrolls in reserve and uses them to replenish his ring. But the fact that he must guess which additional spells he will need means that he occasionally doesn’t have access to a spell that is demanded. This lack has caused the warmasters to note that he is not making as much progress as he should and to speculate as to the cause. Bendrik knows that he cannot stay here much longer, and he hopes to deal the Fire Hawks a lethal blow by assassinating one or more of the warmasters before he leaves.
 
-15, touch 11, flat-footed 14; Base Atk +0; Grp +1; Atk +2 melee (1d8+1, masterwork morningstar) or +2 ranged (1d8/19–20, masterwork light crossbow); SQ armored mage (light), warmage edge +2; AL LN; SV Fort +0, Ref +1, Will +1; Str 13, Dex 12, Con 10, Int 14, Wis 8, Cha 15.
+DD Student: Male or female human warmage 1; CR 1; Medium humanoid; HD 1d6; hp 3; Init +1; Spd 30 ft.; AC 15, touch 11, flat-footed 14; Base Atk +0; Grp +1; Atk +2 melee (1d8+1, masterwork morningstar) or +2 ranged (1d8/19–20, masterwork light crossbow); SQ armored mage (light), warmage edge +2; AL LN; SV Fort +0, Ref +1, Will +1; Str 13, Dex 12, Con 10, Int 14, Wis 8, Cha 15.
 
 Skills and Feats: Concentration +4, Intimidate +6, Knowledge (arcana) +6, Knowledge (history) +6, Listen +1, Spellcraft +6, Spot +1; Alertness, Combat Casting.
 
-Armored Mage (Ex): A student can wear light
+Armored Mage (Ex): A student can wear light armor with no chance of arcane spell failure.
 
-his employers via the sending stone with which they provided him.
+Warmage Edge (Ex): Whenever a student casts a spell that deals hit point damage, he adds +2 to the amount of damage dealt.
 
-theurgy, he makes a Bluff check opposed by the
-
-Medium humanoid; HD 1d6; hp 3; Init +1; Spd 30 ft.; AC
-
-armor with no chance of arcane spell failure.
-
-spell that deals hit point damage, he adds +2 to the amount of damage dealt.
-
-0—acid splash, disrupt undead, light, ray of frost (+1 ranged touch); 1st—accuracy†, burning hands (DC 13), chill touch (+1 melee touch, DC 13), fist of stone†, hail of stone†, magic missile, lesser orb of acid†, lesser orb of cold†, lesser orb of electricity†, lesser orb of fire†, lesser orb of sound†, shocking grasp (+1 ranged touch), true strike.
+Warmage Spells Known (5/4 per day; caster level 1st): 0—acid splash, disrupt undead, light, ray of frost (+1 ranged touch); 1st—accuracy†, burning hands (DC 13), chill touch (+1 melee touch, DC 13), fist of stone†, hail of stone†, magic missile, lesser orb of acid†, lesser orb of cold†, lesser orb of electricity†, lesser orb of fire†, lesser orb of sound†, shocking grasp (+1 ranged touch), true strike.
 
 Possessions: Studded leather armor, light steel shield, masterwork morningstar, masterwork light crossbow with 10 bolts, 2 potions of cure light wounds, scroll of accuracy, scroll of burning hands, scroll of lesser orb of fire, scroll of true strike.
 
@@ -11669,5 +11821,7 @@ Penny Williams joined the roleplaying game industry as game questions expert for
 ---
 
 [^p64-star]: Provided the arcanamach has a high score to have a bonus spell of this level.
+[^5]: + 29 + 13 + 1, or 58.
 [^p187-star]: A wizard cannot read spells in these locations without the use of a mirror, scrying magic, or a familiar’s assistance.
 [^p187-star-2]: From a Medium creature. For each size category larger than Medium, increase the bone’s spellbook equivalent pages by 50%, so that the skull of a Large creature could be used to scribe nine pages of spells. For each size category smaller than Medium, decrease the bone’s spell equivalent pages by 50%.
+[^dagger]: New in Complete Arcane.

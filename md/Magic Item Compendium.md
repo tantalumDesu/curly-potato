@@ -23201,53 +23201,55 @@ Every magic item in this book has an Activation entry in its description that de
 
 Following the action type is a parenthetical descriptor that further describes the means of activation; these are described below.
 
-—: A dash on the activation line indicates that the item is always active so long as you wear, wield, or possess it in the proper manner. Simply wearing a cloak of resistance provides you with its bonus; you do not need to activate it. Similarly, a +2 flaming bat- Activating a spell completion item provokes attacks of opportleaxe grants the benefit of its magic on attacks you make with it without any special action on your part.
+—: A dash on the activation line indicates that the item is always active so long as you wear, wield, or possess it in the proper manner. Simply wearing a cloak of resistance provides you with its bonus; you do not need to activate it. Similarly, a +2 flaming battleaxe grants the benefit of its magic on attacks you make with it without any special action on your part.
 
 Using an item of this type does not provoke attacks of opportunity.
 
-[Action Type] (command): Command activation means that [Action Type] (spell trigger): Spell trigger activation is simia character speaks a command word and the item activates. No other special knowledge is needed.
+[Action Type] (command): Command activation means that a character speaks a command word and the item activates. No other special knowledge is needed.
 
 A command word is the key to the item’s lock, as it were. It can be a real word such as “Vibrant,” “Square,” or “Horse,” but when this is the case, the holder of the item runs the risk of activating the item accidentally by speaking the word in normal conversation. More often, the command word is a seemingly nonsensical word, or a word or phrase from an ancient language no longer in common use.
 
-Activating a command word magic item does not provoke attacks of opportunity. You cannot activate a command word Activating a spell trigger item does not provoke attacks of item in the area of a silence spell or if you are unable to speak.
+Activating a command word magic item does not provoke attacks of opportunity. You cannot activate a command word item in the area of a silence spell or if you are unable to speak.
 
-[Action Type] (manipulation): Activating this type of item — (ammunition): This type of item must be fired from a prorequires some physical manipulation of it, such as moving an immovable rod or pulling a patch from a robe of useful items. This movement is similar to the somatic component of a spell, in that you need a free hand to perform the action.
+[Action Type] (manipulation): Activating this type of item requires some physical manipulation of it, such as moving an immovable rod or pulling a patch from a robe of useful items. This movement is similar to the somatic component of a spell, in that you need a free hand to perform the action.
 
-Activating a manipulation item provokes attacks of opportunity. [Action Type] (thrown): This type of item must be thrown
+Activating a manipulation item provokes attacks of opportunity.
 
-[Action Type] (mental): This type of item merely requires that you will it to function. Activating the item is a purely mental action. You can use the item in the area of a silence spell, while Throwing an item is a ranged attack and provokes attacks of grappled, while paralyzed, and so on, as long as you have control of your own thoughts.
+[Action Type] (mental): This type of item merely requires that you will it to function. Activating the item is a purely mental action. You can use the item in the area of a silence spell, while grappled, while paralyzed, and so on, as long as you have control of your own thoughts.
 
-Activating such a magic item does not provoke attacks of opportunity. You cannot use a mentally activated item if you are RESOLVING THE EFFECT dominated, unconscious, sleeping, turned to stone, or otherwise incapable of conscious independent thought. (However, someone who dominates you could make you use a mentally activated item or give you free rein to use it within the bounds of his other instructions.)
+Activating such a magic item does not provoke attacks of opportunity. You cannot use a mentally activated item if you are dominated, unconscious, sleeping, turned to stone, or otherwise incapable of conscious independent thought. (However, someone who dominates you could make you use a mentally activated item or give you free rein to use it within the bounds of his other instructions.)
 
-[Action Type] (spell completion): This is the activation method for scrolls. A scroll is a spell that is mostly finished. The preparation is done for the caster, so no preparation time is needed beforehand as with normal spellcasting. All that’s left to do is SAVE DCS AND CASTER LEVELS perform the short, simple, finishing parts of the spellcasting (the final gestures, words, and so on). To use a spell completion item safely, a character must be of high enough level in the right class ×
+[Action Type] (spell completion): This is the activation method for scrolls. A scroll is a spell that is mostly finished. The preparation is done for the caster, so no preparation time is needed beforehand as with normal spellcasting. All that’s left to do is perform the short, simple, finishing parts of the spellcasting (the final gestures, words, and so on). To use a spell completion item safely, a character must be of high enough level in the right class to cast the spell already. If he can’t already cast the spell, there’s a chance he’ll make a mistake (see Scroll Mishaps, DMG 238, for possible consequences).
 
-## SWIFT AND IMMEDIATE ACTIONS
+Activating a spell completion item provokes attacks of opportunity exactly as casting a spell does. You cannot activate a spell completion item if you would normally be prevented from casting the spell (for instance, you’re in the area of a silence spell and the spell has a verbal component).
 
-These action types were introduced in previous supplements. larger expenditure of effort and energy than a free action. Unlike A description of how they work follows. a swift action, an immediate action can be performed at any
+[Action Type] (spell trigger): Spell trigger activation is similar to spell completion, but it’s even simpler. No gestures or spell finishing is needed, just a knowledge of spellcasting and a single word that must be spoken. This means that if a wizard picks up a spell trigger activation item (such as a wand or a staff) and that item stores a wizard spell, she knows how to use it. Specifically, anyone with a spell on his or her spell list knows how to use a spell trigger item that stores that spell. (This is the case even for a character who can’t actually cast spells, such as a 3rd-level paladin.) The user must still determine what spell is stored in the item before she can activate it.
 
-Swift Action: A swift action consumes a very small amount of time—even if it’s not your turn. time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn swift action, and it counts as your swift action for that turn. You without affecting your ability to perform other actions. In that cannot use another immediate action or a swift action until after regard, a swift action is like a free action. However, you can your next turn if you have used an immediate action when it is perform only a single swift action per turn, regardless of what not currently your turn (effectively, using an immediate action other actions you take. before your turn is equivalent to using your swift action for the
+Activating a spell trigger item does not provoke attacks of opportunity.
 
-Immediate Action: Much like a swift action, an immediate coming turn). You also cannot use an immediate action if you action consumes a very small amount of time, but represents a are currently flat-footed.
+- (ammunition): This type of item must be fired from a projectile weapon, such as a bow, crossbow, or sling. It activates in flight or upon reaching its target. Activating magic ammunition requires no special action; such items are activated as part of the action of firing the projectile weapon. Some kinds of magic ammunition can also be activated by throwing them (see below).
 
-to cast the spell already. If he can’t already cast the spell, there’s a chance he’ll make a mistake (see Scroll Mishaps, DMG 238, for possible consequences).
+[Action Type] (thrown): This type of item must be thrown and is activated upon impact or in flight. It has the same options for targeting as a splash weapon (PH 158).
 
-tunity exactly as casting a spell does. You cannot activate a spell completion item if you would normally be prevented from casting the spell (for instance, you’re in the area of a silence spell and the spell has a verbal component).
+Throwing an item is a ranged attack and provokes attacks of opportunity. Unless stated otherwise, a thrown item is destroyed after its effect is resolved, and it cannot then be reused.
 
-lar to spell completion, but it’s even simpler. No gestures or spell finishing is needed, just a knowledge of spellcasting and a single word that must be spoken. This means that if a wizard picks up a spell trigger activation item (such as a wand or a staff) and that item stores a wizard spell, she knows how to use it. Specifically, anyone with a spell on his or her spell list knows how to use a spell trigger item that stores that spell. (This is the case even for a character who can’t actually cast spells, such as a 3rd-level paladin.) The user must still determine what spell is stored in the item before she can activate it.
-
-opportunity.
-
-jectile weapon, such as a bow, crossbow, or sling. It activates in flight or upon reaching its target. Activating magic ammunition requires no special action; such items are activated as part of the action of firing the projectile weapon. Some kinds of magic ammunition can also be activated by throwing them (see below).
-
-and is activated upon impact or in flight. It has the same options for targeting as a splash weapon (PH 158).
-
-opportunity. Unless stated otherwise, a thrown item is destroyed after its effect is resolved, and it cannot then be reused.
+# RESOLVING THE EFFECT
 
 A magic item’s description either specifically details its effect when activated or refers you to a particular spell, power, class feature, or other entry to learn the effect. Don’t assume that just because a spell is a prerequisite that the item necessarily replicates that spell—in many cases, the spell is simply the closest reasonable effect to the item’s power.
 
-Most item descriptions indicate the save DC (if any) for the item’s powers. In cases where the save DC isn’t given, the DC is 10 + (1-1/2 the level of the spell or effect [rounded down]). (Effec-
+## SAVE DCS AND CASTER LEVELS
 
-Using an immediate action on your turn is the same as using a
+Most item descriptions indicate the save DC (if any) for the item’s powers. In cases where the save DC isn’t given, the DC is 10 + (1-1/2 × the level of the spell or effect [rounded down]). (Effec-
+
+## SWIFT AND IMMEDIATE ACTIONS
+
+These action types were introduced in previous supplements. A description of how they work follows.
+
+Swift Action: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take.
+
+Immediate Action: Much like a swift action, an immediate action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. Unlike a swift action, an immediate action can be performed at any time—even if it’s not your turn.
+
+Using an immediate action on your turn is the same as using a swift action, and it counts as your swift action for that turn. You cannot use another immediate action or a swift action until after your next turn if you have used an immediate action when it is not currently your turn (effectively, using an immediate action before your turn is equivalent to using your swift action for the coming turn). You also cannot use an immediate action if you are currently flat-footed.
 
 tively, this assumes that the item has the minimum ability score required to cast the spell.)
 
@@ -23293,49 +23295,61 @@ Augment crystals offer characters a cheap method of improving weapons and armor.
 
 The “swappable” nature of augment crystals also allows a character to be prepared for more eventualities. Paying for the ghost touch weapon property is not only a significant investment in gold, but also feels like wasted space whenever the characters aren’t fighting shadows and wraiths. On the other hand, a lesser truedeath crystal (page 66) provides the same effect but can be swapped for another crystal when you don’t face incorporeal creatures. Even low-level characters can afford to carry a couple of least crystals, and high-level characters can easily afford to keep a few extras in a bag of holding for special situations.
 
-pinning the dragon to the ground. As his allies closed in, the proud dragon was forced to yield, and Brandor stood aside while the dragon was bound. Flexing his muscles once, he allowed himself a broad grin and casually hooked his thumbs into the belt of thick, gem-studded golden links that he wore. With a successful DC 20 Knowledge (religion) check, a charac-
+pinning the dragon to the ground. As his allies closed in, the proud dragon was forced to yield, and Brandor stood aside while the dragon was bound. Flexing his muscles once, he allowed himself a broad grin and casually hooked his thumbs into the belt of thick, gem-studded golden links that he wore.
 
-A relic is a magic item that provides its full function only for a character devoted to the deity to whom the relic is dedicated. The user must devote a measure of spiritual energy to maintain Furthermore, a character can improve an existing relic just as a divine connection between the relic he wields and his deity’s power. (Relics appear throughout Chapters 1 through 4.)
+A relic is a magic item that provides its full function only for a character devoted to the deity to whom the relic is dedicated. The user must devote a measure of spiritual energy to maintain a divine connection between the relic he wields and his deity’s power. (Relics appear throughout Chapters 1 through 4.)
 
 This divine connection can be opened in two ways.
 
 - A divine spellcaster devoted to the relevant deity can temporarily sacrifice a spell slot of the level specified in the relic’s description. He can’t use the spell slot anymore, but he can use the relic. Whenever the character prepares or readies his divine spells, he decides whether he wants to keep the divine connection to the relic active by sacrificing the spell slot.
-- Whether the character is a divine caster or not, he can wield a relic’s power if he has the True Believer feat (see sidebar) and a sufficiently high character level (measured by Hit Dice), as described in the item description. Typically, his character level must be high enough that he could cast spells of the level required for sacrifice if all his levels were in the cleric class. Putting Relics into Play
+- Whether the character is a divine caster or not, he can wield a relic’s power if he has the True Believer feat (see sidebar) and a sufficiently high character level (measured by Hit Dice), as described in the item description. Typically, his character level must be high enough that he could cast spells of the level required for sacrifice if all his levels were in the cleric class.
 
-For example, Jozan is a 9th-level cleric of Pelor who finds himself in possession of a dawnstar relic. At dawn (that is, when preparing his cleric spells), he can sacrifice a 4th-level spell slot to gain the full use of the dawnstar for the day. Alternatively, he can prepare all his 4th-level spells and choose not to use the magic of the dawnstar. Item descriptions provide market prices for each relic, but a If Alhandra the paladin has the True Believer feat and worships Pelor, she can use the dawnstar as long as she’s 7th level or higher, because that’s the level at which she would first have a 4th-level spell slot if she were a cleric. If Jozan had the True Believer feat, he could likewise use the dawnstar at 7th level or higher, and wouldn’t have to give up a spell slot to do so.
+For example, Jozan is a 9th-level cleric of Pelor who finds himself in possession of a dawnstar relic. At dawn (that is, when preparing his cleric spells), he can sacrifice a 4th-level spell slot to gain the full use of the dawnstar for the day. Alternatively, he can prepare all his 4th-level spells and choose not to use the magic of the dawnstar.
 
-Some relics have two or more tiers of relic powers, each requiring a different level of spell sacrifice (or character level, for those Here are a few ways a DM can put a relic into play. with the True Believer feat). Unless indicated otherwise, paying the second cost (or meeting the second level requirement) grants unknowingly—has acquired a holy relic dedicated to the the character all the relic powers of the item. character’s deity. You might send the PCs looking specifically All relics have a caster level of 20th, regardless of the creator’s for the relic or let them stumble across it accidentally. caster level.
+If Alhandra the paladin has the True Believer feat and worships Pelor, she can use the dawnstar as long as she’s 7th level or higher, because that’s the level at which she would first have a 4th-level spell slot if she were a cleric. If Jozan had the True Believer feat, he could likewise use the dawnstar at 7th level or higher, and wouldn’t have to give up a spell slot to do so.
 
-In addition to its relic power, each relic has a base effect or treasure hoard of the powerful monster (such as a dragon) that power available to any character whose alignment is within one caused the hero’s death many years (or decades or centuries) step of the associated deity’s. For example, the axe of ancestral virtue earlier. The characters might discover the relic unexpectedly functions as a +1 keen adamantine dwarven waraxe in the hands or (using Gather Information or divination magic) intentionof any character who is lawful good, lawful neutral, or neutral ally follow its trail.
+Some relics have two or more tiers of relic powers, each requiring a different level of spell sacrifice (or character level, for those with the True Believer feat). Unless indicated otherwise, paying the second cost (or meeting the second level requirement) grants the character all the relic powers of the item.
 
-## RELIC FEATS
+All relics have a caster level of 20th, regardless of the creator’s caster level.
 
-The following feats previously appeared in Complete Divine, and True Believer are reprinted here for convenience. Your deity rewards your unquestioning faith and devotion.
+In addition to its relic power, each relic has a base effect or power available to any character whose alignment is within one step of the associated deity’s. For example, the axe of ancestral virtue functions as a +1 keen adamantine dwarven waraxe in the hands of any character who is lawful good, lawful neutral, or neutral good (that is, within one step of Moradin’s LG alignment). In the hands of a character not of one of these alignments, the item has no magical abilities whatsoever and is simply an adamantine dwarven waraxe.
 
-Sanctify Relic [Item Creation] within one step of that deity’s alignment. You can create magic items that are imbued with a connection to your deity. throw, you can declare that you are using this feat to gain a +2
+With a successful DC 20 Knowledge (religion) check, a character can identify any relic on sight. You might consider granting a character a +5 bonus on checks made to identify a relic dedicated to his church.
 
-Prerequisite: Any other item creation feat. insight bonus on that saving throw.
+Furthermore, a character can improve an existing relic just as he could any other magic item. An axe of ancestral virtue has an effective enhancement bonus of +2 (+1 plus another +1 for the keen property), so improving it to a +2 keen adamantine dwarven waraxe would cost 10,000 gp, just as it would for any other weapon. In general, a character can add only to the item’s nonrelic powers; however, you might allow a particularly dedicated character to add a new relic power (with an appropriate cost). Any additions to a relic—whether relic powers or not—must fit the theme of the deity to which the item is dedicated. For example, adding the merciful weapon property to the morningstar of the many (a relic dedicated to the murderous god Erythnul) would be inappropriate. The DM is always the final arbiter of such decisions.
 
-Benefit: You can craft relics—magic items that rely on a divine connection to a specific deity to function. without sacrificing a spell slot.
-
-good (that is, within one step of Moradin’s LG alignment). In the hands of a character not of one of these alignments, the item has no magical abilities whatsoever and is simply an adamantine dwarven waraxe.
-
-ter can identify any relic on sight. You might consider granting a character a +5 bonus on checks made to identify a relic dedicated to his church.
-
-he could any other magic item. An axe of ancestral virtue has an effective enhancement bonus of +2 (+1 plus another +1 for the keen property), so improving it to a +2 keen adamantine dwarven waraxe would cost 10,000 gp, just as it would for any other weapon. In general, a character can add only to the item’s nonrelic powers; however, you might allow a particularly dedicated character to add a new relic power (with an appropriate cost). Any additions to a relic—whether relic powers or not—must fit the theme of the deity to which the item is dedicated. For example, adding the merciful weapon property to the morningstar of the many (a relic dedicated to the murderous god Erythnul) would be inappropriate. The DM is always the final arbiter of such decisions.
+### Putting Relics into Play
 
 Relics are generally not available for purchase, nor will a character trying to sell one automatically find a buyer. These items are rarer than other magic items; usually no more than a halfdozen copies of each relic exist. Secondly, they’re tied so tightly to worship of a particular deity that only a few characters can use them.
 
-PC will never find a price tag on a relic. Prices are given for relics to help the DM design appropriate treasure for the monsters or NPCs in the campaign. A church might offer a finder’s fee or gifts equivalent to half the market price if a party were to return a lost relic, but such a situation should be roleplayed, since the deal depends greatly on the relationship between the church and the PCs who acquired the relic.
+Item descriptions provide market prices for each relic, but a PC will never find a price tag on a relic. Prices are given for relics to help the DM design appropriate treasure for the monsters or NPCs in the campaign. A church might offer a finder’s fee or gifts equivalent to half the market price if a party were to return a lost relic, but such a situation should be roleplayed, since the deal depends greatly on the relationship between the church and the PCs who acquired the relic.
 
-- The traditional enemy of a PC’s church—knowingly or
-- A relic once wielded by a great hero might show up in the
+Here are a few ways a DM can put a relic into play.
 
-Prerequisite: Must choose a single deity to worship. Must be
+- The traditional enemy of a PC’s church—knowingly or unknowingly—has acquired a holy relic dedicated to the character’s deity. You might send the PCs looking specifically for the relic or let them stumble across it accidentally.
+- A relic once wielded by a great hero might show up in the treasure hoard of the powerful monster (such as a dragon) that caused the hero’s death many years (or decades or centuries) earlier. The characters might discover the relic unexpectedly or (using Gather Information or divination magic) intentionally follow its trail.
 
-Benefit: Once per day when you are about to attempt a saving
+## RELIC FEATS
 
-This feat also allows you to use a relic of the deity you worship
+The following feats previously appeared in Complete Divine, and are reprinted here for convenience.
+
+### Sanctify Relic [Item Creation]
+
+You can create magic items that are imbued with a connection to your deity.
+
+Prerequisite: Any other item creation feat.
+
+Benefit: You can craft relics—magic items that rely on a divine connection to a specific deity to function.
+
+### True Believer
+
+Your deity rewards your unquestioning faith and devotion.
+
+Prerequisite: Must choose a single deity to worship. Must be within one step of that deity’s alignment.
+
+Benefit: Once per day when you are about to attempt a saving throw, you can declare that you are using this feat to gain a +2 insight bonus on that saving throw.
+
+This feat also allows you to use a relic of the deity you worship without sacrificing a spell slot.
 
 - In exchange for a great service to the church, a PC could be awarded the use of a relic—perhaps in place of a monetary reward of similar value. This loan might be a reward for a task already completed, or a tool provided to accomplish a newly acquired quest.
 - The Sanctify Relic feat (see sidebar) allows a character to craft a relic for which he meets the requirements. While the prerequisite for this feat (any other item creation feat) is easy for any caster to meet, a DM could introduce story-based requirements or ramifications for a character who wants to craft such an item. Certainly, any local church dedicated to the same deity would take an interest in a character who suddenly appears with a shiny new relic.
@@ -25234,25 +25248,81 @@ Create various nature effects 101,250 +4 inherent bonus to Con 110,000 +4 inhere
 
 3/day cast a spell of up to 9th level as though affected by Chain Spell 121,500 3/day cast a spell of up to 9th level as though affected by Maximize Spell 121,500 +5 inherent bonus to Con 137,500
 
-Tools (cont.)
+Tools (cont. Page D262 D262 D268 D268
 
-Page Item Name Effect Market Price (gp) D262 Manual of gainful exercise +5 +5 inherent bonus to Str 137,500 D262 Manual of quickness in action +5 +5 inherent bonus to Dex 137,500 D268 Tome of clear thought +5 +5 inherent bonus to Int 137,500 D268 Tome of leadership and +5 inherent bonus to Cha 137,500 influence +5
+D268 D255 D244
 
-D268 Tome of understanding +5 +5 inherent bonus to Wis 137,500 D255 Efreeti bottle Contains imprisoned efreeti who (usually) serves character each time released 145,000 D244 Staff of life Create healing and resurrection effects 155,750 D252 Chaos diamond Create various chaos-themed spell effects 160,000 D254 Cubic gate Open a gate or transport self and those around you to one of six planes 164,000 D261 Iron flask 1/day capture extraplanar creature and force it to serve you for 1 hour 170,000 D236 Metamagic rod, Quicken, greater 3/day cast a spell of up to 9th level as though affected by Quicken Spell 170,000 D245 Staff of passage Create various transportation effects 170,500 D262 Mirror of mental prowess Create various divination spell effects, use as a transport portal 175,000 D262 Mirror of life trapping Extradimensionally imprisons up to fifteen creatures who look at it 200,000 1 Price of scroll does not include cost of expensive material components required for the given spell. Such a cost must be added to the listed price of the scroll, when necessary.
+| D252 Chaos diamond | Create various |
+| --- | --- |
+| D254 Cubic gate | Open a gate or transport |
 
-# Appendix 2: Random Treasure
+Market Price (gp)
 
-This appendix presents a new random treasure generation system HOW TO USE THE TABLES for DMs to use when creating random treasure hoards. It con- Using the tables involves four basic steps: tains all the items from Magic Item Compendium and the Dungeon
+| Str | 137,500 |
+| --- | --- |
+| Dex | 137,500 |
+| Int | 137,500 |
+| Cha | 137,500 |
+| Wis<br>efreeti who (usually) serves<br>resurrection effects | 137,500<br>character each time released 145,000<br>155,750 |
 
-Step 1: Roll on Table A–1: Treasure, using the monster’s CR to Master’s Guide. determine which row you will use.
+)
 
-Step 2: Roll the number of dice indicated and multiply as shown WHY NEW TABLES? to determine the number of coins. This new set of tables is designed to make random treasure generation quicker, easier, and more consistent. The DMG tables can produce powerful items even at low levels, which can be exciting, but the party can also end up with too little gold or items for their level. These tables are geared for keeping the party’s treasure in line with Table 3–3: Treasure Values per Encounter on page 51 of the DMG. It’s now far less likely that you will get hardly any gold, hardly any goods, and hardly any items. Each level’s entry has three tiers: low treasure, average treasure, and high treasure. Within each tier, the individual results are balanced toward more gold, more goods, or more items (and the top tier is high everything). Now you need to roll only once to get all three results.
+| Item Name | Effect |
+| --- | --- |
+| Manual of gainful exercise +5 | +5 inherent bonus to |
+| Manual of quickness in action +5 | +5 inherent bonus to |
+| Tome of clear thought +5 | +5 inherent bonus to |
+| Tome of leadership and<br>influence +5 | +5 inherent bonus to |
+| Tome of understanding +5 | +5 inherent bonus to |
+| Efreeti bottle | Contains imprisoned |
+| Staff of life | Create healing and |
+
+chaos-themed
+
+| D261 Iron flask | 1/day capture |
+| --- | --- |
+| D236 Metamagic rod, Quicken, greater | 3/day cast a spell of up |
+
+spell effects 160,000 self and those around you to one of six planes 164,000
+
+extraplanar
+
+| D245 Staff of passage | Create various |
+| --- | --- |
+| D262 Mirror of mental prowess | Create various divination |
+| D262 Mirror of life trapping | Extradimensionally |
+
+creature and force it to serve you for 1 hour 170,000 to 9th level as though affected by Quicken Spell 170,000
+
+transportation
+
+1 Price of scroll does not include cost of expensive material components listed price of the scroll, when necessary.
+
+effects 170,500 spell effects, use as a transport portal 175,000 imprisons up to fifteen creatures who look at it 200,000 required for the given spell. Such a cost must be added to the
+
+# Appendix
+
+This appendix presents a new random treasure generation system for DMs to use when creating random treasure hoards. It contains all the items from Magic Item Compendium and the Dungeon Master’s Guide.
+
+## WHY NEW TABLES?
+
+This new set of tables is designed to make random treasure generation quicker, easier, and more consistent. The DMG tables can produce powerful items even at low levels, which can be exciting, but the party can also end up with too little gold or items for their level. These tables are geared for keeping the party’s treasure in line with Table 3–3: Treasure Values per Encounter on page 51 of the DMG. It’s now far less likely that you will get hardly any gold, hardly any goods, and hardly any items. Each level’s entry has three tiers: low treasure, average treasure, and high treasure. Within each tier, the individual results are balanced toward more gold, more goods, or more items (and the top tier is high everything). Now you need to roll only once to get all three results.
 
 Goods are no longer separated into gems and art, and they are now coded with letters. An “A” indicates a gem or art piece worth 10 gp, a “B” corresponds to 50 gp, and so on. An expanded list of samples increases your choices.
 
 Magic items have been organized by item levels to make it easier to determine what is considered a reasonable item for a party to find. This arrangement streamlines the process, eliminating many of the rolls formerly needed to generate an item. These tables also collect all the items from both books in one place, increasing the variety of items you can generate. Because this book contains more useful items for low-level characters, hoards will have more interesting items if you use these tables.
 
-Page: The page number where the item can be found is indicated in this column, along with a letter code to describe the book it is in. Most entries begin either with “M” to indicate Magic Item Compendium or “D” for Dungeon Master’s Guide. Items that use individual spells (such as wands, scrolls, and potions) use “P” to reference spell descriptions in the Player’s Handbook or “S” for those in Spell Compendium. to generate these types of items. A guide to creating random armor, shields, and weapons can be found on page 282.
+Page: The page number where the item can be found is indicated in this column, along with a letter code to describe the book it is in. Most entries begin either with “M” to indicate Magic Item Compendium or “D” for Dungeon Master’s Guide. Items that use individual spells (such as wands, scrolls, and potions) use “P” to reference spell descriptions in the Player’s Handbook or “S” for those in Spell Compendium.
+
+# 2: Random Treasure
+
+## HOW TO USE THE TABLES
+
+Using the tables involves four basic steps:
+
+Step 1: Roll on Table A–1: Treasure, using the monster’s CR to determine which row you will use.
+
+Step 2: Roll the number of dice indicated and multiply as shown to determine the number of coins.
 
 Step 3: Use Table A–2: Goods to generate each piece using the letter codes provided. You can either roll dice to determine its value or use the given average value. Repeat if you have multiple goods. You might want to choose a type of gem or art from the sample goods list for a flavorful description.
 
@@ -25264,7 +25334,7 @@ The scrolls, potions, and wands on these tables are not a complete list of all p
 
 If you don’t like a particular item, feel free to substitute one of the same level or many items of a lower level (as described in Equipping a PC on page 228). Repeat this step if you have multiple items.
 
-Usually, that’s all you have to do to generate a complete treasure. However, random armor, shields, and weapons require more work. These entries refer you to the tables you will use
+Usually, that’s all you have to do to generate a complete treasure. However, random armor, shields, and weapons require more work. These entries refer you to the tables you will use to generate these types of items. A guide to creating random armor, shields, and weapons can be found on page 282.
 
 Table A–1: Treasure
 

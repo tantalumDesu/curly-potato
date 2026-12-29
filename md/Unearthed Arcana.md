@@ -453,6 +453,7 @@ Racial Traits: Jungle dwarves have all the dwarf racial traits given in Chapter 
 - Low-Light Vision: A jungle dwarf can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. She retains the ability to distinguish color and detail under these conditions.
 - No darkvision.
 - +2 bonus on Heal, Knowledge (nature), and Survival checks: Jungle dwarves know a great deal about what lives in the jungle, and are adept at finding it (or avoiding it, as the case may be).
+
 - +2 bonus on Spot checks: Jungle dwarves have keen eyesight.
 - No stonecunning: Jungle dwarves live aboveground.
 - No racial bonus on Craft checks related to stone or metal items.
@@ -652,6 +653,7 @@ Members of water races often vary in appearance from their typical cousins. Comm
 
 - +1 racial bonus on attack rolls against creatures of the fire subtype, including extraplanar creatures from the Elemental Plane of Fire.
 - –2 penalty on all saving throws against spells, spell-like abilities, and supernatural abilities with the fire subtype or used by creatures of the fire subtype, including extraplanar creatures from the Elemental Plane of Fire.
+
 - Natural Swimmers: Members of water races have a swim speed equal to their base land speed. (If the creature already has a swim speed, it improves by 10 feet.) A water creature can move through water at its swim speed without making Swim checks. It has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. A water creature can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 
 Water Halflings Water halflings are identical with halflings as described in Chapter 2 of the Player’s Handbook, except for some differences in racial traits.
@@ -2003,35 +2005,35 @@ Table 1–7: Bloodline Trait Distribution
 
 line traits. Over the course of twenty levels, a major bloodline boosts four skills (giving each a +2 bonus) and three ability scores (increasing each by 1). It grants a bloodline affinity at three stages (+2, +4, and +6) and
 
-RACIAL PARAGON Levels in racial paragon classes never result in XP penalties
+# RACIAL PARAGON CLASSES
 
-# CLASSES
+In most D&D campaigns, the ideas of class and race are separate concepts. But with racial paragon classes, the line between the two becomes blurred. Racial paragons are, as their name suggests, nearly ideal examples of the strengths and abilities of the character’s race. Unlike members of other classes, however, racial paragons are more than merely powerful individuals. They are strong in all the ways that their race is strong, while still vulnerable in the ways that their race is vulnerable. Beyond that, they possess powers or capabilities that supersede those of normal members of their race. While any elf might rise in power, prestige, and (in D&D terms) level, most do so by gaining levels in the character classes described in the Player’s Handbook—only a few are so much in tune with their heritage and racial abilities that they become racial paragons.
 
-In most D&D campaigns, the ideas of class and race are separate concepts. But with racial paragon classes, the line DROW PARAGON between the two becomes blurred. Racial paragons are, as their name suggests, nearly ideal examples of the strengths and abilities of the character’s race. Unlike members of other classes, however, racial paragons are more than merely powerful individuals. They are strong in all the ways that their race is strong, while still vulnerable in the ways that their race is vulnerable. Beyond that, they possess powers or capabilities that supersede those of normal members of their race. While any elf might rise in power, prestige, and (in D&D terms) Drow society is full of intrigue and fierce competition. level, most do so by gaining levels in the character classes described in the Player’s Handbook—only a few are so much in tune with their heritage and racial abilities that they become racial paragons.
+Racial paragons rarely undergo the rigorous training or study that members of other classes commonly undertake between levels. Their experience, wisdom, and heroic abilities simply manifest in the form of superior innate racial abilities. Despite this strong association with race, racial paragons need not have specific views or special dedication to their race’s beliefs or typical attitudes (although many do).
 
-Racial paragons rarely undergo the rigorous training or study that members of other classes commonly undertake between levels. Their experience, wisdom, and heroic abilities simply Adventures: Drow paragons adventure for one of two reasons. manifest in the form of superior innate racial abilities. Despite this strong association with race, racial paragons need not have specific views or special dedication to their race’s beliefs or typical attitudes (although many do).
+Obviously, a character can only take levels in the racial paragon class associated with his race. A human cannot take levels in dwarf paragon—only dwarves are capable of reflecting the highest virtues of dwarfhood by gaining levels in the dwarf paragon class. (Half-elves and half-orcs are an exception; see the Half-Elf Paragon and Half-Orc Paragon sections below.)
 
-Obviously, a character can only take levels in the racial paragon class associated with his race. A human cannot take levels in dwarf paragon—only dwarves are capable of reflecting the highest virtues of dwarfhood by gaining levels in the dwarf paragon Characteristics: Drow paragons are typically more reserved class. (Half-elves and half-orcs are an exception; see the Half-Elf Paragon and Half-Orc Paragon sections below.)
+Like the fighter, the wizard, and the other standard character classes, the racial paragon classes have no prerequisites (other than being a member of the appropriate race). Paragon class levels can be taken any time a character gains a new level, even at 1st level (in which case they receive four times the normal number of skill points gained at each succeeding level). A character can multiclass freely between standard character classes, prestige classes for which he or she qualifies, and the character’s appropriate racial paragon class.
 
-Like the fighter, the wizard, and the other standard character classes, the racial paragon classes have no prerequisites (other than being a member of the appropriate race). Paragon class levels can be taken any time a character gains a new level, even at 1st level (in which case they receive four times the normal number of skill points gained at each succeeding level). A character can multiclass freely between standard character classes, prestige classes for which he or she qualifies, and the character’s Alignment: The vast majority of drow, including most appropriate racial paragon class.
+It’s possible for a powerful magic effect such as shapechange, reincarnate, or wish to change a character’s race. If a character has already taken racial paragon levels in his original race, he can never become a paragon of another race. However, such shapechanging and form-altering magics also cause no loss of a paragon’s class abilities—the class abilities gained from racial paragon levels are affected no more or less drastically than benefits gained from having levels in any other class.
 
-It’s possible for a powerful magic effect such as shapechange, reincarnate, or wish to change a character’s race. If a character has already taken racial paragon levels in his original race, he can never become a paragon of another race. However, such shapechanging and form-altering magics also cause no loss of a paragon’s class abilities—the class abilities gained from racial Religion: Much of drow culture is dominated by religion, paragon levels are affected no more or less drastically than benefits gained from having levels in any other class.
+Levels in racial paragon classes never result in XP penalties for multiclass characters.
 
-SUBRACES AND PARAGON CLASSES As a general rule, a member of a subrace can take levels in the standard race’s paragon class unless a specific paragon class exists for the subrace. For example, aquatic elves, gray elves, wild elves, and wood elves may all advance as elf paragons, but drow elves may not, because drow have a separate paragon class (assuming the DM uses the drow paragon class given here). If the DM wanted to further differentiate the elven subraces by creating a paragon class for one or more of the subraces, those subraces could not then take levels of elf paragon.
-
-for multiclass characters.
+# DROW PARAGON
 
 Separated from the rest of the elven people by a legacy of deceit, betrayal, and evil, the drow are easily one of the most dangerous of the humanoid races. Most drow paragons embody all their race’s evil nature and delight in calculated cruelty, but some manage to pull away from this dark path, instead embodying the potential that all elves share for beauty, grace, and martial skill.
 
-Even the most able drow paragons can do little more to advance their race than to strive against the machinations of other powerful drow. When they succeed in breaking away from drow culture and its cruel influence, however, goodaligned drow paragons can be the most able and successful members of their race.
+Drow society is full of intrigue and fierce competition. Even the most able drow paragons can do little more to advance their race than to strive against the machinations of other powerful drow. When they succeed in breaking away from drow culture and its cruel influence, however, goodaligned drow paragons can be the most able and successful members of their race.
 
-Those of an evil bent adventure to increase their own personal power, by acquiring wealth and powerful magic items or by improving their combat skills. Those few drow paragons with less selfish motives adventure to remove themselves from the influence of their race’s harsh and cruel society. These latter drow paragons are the ones most likely to be seen in the company of other races.
+Adventures: Drow paragons adventure for one of two reasons. Those of an evil bent adventure to increase their own personal power, by acquiring wealth and powerful magic items or by improving their combat skills. Those few drow paragons with less selfish motives adventure to remove themselves from the influence of their race’s harsh and cruel society. These latter drow paragons are the ones most likely to be seen in the company of other races.
 
-than other members of their race. Drow paragons consider themselves the elite of drow society, although they are careful about sharing these viewpoints with the powerful priestesses that hold sway over most aspects of drow culture. If anything, drow paragons are even more secretive and devious than average members of their race, and their success in such dangerous society emphasizes their ability to navigate treacherous social environments and manipulate the actions of others. It is said that the day a drow stops scheming is the day of her death.
+Characteristics: Drow paragons are typically more reserved than other members of their race. Drow paragons consider themselves the elite of drow society, although they are careful about sharing these viewpoints with the powerful priestesses that hold sway over most aspects of drow culture. If anything, drow paragons are even more secretive and devious than average members of their race, and their success in such dangerous society emphasizes their ability to navigate treacherous social environments and manipulate the actions of others. It is said that the day a drow stops scheming is the day of her death.
 
-drow paragons, are unrelentingly evil. However, the few goodaligned drow who survive their formative years are actually quite likely to gain levels in the drow paragon class. This makes good-aligned drow paragons more frequent than good drow of other classes, but still nowhere near as common as evil-aligned drow paragons.
+Alignment: The vast majority of drow, including most drow paragons, are unrelentingly evil. However, the few goodaligned drow who survive their formative years are actually quite likely to gain levels in the drow paragon class. This makes good-aligned drow paragons more frequent than good drow of other classes, but still nowhere near as common as evil-aligned drow paragons.
 
-and the powerful priestesses who rule drow society see drow paragons as tools—more skilled than other ambitious drow,
+Religion: Much of drow culture is dominated by religion, and the powerful priestesses who rule drow society see drow paragons as tools—more skilled than other ambitious drow,
+
+SUBRACES AND PARAGON CLASSES As a general rule, a member of a subrace can take levels in the standard race’s paragon class unless a specific paragon class exists for the subrace. For example, aquatic elves, gray elves, wild elves, and wood elves may all advance as elf paragons, but drow elves may not, because drow have a separate paragon class (assuming the DM uses the drow paragon class given here). If the DM wanted to further differentiate the elven subraces by creating a paragon class for one or more of the subraces, those subraces could not then take levels of elf paragon.
 
 When deciding whether to create new paragon classes for subraces in your game, consider how different the subrace is from the main race. For instance, the gray elf is very similar to the standard (high) elf, but both the wild elf and wood elf receive a penalty to Intelligence, suggesting that the elf paragon’s Intelligence increase at 3rd level might not be appropriate for those races. The forest gnome is very similar to the standard (rock) gnome, but the svirfneblin is so different (including a +3 level adjustment) that it probably deserves its own paragon class.
 
@@ -2831,49 +2833,49 @@ Base Attack Bonus: If the class uses a different base attack bonus, this entry g
 
 Base Save Bonuses: If the class has a different mix of good and poor saves, this entry gives the appropriate column for each save.
 
-Class Skills: Additions or subtractions from the class skill list, Bear Totem Class Features and/or changes in the number of skill points gained per level.
+Class Skills: Additions or subtractions from the class skill list, and/or changes in the number of skill points gained per level.
 
 Class Features: Changes, additions, or subtractions to the class’s special features, including spellcasting.
 
 ## BARBARIAN VARIANT: TOTEM BARBARIAN
 
-In a barbarian-heavy campaign, you can increase the variation a bonus feat, even if he doesn’t meet the normal prerequisites. between barbarian characters if each barbarian tribe dedicates itself to a different totem creature, such as the bear or the jaguar. bonus feat. The choice of a totem must be taken at 1st level, and cannot be changed later except under extreme circumstances (such as the nus on grapple checks when raging. barbarian being adopted by another tribe).
+In a barbarian-heavy campaign, you can increase the variation between barbarian characters if each barbarian tribe dedicates itself to a different totem creature, such as the bear or the jaguar. The choice of a totem must be taken at 1st level, and cannot be changed later except under extreme circumstances (such as the barbarian being adopted by another tribe).
 
-If you use this variant, the barbarian loses one or more of Boar Totem Class Features the following standard class features: fast movement, uncanny dodge, trap sense, and improved uncanny dodge. In place of these abilities, the barbarian gains class features as determined by his totem. All totems do not necessarily grant abilities at the same levels, nor do they all grant the same number of abilities. These class features are extraordinary abilities unless other- having the Diehard feat, even if he doesn’t meet the normal wise indicated. prerequisites. The list of totems discussed here is by no means exhaustive. If you prefer to use other totems, you can either substitute the 2 rounds longer than normal. totem name for that of a similar creature (such as changing the Lion Totem to the Tiger Totem) or create a new set of totem abili- duction is 1 point higher than the normal value. Thus, at 7th ties, using the information here as a guide. level, a boar-totem barbarian’s damage reduction is 2/–, and it
+If you use this variant, the barbarian loses one or more of the following standard class features: fast movement, uncanny dodge, trap sense, and improved uncanny dodge. In place of these abilities, the barbarian gains class features as determined by his totem. All totems do not necessarily grant abilities at the same levels, nor do they all grant the same number of abilities. These class features are extraordinary abilities unless otherwise indicated.
 
-Ape Totem Class Features A barbarian dedicated to the ape totem does not gain the stan- Dragon Totem Class Features dard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
+The list of totems discussed here is by no means exhaustive. If you prefer to use other totems, you can either substitute the totem name for that of a similar creature (such as changing the Lion Totem to the Tiger Totem) or create a new set of totem abilities, using the information here as a guide.
 
-- At 1st level, an ape-totem barbarian gains a climb speed equal to one-half his base land speed (round down to the nearest 5- foot interval). For instance, a human, elf, half-elf, or half-orc bonus feat. ape-totem barbarian has a climb speed of 15 feet, while a dwarf, gnome, or halfling ape-totem barbarian has a climb speed of 10 saves against paralysis and sleep effects. feet. See Movement Modes, page 311 of the Monster Manual for more information on creatures with a climb speed. ence ability (see page 309 of the Monster Manual). The save DC
-- At 2nd level, an ape-totem barbarian gains a +2 bonus on is equal to 10 + 1/2 barbarian level + barbarian’s Cha modifier. Intimidate checks.
-- A 3rd level ape-totem barbarian gains Power Attack as a Eagle Totem Class Features bonus feat.
+Ape Totem Class Features A barbarian dedicated to the ape totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
+
+- At 1st level, an ape-totem barbarian gains a climb speed equal to one-half his base land speed (round down to the nearest 5- foot interval). For instance, a human, elf, half-elf, or half-orc ape-totem barbarian has a climb speed of 15 feet, while a dwarf, gnome, or halfling ape-totem barbarian has a climb speed of 10 feet. See Movement Modes, page 311 of the Monster Manual for more information on creatures with a climb speed.
+- At 2nd level, an ape-totem barbarian gains a +2 bonus on Intimidate checks.
+- A 3rd level ape-totem barbarian gains Power Attack as a bonus feat.
 - At 5th level, an ape-totem barbarian’s climb speed equals his base land speed.
 
-MULTICLASSING AND VARIANT CLASSES Multiclassing between variants of the same class is a tricky subject, and the DM has to make rulings based on what is appropriate for his campaign. In cases where a single class offers a variety of paths (such as the totem barbarian or the monk fighting styles), the easiest solution is simply to bar multiclassing between different versions of the same class (just as a character can’t multiclass between different versions of specialist wizards). For variants that are wholly separate from the character class—such as the bardic sage or the urban ranger— multiclassing, even into multiple variants of the same class, is probably okay. Identical class features should stack if gained
-
-A barbarian dedicated to the bear totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
+Bear Totem Class Features A barbarian dedicated to the bear totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
 
 - A 1st-level bear-totem barbarian gains Toughness as a bonus feat.
-- At 2nd level, a bear-totem barbarian gains Improved Grapple as
-- A 3rd-level bear-totem barbarian gains Great Fortitude as a
-- Beginning at 5th level, a bear-totem barbarian gains a +4 bo-
+- At 2nd level, a bear-totem barbarian gains Improved Grapple as a bonus feat, even if he doesn’t meet the normal prerequisites.
+- A 3rd-level bear-totem barbarian gains Great Fortitude as a bonus feat.
+- Beginning at 5th level, a bear-totem barbarian gains a +4 bonus on grapple checks when raging.
 
-A barbarian dedicated to the boar totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
+Boar Totem Class Features A barbarian dedicated to the boar totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
 
-- When raging, a 1st-level boar-totem barbarian is treated as
-- At 3rd level and higher, a boar-totem barbarian’s rage lasts for
-- Beginning at 7th level, a boar-totem barbarian’s damage re-
+- When raging, a 1st-level boar-totem barbarian is treated as having the Diehard feat, even if he doesn’t meet the normal prerequisites.
+- At 3rd level and higher, a boar-totem barbarian’s rage lasts for 2 rounds longer than normal.
+- Beginning at 7th level, a boar-totem barbarian’s damage reduction is 1 point higher than the normal value. Thus, at 7th level, a boar-totem barbarian’s damage reduction is 2/–, and it rises by 1 point every three levels thereafter.
 
-rises by 1 point every three levels thereafter.
+Dragon Totem Class Features A barbarian dedicated to the dragon totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
 
-A barbarian dedicated to the dragon totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
+- A 1st-level dragon-totem barbarian gains Blind-Fight as a bonus feat.
+- At 2nd level, a dragon-totem barbarian gains a +2 bonus on saves against paralysis and sleep effects.
+- At 5th level, a dragon-totem barbarian gains the frightful presence ability (see page 309 of the Monster Manual). The save DC is equal to 10 + 1/2 barbarian level + barbarian’s Cha modifier.
 
-- A 1st-level dragon-totem barbarian gains Blind-Fight as a
-- At 2nd level, a dragon-totem barbarian gains a +2 bonus on
-- At 5th level, a dragon-totem barbarian gains the frightful pres-
+Eagle Totem Class Features A barbarian dedicated to the eagle totem does not gain the standard fast movement and trap sense barbarian class features, and instead gains the following abilities.
 
-A barbarian dedicated to the eagle totem does not gain the standard fast movement and trap sense barbarian class features, and instead gains the following abilities.
+MULTICLASSING AND VARIANT CLASSES Multiclassing between variants of the same class is a tricky subject, and the DM has to make rulings based on what is appropriate for his campaign. In cases where a single class offers a variety of paths (such as the totem barbarian or the monk fighting styles), the easiest solution is simply to bar multiclassing between different versions of the same class (just as a character can’t multiclass between different versions of specialist wizards). For variants that are wholly separate from the character class—such as the bardic sage or the urban ranger— multiclassing, even into multiple variants of the same class, is probably okay. Identical class features should stack if gained from multiple versions of the same class (except for spellcasting, which is always separate).
 
-from multiple versions of the same class (except for spellcasting, which is always separate). In any case, only the first version of a favored class is treated as favored; a halfling rogue/wizard who later begins gaining levels in the wilderness rogue variant class can’t treat both the rogue and wilderness rogue classes as favored, only the class gained first (in this case, rogue). Under no circumstances does spellcasting ability from multiple classes (even variants of the same class) stack. A character with levels of bard and levels of bardic sage has two separate caster levels and two separate sets of spells per day, even though the classes are very similar.
+In any case, only the first version of a favored class is treated as favored; a halfling rogue/wizard who later begins gaining levels in the wilderness rogue variant class can’t treat both the rogue and wilderness rogue classes as favored, only the class gained first (in this case, rogue). Under no circumstances does spellcasting ability from multiple classes (even variants of the same class) stack. A character with levels of bard and levels of bardic sage has two separate caster levels and two separate sets of spells per day, even though the classes are very similar.
 
 - At 1st level, an eagle-totem barbarian’s keen vision grants him a +2 bonus on Spot checks.
 - An eagle-totem barbarian gains Lightning Reflexes as a bonus feat at 3rd level.
@@ -3660,13 +3662,29 @@ This school’s utility and variety ensures that nearly any campaign’s magic b
 
 transmuters. Campaigns in which the magic system is undergoing change benefit from introducing variant transmuters. Likewise, campaigns that include an above-average number of magical cultures or a long history of magical sophistication benefit from alternative traditions of transmutation magic.
 
-Enhance Attribute (Ex): Once per day, plus one additional time per five class levels, a transmuter using this variant can add Using this ability requires a number of minutes of concena +2 enhancement bonus to any one of his ability scores. This bonus lasts for a number of minutes equal to the transmuter’s class level. Using this ability is a free action (and counts as using a quickened spell, so it may only be used once per round). A transmuter using this variant does not gain additional spells A transmuter using this variant permanently gives up the ability to obtain a familiar.
+Enhance Attribute (Ex): Once per day, plus one additional time per five class levels, a transmuter using this variant can add a +2 enhancement bonus to any one of his ability scores. This bonus lasts for a number of minutes equal to the transmuter’s class level. Using this ability is a free action (and counts as using a quickened spell, so it may only be used once per round).
 
-Spell Versatility (Ex): A 5th-level transmuter using this variant SPONTANEOUS can adapt magic of other schools to his own style of spellcasting. DIVINE CASTERS For every five class levels that the transmuter gains, he can select one spell of any spell level that he has access to and treat it as if it were a transmutation spell. This means, for example, that the specialist can learn the spell normally and even prepare it as a bonus spell from the transmutation school. This spell can even be from a school that he has chosen as a prohibited school. Once a spell is chosen to be affected by this ability, it cannot be changed. Like other spellcasters, a character using this variant system For example, a transmutation specialist using this variant has selected abjuration and necromancy as his prohibited schools. At 5th level, he gains access to 3rd-level spells. He chooses dispel magic and forever after treats dispel magic as if were a transmutation spell.
+A transmuter using this variant permanently gives up the ability to obtain a familiar.
 
-A transmuter using this variant does not gain bonus feats for However, the divine caster’s selection of spells known is advancing as a wizard.
+Spell Versatility (Ex): A 5th-level transmuter using this variant can adapt magic of other schools to his own style of spellcasting. For every five class levels that the transmuter gains, he can select one spell of any spell level that he has access to and treat it as if it were a transmutation spell. This means, for example, that the specialist can learn the spell normally and even prepare it as a bonus spell from the transmutation school. This spell can even be from a school that he has chosen as a prohibited school. Once a spell is chosen to be affected by this ability, it cannot be changed.
 
-Transmutable Memory (Ex): A transmuter using this variant can alter some of his prepared spells in a short amount of time. Once per day, the transmuter can give up a number of prepared spell levels (up to a maximum total equal to half his class level) and prepare different spells in their place, as long as the number
+For example, a transmutation specialist using this variant has selected abjuration and necromancy as his prohibited schools. At 5th level, he gains access to 3rd-level spells. He chooses dispel magic and forever after treats dispel magic as if were a transmutation spell.
+
+A transmuter using this variant does not gain bonus feats for advancing as a wizard.
+
+Transmutable Memory (Ex): A transmuter using this variant can alter some of his prepared spells in a short amount of time. Once per day, the transmuter can give up a number of prepared spell levels (up to a maximum total equal to half his class level) and prepare different spells in their place, as long as the number of newly prepared spell levels is equal to or less than the number of spell levels given up (0-level spells don’t count). For example, a 12th-level transmuter who uses this variant can lose two 1stlevel spells and two 2nd-level spells from memory (a total of six spell levels, half the character’s class level) and prepare two 3rdlevel spells.
+
+Using this ability requires a number of minutes of concentration equal to the number of spell levels given up. If the transmuter’s concentration is broken during this time, all spells to be lost are gone and no spells are gained in their place.
+
+A transmuter using this variant does not gain additional spells per day for being a specialist wizard.
+
+# SPONTANEOUS DIVINE CASTERS
+
+As a twist on the traditional divine spellcaster, this variant converts the cleric and druid into spontaneous spellcasters. Such characters have a limited number of spells known, as the sorcerer does, though their selection is not quite as limited as the sorcerer’s list.
+
+Like other spellcasters, a character using this variant system can cast a certain number of spells per day. His base daily spell allotment is the same as a normal cleric’s number of spells per day (not including domain spells), plus one spell per day of each spell level he can cast. For instance, a 1st-level cleric using this system can cast four 0-level spells and two 1st-level spells per day.
+
+However, the divine caster’s selection of spells known is limited. At 1st level, the character begins play knowing four 0- level spells and two 1st-level spells of your choice, plus his two 1st-level domain spells (if a cleric) or summon nature’s ally I (if a druid). At each new level in the character’s divine spellcasting class, he gains one or more new spells, as indicated on Table 2–2: Spells Known.
 
 HOUSE RULE: SPONTANEOUS DOMAIN CASTING Rather than allowing a cleric to prepare one spell each day from either of his domains, allow the cleric to spontaneously cast any domain spell in place of a prepared spell of the same level or lower.
 
@@ -3674,21 +3692,15 @@ This functions identically with the cleric’s ability to spontaneously cast cur
 
 This house rule reduces a cleric’s overall spell power by one spell per spell level, and makes his choice of domains much more significant. A cleric of Kord who selects the Chaos and Luck domains seems a very different spellcaster from one who selects the Good and Strength domains.
 
-If you use this variant, the Healing domain loses much of its appeal, since six of the nine spells associated with that domain are cure spells and thus available for spontaneous casting by all clerics who channel positive energy. (To a lesser extent, this variant diminishes the value of the Destruction domain, but since only three of that domain’s spells are inflict spells, the effect is much less severe.) Consider granting clerics who select the Healing domain the ability to use d12s instead of d8s when casting cure spells. Thus, such a cleric’s cure light wounds spell would cure 1d12 damage +1/level, and his caster level is treated as one higher than normal thanks to the granted power. —Andy Collins
+If you use this variant, the Healing domain loses much of its appeal, since six of the nine spells associated with that domain are cure spells and thus available for spontaneous casting by all clerics who channel positive energy. (To a lesser extent, this variant diminishes the value of the Destruction domain, but since only three of that domain’s spells are inflict spells, the effect is much less severe.) Consider granting clerics who select the Healing domain the ability to use d12s instead of d8s when casting cure spells. Thus, such a cleric’s cure light wounds spell would cure 1d12 damage +1/level, and his caster level is treated as one higher than normal thanks to the granted power.
 
-of newly prepared spell levels is equal to or less than the number of spell levels given up (0-level spells don’t count). For example, a 12th-level transmuter who uses this variant can lose two 1stlevel spells and two 2nd-level spells from memory (a total of six spell levels, half the character’s class level) and prepare two 3rdlevel spells.
+Alternatively, you can simply eliminate the normal cleric’s ability to spontaneously cast cure or inflict spells. This makes the selection of the Healing domain (or the Destruction domain, for evil clerics) into an extraordinarily powerful choice, but simultaneously places a dramatic limitation on the average cleric’s ability to heal damage. If you use this option, you might want to allow a cleric of any good deity to select the Healing domain as one of his domains.
 
-tration equal to the number of spell levels given up. If the transmuter’s concentration is broken during this time, all spells to be lost are gone and no spells are gained in their place.
+For example, a 1st-level cleric of Obad-Hai has selected access to the domains of Air and Animal. He may cast one 1st-level spell for being a 1st-level cleric, plus one 1st-level bonus spell because of his 15 Wisdom. Instead of preparing one domain spell (either obscuring mist or calm animals) each day, he may spontaneously cast obscuring mist or calm animals in place of either or both of his prepared 1st-level spells. He does not prepare domain spells. If this cleric had chosen the Earth and Plant domains, he could spontaneously cast magic stone or entangle in place of either or both of his prepared 1st-level spells.
 
-per day for being a specialist wizard.
+If you use the Druid Domains house rule described elsewhere in this chapter, you could allow such characters to use these same spontaneous casting rules (either in addition to or in exchange for the existing druid ability to spontaneously cast summon nature’s ally spells).
 
-As a twist on the traditional divine spellcaster, this variant converts the cleric and druid into spontaneous spellcasters. Such characters have a limited number of spells known, as the sorcerer does, though their selection is not quite as limited as the sorcerer’s list.
-
-can cast a certain number of spells per day. His base daily spell allotment is the same as a normal cleric’s number of spells per day (not including domain spells), plus one spell per day of each spell level he can cast. For instance, a 1st-level cleric using this system can cast four 0-level spells and two 1st-level spells per day.
-
-limited. At 1st level, the character begins play knowing four 0- level spells and two 1st-level spells of your choice, plus his two 1st-level domain spells (if a cleric) or summon nature’s ally I (if a druid). At each new level in the character’s divine spellcasting class, he gains one or more new spells, as indicated on Table 2–2: Spells Known.
-
-Alternatively, you can simply eliminate the normal cleric’s ability to spontaneously cast cure or inflict spells. This makes the selection of the Healing domain (or the Destruction domain, for evil clerics) into an extraordinarily powerful choice, but simultaneously places a dramatic limitation on the average cleric’s ability to heal damage. If you use this option, you might want to allow a cleric of any good deity to select the Healing domain as one of his domains. For example, a 1st-level cleric of Obad-Hai has selected access to the domains of Air and Animal. He may cast one 1st-level spell for being a 1st-level cleric, plus one 1st-level bonus spell because of his 15 Wisdom. Instead of preparing one domain spell (either obscuring mist or calm animals) each day, he may spontaneously cast obscuring mist or calm animals in place of either or both of his prepared 1st-level spells. He does not prepare domain spells. If this cleric had chosen the Earth and Plant domains, he could spontaneously cast magic stone or entangle in place of either or both of his prepared 1st-level spells. If you use the Druid Domains house rule described elsewhere in this chapter, you could allow such characters to use these same spontaneous casting rules (either in addition to or in exchange for the existing druid ability to spontaneously cast summon nature’s ally spells).
+—Andy Collins
 
 Characters who use this option lose the ability to spontaneously cast cure, inflict, or summon nature’s ally spells in place of other spells. However, each time the character gains a new spell level, he gains one or more bonus spells known to add to his list. A cleric may add his two domain spells to his list of spells known, while a druid may add the appropriate summon nature’s ally spell to her list of spells known. (An entry of 0 on the table indicates that the cleric knows only his domain spells of that level, and the druid knows only the summon nature’s ally spell of that level.)
 
@@ -4025,35 +4037,40 @@ Player’s Handbook, at the same levels indicated for the standard
 
 Table 2–6: The Prestige Ranger
 
-|  | Base Attack | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +1 | +2 | +2 | +0 | 1st favored enemy,<br>animal companion,<br>wild empathy | — |
-| 2nd | +2 | +3 | +3 | +0 | Bonus feat, woodland stride | +1 level of existing divine spellcasting class |
-| 3rd | +3 | +3 | +3 | +1 | Swift tracker | — |
-| 4th | +4 | +4 | +4 | +1 | — | +1 level of existing divine spellcasting class |
-| 5th | +5 | +4 | +4 | +1 | 2nd favored enemy | — |
-| 6th | +6 | +5 | +5 | +2 | — | +1 level of existing divine spellcasting class |
-| 7th | +7 | +5 | +5 | +2 | Bonus feat | — |
-| 8th | +8 | +6 | +6 | +2 | — | +1 level of existing divine spellcasting class |
-| 9th | +9 | +6 | +6 | +3 | Camouflage | — |
-| 10th | +10 | +7 | +7 | +3 | 3rd favored enemy | +1 level of existing divine spellcasting class |
-| 11th | +11 | +7 | +7 | +3 | — | — |
-| 12th | +12 | +8 | +8 | +4 | — | +1 level of existing divine spellcasting class |
-| 13th | +13 | +8 | +8 | +4 | Hide in plain sight | — |
-| 14th | +14 | +9 | +9 | +4 | — | +1 level of existing divine spellcasting class |
-| 15th | +15 | +9 | +9 | +5 | 4th favored enemy | — |
-| Feats: | Endurance, | Track, | and either | Rapid | Shot or Two- Fighting as a | bonus feat. However, the ranger need not have any of |
-| Weapon | Fighting. |  |  |  | the other normal | prerequisites for the bonus feat selected. |
-| Spellcasting: | Must be | able to | cast calm | animals as a | divine spell. Woodland<br>same name. | Stride (Ex): As the standard ranger ability of the |
-| Class Skills |  |  |  |  | Camouflage | (Ex): As the standard ranger ability of the same |
-| The prestige<br>skill) are | ranger’s<br>Climb (Str), | class skills<br>Concentration | (and the<br>(Con), | key ability<br>Craft | for each name.<br>(Int), Handle Hide in Plain | Sight (Ex): As the standard ranger ability of the |
-| Animal<br>(dungeoneering) (Int), Knowledge (geography) (Int), Knowl-<br>edge (nature)<br>(Wis), Ride (Dex), Search (Int), Spot (Wis), Survival (Wis), Swim<br>(Str), and | (Cha), Heal (Wis),<br>(Int), Listen<br>Use Rope (Dex). | Hide<br>(Wis), | (Dex),<br>Move | Jump (Str),<br>Silently (Dex), | Knowledge same name.<br>Profession<br>In this | GESTALT CHARACTERS<br>high-powered campaign variant, characters essentially |
-| Skill | Points at Each | Level: 6 | + Int modifi | er. | take two classes | at every level, choosing the best aspects of each. |
-|  |  |  |  |  | The process is | similar to multiclassing, except that characters |
-| Class Features |  |  |  |  | gain the full | benefits of each class at each level. If the two classes |
-| All the | following are class | features | of the | prestige | ranger class. |  |
-| Weapon<br>the Player’s Handbook. |  |  | ciency: As | the standard | ranger in |  |
+|  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Bonus | Save | Save | Save | Special |
+| 1st | +1 | +2 | +2 | +0 | 1st favored |
+
+Spells per Day enemy, —
+
+companion,
+
+| 2nd | +2 | +3 | +3 | +0 | Bonus feat, |
+| --- | --- | --- | --- | --- | --- |
+| 3rd | +3 | +3 | +3 | +1 | Swift tracker |
+| 4th | +4 | +4 | +4 | +1 | — |
+| 5th | +5 | +4 | +4 | +1 | 2nd favored |
+| 6th | +6 | +5 | +5 | +2 | — |
+| 7th | +7 | +5 | +5 | +2 | Bonus feat |
+| 8th | +8 | +6 | +6 | +2 | — |
+| 9th | +9 | +6 | +6 | +3 | Camouflage |
+| 10th | +10 | +7 | +7 | +3 | 3rd favored |
+| 11th | +11 | +7 | +7 | +3 | — |
+| 12th | +12 | +8 | +8 | +4 | — |
+| 13th | +13 | +8 | +8 | +4 | Hide in plain |
+| 14th | +14 | +9 | +9 | +4 | — |
+| 15th | +15 | +9 | +9 | +5 | 4th favored |
+
+Feats: Endurance, Track, and either Rapid Shot or Two- Weapon Fighting.
+
+Spellcasting: Must be able to cast calm animals as a divine spell.
+
+Class Skills The prestige ranger’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Craft (Int), Handle Animal (Cha), Heal (Wis), Hide (Dex), Jump (Str), Knowledge (dungeoneering) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Search (Int), Spot (Wis), Survival (Wis), Swim (Str), and Use Rope (Dex).
+
+Skill Points at Each Level: 6 + Int modifier.
+
+Class Features All the following are class features of the prestige ranger class. Weapon the Player’s Handbook.
 
 |  | and Armor Profi |
 | --- | --- |
@@ -4062,19 +4079,65 @@ Table 2–6: The Prestige Ranger
 | Wild Empathy (Ex): name. If a prestige class, class | As the ranger already the character’s levels when making |
 | Bonus Feat: or Improved | At 2nd level, a Two-Weapon |
 
-At 1st level, a prestige ranger gains an is identical to the standard druid ability has an animal companion from another ranger levels stack with those class the companion’s abilities. the standard ranger ability of the same standard ranger ability of the BUILDING A GESTALT CHARACTER same has the wild empathy ability from another prestige ranger levels stack with those animal empathy checks. prestige ranger gains either Many- Hit Dice: Choose the larger Hit Die. A monk/sorcerer would shot Fighting as a bonus feat. She must have the Rapid Shot feat to select Manyshot as a bonus feat, and she must have Two-Weapon Fighting to select Improved Two-Weapon Base Attack Bonus: Choose the better progression from the Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected. Base Saving Throw Bonuses: For each save bonus, choose At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon you choose have aspects that overlap (such as Hit Dice, attack progression, saves, and class features common to more than one class), you choose the better aspect. The gestalt character retains all aspects that don’t overlap.
+At 1st level, a prestige ranger gains an ability has an animal companion from another ranger levels stack with those class the companion’s abilities. the standard ranger ability of the same
+
+same has the wild empathy ability from another those animal empathy checks. prestige ranger gains either Manyshot have the Rapid Shot feat to select Manyshot as a bonus feat, and she must have Two-Weapon Fighting to select Improved Two-Weapon Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected.
+
+At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon woodland stride +1 level of existing divine spellcasting class
+
+—
+
++1 level of existing divine spellcasting class enemy —
+
++1 level of existing divine spellcasting class
+
+—
+
++1 level of existing divine spellcasting class
+
+— enemy +1 level of existing divine spellcasting class
+
+—
+
++1 level of existing divine spellcasting class sight —
+
++1 level of existing divine spellcasting class enemy —
+
+Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected.
+
+Woodland Stride (Ex): As the standard ranger ability of the same name.
+
+Camouflage (Ex): As the standard ranger ability of the same name.
+
+Hide in Plain Sight (Ex): As the standard ranger ability of the same name.
+
+# GESTALT CHARACTERS
+
+In this high-powered campaign variant, characters essentially take two classes at every level, choosing the best aspects of each. The process is similar to multiclassing, except that characters gain the full benefits of each class at each level. If the two classes you choose have aspects that overlap (such as Hit Dice, attack progression, saves, and class features common to more than one class), you choose the better aspect. The gestalt character retains all aspects that don’t overlap.
 
 The gestalt character variant is particularly effective if you have three or fewer players in your D&D group, or if your players enjoy multiclassing and want characters with truly prodigious powers. This variant works only if every PC in the campaign uses it, and it results in complicated characters who may overwhelm newer D&D players with an abundance of options.
 
-the better progression from the two classes. For example, a 1st-level gestalt fighter/wizard would have base saving throw bonuses of Fortitude +2, Reflex +0, Will +2—taking the good Fortitude save from the fighter class and the good Will save
+## BUILDING A GESTALT CHARACTER
 
 To make a 1st-level gestalt character, choose two standard D&D classes. (You can also choose any of the variant classes in this book, though you can’t combine two versions of the same class.) Build your character according to the following guidelines.
 
-use d8 as her Hit Die and have 8 hit points (plus Constitution modifier) at 1st level, for example.
+Hit Dice: Choose the larger Hit Die. A monk/sorcerer would use d8 as her Hit Die and have 8 hit points (plus Constitution modifier) at 1st level, for example.
 
-two classes.
+Base Attack Bonus: Choose the better progression from the two classes.
 
-from the wizard class.
+Base Saving Throw Bonuses: For each save bonus, choose the better progression from the two classes. For example, a 1st-level gestalt fighter/wizard would have base saving throw bonuses of Fortitude +2, Reflex +0, Will +2—taking the good Fortitude save from the fighter class and the good Will save from the wizard class.
+
+animal wild empathy
+
+ciency: As the standard ranger in
+
+is identical to the standard druid
+
+standard ranger ability of the
+
+prestige ranger levels stack with
+
+Fighting as a bonus feat. She must
 
 Class Skills: Take the number of skill points gained per level from whichever class grants more skill points, and consider any skill on either class list as a class skill for the gestalt character. For example, a gestalt barbarian/bard would gain skill points per level equal to 6 + Int modifier (and have four times this amount at 1st level), and can purchase skills from both the barbarian and bard lists as class skills.
 
@@ -4641,37 +4704,50 @@ Decipher Script Complicated books, convoluted essays, or coded documents might r
 
 Diplomacy Although typical use of the Diplomacy skill does not allow retries or lend itself to complex skill checks, a DM might choose to simulate an unusually long diplomatic session or interactions with multiple small groups for an extended period of time with one complex Diplomacy check.
 
-For example, a character wants to convince a large and fractious group of merchants to suspend travel through a dangerous area for a short amount of time so that he and his companions can adventure in the area and confront the monsters there without exposing innocent travelers to danger. Instead of rolling thirty the passage. or more Diplomacy checks and roleplaying the reaction of each merchant in the group, the DM uses one complex skill check Forgery with a DC of 30 (representing the extreme difficulty of getting all the quarrelsome merchants to agree) that requires five successes before rolling three failures. The DM also might rule that because the tide of opinion can turn against the character very quickly in this case, each failed roll applies a cumulative –2 penalty to further rolls in the complex skill check. Gather Information Typically, the Gather Information skill allows characters to get Disable Device a general impression of major news items in a city or to find the Nearly any trap can be made to require a complex Disable Device check rather than a simple one. If the trap requires a large number of successes (six or more) or if the attempt is ruined by less than three failures, adjust the Challenge Rating of the trap up by 1 or 2 to reflect the greater difficulty of disarming the trap.
+For example, a character wants to convince a large and fractious group of merchants to suspend travel through a dangerous area for a short amount of time so that he and his companions can adventure in the area and confront the monsters there without exposing innocent travelers to danger. Instead of rolling thirty or more Diplomacy checks and roleplaying the reaction of each merchant in the group, the DM uses one complex skill check with a DC of 30 (representing the extreme difficulty of getting all the quarrelsome merchants to agree) that requires five successes before rolling three failures. The DM also might rule that because the tide of opinion can turn against the character very quickly in this case, each failed roll applies a cumulative –2 penalty to further rolls in the complex skill check.
 
-A trap that requires a complex skill check may have a higher cost and Challenge Rating than a trap of the same sort that only requires a simple check; see the following table. Page 75 of the Dungeon Master’s Guide has information on the cost of various kinds of traps. In a complex Gather Information check, each die roll represents 2 hours spent pursuing each individual question or lead.
+Disable Device Nearly any trap can be made to require a complex Disable Device check rather than a simple one. If the trap requires a large number of successes (six or more) or if the attempt is ruined by less than three failures, adjust the Challenge Rating of the trap up by 1 or 2 to reflect the greater difficulty of disarming the trap.
 
-| Feature Cost Modifier CR Modifier |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 3 or more successes +250 gp — (up to 6) or<br>per additional success +1 (7 or more) | Handle Animal<br>Complex skill checks | work well | with the | extended |
-| 3 failures +0 gp — | times that some uses of | the Handle | Animal | skill require. |
-| 2 failures +500 gp +1 | an animal is trained for | a general | purpose such | as combat riding |
-| 1 failure +1,500 gp +1 | hunting, it requires several | weeks of | work and | one simple |
-|  | Animal check under | the normal | rules. With | the complex |
-| Disguise | checks variant, this use | of the skill | always involves | a complex |
-| Although typical use of the Disguise skill does not allow retries<br>or lend itself to complex skill checks, DMs might require that<br>the disguised character make a complex Disguise check in the<br>same complicated social situations that require a complex Bluff, | check, with each die roll<br>Rolling three failed<br>the entire attempt fails | representing<br>results during<br>and that | one week<br>the complex<br>training must | of training<br>check means<br>begin again. |
-| Diplomacy, or Intimidate check. | General Purpose | Time | DC | Successes |
-|  | Combat riding | 6 weeks | 20 | 6 |
-| Escape Artist | Fighting | 3 weeks | 20 | 3 |
-| Although normal use of the Escape Artist skill does not lend | Guarding | 4 weeks | 20 | 4 |
-| itself to complex skill checks, a few specific environmental situ- | Heavy labor | 2 weeks | 15 | 2 |
-| ations might call for a complex Escape Artist check. The most<br>obvious of these and by far the most common is a long, extremely<br> | Hunting<br>Performance<br>Riding | 6 weeks<br>4 weeks<br>3 weeks | 20<br>15<br>15 | 6<br>4<br>3 |
+A trap that requires a complex skill check may have a higher cost and Challenge Rating than a trap of the same sort that only requires a simple check; see the following table. Page 75 of the Dungeon Master’s Guide has information on the cost of various kinds of traps.
+
+| Feature | Cost Modifier | CR Modifier |
+| --- | --- | --- |
+| 3 or more successes<br>per additional success +1 (7 or more) | +250 gp | — (up to 6) or |
+| 3 failures | +0 gp | — |
+| 2 failures | +500 gp | +1 |
+| 1 failure | +1,500 gp | +1 |
+
+Disguise Although typical use of the Disguise skill does not allow retries or lend itself to complex skill checks, DMs might require that the disguised character make a complex Disguise check in the same complicated social situations that require a complex Bluff, Diplomacy, or Intimidate check.
+
+Escape Artist Although normal use of the Escape Artist skill does not lend itself to complex skill checks, a few specific environmental situations might call for a complex Escape Artist check. The most obvious of these and by far the most common is a long, extremely narrow passage that is only wide enough to let a character wiggle through. In this case, each successful roll made in the complex check represents navigating a portion of the passage, and a failed complex check means the character is stuck somewhere within the passage.
+
+Forgery As with Disguise, this skill rarely lends itself to complex checks, but in unusual situations where a forged document must go through the hands of several individuals, the DM might substitute a complex check for a simple Forgery check.
+
+Gather Information Typically, the Gather Information skill allows characters to get a general impression of major news items in a city or to find the answer to a specific question or information about a specific rumor. As long as the character has only a few questions or rumors to follow up on, a simple skill check should be used. In situations where the characters have half a dozen or more leads and questions to follow, the DM might want to use one complex skill check to resolve the information-gathering attempts. In this case, the number of successes required equals the number of questions or leads pursued, and the DM determines the number of failures that ruin the complex check.
+
+In a complex Gather Information check, each die roll represents 2 hours spent pursuing each individual question or lead.
+
+Handle Animal Complex skill checks work well with the extended training times that some uses of the Handle Animal skill require. When an animal is trained for a general purpose such as combat riding or hunting, it requires several weeks of work and one simple Handle Animal check under the normal rules. With the complex skill checks variant, this use of the skill always involves a complex skill check, with each die roll representing one week of training time. Rolling three failed results during the complex check means that the entire attempt fails and that training must begin again.
+
+| General Purpose | Time | DC | Successes |
+| --- | --- | --- | --- |
+| Combat riding | 6 weeks | 20 | 6 |
+| Fighting | 3 weeks | 20 | 3 |
+| Guarding | 4 weeks | 20 | 4 |
+| Heavy labor | 2 weeks | 15 | 2 |
+| Hunting | 6 weeks | 20 | 6 |
+| Performance | 4 weeks | 15 | 4 |
+| Riding | 3 weeks | 15 | 3 |
 
 WHY COMPLEX CHECKS? Complex skill checks allow the DM to build suspense in critical situations, add tension to multiple-round tasks during combat, enhance special adventure-specific tasks, and resolve complex activities more quickly.
 
 To build suspense with complex skill checks, the DM can simply substitute a complex skill check for a normal skill check during a critical task. In most such situations, using a complex check lessens the likelihood that one failed roll will cause the party a significant setback.
 
-Complex skill checks provide a more balanced way of creating combat-affecting situations that depend on skill checks. For narrow passage that is only wide enough to let a character wiggle through. In this case, each successful roll made in the complex check represents navigating a portion of the passage, and a failed complex check means the character is stuck somewhere within
+Complex skill checks provide a more balanced way of creating combat-affecting situations that depend on skill checks. For example, a complex Knowledge (architecture and engineering) check made to find the weak spot in a narrow stone bridge might allow the characters to collapse the bridge more easily and elude a group of powerful pursuers.
 
-As with Disguise, this skill rarely lends itself to complex checks, but in unusual situations where a forged document must go through the hands of several individuals, the DM might substitute a complex check for a simple Forgery check.
+Complex skill checks can also enhance adventure-specific or location-specific tasks such as disabling a particularly complex trap, appraising an extremely rare work of art, and so on.
 
-answer to a specific question or information about a specific rumor. As long as the character has only a few questions or rumors to follow up on, a simple skill check should be used. In situations where the characters have half a dozen or more leads and questions to follow, the DM might want to use one complex skill check to resolve the information-gathering attempts. In this case, the number of successes required equals the number of questions or leads pursued, and the DM determines the number of failures that ruin the complex check.
-
-example, a complex Knowledge (architecture and engineering) check made to find the weak spot in a narrow stone bridge might allow the characters to collapse the bridge more easily and elude a group of powerful pursuers. Complex skill checks can also enhance adventure-specific or location-specific tasks such as disabling a particularly complex trap, appraising an extremely rare work of art, and so on. Complex skill checks let players resolve complicated situations with fewer die rolls. This is especially true of complex social interactions requiring multiple Bluff, Diplomacy, or Intimidate checks.
+Complex skill checks let players resolve complicated situations with fewer die rolls. This is especially true of complex social interactions requiring multiple Bluff, Diplomacy, or Intimidate checks.
 
 Heal Although normal use of the Heal skill does not lend itself to complex skill checks, DMs are free to require complex skill checks to treat particularly virulent strains of a disease or especially effective mixes of certain poisons.
 
@@ -5745,45 +5821,51 @@ Talented Crafter [General] You have an extraordinary talent for item creation.
 
 Prerequisite: Any item creation feat.
 
-Benefits: You gain 500 craft points, which may be used to craft items of any kind. HOW TO READ THE TABLES
+Benefits: You gain 500 craft points, which may be used to craft items of any kind.
 
 Special: You may select this feat multiple times. Each time you select it, you gain an additional 500 craft points.
 
-A wizard may select this feat as one of her bonus feats gained Activity: A word or phrase that summarizes what the characat every fifth level.
+A wizard may select this feat as one of her bonus feats gained at every fifth level.
 
-CHARACTER BACKGROUND Class: The class in which the character’s most recent level If you define background as “everything that happened to a character before now,” then you can use this character background variant to actually generate a character. The system detailed below lets you build a high-level character as if that character Feats: The character chooses one of the given feats if he is at a had started at 1st level, undertaking adventures and earning experience points.
+# CHARACTER BACKGROUND
+
+If you define background as “everything that happened to a character before now,” then you can use this character background variant to actually generate a character. The system detailed below lets you build a high-level character as if that character had started at 1st level, undertaking adventures and earning experience points.
 
 Before starting to use this system, you’ll need to generate a set of ability scores and decide on the character’s race; the tables in this section take care of the rest.
 
 To finish generating the character, simply choose the type of adventuring activity he undertook at each level, stopping when you have the character level you want. For example, if you want a 9th-level character, use the tables in this section nine times. You can roll percentile dice or choose the result you like.
 
-This variant is a quick way to bring a new character into an ongoing campaign. You’ll get a character who’s had some life experiences and built up a personal history. It’s also a useful variant if you want to create characters for a new campaign that Skills: This column identifies three or more skills that the starts with characters of higher than 1st level. This background variant works best in conjunction with the event-based reputation variant and the contacts variant, both described in Chapter 6; if you aren’t using reputation and contacts, then ignore those columns in the tables that follow.
+This variant is a quick way to bring a new character into an ongoing campaign. You’ll get a character who’s had some life experiences and built up a personal history. It’s also a useful variant if you want to create characters for a new campaign that starts with characters of higher than 1st level. This background variant works best in conjunction with the event-based reputation variant and the contacts variant, both described in Chapter 6; if you aren’t using reputation and contacts, then ignore those columns in the tables that follow.
 
-As a general rule (if it matters, depending on how you use Gear: This column provides guidance for equipping the this variant), each of these background selections is considered to take up 1d6 months of game time. For example, if you create a dwarf character who begins adventuring at age 48 (see Table 6–4, page 109 of the Player’s Handbook) and you apply four background selections to the character, the dwarf’s age as a 4th-level character is 48 years + 4d6 months.
+As a general rule (if it matters, depending on how you use this variant), each of these background selections is considered to take up 1d6 months of game time. For example, if you create a dwarf character who begins adventuring at age 48 (see Table 6–4, page 109 of the Player’s Handbook) and you apply four background selections to the character, the dwarf’s age as a 4th-level character is 48 years + 4d6 months.
 
-If you let the dice fall where they may with this variant, you’ll get more multiclass characters than you would in a standard D&D campaign where PCs start at 1st level or build their characters to a target level before the campaign begins. Spellcasters
+If you let the dice fall where they may with this variant, you’ll get more multiclass characters than you would in a standard D&D campaign where PCs start at 1st level or build their characters to a target level before the campaign begins. Spellcasters in particular lose significant power if they have more than a handful of nonspellcasting levels, so you’ll want to monitor the dice results closely.
 
-HOUSE RULE: ADDING A FAVORED CLASS The experience point penalty associated with multiclassing can make some otherwise interesting character archetypes less viable without having the proper combination of race and class(es). In my campaign, I allow characters to select a feat that adds another favored class to their race. This allows a player to better create a unique character while not unduly undercutting the multiclass advantage possessed by humans and half-elves. is not within one level of your highest-level class. ADDITIONAL FAVORED CLASS [General] You are more adept at combining different talents than most members of your race. —Andrew Finch
-
-in particular lose significant power if they have more than a handful of nonspellcasting levels, so you’ll want to monitor the dice results closely.
+## HOW TO READ THE TABLES
 
 Each of the tables in this section contains eight pieces of information. Here’s what the information means.
 
-ter focused his attention on, or learned the most about, during the time he spent advancing from one level to the next.
+Activity: A word or phrase that summarizes what the character focused his attention on, or learned the most about, during the time he spent advancing from one level to the next.
 
-was gained. Some of the entries in this column are prestige classes or classes with alignment restrictions. If you don’t qualify for the class indicated, select one of the other classes on the table instead.
+Class: The class in which the character’s most recent level was gained. Some of the entries in this column are prestige classes or classes with alignment restrictions. If you don’t qualify for the class indicated, select one of the other classes on the table instead.
 
-level when he ordinarily would gain a new feat (such as 1st, 3rd, or 6th) or when he gains a bonus feat by virtue of his new class level (such as 5th level in wizard). If the feat selection requires a choice because more than one feat is mentioned, it’s okay to wait until you’re done determining the character’s entire background before making that choice. If the character doesn’t meet the prerequisite for a feat or already has the feat, take one of the listed alternatives (if applicable) or a feat that appears elsewhere on the table you’re using. If the character has a feat that has an improved or greater version (such as Weapon Focus, Spell Penetration, Cleave, or Weapon Specialization), he can take the improved or greater version of the feat whenever the basic version appears on the table.
+Feats: The character chooses one of the given feats if he is at a level when he ordinarily would gain a new feat (such as 1st, 3rd, or 6th) or when he gains a bonus feat by virtue of his new class level (such as 5th level in wizard). If the feat selection requires a choice because more than one feat is mentioned, it’s okay to wait until you’re done determining the character’s entire background before making that choice. If the character doesn’t meet the prerequisite for a feat or already has the feat, take one of the listed alternatives (if applicable) or a feat that appears elsewhere on the table you’re using. If the character has a feat that has an improved or greater version (such as Weapon Focus, Spell Penetration, Cleave, or Weapon Specialization), he can take the improved or greater version of the feat whenever the basic version appears on the table.
 
-character must spend skill points on at his new level. Start at the beginning of the list in an entry, taking one rank in each skill listed, in the order the skills are presented, until you’re out of skill points. If you reach the end of the list with skill points remaining, spend the rest however you like.
+Skills: This column identifies three or more skills that the character must spend skill points on at his new level. Start at the beginning of the list in an entry, taking one rank in each skill listed, in the order the skills are presented, until you’re out of skill points. If you reach the end of the list with skill points remaining, spend the rest however you like.
 
-character, and it only matters when you’ve finished creating the character’s background. In general, a character spends up to 30% of her wealth (determined using Table 5–1 on page 135 of the Dungeon Master’s Guide or assigned by the DM) on the gear associated with her most recent activity, up to 20% of her wealth on the gear for her second most recent activity, and up to 10% on the gear for her third most recent activity. Background choices made earlier than “third most recent” don’t affect the character’s equipment. You can spend the character’s remaining wealth on anything you choose.
+Gear: This column provides guidance for equipping the character, and it only matters when you’ve finished creating the character’s background. In general, a character spends up to 30% of her wealth (determined using Table 5–1 on page 135 of the Dungeon Master’s Guide or assigned by the DM) on the gear associated with her most recent activity, up to 20% of her wealth on the gear for her second most recent activity, and up to 10% on the gear for her third most recent activity. Background choices made earlier than “third most recent” don’t affect the character’s equipment. You can spend the character’s remaining wealth on anything you choose.
+
+HOUSE RULE: ADDING A FAVORED CLASS The experience point penalty associated with multiclassing can make some otherwise interesting character archetypes less viable without having the proper combination of race and class(es). In my campaign, I allow characters to select a feat that adds another favored class to their race. This allows a player to better create a unique character while not unduly undercutting the multiclass advantage possessed by humans and half-elves.
+
+ADDITIONAL FAVORED CLASS [General] You are more adept at combining different talents than most members of your race.
 
 Benefit: Choose a character class, such as ranger. The chosen class is treated as a favored class for the purpose of determining whether your character takes an experience point penalty for multiclassing.
 
-Normal: Without this feat, if any class other than your race’s favored class is two or more levels lower than your highest-level class, you take a –20% penalty to XP earned for each class that
+Normal: Without this feat, if any class other than your race’s favored class is two or more levels lower than your highest-level class, you take a –20% penalty to XP earned for each class that is not within one level of your highest-level class.
 
 Special: You can gain this feat multiple times. Each time you take the feat, it applies to a new class.
+
+—Andrew Finch
 
 For example, you want to create a 5th-level wizard with Contacts: This column applies only if you’re using that varia background entirely in academic magic by rolling d% five times on the table below to represent the five levels. At 3rd level, the d% result is 34, and the Gear column gives “Wand/staff with abjuration spells.” At 4th level the result is 63 (Wand/staff with illusion spells), and at 5th level the result is 11 (Rod or staff).
 
@@ -6620,25 +6702,51 @@ Wound points cannot drop below 0; any damage that would cause a character’s wo
 
 At 0 wound points, a character is disabled must attempt a DC 15 Fortitude save. If he succeeds on the save, he is merely disabled. If he fails, he falls unconscious and begins dying.
 
-Disabled: A disabled character is conscious, but can only take a single move or standard action each turn (but not both, nor can she take full-round actions). She moves at half speed. Taking move actions doesn’t risk further injury, but performing any SPECIAL DAMAGE SITUATIONS standard action (or any other action the DM deems strenuous, including some free actions such as casting a quickened spell) worsens the character’s condition to dying (unless it involved healing; see below). Coup de Grace
+Disabled: A disabled character is conscious, but can only take a single move or standard action each turn (but not both, nor can she take full-round actions). She moves at half speed. Taking move actions doesn’t risk further injury, but performing any standard action (or any other action the DM deems strenuous, including some free actions such as casting a quickened spell) worsens the character’s condition to dying (unless it involved healing; see below).
 
 Dying: A dying character is unconscious and near death. Each round on his turn, a dying character must make a Fortitude save (DC 10, +1 per turn after the first) to become stable.
 
 If the character fails the save, he dies.
 
-If the character succeeds on the save by less than 5, he does not die but does not improve. He is still dying and must continue to make Fortitude saves every round. Massive Damage If the character succeeds on the save by 5 or more but by less than 10, he becomes stable but remains unconscious.
+If the character succeeds on the save by less than 5, he does not die but does not improve. He is still dying and must continue to make Fortitude saves every round.
 
-If the character succeeds on the save by 10 or more, he be- HEALING comes conscious and disabled.
+If the character succeeds on the save by 5 or more but by less than 10, he becomes stable but remains unconscious.
+
+If the character succeeds on the save by 10 or more, he becomes conscious and disabled.
 
 Another character can make a dying character stable by succeeding on a DC 15 Heal check as a standard action (which provokes attacks of opportunity).
 
-Stable Characters and Recovery Natural Healing A stable character is unconscious. Every hour, a stable character must succeed on a Fortitude save (DC 10, +1 per hour after the first) to remain stable. With a full night’s rest, a character recovers 1 wound point If the character fails the save, he becomes dying.
+Stable Characters and Recovery A stable character is unconscious. Every hour, a stable character must succeed on a Fortitude save (DC 10, +1 per hour after the first) to remain stable.
+
+If the character fails the save, he becomes dying.
 
 If the character succeeds on the save by less than 5, he does not get any worse, but does not improve. He is still stable and unconscious, and must continue to make Fortitude saves every hour.
 
-If the character succeeds on the save by 5 or more, he becomes conscious and disabled. Assisted Healing An unaided stable, conscious character at 0 wound points has a 10% chance to start recovering wound points naturally that day. Once an unaided character starts recovering wound points naturally, he is no longer in danger of dying.
+If the character succeeds on the save by 5 or more, he becomes conscious and disabled.
 
-Recovering with Help: A dying character can be made Magical Healing stable with a DC 15 Heal check (a standard action that provokes attacks of opportunity). One hour after a tended, dying character becomes stable, roll d%. He has a 10% chance of
+An unaided stable, conscious character at 0 wound points has a 10% chance to start recovering wound points naturally that day. Once an unaided character starts recovering wound points naturally, he is no longer in danger of dying.
+
+Recovering with Help: A dying character can be made stable with a DC 15 Heal check (a standard action that provokes attacks of opportunity). One hour after a tended, dying character becomes stable, roll d%. He has a 10% chance of regaining consciousness, at which point he becomes disabled. If he remains unconscious, he has the same chance to regain consciousness every hour. Even while unconscious, he recovers wound points naturally, becoming conscious and able to resume normal activity when his wound points rise to 1 or higher.
+
+## SPECIAL DAMAGE SITUATIONS
+
+The vitality point system changes the way some special damage effects work.
+
+Coup de Grace A coup de grace functions normally in that it automatically hits and scores a critical hit (and thus the damage dealt is applied to the target’s wound points). If the defender survives the damage, he must make a Fortitude save (DC 10, + the amount of damage dealt) or die.
+
+Massive Damage The massive damage rule does not apply under this system.
+
+## HEALING
+
+After taking damage, a character can recover vitality and wound points through natural healing (over the course of hours or days), or by magic. In any case, a character can’t regain vitality points or wound points above his full normal totals.
+
+Natural Healing Characters recover vitality points at a rate of 1 vitality point per hour per character level.
+
+With a full night’s rest, a character recovers 1 wound point per character level (minimum 1 per night), or twice that amount with complete bed rest for 24 hours. Any significant interruption during the rest period prevents the character from healing that night.
+
+Assisted Healing A character who provides long-term care (see the Heal skill, page 75 of the Player’s Handbook) doubles the rate at which a wounded character recovers lost vitality and wound points.
+
+Magical Healing Spells that heal hit point damage work somewhat differently in this system. For spells that heal a variable amount of hit point damage based on a die roll (such as cure light wounds),
 
 BEHIND THE CURTAIN: VITALITY AND WOUNDS Characters using this system should be more wary in combat, which can turn deadly in the space of a few lucky rolls. But they can also bounce back from a fight much more quickly. For that reason, this variant is an ideal system for low-magic campaigns or games where healing is otherwise rare.
 
@@ -6646,25 +6754,9 @@ A very weak creature in this system tends to be tougher to kill than in a standa
 
 Creatures capable of dealing a large amount of damage on a single hit become significantly more deadly in this system, since a lucky attack roll can deliver a deadly blow to almost any character.
 
-regaining consciousness, at which point he becomes disabled. If he remains unconscious, he has the same chance to regain consciousness every hour. Even while unconscious, he recovers wound points naturally, becoming conscious and able to resume normal activity when his wound points rise to 1 or higher.
+For critical hits, consider reducing the additional damage from bonus damage dice (such as a flaming sword or a rogue’s sneak attack) to only 1 point per die. (Such attacks deal normal damage on noncritical hits.) That’s still pretty scary when fighting a highlevel rogue, but not quite as terrifying as facing the possibility of an extra 5 or 10 dice of wound point damage with a successful sneak attack critical hit. You may find other places where damage needs adjustment in this system as well; don’t be afraid to tinker when needed to keep your game fun and exciting.
 
-The vitality point system changes the way some special damage effects work.
-
-A coup de grace functions normally in that it automatically hits and scores a critical hit (and thus the damage dealt is applied to the target’s wound points). If the defender survives the damage, he must make a Fortitude save (DC 10, + the amount of damage dealt) or die.
-
-The massive damage rule does not apply under this system.
-
-After taking damage, a character can recover vitality and wound points through natural healing (over the course of hours or days), or by magic. In any case, a character can’t regain vitality points or wound points above his full normal totals.
-
-Characters recover vitality points at a rate of 1 vitality point per hour per character level.
-
-per character level (minimum 1 per night), or twice that amount with complete bed rest for 24 hours. Any significant interruption during the rest period prevents the character from healing that night.
-
-A character who provides long-term care (see the Heal skill, page 75 of the Player’s Handbook) doubles the rate at which a wounded character recovers lost vitality and wound points.
-
-Spells that heal hit point damage work somewhat differently in this system. For spells that heal a variable amount of hit point damage based on a die roll (such as cure light wounds),
-
-For critical hits, consider reducing the additional damage from bonus damage dice (such as a flaming sword or a rogue’s sneak attack) to only 1 point per die. (Such attacks deal normal damage on noncritical hits.) That’s still pretty scary when fighting a highlevel rogue, but not quite as terrifying as facing the possibility of an extra 5 or 10 dice of wound point damage with a successful sneak attack critical hit. You may find other places where damage needs adjustment in this system as well; don’t be afraid to tinker when needed to keep your game fun and exciting. Constitution damage is especially deadly under this variant, since every point of Constitution damage reduces wound points by 1 and every 2 points of damage reduces vitality by a number of points equal to the character’s HD. If a character’s Constitution is reduced to 0, he dies even if he has wound points remaining.
+Constitution damage is especially deadly under this variant, since every point of Constitution damage reduces wound points by 1 and every 2 points of damage reduces vitality by a number of points equal to the character’s HD. If a character’s Constitution is reduced to 0, he dies even if he has wound points remaining.
 
 apply the actual die roll as restored vitality points, and any modifier to the die roll (such as caster level, for cure spells) as restored wound points.
 
@@ -6767,7 +6859,7 @@ If an attack deals hit point damage and also changes the character’s Constitut
 
 but the character also fails his Fortitude save against the poison and takes 3 points of Constitution damage. This lowers his Constitution—and hence his massive damage threshold—to 11. Since the damage exceeds the threshold, the character must now make a Fortitude save to avoid the effect of massive damage.
 
-HD-Based Threshold: A character’s massive damage threshold is equal to 25, +2 per Hit Die. Whenever a character takes damage from a single hit that equals or exceeds this value, he SCALING must succeed on a DC 15 Fortitude save or suffer the effects of massive damage.
+HD-Based Threshold: A character’s massive damage threshold is equal to 25, +2 per Hit Die. Whenever a character takes damage from a single hit that equals or exceeds this value, he must succeed on a DC 15 Fortitude save or suffer the effects of massive damage.
 
 For example, a 5th-level human fighter has a massive damage threshold of 35 (25 + [2 × 5]). A fire giant has a massive damage threshold of 55 (25 + [2 × 15]).
 
@@ -6775,11 +6867,25 @@ Size-Based Threshold: A creature’s massive damage threshold is equal to 50, pl
 
 ## ALTERNATE SAVE FAILURE RESULTS
 
-Failed massive damage Fortitude save results can be altered in COMBINING several ways. DAMAGE
+Failed massive damage Fortitude save results can be altered in several ways.
 
 Dying Result: Instead of a failed Fortitude save against massive damage resulting in instant death, a failed save results in a character being reduced to –1 hit point. The character becomes dying and unconscious, but can still become stable or be helped by his friends, just like any other character who is reduced to –1 hp.
 
 Near-Death Result: Alternatively, instead of a failed Fortitude save against massive damage resulting in instant death, a failed save results in a character being reduced to –8 hp. The character is very close to death (having only a round or two to become stable or receive help), but isn’t automatically killed.
+
+Variable Result: For an added bit of random chance, a character who fails his Fortitude save against massive damage rolls 1d10 to determine his negative hit point total. A roll of 1 to 9 indicates that the character is dying (at –1 hp on a 1, –2 hp on a 2, and so forth). A roll of 10 leaves the character with –10 hit points, which means he is dead.
+
+## SCALING THE SAVING THROW
+
+Another way to tweak the massive damage system is to scale the Fortitude save DC based on the damage taken. For every 10 points of damage dealt by an attack in excess of a character’s massive damage threshold, increase the Fortitude save DC by 2. This rule functions the same regardless of the threshold you choose to use.
+
+For instance, if you use the standard 50-point threshold, a hit that deals 50 to 59 points of damage requires a DC 15 save, 60 to 69 points DC 17, 70 to 79 points DC 19, and so forth. If you use the Constitution-based threshold, a character with a Constitution of 15 would have to make a DC 15 Fortitude save when taking 15 to 24 points of damage from a single attack, DC 17 for 25 to 34 points, DC 19 for 35 to 44 points, and so on.
+
+## COMBINING MASSIVE DAMAGE VARIANTS
+
+The massive damage variants given above can be combined in a number of ways.
+
+To combine the Constitution-based threshold variant with the HD-based system, simply use a character’s Constitution score instead of 25 to determine the character’s massive damage threshold. For example, a 3rd-level character with a Constitution of 14 has a massive damage threshold of 20 (14 + [3 × 2]). In most cases, this calculation results in a threshold lower than the HD-based threshold but still higher than the Constitution-based threshold—retaining the “grittiness” of the Constitution-based system
 
 BEHIND THE CURTAIN: MASSIVE DAMAGE RULES The variant systems for massive damage affect the game in different ways.
 
@@ -6789,77 +6895,107 @@ Unlike most other massive damage thresholds, the HD-based variant threshold scal
 
 The size-based threshold variant hurts halfling and gnome PCs, as well as familiars and some animal companions. It generally favors monsters, since monsters tend to be larger than PCs.
 
-Variable Result: For an added bit of random chance, a character who fails his Fortitude save against massive damage rolls 1d10 to determine his negative hit point total. A roll of 1 to 9 indicates that the character is dying (at –1 hp on a 1, –2 hp on a 2, and so forth). A roll of 10 leaves the character with –10 hit points, which means he is dead.
+The dying save result variant tends to create less deadly combats, since a single save doesn’t spell automatic death. Still, a failed save can be just as critical to the tide of battle as in the standard system—a dying character is every bit as useless as a dead one, and is likely to bleed off resources from one or more other characters who attempt to save him from death.
 
-## THE SAVING THROW
+The near-death result variant is almost as deadly as the standard system, but it gives a character a slim chance of surviving. It is particularly suited for heroic campaigns in which characters often find themselves at the brink of death, only to pull back from the edge at the last possible moment.
 
-Another way to tweak the massive damage system is to scale the Fortitude save DC based on the damage taken. For every 10 points of damage dealt by an attack in excess of a character’s massive damage threshold, increase the Fortitude save DC by 2. This rule functions the same regardless of the threshold you choose to use.
+The variable result system is less deadly than the standard rules (since it allows for the likelihood that a character will survive for at least a few rounds), but removes the predictability of the dying result and near death result variants. A lucky character might be reduced only to –1 hp, while an unlucky character might have mere seconds to survive until passing into the great beyond—if he gets any time at all.
 
-For instance, if you use the standard 50-point threshold, a hit that deals 50 to 59 points of damage requires a DC 15 save, 60 to 69 points DC 17, 70 to 79 points DC 19, and so forth. If you use the Constitution-based threshold, a character with a Constitution of 15 would have to make a DC 15 Fortitude save when taking 15 to 24 points of damage from a single attack, DC 17 for 25 to 34 points, DC 19 for 35 to 44 points, and so on.
+Finally, the scaling saving throw option makes high-level combat particularly dangerous to characters with poor Fortitude saves. Since those characters also tend to have low hit points, combat becomes doubly deadly, since they now must worry about individual attacks from powerful opponents as well as the normal attrition of hit points.
 
-## MASSIVE VARIANTS
+for low- to mid-level characters, while allowing higher-level characters to become braver in combat.
 
-The massive damage variants given above can be combined in a number of ways.
+You can easily combine the HD-based system with the sizebased variant: Use half of the base value for size instead of 20 to determine the massive damage threshold. For instance, a 1stlevel human fighter (a Medium character) has a massive damage threshold of 27 (half of 50 is 25, plus 2 × 1).
 
-To combine the Constitution-based threshold variant with the HD-based system, simply use a character’s Constitution score instead of 25 to determine the character’s massive damage threshold. For example, a 3rd-level character with a Constitution of 14 has a massive damage threshold of 20 (14 + [3 × 2]). In most cases, this calculation results in a threshold lower than the HD-based threshold but still higher than the Constitution-based threshold—retaining the “grittiness” of the Constitution-based system
+You probably shouldn’t combine the Constitution-based system with the size-based variant, since the threshold is already low enough that reducing it for Small or smaller characters unduly punishes them.
 
-The dying save result variant tends to create less deadly combats, since a single save doesn’t spell automatic death. Still, a failed save can be just as critical to the tide of battle as in the standard system—a dying character is every bit as useless as a dead one, and is likely to bleed off resources from one or more other characters who attempt to save him from death. The near-death result variant is almost as deadly as the standard system, but it gives a character a slim chance of surviving. It is particularly suited for heroic campaigns in which characters often find themselves at the brink of death, only to pull back from the edge at the last possible moment. The variable result system is less deadly than the standard rules (since it allows for the likelihood that a character will survive for at least a few rounds), but removes the predictability of the dying result and near death result variants. A lucky character might be reduced only to –1 hp, while an unlucky character might have mere seconds to survive until passing into the great beyond—if he gets any time at all. Finally, the scaling saving throw option makes high-level combat particularly dangerous to characters with poor Fortitude saves. Since those characters also tend to have low hit points, combat becomes doubly deadly, since they now must worry about individual attacks from powerful opponents as well as the normal attrition of hit points.
+The alternate save failure results variant can be combined with any of the alternative threshold levels.
 
-for low- to mid-level characters, while allowing higher-level char- character takes any lethal damage, she must make a new Fortitude acters to become braver in combat. save (DC 10, +2 per 10 points of damage dealt by the attack or ef- You can easily combine the HD-based system with the size- fect), but any result other than dead means the character is now based variant: Use half of the base value for size instead of 20 dying. A disabled character who is dealt (or who is currently sufto determine the massive damage threshold. For instance, a 1st- fering from) any nonlethal damage becomes unconscious (since level human fighter (a Medium character) has a massive damage the character’s nonlethal damage now exceeds his hit points) but threshold of 27 (half of 50 is 25, plus 2 × 1). does not begin dying.
+# DEATH AND DYING
 
-You probably shouldn’t combine the Constitution-based sys- Dying: A dying character is unconscious and near death. Each tem with the size-based variant, since the threshold is already round on his turn, a dying character must make a Fortitude save low enough that reducing it for Small or smaller characters (DC 10, +1 per turn after the first) to become stable. unduly punishes them. If the character fails the save, he dies.
+Under the standard D&D rules, unconsciousness and death are predictable states: When a character reaches negative hit points, he goes unconscious. When he reaches –10, he dies.
 
-The alternate save failure results variant can be combined If the character succeeds on the save by less than 5, he does with any of the alternative threshold levels. not die but does not improve. He is still dying and must continue to make Fortitude saves every round.
+This variant takes away some of that predictability. No longer does a dying character have a set number of rounds to live. This heightens the tension in combat when one of your allies has fallen, because you don’t know exactly when his clock is going to run out.
 
-DEATH AND DYING If the character succeeds on the save by 5 or more but by less than 10, he becomes stable but remains unconscious. Under the standard D&D rules, unconsciousness and death are If the character succeeds on the save by 10 or more, he bepredictable states: When a character reaches negative hit points, comes conscious and disabled. he goes unconscious. When he reaches –10, he dies. Another character can make a dying character stable by suc- This variant takes away some of that predictability. No longer ceeding on a DC 15 Heal check as a standard action (which does a dying character have a set number of rounds to live. This provokes attacks of opportunity). heightens the tension in combat when one of your allies has Stable: A stable character is unconscious. Every hour, a stable fallen, because you don’t know exactly when his clock is going character must succeed on a Fortitude save (DC 10, +1 per hour to run out. after the first) to remain stable.
+## 0 HIT POINTS
 
-If the character fails the save, he becomes dying. 0 HIT POINTS If the character succeeds on the save by less than 5, he does With this variant, characters can’t be reduced to negative hit not get any worse, but does not improve. He is still stable and points—0 is the minimum. There is no automatic hit point unconscious, and must continue to make Fortitude saves evtotal at which a character dies. Instead, any character who takes ery hour. damage that reduces his hit points to 0 must make a Fortitude If the character succeeds on the save by 5 or more, he becomes save to avoid falling unconscious or dying. conscious and has 1 hit point.
+With this variant, characters can’t be reduced to negative hit points—0 is the minimum. There is no automatic hit point total at which a character dies. Instead, any character who takes damage that reduces his hit points to 0 must make a Fortitude save to avoid falling unconscious or dying.
 
-Another character can grant a stable character a +2 bonus on THE FORTITUDE SAVE his Fortitude save to remain stable by tending to him for at least When a character’s hit points are reduced to 0, he must attempt 10 minutes during the hour between saves and by making a DC a Fortitude save (DC 10, +2 per 10 points of damage dealt by the 15 Heal check. attack or effect). Success means the character is disabled; failure in- Dead: A dead character’s soul immediately departs the body, dicates that he is dying. Failure by 10 or more means the character and getting it back into the body is a major hassle. Unless you have is dead. (If the character rolls a natural 1, he is dying. Calculate the access to powerful divine magic, you can’t do much with a dead numeric result; if he missed the DC by 10 or more, he is dead.) character except go through his pockets for loose gold pieces.
+## THE FORTITUDE SAVE
+
+When a character’s hit points are reduced to 0, he must attempt a Fortitude save (DC 10, +2 per 10 points of damage dealt by the attack or effect). Success means the character is disabled; failure indicates that he is dying. Failure by 10 or more means the character is dead. (If the character rolls a natural 1, he is dying. Calculate the numeric result; if he missed the DC by 10 or more, he is dead.)
 
 The possible results of the save are as follows.
 
-Disabled: A disabled character is conscious, but can only take HEALING a single move or standard action each turn (but not both, nor can A disabled, stable, or dying character has 0 hit points. Healshe take full-round actions). She moves at half speed. Taking move ing that raises her above 0 hit points makes her conscious and actions doesn’t risk further injury, but if a disabled character takes fully functional again, just as if she had never been reduced to any standard action (or any other action the DM deems strenuous, 0. A spellcaster retains the spellcasting ability she had before including some free actions such as casting a quickened spell), she dropping to 0 hit points. (Of course, a character suffering from must succeed on a Fortitude save (against the same DC as the save nonlethal damage equal to or in excess of her current hit points made when reduced to 0 hit points) to remain disabled; otherwise, must still deal with the ramifications of that state; see Nonlethal she becomes dying after she completes the action. If a disabled Damage, page 146 of the Player’s Handbook.)
+Disabled: A disabled character is conscious, but can only take a single move or standard action each turn (but not both, nor can she take full-round actions). She moves at half speed. Taking move actions doesn’t risk further injury, but if a disabled character takes any standard action (or any other action the DM deems strenuous, including some free actions such as casting a quickened spell), she must succeed on a Fortitude save (against the same DC as the save made when reduced to 0 hit points) to remain disabled; otherwise, she becomes dying after she completes the action. If a disabled character takes any lethal damage, she must make a new Fortitude save (DC 10, +2 per 10 points of damage dealt by the attack or effect), but any result other than dead means the character is now dying. A disabled character who is dealt (or who is currently suffering from) any nonlethal damage becomes unconscious (since the character’s nonlethal damage now exceeds his hit points) but does not begin dying.
 
-BEHIND THE CURTAIN: DEATH AND DYING and that it will probably deal enough damage to send him well This variant system increases a character’s chance of surviv- below –10 hit points. ing in combat against monsters that deal out tremendous This variant also reduces some of the swing factor of massive amounts of damage per attack, since any character brought to damage, since a single blown save won’t make the difference 0 hit points against such a creature has a chance of survival. between life and death. In fights against monsters who can rou- It eliminates the fear that every high-level character has faced: tinely deliver 50 or more points of damage per hit—not terribly taking damage from a creature’s attack that knocks him down uncommon at higher levels—this keeps combat from being a close to 0 hit points, knowing that a second attack is coming grim game of “Who will be the first to roll a natural 1?”
+Dying: A dying character is unconscious and near death. Each round on his turn, a dying character must make a Fortitude save (DC 10, +1 per turn after the first) to become stable.
+
+If the character fails the save, he dies.
+
+If the character succeeds on the save by less than 5, he does not die but does not improve. He is still dying and must continue to make Fortitude saves every round.
+
+If the character succeeds on the save by 5 or more but by less than 10, he becomes stable but remains unconscious.
+
+If the character succeeds on the save by 10 or more, he becomes conscious and disabled.
+
+Another character can make a dying character stable by succeeding on a DC 15 Heal check as a standard action (which provokes attacks of opportunity).
+
+Stable: A stable character is unconscious. Every hour, a stable character must succeed on a Fortitude save (DC 10, +1 per hour after the first) to remain stable.
+
+If the character fails the save, he becomes dying.
+
+If the character succeeds on the save by less than 5, he does not get any worse, but does not improve. He is still stable and unconscious, and must continue to make Fortitude saves every hour.
+
+If the character succeeds on the save by 5 or more, he becomes conscious and has 1 hit point.
+
+Another character can grant a stable character a +2 bonus on his Fortitude save to remain stable by tending to him for at least 10 minutes during the hour between saves and by making a DC 15 Heal check.
+
+Dead: A dead character’s soul immediately departs the body, and getting it back into the body is a major hassle. Unless you have access to powerful divine magic, you can’t do much with a dead character except go through his pockets for loose gold pieces.
+
+## HEALING
+
+A disabled, stable, or dying character has 0 hit points. Healing that raises her above 0 hit points makes her conscious and fully functional again, just as if she had never been reduced to 0. A spellcaster retains the spellcasting ability she had before dropping to 0 hit points. (Of course, a character suffering from nonlethal damage equal to or in excess of her current hit points must still deal with the ramifications of that state; see Nonlethal Damage, page 146 of the Player’s Handbook.)
+
+BEHIND THE CURTAIN: DEATH AND DYING This variant system increases a character’s chance of surviving in combat against monsters that deal out tremendous amounts of damage per attack, since any character brought to 0 hit points against such a creature has a chance of survival. It eliminates the fear that every high-level character has faced: taking damage from a creature’s attack that knocks him down close to 0 hit points, knowing that a second attack is coming and that it will probably deal enough damage to send him well below –10 hit points.
+
+This variant also reduces some of the swing factor of massive damage, since a single blown save won’t make the difference between life and death. In fights against monsters who can routinely deliver 50 or more points of damage per hit—not terribly uncommon at higher levels—this keeps combat from being a grim game of “Who will be the first to roll a natural 1?”
 
 For example, Lidda is smashed by a hill giant’s club for 26 points of damage, but she only has 14 hit points left. She is reduced to 0 hit points. She must immediately attempt a DC 14 Fortitude save (base DC 10, +4 because the damage dealt was at least 20 points but less than 30 points). She rolls a 5, so she is unconscious and dying. (Had she rolled any worse, the attack would have killed her outright.)
 
-On her next turn, she must succeed on a DC 10 Fortitude save to become stable. She rolls a 13, which is enough to remain dying but not good enough to become stable. Next round, the DC increases to 11, and she rolls a 16. Since that result exceeds the DC by at least 5 points, Lidda becomes stable but remains unconscious. Assuming that she isn’t healed by her friends (or ACQUIRING slain by her enemies) in the meantime, she must succeed on a DC 10 Fortitude save 1 hour later to remain stable.
+On her next turn, she must succeed on a DC 10 Fortitude save to become stable. She rolls a 13, which is enough to remain dying but not good enough to become stable. Next round, the DC increases to 11, and she rolls a 16. Since that result exceeds the DC by at least 5 points, Lidda becomes stable but remains unconscious. Assuming that she isn’t healed by her friends (or slain by her enemies) in the meantime, she must succeed on a DC 10 Fortitude save 1 hour later to remain stable.
 
 ## MASSIVE DAMAGE
 
-If a single attack deals sufficient damage to force a saving throw against massive damage (typically 50 points, though if you use a variant system—see Massive Damage Thresholds and Results, above—that amount may vary dramatically), the target of the Action attack makes a Fortitude save as normal. If the save fails, the target’s hit point total is reduced to 0, and he must immediately attempt a second Fortitude save (DC 10, +2 per 10 points of damage dealt by the attack or effect) to determine if he is dead, dying, or merely disabled (as outlined above).
+If a single attack deals sufficient damage to force a saving throw against massive damage (typically 50 points, though if you use a variant system—see Massive Damage Thresholds and Results, above—that amount may vary dramatically), the target of the attack makes a Fortitude save as normal. If the save fails, the target’s hit point total is reduced to 0, and he must immediately attempt a second Fortitude save (DC 10, +2 per 10 points of damage dealt by the attack or effect) to determine if he is dead, dying, or merely disabled (as outlined above).
 
-For example, Tordek is blasted by the fiery breath of an old red NPCs dragon. Failing his Reflex save, he takes 88 points of fire damage. Thankfully, Tordek wears a major ring of fire resistance, which reduces this damage by 20 points to 68. This number is far lower than his current hit points, but is enough damage to trigger a DC 15 Fortitude save due to massive damage (according to the rules in the Player’s Handbook). Unfortunately, Tordek rolls a natural 1 on the saving throw and is reduced to 0 hit points. He must now attempt a Fortitude save to see if he is merely disabled, dying, or if USING this attack slays him outright. The DC is 22 (base 10, +12 because the damage dealt is at least 60 points but not 70 points). This time Tordek rolls a 23, which is good enough to remain disabled. Tordek remains conscious, but may attempt only a standard action or a move action (plus free actions) each round, and if he takes a
-
-BEHIND THE CURTAIN: ACTION POINTS and Action points give players some control over poor die rolls. ters Although this has little effect in an average encounter, it makes of it a little more likely that characters will survive extremely chal- reserve lenging encounters and less likely that a single character will that fall to what would otherwise be a balanced foe because of bad ibly luck. A reserve of action points lets even careful players expose characters their characters to more risks, heightening the game’s tension and opening the door to even more heroic action. This variant power also makes it less likely that an entire adventuring group will fall easy victim to one powerful effect, such as circle of death or cloudkill. item Action points also make it more likely that the use of a it character’s most potent abilities will be successful. For example, awarded although its overall effect on an encounter might be minimal, few this things frustrate a paladin more than missing with a smite attack— character an event that becomes less likely when using action points.
-
-That said, action points can also lead characters to routinely get 100 in over their heads (relying on action points to save themselves), the
-
-standard action, he must make another DC 22 Fortitude save to remain disabled after taking that action. If he fails that save, or if he takes even a single point of lethal damage, he is rendered unconscious and begins dying (or may be slain outright).
+For example, Tordek is blasted by the fiery breath of an old red dragon. Failing his Reflex save, he takes 88 points of fire damage. Thankfully, Tordek wears a major ring of fire resistance, which reduces this damage by 20 points to 68. This number is far lower than his current hit points, but is enough damage to trigger a DC 15 Fortitude save due to massive damage (according to the rules in the Player’s Handbook). Unfortunately, Tordek rolls a natural 1 on the saving throw and is reduced to 0 hit points. He must now attempt a Fortitude save to see if he is merely disabled, dying, or if this attack slays him outright. The DC is 22 (base 10, +12 because the damage dealt is at least 60 points but not 70 points). This time Tordek rolls a 23, which is good enough to remain disabled. Tordek remains conscious, but may attempt only a standard action or a move action (plus free actions) each round, and if he takes a standard action, he must make another DC 22 Fortitude save to remain disabled after taking that action. If he fails that save, or if he takes even a single point of lethal damage, he is rendered unconscious and begins dying (or may be slain outright).
 
 # ACTION POINTS
 
 Action points give characters the means to affect game play in significant ways, by improving important rolls or unlocking special abilities. Each character has a limited number of action points, and once an action point is spent, it is gone for good.
 
-## ACTION POINTS
+## ACQUIRING ACTION POINTS
 
 A beginning (1st-level) character starts the game with 5 action points. A character above 1st level starts the game with a number of action points equal to 5 + 1/2 his current character level.
 
 Every time a character advances, he gains a number of action points equal to 5 + 1/2 his new character level. Some prestige classes might allow a faster rate of accrual, at the DM’s option.
 
-Points and Existing Games Adding action points to an existing campaign is easy, since characters don’t need to make any special changes. Each character simply gains a number of action points equal to 5 + 1/2 his current character level.
+Action Points and Existing Games Adding action points to an existing campaign is easy, since characters don’t need to make any special changes. Each character simply gains a number of action points equal to 5 + 1/2 his current character level.
 
-and Action Points Most NPCs probably shouldn’t have action points, due to the added complexity this would create. In the case of important villains or other significant characters, however, the DM may award them an appropriate number of action points to use against the player characters. A number of action points equal to 1/2 the NPC’s level is a good baseline.
+NPCs and Action Points Most NPCs probably shouldn’t have action points, due to the added complexity this would create. In the case of important villains or other significant characters, however, the DM may award them an appropriate number of action points to use against the player characters. A number of action points equal to 1/2 the NPC’s level is a good baseline.
 
-## ACTION POINTS
+## USING ACTION POINTS
 
 You can spend 1 action point either to add to a single d20 roll, to take a special action, or to improve the use of a feat.
 
 You can spend 1 action point in a round. If you spend a point to use a special action (see below), you can’t spend another one in the same round to improve a die roll, and vice versa.
 
-for DMs to unconsciously increase the difficulty of encoun- (since characters are more likely to succeed against foes equal power). This is fine as long as the characters have a of such points to spend—but if they run out, encounters would otherwise be merely challenging can become increddeadly. Keep the number of action points available to your in mind when designing encounters. For DMs who are worried that action points increase the level of characters without an offsetting cost, there’s an solution. Just think of each action point as a one-use magic with a broad range of possible effects. With that analogy, becomes easy to justify reducing the amount of treasure to balance out the accrual of action points. Note that is merely a tool for DMs interested in carefully monitoring power levels; action points should never be for sale. An action point is roughly equivalent to a magic item worth gp per character level (since the higher a character’s level, more potent the effect).
+BEHIND THE CURTAIN: ACTION POINTS Action points give players some control over poor die rolls. Although this has little effect in an average encounter, it makes it a little more likely that characters will survive extremely challenging encounters and less likely that a single character will fall to what would otherwise be a balanced foe because of bad luck. A reserve of action points lets even careful players expose their characters to more risks, heightening the game’s tension and opening the door to even more heroic action. This variant also makes it less likely that an entire adventuring group will fall victim to one powerful effect, such as circle of death or cloudkill. Action points also make it more likely that the use of a character’s most potent abilities will be successful. For example, although its overall effect on an encounter might be minimal, few things frustrate a paladin more than missing with a smite attack— an event that becomes less likely when using action points.
+
+That said, action points can also lead characters to routinely get in over their heads (relying on action points to save themselves), and for DMs to unconsciously increase the difficulty of encounters (since characters are more likely to succeed against foes of equal power). This is fine as long as the characters have a reserve of such points to spend—but if they run out, encounters that would otherwise be merely challenging can become incredibly deadly. Keep the number of action points available to your characters in mind when designing encounters.
+
+For DMs who are worried that action points increase the power level of characters without an offsetting cost, there’s an easy solution. Just think of each action point as a one-use magic item with a broad range of possible effects. With that analogy, it becomes easy to justify reducing the amount of treasure awarded to balance out the accrual of action points. Note that this is merely a tool for DMs interested in carefully monitoring character power levels; action points should never be for sale. An action point is roughly equivalent to a magic item worth 100 gp per character level (since the higher a character’s level, the more potent the effect).
 
 Add to a Roll When you spend 1 action point to improve a d20 roll, you add the result of a 1d6 roll to your d20 roll (including attack rolls, saves, checks, or any other roll of a d20) to help you meet or exceed the target number. You can declare the use of 1 action point to alter a d20 roll after the roll is made, but only before the DM reveals the result of that roll. You can’t use an action point to alter the result of a d20 roll when you are taking 10 or taking 20.
 
@@ -6902,47 +7038,51 @@ Improved Initiative: You can spend 1 action point to double the bonus on initiat
 
 Metamagic Feats: You can spend 1 action point to add the effect of any one metamagic feat that you have to a spell you are casting. The spell is cast at its normal level (without any level adjustment because of the feat) and takes no extra time to cast.
 
-Heighten Spell automatically raises a spell’s effective level to the highest level of spell you are capable of casting. For example, if a 7th-level wizard with the Heighten Spell feat casts burning For some miniatures, it’s obvious which direction they’re fachands and spends 1 action point to heighten the spell, the spell is treated as if it were a 4th-level spell in all respects even though the wizard prepared it normally (as a 1st-level spell).
+Heighten Spell automatically raises a spell’s effective level to the highest level of spell you are capable of casting. For example, if a 7th-level wizard with the Heighten Spell feat casts burning hands and spends 1 action point to heighten the spell, the spell is treated as if it were a 4th-level spell in all respects even though the wizard prepared it normally (as a 1st-level spell).
 
 Power Attack: You can spend 1 action point to double the bonus on damage rolls granted by the feat. For example, if you take a penalty of –3 on your attack roll, you add +6 to your damage roll.
 
-Spell Focus: You can spend 1 action point to double the increase to save DCs granted by the feat, from +1 to +2. Some creatures simply have no facing. See Faceless Crea-
+Spell Focus: You can spend 1 action point to double the increase to save DCs granted by the feat, from +1 to +2.
 
-Spell Penetration: You can spend 1 action point to double the bonus on caster level checks granted by the feat, from +2 to +4. The effect lasts for the entire encounter. FACING AND MOVEMENT
+Spell Penetration: You can spend 1 action point to double the bonus on caster level checks granted by the feat, from +2 to +4. The effect lasts for the entire encounter.
 
-COMBAT FACING Changing Facing: As you move, you can freely change your The combat rules in the Player’s Handbook intentionally ignore the direction a creature faces. The rules assume that creatures are constantly moving and shifting within their spaces, looking in all directions during a fight. In this variant, facing—the If you do not move during your turn, or if your movement direction your head and body are pointing—makes a big difference in how you move and fight.
+# COMBAT FACING
 
-This variant makes combat more complex, but it opens up new strategic options for PCs and monsters alike. It’s a good choice if your group relishes the tactical complexity of D&D combat and doesn’t mind spending a lot of time duking it out with the bad Normal Movement: You can move into any square in your guys. It won’t change the power level of your game.
+The combat rules in the Player’s Handbook intentionally ignore the direction a creature faces. The rules assume that creatures are constantly moving and shifting within their spaces, looking in all directions during a fight. In this variant, facing—the direction your head and body are pointing—makes a big difference in how you move and fight.
+
+This variant makes combat more complex, but it opens up new strategic options for PCs and monsters alike. It’s a good choice if your group relishes the tactical complexity of D&D combat and doesn’t mind spending a lot of time duking it out with the bad guys. It won’t change the power level of your game.
 
 This variant supersedes the standard rules for flanking and creates new conditions for the rogue’s use of the sneak attack ability.
 
 ## FACING DIRECTION
 
-All PCs and most monsters have a facing: the direction to the adjacent square the character or creature is pointing toward. This means that a Medium creature standing in a given square has eight possible facings. The three squares a Small or Medium Moving Backward or Sideways: In general, you’ll usually turn character is pointing toward are its front area. The three squares behind it are its rear area. The squares to its left and right are its flanks. Larger characters have more squares to deal with, but they still face toward one of eight directions. Their front areas remain the squares in front of them (including those on the front corners); their rear areas remain the squares behind them
+All PCs and most monsters have a facing: the direction to the adjacent square the character or creature is pointing toward. This means that a Medium creature standing in a given square has eight possible facings. The three squares a Small or Medium character is pointing toward are its front area. The three squares behind it are its rear area. The squares to its left and right are its flanks. Larger characters have more squares to deal with, but they still face toward one of eight directions. Their front areas remain the squares in front of them (including those on the front corners); their rear areas remain the squares behind them
+
+(including those on the rear corners); and their flanks remain the squares directly to their sides.
+
+For some miniatures, it’s obvious which direction they’re facing; their faces are pointed in a particular direction, and they’re brandishing a weapon in that direction too. But some miniatures look one way and point their weapons another, or it’s otherwise unclear which way they’re facing. To keep things clear at the gaming table, it’s easiest if you mark the front of each miniature with a small dot or arrow on the base. That way everyone knows which way the character represented by the miniature is facing.
+
+Some creatures simply have no facing. See Faceless Creatures, below.
+
+## FACING AND MOVEMENT
+
+Facing has some significant effects on movement.
+
+Changing Facing: As you move, you can freely change your facing, rotating your miniature before you step into each new square. In addition, you can change facing at the end of your move. These rules do not apply if your movement is limited to a 5-foot step; see below.
+
+If you do not move during your turn, or if your movement is limited to a 5-foot step, you may change facing once, at any point during your turn, as a free action. You can turn to face any direction you like, but you cannot change facing more than once. (You can also change facing as a move action, however, if you aren’t using your move action to do something else.)
+
+Normal Movement: You can move into any square in your front area at the normal movement cost. As you move, you may change your facing as you enter each new square. Make it clear which way you’re facing as you move, if it matters (such as when enemies are near), and set your miniature’s facing when you’re done moving. (If your miniature is on a square base, the corners of the base may extend beyond the miniature’s space. That’s okay, but remember that regardless of your facing, the size and shape of your space never actually changes.)
+
+Moving Backward or Sideways: In general, you’ll usually turn your character in the direction of movement before making a move. (As described above, you may freely make such changes in facing during movement.) However, sometimes you’ll want to move without changing your facing, to avoid exposing your flank or rear area to an attack of opportunity while you move. It costs two squares of movement to enter a square on your flank or in your rear area.
 
 HOUSE RULE: LUCK CHECKS Luck in the D&D game is usually represented entirely by the player’s luck, not the character’s. If you roll high consistently, you, as a player and a die roller, are lucky, and your character benefits. If you roll low, you’re unlucky, and your character suffers. But what if you want to play a character who is lucky? How can you do that?
 
 I created a feat called “Lucky.” There are no prerequisites, and the benefit is this: Whenever a situation in the game comes up where the result should be random chance (usually something decided by a percentile roll), I have the character make a luck check, which is an unmodified d20 roll. If the roll comes up 15 or higher, the character has gotten lucky.
 
-This can mean one of two things. If the situation I’m trying to resolve is a simple percentage-weight system (such as betting on a coin flip), I increase the percentage chance that the character “wins” by 50%. So a lucky character (a character with the Lucky —Ed Stark
+This can mean one of two things. If the situation I’m trying to resolve is a simple percentage-weight system (such as betting on a coin flip), I increase the percentage chance that the character “wins” by 50%. So a lucky character (a character with the Lucky feat who succeeds on a luck check) actually wins coin flips 75% of the time (two opposed lucky characters cancel each other out). If the situation isn’t as clear-cut, I just use my best judgment.
 
-(including those on the rear corners); and their flanks remain the squares directly to their sides.
-
-ing; their faces are pointed in a particular direction, and they’re brandishing a weapon in that direction too. But some miniatures look one way and point their weapons another, or it’s otherwise unclear which way they’re facing. To keep things clear at the gaming table, it’s easiest if you mark the front of each miniature with a small dot or arrow on the base. That way everyone knows which way the character represented by the miniature is facing.
-
-tures, below.
-
-Facing has some significant effects on movement.
-
-facing, rotating your miniature before you step into each new square. In addition, you can change facing at the end of your move. These rules do not apply if your movement is limited to a 5-foot step; see below.
-
-is limited to a 5-foot step, you may change facing once, at any point during your turn, as a free action. You can turn to face any direction you like, but you cannot change facing more than once. (You can also change facing as a move action, however, if you aren’t using your move action to do something else.)
-
-front area at the normal movement cost. As you move, you may change your facing as you enter each new square. Make it clear which way you’re facing as you move, if it matters (such as when enemies are near), and set your miniature’s facing when you’re done moving. (If your miniature is on a square base, the corners of the base may extend beyond the miniature’s space. That’s okay, but remember that regardless of your facing, the size and shape of your space never actually changes.)
-
-your character in the direction of movement before making a move. (As described above, you may freely make such changes in facing during movement.) However, sometimes you’ll want to move without changing your facing, to avoid exposing your flank or rear area to an attack of opportunity while you move. It costs two squares of movement to enter a square on your flank or in your rear area.
-
-feat who succeeds on a luck check) actually wins coin flips 75% of the time (two opposed lucky characters cancel each other out). If the situation isn’t as clear-cut, I just use my best judgment. I restrict the use of the Lucky feat in a few ways. First, if a character fails a luck check, I don’t let him try another one until the next game session. This keeps people from bugging me with constant requests for luck checks—they like to save them for when they really need them. Second, I only allow one character to make a luck check for any single circumstance. Third, the Lucky feat’s application is so dependent on the discretion of the DM that I seldom have more than one or two players in the party select it. The luck check is a hard rule to adjudicate and requires extra planning. It can be fun. Players of lucky characters seem to enjoy that small extra advantage they get in unusual situations, and those who don’t choose the feat don’t seem to mind too much.
+I restrict the use of the Lucky feat in a few ways. First, if a character fails a luck check, I don’t let him try another one until the next game session. This keeps people from bugging me with constant requests for luck checks—they like to save them for when they really need them. Second, I only allow one character to make a luck check for any single circumstance. Third, the Lucky feat’s application is so dependent on the discretion of the DM that I seldom have more than one or two players in the party select it. The luck check is a hard rule to adjudicate and requires extra planning. It can be fun. Players of lucky characters seem to enjoy that small extra advantage they get in unusual situations, and those who don’t choose the feat don’t seem to mind too much. —Ed Stark
 
 # Creature Facing by
 
@@ -9024,63 +9164,71 @@ BEHIND THE CURTAIN: METAMAGIC COMPONENTS If you use this variant, you may find t
 
 Metamagic components are an effective tool for NPC spellcasters in particular, who often have only a few rounds to cast spells before the encounter ends. But because metamagic components are expensive, such NPCs may use up more of their treasure than is typical.
 
-to giving every rakshasa in the game world an extra 1,250 gp in treasure—yet it’s treasure that the rakshasa can’t use itself (other than in the obvious way). It’s also treasure that the PCs can’t acquire any way other than killing a rakshasa, as opposed to normal treasure, which the PCs could attain by tricking the rakshasa or driving it off. Requiring the monster parts to be specially prepared ameliorates the problem to a degree—and gener- SPONTANEOUS ally that’s what we’ve done—because it’s assumed that much of METAMAGIC the cost lies in the special preparation, not the on-site butchery. That pushes the problem into a corner, but it doesn’t eliminate it, because a player whose character has enough ranks in Profession (taxidermy) skill may want to know the DC for preparing the metamagic component himself. If monster part harvesting becomes a frequent exercise in your game, carefully monitor the amount of other treasure you give out. But extracting the teeth of the occasional displacer beast won’t break the game. However, this new option comes with a significant cost, A second and thornier problem is that many players find harvesting monster parts distasteful, and some players who don’t mind the idea might play characters who would be aghast at the very notion of cutting up the dead. Not only is the actual harvesting objectionable to some, but it builds in a potential conflict between characters who want to capture their foes (whether for mercy or information) and those who want to slay them and begin dissection. Consider carefully the perspectives of your players and their characters, and think hard about what kind of D&D game you want to run.
+to giving every rakshasa in the game world an extra 1,250 gp in treasure—yet it’s treasure that the rakshasa can’t use itself (other than in the obvious way). It’s also treasure that the PCs can’t acquire any way other than killing a rakshasa, as opposed to normal treasure, which the PCs could attain by tricking the rakshasa or driving it off. Requiring the monster parts to be specially prepared ameliorates the problem to a degree—and generally that’s what we’ve done—because it’s assumed that much of the cost lies in the special preparation, not the on-site butchery. That pushes the problem into a corner, but it doesn’t eliminate it, because a player whose character has enough ranks in Profession (taxidermy) skill may want to know the DC for preparing the metamagic component himself. If monster part harvesting becomes a frequent exercise in your game, carefully monitor the amount of other treasure you give out. But extracting the teeth of the occasional displacer beast won’t break the game.
 
-If your characters are interested in doing some monster part harvesting themselves, it takes 10 minutes and a DC 15 Profession (taxidermy) check to carefully remove the relevant part, then 1 hour and a DC 20 Profession (taxidermy) check to preserve it so it won’t rot or otherwise deteriorate. The embalming Characters who don’t prepare spells in advance (such as bards materials themselves cost one-tenth of the market price of the finished metamagic component. Unless you use gentle repose, the monster’s body deteriorates enough after 15 minutes that you can’t get a metamagic component from it.
+A second and thornier problem is that many players find harvesting monster parts distasteful, and some players who don’t mind the idea might play characters who would be aghast at the very notion of cutting up the dead. Not only is the actual harvesting objectionable to some, but it builds in a potential conflict between characters who want to capture their foes (whether for mercy or information) and those who want to slay them and begin dissection. Consider carefully the perspectives of your players and their characters, and think hard about what kind of D&D game you want to run.
 
-With some monsters, it’s obvious how many of a particular part they have—a beholder has only one central eye that can be used The two variant systems described below give more variety for a greater prying eyes metamagic component. As a general rule, one monster provides enough substance for a single casting of the relevant spell (such as the dire bat fur needed for arcane eye or the chimera scales needed for obscure object). In some cases, the number of parts that can be obtained from one creature is obvious by the nature of the monster (one minotaur can supply enough metamagic components for two castings of maze, and each of a gorgon’s four Instead, the “cost” for using a metamagic feat is applied in one hooves can be used for separate castings of acid fog). If the number of
+If your characters are interested in doing some monster part harvesting themselves, it takes 10 minutes and a DC 15 Profession (taxidermy) check to carefully remove the relevant part, then 1 hour and a DC 20 Profession (taxidermy) check to preserve it so it won’t rot or otherwise deteriorate. The embalming materials themselves cost one-tenth of the market price of the finished metamagic component. Unless you use gentle repose, the monster’s body deteriorates enough after 15 minutes that you can’t get a metamagic component from it.
 
-HOUSE RULE: METAMAGIC AND SORCERERS II Some players in my game who run sorcerers feel they get shortchanged by the rules for metamagic feats. They don’t like spending a full-round action to use the few metamagic feats they know, and they especially don’t like being not able to use the Quicken Spell feat. I came up with a solution that works for me.
+With some monsters, it’s obvious how many of a particular part they have—a beholder has only one central eye that can be used for a greater prying eyes metamagic component. As a general rule, one monster provides enough substance for a single casting of the relevant spell (such as the dire bat fur needed for arcane eye or the chimera scales needed for obscure object). In some cases, the number of parts that can be obtained from one creature is obvious by the nature of the monster (one minotaur can supply enough metamagic components for two castings of maze, and each of a gorgon’s four hooves can be used for separate castings of acid fog). If the number of parts obtained is not obvious or doesn’t necessarily follow the general rule, assume that one monster can provide up to 1d4 separate parts that are suitable for metamagic components. (This guideline applies to such components as the janni eyelash needed for invisibility and the troll blood needed for regenerate.)
 
-I allow sorcerers who know metamagic feats to “reserve” (essentially, prepare) spell slots for use with metamagic feats they know. For example, a 10th-level sorcerer can cast three 5th-level spells and five 4th-level spells per day (plus a bunch of lowerlevel spells). I let him mark any or all of those slots (or any others he has) as reserved for use with particular metamagic feats. He might say that one of his 5th-level slots is a Quicken Spell slot and two of his 4th-level spell slots are reserved for Empower —Ed Stark
-
-parts obtained is not obvious or doesn’t necessarily follow the general rule, assume that one monster can provide up to 1d4 separate parts that are suitable for metamagic components. (This guideline applies to such components as the janni eyelash needed for invisibility and the troll blood needed for regenerate.)
+# SPONTANEOUS METAMAGIC
 
 One of the more radical concepts recently introduced to the D&D game is the metamagic feat. These feats allow spellcasters to tinker with their spells’ range, area, damage, components required, and even casting time. While such options existed in previous editions of the game, they usually required the caster to use other spells to affect his magic, rather than relying on pure talent.
 
-particularly for those casters who prepare spells (such as clerics, druids, and wizards). Such characters must plan in advance which spells they wish to use their metamagic feats on, and prepare those spells in the appropriate higher-level spell slot. This requirement forces the character to guess which spells will be needed in which situations. If a caster anticipates being grappled, a stilled spell would be extraordinarily valuable—but which one? If a character expects to be sneaking around, she should consider using Silent Spell on one or more of her spells—but how many? In many cases, these choices are for naught, since the caster ends up using her silent magic missile in ordinary combat, or her enlarged fireball in a space too small to take advantage of the expanded range.
+However, this new option comes with a significant cost, particularly for those casters who prepare spells (such as clerics, druids, and wizards). Such characters must plan in advance which spells they wish to use their metamagic feats on, and prepare those spells in the appropriate higher-level spell slot. This requirement forces the character to guess which spells will be needed in which situations. If a caster anticipates being grappled, a stilled spell would be extraordinarily valuable—but which one? If a character expects to be sneaking around, she should consider using Silent Spell on one or more of her spells—but how many? In many cases, these choices are for naught, since the caster ends up using her silent magic missile in ordinary combat, or her enlarged fireball in a space too small to take advantage of the expanded range.
 
-and sorcerers) have a distinct advantage in that they can choose to use their metamagic feats “on the fly”; that is, at the time of casting. The cost is an extended casting time (making Quicken Spell a useless option for such characters), but this cost is rarely balanced with that paid by other spellcasters.
+Characters who don’t prepare spells in advance (such as bards and sorcerers) have a distinct advantage in that they can choose to use their metamagic feats “on the fly”; that is, at the time of casting. The cost is an extended casting time (making Quicken Spell a useless option for such characters), but this cost is rarely balanced with that paid by other spellcasters.
 
-and options to the metamagic-using spellcaster. With either of these variants, a spellcaster doesn’t have to prepare metamagic versions of her spells in advance (if she normally prepares spells) or spend full-round actions to cast metamagic spells (if she doesn’t prepare spells). Nor do metamagic spells take up higher-level spell slots.
+The two variant systems described below give more variety and options to the metamagic-using spellcaster. With either of these variants, a spellcaster doesn’t have to prepare metamagic versions of her spells in advance (if she normally prepares spells) or spend full-round actions to cast metamagic spells (if she doesn’t prepare spells). Nor do metamagic spells take up higher-level spell slots.
 
-of two different manners. The first applies the cost as additional
+Instead, the “cost” for using a metamagic feat is applied in one of two different manners. The first applies the cost as additional
 
-Spell. I rule that it takes 15 minutes per spell slot for the sorcerer to reserve these slots. The sorcerer, when he reserves the slots, does not have to specify the exact spells that occupy them. He has, of course, designated the level of the spell: Only a 0- or 1st-level spell can fill up the Quicken Spell slot—it could be magic missile, mage armor, or any other 1st-level spell he knows. Empower Spell adds two levels to a spell’s effective level, so empowered versions of 2ndlevel spells occupy the 4th-level slots. If the sorcerer changes his mind later in the day, he can “unreserve” the slots by taking 15 minutes of time per slot to do so. Otherwise, the slots remain reserved until the sorcerer either casts spells using those slots or sleeps for a night, resetting all his spell slots to normal.
+HOUSE RULE: METAMAGIC AND SORCERERS II Some players in my game who run sorcerers feel they get shortchanged by the rules for metamagic feats. They don’t like spending a full-round action to use the few metamagic feats they know, and they especially don’t like being not able to use the Quicken Spell feat. I came up with a solution that works for me.
+
+I allow sorcerers who know metamagic feats to “reserve” (essentially, prepare) spell slots for use with metamagic feats they know. For example, a 10th-level sorcerer can cast three 5th-level spells and five 4th-level spells per day (plus a bunch of lowerlevel spells). I let him mark any or all of those slots (or any others he has) as reserved for use with particular metamagic feats. He might say that one of his 5th-level slots is a Quicken Spell slot and two of his 4th-level spell slots are reserved for Empower
+
+Spell. I rule that it takes 15 minutes per spell slot for the sorcerer to reserve these slots.
+
+The sorcerer, when he reserves the slots, does not have to specify the exact spells that occupy them. He has, of course, designated the level of the spell: Only a 0- or 1st-level spell can fill up the Quicken Spell slot—it could be magic missile, mage armor, or any other 1st-level spell he knows. Empower Spell adds two levels to a spell’s effective level, so empowered versions of 2ndlevel spells occupy the 4th-level slots. If the sorcerer changes his mind later in the day, he can “unreserve” the slots by taking 15 minutes of time per slot to do so. Otherwise, the slots remain reserved until the sorcerer either casts spells using those slots or sleeps for a night, resetting all his spell slots to normal.
+
+—Ed Stark
 
 spell slots. The second restricts the number of times per day the feat can be used.
 
-Regardless of the variant you use, the Insidious Magic and Tenacious Magic feats (both from the FORGOTTEN REALMS® Campaign Setting) don’t use the normal metamagic rules. Since they automatically affect all of a caster’s spells, they never require higher-level Each time a character selects a metamagic feat, she gains three slots or have any limit on the maximum spell level affected.
+Regardless of the variant you use, the Insidious Magic and Tenacious Magic feats (both from the FORGOTTEN REALMS® Campaign Setting) don’t use the normal metamagic rules. Since they automatically affect all of a caster’s spells, they never require higher-level slots or have any limit on the maximum spell level affected.
 
-For both of these variants, the prerequisites for selecting a metamagic feat, and the effects of the feat itself, remain the same as given in the feats’ descriptions (except when otherwise noted). In this variant system, the Heighten Spell feat functions slightly
+For both of these variants, the prerequisites for selecting a metamagic feat, and the effects of the feat itself, remain the same as given in the feats’ descriptions (except when otherwise noted).
 
 ## DAILY USES
 
 With this variant, a character who selects a metamagic feat gains three daily uses of that feat that she can opt to use “on the fly” without previous preparation, increased spell level, or extended casting time. The character must decide when casting the spell if she wishes to apply the effect of one of her metamagic feats to the spell.
 
-The maximum level of spell to which a caster can apply a metamagic feat is equal to the maximum spell level she is capable of casting (based on her level and ability scores), minus EXTRA SPELL SLOTS the spell level adjustment of the metamagic feat. If the result of this calculation is less than 0, the character can’t apply the metamagic feat to any of her spells.
+The maximum level of spell to which a caster can apply a metamagic feat is equal to the maximum spell level she is capable of casting (based on her level and ability scores), minus the spell level adjustment of the metamagic feat. If the result of this calculation is less than 0, the character can’t apply the metamagic feat to any of her spells.
 
-For instance, a 5th-level wizard is normally capable of casting spells of up to 3rd level. If she chooses to apply her Silent Spell metamagic feat (which uses a spell slot one level higher than normal) to a spell, the maximum level of spell that she can apply it to is equal to 3 minus 1, or 2nd. Thus, she may make any of her 0-, 1st-, or 2nd-level spells silent. If she had the Maximize Spell The number of extra spell slots required is equal to the spell feat, she could apply it only to 0-level spells (since a maximized spell is normally cast as a spell three levels higher, and 3 minus 3 is 0). Quicken Spell would be of no use to this wizard, since she couldn’t even apply it to 0-level spells. If the caster has more than one spellcasting class, all extra A caster can apply more than one metamagic feat to a spell, or even the same metamagic effect more than once (if allowed by the feat’s description). However, to determine the maximum level of spell that can be so affected, add together all the spell level adjustments given for the various feats. A 9th-level wizard could
+For instance, a 5th-level wizard is normally capable of casting spells of up to 3rd level. If she chooses to apply her Silent Spell metamagic feat (which uses a spell slot one level higher than normal) to a spell, the maximum level of spell that she can apply it to is equal to 3 minus 1, or 2nd. Thus, she may make any of her 0-, 1st-, or 2nd-level spells silent. If she had the Maximize Spell feat, she could apply it only to 0-level spells (since a maximized spell is normally cast as a spell three levels higher, and 3 minus 3 is 0). Quicken Spell would be of no use to this wizard, since she couldn’t even apply it to 0-level spells.
+
+A caster can apply more than one metamagic feat to a spell, or even the same metamagic effect more than once (if allowed by the feat’s description). However, to determine the maximum level of spell that can be so affected, add together all the spell level adjustments given for the various feats. A 9th-level wizard could enlarge and empower any spell of 2nd level or lower (since her maximum spell level is 5th, and the total spell level adjustment for Empower Spell and Enlarge Spell is 3). If a feat may be applied more than once to the same spell (such as Empower Spell), each application counts as one of the caster’s three daily uses.
+
+Each time a character selects a metamagic feat, she gains three daily uses of that feat. Multiple selections of the same feat are cumulative. For instance, if a caster selects Empower Spell twice, she may use the feat six times per day rather than three. In this variant system, the Heighten Spell feat functions slightly differently from other metamagic feats. You may use the Heighten Spell feat to increase a spell’s effective level (for purposes of such factors as save DCs and so on) up to the maximum spell level you are capable of casting. For instance, a 3rd-level cleric could heighten a 0- or 1st-level spell to 2nd level, while a 17th-level druid could heighten a 0- through 8th-level spell to 9th level. The spell is treated as a spell of that level for purpose of save DC and similar effects, but doesn’t require a higher-level spell slot.
+
+## EXTRA SPELL SLOTS
+
+With this variant, a caster must expend extra spell slots in order to apply the effects of a metamagic feat. These spell slots must be of a level equal to or higher than that of the spell being modified by the metamagic feat. In essence, the character pays for the metamagic effect by “using up” other spells of the same or higher level. The caster need not prepare the metamagic version of the spell ahead of time, and the spell’s actual level and casting time are unchanged from normal.
+
+The number of extra spell slots required is equal to the spell level adjustment of the feat. For example, a wizard who wants to cast a quickened magic missile would expend the magic missile spell, plus four additional spells of 1st level or higher.
+
+If the caster has more than one spellcasting class, all extra spell slots expended must come from the same spellcasting class as the spell to be modified. A 7th-level cleric/4th-level wizard who wants to cast a maximized cure moderate wounds can’t spend any of her wizard spell slots—they all must be from her cleric spellcasting ability.
 
 BEHIND THE CURTAIN: SPONTANEOUS METAMAGIC The first variant limits the immediate effect of a metamagic feat on a character’s power level, just as in the standard rules. A character who picks up Quicken Spell can’t immediately begin quickening her most powerful spells—she must initially be content using the feat only on her weakest spells. Again as with the standard rules, the variant establishes a default “minimum caster level” for each feat, since the feats are useless until a caster is capable of casting spells of high enough level to take advantage of the metamagic feat.
 
 Unlike in the standard rules, however, a character with a metamagic feat need not weigh the value of a metamagicaffected spell against a spell of a higher level. The caster doesn’t have to decide whether she’d rather have an empowered magic missile or a normal lightning bolt, since the empowered magic missile doesn’t require a higher-level spell slot than normal.
 
-A character using the first variant—particularly one who must prepare spells ahead of time—almost certainly uses her metamagic feats much more often than she would without the variant. At
+A character using the first variant—particularly one who must prepare spells ahead of time—almost certainly uses her metamagic feats much more often than she would without the variant. At first, it may seem as if the character has gained significant power, but that’s to be expected when a new option becomes available. Ultimately, the limit of daily uses keeps this new ability from getting out of hand, and the simple fact that the character had to spend a feat slot to gain the ability in the first place is still a balancing factor.
 
-enlarge and empower any spell of 2nd level or lower (since her maximum spell level is 5th, and the total spell level adjustment for Empower Spell and Enlarge Spell is 3). If a feat may be applied more than once to the same spell (such as Empower Spell), each application counts as one of the caster’s three daily uses.
+The second variant is both more and less restrictive than either the standard version of metamagic or the first variant. On one hand, a character who relies on metamagic feats to boost her spell power goes through her available spells at a dramatically faster rate. A spellcaster who isn’t careful could find her entire spell selection drained by a single battle!
 
-daily uses of that feat. Multiple selections of the same feat are cumulative. For instance, if a caster selects Empower Spell twice, she may use the feat six times per day rather than three.
-
-differently from other metamagic feats. You may use the Heighten Spell feat to increase a spell’s effective level (for purposes of such factors as save DCs and so on) up to the maximum spell level you are capable of casting. For instance, a 3rd-level cleric could heighten a 0- or 1st-level spell to 2nd level, while a 17th-level druid could heighten a 0- through 8th-level spell to 9th level. The spell is treated as a spell of that level for purpose of save DC and similar effects, but doesn’t require a higher-level spell slot.
-
-With this variant, a caster must expend extra spell slots in order to apply the effects of a metamagic feat. These spell slots must be of a level equal to or higher than that of the spell being modified by the metamagic feat. In essence, the character pays for the metamagic effect by “using up” other spells of the same or higher level. The caster need not prepare the metamagic version of the spell ahead of time, and the spell’s actual level and casting time are unchanged from normal.
-
-level adjustment of the feat. For example, a wizard who wants to cast a quickened magic missile would expend the magic missile spell, plus four additional spells of 1st level or higher.
-
-spell slots expended must come from the same spellcasting class as the spell to be modified. A 7th-level cleric/4th-level wizard who wants to cast a maximized cure moderate wounds can’t spend any of her wizard spell slots—they all must be from her cleric spellcasting ability.
-
-first, it may seem as if the character has gained significant power, but that’s to be expected when a new option becomes available. Ultimately, the limit of daily uses keeps this new ability from getting out of hand, and the simple fact that the character had to spend a feat slot to gain the ability in the first place is still a balancing factor. The second variant is both more and less restrictive than either the standard version of metamagic or the first variant. On one hand, a character who relies on metamagic feats to boost her spell power goes through her available spells at a dramatically faster rate. A spellcaster who isn’t careful could find her entire spell selection drained by a single battle! On the other hand, this variant allows a spellcaster to apply metamagic feats to her most powerful spells right away. A 9th-level caster who picks up Quicken Spell can quicken even her 5th-level spells—but at a cost of four additional 5th-level spell slots, which few 9th-level spellcasters have. This means that metamagic feats have a more dramatic effect on combat, as characters “juice up” their most powerful spells from the moment they select the feat.
+On the other hand, this variant allows a spellcaster to apply metamagic feats to her most powerful spells right away. A 9th-level caster who picks up Quicken Spell can quicken even her 5th-level spells—but at a cost of four additional 5th-level spell slots, which few 9th-level spellcasters have. This means that metamagic feats have a more dramatic effect on combat, as characters “juice up” their most powerful spells from the moment they select the feat.
 
 A character may only expend bonus spells from school specialization on spells of that school (so an evoker could spend her bonus 3rd-level evocation spell to pay for a metamagic feat applied to another evocation spell, but not to a spell of any other school). She can’t expend domain spells to pay for a metamagic feat’s added spell slot cost, even if the spell is a domain spell.
 
@@ -9238,11 +9386,11 @@ The spell’s caster level for purposes of damage-dealing effects (see above) do
 
 For example, if Mialee empowered her magic missile, it would cost her 5 spell points (as if it were a 3rd-level spell) but would shoot only one missile and deal (1d4+1 × 1.5) points of damage.
 
-If she spent an additional 6 spell points (for a total of 11), the MISCELLANEOUS caster level of the magic missile would increase to 7th, and the spell would shoot four missiles dealing a total of (4d4+4 × 1.5) points of damage.
+If she spent an additional 6 spell points (for a total of 11), the caster level of the magic missile would increase to 7th, and the spell would shoot four missiles dealing a total of (4d4+4 × 1.5) points of damage.
 
 The second option is simpler but less flexible. In this option, each selection of a metamagic feat allows a character to apply the feat’s effects three times per day at no additional spell point cost. The normal limit for maximum spell level applies (a 7thlevel wizard can’t empower any spell higher than 2nd level, for instance).
 
-You could even combine these options, allowing a spellcaster with a metamagic feat to use the feat three times per day for free, but any additional uses in the same day would cost extra spell points. Only choose this combination approach if you’re comfortable with characters throwing around a lot of SPELL metamagic spells.
+You could even combine these options, allowing a spellcaster with a metamagic feat to use the feat three times per day for free, but any additional uses in the same day would cost extra spell points. Only choose this combination approach if you’re comfortable with characters throwing around a lot of metamagic spells.
 
 ## MULTICLASS SPELLCASTERS
 
@@ -9250,17 +9398,13 @@ A character with nonstacking spellcasting ability from multiple classes (such as
 
 For example, a 5th-level cleric/2nd-level bard has 15 spell points (plus bonus spell points for high Wisdom) for his cleric spells and 0 spell points (plus bonus spell points for high Charisma) for his bard spells. When he casts cure moderate wounds, the points for that spell must be drawn from his pool of cleric spell points. If he knows cure light wounds as a bard spell and has also prepared it as a cleric spell, he may cast it either as a cleric or as a bard. As a cleric spell, the spell is cast at 5th level and heals 1d8+5 points of damage; as a bard spell, it is cast at 2nd level and heals 1d8+2 points of damage.
 
-HOUSE RULE: SIMPLIFIED NPC SPELLCASTERS I enjoy running high-level NPC spellcasters because they have the potential to challenge and surprise my players. Sometimes, however, I feel as if I’m not playing the evil wizard or vile cleric up to his or her potential. These characters are supposed to be incredibly intelligent or at least frighteningly intuitive, yet when I choose their spells before the adventure begins, I can’t always anticipate choices my players will make. So I cheat . . . just a bit.
-
-When I create a villainous NPC spellcaster who prepares spells, I write down the spells the character has prepared, but only the top two or three levels’ worth. Then I pick one or two spells of every level lower than that to simulate spells my evil wizard, cleric, or druid would like to focus on. Finally, I record the number of spell slots, by level, the character has left open. I allow my NPC to use these slots to cast spells “on the fly,” assuming that my incredibly intelligent or wise mastermind prepared “just the right spell” for whatever situation might come up. Here’s
-
-## ISSUES
+## MISCELLANEOUS ISSUES
 
 When a character would lose a spell slot (such as from gaining a negative level), he instead loses the number of spell points required to cast his highest-level spell.
 
 Spells that allow a character to recall or recast a spell don’t function in this system. (It doesn’t make any sense to have a spell that gives you more spell points, since you’re either paying more than you get, getting nothing, or getting more than you paid.) Items that function similarly can work, but differently— they restore a number of spell points required to cast a spell of that level. A pearl of power for 3rd-level spells, for instance, would restore 5 spell points to a character’s pool of available points when activated.
 
-## POINT VARIANT: VITALIZING
+## SPELL POINT VARIANT: VITALIZING
 
 In the vitalizing system, spellcasters can potentially cast a great number of spells in a day, but every spell cast is a potential burden on the caster’s health and vitality. Reaching for and directing magical energy is a dangerous and taxing exercise, at least as difficult as heavy labor or prolonged exertion.
 
@@ -9272,7 +9416,15 @@ When his spell points drop to one-quarter of his maximum or less, he becomes exh
 
 For example, at 1st level Jozan the cleric has 3 spell points (2 from his level, +1 bonus point for high Wisdom). He enters a fight by casting bless on his allies, spending 1 of his 3 spell points. Doing this has no ill effect on Jozan, since he still has more than half of his maximum spell points remaining. If, during the fight, he then casts divine favor, spending another spell point, he now becomes fatigued, since he has only one-third of his spell points remaining. After the fight, he spontaneously casts cure light wounds on Tordek, spending his last spell point. Not only has he exhausted his spells for the day, but he has exhausted his body as well.
 
-how a sample NPC 9th-level wizard’s spell selection might look, assuming an Intelligence score of 22: Wizard Spells Prepared (4/6/6/4/3/2; save DC 16 + spell level): 0—daze, 3 open slots; 1—hold portal, magic missile, protection from good, 3 open slots; 2—alter self, detect thoughts, false life, 3 open slots; 3—fireball, hold person, 2 open slots; 4— globe of invulnerability, lesser, ice storm, polymorph; 5—cloudkill, baleful polymorph. No spells are duplicated. Some spells (particularly lower-level ones) might not be big combat spells, but probably fit into the theme of the character or the situation. I want my NPC to be flexible, but not overpowering. He can still cast magic missile four times if he wants, but not six. If I give metamagic feats to an NPC, I don’t let him cast metamagic spells “on the fly.” Those spells require special preparedness, so if I want my NPC wizard to have a stilled teleport or a quickened magic missile, I put it in an appropriate spell slot.
+HOUSE RULE: SIMPLIFIED NPC SPELLCASTERS I enjoy running high-level NPC spellcasters because they have the potential to challenge and surprise my players. Sometimes, however, I feel as if I’m not playing the evil wizard or vile cleric up to his or her potential. These characters are supposed to be incredibly intelligent or at least frighteningly intuitive, yet when I choose their spells before the adventure begins, I can’t always anticipate choices my players will make. So I cheat . . . just a bit.
+
+When I create a villainous NPC spellcaster who prepares spells, I write down the spells the character has prepared, but only the top two or three levels’ worth. Then I pick one or two spells of every level lower than that to simulate spells my evil wizard, cleric, or druid would like to focus on. Finally, I record the number of spell slots, by level, the character has left open. I allow my NPC to use these slots to cast spells “on the fly,” assuming that my incredibly intelligent or wise mastermind prepared “just the right spell” for whatever situation might come up. Here’s how a sample NPC 9th-level wizard’s spell selection might look, assuming an Intelligence score of 22:
+
+Wizard Spells Prepared (4/6/6/4/3/2; save DC 16 + spell level): 0—daze, 3 open slots; 1—hold portal, magic missile, protection from good, 3 open slots; 2—alter self, detect thoughts, false life, 3 open slots; 3—fireball, hold person, 2 open slots; 4— globe of invulnerability, lesser, ice storm, polymorph; 5—cloudkill, baleful polymorph.
+
+No spells are duplicated. Some spells (particularly lower-level ones) might not be big combat spells, but probably fit into the theme of the character or the situation. I want my NPC to be flexible, but not overpowering. He can still cast magic missile four times if he wants, but not six.
+
+If I give metamagic feats to an NPC, I don’t let him cast metamagic spells “on the fly.” Those spells require special preparedness, so if I want my NPC wizard to have a stilled teleport or a quickened magic missile, I put it in an appropriate spell slot.
 
 —Ed Stark
 
@@ -9359,35 +9511,33 @@ It’s faster and (usually) cheaper to recharge a charged item than to craft or 
 
 recharge and her 1st- and 0-level spells take 1d4+1 rounds to recharge. (Specific recharge spells have their own recharge times that don’t match these values.)
 
-Another example: Hennet the 10th-level sorcerer casts fireball in the first round of a fight. Once he casts the spell, he rolls 1d4 to determine his recharge time. He rolls a 2, so he must wait 2 rounds before he regains access to 3rd-level spells. In the following round, he casts teleport, one of his highest-level SPECIFIC RECHARGE SPELLS spells. Rolling a 4 on 1d4, Hennet is dismayed to learn he must wait 5 (1d4+1) rounds before he can teleport again. In the next round, he casts magic missile, rolling 1d3 afterward and getting a result of 1 for a 1-round recharge time. In the following round, Hennet regains access to his 3rd-level spells, so he can cast another fireball if he likes, or he can cast magic missile again (because the 1-round recharge time for his 1st-level spells has elapsed).
+Another example: Hennet the 10th-level sorcerer casts fireball in the first round of a fight. Once he casts the spell, he rolls 1d4 to determine his recharge time. He rolls a 2, so he must wait 2 rounds before he regains access to 3rd-level spells. In the following round, he casts teleport, one of his highest-level spells. Rolling a 4 on 1d4, Hennet is dismayed to learn he must wait 5 (1d4+1) rounds before he can teleport again. In the next round, he casts magic missile, rolling 1d3 afterward and getting a result of 1 for a 1-round recharge time. In the following round, Hennet regains access to his 3rd-level spells, so he can cast another fireball if he likes, or he can cast magic missile again (because the 1-round recharge time for his 1st-level spells has elapsed).
 
-Metamagic and Specific Recharge Spells Metamagic and General Recharge Spells Spellcasters who prepare spells simply put the metamagic versions of the spells they want in the appropriate spell slots, and they’re cast at their effective level. For example, casting a quickened magic missile forces a spellcaster to recharge her
+Metamagic and General Recharge Spells Spellcasters who prepare spells simply put the metamagic versions of the spells they want in the appropriate spell slots, and they’re cast at their effective level. For example, casting a quickened magic missile forces a spellcaster to recharge her
+
+5th-level spells, not her 1st-level spells. Sorcerers and bards take a full-round action to add metamagic to any spell they know, and casting that spell forces a recharge of the effective level of the metamagic spell. For example, an extended haste spell cast by a sorcerer would require a recharge roll for a 4th-level spell.
+
+## SPECIFIC RECHARGE SPELLS
+
+Most long-duration utility spells have specific recharge times so spellcasters can’t just cast them on everyone they meet. These might range from a mere 5 minutes (for bull’s strength) to 4 hours (for teleport) to a full day, or 24 hours (for wind walk). A specific recharge time is the time that must elapse before a character can cast that particular spell again; he can cast another spell of the same level in the following round if he likes.
+
+Metamagic and Specific Recharge Spells Not only do specific recharge spells use higher slots if metamagic feats have been applied to them, but each +1 to the effective level of the spell doubles the recharge time. For example, a silent charm person spell takes up a 2nd-level spell slot and has a specific recharge time of 2 hours.
 
 BEHIND THE CURTAIN: RECHARGE MAGIC This is a high-powered variant, because spellcasters can cast their staple combat and healing spells all day long. This means that the PCs face almost every encounter fully healed, and rarely do spellcasters have their spell lists significantly depleted. Spellcasters may have some specific-recharge utility and protective spells that they won’t be able to cast before every fight, but they always have access to their highest-level combat and healing spells. And it’s those spells that largely comprise a spellcaster’s contribution toward overcoming a given encounter.
 
 As with most high-powered variants, recharge magic works only if every spellcaster in the campaign is using it, including powerful NPC spellcasters. A recharge-variant lich, for example, is a terror for high-level PCs to behold.
 
-As the DM, you have to plan for a party of PCs that can ad- There’s an obvious way for characters to compensate for the venture all day long, beginning every fight in a more or less fully rested state. This prospect can be thrilling for players, who no longer have to face the disappointment of a retreat to town just when they’re on the cusp of the adventure’s climax. But when PCs don’t need to retreat to heal and prepare new spells, the DM ends up running more encounters per game session, which means a measure of extra preparation.
+As the DM, you have to plan for a party of PCs that can adventure all day long, beginning every fight in a more or less fully rested state. This prospect can be thrilling for players, who no longer have to face the disappointment of a retreat to town just when they’re on the cusp of the adventure’s climax. But when PCs don’t need to retreat to heal and prepare new spells, the DM ends up running more encounters per game session, which means a measure of extra preparation.
 
-As a rule of thumb, a group of four PCs that includes two recharge variant spellcasters can handle encounters of an Encounter Level equal to the characters’ average level +2. The fights will be exciting ones; every room in the dungeon becomes as One less obvious change posed by this variant is that lowerperilous as a typical adventure’s climax. But the PCs face each one with full resources, so the denizens of the dungeon can’t defeat them through depletion and attrition. If your group likes knock-down, drag-out, set-piece battles, the recharge magic variant lets you fight more of them.
+As a rule of thumb, a group of four PCs that includes two recharge variant spellcasters can handle encounters of an Encounter Level equal to the characters’ average level +2. The fights will be exciting ones; every room in the dungeon becomes as perilous as a typical adventure’s climax. But the PCs face each one with full resources, so the denizens of the dungeon can’t defeat them through depletion and attrition. If your group likes knock-down, drag-out, set-piece battles, the recharge magic variant lets you fight more of them.
 
-Characters attain new levels faster in terms of both player As the DM, you have to contend with other subtle changes time at the gaming table and character time in the game world. You can regard this as an additional benefit, or you can reduce experience point awards across the board to compensate.
+Characters attain new levels faster in terms of both player time at the gaming table and character time in the game world. You can regard this as an additional benefit, or you can reduce experience point awards across the board to compensate.
 
-The recharge magic variant makes spellcasters stronger overall, and it makes nonspellcasters stronger if you assume they’re getting fully healed after every encounter. But in some respects
+The recharge magic variant makes spellcasters stronger overall, and it makes nonspellcasters stronger if you assume they’re getting fully healed after every encounter. But in some respects it makes them weaker as well. Even the most powerful wizard can’t cast two fireball spells in consecutive rounds with this variant. The teleport spell has a specific recharge time of 4 hours, so a character can’t teleport someplace, cast a spell, then teleport away again (unless he uses word of recall or greater teleport for one of the legs of the journey). Strategies that rely on repeated use of the same spell aren’t viable if the spell in question has a specific recharge time. Depending on the strategy, its chance of success might improve or worsen if a character is relying on a general recharge spell. In short, the recharge variant gives casters a lot more power in exchange for slightly less flexibility with regard to general recharge spells and significantly less flexibility with regard to specific recharge spells.
 
-5th-level spells, not her 1st-level spells. Sorcerers and bards take a full-round action to add metamagic to any spell they know, and casting that spell forces a recharge of the effective level of the metamagic spell. For example, an extended haste spell cast by a sorcerer would require a recharge roll for a 4th-level spell.
+There’s an obvious way for characters to compensate for the diminished flexibility: scrolls. In general, scrolls become more useful in the recharge variant game world, so they may be more prevalent. Conversely, wands are somewhat less useful, because every spellcaster can crank out his staple spells dozens of times. When a character can cast lightning bolt fifty times in the space of an hour, that fully charged wand of lightning bolt is much less impressive. If you use the recharge magic variant, consider reducing the percentages of minor and medium wands on Table 7–1 in the Dungeon Master’s Guide by 5% and increasing the percentages of minor and medium scrolls by the same amount.
 
-Most long-duration utility spells have specific recharge times so spellcasters can’t just cast them on everyone they meet. These might range from a mere 5 minutes (for bull’s strength) to 4 hours (for teleport) to a full day, or 24 hours (for wind walk). A specific recharge time is the time that must elapse before a character can cast that particular spell again; he can cast another spell of the same level in the following round if he likes.
-
-Not only do specific recharge spells use higher slots if metamagic feats have been applied to them, but each +1 to the effective level of the spell doubles the recharge time. For example, a silent charm person spell takes up a 2nd-level spell slot and has a specific recharge time of 2 hours.
-
-it makes them weaker as well. Even the most powerful wizard can’t cast two fireball spells in consecutive rounds with this variant. The teleport spell has a specific recharge time of 4 hours, so a character can’t teleport someplace, cast a spell, then teleport away again (unless he uses word of recall or greater teleport for one of the legs of the journey). Strategies that rely on repeated use of the same spell aren’t viable if the spell in question has a specific recharge time. Depending on the strategy, its chance of success might improve or worsen if a character is relying on a general recharge spell. In short, the recharge variant gives casters a lot more power in exchange for slightly less flexibility with regard to general recharge spells and significantly less flexibility with regard to specific recharge spells.
-
-diminished flexibility: scrolls. In general, scrolls become more useful in the recharge variant game world, so they may be more prevalent. Conversely, wands are somewhat less useful, because every spellcaster can crank out his staple spells dozens of times. When a character can cast lightning bolt fifty times in the space of an hour, that fully charged wand of lightning bolt is much less impressive. If you use the recharge magic variant, consider reducing the percentages of minor and medium wands on Table 7–1 in the Dungeon Master’s Guide by 5% and increasing the percentages of minor and medium scrolls by the same amount.
-
-level spells retain more importance for high-level spellcasters. With the general recharge rules, even the most potent spellcaster can’t use her best spells more than two or three times in a major fight. Spells two, three, or four levels below the maximum get cast while the spellcaster waits for the heavy artillery to get reloaded.
-
-wrought by this variant. Monsters with spell-like abilities usable at will are diminished somewhat, because true spellcasters can cast spells so frequently. Monsters with spell-like abilities aren’t actually weaker—and their Challenge Ratings needn’t go down as a result—but they feel less special and more like spellcasters with a static spell list.
+One less obvious change posed by this variant is that lowerlevel spells retain more importance for high-level spellcasters. With the general recharge rules, even the most potent spellcaster can’t use her best spells more than two or three times in a major fight. Spells two, three, or four levels below the maximum get cast while the spellcaster waits for the heavy artillery to get reloaded. As the DM, you have to contend with other subtle changes wrought by this variant. Monsters with spell-like abilities usable at will are diminished somewhat, because true spellcasters can cast spells so frequently. Monsters with spell-like abilities aren’t actually weaker—and their Challenge Ratings needn’t go down as a result—but they feel less special and more like spellcasters with a static spell list.
 
 Table 5–7: Spell Recharge Times Spell Name Recharge Time Acid fog General Acid splash General Aid 5 minutes Air walk 1 hour Alarm 4 hours Align weapon 5 minutes Alter self 4 hours Analyze dweomer General Animal growth General Animal messenger 6 hours Animal shapes 24 hours Animal trance General Animate dead General Animate objects General Animate plants General Animate rope General Antilife shell General Antimagic field General Antipathy General Antiplant shell General Arcane eye General Arcane lock 1 hour Arcane mark General Arcane sight 30 minutes Greater arcane sight 30 minutes Astral projection General Atonement General Augury 6 hours Awaken General Baleful polymorph General Bane General Banishment General Barkskin 1 hour Bear’s endurance 5 minutes Mass bear’s endurance 30 minutes Bestow curse General Bigby’s clenched fist General Bigby’s crushing hand General Bigby’s forceful hand General Bigby’s grasping hand General Bigby’s interposing hand General Binding General Blade barrier General Blasphemy General Bless 30 minutes Bless water General Bless weapon 5 minutes Blight General Blindness/deafness General Blink General Blur 5 minutes Break enchantment 1 hour Bull’s strength 5 minutes Mass bull’s strength 30 minutes Burning hands General Call lightning General Call lightning storm General Calm animals General Calm emotions General Cat’s grace 5 minutes Mass cat’s grace 30 minutes Cause fear General Chain lightning General Changestaff 6 hours Chaos hammer General Charm animal 1 hour
 
@@ -11557,45 +11707,39 @@ Making a Sanity Check: When a character encounters a gruesome, unnatural, or sup
 
 On a successful check, the character either loses no Sanity points or loses only a minimal amount. Potential Sanity loss is usually shown as two numbers or die rolls separated by a slash, such as 0/1d4. The number before the slash indicates the number of
 
-Sanity points lost if the Sanity check succeeds (in this case, none); the number after the slash indicates the number of Sanity points lost if the Sanity check fails (in this case, between 1 and 4 points). A character’s current Sanity is also at risk when the character Encountering the Unimaginable reads certain books, learns certain types of spells, and attempts to cast them. These Sanity losses are usually automatic (no Sanity check is allowed); the character who chooses to undertake the activity forfeits the indicated number of Sanity points.
+Sanity points lost if the Sanity check succeeds (in this case, none); the number after the slash indicates the number of Sanity points lost if the Sanity check fails (in this case, between 1 and 4 points). A character’s current Sanity is also at risk when the character reads certain books, learns certain types of spells, and attempts to cast them. These Sanity losses are usually automatic (no Sanity check is allowed); the character who chooses to undertake the activity forfeits the indicated number of Sanity points.
 
-In most cases, a new Sanity-shaking confrontation requires a new Sanity check. However, the DM always gets to decide when characters make Sanity checks. Confronting several horribly mangled corpses at one time or in rapid succession may call for just one Sanity check, while the same corpses encountered singly over the course of several game hours may require separate checks. Table 6–5: Sanity Loss from Creatures provides some default
+In most cases, a new Sanity-shaking confrontation requires a new Sanity check. However, the DM always gets to decide when characters make Sanity checks. Confronting several horribly mangled corpses at one time or in rapid succession may call for just one Sanity check, while the same corpses encountered singly over the course of several game hours may require separate checks.
 
 Going Insane: Losing more than a few Sanity points may cause a character to go insane, as described below. If a character’s Sanity score drops to 0 or lower, she begins the quick slide into permanent insanity. Each round, the character loses another point of Sanity. Once a character’s Sanity score reaches –10, she is hopelessly, incurably insane. The Heal skill can be used to stabilize a character on the threshold of permanent insanity; see The Heal Skill and Mental Treatment, below, for details.
 
-A DM’s description of a Sanity-shaking situation should al- In addition, certain types of monstrous behavior might force ways justify the threat to a character’s well-being. Thus, a horde of frothing rats is horrifying, while a single ordinary rat usually is not (unless the character has an appropriate phobia, of course).
+A DM’s description of a Sanity-shaking situation should always justify the threat to a character’s well-being. Thus, a horde of frothing rats is horrifying, while a single ordinary rat usually is not (unless the character has an appropriate phobia, of course).
 
-Maximum Sanity Ranks in the Knowledge (forbidden lore) skill simulate a charac- In most D&D games, no character should need to make a Santer’s comprehension of aspects of the dark creatures at the edges of reality. Once gained, this horrible knowledge is never forgotten, and the character consequently surrenders mental equilibrium. A character’s Sanity weakens as his comprehension of these hidden truths increases. Such is the way of the universe.
+Maximum Sanity Ranks in the Knowledge (forbidden lore) skill simulate a character’s comprehension of aspects of the dark creatures at the edges of reality. Once gained, this horrible knowledge is never forgotten, and the character consequently surrenders mental equilibrium. A character’s Sanity weakens as his comprehension of these hidden truths increases. Such is the way of the universe.
 
-A character’s current Sanity can never be higher than 99 Specific Monsters and Sanity: Some monsters have addiminus the character’s ranks in the Knowledge (forbidden lore) skill. This number (99 minus Knowledge [forbidden lore] ranks) Allip: The allip’s madness ability causes the loss of 2d6 Sanity is the character’s maximum Sanity.
+A character’s current Sanity can never be higher than 99 minus the character’s ranks in the Knowledge (forbidden lore) skill. This number (99 minus Knowledge [forbidden lore] ranks) is the character’s maximum Sanity.
 
 ## LOSS OF SANITY
 
-Characters ordinarily lose Sanity in a few types of circumstances: when encountering something unimaginable, when Monstrous Characters and Sanity: In most cases, the DM suffering a severe shock, after casting a spell or when learning
+Characters ordinarily lose Sanity in a few types of circumstances: when encountering something unimaginable, when suffering a severe shock, after casting a spell or when learning a new spell, when being affected by a certain type of magic or a particular spell, or when reading a forbidden tome.
 
-IT CAME FROM CTHULHU In the early 1900s, H.P. Lovecraft wrote a collection of stories and novellas that explored the idea that our understanding of the world and the laws of science represented but a fraction of the true secrets of the universe. What if, as Lovecraft proposed through his work, our vision of reality was but a veneer under which great, nearly unfathomable evil lurked? Inspired by these dark yet fascinating ideas, the Call of Cthulhu roleplaying game provided a way for roleplayers to explore the horrible and fascinating world of the Cthulhu Mythos, introducing the Sanity mechanic as a way to measure the effects of exposure to this great evil on a character’s mind.
+Encountering the Unimaginable When people perceive creatures and entities of unspeakable horror, this experience costs them some portion of their minds, since such creatures are intrinsically discomforting and repellent. We never lose awareness of their slimy, fetid, alien nature. This instinctive reaction is part and parcel of humans, elves, dwarves, and other humanoid races. In this category, we can include supernatural events or agents not always recognized as specifically devoted to these dark gods, such as hauntings, zombies, vampires, curses, and so on.
 
-The Great Old Ones: Central to Lovecraft’s Mythos, the Great Old Ones are godlike beings of unimaginable power and unspeakable evil. In Lovecraft’s vision, they are so far outside
+Table 6–5: Sanity Loss from Creatures provides some default Sanity loss values for encountering creatures, based on their type and size. These are only default values—the DM can and should adjust individual monsters he deems more or less horrible than others of their size. An aasimar, for instance, hardly presents a Sanityshaking sight, and should probably be treated as a humanoid rather than an outsider. On the other hand, a vargouille—a Small outsider appearing much like a flying, bat-winged head—might provoke a much more visceral reaction than other Small outsiders.
 
-a new spell, when being affected by a certain type of magic or a particular spell, or when reading a forbidden tome.
+In addition, certain types of monstrous behavior might force additional Sanity checks, much like those described under Severe Shocks, below. For instance, a mind flayer is an unnerving sight, but watching one consume the brain of your best friend should certainly force another check, with losses appropriate to the situation.
 
-When people perceive creatures and entities of unspeakable horror, this experience costs them some portion of their minds, since such creatures are intrinsically discomforting and repellent. We never lose awareness of their slimy, fetid, alien nature. This instinctive reaction is part and parcel of humans, elves, dwarves, and other humanoid races. In this category, we can include supernatural events or agents not always recognized as specifically devoted to these dark gods, such as hauntings, zombies, vampires, curses, and so on.
+In most D&D games, no character should need to make a Sanity check when encountering an elf, dwarf, or other standard humanoid race from the Player’s Handbook, or for encountering domesticated or otherwise commonplace animals. In some cases, even humanoid races such as orcs and goblins might be so common as to not cause Sanity loss either.
 
-Sanity loss values for encountering creatures, based on their type and size. These are only default values—the DM can and should adjust individual monsters he deems more or less horrible than others of their size. An aasimar, for instance, hardly presents a Sanityshaking sight, and should probably be treated as a humanoid rather than an outsider. On the other hand, a vargouille—a Small outsider appearing much like a flying, bat-winged head—might provoke a much more visceral reaction than other Small outsiders.
-
-additional Sanity checks, much like those described under Severe Shocks, below. For instance, a mind flayer is an unnerving sight, but watching one consume the brain of your best friend should certainly force another check, with losses appropriate to the situation.
-
-ity check when encountering an elf, dwarf, or other standard humanoid race from the Player’s Handbook, or for encountering domesticated or otherwise commonplace animals. In some cases, even humanoid races such as orcs and goblins might be so common as to not cause Sanity loss either.
-
-tional or variant special abilities when using the Sanity variant.
-
-points rather than the normal effect.
+Specific Monsters and Sanity: Some monsters have additional or variant special abilities when using the Sanity variant. Allip: The allip’s madness ability causes the loss of 2d6 Sanity points rather than the normal effect.
 
 Derro: The derro’s madness ability protects these creatures from any further Sanity loss. Sane derro (especially derro player characters) track Sanity points normally.
 
-does not need to keep track of a monster’s Sanity score, but
+Monstrous Characters and Sanity: In most cases, the DM does not need to keep track of a monster’s Sanity score, but
 
-human understanding that even the knowledge of their existence can shatter a healthy mind, and their actions are so far beyond our own definitions of morality that the acts of evil committed by humanity cannot even compare in scope to their dark desires. It is these dark gods and their multitude of servants that the characters must face. Although these dark entities are too powerful to ever overcome, the brave and lucky can sometimes thwart the plans of their minions and prevent them from gaining more of a foothold on our reality.
+IT CAME FROM CTHULHU In the early 1900s, H.P. Lovecraft wrote a collection of stories and novellas that explored the idea that our understanding of the world and the laws of science represented but a fraction of the true secrets of the universe. What if, as Lovecraft proposed through his work, our vision of reality was but a veneer under which great, nearly unfathomable evil lurked? Inspired by these dark yet fascinating ideas, the Call of Cthulhu roleplaying game provided a way for roleplayers to explore the horrible and fascinating world of the Cthulhu Mythos, introducing the Sanity mechanic as a way to measure the effects of exposure to this great evil on a character’s mind.
+
+The Great Old Ones: Central to Lovecraft’s Mythos, the Great Old Ones are godlike beings of unimaginable power and unspeakable evil. In Lovecraft’s vision, they are so far outside human understanding that even the knowledge of their existence can shatter a healthy mind, and their actions are so far beyond our own definitions of morality that the acts of evil committed by humanity cannot even compare in scope to their dark desires. It is these dark gods and their multitude of servants that the characters must face. Although these dark entities are too powerful to ever overcome, the brave and lucky can sometimes thwart the plans of their minions and prevent them from gaining more of a foothold on our reality.
 
 Forbidden Lore: The Knowledge (forbidden lore) skill presented in this variant represents knowledge of the dark beings that Lovecraft and other writers envisioned lurking at the edges of reality. In the Call of Cthulhu Roleplaying Game, this skill was called the Cthulhu Mythos skill.
 
@@ -11742,52 +11886,67 @@ The DM may decide that Sanity resistance also applies to certain kinds of severe
 
 Table 6–7: Example Forbidden Tomes
 
-Knowledge Knowledge Examination (arcana) DC Number of Spells Sanity Loss (forbidden lore)
+Knowledge Examination (arcana) DC Number of Spells
 
-|  | Period to Understand Tome Contained in Tome Initial Sanity Loss upon Completion ranks gained |
+|  | Period to Understand Tome Contained in Tome |
 | --- | --- |
-| 1 | week 20 0 1 1d4 1 |
-| 1 | week 20 1 1d4 1d4 1 |
-| 1 | week 25 2 1d4 2d6 1 |
-| 2 | weeks 25 1d4 1d6 2d6 2 |
-| 2 | weeks 25 1d6 1d10 2d6 2 |
-| 2 | weeks 25 3 1d6 2d6 2 |
-| 2 | weeks 30 1d6+1 1d6 2d6 3 |
-| 3 | weeks 20 1d4+1 1d10 2d6 2 |
-| 3 | weeks 25 1d6 1d6 2d10 2 |
-| 3 | weeks 30 1d4+5 1d10 3d6 3<br>Status: In addition to the spell’s normal effect, the caster Symbol of Insanity: Instead of experiencing this spell’s normal |
+| 1 | week 20 0 |
+| 1 | week 20 1 |
+| 1 | week 25 2 |
+| 2 | weeks 25 1d4 |
+| 2 | weeks 25 1d6 |
+| 2 | weeks 25 3 |
+| 2 | weeks 30 1d6+1 |
+| 3 | weeks 20 1d4+1 |
+| 3 | weeks 25 1d6 |
+| 3 | weeks 30 1d4+5<br>Status: In addition to the spell’s normal effect, the caster |
 
 can sense whenever the subject suffers Sanity loss, temporary insanity, indefinite insanity, or permanent insanity during the spell’s duration.
 
-Summon Monster: If a character summons a monster that causes Sanity loss by means of a summon monster, summon nature’s ally, Reading Forbidden Tomes planar binding, or planar ally spell, he suffers the usual Sanity loss for casting the spell and must also make a Sanity check because of the monster’s presence.
+Summon Monster: If a character summons a monster that causes Sanity loss by means of a summon monster, summon nature’s ally, planar binding, or planar ally spell, he suffers the usual Sanity loss for casting the spell and must also make a Sanity check because of the monster’s presence.
+
+Knowledge
+
+|  | Sanity Loss | (forbidden lore) |
+| --- | --- | --- |
+| Initial Sanity Loss | upon Completion | ranks gained |
+| 1 | 1d4 | 1 |
+| 1d4 | 1d4 | 1 |
+| 1d4 | 2d6 | 1 |
+| 1d6 | 2d6 | 2 |
+| 1d10 | 2d6 | 2 |
+| 1d6 | 2d6 | 2 |
+| 1d6 | 2d6 | 3 |
+| 1d10 | 2d6 | 2 |
+| 1d6 | 2d10 | 2 |
+| 1d10 | 3d6 | 3 |
+| Symbol of Insanity:<br>effect, characters who fail the saving throw to resist the symbol<br>become permanently insane as described in this variant (but<br>suffer no Sanity loss). | Instead of experiencing | this spell’s normal |
+
+Reading Forbidden Tomes Obscure tomes add ranks to a character’s Knowledge (forbidden lore) skill and teach arcane spells. Studying and comprehending these books causes all that we know to become
 
 FORBIDDEN KNOWLEDGE The Sanity rules assume that some knowledge is so alien to human understanding that simply learning of its existence can shatter the psyche. While magic and nonhuman races form an everyday part of a D&D character’s life, even a seasoned adventurer cannot conquer or understand some things. Knowledge of these secrets and creatures is represented by a new skill that goes hand in hand with a character’s Sanity score: Knowledge (forbidden lore).
 
-This type of knowledge permanently erodes a character’s Action: Usually none. In most cases, making a Knowledge check ability to maintain a stable and sane outlook, and a character’s current Sanity can never be higher than 99 minus the modifier Try Again: No. The check represents what you know, and thinkthe character has in the Knowledge (forbidden lore) skill. This number (99 minus Knowledge [forbidden lore] ranks) is the character’s maximum Sanity. Special: You cannot gain ranks in this skill by spending skill points. You can only gain ranks by reading forbidden tomes or KNOWLEDGE (FORBIDDEN LORE) (NONE) You know That Which Should Not Be Known. You have had horrible supernatural experiences and read forbidden tomes, learning truly dark secrets that have challenged everything you thought you knew. Since these revelations defy logic or com- A character’s first episode of insanity (that is, an occurrence monly accepted fact, it does not matter how intelligent or wise you are when using this skill—only how much exposure to these dark secrets themselves you have experienced.
+This type of knowledge permanently erodes a character’s ability to maintain a stable and sane outlook, and a character’s current Sanity can never be higher than 99 minus the modifier the character has in the Knowledge (forbidden lore) skill. This number (99 minus Knowledge [forbidden lore] ranks) is the character’s maximum Sanity.
 
-Check: Answering a question about the horrible deities and secrets that lurk at the edges of reality has a DC of 10 (for really easy questions), 15 (for elementary questions), or 20 to 30 (for For example, Caldark has 1 rank of Knowledge (forbidden lore) difficult or really tough questions). Unlike in other fields of study, there are almost no really easy questions associated with this dark knowledge.
+KNOWLEDGE (FORBIDDEN LORE) (NONE) You know That Which Should Not Be Known. You have had horrible supernatural experiences and read forbidden tomes, learning truly dark secrets that have challenged everything you thought you knew. Since these revelations defy logic or commonly accepted fact, it does not matter how intelligent or wise you are when using this skill—only how much exposure to these dark secrets themselves you have experienced.
 
-You can use this skill to identify monsters and their special powers or vulnerabilities. In general, the DC of such a check equals 10 + the monster’s HD. A successful check allows you to remember a bit of useful information about that monster. For every 5 points by which your check result exceeds the DC, the You cannot take the Knowledge (forbidden lore) skill during DM can give another piece of useful information.
+Check: Answering a question about the horrible deities and secrets that lurk at the edges of reality has a DC of 10 (for really easy questions), 15 (for elementary questions), or 20 to 30 (for difficult or really tough questions). Unlike in other fields of study, there are almost no really easy questions associated with this dark knowledge.
 
-The DM can decide which monsters are subject to the Knowledge (forbidden lore) skill and which monsters are subject to
+You can use this skill to identify monsters and their special powers or vulnerabilities. In general, the DC of such a check equals 10 + the monster’s HD. A successful check allows you to remember a bit of useful information about that monster. For every 5 points by which your check result exceeds the DC, the DM can give another piece of useful information.
 
-effect, characters who fail the saving throw to resist the symbol become permanently insane as described in this variant (but suffer no Sanity loss).
+The DM can decide which monsters are subject to the Knowledge (forbidden lore) skill and which monsters are subject to one of the Knowledge skills described in the Player’s Handbook. For example, the DM may rule that Knowledge (the planes) is still the relevant skill for learning or knowing about outsiders, rather than allowing them to be iedntified by Knowledge (forbidden lore). However, in most campaigns that use the Sanity variant, aberrations and oozes should be able to be identified by Knowledge (forbidden lore) rather than by Knowledge (arcana) and Knowledge (dungeoneering) respectively.
 
-Obscure tomes add ranks to a character’s Knowledge (forbidden lore) skill and teach arcane spells. Studying and comprehending these books causes all that we know to become
+Action: Usually none. In most cases, making a Knowledge check doesn’t take an action—you simply know the answer or you don’t.
 
-one of the Knowledge skills described in the Player’s Handbook. For example, the DM may rule that Knowledge (the planes) is still the relevant skill for learning or knowing about outsiders, rather than allowing them to be iedntified by Knowledge (forbidden lore). However, in most campaigns that use the Sanity variant, aberrations and oozes should be able to be identified by Knowledge (forbidden lore) rather than by Knowledge (arcana) and Knowledge (dungeoneering) respectively.
+Try Again: No. The check represents what you know, and thinking about a topic a second time doesn’t let you know something that you never learned in the first place.
 
-doesn’t take an action—you simply know the answer or you don’t.
+Special: You cannot gain ranks in this skill by spending skill points. You can only gain ranks by reading forbidden tomes or having experiences with horrible creatures. Each rank you gain in this skill permanently reduces your maximum Sanity by 1 point: The more you know about the horrible truths underlying reality, the less capable you are of leading a normal life.
 
-ing about a topic a second time doesn’t let you know something that you never learned in the first place.
+A character’s first episode of insanity (that is, an occurrence of temporary or indefinite insanity) bestows 2 ranks in the Knowledge (forbidden lore) skill, thereby lowering his maximum Sanity by 2 points. Each time a character fails a Sanity check and endures another episode of insanity, he gains an additional rank in Knowledge (forbidden lore).
 
-having experiences with horrible creatures. Each rank you gain in this skill permanently reduces your maximum Sanity by 1 point: The more you know about the horrible truths underlying reality, the less capable you are of leading a normal life.
+For example, Caldark has 1 rank of Knowledge (forbidden lore) after reading a strange manuscript. She then steps outside, sees a chaos beast, and goes indefinitely insane, her raving mind failing to understand the strange creature she has encountered. Since she has never gone insane before, her player adds 2 ranks of Knowledge (forbidden lore) to Caldark’s character sheet. Now Caldark’s Maximum Sanity is 96 (99 minus 3 ranks of Knowledge [forbidden lore]).
 
-of temporary or indefinite insanity) bestows 2 ranks in the Knowledge (forbidden lore) skill, thereby lowering his maximum Sanity by 2 points. Each time a character fails a Sanity check and endures another episode of insanity, he gains an additional rank in Knowledge (forbidden lore).
-
-after reading a strange manuscript. She then steps outside, sees a chaos beast, and goes indefinitely insane, her raving mind failing to understand the strange creature she has encountered. Since she has never gone insane before, her player adds 2 ranks of Knowledge (forbidden lore) to Caldark’s character sheet. Now Caldark’s Maximum Sanity is 96 (99 minus 3 ranks of Knowledge [forbidden lore]).
-
-character creation. However, the skill has no maximum rank; your level does not limit the number of ranks in Knowledge (forbidden lore) that you can acquire.
+You cannot take the Knowledge (forbidden lore) skill during character creation. However, the skill has no maximum rank; your level does not limit the number of ranks in Knowledge (forbidden lore) that you can acquire.
 
 like shadows. The burning power of a greater reality seizes the soul. Whether we try to retreat from the experience or hunger greedily for more, it destroys our confidence in what we once believed, opening us up to the all-encompassing truths of dark deities.
 
@@ -11924,7 +12083,9 @@ VARIANT RULE: INSANE INSIGHT At the DM’s option, a character who has just gone
 
 Restoring Sanity with Magic The way that Sanity loss and magic healing interact can greatly affect the feel of your game. At one extreme, the DM can rule that magic can easily cure Sanity loss, in which case Sanity becomes little more than a specialized version of “mental hit points” that includes some neat side effects (insanity). In such a case, characters can usually restore themselves to full Sanity with a day or two of rest and spellcasting.
 
-At the other extreme, the campaign might be structured so that magical healing can do little or nothing to restore Sanity, and even powerful divine spellcasters capable of curing the most deadly physical malady shy away from those encounters that might drain away Sanity points. The spells that can potentially restore Sanity points are discussed below. The DM should feel free to choose which of these spell effects are present in the game, but once established, these effects should not be changed in mid-campaign. Alchemical Atonement: Although this spell does not usually restore Sanity, it can be used in those rare cases when a character’s own actions inadvertently lead to an evil act that causes the character to lose Sanity points. If a quest or geas is combined with the atonement spell, Sanity points are not restored until the task is completed. A successful use of the atonement spell can restore all Sanity lost through the direct result of the evil acts for which the character atones.
+At the other extreme, the campaign might be structured so that magical healing can do little or nothing to restore Sanity, and even powerful divine spellcasters capable of curing the most deadly physical malady shy away from those encounters that might drain away Sanity points. The spells that can potentially restore Sanity points are discussed below. The DM should feel free to choose which of these spell effects are present in the game, but once established, these effects should not be changed in mid-campaign.
+
+Atonement: Although this spell does not usually restore Sanity, it can be used in those rare cases when a character’s own actions inadvertently lead to an evil act that causes the character to lose Sanity points. If a quest or geas is combined with the atonement spell, Sanity points are not restored until the task is completed. A successful use of the atonement spell can restore all Sanity lost through the direct result of the evil acts for which the character atones.
 
 Calm Emotions: This spell cannot restore Sanity directly, but it can temporarily mitigate the effects of temporary or permanent insanity. While the spell is in effect, the targets act calmly and ignore behavior changes caused by Sanity loss.
 
@@ -11933,14 +12094,6 @@ Heal: In addition to its normal effects, heal restores 10 Sanity points and remo
 Mind Blank: While the spell is in effect, the subject is immune to Sanity loss.
 
 Miracle: This spell can restore a character to maximum Sanity even if his current Sanity has dropped to –10. Miracle even heals permanent insanity.
-
-THE HEAL SKILL AND MENTAL TREATMENT The Sanity rules presented here provide a new use for the Heal skill, allowing trained healers to help characters recover lost Sanity points. The DC and effect of a Heal check made to restore lost Sanity depend on whether the therapist is trying to offer immediate care or long-term care.
-
-Immediate Care: When someone suffers an episode of temporary insanity, a therapist can bring him out of it—calming his terror, snapping him out of his stupor, or doing whatever else is needed to restore the patient to the state she was in before the temporary insanity—by making a DC 15 Heal check as a full-round action.
-
-A therapist can also use immediate care to stabilize the Sanity score of a character whose current Sanity is between –1 and –9. On a successful DC 15 check (requiring a full-round action), the character’s Sanity score improves to 0.
-
-Long-Term Care: Providing long-term care means treating a mentally disturbed person for a day or more in a place away from stress and distractions. A therapist must spend 1d4 hours per day doing nothing but talking to the patient. If the therapist makes a DC 20 Heal check at the end of this time, the patient recovers 1
 
 Restoration: If the caster chooses, restoration can restore 1d6 Sanity points per two levels to the target creature (max 5d6) instead of having its normal effect.
 
@@ -11952,15 +12105,25 @@ Wish: This spell can restore a character to maximum Sanity even if his current S
 
 Wish. Limited: This spell can restore a character to maximum Sanity even if his current Sanity has dropped to –10. Limited wish does not heal permanent insanity.
 
-Treatments In the real world, psychiatric drugs play a key role in the modern treatment of many mental disorders. Although psychiatric drugs were administered to patients in the early part of the 20th century, only in the 1940s and later were they broadly and consistently effective in treating the symptoms of emotional trauma.
+Alchemical Treatments In the real world, psychiatric drugs play a key role in the modern treatment of many mental disorders. Although psychiatric drugs were administered to patients in the early part of the 20th century, only in the 1940s and later were they broadly and consistently effective in treating the symptoms of emotional trauma.
 
 In a fantasy game, the DM should decide whether rare herbs and alchemical substances can provide the same benefits that modern psychiatric drugs can deliver. It is quite believable, for example, that the Red Wizards of Thay in the FORGOTTEN REALMS Campaign Setting discovered alchemical means of isolating substances that affect the mind in profound ways, offering many of the same benefits of modern medicine. Therefore, the DM need only decide how easily he wants characters to overcome Sanity loss and insanity effects. Once the desired tone of the campaign is known, the DM can determine whether alchemical treatment is available. The Sanity variant assumes that skilled alchemists can create substances that offer the same benefits that psychiatric drugs can provide.
 
 As long as a character can afford the correct herbs and alchemical substances and is able to ingest them, the symptoms of indefinite insanity can be ignored. Ingesting these alchemical
 
+THE HEAL SKILL AND MENTAL TREATMENT The Sanity rules presented here provide a new use for the Heal skill, allowing trained healers to help characters recover lost Sanity points. The DC and effect of a Heal check made to restore lost Sanity depend on whether the therapist is trying to offer immediate care or long-term care.
+
+Immediate Care: When someone suffers an episode of temporary insanity, a therapist can bring him out of it—calming his terror, snapping him out of his stupor, or doing whatever else is needed to restore the patient to the state she was in before the temporary insanity—by making a DC 15 Heal check as a full-round action.
+
+A therapist can also use immediate care to stabilize the Sanity score of a character whose current Sanity is between –1 and –9. On a successful DC 15 check (requiring a full-round action), the character’s Sanity score improves to 0.
+
+Long-Term Care: Providing long-term care means treating a mentally disturbed person for a day or more in a place away from stress and distractions. A therapist must spend 1d4 hours per day doing nothing but talking to the patient. If the therapist makes a DC 20 Heal check at the end of this time, the patient recovers 1
+
 Sanity point. A therapist can tend up to six patients at a time; each patient beyond the first adds 1 hour to the total time per day that must be devoted to therapy. The check must be made each day for each patient. A roll of 1 on any of these Heal checks indicates that the patient loses 1 point of Sanity that day, as she regresses mentally due to horrors suddenly remembered.
 
-Variant—Knowledge (Mental Therapy): A new skill called Knowledge (mental therapy) can serve as the primary way to treat those who have suffered Sanity loss. Knowledge (mental therapy) is a Wisdom-based skill that cannot be used untrained. If you use this variant, characters with the Heal skill can only offer immediate care, and cannot offer long-term care. The Knowledge (mental therapy) skill allows both types of treatment. Note: If magical means of restoring Sanity are present in the campaign, the Knowledge (mental therapy) skill is generally not worth including as a separate skill, because characters are better off simply using magic rather than devoting precious skill points to such a narrow-focus skill. If magic cannot restore Sanity, the ability to restore Sanity by other means is much more important, and Knowledge (mental therapy) should probably exist as a separate skill.
+Variant—Knowledge (Mental Therapy): A new skill called Knowledge (mental therapy) can serve as the primary way to treat those who have suffered Sanity loss. Knowledge (mental therapy) is a Wisdom-based skill that cannot be used untrained. If you use this variant, characters with the Heal skill can only offer immediate care, and cannot offer long-term care. The Knowledge (mental therapy) skill allows both types of treatment.
+
+Note: If magical means of restoring Sanity are present in the campaign, the Knowledge (mental therapy) skill is generally not worth including as a separate skill, because characters are better off simply using magic rather than devoting precious skill points to such a narrow-focus skill. If magic cannot restore Sanity, the ability to restore Sanity by other means is much more important, and Knowledge (mental therapy) should probably exist as a separate skill.
 
 substances and drugs does not make a character immune or even particularly resistant to further Sanity losses. A DC 25 Craft (alchemy) check is needed to accurately prepare the correct herbs and substances and administer the correct dosage.
 
@@ -12222,95 +12385,97 @@ Dissociative Identity Disorder (Multiple Personality Disorder): The character ap
 
 Eating Disorders These disorders can be incredibly debilitating and even lead to starvation. They are conditions that may continue for many years, sometimes continually endangering the patient.
 
-Anorexia Nervosa: The character has an overpowering fear of becoming fat and consequently loses weight, as well as taking Constitution damage (at a rate of 1d8 points per week). Even Bipolar Mood Disorder: The character oscillates between when she is no more than skin and bones, the character continues to see herself as overweight. Without intervention, she may literally starve herself to death.
+Anorexia Nervosa: The character has an overpowering fear of becoming fat and consequently loses weight, as well as taking Constitution damage (at a rate of 1d8 points per week). Even when she is no more than skin and bones, the character continues to see herself as overweight. Without intervention, she may literally starve herself to death.
 
-Bulimia Nervosa: The character frequently eats large amounts of food during secret binges. An eating episode may continue Personality Disorders until abdominal distress or self-induced vomiting occurs. Feelings of depression and guilt frequently follow such episodes.
+Bulimia Nervosa: The character frequently eats large amounts of food during secret binges. An eating episode may continue until abdominal distress or self-induced vomiting occurs. Feelings of depression and guilt frequently follow such episodes.
 
-Impulse Control Disorders These disorders include compulsive gambling, pathological lying, kleptomania (compulsive stealing), and pyromania (the compulsion to set fires). In game terms, the character takes a –4 penalty on all Charisma-
+Impulse Control Disorders These disorders include compulsive gambling, pathological lying, kleptomania (compulsive stealing), and pyromania (the compulsion to set fires).
 
 Intermittent Explosive Disorder: The character is recognizably impulsive and aggressive, and at times gives way to uncontrollable rages that result in assault or destruction of property.
 
-Mood Disorders These disorders affect the victim’s attitude and outlook. Mild mood disorders can be almost impossible to detect without prolonged contact with an individual, but severe disorders usually Personality disorders are classified in the following categories. have noticeable symptoms. Antisocial: Short-sighted and reckless behavior, habitual liar,
+Mood Disorders These disorders affect the victim’s attitude and outlook. Mild mood disorders can be almost impossible to detect without prolonged contact with an individual, but severe disorders usually have noticeable symptoms.
 
-Depression: Symptoms of this illness include changes in appetite, weight gain or loss, too much or too little sleep, persistent feeling of tiredness or sluggishness, and feelings of worthless- Avoidant: Oversensitive to rejection, low self-esteem, socially ness or guilt, leading in severe cases to hallucinations, delusions, stupor, or thoughts of suicide. All attack rolls, saves, and checks Borderline: Rapid mood shifts, impulsive, unable to control take a –4 morale penalty. A predisposition to use alcohol or other mood-altering substances in an attempt at self-medication ex- Compulsive: Perfectionist, authoritarian, indecisive from ists. A character suffering from severe chronic depression may give up virtually all effort from feelings of hopelessness—for Dependent: Lacks self-confidence; seeks another to look up example, deciding not to get out of bed for two years.
+Depression: Symptoms of this illness include changes in appetite, weight gain or loss, too much or too little sleep, persistent feeling of tiredness or sluggishness, and feelings of worthlessness or guilt, leading in severe cases to hallucinations, delusions, stupor, or thoughts of suicide. All attack rolls, saves, and checks take a –4 morale penalty. A predisposition to use alcohol or other mood-altering substances in an attempt at self-medication exists. A character suffering from severe chronic depression may give up virtually all effort from feelings of hopelessness—for example, deciding not to get out of bed for two years.
 
-Mania: The character has a fairly constant euphoric or pos- Histrionic: Overly dramatic, craves attention and excitement, sibly irritable mood. Symptoms include a general increase in activity, talkativeness, increased self-esteem to the point of
+Mania: The character has a fairly constant euphoric or possibly irritable mood. Symptoms include a general increase in activity, talkativeness, increased self-esteem to the point of delusion, decreased need for sleep, being easily distracted, willingness for dangerous or imprudent activities such as reckless driving, delusions, hallucinations, and bizarre behavior. All attack rolls, saves, and checks take a –4 morale penalty A predisposition to use alcohol or other substances in an attempt at self-medication exists.
+
+Bipolar Mood Disorder: The character oscillates between mood states, sometimes staying in one mood for weeks at a time, sometimes rapidly switching from one to another. Also known as manic depressive.
+
+Personality Disorders These long-term disorders have almost constant effects on a character’s behavior, making it difficult for him to interact with others and often making him unpleasant to be around as well. This is an important point to keep in mind when roleplaying— few players want to spend time with another player character suffering from a personality disorder.
+
+In game terms, the character takes a –4 penalty on all Charismabased checks. In addition, the attitudes of NPCs the character encounters are shifted in a negative direction. When the table on page 72 of the Player’s Handbook is used to determine NPC atitudes, the player must make a Charisma check for the character. On a successful check, the attitude of the NPC in question shifts one step toward hostile; on a failed check, the attitude of the NPC in question shifts two steps toward hostile.
+
+Personality disorders are classified in the following categories.
+
+Antisocial: Short-sighted and reckless behavior, habitual liar, confrontational, fails to meet obligations (job, bills, relationships), disregards rights and feelings of others.
+
+Avoidant: Oversensitive to rejection, low self-esteem, socially withdrawn.
+
+Borderline: Rapid mood shifts, impulsive, unable to control temper, chronic boredom.
+
+Compulsive: Perfectionist, authoritarian, indecisive from fear of making mistakes, difficulty expressing emotions.
+
+Dependent: Lacks self-confidence; seeks another to look up to, follow, and subordinate herself to (“codependent”).
+
+Histrionic: Overly dramatic, craves attention and excitement, overreacts, displays temper tantrums, may threaten suicide if thwarted.
 
 HOUSE RULE: PUZZLES AND HINTS Like many DMs, I put puzzles in my adventures that I want the players to work on at the table. These puzzles often tax the players’ knowledge and intuition, as opposed to the characters’. If I put together an elaborate “chessboard” puzzle, for example, I might not want the solution found in just a few die rolls. It’s unsatisfying. However, it’s also not fair for me to take the resources of a character away from the player. If you’re playing an 18 Intelligence, 18 Wisdom character, your character is pretty smart and intuitive and should have some sort of leg up solving puzzles (though I’ve met plenty of intelligent people who can’t even solve a crossword). It’s just like encounter skills: If I set up a roleplaying/negotiation opportunity and you’ve spent a ton of ranks on the Diplomacy, Intimidate, and Bluff skills, I’d better allow you to make the occasional die roll.
 
-Here’s how I split the difference. Whenever I construct a puzzle, I pick a few skills that I think would be applicable to solving the —Ed Stark
+Here’s how I split the difference. Whenever I construct a puzzle, I pick a few skills that I think would be applicable to solving the puzzle. If the puzzle has weird runes in it, I might choose Knowledge (arcana), Decipher Script, and/or a particular language (say, Dwarven). If a character has ranks in any of those skills, or knows how to speak Dwarven, I allow the player at some time during the puzzle-solving process to make a skill check or ability check. I only allow one such check per character. Depending on the total, I give the player a hint. I won’t solve the puzzle for the party outright this way, but I give them enough of a clue to keep the puzzle fun and interesting.
 
-delusion, decreased need for sleep, being easily distracted, willingness for dangerous or imprudent activities such as reckless driving, delusions, hallucinations, and bizarre behavior. All attack rolls, saves, and checks take a –4 morale penalty A predisposition to use alcohol or other substances in an attempt at self-medication exists.
+This, of course, restricts the sorts of puzzles I use in my game. Normally, I construct multistage puzzles with several possible solutions to each level that I can see (and the players almost always figure out one or two solutions I don’t see). This means that I can give some pretty useful clues to those characters who roll high enough without spoiling the puzzle for the players or myself.
 
-mood states, sometimes staying in one mood for weeks at a time, sometimes rapidly switching from one to another. Also known as manic depressive.
-
-These long-term disorders have almost constant effects on a character’s behavior, making it difficult for him to interact with others and often making him unpleasant to be around as well. This is an important point to keep in mind when roleplaying— few players want to spend time with another player character suffering from a personality disorder.
-
-based checks. In addition, the attitudes of NPCs the character encounters are shifted in a negative direction. When the table on page 72 of the Player’s Handbook is used to determine NPC atitudes, the player must make a Charisma check for the character. On a successful check, the attitude of the NPC in question shifts one step toward hostile; on a failed check, the attitude of the NPC in question shifts two steps toward hostile.
-
-confrontational, fails to meet obligations (job, bills, relationships), disregards rights and feelings of others.
-
-withdrawn.
-
-temper, chronic boredom.
-
-fear of making mistakes, difficulty expressing emotions.
-
-to, follow, and subordinate herself to (“codependent”).
-
-overreacts, displays temper tantrums, may threaten suicide if thwarted.
-
-puzzle. If the puzzle has weird runes in it, I might choose Knowledge (arcana), Decipher Script, and/or a particular language (say, Dwarven). If a character has ranks in any of those skills, or knows how to speak Dwarven, I allow the player at some time during the puzzle-solving process to make a skill check or ability check. I only allow one such check per character. Depending on the total, I give the player a hint. I won’t solve the puzzle for the party outright this way, but I give them enough of a clue to keep the puzzle fun and interesting. This, of course, restricts the sorts of puzzles I use in my game. Normally, I construct multistage puzzles with several possible solutions to each level that I can see (and the players almost always figure out one or two solutions I don’t see). This means that I can give some pretty useful clues to those characters who roll high enough without spoiling the puzzle for the players or myself.
+—Ed Stark
 
 Narcissistic: Exaggerated sense of self-importance, craves attention and admiration, considers others’ rights and feelings as of lesser importance.
 
 Passive-Aggressive: Procrastinator, stubborn, intentionally forgetful, deliberately inefficient. Sabotages own performance on a regular basis.
 
-Paranoid: Jealous, easily offended, suspicious, humorless, A schizophrenic character may fit into one of the following secretive, vigilant; exaggerates magnitude of offenses against oneself, refuses to accept blame. Undifferentiated: Impaired cognitive function, emotional de-
+Paranoid: Jealous, easily offended, suspicious, humorless, secretive, vigilant; exaggerates magnitude of offenses against oneself, refuses to accept blame.
 
-Schizoid: Emotionally cold, aloof, has few friends; indifferent to praise or criticism. Disorganized: Inappropriate behavior, shallow emotional re- DMs should realize that, while these traits may work for an interesting NPC from whom the players must extract information or Catatonic: Mutism (loss of ability to talk), extreme complia favor, their antisocial nature makes them ill-suited for members of an adventuring party.
+Schizoid: Emotionally cold, aloof, has few friends; indifferent to praise or criticism.
 
-Psychosexual Disorders Recognizable disorders of this type include transsexualism (a Symptoms from more than one type can occur in the same belief that one is actually a member of the opposite sex), impaired sexual desire or function, nymphomania and satyriasis (inordinate and uncontrollable sexual appetite in women and men, respectively), and paraphilia (requirement of an abnormal sexual stimulus, such as sadism, masochism, necrophilia, pedophilia, exhibitionism, voyeurism, fetishism, or bestiality).
+DMs should realize that, while these traits may work for an interesting NPC from whom the players must extract information or a favor, their antisocial nature makes them ill-suited for members of an adventuring party.
 
-Most of these disorders could make players of the afflicted characters uncomfortable and thus are not appropriate for most Other Psychotic Disorders: By some definitions, all severe roleplaying groups, although they can make for striking (if unpleasant) NPCs.
+Psychosexual Disorders Recognizable disorders of this type include transsexualism (a belief that one is actually a member of the opposite sex), impaired sexual desire or function, nymphomania and satyriasis (inordinate and uncontrollable sexual appetite in women and men, respectively), and paraphilia (requirement of an abnormal sexual stimulus, such as sadism, masochism, necrophilia, pedophilia, exhibitionism, voyeurism, fetishism, or bestiality).
 
-Psychospecies Disorders These disorders are specific to fantasy environments and involve Amok—“Running amok,” an outburst of violence and aggresthe victim of one believing that she is a different type of creature. A victim might believe that she is a construct (and therefore immune to critical hits) or any other creature type that she has encountered. When a victim has a psychospecies disorder associated with a creature that has specific weaknesses (for example, a human thinking Boufee Detirant—Sudden outburst of aggressive, agitated behavhe’s a vampire), then the victim’s behavior changes become more noticeable (such as a fear of holy symbols and sunlight).
+Most of these disorders could make players of the afflicted characters uncomfortable and thus are not appropriate for most roleplaying groups, although they can make for striking (if unpleasant) NPCs.
 
-Schizophrenia and Other Psychotic Disorders A psychotic character experiences a break with reality. Symptoms can include delusions, hallucinations, and cognitive impairment. Ghost Sickness—Weakness, loss of appetite, feelings of suffoca- In general, only alchemical substances or magic can treat these kinds of disorders. Note, however, that many psychotic characters suffer from the delusion that nothing is wrong with them, and Piblokto—“Arctic madness,” wherein the afflicted rips off hence they feel no need to take their medication.
+Psychospecies Disorders These disorders are specific to fantasy environments and involve the victim of one believing that she is a different type of creature. A victim might believe that she is a construct (and therefore immune to critical hits) or any other creature type that she has encountered. When a victim has a psychospecies disorder associated with a creature that has specific weaknesses (for example, a human thinking he’s a vampire), then the victim’s behavior changes become more noticeable (such as a fear of holy symbols and sunlight).
 
-Schizophrenia (Schizophreniform Disorder, Dementia Susto—A variety of somatic and psychological symptoms at-
+Schizophrenia and Other Psychotic Disorders A psychotic character experiences a break with reality. Symptoms can include delusions, hallucinations, and cognitive impairment. In general, only alchemical substances or magic can treat these kinds of disorders. Note, however, that many psychotic characters suffer from the delusion that nothing is wrong with them, and hence they feel no need to take their medication.
 
-Praecox): A schizophrenic character’s attention span and ability to concentration are greatly diminished; to reflect this, use
+Schizophrenia (Schizophreniform Disorder, Dementia
 
-BEHIND THE CURTAIN: SANITY Because it affects the way that characters interact with the creatures and objects that they encounter on their adventures in many different and profound ways, this variant, perhaps more than any other in Unearthed Arcana, can alter the entire feel of a campaign. If you adopt this variant in your campaign, the largest change will most likely be one of tone (this applies to an even greater extent if you adopt the entire Cthulhu Mythos that the variant is based on).
+Praecox): A schizophrenic character’s attention span and ability to concentration are greatly diminished; to reflect this, use only one-half of the character’s normal skill modifier on any skill check requiring attentiveness (such as Disable Device, Spot, Search, Open Lock, and of course Concentration). Symptoms include bizarre delusions, paranoia, auditory hallucinations (“hearing voices”), incoherent speech, emotional detachment, social withdrawal, bizarre behavior, and a lack of the sense of self.
 
-only one-half of the character’s normal skill modifier on any skill check requiring attentiveness (such as Disable Device, Spot, Search, Open Lock, and of course Concentration). Symptoms include bizarre delusions, paranoia, auditory hallucinations (“hearing voices”), incoherent speech, emotional detachment, social withdrawal, bizarre behavior, and a lack of the sense of self.
+A schizophrenic character may fit into one of the following categories.
 
-categories.
+Undifferentiated: Impaired cognitive function, emotional detachment.
 
-tachment.
+Disorganized: Inappropriate behavior, shallow emotional responses, delusions, hallucinations.
 
-sponses, delusions, hallucinations.
-
-ance, absence of all voluntary movements, complete immobility (“statuism”).
+Catatonic: Mutism (loss of ability to talk), extreme compliance, absence of all voluntary movements, complete immobility (“statuism”).
 
 Paranoid: Delusions of persecution, illogical thinking, hallucinations.
 
-individual, along with mood disorders (see above). For example, catatonic schizophrenics sometimes have manic episodes of extreme activity alternating with periods of complete withdrawal. Schizophrenia brought on by sudden stress is called acute schizophrenia; characters who go insane and babble of vast global conspiracies usually are diagnosed as suffering from “acute paranoid schizophrenia.”
+Symptoms from more than one type can occur in the same individual, along with mood disorders (see above). For example, catatonic schizophrenics sometimes have manic episodes of extreme activity alternating with periods of complete withdrawal. Schizophrenia brought on by sudden stress is called acute schizophrenia; characters who go insane and babble of vast global conspiracies usually are diagnosed as suffering from “acute paranoid schizophrenia.”
 
-mental illnesses are classified as psychoses, including mood disorders, dementia, and anxiety disorders. This section deals with some of the interesting behavioral syndromes that may turn up in your game.
+Other Psychotic Disorders: By some definitions, all severe mental illnesses are classified as psychoses, including mood disorders, dementia, and anxiety disorders. This section deals with some of the interesting behavioral syndromes that may turn up in your game.
 
-sive or homicidal behavior directed at people and property. Amnesia, return to consciousness, and exhaustion occur following the episode. During a killing spree, the character utilizes whatever weapons are on hand.
+Amok—“Running amok,” an outburst of violence and aggressive or homicidal behavior directed at people and property. Amnesia, return to consciousness, and exhaustion occur following the episode. During a killing spree, the character utilizes whatever weapons are on hand.
 
-ior and marked confusion, sometimes accompanied by visual and auditory hallucinations or paranoia.
+Boufee Detirant—Sudden outburst of aggressive, agitated behavior and marked confusion, sometimes accompanied by visual and auditory hallucinations or paranoia.
 
 Brain Fag—Impaired concentration and feelings of fatigue, pains in the neck and head, a sense that worms are crawling inside one’s head.
 
-tion, nightmares, and a pervasive feeling of terror, attributed as a sending from witches or malign otherworldly powers.
+Ghost Sickness—Weakness, loss of appetite, feelings of suffocation, nightmares, and a pervasive feeling of terror, attributed as a sending from witches or malign otherworldly powers.
 
-clothing and runs howling like an animal through the snow.
+Piblokto—“Arctic madness,” wherein the afflicted rips off clothing and runs howling like an animal through the snow.
 
-tributed to a traumatic incident so frightening that it dislodged the victim’s spirit from her body.
+Susto—A variety of somatic and psychological symptoms attributed to a traumatic incident so frightening that it dislodged the victim’s spirit from her body.
+
+BEHIND THE CURTAIN: SANITY Because it affects the way that characters interact with the creatures and objects that they encounter on their adventures in many different and profound ways, this variant, perhaps more than any other in Unearthed Arcana, can alter the entire feel of a campaign. If you adopt this variant in your campaign, the largest change will most likely be one of tone (this applies to an even greater extent if you adopt the entire Cthulhu Mythos that the variant is based on).
 
 As in the Call of Cthulhu Roleplaying Game, characters feel more vulnerable, for no matter how powerful they become, the dark gods are always greater. Religion is not only a source of comfort or succor, but also a dangerous enemy. (In those games that use the Cthulhu Mythos, religion seldom provides any succor at all.) Characters are suspicious, even paranoid, for a seemingly innocent commoner could secretly serve a cult. And yet, with such dark challenges come the opportunities for greater heroism.
 

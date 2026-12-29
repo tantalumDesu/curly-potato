@@ -68,31 +68,29 @@ One unifying element defines most undead creatures: Each must have been alive in
 
 Numerous theories exist concerning the nature of undeath, and though some hypotheses compete with or contradict one another, others reinforce or overlap each other. While these conjectures may not agree on the origins of unlife, most of them at least assert that this condition is generally visited upon the bodies of recently deceased creatures. Below are some of the more widely accepted theories about the origins of this affliction.
 
-VARIANT RULE: HAUNTING PRESENCES Sometimes when undead are created, they come into being without a physical form and are merely presences of malign evil. Haunting presences can occur either spontaneously (see Atrocity Calls to Unlife, earlier in this section) or as a result of the spell haunt shift (see page 66). Tied to particular locations While in physical form, the undead can take any actions or objects, these beings may reveal their unquiet natures only indirectly, at least at first.
+VARIANT RULE: HAUNTING PRESENCES Sometimes when undead are created, they come into being without a physical form and are merely presences of malign evil. Haunting presences can occur either spontaneously (see Atrocity Calls to Unlife, earlier in this section) or as a result of the spell haunt shift (see page 66). Tied to particular locations or objects, these beings may reveal their unquiet natures only indirectly, at least at first.
 
-As a haunting presence, an undead is impossible to affect or even directly sense. A haunting presence is more fleeting than undead that appear as incorporeal ghosts or wraiths, or even those undead enterprising enough to range the Ethereal Plane. In fact, a haunting presence is tied to an object or loca- Poltergeist: If an object has parts that move, such as a tion, and only upon the destruction of the object or location is it dispelled. However, despite having no physicality, each haunting presence still possesses the identity of a specific kind of undead. For instance, one haunting presence may be similar to a vampire, while another is more like a wraith.
+As a haunting presence, an undead is impossible to affect or even directly sense. A haunting presence is more fleeting than undead that appear as incorporeal ghosts or wraiths, or even those undead enterprising enough to range the Ethereal Plane. In fact, a haunting presence is tied to an object or location, and only upon the destruction of the object or location is it dispelled. However, despite having no physicality, each haunting presence still possesses the identity of a specific kind of undead. For instance, one haunting presence may be similar to a vampire, while another is more like a wraith.
 
-The Haunting: Whenever an undead appears as a haunting presence, it haunts an unattended, mundane object or location. Using the same decision-making process that he An undead with at least 10 HD and a Charisma score of 17 uses to populate a location or area with a standard monster, the DM simply chooses an unattended mundane object or location as the subject of a haunting presence. The DM also determines the variety of undead (skeleton, zombie, wraith, or other kind) that serves as the source of the haunting presence. An undead may haunt a discrete object of at least Tiny size and no larger than Huge size. Items (both magical and If a location instead of an object is haunted, the haunting mundane) currently in the possession of a character (often referred to as attended items) cannot be haunted. Unattended magic items receive a saving throw as if a spell was Exorcising a Haunting Presence: No matter how a haunting being cast upon the item (DC 10 + 1/2 the undead’s HD + the undead’s Cha modifier).
+The Haunting: Whenever an undead appears as a haunting presence, it haunts an unattended, mundane object or location. Using the same decision-making process that he uses to populate a location or area with a standard monster, the DM simply chooses an unattended mundane object or location as the subject of a haunting presence. The DM also determines the variety of undead (skeleton, zombie, wraith, or other kind) that serves as the source of the haunting presence. An undead may haunt a discrete object of at least Tiny size and no larger than Huge size. Items (both magical and mundane) currently in the possession of a character (often referred to as attended items) cannot be haunted. Unattended magic items receive a saving throw as if a spell was being cast upon the item (DC 10 + 1/2 the undead’s HD + the undead’s Cha modifier).
 
-A haunting presence becomes a part of the object or location haunted. Haunting presences are always aware of what is going on around the object that they haunt. They can see and hear up to 60 feet away (but do not gain blindsight). A haunting presence cannot be turned, rebuked, or destroyed while the presence remains immaterial (but see Exorcising a Haunting Presence, below). Normal vulnerabilities of a particular kind of undead do not apply to the haunting presence of that undead. For instance, the haunting presence of a vampire haunting a fire poker is not destroyed if brought First, the forced revelation can be achieved through the use into sunlight.
+A haunting presence becomes a part of the object or location haunted. Haunting presences are always aware of what is going on around the object that they haunt. They can see and hear up to 60 feet away (but do not gain blindsight). A haunting presence cannot be turned, rebuked, or destroyed while the presence remains immaterial (but see Exorcising a Haunting Presence, below). Normal vulnerabilities of a particular kind of undead do not apply to the haunting presence of that undead. For instance, the haunting presence of a vampire haunting a fire poker is not destroyed if brought into sunlight.
 
-Effects of a Haunting: A presence haunting an object may do so in a couple of ways. Undead of fewer than 5 Hit Dice may use only one form of haunting, but undead of 5 or more HD can make their presence known using either of the methods described below (impermanent home or poltergeist). No matter the way the haunting presence makes itself felt, the haunting presence of a sentient undead can always choose to speak to nearby creatures, usually in a whispery or incoherent voice that seems to come from the air. However, haunting presences are usually not much for conversation. Characters may note at times that the object they’ve found or the location they inhabit has a strange air, or the appearance of it is somehow “off” (with a successful DC 15 Intelligence check). Even undead of 5 or fewer HD that normally haunt only as Impermanent Home: An undead presence haunting an object or an area can sometimes become more than a presence, actually taking corporeal or incorporeal form a number of times per week equal to the undead’s Hit Dice (that includes haunting presences that manifest “physically” as incorporeal undead). The presence that takes form does so anywhere within the location it haunts, or in the closest empty
+Effects of a Haunting: A presence haunting an object may do so in a couple of ways. Undead of fewer than 5 Hit Dice may use only one form of haunting, but undead of 5 or more HD can make their presence known using either of the methods described below (impermanent home or poltergeist). No matter the way the haunting presence makes itself felt, the haunting presence of a sentient undead can always choose to speak to nearby creatures, usually in a whispery or incoherent voice that seems to come from the air. However, haunting presences are usually not much for conversation. Characters may note at times that the object they’ve found or the location they inhabit has a strange air, or the appearance of it is somehow “off” (with a successful DC 15 Intelligence check). Impermanent Home: An undead presence haunting an object or an area can sometimes become more than a presence, actually taking corporeal or incorporeal form a number of times per week equal to the undead’s Hit Dice (that includes haunting presences that manifest “physically” as incorporeal undead). The presence that takes form does so anywhere within the location it haunts, or in the closest empty space adjacent to the object it haunts. A presence that takes form can remain so for up to a number of minutes equal to its HD. An undead that takes form can always choose to return to its haunting presence status earlier, but it must take a move action to do so.
 
-space adjacent to the object it haunts. A presence that takes form can remain so for up to a number of minutes equal to its HD. An undead that takes form can always choose to return to its haunting presence status earlier, but it must take a move action to do so.
+While in physical form, the undead can take any actions normal for an undead of its kind. It can attack, take damage, and even be destroyed. Unless it is a ghost, lich, or some other sort of undead that is resistant to destruction, the haunting presence is also permanently eradicated, though most attempt to return to their haunting presence status if threatened with such destruction.
 
-normal for an undead of its kind. It can attack, take damage, and even be destroyed. Unless it is a ghost, lich, or some other sort of undead that is resistant to destruction, the haunting presence is also permanently eradicated, though most attempt to return to their haunting presence status if threatened with such destruction.
+Poltergeist: If an object has parts that move, such as a wagon, a clock, or a crossbow, a haunting presence can control the object’s movement, though the object will move no faster than the undead itself could move in its normal form. Thus, a wagon can be made to steer toward a pedestrian on a street or roll out of a stable with no horse pulling it. A clock can slow or run backward. A crossbow can cock and fire (but not aim or load itself).
 
-wagon, a clock, or a crossbow, a haunting presence can control the object’s movement, though the object will move no faster than the undead itself could move in its normal form. Thus, a wagon can be made to steer toward a pedestrian on a street or roll out of a stable with no horse pulling it. A clock can slow or run backward. A crossbow can cock and fire (but not aim or load itself).
+An undead with at least 10 HD and a Charisma score of 17 or higher can actually force an object with no moving parts to animate (see Animated Objects, page 13 of the Monster Manual), based on the object’s size. No undead, no matter how many Hit Dice it has or what its Charisma score is, can animate an object that has a higher Challenge Rating than its own.
 
-or higher can actually force an object with no moving parts to animate (see Animated Objects, page 13 of the Monster Manual), based on the object’s size. No undead, no matter how many Hit Dice it has or what its Charisma score is, can animate an object that has a higher Challenge Rating than its own.
+If a location instead of an object is haunted, the haunting presence can animate a number of objects equal to its HD at one time.
 
-presence can animate a number of objects equal to its HD at one time.
+Exorcising a Haunting Presence: No matter how a haunting presence chooses to reveal itself, it is subject to being discovered and destroyed. Unfortunately, a cleric’s turning ability generally has no direct effect on haunting presences, other than to irritate them and focus their attention on the cleric doing the turning. Something more is called for—an exorcist. Exorcism is a special ritual, involving a spoken formula calling upon one or more deities, used with the intention of driving out haunting presences. Exorcism of a haunting presence is essentially a two-step process—forcing a presence to become physical, then destroying the revealed undead in the most expeditious manner possible.
 
-presence chooses to reveal itself, it is subject to being discovered and destroyed. Unfortunately, a cleric’s turning ability generally has no direct effect on haunting presences, other than to irritate them and focus their attention on the cleric doing the turning. Something more is called for—an exorcist. Exorcism is a special ritual, involving a spoken formula calling upon one or more deities, used with the intention of driving out haunting presences. Exorcism of a haunting presence is essentially a two-step process—forcing a presence to become physical, then destroying the revealed undead in the most expeditious manner possible.
+First, the forced revelation can be achieved through the use of a special ritual, which is generally known to anyone with ranks in Knowledge (religion). It must be performed by an exorcist who spends ten consecutive full-round actions chanting or speaking the formula that pertains to exorcism, at the end of which time the exorcist must make a DC 20 Knowledge (religion) check. If the exorcist’s concentration is interrupted, the ritual must begin again. If the ritual is successful, the haunting presence becomes physical and must remain so for 1 full round. The exorcist’s next action can be used to either attempt to turn the revealed undead, or to continue the ritual, with an additional DC 20 Knowledge (religion) check required at the end of each round. Each successful check forces the undead to stay corporeal or incorporeal for 1 additional round.
 
-of a special ritual, which is generally known to anyone with ranks in Knowledge (religion). It must be performed by an exorcist who spends ten consecutive full-round actions chanting or speaking the formula that pertains to exorcism, at the end of which time the exorcist must make a DC 20 Knowledge (religion) check. If the exorcist’s concentration is interrupted, the ritual must begin again. If the ritual is successful, the haunting presence becomes physical and must remain so for 1 full round. The exorcist’s next action can be used to either attempt to turn the revealed undead, or to continue the ritual, with an additional DC 20 Knowledge (religion) check required at the end of each round. Each successful check forces the undead to stay corporeal or incorporeal for 1 additional round.
-
-poltergeists are forced to take form by the exorcism ritual, as well as haunting presences that have already used up all their chances to take form for the week. Undead forced to take form usually use their actions to attempt to slay the exorcist before they themselves are destroyed, so exorcists generally bring along companions who can physically attack the revealed undead.
+Even undead of 5 or fewer HD that normally haunt only as poltergeists are forced to take form by the exorcism ritual, as well as haunting presences that have already used up all their chances to take form for the week. Undead forced to take form usually use their actions to attempt to slay the exorcist before they themselves are destroyed, so exorcists generally bring along companions who can physically attack the revealed undead.
 
 Atrocity Calls to Unlife: Evil acts can resonate in multiple dimensions, opening cracks in reality and letting the blight creep in. A sufficiently heinous act may attract the attention of malicious spirits, bodiless and seeking to house themselves in flesh, especially recently vacated vessels. Such spirits are often little more than nodes of unquenchable hunger, wishing only to feed. These comprise many of the mindless undead. Sometimes these evil influences also manage to reinvigorate the decaying memories of the body’s former host. Thus, some semblance of the original personality and memories remain, though the newly awakened being is invariably twisted by the inhabiting spirit, resulting in an evil, twisted, and intelligent creature. However, this being is not truly inhabited by the spirit of the original creature, which has left to seek its ultimate destiny in the Outer Planes. This amalgamation is something entirely new.
 
@@ -270,37 +268,45 @@ in this book.
 
 If a player controls an undead with an inescapable craving, use the Variant Rule: Handling Undead Hunger sidebar on page 10.
 
-Diet Dependent: Some undead must feed on the living to Since they are already dead, undead that are destroyed cannot retain either their mobility or some of their other abilities. The link to the Negative Energy Plane for undead of these sort grows increasingly tenuous the longer they are denied the necessary food. At some point, their mobility or one or more specific abilities are suppressed until they can feed again. However, Only undead with Intelligence scores can recover lost hit no matter how enervated by lack of feeding, undead cannot be starved to the point of permanent deanimation. A fresh infusion of their preferred food can always bring them back to their full abilities. Most diet-dependent undead can go for 3d6 months before losing all mobility. Necromantic Healing: With 8 or more consecutive hours If a player controls an undead with a diet-dependent existence, use the Variant Rule: Handling Undead Hunger sidebar on this page.
+Diet Dependent: Some undead must feed on the living to retain either their mobility or some of their other abilities. The link to the Negative Energy Plane for undead of these sort grows increasingly tenuous the longer they are denied the necessary food. At some point, their mobility or one or more specific abilities are suppressed until they can feed again. However, no matter how enervated by lack of feeding, undead cannot be starved to the point of permanent deanimation. A fresh infusion of their preferred food can always bring them back to their full abilities. Most diet-dependent undead can go for 3d6 months before losing all mobility.
 
-Undead Hunger: Undead that have an inescapable craving do not have the option to not feed; their hellish hunger cannot Magical Healing: The application of negative energy, such be denied. Likewise, diet-dependent undead know that they require sustenance as well. Mindless undead do not care if their hunger drives them into the open or into tactically questionable attacks, but intelligent undead prefer to direct their own actions. However, if an intelligent undead is too long denied that which Healing Ability Damage: Ability damage is temporary, it desires most, its actions may soon drive it into a frenzy, despite its desire to remain hidden or anonymous. Similarly, those that depend on a steady diet to supplement their existence will take steps to see that their ability to feed is not compromised. The DM determines when insatiable hunger may play a role in an undead monster’s or NPC’s motivation. Necrotic Reserve: Some undead that have the ability to feed
+If a player controls an undead with a diet-dependent existence, use the Variant Rule: Handling Undead Hunger sidebar on this page.
 
-Undead Healing A living creature that is lethally hurt may become disabled or dying. During this time, aid or good luck can return the creature back to health and eventually full strength. Undead are not so fortunate. What would disable or render unconscious a living Sleeping creature destroys an undead creature beyond recall. (In game terms, when an undead is reduced to 0 hit points or less, it is per-
+Undead Hunger: Undead that have an inescapable craving do not have the option to not feed; their hellish hunger cannot be denied. Likewise, diet-dependent undead know that they require sustenance as well. Mindless undead do not care if their hunger drives them into the open or into tactically questionable attacks, but intelligent undead prefer to direct their own actions. However, if an intelligent undead is too long denied that which it desires most, its actions may soon drive it into a frenzy, despite its desire to remain hidden or anonymous. Similarly, those that depend on a steady diet to supplement their existence will take steps to see that their ability to feed is not compromised. The DM determines when insatiable hunger may play a role in an undead monster’s or NPC’s motivation.
 
-VARIANT RULE: HANDLING UNDEAD HUNGER the table. After the satiation period wears off, the undead once This variant rule is best applied to undead player characters that again grows hungry. are diet dependent or have inescapable cravings. These rules work less well for undead that spend years or more locked away boring into its awareness, dealing the indicated damage each in tombs before getting a chance to feed. However, the DM may day unless the undead succeeds on the saving throw or feeds. decide to use these rules on a case-by-case basis for NPC or An undead immediately gains back all of the ability damage it monster undead as well. has taken if it manages to feed. The hunger felt by an undead with the need for sustenance is akin to an addiction. Like living creatures with an extreme crav- tially losing Wisdom all the while, the undead grows increasingly ing for some chemical substance, hungry undead are prone to unbalanced. It mulls over plans that would allow it to feed— erratic, violent, and sometimes self-destructive behavior if they plans it would likely consider too risky were it completely sane. are denied their preferred morsels. When the undead reaches 0 Wisdom, it retains no volition of its own, no judgment to deter it from seeking its preferred morsel, Hunger Type Satiation Will DC Damage even if the undead’s utter destruction seems likely thereafter. (A Inescapable craving 1 day 25 1d6 Wis player character who reaches 0 Wisdom from a failure to feed Diet dependent 3 days 15 2d4 Wis is temporarily remanded to the DM, who plays the undead as a ravening beast until the character has fed.)
+Undead Healing A living creature that is lethally hurt may become disabled or dying. During this time, aid or good luck can return the creature back to health and eventually full strength. Undead are not so fortunate. What would disable or render unconscious a living creature destroys an undead creature beyond recall. (In game terms, when an undead is reduced to 0 hit points or less, it is permanently destroyed.) No aid, magical or mundane, is sufficient to restore the undead to its previous state of animation.
 
-Satiation: An undead with an inescapable craving takes ability damage each day unless it makes a successful DC 25 Will even arranging to have itself locked away in a self-constructed save. A diet-dependent undead takes ability damage every three vault from which it is unable to escape. It will stay there until a days unless it makes a successful DC 15 Will save. Each time prearranged third party provides the undead with its preferred an undead feeds on its preferred morsel, it is satiated and need morsel (presumably in a fashion that does not endanger the not make these saving throws for the satiation period noted on third party, though accidents do happen).
+Since they are already dead, undead that are destroyed cannot be returned to existence through raise dead or reincarnate. Resurrection and true resurrection can affected undead, but these spells turn undead back into the living creatures they were before they became undead.
 
-manently destroyed.) No aid, magical or mundane, is sufficient to restore the undead to its previous state of animation.
+Only undead with Intelligence scores can recover lost hit points, usually through necromantic healing (see below) or through the application of negative energy. An undead with the fast healing ability does not require an Intelligence score to benefit from that ability.
 
-be returned to existence through raise dead or reincarnate. Resurrection and true resurrection can affected undead, but these spells turn undead back into the living creatures they were before they became undead.
+Necromantic Healing: With 8 or more consecutive hours of inactivity in any 24-hour period, an undead with an Intelligence score recovers 1 hit point per Hit Die. If such an undead is completely inactive for a full 24-hour period, it recovers 2 hit points per Hit Die.
 
-points, usually through necromantic healing (see below) or through the application of negative energy. An undead with the fast healing ability does not require an Intelligence score to benefit from that ability.
+Magical Healing: The application of negative energy, such as an inflict spell, can restore hit points to an undead. Generally, any spell that would harm a living creature by the application of negative energy heals the same number of lost hit points when cast on an undead.
 
-of inactivity in any 24-hour period, an undead with an Intelligence score recovers 1 hit point per Hit Die. If such an undead is completely inactive for a full 24-hour period, it recovers 2 hit points per Hit Die.
+Healing Ability Damage: Ability damage is temporary, just as is hit point damage. Ability damage returns at the rate of 1 point per 24 hours (although ability damage taken through failure to satiate an undead’s inescapable craving to feed or to satisfy an undead’s diet dependence does not heal naturally in this manner).
 
-as an inflict spell, can restore hit points to an undead. Generally, any spell that would harm a living creature by the application of negative energy heals the same number of lost hit points when cast on an undead.
+Necrotic Reserve: Some undead that have the ability to feed on the living can use this ability to invigorate their bodies on a daily basis, granting them some small reprieve from immediate destruction when they take damage. See the Necrotic Reserve feat, page 28, for more details.
 
-just as is hit point damage. Ability damage returns at the rate of 1 point per 24 hours (although ability damage taken through failure to satiate an undead’s inescapable craving to feed or to satisfy an undead’s diet dependence does not heal naturally in this manner).
+Sleeping Undead do not sleep, and they almost never require rest (though some may receive healing benefits from rest, as outlined above).
 
-on the living can use this ability to invigorate their bodies on a daily basis, granting them some small reprieve from immediate destruction when they take damage. See the Necrotic Reserve feat, page 28, for more details.
+VARIANT RULE: HANDLING UNDEAD HUNGER This variant rule is best applied to undead player characters that are diet dependent or have inescapable cravings. These rules work less well for undead that spend years or more locked away in tombs before getting a chance to feed. However, the DM may decide to use these rules on a case-by-case basis for NPC or monster undead as well.
 
-Undead do not sleep, and they almost never require rest (though some may receive healing benefits from rest, as outlined above).
+The hunger felt by an undead with the need for sustenance is akin to an addiction. Like living creatures with an extreme craving for some chemical substance, hungry undead are prone to erratic, violent, and sometimes self-destructive behavior if they are denied their preferred morsels.
 
-Damage: An undead’s need to feed is like a mental spike
+| Hunger Type | Satiation | Will DC | Damage |
+| --- | --- | --- | --- |
+| Inescapable craving | 1 day | 25 | 1d6 Wis |
+| Diet dependent | 3 days | 15 | 2d4 Wis |
+| Satiation: An undead with<br>ity damage each day unless it makes a successful DC 25 Will<br>save. A diet-dependent undead takes ability damage every three<br>days unless it makes a successful DC 15 Will save. Each time<br>an undead feeds on its preferred morsel, it is satiated and need<br>not make these saving throws for the satiation period noted on | an | inescapable craving | takes |
 
-As the undead goes longer and longer without feeding, poten-
+the table. After the satiation period wears off, the undead once again grows hungry.
 
-An intelligent undead sometimes plans for this eventuality,
+Damage: An undead’s need to feed is like a mental spike boring into its awareness, dealing the indicated damage each day unless the undead succeeds on the saving throw or feeds. An undead immediately gains back all of the ability damage it has taken if it manages to feed.
+
+As the undead goes longer and longer without feeding, potentially losing Wisdom all the while, the undead grows increasingly unbalanced. It mulls over plans that would allow it to feed— plans it would likely consider too risky were it completely sane. When the undead reaches 0 Wisdom, it retains no volition of its own, no judgment to deter it from seeking its preferred morsel, even if the undead’s utter destruction seems likely thereafter. (A player character who reaches 0 Wisdom from a failure to feed is temporarily remanded to the DM, who plays the undead as a ravening beast until the character has fed.)
+
+An intelligent undead sometimes plans for this eventuality, even arranging to have itself locked away in a self-constructed vault from which it is unable to escape. It will stay there until a prearranged third party provides the undead with its preferred morsel (presumably in a fashion that does not endanger the third party, though accidents do happen).
 
 However, undead that cast spells require some time to refresh their consciousness, just as living spellcasters do, before they can prepare or cast new spells.
 
@@ -355,11 +361,13 @@ Touch: Undead retain a blunt, phantom sense of touch, more mechanical than biolo
 
 Lifesense: Some undead, especially those without the customary organs that grant the ability to sense their environment, sense the world as a great darkness illuminated only by
 
-the “light” given off by living creatures. To such an undead, each The living spend their time living life and gathering expeliving creature gives off “light” in a 20-foot radius, illuminating all objects within that radius. (See the Lifesense feat, page 28, for more details.)
+the “light” given off by living creatures. To such an undead, each living creature gives off “light” in a 20-foot radius, illuminating all objects within that radius. (See the Lifesense feat, page 28, for more details.)
 
 # UNDEAD OUTLOOK AND PSYCHOLOGY
 
-Death does determine life. . . . Once life is finished it acquires a sense; up to that point it makes no sense; its sense is suspended and therefore ambiguous. This inflexible mental nature is the reason many ancient —Pier Paolo Pasolini
+Death does determine life. . . . Once life is finished it acquires a sense; up to that point it makes no sense; its sense is suspended and therefore ambiguous.
+
+—Pier Paolo Pasolini
 
 Death borders upon our birth, and our cradle stands in the grave.
 
@@ -367,31 +375,35 @@ Death borders upon our birth, and our cradle stands in the grave.
 
 Like people, no two undead have exactly the same outlook. However, among a population that is composed of stale flesh, skeletal shells, or insubstantial shadows of ill will, certain similarities emerge.
 
-## SENTIENCE COMPASSION
+## SENTIENCE
 
-The ability to think is a quality the vast bulk of undead do not possess. Mindless undead merely respond to preset commands or stimuli, driven by nothing other than the energy that animates them. These undead have no outlook; they are robbed of thought. They are nearly mechanical in their actions, and Plainly, the choice to be compassionate is not something often those actions are as easy to anticipate as the revolution of a water wheel.
+The ability to think is a quality the vast bulk of undead do not possess. Mindless undead merely respond to preset commands or stimuli, driven by nothing other than the energy that animates them. These undead have no outlook; they are robbed of thought. They are nearly mechanical in their actions, and often those actions are as easy to anticipate as the revolution of a water wheel.
 
-On the other hand, sometimes mindless undead are agents of an intelligent master, whether undead or merely malign. Thus, even mindless undead may prove to be surprising foes, if their positions and responses to a given situation are properly coordinated and But is something truly evil if it doesn’t consider the conprepared. Only sentient undead have the luxury of possessing an outlook and a comprehensible psychological state.
+On the other hand, sometimes mindless undead are agents of an intelligent master, whether undead or merely malign. Thus, even mindless undead may prove to be surprising foes, if their positions and responses to a given situation are properly coordinated and prepared. Only sentient undead have the luxury of possessing an outlook and a comprehensible psychological state.
 
 ## TIME AND IMMORTALITY
 
 Those creatures fanatical enough to actually seek undeath strive to escape the bonds of mortality and thereby gain a term of existence far beyond their natural life spans. Such mortals often presume that this gift of extended time comes without a price. They hope that by having no temporal limits on their life spans, they will be able to accomplish all of their dreams and visions.
 
-VARIANT RULE: INFLUENCING UNDEAD VARIANT RULE: UNDEAD DENSITY Victims may attempt to play upon the sympathy of certain in- When too many undead are spawned (or gather on their own telligent undead, seeking leniency or freedom. If the would-be initiative), the concentration of undead within a given area rises. victim can verbally demonstrate some kinship with the undead As the density increases, the influence of so many creatures sufassailant (recalling to the undead that it once breathed, was fused with negative energy can have real effects. once also human, also had children at home, or demonstrating some other, more direct relationship), the victim gains a +4 undead in a 100-foot-radius sphere (regardless of intervening circumstance bonus to influence the undead with a Diplomacy walls or other barriers). If the total Hit Dice of undead in this check. Most undead begin with a hostile attitude, but if a victim area rises to 1,000 or higher, the saturation of negative energy can change the attitude to indifferent or better, that undead effectively grants all undead in the area +4 turn resistance. may allow the victim and friends to go free, at the DM’s option. However, this grace period lasts only 10d10 minutes, after which tance, but such density would be difficult to achieve due to space the undead has a change of heart, regrets its leniency, and again requirements and crowding. seeks out its former prisoners. At this point, no further play on its sympathy is possible.
+The living spend their time living life and gathering experience, thereby shaping their personalities and adjusting to the world as it changes around them. In contrast, the undead mind sees the passage of time very differently. Undead exist, they do not live. Life means change, and while undead endure over time and learn new facts, they rarely change or appreciate new paradigms. Aside from a rare few exceptions, an undead’s outlook remains stagnant over the decades, or centuries, of its existence, despite new experiences and new situations it may encounter.
 
-rience, thereby shaping their personalities and adjusting to the world as it changes around them. In contrast, the undead mind sees the passage of time very differently. Undead exist, they do not live. Life means change, and while undead endure over time and learn new facts, they rarely change or appreciate new paradigms. Aside from a rare few exceptions, an undead’s outlook remains stagnant over the decades, or centuries, of its existence, despite new experiences and new situations it may encounter.
+This inflexible mental nature is the reason many ancient undead seem insane. In fact, they may merely be operating with goals and aspirations that are slightly out of step with the present world. Unfortunately, like any ambition that cannot be swayed by reason or tempered by changing circumstances, the goals of the stubborn immortal undead become a cankerous evil that can only be excised. While a living creature may accept compromise when life hands it a new challenge, undead can rarely do anything other than what they have always done.
 
-undead seem insane. In fact, they may merely be operating with goals and aspirations that are slightly out of step with the present world. Unfortunately, like any ambition that cannot be swayed by reason or tempered by changing circumstances, the goals of the stubborn immortal undead become a cankerous evil that can only be excised. While a living creature may accept compromise when life hands it a new challenge, undead can rarely do anything other than what they have always done.
+## COMPASSION
 
 Compassion is a choice. When someone is perceived as compassionate, that person has made a series of choices. Mindless undead are already out of the running when it comes to making choices, but what about sentient undead and compassion?
 
-most intelligent undead consider. In many cases, the event that animated a particular undead is such a transformative experience that it imprints the new undead in its image. And in almost every case, that event is generated from an evil impulse or action.
+Plainly, the choice to be compassionate is not something most intelligent undead consider. In many cases, the event that animated a particular undead is such a transformative experience that it imprints the new undead in its image. And in almost every case, that event is generated from an evil impulse or action.
 
-sequences of its actions? Yes, of course, but consider evil for evil’s sake—the ability to recognize that actions taken will cause horror, ruin, and death, but to take those actions anyway. Most intelligent undead retain enough memory of their former lives to know that their acts are horrendous. Some may even feel pangs of guilt, even going so far as to capriciously allow surviving victims to go free. This act becomes more likely if the undead is a feeder that has recently fed on its preferred morsel. However, when the hunger mounts again, as it must, the undead may curse its generosity, again seeking out those it previously allowed to escape.
+But is something truly evil if it doesn’t consider the consequences of its actions? Yes, of course, but consider evil for evil’s sake—the ability to recognize that actions taken will cause horror, ruin, and death, but to take those actions anyway. Most intelligent undead retain enough memory of their former lives to know that their acts are horrendous. Some may even feel pangs of guilt, even going so far as to capriciously allow surviving victims to go free. This act becomes more likely if the undead is a feeder that has recently fed on its preferred morsel. However, when the hunger mounts again, as it must, the undead may curse its generosity, again seeking out those it previously allowed to escape.
 
-Undead density is expressed in terms of the total Hit Dice of
+VARIANT RULE: INFLUENCING UNDEAD Victims may attempt to play upon the sympathy of certain intelligent undead, seeking leniency or freedom. If the would-be victim can verbally demonstrate some kinship with the undead assailant (recalling to the undead that it once breathed, was once also human, also had children at home, or demonstrating some other, more direct relationship), the victim gains a +4 circumstance bonus to influence the undead with a Diplomacy check. Most undead begin with a hostile attitude, but if a victim can change the attitude to indifferent or better, that undead may allow the victim and friends to go free, at the DM’s option. However, this grace period lasts only 10d10 minutes, after which the undead has a change of heart, regrets its leniency, and again seeks out its former prisoners. At this point, no further play on its sympathy is possible.
 
-An even higher undead density could grant greater turn resis-
+VARIANT RULE: UNDEAD DENSITY When too many undead are spawned (or gather on their own initiative), the concentration of undead within a given area rises. As the density increases, the influence of so many creatures suffused with negative energy can have real effects.
+
+Undead density is expressed in terms of the total Hit Dice of undead in a 100-foot-radius sphere (regardless of intervening walls or other barriers). If the total Hit Dice of undead in this area rises to 1,000 or higher, the saturation of negative energy effectively grants all undead in the area +4 turn resistance.
+
+An even higher undead density could grant greater turn resistance, but such density would be difficult to achieve due to space requirements and crowding.
 
 For other undead with the ability to “feel,” it is an easier burden to bear if they mentally detach themselves from their former lives. These undead cannot feel empathy for would-be victims because they no longer feel a kinship. To these undead, the living are now the prey, and the undead the predators. Just as wolves take down weak and old herd beasts, so too can undead prey upon the living, simply fulfilling their role in the “natural” order of life.
 
@@ -1080,51 +1092,51 @@ Living foes slain by your spell may rise as zombies.
 
 Benefit: You can alter a spell that deals damage to foes. Any living creature that could normally be raised as a zombie and that does not possess more than double your Hit Dice, when
 
-slain outright by a fell animated spell, rises as a zombie under your control at the beginning of your next action. Even if you kill several creatures with a single fell animated spell, you can’t create more Hit Dice of undead than twice your caster level. The standard rules for controlling undead (see animate dead, page 198 of the Player’s Handbook) apply to newly created undead gained through this metamagic feat. A fell animated spell uses up a spell slot three levels higher than the spell’s
+slain outright by a fell animated spell, rises as a zombie under your control at the beginning of your next action. Even if you kill several creatures with a single fell animated spell, you can’t create more Hit Dice of undead than twice your caster level. The standard rules for controlling undead (see animate dead, page 198 of the Player’s Handbook) apply to newly created undead gained through this metamagic feat. A fell animated spell uses up a spell slot three levels higher than the spell’s actual level.
 
-| actual level. | requisites and other information on grafts.) |
-| --- | --- |
-| FELL DRAIN [METAMAGIC] | HARDENED FLESH [GENERAL] |
+FELL DRAIN [METAMAGIC] Living foes damaged by your spell also gain a negative level.
 
-Living foes damaged by your spell also gain a negative level.
+Benefit: You can alter a spell that deals damage to foes so that any living creature that is dealt damage also gains a negative level. If the subject has at least as many negative levels as Hit Dice, it dies. Assuming the subject survives, the negative level disappears (without requiring a Fortitude save) after a number of hours equal to your caster level (maximum 15). A fell draining spell uses up a spell slot two levels higher than the spell’s actual level.
 
-Benefit: You can alter a spell that deals damage to foes so that any living creature that is dealt damage also gains a negative level. If the subject has at least as many negative levels as Hit Dice, it dies. Assuming the subject survives, the negative level disappears (without requiring a Fortitude save) after a number of hours equal to your caster level (maximum 15). A fell drain- HEIGHTEN TURNING [GENERAL] ing spell uses up a spell slot two levels higher than the spell’s actual level.
+## FELL FRIGHTEN [METAMAGIC]
 
-FELL FRIGHTEN [METAMAGIC] Benefit: When you turn or rebuke undead, you may choose Living foes damaged by your spell are also shaken.
+Living foes damaged by your spell are also shaken.
 
-Benefit: You can alter a spell that deals damage to foes so that any creature subject to fear effects and mind-affecting spells and abilities that is dealt damage also becomes shaken for 1 minute. If you’re not a cleric, you may choose a number no higher A fell frightening spell uses up a spell slot two levels higher than the spell’s actual level.
+Benefit: You can alter a spell that deals damage to foes so that any creature subject to fear effects and mind-affecting spells and abilities that is dealt damage also becomes shaken for 1 minute. A fell frightening spell uses up a spell slot two levels higher than the spell’s actual level.
 
 FELL WEAKEN [METAMAGIC] Living foes damaged by your spell are also weakened.
 
-Benefit: You can alter a spell that deals damage to foes so that IMPROVED ENERGY DRAIN any living creature that is dealt damage also takes a –4 penalty [MONSTROUS] to Strength for 1 minute. Strength penalties from multiple spells enhanced by the Fell Weakening feat do not stack. A fell Prerequisites: Cha 15, energy drain supernatural ability. weakening spell uses up a spell slot one level higher than the Benefits: Whenever you bestow a negative level upon a spell’s actual level.
+Benefit: You can alter a spell that deals damage to foes so that any living creature that is dealt damage also takes a –4 penalty to Strength for 1 minute. Strength penalties from multiple spells enhanced by the Fell Weakening feat do not stack. A fell weakening spell uses up a spell slot one level higher than the spell’s actual level.
 
 ## GHOST SCARRED [GENERAL]
 
-You are adept at fighting incorporeal undead. IMPROVED PARALYSIS [MONSTROUS]
+You are adept at fighting incorporeal undead.
 
 Prerequisite: Knowledge (religion) 8 ranks.
 
-Benefit: You gain a +2 insight bonus on attack rolls and Prerequisites: Undead type, paralysis special ability, weapon damage rolls against incorporeal undead. You also gain a +2 bonus on all saving throws made to resist the spells Benefit: When your natural attacks threaten to paralyze your or abilities of incorporeal undead.
+Benefit: You gain a +2 insight bonus on attack rolls and weapon damage rolls against incorporeal undead. You also gain a +2 bonus on all saving throws made to resist the spells or abilities of incorporeal undead.
 
-## GHOSTLY GRASP [MONSTROUS] IMPROVED TOUGHNESS [GENERAL]
+## GHOSTLY GRASP [MONSTROUS]
 
 You can handle corporeal objects even while incorporeal.
 
-Prerequisites: Cha 15, incorporeal subtype. Prerequisite: Base Fortitude save bonus +2.
+Prerequisites: Cha 15, incorporeal subtype.
 
-Benefit: You can wear, wield, and otherwise use corporeal Benefit: You gain a number of hit points equal to your current items as though you were not incorporeal.
+Benefit: You can wear, wield, and otherwise use corporeal items as though you were not incorporeal.
 
 Special: Without this feat, an incorporeal creature can only wear or wield items that have the ghost touch special ability.
 
-## GRAFT FLESH [GENERAL] IMPROVED TURN RESISTANCE
+## GRAFT FLESH [GENERAL]
 
-You can apply a certain type of grafts to other living creatures [MONSTROUS] or to yourself.
+You can apply a certain type of grafts to other living creatures or to yourself.
 
-Prerequisite: Heal 10 ranks. Prerequisite: Undead type.
+Prerequisite: Heal 10 ranks.
 
-Benefit: Choose a type of graft: aboleth, beholder, fiendish, Benefits: You are less easily affected by clerics or paladins illithid, undead, or yuan-ti. You must be an aboleth to choose aboleth grafts. You must be a fiend to choose fiendish grafts. You must be an illithid to choose illithid grafts. You must be a yuan-ti to choose yuan-ti grafts. There are no additional requirements for choosing beholder or undead grafts.
+Benefit: Choose a type of graft: aboleth, beholder, fiendish, illithid, undead, or yuan-ti. You must be an aboleth to choose aboleth grafts. You must be a fiend to choose fiendish grafts. You must be an illithid to choose illithid grafts. You must be a yuan-ti to choose yuan-ti grafts. There are no additional requirements for choosing beholder or undead grafts.
 
-You can create grafts of your chosen type and apply them to other living creatures or to yourself. Creating a graft takes 24 hours for each 1,000 gp in its price. To create a graft, you must spend 1/25 of the graft’s price in XP and use up raw materials costing half of this price. (See Chapter 5 of this book for pre-
+You can create grafts of your chosen type and apply them to other living creatures or to yourself. Creating a graft takes 24 hours for each 1,000 gp in its price. To create a graft, you must spend 1/25 of the graft’s price in XP and use up raw materials costing half of this price. (See Chapter 5 of this book for prerequisites and other information on grafts.)
+
+## HARDENED FLESH [GENERAL]
 
 Undead you raise or create can better handle themselves in a fight.
 
@@ -1132,31 +1144,47 @@ Prerequisite: Corpsecrafter.
 
 Benefit: Every undead you raise or create with any necromancy spell gains a +2 natural armor bonus to Armor Class.
 
+## HEIGHTEN TURNING [GENERAL]
+
 You can affect more powerful undead with your turning or rebuking attempts.
 
 Prerequisites: Cha 13, Extra Turning.
 
-a number no higher than your cleric level. Add that number to your turning check, while subtracting it from your turning damage roll.
+Benefit: When you turn or rebuke undead, you may choose a number no higher than your cleric level. Add that number to your turning check, while subtracting it from your turning damage roll.
 
-than your effective cleric level (for instance, a paladin could choose a number up to two less than his paladin level). If a prestige class increases your effective turning level, use your effective turning level.
+If you’re not a cleric, you may choose a number no higher than your effective cleric level (for instance, a paladin could choose a number up to two less than his paladin level). If a prestige class increases your effective turning level, use your effective turning level.
 
-You draw extra power from your energy-drained victims.
+## IMPROVED ENERGY DRAIN
 
-creature, you gain a +1 bonus on skill checks, ability checks, attack rolls, and saving throws for 1 hour.
+[MONSTROUS] You draw extra power from your energy-drained victims.
+
+Prerequisites: Cha 15, energy drain supernatural ability.
+
+Benefits: Whenever you bestow a negative level upon a creature, you gain a +1 bonus on skill checks, ability checks, attack rolls, and saving throws for 1 hour.
+
+## IMPROVED PARALYSIS [MONSTROUS]
 
 You are better at paralyzing your victims.
 
-Ability Focus (paralysis).
+Prerequisites: Undead type, paralysis special ability, Ability Focus (paralysis).
 
-foe, add a +4 bonus to the save DC.
+Benefit: When your natural attacks threaten to paralyze your foe, add a +4 bonus to the save DC.
+
+## IMPROVED TOUGHNESS [GENERAL]
 
 You are significantly tougher than normal.
 
-Hit Dice. Each time you gain a Hit Die (such as by gaining a level), you gain 1 additional hit point. If you lose a Hit Die (such as by losing a level), you lose 1 hit point permanently.
+Prerequisite: Base Fortitude save bonus +2.
 
-You have a better than normal chance to resist turning.
+Benefit: You gain a number of hit points equal to your current Hit Dice. Each time you gain a Hit Die (such as by gaining a level), you gain 1 additional hit point. If you lose a Hit Die (such as by losing a level), you lose 1 hit point permanently.
 
-than you normally would be (see Turn or Rebuke Undead, page 159 of the Player’s Handbook). When resolving a turn, rebuke,
+## IMPROVED TURN RESISTANCE
+
+[MONSTROUS] You have a better than normal chance to resist turning.
+
+Prerequisite: Undead type.
+
+Benefits: You are less easily affected by clerics or paladins than you normally would be (see Turn or Rebuke Undead, page 159 of the Player’s Handbook). When resolving a turn, rebuke,
 
 command, or bolster attempt, add +4 to your character level (monster Hit Dice plus class levels) to determine your Hit Dice for turn, rebuke, command, and bolster attempts. For example, a 4 HD wight with this feat is treated as an 8 HD undead for the purpose of turn, rebuke, command, and bolster attempts, even though it is a 4 HD creature for any other purpose. A vampire that already has +4 turn resistance adds an additional +4 with this feat, for a total of +8.
 
@@ -1836,7 +1864,7 @@ Damage Reduction: A mummy gains damage reduction as it advances in level, as not
 
 Automatic Languages: Common. Once humanoids themselves, mummies remember the languages of their own former existence. Mummies often study rare or exotic languages to preserve their connection to an ancient past.
 
-Favored Class: Mummy. The best multiclass choice for a mummy is fighter, though sorcerer and cleric can also be interesting choices. A unique mummy paladin or bard could VAMPIRE be an intriguing character.
+Favored Class: Mummy. The best multiclass choice for a mummy is fighter, though sorcerer and cleric can also be interesting choices. A unique mummy paladin or bard could be an intriguing character.
 
 Class Skills The mummy’s class skills (and the key ability for each skill) are Hide (Dex), Listen (Wis), Move Silently (Dex), and Spot (Wis).
 
@@ -1870,21 +1898,15 @@ Slam: A mummy has a slam attack that is a natural weapon dealing the indicated d
 
 Mummy Rot (Su): Starting at 5th level, once per day a mummy can infect a creature hit by its slam attack with mummy rot. At 8th level it can do this three times per day, and at 12th level every one of its slam attacks can bring about the disease if the mummy wishes. Mummy rot is a supernatural disease—Fortitude save DC 10 + 1/2 mummy’s HD from class levels + mummy’s Cha modifier, incubation period 1 minute; damage 1d6 Con and 1d6 Cha.
 
-ter attempting to cast any conjuration (healing) spell on a creature afflicted with mummy rot must succeed on a DC 20 caster level check, or the spell has no effect on the afflicted character.
+Unlike normal diseases, mummy rot persists until the victim reaches Constitution 0 (and dies) or is cured as described below. Mummy rot is a powerful curse, not a natural disease. A character attempting to cast any conjuration (healing) spell on a creature afflicted with mummy rot must succeed on a DC 20 caster level check, or the spell has no effect on the afflicted character.
 
-To eliminate mummy rot, the curse must first be broken with break enchantment or remove curse (requiring a DC 20 caster level
-
-mummy rot can be magically cured as any normal disease.
+To eliminate mummy rot, the curse must first be broken with break enchantment or remove curse (requiring a DC 20 caster level check for either spell), after which a caster level check is no longer necessary to cast healing spells on the victim, and the mummy rot can be magically cured as any normal disease.
 
 An afflicted creature that dies of mummy rot shrivels away into sand and dust that blow away into nothing at the first wind.
 
 Despair (Su): A mummy of 10th level or higher causes fear in any creature that views it. Such a creature must succeed on a Will save (DC 10 + 1/2 mummy’s HD from class levels + mummy’s Cha modifier) or be paralyzed with fear for 1d4 rounds. Whether or not the save is successful, that creature cannot be affected again by that mummy’s despair ability for 24 hours.
 
-Unlike normal diseases, mummy rot persists until the victim reaches Constitution 0 (and dies) or is cured as described below. Mummy rot is a powerful curse, not a natural disease. A charac-
-
-check for either spell), after which a caster level check is no longer necessary to cast healing spells on the victim, and the
-
-## SPAWN
+## VAMPIRE SPAWN
 
 Forever anchored to their unholy graves, the nocturnal predators known as vampire spawn scheme for power. They tend toward decadence, believing themselves superior to other living (or undead) creatures.
 
@@ -2007,15 +2029,15 @@ Gaseous Form (Su): As a standard action, a vampire spawn can assume gaseous form
 
 Domination (Su): A vampire spawn can crush an opponent’s will just by looking into his or her eyes. This effect is similar to a gaze attack, except that the vampire spawn must use a standard action, and those merely looking at it are not affected. Anyone the vampire spawn targets must succeed on a Will save (DC 10 + 1/2 vampire spawn’s HD from class levels + vampire spawn’s Cha modifier) or fall instantly under the vampire spawn’s influence as though by a dominate person spell (caster level 12th). The ability has a range of 30 feet.
 
-Energy Drain (Su): Living creatures hit by a vampire spawn’s slam attack gain one negative level. The Fortitude save to remove Racial a negative level is DC 10 + 1/2 vampire spawn’s HD from class levels + vampire spawn’s Cha modifier. For each such negative level bestowed, a vampire spawn gains 5 temporary hit points that last for up to 1 hour.
+Energy Drain (Su): Living creatures hit by a vampire spawn’s slam attack gain one negative level. The Fortitude save to remove a negative level is DC 10 + 1/2 vampire spawn’s HD from class levels + vampire spawn’s Cha modifier. For each such negative level bestowed, a vampire spawn gains 5 temporary hit points that last for up to 1 hour.
 
 ## WIGHT
 
 The wight is an undead creature given a semblance of life through sheer violence and hatred. It is spiteful and cruel, seeking only to destroy all living creatures. Even those rare few that overcome their pure hatred of all living things remain jealous of such creatures.
 
-Adventures: Wights prefer lurking in places that reek with death, though some leave such lairs to seek out additional victims. Those that are less murderous might seek adventure as a way of righting the scales for the evil they have done in the past, or as Class vengeance against those that put them in this form.
+Adventures: Wights prefer lurking in places that reek with death, though some leave such lairs to seek out additional victims. Those that are less murderous might seek adventure as a way of righting the scales for the evil they have done in the past, or as vengeance against those that put them in this form.
 
-Characteristics: Wights are strong of will and personality. Though hateful and violent, they are much more disciplined than other undead creatures that share these tendencies, such as mohrgs. They are naturally stealthy, making them good scouts or assassins. Class
+Characteristics: Wights are strong of will and personality. Though hateful and violent, they are much more disciplined than other undead creatures that share these tendencies, such as mohrgs. They are naturally stealthy, making them good scouts or assassins.
 
 Alignment: Wights are traditionally lawful evil, though this restriction can be relaxed in a campaign that features undead player characters. Even so, most wights lean strongly toward evil. Good-aligned wights are exceedingly rare, and even neutral wights are rare.
 
@@ -2025,7 +2047,7 @@ Background: Some wights are cursed to walk the earth because of their violent an
 
 Races: Wights are most often former humans or members of evil humanoid races (such as hobgoblins or orcs). Some
 
-Table 2–7: The Wight
+Table 2–7: The Wight particularly vile dwarves become wights, but other races only rarely are so cursed. Of course, any humanoid can become a wight through the actions of another wight.
 
 | Level | Hit Base<br>Dice | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Skill<br>Points |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2038,13 +2060,11 @@ Table 2–7: The Wight
 | 7th | 4d12 | +2 | +1 | +1 | +4 | 4 + Int mod |
 | 8th | 4d12 | +2 | +1 | +1 | +4 | — |
 
-particularly vile dwarves become wights, but other races only rarely are so cursed. Of course, any humanoid can become a wight through the actions of another wight.
-
 Other Undead Classes: Wights get along well with mummies, since these sorts of undead share a level of discipline. They respect the cunning of ghouls, and the mohrgs’ all-consuming hatred of living things, but in general find both of those creatures too savage. They see vampire spawn as embarrassing poseurs, trying far too hard to pass themselves off as living beings.
 
 Role: A wight is a competent combatant, though its strengths lie in stealth and patience. A wight can make an excellent group leader, assuming the others in the group can put up with its cold, festering hatred.
 
-Traits
+Racial Traits
 
 Starting Ability Score Adjustments: +2 Dex, Con —. Wights are agile and sneaky. As an undead creature, a wight does not have a Constitution score.
 
@@ -2058,13 +2078,13 @@ Automatic Languages: Common. Once humanoids themselves, wights remember the lang
 
 Favored Class: Wight. The best multiclass choice for a wight is rogue.
 
-Skills The wight’s class skills (and the key ability for each skill) are Hide (Dex), Listen (Wis), Move Silently (Dex), and Spot (Wis).
+Class Skills The wight’s class skills (and the key ability for each skill) are Hide (Dex), Listen (Wis), Move Silently (Dex), and Spot (Wis).
 
 Skill Points at 1st Level: (4 + Int modifier) × 4.
 
 Skill Points at Each Additional Hit Die: 4 + Int modifier.
 
-Features All the following are class features of the wight monster class.
+Class Features All the following are class features of the wight monster class.
 
 Weapon and Armor Proficiency: Wights are proficient with all simple weapons, but not with armor or shields.
 
@@ -12864,31 +12884,27 @@ the hunt instead of attacking the PCs in the house, go to encounter E.
 
 If Tarus has decided to attack the PCs during the hunt, he brings them outside after they have had their afterdinner drinks in the living room. He calls for Lennel to bring him a shortbow and the groundskeeper bring him his dogs.
 
-He then invites the PCs to follow him to a new deer Creatures: Tarus, Praslin, Kantos, and three werepath he located just before dinner. If the PCs hesitate, he chides them and offers to make it interesting, D Tarus Bargden: hp 60; see Appendix for betting 1,000 gold coins that he can bring down a deer before anyone else in the group, provided that weapons D Praslin: hp 42; see Appendix for statistics. and not magic are used for the kill. Of course, Tarus has D Kantos: hp 39; see Appendix for statistics. no intention of paying this bet, since he plans to D Werewolves (3): hp 20; see Monster Manual, murder the PCs before any real hunting occurs.
+He then invites the PCs to follow him to a new deer path he located just before dinner. If the PCs hesitate, he chides them and offers to make it interesting, betting 1,000 gold coins that he can bring down a deer before anyone else in the group, provided that weapons and not magic are used for the kill. Of course, Tarus has no intention of paying this bet, since he plans to murder the PCs before any real hunting occurs.
 
-VAMPIRE TACTICS Gaseous Form: Assuming gaseous form is Tarus has been a vampire for more than a year now and is practiced in using all of his vampire powers. Praslin and Kantos became vampires more recently and are weaker than Tarus, but they are still quite competent. In combat, all three of them make good use of the following vampire abilities.
+Creatures: Tarus, Praslin, Kantos, and three werewolves accompany the PCs on the hunt. D Tarus Bargden: hp 60; see Appendix for statistics. D Praslin: hp 42; see Appendix for statistics. D Kantos: hp 39; see Appendix for statistics. D Werewolves (3): hp 20; see Monster Manual, page 175.
 
-Wisdom Drain Aura: Each of the three psychic vampires can use this ability to drain 1 point of Wisdom per round from all living creatures within 10 feet. Tarus initiates combat in the mansion (area F2) by taking a standard action to activate this ability, then breaking open one of the cyst-pots as a move action if one is adjacent to him. This technique frees Fast Healing: Lophar taught Tarus that returning one of the skulking cysts right away, so that it doesn’t have to waste time freeing itself. Praslin and Kantos are less effective with their Wisdom drain auras, so they may use different attacks in the first round as the circumstances merit. However, they understand that their combined auras can quickly leave almost any creature a catatonic mess.
+VAMPIRE TACTICS Tarus has been a vampire for more than a year now and is practiced in using all of his vampire powers. Praslin and Kantos became vampires more recently and are weaker than Tarus, but they are still quite competent. In combat, all three of them make good use of the following vampire abilities.
 
-Wisdom Drain Slam: A psychic vampire’s slam attack drains 1d6 points of Wisdom from any target hit by it (no saving throw). Tarus prefers to attack clerics with this ability because the effect can prevent them from using their most powerful spells. Praslin prefers to rely on his spells and Kantos on his longsword, but Kantos might well switch to a Slam: Because all three vampires have natural slam attack if he finds his sword ineffective.
+Wisdom Drain Aura: Each of the three psychic vampires can use this ability to drain 1 point of Wisdom per round from all living creatures within 10 feet. Tarus initiates combat in the mansion (area F2) by taking a standard action to activate this ability, then breaking open one of the cyst-pots as a move action if one is adjacent to him. This technique frees one of the skulking cysts right away, so that it doesn’t have to waste time freeing itself. Praslin and Kantos are less effective with their Wisdom drain auras, so they may use different attacks in the first round as the circumstances merit. However, they understand that their combined auras can quickly leave almost any creature a catatonic mess.
 
-Dominate: This ability is best used against a fighter or rogue, who can then be directed to take out one of the PC spellcasters, or possibly even to flank another PC with Praslin, Tarus, or Kantos. Tarus and Praslin are the only ones likely to use this ability unless a potential target has suffered from Readied Casting: Praslin prefers to ready an cumulative Wisdom drain effects.
+Wisdom Drain Slam: A psychic vampire’s slam attack drains 1d6 points of Wisdom from any target hit by it (no saving throw). Tarus prefers to attack clerics with this ability because the effect can prevent them from using their most powerful spells. Praslin prefers to rely on his spells and Kantos on his longsword, but Kantos might well switch to a slam attack if he finds his sword ineffective.
+
+Dominate: This ability is best used against a fighter or rogue, who can then be directed to take out one of the PC spellcasters, or possibly even to flank another PC with Praslin, Tarus, or Kantos. Tarus and Praslin are the only ones likely to use this ability unless a potential target has suffered from cumulative Wisdom drain effects.
 
 Damage Reduction: Though damage reduction 10/silver and magic is probably not significant to a party of 10th-level adventurers, it does make the vampires all but immune to most normal weapons, as well as a good number of magic ones.
 
-wolves accompany the PCs on the hunt.
+Gaseous Form: Assuming gaseous form is Tarus’s favorite way to escape danger, and since the fire is burning low in the fireplace, he can easily use this ability to escape through the chimney to room F14, F15, or even the grounds around the manor house. This ability coupled with his fast healing makes him quite difficult to catch. Praslin and Kantos are under orders to fight until destroyed, so they continue holding off the PCs even if Tarus flees. Like any other vampire, however, they automatically assume gaseous form and retreat to their coffins if reduced to 0 or fewer hit points.
 
-statistics.
+Fast Healing: Lophar taught Tarus that returning to fight another day is always better than dying while making a foolish stand. With fast healing 5, Tarus can afford to retreat for a few minutes until he is once again at full hit points, then stalk the PCs as they work their way through his home or try to get back to town. He prefers not to be forced into gaseous form by severe damage, since the healing process leaves him vulnerable in his coffin, so he normally takes gaseous form on his own turn if reduced to fewer than half his normal hit points. As mentioned above, Tarus has commanded Praslin and Kantos to stay and fight, even if he retreats.
 
-page 175.
+Slam: Because all three vampires have natural slam attacks, all of them can make attacks of opportunity even when they appear unarmed. Tarus and Praslin take advantage of this ability by keeping enemy spellcasters within reach, so that they can take full advantage of attacks of opportunity provoked by spellcasting.
 
-Tarus’s favorite way to escape danger, and since the fire is burning low in the fireplace, he can easily use this ability to escape through the chimney to room F14, F15, or even the grounds around the manor house. This ability coupled with his fast healing makes him quite difficult to catch. Praslin and Kantos are under orders to fight until destroyed, so they continue holding off the PCs even if Tarus flees. Like any other vampire, however, they automatically assume gaseous form and retreat to their coffins if reduced to 0 or fewer hit points.
-
-to fight another day is always better than dying while making a foolish stand. With fast healing 5, Tarus can afford to retreat for a few minutes until he is once again at full hit points, then stalk the PCs as they work their way through his home or try to get back to town. He prefers not to be forced into gaseous form by severe damage, since the healing process leaves him vulnerable in his coffin, so he normally takes gaseous form on his own turn if reduced to fewer than half his normal hit points. As mentioned above, Tarus has commanded Praslin and Kantos to stay and fight, even if he retreats.
-
-slam attacks, all of them can make attacks of opportunity even when they appear unarmed. Tarus and Praslin take advantage of this ability by keeping enemy spellcasters within reach, so that they can take full advantage of attacks of opportunity provoked by spellcasting.
-
-action to attack an enemy mage or a spell-happy cleric, hoping to disrupt a spell by dealing damage. This technique coupled with his predilection for staying close to enemy spellcasters and making slam attacks of opportunity gives him a good chance to thwart an enemy’s attacks every round.
+Readied Casting: Praslin prefers to ready an action to attack an enemy mage or a spell-happy cleric, hoping to disrupt a spell by dealing damage. This technique coupled with his predilection for staying close to enemy spellcasters and making slam attacks of opportunity gives him a good chance to thwart an enemy’s attacks every round.
 
 E1. DEATH ON THE TRAIL If the PCs still refuse the hunt, Tarus expresses his disappointment that the heroes can’t live up to their reputations. He orders his groundskeeper to bring their horses if they rode to the mansion and dismisses them from his presence. A great stone fireplace occupies most of this cham-
 
@@ -13068,9 +13084,7 @@ Blood Drain (Ex): Tarus can suck blood from a living victim with his fangs by ma
 
 Children of the Night (Su): Once per day, Tarus can call forth 1d6+1 rat swarms, 1d4+1 bat swarms, or a pack of 3d6 wolves as a standard action. These creatures arrive in 2d6 rounds and serve him for 1 hour.
 
-Create Spawn (Su): A humanoid or monstrous humanoid slain by Tarus’s energy drain rises as a vampire spawn (see Monster Manual, page 253) 1d4 days after burial. If Tarus instead drains the victim’s Constitution to 0 or lower, the victim returns as a spawn if it had 4 or fewer HD and as a vampire if it had 5 or more HD. In either case, the new vampire or spawn is under Tarus’s command and remains enslaved until its master’s destruction. At any given time, Tarus may have enslaved spawn totaling no more than 16 HD; any spawn he creates that would exceed this limit are created as free-willed vampires or vampire spawn. A vampire that is enslaved may create and enslave spawn of its own, so a master vampire can control a number of lesser vampires in this fashion. Tarus may voluntarily
-
-free an enslaved spawn in order to enslave a new spawn, but once freed, a vampire or vampire spawn cannot be enslaved again.
+Create Spawn (Su): A humanoid or monstrous humanoid slain by Tarus’s energy drain rises as a vampire spawn (see Monster Manual, page 253) 1d4 days after burial. If Tarus instead drains the victim’s Constitution to 0 or lower, the victim returns as a spawn if it had 4 or fewer HD and as a vampire if it had 5 or more HD. In either case, the new vampire or spawn is under Tarus’s command and remains enslaved until its master’s destruction. At any given time, Tarus may have enslaved spawn totaling no more than 16 HD; any spawn he creates that would exceed this limit are created as free-willed vampires or vampire spawn. A vampire that is enslaved may create and enslave spawn of its own, so a master vampire can control a number of lesser vampires in this fashion. Tarus may voluntarily free an enslaved spawn in order to enslave a new spawn, but once freed, a vampire or vampire spawn cannot be enslaved again.
 
 Dominate (Su): Tarus can crush an opponent’s will just by looking into his or her eyes. This ability is similar to a gaze attack, except that he must use a standard action, and those merely looking at him are not affected. Anyone Tarus targets must succeed on a DC 20 Will save or fall instantly under his influence as though by a dominate person spell (caster level 12th). The ability has a range of 30 feet.
 
@@ -13118,13 +13132,13 @@ gains the natural weapons and extraordinary special attacks of his new form. He 
 
 Evasion (Ex): If Kantos is exposed to any effect that normally allows him to attempt a Reflex saving throw for half damage, he takes no damage with a successful saving throw.
 
-Fast Healing (Ex): Kantos heals 5 points of damage each round so long as he has at least 1 hit point. If reduced to 0 hit points in combat, he automatically Skills and Feats: Bluff +14, Concentration +9, Hide assumes gaseous form and attempts to escape. He must reach his coffin home within 2 hours or be utterly destroyed. (He can travel up to 9 miles in 2 hours.) Any additional damage dealt to Kantos while he is in gaseous form has no effect. Once at rest in his coffin, he is helpless. He regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
+Fast Healing (Ex): Kantos heals 5 points of damage each round so long as he has at least 1 hit point. If reduced to 0 hit points in combat, he automatically assumes gaseous form and attempts to escape. He must reach his coffin home within 2 hours or be utterly destroyed. (He can travel up to 9 miles in 2 hours.) Any additional damage dealt to Kantos while he is in gaseous form has no effect. Once at rest in his coffin, he is helpless. He regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
 
-Gaseous Form (Su): As a standard action, Kantos Blood Drain (Ex): Praslin can suck blood from a can assume gaseous form at will as the spell (caster level 5th), but he can remain gaseous indefinitely and has a fly speed of 20 feet with perfect maneuverability.
+Gaseous Form (Su): As a standard action, Kantos can assume gaseous form at will as the spell (caster level 5th), but he can remain gaseous indefinitely and has a fly speed of 20 feet with perfect maneuverability.
 
 Spider Climb (Ex): Kantos can climb sheer surfaces as though with a spider climb spell.
 
-Trapfinding (Ex): Kantos can find, disarm, or Children of the Night (Su): Once per day, bypass traps with a DC of 20 or higher. He can use the Search skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If his Disable Device result exceeds the trap’s DC by 10 or more, he discovers how to bypass the Create Spawn (Su): A humanoid or monstrous trap without triggering or disarming it.
+Trapfinding (Ex): Kantos can find, disarm, or bypass traps with a DC of 20 or higher. He can use the Search skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If his Disable Device result exceeds the trap’s DC by 10 or more, he discovers how to bypass the trap without triggering or disarming it.
 
 Turn Resistance (Ex): Kantos is treated as a 10- HD undead for the purpose of turn, rebuke, command, or bolster attempts.
 
@@ -13132,43 +13146,45 @@ Undead Traits: Kantos is immune to mind-affecting effects, poison, sleep effects
 
 Possessions: +2 studded leather armor, +1 longsword, light crossbow, gauntlets of ogre power +2, potion of inflict moderate wounds, 375 gp.
 
-D Praslin: Male human psychic vampire sorcerer Dominate (Su): Praslin can crush an opponent’s 6; CR 8; Medium undead (augmented humanoid); HD 6d12+3; hp 42; Init +8; Spd 30 ft.; AC 22, touch 15, flatfooted 18; Base Atk +3; Grp +5; Atk or Full Atk +6 melee
+D Praslin: Male human psychic vampire sorcerer 6; CR 8; Medium undead (augmented humanoid); HD 6d12+3; hp 42; Init +8; Spd 30 ft.; AC 22, touch 15, flatfooted 18; Base Atk +3; Grp +5; Atk or Full Atk +6 melee
 
 (1d6+3 plus 1d6 Wis, slam) or +8 ranged (1d8/19–20, masterwork light crossbow); SA blood drain, children of the night, create spawn, dominate, energy drain, Wisdom drain; SQ alternate form, damage reduction 10/silver and magic, darkvision 60 ft., fast healing 5, gaseous form, resistances (cold 10, electricity 10), spider climb, turn resistance 4, undead traits; AL NE; SV Fort +5, Ref +9, Will +8; Str 14, Dex 18, Con —, Int 15, Wis 14, Cha 20.
 
-+12, Knowledge (arcana) +10, Knowledge (dungeoneering) +3, Knowledge (history) +3, Knowledge (local) +3, Knowledge (nobility and royalty) +3, Listen +12, Move Silently +12, Search +10, Sense Motive +10, Spellcraft +13, Spot +14, Survival +3; AlertnessB, Combat Casting, Combat ReflexesB, DodgeB, Great Fortitude, Improved InitiativeB, Lightning ReflexesB, Toughness, Weapon Focus (slam).
+Skills and Feats: Bluff +14, Concentration +9, Hide +12, Knowledge (arcana) +10, Knowledge (dungeoneering) +3, Knowledge (history) +3, Knowledge (local) +3, Knowledge (nobility and royalty) +3, Listen +12, Move Silently +12, Search +10, Sense Motive +10, Spellcraft +13, Spot +14, Survival +3; AlertnessB, Combat Casting, Combat ReflexesB, DodgeB, Great Fortitude, Improved InitiativeB, Lightning ReflexesB, Toughness, Weapon Focus (slam).
 
-living victim with his fangs by making a successful grapple check. If he pins the foe, he drains blood, dealing 1d4 points of Constitution drain each round the pin is maintained. On each successful attack, he gains 5 temporary hit points.
+Blood Drain (Ex): Praslin can suck blood from a living victim with his fangs by making a successful grapple check. If he pins the foe, he drains blood, dealing 1d4 points of Constitution drain each round the pin is maintained. On each successful attack, he gains 5 temporary hit points.
 
-Praslin can call forth 1d6+1 rat swarms, 1d4+1 bat swarms, or a pack of 3d6 wolves as a standard action. These creatures arrive in 2d6 rounds and serve him for 1 hour.
+Children of the Night (Su): Once per day, Praslin can call forth 1d6+1 rat swarms, 1d4+1 bat swarms, or a pack of 3d6 wolves as a standard action. These creatures arrive in 2d6 rounds and serve him for 1 hour.
 
-humanoid slain by Praslin’s energy drain rises as a vampire spawn (see Monster Manual, page 253) 1d4 days after burial. If Praslin instead drains the victim’s Constitution to 0 or lower, the victim returns as a spawn if it had 4 or fewer HD and as a vampire if it had 5 or more HD. In either case, the new vampire or spawn is under Praslin’s command and remains enslaved until its master’s destruction. At any given time, Praslin may have enslaved spawn totaling no more than 12 HD; any spawn he creates that would exceed this limit are created as free-willed vampires or vampire spawn. A vampire that is enslaved may create and enslave spawn of its own, so a master vampire can control a number of lesser vampires in this fashion. Praslin may voluntarily free an enslaved spawn in order to enslave a new spawn, but once freed, a vampire or vampire spawn cannot be enslaved again.
+Create Spawn (Su): A humanoid or monstrous humanoid slain by Praslin’s energy drain rises as a vampire spawn (see Monster Manual, page 253) 1d4 days after burial. If Praslin instead drains the victim’s Constitution to 0 or lower, the victim returns as a spawn if it had 4 or fewer HD and as a vampire if it had 5 or more HD. In either case, the new vampire or spawn is under Praslin’s command and remains enslaved until its master’s destruction. At any given time, Praslin may have enslaved spawn totaling no more than 12 HD; any spawn he creates that would exceed this limit are created as free-willed vampires or vampire spawn. A vampire that is enslaved may create and enslave spawn of its own, so a master vampire can control a number of lesser vampires in this fashion. Praslin may voluntarily free an enslaved spawn in order to enslave a new spawn, but once freed, a vampire or vampire spawn cannot be enslaved again.
 
-will just by looking into his or her eyes. This ability is similar to a gaze attack, except that he must use a standard action, and those merely looking at him are not
+Dominate (Su): Praslin can crush an opponent’s will just by looking into his or her eyes. This ability is similar to a gaze attack, except that he must use a standard action, and those merely looking at him are not
 
-affected. Anyone Kantos targets must succeed on a DC Spider Climb (Ex): Praslin can climb sheer 18 Will save or fall instantly under his influence as though by a dominate person spell (caster level 12th). The Turn Resistance (Ex): Praslin is treated as a 10- ability has a range of 30 feet.
+affected. Anyone Kantos targets must succeed on a DC 18 Will save or fall instantly under his influence as though by a dominate person spell (caster level 12th). The ability has a range of 30 feet.
 
-Energy Drain (Su): A living creature hit by Praslin’s slam attack gains two negative levels. For each negative Undead Traits: Praslin is immune to mind-affectlevel bestowed, Praslin gains 5 temporary hit points. Praslin can use his energy drain ability once per round.
+Energy Drain (Su): A living creature hit by Praslin’s slam attack gains two negative levels. For each negative level bestowed, Praslin gains 5 temporary hit points. Praslin can use his energy drain ability once per round.
 
 Wisdom Drain (Su): Slam, 1d6 Wis; see Libris Mortis.
 
-Alternate Form (Su): Praslin can assume the shape of a bat, dire bat, wolf, or dire wolf as a standard action. This ability is similar to a polymorph spell (caster level 12th), except that he does not regain hit points for changing form and must choose from among the forms mentioned here. While in his alternate form, he loses Sorcerer Spells Known (6/8*/6/4 per day; caster level his natural slam attack and dominate ability, but he gains the natural weapons and extraordinary special attacks of his new form. He can remain in that form until he assumes another or until the next sunrise.
+Alternate Form (Su): Praslin can assume the shape of a bat, dire bat, wolf, or dire wolf as a standard action. This ability is similar to a polymorph spell (caster level 12th), except that he does not regain hit points for changing form and must choose from among the forms mentioned here. While in his alternate form, he loses his natural slam attack and dominate ability, but he gains the natural weapons and extraordinary special attacks of his new form. He can remain in that form until he assumes another or until the next sunrise.
 
-Fast Healing (Ex): Praslin heals 5 points of damage each round so long as he has at least 1 hit point. *Praslin normally casts mage armor well in advance If reduced to 0 hit points in combat, he automatically assumes gaseous form and attempts to escape. He must reach his coffin home within 2 hours or be utterly Possessions: Bracers of armor +1, ring of protection +1, destroyed. (He can travel up to 9 miles in 2 hours.) Any additional damage dealt to Praslin while he is in gaseous form has no effect. Once at rest in his coffin, he is helpless. He regains 1 hit point after 1 hour, then is ABOUT THE AUTHOR no longer helpless and resumes healing at the rate of 5 hit points per round.
+Fast Healing (Ex): Praslin heals 5 points of damage each round so long as he has at least 1 hit point. If reduced to 0 hit points in combat, he automatically assumes gaseous form and attempts to escape. He must reach his coffin home within 2 hours or be utterly destroyed. (He can travel up to 9 miles in 2 hours.) Any additional damage dealt to Praslin while he is in gaseous form has no effect. Once at rest in his coffin, he is helpless. He regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
 
 Gaseous Form (Su): As a standard action, Praslin can assume gaseous form at will as the spell (caster level 5th), but he can remain gaseous indefinitely and has a fly speed of 20 feet with perfect maneuverability.
 
-surfaces as though with a spider climb spell.
+Spider Climb (Ex): Praslin can climb sheer surfaces as though with a spider climb spell.
 
-HD undead for the purpose of turn, rebuke, command, or bolster attempts.
+Turn Resistance (Ex): Praslin is treated as a 10- HD undead for the purpose of turn, rebuke, command, or bolster attempts.
 
-ing effects, poison, sleep effects, paralysis, stunning, disease, death effects, and any effect that requires a Fortitude save unless it also works on objects or is harmless. He is not subject to critical hits, nonlethal damage, ability damage to his physical ability scores, ability drain, energy drain, fatigue, exhaustion, or death from massive damage. He cannot be raised, and resurrection works only if he is willing. He has darkvision out to 60 feet.
+Undead Traits: Praslin is immune to mind-affecting effects, poison, sleep effects, paralysis, stunning, disease, death effects, and any effect that requires a Fortitude save unless it also works on objects or is harmless. He is not subject to critical hits, nonlethal damage, ability damage to his physical ability scores, ability drain, energy drain, fatigue, exhaustion, or death from massive damage. He cannot be raised, and resurrection works only if he is willing. He has darkvision out to 60 feet.
 
-6th): 0—dancing lights, detect magic, disrupt undead, mage hand, mending, open/close, read magic; 1st—charm person (DC 16), identify, mage armor, magic missile; 2nd—flaming sphere (DC 17), Melf’s acid arrow (+7 ranged touch); 3rd— vampiric touch (+5 melee touch).
+Sorcerer Spells Known (6/8*/6/4 per day; caster level 6th): 0—dancing lights, detect magic, disrupt undead, mage hand, mending, open/close, read magic; 1st—charm person (DC 16), identify, mage armor, magic missile; 2nd—flaming sphere (DC 17), Melf’s acid arrow (+7 ranged touch); 3rd— vampiric touch (+5 melee touch).
 
-of any expected hostile encounter, so he has only seven 1st-level spell slots available per day.
+*Praslin normally casts mage armor well in advance of any expected hostile encounter, so he has only seven 1st-level spell slots available per day.
 
-cloak of resistance +1, wand of darkness (40 charges), scroll of stone shape, scroll of solid fog, 86 gp.
+Possessions: Bracers of armor +1, ring of protection +1, cloak of resistance +1, wand of darkness (40 charges), scroll of stone shape, scroll of solid fog, 86 gp.
+
+# ABOUT THE AUTHOR
 
 Sean K Reynolds is a freelance game designer living in Encinitas, California. His D&D credits include the Monster Manual, the FORGOTTEN REALMS Campaign Setting, and Savage Species. You can find more game material at Sean’s website http://www.seankreynolds.com.
 

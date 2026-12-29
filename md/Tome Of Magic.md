@@ -28,9 +28,9 @@ The prospect of assimilating new forms of magic into your campaign might seem da
 
 Unlike the relatively common magic of wizards, sorcerers, druids, and clerics, each new form of magic presented in this book is a secret undiscovered by most people. Thus, you can adopt one or all of them on the sly. The PCs might find a book in a treasure hoard or a hidden library that describes a new
 
-form of magic, or they might discover tantalizing hints about it in a mural on the walls of a ruin. Alternatively, they might face a monster that utilizes one of the new forms of magic, or find a magic item related to it. Better still, the PCs could meet a new NPC who practices the magic in question so that they can see it in action before they know much about it. You As with any new game element, you should consult your can even subtly work the magic types into the history of your campaign world—great heroes and villains of legend might have been practitioners, but history ascribed their powers to normal spellcasting or magic items.
+form of magic, or they might discover tantalizing hints about it in a mural on the walls of a ruin. Alternatively, they might face a monster that utilizes one of the new forms of magic, or find a magic item related to it. Better still, the PCs could meet a new NPC who practices the magic in question so that they can see it in action before they know much about it. You can even subtly work the magic types into the history of your campaign world—great heroes and villains of legend might have been practitioners, but history ascribed their powers to normal spellcasting or magic items.
 
-You can also take a more direct route and introduce the For more specific ideas about how your character can new magic types by allowing players to create new characters using the material presented in this book or add levels in these classes to existing characters. Indeed, giving the players the opportunity to create unique PCs and to have characters who possess more knowledge about the magic types than most NPCs do allows them to feel accomplished and powerful. In addition, being the ones “in the know” gives the players WHAT YOU NEED TO PLAY ownership over these concepts.
+You can also take a more direct route and introduce the new magic types by allowing players to create new characters using the material presented in this book or add levels in these classes to existing characters. Indeed, giving the players the opportunity to create unique PCs and to have characters who possess more knowledge about the magic types than most NPCs do allows them to feel accomplished and powerful. In addition, being the ones “in the know” gives the players ownership over these concepts.
 
 For more specific ideas about incorporating these new forms of magic into your game, check out the beginning of each chapter.
 
@@ -42,13 +42,13 @@ You can get a lot of use from this product as a player. By creating a character 
 
 The Miniatures Handbook introduced the concept of a new action type: the swift action. Likewise, the Expanded Psionics Handbook introduced another new action type: the immediate action. Some of the class features, feats, granted abilities of vestiges, shadow magic mysteries, and truename magic utterances described in Tome of Magic use these concepts. A description of how they work follows.
 
-Swift Actions: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. You can take a swift action any time you would normally be allowed to take a free action. Since swift actions usually involve magic or psionics, or the activation of magic or psionic items, many characters (especially those who don’t use magic or psionics) will never have an opportunity to take a swift action. Casting a quickened spell or a quickened shadow magic mystery, or speaking a quickened truename magic utterance, or manifesting a quickened psionic power, is a swift action. In addition, casting any spell or manifesting any power with
+Swift Actions: A swift action consumes a very small amount of time, but represents a larger expenditure of effort and energy than a free action. You can perform one swift action per turn without affecting your ability to perform other actions. In that regard, a swift action is like a free action. However, you can perform only a single swift action per turn, regardless of what other actions you take. You can take a swift action any time you would normally be allowed to take a free action. Since swift actions usually involve magic or psionics, or the activation of magic or psionic items, many characters (especially those who don’t use magic or psionics) will never have an opportunity to take a swift action. Casting a quickened spell or a quickened shadow magic mystery, or speaking a quickened truename magic utterance, or manifesting a quickened psionic power, is a swift action. In addition, casting any spell or manifesting any power with host of new ideas, tactics, and roleplaying opportunities to the gaming table. You can surprise friends and foes alike with your new abilities, and plumb new depths of the campaign world in the process of seeking out more information about your chosen type of magic.
 
-host of new ideas, tactics, and roleplaying opportunities to the gaming table. You can surprise friends and foes alike with your new abilities, and plumb new depths of the campaign world in the process of seeking out more information about your chosen type of magic.
+As with any new game element, you should consult your DM before you start using this material. Your experience using your chosen form of magic will be greatly enhanced if the DM understands the rules and builds a place for it in her game.
 
-DM before you start using this material. Your experience using your chosen form of magic will be greatly enhanced if the DM understands the rules and builds a place for it in her game.
+For more specific ideas about how your character can use the new forms of magic, check out the beginning of each chapter. The sections describing the new standard classes and prestige classes also provide a wealth of suggestions about roleplaying, character background, tactics, and advancement choices.
 
-use the new forms of magic, check out the beginning of each chapter. The sections describing the new standard classes and prestige classes also provide a wealth of suggestions about roleplaying, character background, tactics, and advancement choices.
+## WHAT YOU NEED TO PLAY
 
 Tome of Magic makes use of the information in the three D&D core rulebooks—Player’s Handbook, Dungeon Master’s Guide, and Monster Manual. Though no other books are strictly necessary, certain ones might increase your enjoyment of this product. Most notably, Manual of the Planes and Planar Handbook provide cool material about the Plane of Shadow that adds value to the chapter on shadow magic, and Draconomicon, Libris Mortis, and Savage Species offer feats that might prove useful to certain practitioners of pact magic.
 
@@ -58,27 +58,29 @@ Immediate Actions: Much like a swift action, an immediate action consumes a very
 
 Magic Items and Potions: Activating a spell completion item, activating a spell trigger item, or drinking a potion is a standard action, even if the spell or mystery from which the scroll, potion, or item is made can be cast as a swift action.
 
-eings that cannot exist inhabit a place VOWS TO DEITIES that cannot be. Cursed by gods and feared by mortals, these entities fall outside the boundaries of life, death, and undeath. They are untouchable by even the most powerful deities, though they can be summoned and used by the weakest mortal.
+eings that cannot exist inhabit a place that cannot be. Cursed by gods and feared by mortals, these entities fall outside the boundaries of life, death, and undeath. They are untouchable by even the most powerful deities, though they can be summoned and used by the weakest mortal.
 
-The practitioner of pact magic BARGAINS WITH OUTSIDERS contacts these alien forces by means of special symbols and rituals. Once a summoning is complete, he strikes a bargain with the summoned being to gain great supernatural power.
+The practitioner of pact magic contacts these alien forces by means of special symbols and rituals. Once a summoning is complete, he strikes a bargain with the summoned being to gain great supernatural power.
 
-This chapter of Tome of Magic provides all the information you need to use pact magic in your game, whether as a player or as a DM. It details a standard class and several prestige classes for PCs and NPCs, feats for users of pact magic and COVENANT SPELLS others, and related magic items that characters can make or discover in their adventures. In addition, DMs might find many uses for the strange monsters associated with pact magic, the descriptions of the organizations that either employ it or battle those who do, and the sites for adventures involving this form of magic.
+This chapter of Tome of Magic provides all the information you need to use pact magic in your game, whether as a player or as a DM. It details a standard class and several prestige classes for PCs and NPCs, feats for users of pact magic and others, and related magic items that characters can make or discover in their adventures. In addition, DMs might find many uses for the strange monsters associated with pact magic, the descriptions of the organizations that either employ it or battle those who do, and the sites for adventures involving this form of magic.
 
 ## LESSER PACT MAGIC
 
-Pact magic exists in many forms. Oaths, a lesser form of pact THE METHODS OF PACT MAGIC magic, are often used to add power to words. Indeed, oaths are so commonplace that few recognize their similarity to the pacts made by pact magic practitioners.
+Pact magic exists in many forms. Oaths, a lesser form of pact magic, are often used to add power to words. Indeed, oaths are so commonplace that few recognize their similarity to the pacts made by pact magic practitioners.
 
-OATHS TO IDEALS Many characters make pacts with themselves. Such an unspoken promise can be as binding as any contract signed VESTIGES by a merchant—and far more effective at forcing a person to keep his word. For example, a druid who abandons her allegiance to nature or adopts an extreme outlook must seek forgiveness or remain forever divorced from her former source of comfort and power. A monk who sets one foot off the path to spiritual purity can never walk that path again. Even barbarians, wild and inconstant as they are, must gird their thoughts against lawful leanings or risk losing the wild emotion that gives them power.
+OATHS TO IDEALS Many characters make pacts with themselves. Such an unspoken promise can be as binding as any contract signed by a merchant—and far more effective at forcing a person to keep his word. For example, a druid who abandons her allegiance to nature or adopts an extreme outlook must seek forgiveness or remain forever divorced from her former source of comfort and power. A monk who sets one foot off the path to spiritual purity can never walk that path again. Even barbarians, wild and inconstant as they are, must gird their thoughts against lawful leanings or risk losing the wild emotion that gives them power.
 
-By pledging to serve a deity, a cleric puts his soul into the hands of a greater power. If he thereafter falters in his duty, he can lose his wondrous powers. Similarly, the cause of a paladin requires a constant heart. The slightest doubt or hesitation can lead to disaster, rendering the paladin unable to continue her mission without a deity’s consent.
+VOWS TO DEITIES By pledging to serve a deity, a cleric puts his soul into the hands of a greater power. If he thereafter falters in his duty, he can lose his wondrous powers. Similarly, the cause of a paladin requires a constant heart. The slightest doubt or hesitation can lead to disaster, rendering the paladin unable to continue her mission without a deity’s consent.
 
-Mortals can make binding agreements with outsiders. Spells such as lesser planar ally, planar ally, and greater planar ally allow a spellcaster to bargain for the services of an outsider or elemental. The planar binding spells work in a similar manner, allowing a character to task a particular creature in return for its freedom.
+BARGAINS WITH OUTSIDERS Mortals can make binding agreements with outsiders. Spells such as lesser planar ally, planar ally, and greater planar ally allow a spellcaster to bargain for the services of an outsider or elemental. The planar binding spells work in a similar manner, allowing a character to task a particular creature in return for its freedom.
 
-Some spells create a hidden pact between caster and subject, although the target need not be willing. Geas/quest and its lesser version force a creature to do the caster’s bidding or suffer the consequences. Mark of justice sets up clear expectations for the subject’s behavior and defines the punishment that will follow should the subject choose to behave otherwise.
+COVENANT SPELLS Some spells create a hidden pact between caster and subject, although the target need not be willing. Geas/quest and its lesser version force a creature to do the caster’s bidding or suffer the consequences. Mark of justice sets up clear expectations for the subject’s behavior and defines the punishment that will follow should the subject choose to behave otherwise.
+
+## THE METHODS OF PACT MAGIC
 
 A promise possesses power. An oath owns its maker. These two simple statements express the fundamental principle of pact magic. From this kernel, pact magic grows and branches, letting mortals draw from a wellspring of power that no divine power can touch.
 
-A pact magic practitioner gains his power by bargaining with entities called vestiges—the remnants of once-living beings now trapped beyond life and death. Whether they were mortal souls strong enough to shatter the cage built by death, wayward outsiders too willful to cease existence, or dead deities unable to lie quietly in their astral graves, vestiges are the outcasts of the cosmos. They dwell in a place no one can reach and exist in a manner no one truly comprehends. This eternal distancing from reality drives most vestiges mad and twists their views of all beings—even themselves.
+VESTIGES A pact magic practitioner gains his power by bargaining with entities called vestiges—the remnants of once-living beings now trapped beyond life and death. Whether they were mortal souls strong enough to shatter the cage built by death, wayward outsiders too willful to cease existence, or dead deities unable to lie quietly in their astral graves, vestiges are the outcasts of the cosmos. They dwell in a place no one can reach and exist in a manner no one truly comprehends. This eternal distancing from reality drives most vestiges mad and twists their views of all beings—even themselves.
 
 Because vestiges have been divorced from normal reality by some extraordinary means, they can return to it only by binding themselves to other souls. Binders, so named for their willingness to share their souls with these exiled spirits, can summon them forth by means of special rituals. Since vestiges constantly hunger for any small taste of reality, they always answer the call of any binders powerful enough to draw them forth from the void.
 
@@ -4439,27 +4441,31 @@ SYMPATHY Like affects like. If a caster controls a thing similar to, or related 
 
 REFLECTION For every action, an equal and opposite reaction exists. The reaction is not visible in most forms of magic. The wizard who casts a fireball into the midst of his enemies neither sees nor cares about the brief amount of flame that vanishes from
 
-the Elemental Plane of Fire to power that spell. The cleric who heals a dying friend knows that her god is a being of such might, he scarcely notices the energy she draws from him. Shadow magic does not hide these effects, but rather uses them, creating strength from weakness, substance from emptiness, and dark from light. Shadowdancers: Not all who manipulate shadow do so
+the Elemental Plane of Fire to power that spell. The cleric who heals a dying friend knows that her god is a being of such might, he scarcely notices the energy she draws from him. Shadow magic does not hide these effects, but rather uses them, creating strength from weakness, substance from emptiness, and dark from light.
 
 ## LESSER SHADOW MAGIC
 
 Shadow magic has its lesser but far more familiar cousins. Casters of shadow magic scoff at those who believe that these feeble magics represent the limits of shadow. In truth, they barely scratch the surface.
 
-Darkness and Related Spells: All spellcasters tap into the Plane of Shadow when creating darkness. They draw extraplanar shadows to them, for no shadow of the Material Plane is strong enough to displace the light. Comparing these manipulations of shadow to those practiced by shadow LEARNING SHADOW MAGIC magic users, however, is as comparing a child playing with rude clay to the skillful efforts of a master sculptor. Others can only force shadow through the planar boundaries in fixed amounts; the shadow master can manipulate ambient lighting as a bard manipulates sound.
+Darkness and Related Spells: All spellcasters tap into the Plane of Shadow when creating darkness. They draw extraplanar shadows to them, for no shadow of the Material Plane is strong enough to displace the light. Comparing these manipulations of shadow to those practiced by shadow magic users, however, is as comparing a child playing with rude clay to the skillful efforts of a master sculptor. Others can only force shadow through the planar boundaries in fixed amounts; the shadow master can manipulate ambient lighting as a bard manipulates sound.
 
 Shadow-Based Illusions: Several spells of the illusion school draw on shadowstuff to add an element of reality to their images. Swords seem to cut, lightning to burn. Yet these are no more real than any other illusion. They are shadows of shadows, merely skimming the tiniest amount of substance from the dark plane. Shadow magic casters understand that they need not settle for semireal images. They can create true items, as solid as anything found on the Material Plane.
 
-Negative Energy: The association of negative energy with As a matter of self-preservation, these groups seek out those shadow is in fact a false one, although many of the wisest scholars—and even some shadow magic users—continue to make it. The propensity of mortal minds to associate the symbolic with the real causes most people to think of positive energy as “light” and negative energy as “dark.” The reasoning proceeds—if negative energy is dark and shadow is dark, they must stem from the same source. In truth, shadow and negative energy are separate cosmic forces, although they attract many of the same entities and can be used to accomplish some of the same effects. When a shadow magic caster draws
+Negative Energy: The association of negative energy with shadow is in fact a false one, although many of the wisest scholars—and even some shadow magic users—continue to make it. The propensity of mortal minds to associate the symbolic with the real causes most people to think of positive energy as “light” and negative energy as “dark.” The reasoning proceeds—if negative energy is dark and shadow is dark, they must stem from the same source. In truth, shadow and negative energy are separate cosmic forces, although they attract many of the same entities and can be used to accomplish some of the same effects. When a shadow magic caster draws
 
-THE SHADOW WEAVE OF TORIL extraplanar sources, but from the world around it, it leaves In the FORGOTTEN REALMS campaign setting, the Weave is a holes in reality where those energies come from. This is the network of mystical energies, the source of magic for all Shadow Weave, a network of “negative” magic. Those few the world. The rare Toril caster understands that a second who truly understand it, such as shadow magic casters, use source of magic exists in the gaps of the Weave itself. This is the Shadow Weave as a source for their power, drawing on it a perfect example of the second principle of shadow magic in the way shadow mages of other worlds draw directly from the action. Because the Weave draws in energies, not just from Plane of Shadow.
+## THE SHADOW WEAVE OF TORIL
 
-the life or strength out of a foe, however, she is funneling the foe’s essence into the Plane of Shadow, replacing it with less animate shadows. She need not manipulate negative energy, any more than evil clerics manipulate shadow to control undead.
+In the FORGOTTEN REALMS campaign setting, the Weave is a network of mystical energies, the source of magic for all the world. The rare Toril caster understands that a second source of magic exists in the gaps of the Weave itself. This is a perfect example of the second principle of shadow magic in action. Because the Weave draws in energies, not just from the life or strength out of a foe, however, she is funneling the foe’s essence into the Plane of Shadow, replacing it with less animate shadows. She need not manipulate negative energy, any more than evil clerics manipulate shadow to control undead.
 
-through intense study and arcane formulae. A rare few grow so close to darkness, they brush the edges of shadow on an instinctive level. Shadowdancers pierce the borders of the Plane of Shadow when they make use of their abilities, even if they remain ignorant of that fact. To date, shadow magic casters have been unable to determine what it is about shadowdancers that grants them this innate link to shadow, but it is an area of intense study and debate within their various societies and organizations.
+Shadowdancers: Not all who manipulate shadow do so through intense study and arcane formulae. A rare few grow so close to darkness, they brush the edges of shadow on an instinctive level. Shadowdancers pierce the borders of the Plane of Shadow when they make use of their abilities, even if they remain ignorant of that fact. To date, shadow magic casters have been unable to determine what it is about shadowdancers that grants them this innate link to shadow, but it is an area of intense study and debate within their various societies and organizations.
+
+## LEARNING SHADOW MAGIC
 
 The secrets of true shadow magic are difficult to learn, for only a rare and jealous minority possesses them. The majority of such lore can be found in the hands of a few specific organizations, such as the Tenebrous Cabal, and knowledge seekers must petition them for access. Although a few ancient libraries and lost ruins contain tomes of shadow lore, these are usually insufficient for readers to become shadow magic casters simply by perusing them. At best, they might point in the direction of other, more useful sources. Some religious sects and temples also possess writings and lore regarding shadow magic. The priesthoods of many dark gods study the Plane of Shadow, believing it to be an aspect of their deity’s power.
 
-who show both an aptitude for magic and a desire to delve into the mystic. With varying degrees of ritual, they share the secrets of the multiverse and shadow magic with a desirable applicant. Because it requires a devoted, disciplined mind to master shadow magic, for it is alien in ways that other magics are not, these groups approach potential recruits infrequently and accept petitioners even more rarely. Still, for those who prove themselves both capable and devoted, access to these organizations opens up an entirely new understanding of magic, of eternity, and of reality itself.
+As a matter of self-preservation, these groups seek out those who show both an aptitude for magic and a desire to delve into the mystic. With varying degrees of ritual, they share the secrets of the multiverse and shadow magic with a desirable applicant. Because it requires a devoted, disciplined mind to master shadow magic, for it is alien in ways that other magics are not, these groups approach potential recruits infrequently and accept petitioners even more rarely. Still, for those who prove themselves both capable and devoted, access to these organizations opens up an entirely new understanding of magic, of eternity, and of reality itself.
+
+extraplanar sources, but from the world around it, it leaves holes in reality where those energies come from. This is the Shadow Weave, a network of “negative” magic. Those few who truly understand it, such as shadow magic casters, use the Shadow Weave as a source for their power, drawing on it the way shadow mages of other worlds draw directly from the Plane of Shadow.
 
 # THE SHADOWCASTER
 
@@ -8199,19 +8205,19 @@ Any equipment worn or carried by an incorporeal creature is also incorporeal as 
 | Advancement: | 3 HD (Small) | 5–7 HD (Medium) | 9–15 HD (Large) | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
 | Level Adjustment: | — | — | — | — | — | — |
 
-it is fired and can affect a corporeal target normally (no miss chance). Magic items possessed by an incorporeal creature work normally with respect to their effects on the creature or on Incorporeal creatures pass through and operate in water another target. Similarly, spells cast by an incorporeal creature affect corporeal creatures normally.
+it is fired and can affect a corporeal target normally (no miss chance). Magic items possessed by an incorporeal creature work normally with respect to their effects on the creature or on another target. Similarly, spells cast by an incorporeal creature affect corporeal creatures normally.
 
 An incorporeal creature has no natural armor bonus but has a deflection bonus equal to its Charisma bonus (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
 
-An incorporeal creature can enter or pass through solid objects, but must remain adjacent to the object’s exterior, and so cannot pass entirely through an object whose space is larger An incorporeal creature moves silently and cannot be heard than its own. It can sense the presence of creatures or objects within a square adjacent to its current location, but enemies have total concealment from an incorporeal creature that is inside an object. In order to see clearly and attack normally, the incorporeal creature must emerge. An incorporeal creature inside an object has total cover, but when it attacks a creature outside the object it only has cover, so a creature outside with
+An incorporeal creature can enter or pass through solid objects, but must remain adjacent to the object’s exterior, and so cannot pass entirely through an object whose space is larger than its own. It can sense the presence of creatures or objects within a square adjacent to its current location, but enemies have total concealment from an incorporeal creature that is inside an object. In order to see clearly and attack normally, the incorporeal creature must emerge. An incorporeal creature inside an object has total cover, but when it attacks a creature outside the object it only has cover, so a creature outside with
 
 (table continued on next page)
 
 a readied action could strike at it as it attacks. An incorporeal creature cannot pass through a force effect.
 
-as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Incorporeal creature cannot make trip or grapple attacks against corporeal creatures, nor can they be tripped or grappled by such creatures. In fact, they cannot take any physical action that would move or manipulate a corporeal being or its equipment, nor are they subject to such actions. Incorporeal creatures have no weight and do not set off traps that are triggered by weight.
+Incorporeal creatures pass through and operate in water as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Incorporeal creature cannot make trip or grapple attacks against corporeal creatures, nor can they be tripped or grappled by such creatures. In fact, they cannot take any physical action that would move or manipulate a corporeal being or its equipment, nor are they subject to such actions. Incorporeal creatures have no weight and do not set off traps that are triggered by weight.
 
-with Listen checks if it doesn’t wish to be. It has no Strength score, so its Dexterity modifier applies to both its melee attacks and its ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to incorporeal creatures. Incorporeal creatures have an innate sense of direction and can move at full speed even when they cannot see.
+An incorporeal creature moves silently and cannot be heard with Listen checks if it doesn’t wish to be. It has no Strength score, so its Dexterity modifier applies to both its melee attacks and its ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to incorporeal creatures. Incorporeal creatures have an innate sense of direction and can move at full speed even when they cannot see.
 
 ## COMBAT
 
@@ -9179,31 +9185,31 @@ Know how object saving throws work. They don’t get much play in the average D&
 
 After a few sessions, you will know those rules like the back of your hand. After that, it’s just a matter of the DM making sure she knows what the caster level is of a magic item and whether 2 + 1/2 its caster level is better than the saving throw bonus of the creature holding the item.
 
-INCORPORATING Crescendo: You can also start out by dipping a toe into the
+# INCORPORATING TRUENAMES
 
-# TRUENAMES
+Using truename magic in your game doesn’t require you to change anything. You can use a truename NPC or monster at the game table tonight, and you can take ranks in Truespeak or a level in the truenamer class when you attain your next level. If you prefer to make truenames an integral part of your ongoing campaign, this chapter gives you the tools to do so.
 
-Using truename magic in your game doesn’t require you to change anything. You can use a truename NPC or monster at Prestige classes are available for both truenamers and the game table tonight, and you can take ranks in Truespeak or a level in the truenamer class when you attain your next level. If you prefer to make truenames an integral part of your ongoing campaign, this chapter gives you the tools to do so.
+Dabbling: Adding a truename-using character to an ongoing game requires little extra preparation on the part of a DM. A truenamer is just a character class with a number of spelllike abilities that rely on a successful skill check to function. Truename spells are just like their traditional counterparts, only they too require a skill check to function. The rest of the PCs can be blithely unaware of the nature of truename magic; to them it’s just another esoteric magic discipline. If you’re a player, you can give your character the power of truename magic through two possible paths. First, you can take levels in the truenamer class (described on page 198). You will function like a spellcaster, but you use utterances and recitations to create magical effects. As you attain more levels, you will learn more truenames and discover more ways to employ them to overcome challenges.
 
-Dabbling: Adding a truename-using character to an ongoing game requires little extra preparation on the part of a DM. Truenames will start to have an important place in your A truenamer is just a character class with a number of spelllike abilities that rely on a successful skill check to function. Truename spells are just like their traditional counterparts, only they too require a skill check to function. The rest of the PCs can be blithely unaware of the nature of truename The Truename Campaign: If you’re a Dungeon Master, magic; to them it’s just another esoteric magic discipline. If you’re a player, you can give your character the power of truename magic through two possible paths. First, you can take levels in the truenamer class (described on page 198). You will function like a spellcaster, but you use utterances and recitations to create magical effects. As you attain more levels, you will learn more truenames and discover more ways to employ them to overcome challenges.
+If you’re already a spellcaster, you can learn the Truespeak skill (described on page 195), then learn truename spells. These spells function just like regular spells (with levels, components, and all the game rules you’re used to). However, they incorporate one or more truenames into their verbal component, so you can achieve powerful effects on a truenamed target. They’re also somewhat more difficult to cast; you must succeed on a Truespeak skill check for a truename spell to function as intended.
 
-If you’re already a spellcaster, you can learn the Truespeak skill (described on page 195), then learn truename spells. These spells function just like regular spells (with levels, components, and all the game rules you’re used to). However, they incorporate one or more truenames into their verbal However you incorporate truenames, you can use the same component, so you can achieve powerful effects on a truenamed target. They’re also somewhat more difficult to cast; you must succeed on a Truespeak skill check for a truename spell to function as intended.
-
-Whether you opt for the truenamer class or start casting truename spells, you will want your Truespeak bonus to TRUENAME GLOSSARY be as high as possible. The Truename Training feat makes Truespeak a class skill for you, so you can get the maximum ranks in the skill rather quickly. Skill Focus (Truespeak) is likewise helpful, for obvious reasons.
+Whether you opt for the truenamer class or start casting truename spells, you will want your Truespeak bonus to be as high as possible. The Truename Training feat makes Truespeak a class skill for you, so you can get the maximum ranks in the skill rather quickly. Skill Focus (Truespeak) is likewise helpful, for obvious reasons.
 
 ## BEHIND THE CURTAIN: THE ROOTS OF TRUENAME MAGIC
 
 The magic of names has been a theme in fantasy literature for as long as the genre has existed. Several attempts have been made to bring this theme into the DUNGEONS & DRAGONS game, but Tome of Magic represents a major effort to implement a thorough rules set. When work on the truename magic system began, the goal was to allow players to create characters who use and master the power of truenames. Characters would learn the names of specific things, slowly build their repertoire of names, and through those names, expand their control over the world. Staying true to the literary roots of truename magic, however, would not have meshed well with the game aspect of roleplaying.
 
-waters of truename magic as described above, then increase your level of dedication to truename magic as your interest level dictates.
+Crescendo: You can also start out by dipping a toe into the waters of truename magic as described above, then increase your level of dedication to truename magic as your interest level dictates.
 
-members of other classes who can use Truespeak, including the acolyte of the ego and the brimstone speaker. Those characters who know even a smattering of truenames can likewise become disciples of the word or fiendbinders. A number of feats (described on pages 228–231) augment any character’s ability to use truenames effectively.
+Prestige classes are available for both truenamers and members of other classes who can use Truespeak, including the acolyte of the ego and the brimstone speaker. Those characters who know even a smattering of truenames can likewise become disciples of the word or fiendbinders. A number of feats (described on pages 228–231) augment any character’s ability to use truenames effectively.
 
-characters’ schemes. They will investigate the personal truenames of their archrivals, and they will spend time trying to figure out which truenames will be particularly useful in overcoming challenges.
+Truenames will start to have an important place in your characters’ schemes. They will investigate the personal truenames of their archrivals, and they will spend time trying to figure out which truenames will be particularly useful in overcoming challenges.
 
-you can create a campaign where truename magic is central— even if the PCs don’t realize it at first. You can incorporate the rules in this book gradually by first hinting at the existence of organizations such as the Collectors of the Lexicon or the Kingmakers. Perhaps the PCs will eventually make an enemy of one of those organizations, or of a truename-using monster such as a garbler or a loquasphinx. Confronted with the strange magic of a truenamer or a logokron devil, the PCs will seek out more information about these truenames the villains keep talking about. To protect themselves, they might start taking ranks in Truespeak, casting spells that protect against truename magic, and so on.
+The Truename Campaign: If you’re a Dungeon Master, you can create a campaign where truename magic is central— even if the PCs don’t realize it at first. You can incorporate the rules in this book gradually by first hinting at the existence of organizations such as the Collectors of the Lexicon or the Kingmakers. Perhaps the PCs will eventually make an enemy of one of those organizations, or of a truename-using monster such as a garbler or a loquasphinx. Confronted with the strange magic of a truenamer or a logokron devil, the PCs will seek out more information about these truenames the villains keep talking about. To protect themselves, they might start taking ranks in Truespeak, casting spells that protect against truename magic, and so on.
 
-system to resolve their effects. A character who wants to use a truename must complete two steps: learning the truename, then speaking it aloud.
+However you incorporate truenames, you can use the same system to resolve their effects. A character who wants to use a truename must complete two steps: learning the truename, then speaking it aloud.
+
+# TRUENAME GLOSSARY
 
 This book isn’t large enough for a list of truename equivalents for every word you’re likely to use in your D&D game—and it wouldn’t be much fun to read in any case. So there’s no glossary for your character. But a player using
 
@@ -9283,9 +9289,9 @@ TRUESPEAK (INT; TRAINED ONLY) Use this skill to master the tortuous pronunciatio
 
 time you deliver an utterance or make a recitation. If you’re a spellcaster with a truename spell at your disposal, you make a Truespeak check to cast the spell properly. Members of prestige classes such as the fiendbinder, acolyte of the ego, and brimstone speaker make Truespeak checks to activate their class features.
 
-You can also make a Truespeak check as a free action to Try Again: Yes. identify an utterance being spoken, even when it’s not your Synergy: If you have 5 ranks in Truespeak, you gain a +2 turn. The DC of this check is equal to the DC to speak the utterance you wish to identify.
+You can also make a Truespeak check as a free action to identify an utterance being spoken, even when it’s not your turn. The DC of this check is equal to the DC to speak the utterance you wish to identify.
 
-## “Unevanskillaub- TRUENAME RESEARCH krandechagh’plovarrith!”
+## “Unevanskillaubkrandechagh’plovarrith!”
 
 —Utterance of rebuild item, delivered by
 
@@ -9299,27 +9305,29 @@ Check: You can pronounce the truename of a creature (such as “orc,” “horse
 
 Speaking a creature’s personal truename increases the DC of the Truespeak check by 2. You gain a +4 competence
 
-## HOW COME MY NAME
+## HOW COME MY NAME GETS HARDER TO SAY?
 
-GETS HARDER TO SAY? nomenon eventually become important leaders, great heroes, Master truenamers and grand spellcasters with the Truespeak skill have noticed an intriguing phenomenon: Some people’s truenames get harder to pronounce as they get older. The phenomenon isn’t widespread, but nearly every truenamer mentor can tell the tale of an apprentice who goes out to explore the world. When the apprentice returns years later, his truename hasn’t changed. But it has become harder to pronounce, less tolerant of slight quavers and minuscule disparities in timing. NPCs have only a vague sense of what’s going on.) bonus on Truespeak checks for saying your own personal truename.
+Master truenamers and grand spellcasters with the Truespeak skill have noticed an intriguing phenomenon: Some people’s truenames get harder to pronounce as they get older. The phenomenon isn’t widespread, but nearly every truenamer mentor can tell the tale of an apprentice who goes out to explore the world. When the apprentice returns years later, his truename hasn’t changed. But it has become harder to pronounce, less tolerant of slight quavers and minuscule disparities in timing.
+
+bonus on Truespeak checks for saying your own personal truename.
 
 Because saying a truename is such an idiosyncratic, exacting task, you can’t take 10 or take 20 on Truespeak checks.
 
-Action: Speaking a truename is a standard action that
+Action: Speaking a truename is a standard action that provokes attacks of opportunity.
+
+Try Again: Yes.
+
+Synergy: If you have 5 ranks in Truespeak, you gain a +2 bonus on any Knowledge checks made to conduct truename research.
+
+## TRUENAME RESEARCH
+
+Most truenamers learn truenames from the three lexicons that define a truenamer’s craft. But an important category of truename doesn’t exist within the lexicons: personal truenames. A normal truename defines you in terms of your creature type and what you’re doing, such as “orc berserker” or “lurking mind flayer.” But a personal truename defines you and you alone: “Gratharz son of Morach” or “Ythrinik Rumikauptraal of the Hydramaw clan.” Your truename might change depend on what you’re doing, but your personal truename never changes, even if you undergo personal upheaval or magical transformation (such as a polymorph spell).
 
 Personal truenames are harder to say (+2 DC on the Truespeak check). But they enable a truenamer to deliver more devastating utterances. If a truenamer knows the personal truename of a creature and uses his utterances against it, the save DCs of any utterances that incorporate the creature’s personal truename increase by 2, and the truenamer gains a +2 bonus on caster level checks to overcome that creature’s spell resistance, if any. Personal truenames are also a necessary component in many truename spells that arcane and divine spellcasters with the Truespeak skill employ.
 
 Only creatures with an Intelligence score of 3 or higher have personal truenames. This excludes most animals, vermin, and oozes, for example. Some undead and constructs likewise have no Intelligence and thus no personal truenames. If the Intelligence of a creature with a personal
 
-or sinister villains. They speculate that the universe is taking a greater interest in them as they achieve more. As their truenames become more important to the universe, they become harder to say. (Mechanically, what is happening is that the young truenamers are gaining Hit Dice as they attain more levels, and thus the DC to speak their truename increases as well. Because Hit Dice are an abstraction that doesn’t exist in the game world, the
-
-provokes attacks of opportunity.
-
-bonus on any Knowledge checks made to conduct truename research.
-
-Most truenamers learn truenames from the three lexicons that define a truenamer’s craft. But an important category of truename doesn’t exist within the lexicons: personal truenames. A normal truename defines you in terms of your creature type and what you’re doing, such as “orc berserker” or “lurking mind flayer.” But a personal truename defines you and you alone: “Gratharz son of Morach” or “Ythrinik Rumikauptraal of the Hydramaw clan.” Your truename might change depend on what you’re doing, but your personal truename never changes, even if you undergo personal upheaval or magical transformation (such as a polymorph spell).
-
-Truename scholars note that many who exhibit this phe-
+Truename scholars note that many who exhibit this phenomenon eventually become important leaders, great heroes, or sinister villains. They speculate that the universe is taking a greater interest in them as they achieve more. As their truenames become more important to the universe, they become harder to say. (Mechanically, what is happening is that the young truenamers are gaining Hit Dice as they attain more levels, and thus the DC to speak their truename increases as well. Because Hit Dice are an abstraction that doesn’t exist in the game world, the NPCs have only a vague sense of what’s going on.)
 
 truename drops below 3, it does not lose its personal truename. Likewise, if the Intelligence of a creature with an Intelligence of less than 3 increases above 3 through some temporary magical effect (even that generated from an item such as a headband of intellect), it does not temporarily gain a personal truename. If a creature’s Intelligence is permanently improved above 3 (such as an animal being the subject of an awaken spell), the universe acknowledges the creature’s new state of awareness and it gains a personal truename.
 

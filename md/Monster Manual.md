@@ -6787,45 +6787,60 @@ food is a human or elven youth. Sometimes they charm villagers into regularly sa
 
 using one of many strategies worked out ahead of time. A red dragon lands to attack small, weak creatures with its claws and bite rather than obliterating them with its breath weapon, so as not to destroy any treasure they might be carrying.
 
-Breath Weapon (Su): A red dragon has one type of breath weapon, a cone of fire. Tail Sweep (Ex): Half-circle 30 ft. in diameter, Small or smaller
+Breath Weapon (Su): A red dragon has one type of breath weapon, a cone of fire.
 
 Locate Object (Sp): A juvenile or older red dragon can use this ability as the spell of the same name, once per day per age category.
 
-Other Spell-Like Abilities: 3/day—suggestion (old or older); 1/day—find the path (ancient or older), discern location (great WHITE DRAGON wyrm).
+Other Spell-Like Abilities: 3/day—suggestion (old or older); 1/day—find the path (ancient or older), discern location (great wyrm).
 
 Skills: Appraise, Bluff, and Jump are considered class skills for red dragons.
 
-Very Old Red Dragon: CR 21; Gargantuan dragon (fire); HD very old, ancient, wyrm, or great wyrm: solitary, pair, or family 31d12+248, hp 449; Init +4; Spd 40 ft., fly 200 ft. (clumsy); AC 36, (1–2 and 2–5 offspring) touch 6, flat-footed 36; Base Atk +31; Grp +56; Atk +40 melee (4d6+13, bite); Full Atk +40 melee (4d6+13, bite), +35 melee 6; young adult 8; adult 10; mature adult 12; old 15; very old 17; (2d8+6, 2 claws), +35 melee (2d6+6, 2 wings), +35 melee (2d8+19, ancient 18; wyrm 19; great wyrm 21 tail slap); Space/Reach 20 ft./15 ft. (bite 20 ft.); SA breath weapon, crush, frightful presence, snatch, spell-like abilities, spells, tail sweep; SQ damage reduction 15/magic, darkvision 120 ft., immunity to fire, sleep, and paralysis, low-light vision, spell resistance 25, 10–11 HD; juvenile 13–14 HD; young adult 16–17 HD; adult vulnerability to cold; AL CE; SV Fort +25, Ref +19, Will +25; Str 37, 19–20 HD; mature adult 22–23 HD; old 25–26 HD; very old 28–29 Dex 10, Con 27, Int 22, Wis 23, Cha 22. HD; ancient 31–32 HD; wyrm 34–35 HD; great wyrm 37+ HD Skills and Feats: Appraise +31, Bluff +37, Concentration +28, Craft (trapmaking) +18, Hide +2, Intimidate +39, Jump +48, juvenile +5; others — Knowledge (arcana) +31, Knowledge (local) +31, Knowledge (religion) +31, Listen +37, Search +37, Sense Motive +37, Spellcraft +39, Spot +37, Use Magic Device +22; Awesome Blow, Flyby Attack, Cleave, Great Cleave, Improved Bull Rush, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Snatch, Wingover.
+Very Old Red Dragon: CR 21; Gargantuan dragon (fire); HD 31d12+248, hp 449; Init +4; Spd 40 ft., fly 200 ft. (clumsy); AC 36, touch 6, flat-footed 36; Base Atk +31; Grp +56; Atk +40 melee (4d6+13, bite); Full Atk +40 melee (4d6+13, bite), +35 melee (2d8+6, 2 claws), +35 melee (2d6+6, 2 wings), +35 melee (2d8+19, tail slap); Space/Reach 20 ft./15 ft. (bite 20 ft.); SA breath weapon, crush, frightful presence, snatch, spell-like abilities, spells, tail sweep; SQ damage reduction 15/magic, darkvision 120 ft., immunity to fire, sleep, and paralysis, low-light vision, spell resistance 25, vulnerability to cold; AL CE; SV Fort +25, Ref +19, Will +25; Str 37, Dex 10, Con 27, Int 22, Wis 23, Cha 22.
+
+Skills and Feats: Appraise +31, Bluff +37, Concentration +28, Craft (trapmaking) +18, Hide +2, Intimidate +39, Jump +48, Knowledge (arcana) +31, Knowledge (local) +31, Knowledge (religion) +31, Listen +37, Search +37, Sense Motive +37, Spellcraft +39, Spot +37, Use Magic Device +22; Awesome Blow, Flyby Attack, Cleave, Great Cleave, Improved Bull Rush, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Snatch, Wingover.
 
 Breath Weapon (Su): 60-ft. cone, damage 18d10 fire, Reflex DC 33 half.
 
-Crush (Ex): Area 20 ft. by 20 ft.; Medium or smaller opponents take 4d6+19 points of bludgeoning damage, and must succeed on The scales of a wyrmling white dragon glisten like mirrors. As a DC 33 Reflex save or be pinned; grapple bonus +56.
+Crush (Ex): Area 20 ft. by 20 ft.; Medium or smaller opponents take 4d6+19 points of bludgeoning damage, and must succeed on a DC 33 Reflex save or be pinned; grapple bonus +56.
 
-Frightful Presence (Ex): 270-ft. radius, HD 30 or less, Will DC 29 negates. White dragons’ lairs are usually icy caves and deep under-
+Frightful Presence (Ex): 270-ft. radius, HD 30 or less, Will DC 29 negates.
 
 Snatch (Ex): Grapple bonus +56; claw against creature of Medium or smaller for 2d8+6/round, bite against Large or smaller for 4d6+13/round, or 8d6+26 if the dragon does not move; snatched creature can be flung 90 ft. for 9d6 points of damage.
 
-Spell-Like Abilities: 9/day—locate object; 3/day—suggestion. Although white dragons are able to eat nearly anything, they Caster level 13th; save DC 16 + spell level.
+Spell-Like Abilities: 9/day—locate object; 3/day—suggestion. Caster level 13th; save DC 16 + spell level.
 
 Spells: As 13th-level sorcerer.
 
 Typical Sorcerer Spells Known (6/8/8/7/7/7/5; save DC 16 + spell level): 0—arcane mark, dancing lights, detect magic, ghost sound, guidance, mage hand, prestidigitation, read magic, resistance; 1st—alarm,
 
-White Dragons by Age
+White Dragons by Age chill touch, divine favor, magic missile, shield; 2nd—cat’s grace, cure moderate wounds, darkness, detect thoughts, invisibility; 3rd—deeper darkness, dispel magic, haste, protection from elements; 4th—charm monster, emotion, restoration, spell immunity; 5th—circle of doom, feeblemind, shadow evocation; 6th—acid fog, heal.
 
-Age Size Hit Dice (hp) Str Dex Con Int Wis Cha Grapple Attack Save Save Save (DC) DC Wyrmling T 3d12+3 (22) 11 10 13 6 11 6 +3/–5 +5 +4 +3 +3 1d6 (12) — Very young S 6d12+6 (45) 13 10 13 6 11 6 +6/+3 +8 +6 +5 +5 2d6 (14) — Young M 9d12+18 (76) 15 10 15 6 11 6 +9/+11 +11 +8 +6 +6 3d6 (16) — Juvenile M 12d12+24 (102) 17 10 15 8 11 8 +12/+15 +15 +10 +8 +8 4d6 (18) — Young adult L 15d12+45 (142) 19 10 17 8 11 10 +15/+23 +18 +12 +9 +9 5d6 (20) 17 Adult L 18d12+72 (189) 23 10 19 10 11 12 +18/+28 +23 +15 +11 +11 6d6 (23) 20 Mature adult H 21d12+105 (241) 27 10 21 12 13 12 +21/+37 +27 +17 +12 +13 7d6 (25) 21 Old H 24d12+120 (276) 29 10 21 12 13 12 +24/+41 +31 +19 +14 +15 8d6 (27) 23 Very old H 27d12+162 (337) 31 10 23 14 15 14 +27/+45 +35 +21 +15 +17 9d6 (29) 25 Ancient H 30d12+180 (375) 33 10 23 14 15 14 +30/+49 +39 +23 +17 +19 10d6 (31) 27 Wyrm G 33d12+231 (445) 35 10 25 14 15 16 +33/+57 +41 +25 +18 +20 11d6 (33) 29 Great wyrm G 36d12+288 (522) 37 10 27 18 19 18 +36/+61 +45 +28 +20 +24 12d6 (36) 32
+| Age | Size | Hit Dice (hp) | Str Dex Con | Int | Wis |
+| --- | --- | --- | --- | --- | --- |
+| Wyrmling | T | 3d12+3 (22) | 11 10 13 | 6 | 11 |
+| Very young | S | 6d12+6 (45) | 13 10 13 | 6 | 11 |
+| Young | M | 9d12+18 (76) | 15 10 15 | 6 | 11 |
+| Juvenile | M | 12d12+24 (102) | 17 10 15 | 8 | 11 |
+| Young adult | L | 15d12+45 (142) | 19 10 17 | 8 | 11 |
+| Adult | L | 18d12+72 (189) | 23 10 19 | 10 | 11 |
+| Mature adult | H | 21d12+105 (241) | 27 10 21 | 12 | 13 |
+| Old | H | 24d12+120 (276) | 29 10 21 | 12 | 13 |
+| Very old | H | 27d12+162 (337) | 31 10 23 | 14 | 15 |
+| Ancient | H | 30d12+180 (375) | 33 10 23 | 14 | 15 |
+| Wyrm | G | 33d12+231 (445) | 35 10 25 | 14 | 15 |
+| Great wyrm | G | 36d12+288 (522) | 37 10 27 | 18 | 19 |
 
-chill touch, divine favor, magic missile, shield; 2nd—cat’s grace, cure moderate wounds, darkness, detect thoughts, invisibility; 3rd—deeper darkness, dispel magic, haste, protection from elements; 4th—charm monster, emotion, restoration, spell immunity; 5th—circle of doom, feeblemind, shadow evocation; 6th—acid fog, heal.
+Tail Sweep (Ex): Half-circle 30 ft. in diameter, Small or smaller opponents take 2d6+19 points of bludgeoning damage, Reflex DC 33 half.
 
-opponents take 2d6+19 points of bludgeoning damage, Reflex DC 33 half.
+## WHITE DRAGON
 
 Dragon (Cold)
 
 Environment: Cold mountains
 
-Organization: Wyrmling, very young, young, juvenile, and young adult: solitary or clutch (2–5); adult, mature adult, old,
+Organization: Wyrmling, very young, young, juvenile, and young adult: solitary or clutch (2–5); adult, mature adult, old, very old, ancient, wyrm, or great wyrm: solitary, pair, or family (1–2 and 2–5 offspring)
 
-Challenge Ratings: Wyrmling 2; very young 3; young 4; juvenile
+Challenge Ratings: Wyrmling 2; very young 3; young 4; juvenile 6; young adult 8; adult 10; mature adult 12; old 15; very old 17; ancient 18; wyrm 19; great wyrm 21
 
 Treasure: Triple standard
 
@@ -6833,19 +6848,36 @@ Alignment: Always chaotic evil
 
 Advancement: Wyrmling 4–5 HD; very young 7–8 HD; young
 
-Level Adjustment: Wyrmling +2; very young +3; young +3;
+10–11 HD; juvenile 13–14 HD; young adult 16–17 HD; adult
+
+19–20 HD; mature adult 22–23 HD; old 25–26 HD; very old 28–29 HD; ancient 31–32 HD; wyrm 34–35 HD; great wyrm 37+ HD
+
+Level Adjustment: Wyrmling +2; very young +3; young +3; juvenile +5; others —
 
 The dragon has a beaked nose, spiny dewlaps, and a crest supported by a single, back-curving spine. A crisp, faintly chemical odor accompanies the dragon, whose scales glisten like snow.
 
 Among the smallest and least intelligent of dragonkind, most white dragons are simply animalistic predators. Their faces express single-minded ferocity rather than the shrewdness of their more powerful kin.
 
-the dragon ages, the sheen disappears, and by very old age, scales of pale blue and light gray are mixed in with the white.
+The scales of a wyrmling white dragon glisten like mirrors. As the dragon ages, the sheen disappears, and by very old age, scales of pale blue and light gray are mixed in with the white.
 
-ground chambers that open away from the warming rays of the sun. They store all of their treasure within the lair, preferably in caverns coated in ice, which reflect the gems. White dragons are especially fond of diamonds.
+White dragons’ lairs are usually icy caves and deep underground chambers that open away from the warming rays of the sun. They store all of their treasure within the lair, preferably in caverns coated in ice, which reflect the gems. White dragons are especially fond of diamonds.
 
-are very particular and will consume only food that has been frozen. Usually a dragon devours a creature killed by its breath weapon while the carcass is still stiff and frigid. It buries other kills in snowbanks until they are suitably frozen.
+Although white dragons are able to eat nearly anything, they are very particular and will consume only food that has been frozen. Usually a dragon devours a creature killed by its breath weapon while the carcass is still stiff and frigid. It buries other kills in snowbanks until they are suitably frozen.
 
-Breath Frightful Base Attack/ Fort Ref Will Weapon Presence
+| Cha | Base Attack/<br>Grapple | Attack | Fort<br>Save | Ref<br>Save | Will<br>Save | Breath<br>Weapon<br>(DC) | Frightful<br>Presence<br>DC |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 6 | +3/–5 | +5 | +4 | +3 | +3 | 1d6 (12) | — |
+| 6 | +6/+3 | +8 | +6 | +5 | +5 | 2d6 (14) | — |
+| 6 | +9/+11 | +11 | +8 | +6 | +6 | 3d6 (16) | — |
+| 8 | +12/+15 | +15 | +10 | +8 | +8 | 4d6 (18) | — |
+| 10 | +15/+23 | +18 | +12 | +9 | +9 | 5d6 (20) | 17 |
+| 12 | +18/+28 | +23 | +15 | +11 | +11 | 6d6 (23) | 20 |
+| 12 | +21/+37 | +27 | +17 | +12 | +13 | 7d6 (25) | 21 |
+| 12 | +24/+41 | +31 | +19 | +14 | +15 | 8d6 (27) | 23 |
+| 14 | +27/+45 | +35 | +21 | +15 | +17 | 9d6 (29) | 25 |
+| 14 | +30/+49 | +39 | +23 | +17 | +19 | 10d6 (31) | 27 |
+| 16 | +33/+57 | +41 | +25 | +18 | +20 | 11d6 (33) | 29 |
+| 18 | +36/+61 | +45 | +28 | +20 | +24 | 12d6 (36) | 32 |
 
 White dragons’ natural enemies are frost giants, who kill the Freezing Fog (Sp): An old or older white dragon can use this abildragons for food and armor and capture them to use as guards.
 
@@ -7187,49 +7219,60 @@ On hatching, a gold dragon’s scales are dark yellow with golden metallic fleck
 
 Gold Dragon Abilities by Age
 
-| Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
-| --- | --- | --- | --- | --- | --- | --- |
-| Wyrmling | 60 ft., fly 200 ft. (poor),<br>swim 60 ft | +0 | 17 (+7 natural)<br>touch 10, flat-footed 17 | Alternate form, immunity to fire,<br>vulnerability to cold, water breathing | — | — |
-| Very young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 19 (–1 size, +10 natural)<br>touch 9, flat-footed 19 |  | — | — |
-| Young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 22 (–1 size, +13 natural)<br>touch 9, flat-footed 22 |  | 1st | — |
-| Juvenile | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 25 (–1 size, +16 natural)<br>touch 9, flat-footed 25 | Bless | 3rd | — |
-| Young adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 27 (–2 size, +19 natural)<br>touch 8, flat-footed 27 | DR 5/magic | 5th | 21 |
-| Adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 30 (–2 size, +22 natural<br>touch 8, flat-footed 30 | Luck bonus | 7th | 23 |
-| Mature adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 33 (–2 size, +25 natural)<br>touch 8, flat-footed 33 | DR 10/magic | 9th | 25 |
-| Old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 34 (–4 size, +28 natural)<br>touch 6, flat-footed 34 | Geas/quest, detect gems | 11th | 27 |
-| Very old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 37 (–4 size, +31 natural)<br>touch 6, flat-footed 37 | DR 15/magic | 13th | 28 |
-| Ancient | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 40 (–4 size, +34 natural)<br>touch 6, flat-footed 40 | Sunburst | 15th | 30 |
-| Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size, +37 natural)<br>touch 2, flat-footed 39 | DR 20/magic | 17th | 31 |
-| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size, +40 natural)<br>touch 2, flat-footed 42 | Foresight | 19th | 33 |
-| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains as arcane | spells. |  |  |
+| Age | Speed | Initiative | AC |
+| --- | --- | --- | --- |
+| Wyrmling | 60 ft., fly 200 ft. (poor),<br>swim 60 ft | +0 | 17 (+7 natural)<br>touch 10, |
+| Very young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 19 (–1 size,<br>touch 9, |
+| Young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 22 (–1 size,<br>touch 9, |
+| Juvenile | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 25 (–1 size,<br>touch 9, |
+| Young adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 27 (–2 size,<br>touch 8, |
+| Adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 30 (–2 size,<br>touch 8, |
+| Mature adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 33 (–2 size,<br>touch 8, |
+| Old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 34 (–4 size,<br>touch 6, |
+| Very old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 37 (–4 size,<br>touch 6, |
+| Ancient | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 40 (–4 size,<br>touch 6, |
+| Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size,<br>touch 2, |
+| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, |
+| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains |
 
 Gold dragons can live anywhere. Their lairs are secluded and always made of stone, whether caves or castles. These usually have loyal guards: animals appropriate to the terrain, storm giants, or good cloud giants. Giants usually form a mutual defensive agreement with a dragon.
 
-Gold dragons usually sustain themselves on pearls or small Detect Gems (Sp): An old or older gold dragon can use this ability gems. Such gifts are well received, as long as they are not bribes.
+Gold dragons usually sustain themselves on pearls or small gems. Such gifts are well received, as long as they are not bribes.
 
-Combat Gold dragons usually parley before fighting. When conversing with intelligent creatures, they use Intimidate and Sense Motive to gain the upper hand. In combat, they employ bless and their luck bonus; older dragons use their luck bonus at the start of each day. They make heavy use of spells in combat. Among their Other Spell-Like Abilities: 3/day—bless (juvenile or older); favorites are cloudkill, delayed blast fireball, fire shield, globe of invulnerability, maze, sleep, slow, and stinking cloud.
+Combat Gold dragons usually parley before fighting. When conversing with intelligent creatures, they use Intimidate and Sense Motive to gain the upper hand. In combat, they employ bless and their luck bonus; older dragons use their luck bonus at the start of each day. They make heavy use of spells in combat. Among their favorites are cloudkill, delayed blast fireball, fire shield, globe of invulnerability, maze, sleep, slow, and stinking cloud.
 
-Breath Weapon (Su): A gold dragon has two types of breath Skills: Disguise, Heal, and Swim are considered class skills for weapon, a cone of fire and a cone of weakening gas. Creatures within a cone of weakening gas must succeed on a Fortitude save or take 1 point of Strength damage per age category of the dragon.
+Breath Weapon (Su): A gold dragon has two types of breath weapon, a cone of fire and a cone of weakening gas. Creatures within a cone of weakening gas must succeed on a Fortitude save or take 1 point of Strength damage per age category of the dragon.
 
 Alternate Form (Su): A gold dragon can assume any animal or humanoid form of Medium size or smaller as a standard action three times per day. This ability functions as a polymorph spell cast on itself at its caster level, except that the dragon does not regain hit points for changing form and can only assume the form of an animal or humanoid. The dragon can remain in its animal or humanoid form until it chooses to assume a new one or return to its natural form.
 
-Water Breathing (Ex): A gold dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged (the cone of fire becomes a cone Skills and Feats: Bluff +13, Concentration +20, Diplomacy +30, of superheated steam underwater).
+Water Breathing (Ex): A gold dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged (the cone of fire becomes a cone of superheated steam underwater).
 
-Luck Bonus (Sp): Once per day an adult or older gold dragon can touch a gem, usually one embedded in the dragon’s hide, and enspell it to bring good luck. As long as the dragon carries the gem, it and every good creature in a 10-foot radius per age category of the dragon receives a +1 luck bonus on all saving throws and similar rolls, as for a stone of good luck (see the item description, page 267 of the Dungeon Master’s Guide). If the dragon gives an enspelled gem to another creature, only that bearer gets the bonus. The effect lasts 1d3 hours plus 3 hours per age category of the dragon but ends if the gem is destroyed. This ability is the
+Luck Bonus (Sp): Once per day an adult or older gold dragon can touch a gem, usually one embedded in the dragon’s hide, and enspell it to bring good luck. As long as the dragon carries the
 
-Adult Gold Dragon: CR 16; Huge dragon (fire); HD 23d12+115, hp 264; Init +4; Spd 60 ft., swim 60 ft., fly 200 ft. (poor); AC 30, touch 8, flat-footed 30; Base Atk +23; Grp +42; Atk +32 melee (2d8+11, bite); Full Atk +32 melee (2d8+11, bite), +27 melee (2d6+5, 2 claws), +27 melee (1d8+5, 2 wings), +27 melee (2d6+16, tail slap); Space/Reach 15 ft./10 ft. (bite 15 ft.); SA breath weapon, crush, frightful presence, spell-like abilities, spells; SQ alternate form, damage reduction 5/magic, darkvision 120 ft., immunity to fire, sleep, and paralysis, low-light vision luck bonus, spell resistance 23, vulnerability to cold, water breathing; AL LG; SV Fort +18, Ref +13, Will +18; Str 33, Dex 10, Con 21, Int
+| Special Abilities | Caster Level | SR |
+| --- | --- | --- |
+| Alternate form, immunity to fire,<br>flat-footed 17 vulnerability to cold, water breathing | — | — |
+| +10 natural)<br>flat-footed 19 | — | — |
+| +13 natural)<br>flat-footed 22 | 1st | — |
+| +16 natural) Bless<br>flat-footed 25 | 3rd | — |
+| +19 natural) DR 5/magic<br>flat-footed 27 | 5th | 21 |
+| +22 natural Luck bonus<br>flat-footed 30 | 7th | 23 |
+| +25 natural) DR 10/magic<br>flat-footed 33 | 9th | 25 |
+| +28 natural) Geas/quest, detect gems<br>flat-footed 34 | 11th | 27 |
+| +31 natural) DR 15/magic<br>flat-footed 37 | 13th | 28 |
+| +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
+| +37 natural) DR 20/magic<br>flat-footed 39 | 17th | 31 |
+| +40 natural) Foresight<br>flat-footed 42<br>as arcane spells.<br>gem, it and every good creature in a 10-foot radius per age category<br>of the dragon receives a +1 luck bonus on all saving throws and<br>similar rolls, as for a stone of good luck (see the item description,<br>page 267 of the Dungeon Master’s Guide). If the dragon gives an<br>enspelled gem to another creature, only that bearer gets the<br>bonus. The effect lasts 1d3 hours plus 3 hours per age category of<br>the dragon but ends if the gem is destroyed. This ability is the<br>equivalent of a 2nd-level spell. | 19th | 33 |
 
-equivalent of a 2nd-level spell.
+Detect Gems (Sp): An old or older gold dragon can use this ability three times per day. This is a divination effect similar to a detect magic spell, except that it finds only gems. The dragon can scan a 60-degree arc each round: By concentrating for 1 round it knows if there are any gems within the arc; 2 rounds of concentration reveal the exact number of gems; and 3 rounds reveal their exact location, type, and value. This ability is the equivalent of a 2ndlevel spell.
 
-three times per day. This is a divination effect similar to a detect magic spell, except that it finds only gems. The dragon can scan a 60-degree arc each round: By concentrating for 1 round it knows if there are any gems within the arc; 2 rounds of concentration reveal the exact number of gems; and 3 rounds reveal their exact location, type, and value. This ability is the equivalent of a 2ndlevel spell.
+Other Spell-Like Abilities: 3/day—bless (juvenile or older); 1/day—geas/quest (old or older), sunburst (ancient or older), foresight (great wyrm).
 
-1/day—geas/quest (old or older), sunburst (ancient or older), foresight (great wyrm).
+Skills: Disguise, Heal, and Swim are considered class skills for gold dragons.
 
-gold dragons.
+Adult Gold Dragon: CR 16; Huge dragon (fire); HD 23d12+115, hp 264; Init +4; Spd 60 ft., swim 60 ft., fly 200 ft. (poor); AC 30, touch 8, flat-footed 30; Base Atk +23; Grp +42; Atk +32 melee (2d8+11, bite); Full Atk +32 melee (2d8+11, bite), +27 melee (2d6+5, 2 claws), +27 melee (1d8+5, 2 wings), +27 melee (2d6+16, tail slap); Space/Reach 15 ft./10 ft. (bite 15 ft.); SA breath weapon, crush, frightful presence, spell-like abilities, spells; SQ alternate form, damage reduction 5/magic, darkvision 120 ft., immunity to fire, sleep, and paralysis, low-light vision luck bonus, spell resistance 23, vulnerability to cold, water breathing; AL LG; SV Fort +18, Ref +13, Will +18; Str 33, Dex 10, Con 21, Int 20, Wis 21, Cha 20.
 
-20, Wis 21, Cha 20.
-
-Disguise +28, Hide –1, Intimidate +24, Jump +46, Knowledge (arcana) +20, Knowledge (local) +25, Knowledge (nobility and royalty) +15, Listen +30, Move Silently +7, Search +28, Sense Motive +27, Spellcraft +28, Spot +30, Swim +19; Survival +15; Alertness,
+Skills and Feats: Bluff +13, Concentration +20, Diplomacy +30, Disguise +28, Hide –1, Intimidate +24, Jump +46, Knowledge (arcana) +20, Knowledge (local) +25, Knowledge (nobility and royalty) +15, Listen +30, Move Silently +7, Search +28, Sense Motive +27, Spellcraft +28, Spot +30, Swim +19; Survival +15; Alertness,
 
 Flyby Attack, Improved Initiative, Leadership, Negotiator, Power Attack, Stealthy, Wingover.
 
@@ -27528,11 +27571,11 @@ If your creature comes from another plane and it’s not an elemental, it’s an
 
 Plant: This type comprises vegetable creatures. Note that regular plants, such as one finds growing in gardens and fields, lack Wisdom and Charisma scores and thus are not creatures, but objects, even though they are alive. Plant creatures have average combat ability and hit points and poor saving throws, but have immunity to many forms of attack.
 
-Undead: Undead are once-living creatures animated by spiritual or supernatural forces. Undead have poor combat ability, average hit points, and poor saving throws, but have immunity to many forms of attack. If you want to create an undead creature with formidable combat abilities, you will need to give it high CREATURE Strength or Dexterity, or provide it with dangerous special attacks and defenses.
+Undead: Undead are once-living creatures animated by spiritual or supernatural forces. Undead have poor combat ability, average hit points, and poor saving throws, but have immunity to many forms of attack. If you want to create an undead creature with formidable combat abilities, you will need to give it high Strength or Dexterity, or provide it with dangerous special attacks and defenses.
 
 If it’s dead, but still kicking, it’s undead (although it could be a construct if it’s just a collection of parts animated through an arcane process). If the creature has energy drain or ability drain capability, it is more likely undead than a construct.
 
-Vermin: This type includes insects, arachnids, other arthropods, worms, and similar invertebrates. Vermin have average combat ability and hit points and poor saving throws, but are often mindless and therefore have immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects). SIZE Use this type for giant bugs and other mindless invertebrates. If your creature has an Intelligence score and you’ve considered the vermin type, it’s probably a magical beast or an aberration instead.
+Vermin: This type includes insects, arachnids, other arthropods, worms, and similar invertebrates. Vermin have average combat ability and hit points and poor saving throws, but are often mindless and therefore have immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects). Use this type for giant bugs and other mindless invertebrates. If your creature has an Intelligence score and you’ve considered the vermin type, it’s probably a magical beast or an aberration instead.
 
 ## TARGET CHALLENGE RATING
 
@@ -27542,63 +27585,58 @@ If you are interested in creating your own monsters for a particular game or cam
 
 Table 5–1: Creature Size, Ability Scores, and Damage
 
-|  | Minimum |  |  |  | Minimum |
-| --- | --- | --- | --- | --- | --- |
-| Size | CR | Str | Dex | Con | HD |
-| Fine | – | 1 | 16–27 | 2–11 | — |
-| Diminutive | – | 1 | 14–25 | 4–13 | — |
-| Tiny | – | 2–5 | 12–23 | 4–15 | — |
-| Small | – | 4–11 | 10–21 | 6–17 | 1/2 |
-| Medium | – | 8–19 | 8–19 | 8–19 | 1 |
-| Large | 2 | 18–27 | 6–17 | 10–23 | 2 |
-| Huge |  | 24–33 | 4–15 | 12–27 |  |
-| Gargantuan |  | 30–41 | 4–13 | 14–31 |  |
-| Colossal |  | 36–49 | 2–11 | 18–39 |  |
+As you proceed through the steps of creating your monster, use your target CR to guide your decisions about what value to assign. Your final monster design may or may not match the target CR, but you will be much less likely to create a monster that never misses or can’t be hit.
+
+# CREATING THE MONSTER
 
 All the other elements of the monster recipe serve to put your concept into words and numbers so you can use the monster in play. The steps below are not presented in the same order as a monster entry, because some items that appear late in a monster entry (for example, the monster’s ability scores) affect decisions you might make about items that precede them.
+
+## CREATURE TYPE
 
 A creature’s type defines what the creature is like and what it can do in the much the same way as a character’s class defines the character’s abilities. A creature’s type determines the size of its Hit Dice and how magic affects the creature; for example, the hold animal spell affects only creatures of the animal type.
 
 Type, along with size, helps determine the monster’s ability scores and damage values. Consider your concept for the monster, and choose the type that best matches that concept. Full descriptions of each type’s features and traits appear in Chapter 7: Glossary.
 
-and easy to overlook? If so, it should be smaller.
+## SIZE
 
-It’s important to remember that a creature’s total volume is what determines its size. If a creature is significantly denser or less dense than a regular animal, then its weight is a poor indicator of size. For example, the ghost of a human weighs nothing but is size
+A creature’s size affects its combat abilities in numerous ways. In general, the bigger the creature, the nastier it is. When assigning a size to your monster, think about your monster concept. Does the creature need to be really strong and tough? Does it have a voracious appetite? If so, it should be big. Is the creature sneaky, agile, and easy to overlook? If so, it should be smaller.
 
-number of Hit Dice. Table 5–1 shows suggested ability scores, Hit Dice, and natural weapon damage for monsters of various sizes. These are guidelines, not hard-and-fast requirements. Many creatures in this book do not adhere to the guidelines on the table.
+It’s important to remember that a creature’s total volume is what determines its size. If a creature is significantly denser or less dense than a regular animal, then its weight is a poor indicator of size. For example, the ghost of a human weighs nothing but is size Medium.
 
-should assign to a creature of this size. This reflects the size-based suggestions for number of HD, Strength, and damage capability. For example, if you are creating a Gargantuan creature, you should plan on a final CR of 6 or higher.
+A creature’s size should influence its ability scores and its number of Hit Dice. Table 5–1 shows suggested ability scores, Hit Dice, and natural weapon damage for monsters of various sizes. These are guidelines, not hard-and-fast requirements. Many creatures in this book do not adhere to the guidelines on the table. The column headers on Table 5–1 are defined below.
+
+Minimum CR: This column gives the minimum target CR you should assign to a creature of this size. This reflects the size-based suggestions for number of HD, Strength, and damage capability. For example, if you are creating a Gargantuan creature, you should plan on a final CR of 6 or higher.
 
 Str, Dex, Con: These numbers are typical values for a creature of the indicated size. The creature’s type influences which end of the given range a monster falls into; for example, since giants are often at the high end of the Strength range for their size, a Large giant’s Strength score should be closer to 27 than 18.
 
-As you proceed through the steps of creating your monster, use your target CR to guide your decisions about what value to assign. Your final monster design may or may not match the target CR, but you will be much less likely to create a monster that never misses or can’t be hit.
+|  | Maximum | Slam or |  | Claw or | Gore or |
+| --- | --- | --- | --- | --- | --- |
+| HD | HD | Tentacle | Bite | Sting | Tail |
+| — | 2 | — | 1 | — | — |
+| — | 4 | 1 | 1d2 | 1 | 1 |
+| — | 6 | 1 | 1d3 | 1d2 | 1d2 |
+| 1/2 | — | 1d3 | 1d4 | 1d3 | 1d4 |
+| 1 | — | 1d4 | 1d6 | 1d4 | 1d6 |
+| 2 | — | 1d6 | 1d8 | 1d6 | 1d8 |
+|  | — | 1d8 | 2d6 | 1d8 | 2d6 |
+|  | — | 2d6 | 2d8 | 2d6 | 2d8 |
+|  | — | 2d8 | 4d6 | 2d8 | 4d6 |
 
-# CREATING THE MONSTER
+Minimum
 
-## TYPE
+Minimum
 
-A creature’s size affects its combat abilities in numerous ways. In general, the bigger the creature, the nastier it is. When assigning a size to your monster, think about your monster concept. Does the creature need to be really strong and tough? Does it have a voracious appetite? If so, it should be big. Is the creature sneaky, agile,
-
-Medium.
-
-A creature’s size should influence its ability scores and its
-
-The column headers on Table 5–1 are defined below.
-
-Minimum CR: This column gives the minimum target CR you
-
-| Maximum | Slam or |  | Claw or | Gore or |
+| Size | CR | Str | Dex | Con |
 | --- | --- | --- | --- | --- |
-| HD | Tentacle | Bite | Sting | Tail |
-| 2 | — | 1 | — | — |
-| 4 | 1 | 1d2 | 1 | 1 |
-| 6 | 1 | 1d3 | 1d2 | 1d2 |
-| — | 1d3 | 1d4 | 1d3 | 1d4 |
-| — | 1d4 | 1d6 | 1d4 | 1d6 |
-| — | 1d6 | 1d8 | 1d6 | 1d8 |
-| — | 1d8 | 2d6 | 1d8 | 2d6 |
-| — | 2d6 | 2d8 | 2d6 | 2d8 |
-| — | 2d8 | 4d6 | 2d8 | 4d6 |
+| Fine | – | 1 | 16–27 | 2–11 |
+| Diminutive | – | 1 | 14–25 | 4–13 |
+| Tiny | – | 2–5 | 12–23 | 4–15 |
+| Small | – | 4–11 | 10–21 | 6–17 |
+| Medium | – | 8–19 | 8–19 | 8–19 |
+| Large | 2 | 18–27 | 6–17 | 10–23 |
+| Huge |  | 24–33 | 4–15 | 12–27 |
+| Gargantuan |  | 30–41 | 4–13 | 14–31 |
+| Colossal |  | 36–49 | 2–11 | 18–39 |
 
 Ability score guidelines for some creature types are given below.
 
@@ -29428,9 +29466,9 @@ and south walls. Along the center of the room are a couple of tables and perhaps
 
 At the west end of the north wall is a small, dark alcove. One wall section near the middle of the south wall appears to be made of fitted stone, not packed earth, like the walls in the rest of this complex. Set in the center of that wall section is a sturdy wooden door
 
-Six beds stand along the north wall, and nine along the south. (Some of the hobgoblins are obliged to share bunks with their comrades.) The beds are very low, and Three goblin slaves are here at all times here as well, their mattresses are made from canvas ticks stuffed with leaves. Each bed has a few personal items (see the Trea- D Hobgoblin Warriors (6): hp 6 each; see page sure section, below) stored near it or under it. Also under each bed are a covered bucket for slops, a clay pitcher of D Goblin Slaves (3): CR 1/3; Small humanoid water, and one or two sets of battered eating utensils. The hobgoblins use the firepits for cooking, and they usually keep the fires burning around the clock. The ceiling has a couple of small vents that let out the worst of the smoke, which is so dispersed by the time it reaches the surface that it’s unnoticeable. The system isn’t very efficient, but the hobgoblins are accustomed Skills and Feats: Craft (woodworking) +1, Hide +7, to the smoke. A small collection of cooking utensils is stacked near each pit.
+Six beds stand along the north wall, and nine along the south. (Some of the hobgoblins are obliged to share bunks with their comrades.) The beds are very low, and their mattresses are made from canvas ticks stuffed with leaves. Each bed has a few personal items (see the Treasure section, below) stored near it or under it. Also under each bed are a covered bucket for slops, a clay pitcher of water, and one or two sets of battered eating utensils. The hobgoblins use the firepits for cooking, and they usually keep the fires burning around the clock. The ceiling has a couple of small vents that let out the worst of the smoke, which is so dispersed by the time it reaches the surface that it’s unnoticeable. The system isn’t very efficient, but the hobgoblins are accustomed to the smoke. A small collection of cooking utensils is stacked near each pit.
 
-The two wooden dummies serve as targets for Tactics: Three of the six hobgoblins in this chamweapon practice. The leather ears have been added to make the figures look more like elves.
+The two wooden dummies serve as targets for weapon practice. The leather ears have been added to make the figures look more like elves.
 
 See areas 4A and 4B for details on the dark alcove and the stone wall section.
 
@@ -29438,15 +29476,13 @@ Creatures: This chamber is home to twenty-three hobgoblin warriors, but only six
 
 Nine are standing guard in areas 1 and 2, and another eight are out on patrols or raids at any given time.
 
-doing domestic chores for their hobgoblin masters.
+Three goblin slaves are here at all times here as well, doing domestic chores for their hobgoblin masters. D Hobgoblin Warriors (6): hp 6 each; see page 153 in the Monster Manual.
 
-153 in the Monster Manual.
+D Goblin Slaves (3): CR 1/3; Small humanoid (goblinoid); HD 1d8; hp 4; Init +1; Spd 30 ft.; AC 12, touch 12, flat-footed 11; Base Atk +0; Grp –5; Atk +0 melee (1d2–1, unarmed strike); Full Atk +0 melee (1d2–1, unarmed strike); SQ darkvision 60 ft.; AL NE; SV Fort +0, Ref +3, Will +0; Str 8, Dex 13, Con 10, Int 10, Wis 11, Cha 9.
 
-(goblinoid); HD 1d8; hp 4; Init +1; Spd 30 ft.; AC 12, touch 12, flat-footed 11; Base Atk +0; Grp –5; Atk +0 melee (1d2–1, unarmed strike); Full Atk +0 melee (1d2–1, unarmed strike); SQ darkvision 60 ft.; AL NE; SV Fort +0, Ref +3, Will +0; Str 8, Dex 13, Con 10, Int 10, Wis 11, Cha 9.
+Skills and Feats: Craft (woodworking) +1, Hide +7, Listen +2, Move Silently +7, Ride +5, Spot +2, Use Rope +2.
 
-Listen +2, Move Silently +7, Ride +5, Spot +2, Use Rope +2.
-
-ber are awake, and the other three are asleep. They sleep in their armor and keep their weapons handy— either hanging from their bedframes or stashed under their beds. The sleepers tend to snooze through any disturbance except other hobgoblins shouting for help. It takes the sleepers a full-round action to wake up and
+Tactics: Three of the six hobgoblins in this chamber are awake, and the other three are asleep. They sleep in their armor and keep their weapons handy— either hanging from their bedframes or stashed under their beds. The sleepers tend to snooze through any disturbance except other hobgoblins shouting for help. It takes the sleepers a full-round action to wake up and
 
 get out of bed, and a move action to pick up their weapons. Once armed, the sleepers tend to use the tactics described below.
 
@@ -29480,39 +29516,37 @@ easily wide enough to accommodate the apes.
 
 The apes don’t seem too pleased with the intru-
 
-The ladder in the northeast corner leads up about 12 feet to a dead end. Three feet of packed earth separate the end of the shaft from the surface. The hobgoblins created this feature to serve as an emergency exit for the outpost. With about 1 minute of digging, a charac- In a niche in the north wall is a pile of humanoid ter working with a shovel or a sword can clear away the dirt and open a path to the surface.
+The ladder in the northeast corner leads up about 12 feet to a dead end. Three feet of packed earth separate the end of the shaft from the surface. The hobgoblins created this feature to serve as an emergency exit for the outpost. With about 1 minute of digging, a character working with a shovel or a sword can clear away the dirt and open a path to the surface.
 
 The torch stuck in the north wall is an everburning torch, set here to give the apes some light. It can easily be removed.
 
 Creatures: As noted above, this chamber serves as the lair of two dire apes.
 
-D Dire Apes (2): hp 35 each; see page 62 in the Creature: The hobgoblin adept Hoortchuc calls Monster Manual.
+D Dire Apes (2): hp 35 each; see page 62 in the Monster Manual.
 
-Tactics: The adept in area 7 has reared and trained these apes to serve as fighting creatures. They attack any creature they see, except goblins or hobgoblins. If a foe should enter through the south door, both apes The journal features a careful accounting of the move to attack. Should the foe come from the west, where there’s room for only one ape to fight, the closest one charges in while the other tries to burst through the south door and attack the foe through area 7. (The apes aren’t very smart, but they know the outposts’ layout and they’re eager to fight.)
+Tactics: The adept in area 7 has reared and trained these apes to serve as fighting creatures. They attack any creature they see, except goblins or hobgoblins. If a foe should enter through the south door, both apes move to attack. Should the foe come from the west, where there’s room for only one ape to fight, the closest one charges in while the other tries to burst through the south door and attack the foe through area 7. (The apes aren’t very smart, but they know the outposts’ layout and they’re eager to fight.)
 
 Development: If the PCs get this far without alerting the hobgoblins to their presence, the screams of the apes serve as an effective alarm. If Hoortchuc, the adept from area 7, is still alive, he is the first to arrive.
 
-If a general alarm has been raised before the party gets this far, the hobgoblins in area 4 have already sent Hoortchuc also handles the feeding and ongoing a slave here (and one each to areas 7 and 8). Upon arriving, the goblin goes to the south door and waits for the adept in area 7 to release the apes. If Hoortchuc does not appear within 3 rounds, the goblin lifts the bar to D Hoortchuc: Male hobgoblin Expert 2/Adept 2; the south door and releases the creatures himself.
+If a general alarm has been raised before the party gets this far, the hobgoblins in area 4 have already sent a slave here (and one each to areas 7 and 8). Upon arriving, the goblin goes to the south door and waits for the adept in area 7 to release the apes. If Hoortchuc does not appear within 3 rounds, the goblin lifts the bar to the south door and releases the creatures himself.
 
-Once out of their chamber, the apes first try to go to area 7 to find the adept, if he is not present. If Hoortchuc is dead or absent, or if the apes can’t get into area 7, they go to area 4 and attack the first enemy they see or scent. If the adept is not on hand to take charge of the apes, the goblin slave picks up the everburning torch from the north wall and follows the apes. If the Skills and Feats: Appraise +9 (+11 for appraisals relatadept does take over, the goblin follows along but slips off to area 10 at the first opportunity.
+Once out of their chamber, the apes first try to go to area 7 to find the adept, if he is not present. If Hoortchuc is dead or absent, or if the apes can’t get into area 7, they go to area 4 and attack the first enemy they see or scent. If the adept is not on hand to take charge of the apes, the goblin slave picks up the everburning torch from the north wall and follows the apes. If the adept does take over, the goblin follows along but slips off to area 10 at the first opportunity.
 
-AREA 7: ADEPT’S CHAMBER (EL 4) This room contains a comfortable bed with an iron frame, a feather mattress, and pillows. A charcoal bra- Adept Spells Prepared: (3/2; save DC 12 + spell zier provides heat, and a small writing desk in one 6 corner holds a pile of parchments, pens, an inkwell,
+AREA 7: ADEPT’S CHAMBER (EL 4) This room contains a comfortable bed with an iron frame, a feather mattress, and pillows. A charcoal brazier provides heat, and a small writing desk in one 6 corner holds a pile of parchments, pens, an inkwell, and a small water clock. About half the parchments are blank; the rest contain notes that form a sort of personal journal (see the Creatures section, below, for details).
 
-and a small water clock. About half the parchments are blank; the rest contain notes that form a sort of personal journal (see the Creatures section, below, for details).
+In a niche in the north wall is a pile of humanoid skulls (mostly human and elf). Set into the wall above them is a small, double-bitted axe made from a single piece of silver. An artful combination of black and red enamel makes the blades appear to be dripping blood. The axe is the symbol of the deity Maglubiyet, patron of goblins and hobgoblins. Though useless as a tool or weapon, it’s worth 75 gp.
 
-skulls (mostly human and elf). Set into the wall above them is a small, double-bitted axe made from a single piece of silver. An artful combination of black and red enamel makes the blades appear to be dripping blood. The axe is the symbol of the deity Maglubiyet, patron of goblins and hobgoblins. Though useless as a tool or weapon, it’s worth 75 gp.
+Creature: The hobgoblin adept Hoortchuc calls this chamber home. He spends most of his time here considering plans for future raids, composing sermons to deliver to the rest of the outpost, and scribbling in his journal in Goblin.
 
-this chamber home. He spends most of his time here considering plans for future raids, composing sermons to deliver to the rest of the outpost, and scribbling in his journal in Goblin.
+The journal features a careful accounting of the passing days, since Hoortchuc must give a sermon every eight days. He also fills many pages with theological musings, and these notes form the basis of his sermons. In addition, the adept keeps notes on all the loot and slaves the warband has collected. His journal indicates that the band has captured far more slaves and taken considerably more loot than the outpost actually contains at present. Most of the missing treasure and slaves have been passed on to the local tribal chieftain. The hobgoblins have spent the remaining cash and killed the remaining slaves, either in gladiatorial matches or as sacrifices to their god, Maglubiyet.
 
-passing days, since Hoortchuc must give a sermon every eight days. He also fills many pages with theological musings, and these notes form the basis of his sermons. In addition, the adept keeps notes on all the loot and slaves the warband has collected. His journal indicates that the band has captured far more slaves and taken considerably more loot than the outpost actually contains at present. Most of the missing treasure and slaves have been passed on to the local tribal chieftain. The hobgoblins have spent the remaining cash and killed the remaining slaves, either in gladiatorial matches or as sacrifices to their god, Maglubiyet.
+Hoortchuc also handles the feeding and ongoing training of the apes in area 6. He isn’t too concerned about their hygiene, which accounts for the stench in the apes’ den.
 
-training of the apes in area 6. He isn’t too concerned about their hygiene, which accounts for the stench in the apes’ den.
+D Hoortchuc: Male hobgoblin Expert 2/Adept 2; CR 4; Medium humanoid (goblinoid); HD 2d6+2 plus 2d6+2; hp 18; Init +1; Spd 30 ft.; AC 11, touch 11, flatfooted 10; Base Atk +2; Grp +1; Atk +1 (1d6–1, quarterstaff) or +3 ranged (1d8/19–20, light crossbow); Full Atk +1 (1d6–1, quarterstaff) or +3 ranged (1d8/19–20, light crossbow); AL LE; SV Fort +1, Ref +1, Will +10; Str 8, Dex 12, Con 13, Int 15, Wis 14, Cha 12.
 
-CR 4; Medium humanoid (goblinoid); HD 2d6+2 plus 2d6+2; hp 18; Init +1; Spd 30 ft.; AC 11, touch 11, flatfooted 10; Base Atk +2; Grp +1; Atk +1 (1d6–1, quarterstaff) or +3 ranged (1d8/19–20, light crossbow); Full Atk +1 (1d6–1, quarterstaff) or +3 ranged (1d8/19–20, light crossbow); AL LE; SV Fort +1, Ref +1, Will +10; Str 8, Dex 12, Con 13, Int 15, Wis 14, Cha 12.
+Skills and Feats: Appraise +9 (+11 for appraisals relating to metalwork or traps), Concentration +6, Craft (metalworking) +7, Craft (trapmaking) +7, Diplomacy +3, Handle Animal +8, Heal +7, Intimidate +6, Knowledge (religion) +3, Ride +3, Sense Motive +7, Spot +7; Combat Casting, Iron Will.
 
-ing to metalwork or traps), Concentration +6, Craft (metalworking) +7, Craft (trapmaking) +7, Diplomacy +3, Handle Animal +8, Heal +7, Intimidate +6, Knowledge (religion) +3, Ride +3, Sense Motive +7, Spot +7; Combat Casting, Iron Will.
-
-level): 0—cure minor wounds, light, mending; 1st—bless, command.
+Adept Spells Prepared: (3/2; save DC 12 + spell level): 0—cure minor wounds, light, mending; 1st—bless, command.
 
 Possessions: Quarterstaff, light crossbow, case of best of them into his schemes. He also spends a fair 10 bolts, scroll of dispel magic, scroll of cure critical amount of time keeping records and writing reports for wounds, potion of cure moderate wounds wand of burning his chieftain. hands (38 charges), wand of cure light wounds (22 D Vuroosk: Male hobgoblin Fighter 2/Ranger 2; charges). CR 4; Medium humanoid (goblinoid); HD 2d10+2 plus
 
