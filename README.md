@@ -256,16 +256,52 @@ pytest
 ```
 
 The test suite generates its own PDFs with reportlab (`tests/make_fixture.py`),
-so no sample documents are stored in the repository. CI runs `ruff check
-pdf2md tests tools` as a separate lint job and reports coverage on every test
-run (the pytest job gates at 90%).
+so the unit tests need nothing else. CI runs `ruff check pdf2md tests tools` as a
+separate lint job and reports coverage on every test run (the pytest job gates at
+90%).
 
-Any PDFs placed in the repository root (the large sample books are gitignored)
-are picked up by `tests/test_real_pdfs.py` as smoke tests: each file up to
-2 MB is converted end to end and checked for output that is identical between
-serial and parallel extraction, for unmapped glyphs, and for footnote
-references that resolve to a definition. The module skips when no PDFs are
-present; set `PDF2MD_SMOKE_MAX_BYTES` to include larger books.
+The sample books in the repository root are picked up by
+`tests/test_real_pdfs.py` as smoke tests: each file up to 2 MB is converted end to
+end and checked for output that is identical between serial and parallel
+extraction, for unmapped glyphs, and for footnote references that resolve to a
+definition. The module skips when no PDFs are present; set
+`PDF2MD_SMOKE_MAX_BYTES` to include larger books.
+
+### The golden corpus
+
+The repository tracks 41 sample books (296 MB) and their conversions in `md/`
+(29 MB). `md/` is the oracle rather than documentation, and
+`tests/test_golden_corpus.py` enforces it in two halves.
+
+The cheap half reads `md/` alone and runs in every matrix leg, in under a
+second: the corpus must meet its budgets — invalid GFM data rows stay 0, tables
+whose delimiter row disagrees with the header stay 0 (GFM renders no table at all
+then), bogus header rows stay at or below 3, HTML table fallbacks and
+wrapped-prose rows stay under their ceilings, recovered columns and `<th>` header
+rows stay above their floors — and no file may contain unmapped glyphs, leaked
+tracebacks, dangling footnote references, or page markers (a marked build is a
+different corpus, and would make the byte comparison lie).
+
+The expensive half converts nine books and compares them byte for byte with
+`md/`. It runs under `PDF2MD_GOLDEN=1`, as its own CI job (`golden-corpus`),
+because it costs about five minutes and the smoke tests above cover only the 14 of
+41 files that are under 2 MB. The books are chosen for how differently they
+break, and between them carry the whole remaining defect inventory: the free-rule
+wide table and ivory row bands of the *Player's Handbook*, the three ruled blocks
+sharing a page in the *Dungeon Master's Guide*, the stat matrix of the *Monster
+Manual*, two-column spell blocks in the *Spell Compendium*, dense small-type
+tables in the *Rules Compendium*, the books whose gutters and captions defeated
+the column search (*Cityscape*, *Complete Divine*), the 57 HTML table fallbacks
+of the *Epic Level Handbook*, and the 38 `<th>` header rows of the *3.5 Update
+Booklet*.
+
+This exists because the corpus goes stale silently: a heuristic that moves one
+table in one book leaves the other forty looking untouched in review. So the
+workflow is change the reader, rebuild (`python tools/convert_list.py <list> md`),
+read the diff, commit both together. `PINNED_PDFPLUMBER` records which
+pdfplumber release produced `md/`; a dependency bump fails the byte comparison
+until the corpus has been regenerated and read, rather than looking like a
+regression in the reader.
 
 ## Corpus tools
 

@@ -35,17 +35,16 @@ def _first_col(lines: list[str], start: int) -> list[str]:
     return out
 
 
-def main() -> int:
-    if len(sys.argv) != 2:
-        print(__doc__, file=sys.stderr)
-        return 2
-    total = 0
-    for path in sorted(Path(sys.argv[1]).glob("*.md")):
-        lines = path.read_text().splitlines()
-        n = 0
-        examples = []
-        i = 0
-        while i < len(lines) - 1:
+def scan_file(path) -> list[tuple[int, str]]:
+    """Every flag in one file, as (line number, header line).
+
+    Importable so tests/golden_corpus.py can assert a budget over the shipped
+    corpus without restating the rules here.
+    """
+    lines = Path(path).read_text().splitlines()
+    flags = []
+    i = 0
+    while i < len(lines) - 1:
             if lines[i].startswith("|") and SEP_RE.match(lines[i + 1]):
                 cells = [c.strip() for c in lines[i].strip("|").split("|")]
                 labelled = cells and (
@@ -59,15 +58,23 @@ def main() -> int:
                     )
                 )
                 if labelled:
-                    n += 1
-                    if len(examples) < 2:
-                        examples.append(f"@{i + 1}: {lines[i][:80]}")
+                    flags.append((i + 1, lines[i]))
                 i += 2
             else:
                 i += 1
-        if n:
-            total += n
-            print(f"{path.name[:40]:40} {n:>3}  {examples[0]}")
+    return flags
+
+
+def main() -> int:
+    if len(sys.argv) != 2:
+        print(__doc__, file=sys.stderr)
+        return 2
+    total = 0
+    for path in sorted(Path(sys.argv[1]).glob("*.md")):
+        flags = scan_file(path)
+        if flags:
+            total += len(flags)
+            print(f"{path.name[:40]:40} {len(flags):>3}  @{flags[0][0]}: {flags[0][1][:80]}")
     print("TOTAL", total)
     return 0
 

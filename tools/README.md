@@ -134,7 +134,24 @@ a fall is worth a page diff to confirm it is a fix and not a loss.
 | `scan_gfm_tables.py md` | 0 invalid rows; 89 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
 | `scan_gfm_tables.py md` | 3085 GFM tables / 34107 data rows / 11876 columns; 236 HTML tables, 46 with `<th>`; 4,380 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
 | `scan_junk.py md` | no leader-dot contents lines, index headings or running headers left; 25 bare-number lines remain in 6 books (ELH 3, Monster Manual 3, Monster Manual III 1, Player's Handbook 2, Player's Handbook II 9, Savage Species 7) - table value columns printed as prose lists, unchanged | 25 in the same 6 books |
+| `scan_gfm_tables.py md` | 0 tables whose delimiter row disagrees with the header (`gfm_bad_separator`: GFM renders no table then) | not counted |
 | `audit_word_loss.py build/new41 build/new43` | 0 pages of 6,253 flagged (0.2.1 -> 0.2.2 comparison: 63 pages, 352 tokens; none is a loss - the tokens are hyphen fragments (`effec-`, `tive`) now assembled into whole words, and old column-glue artifacts (`deniedge`, `creait`, `StartingTraitsAbility`) that no longer exist | - |
+
+### The corpus is a test fixture now
+
+These numbers are no longer only an argument to have by hand.
+`tests/test_golden_corpus.py` imports `scan_file()` from both scanners, so the
+budgets it asserts over `md/` are measured by the same code that prints this
+table rather than restated in a test, and a pull request that regenerates the
+corpus worse trips CI. Nine of these books are additionally converted and
+compared byte for byte with `md/` in the `golden-corpus` CI job.
+
+Two consequences for working here. A new counter belongs in the scanners, not in
+a test: that is how `gfm_bad_separator` came about — writing the gate needed a
+way to make it fail, and the audit had a blind spot for tables GFM does not parse
+at all. And changing a reader means rebuilding `md/` in the same commit: the byte
+comparison is the thing that notices a stale corpus, and it is the check that a
+fix to one book did not quietly move a table in another.
 
 The three remaining header flags are a caption printed inside the grid rather
 than above it, and two tables whose rows are interleaved with a neighbouring

@@ -93,6 +93,16 @@ def scan_file(path: Path) -> tuple[Counter, list[str]]:
             width = cells(table[0])
             if width < 1:
                 issues.append(f"{path.name}:{i + 1}: empty GFM header row")
+            sep = cells(table[1])
+            if sep != width:
+                # Worth its own counter, because it is worse than a bad data row:
+                # GFM parses no table at all when the delimiter row disagrees with
+                # the header, so the block renders as a line of literal pipes.
+                issues.append(
+                    f"{path.name}:{i + 2}: GFM separator declares {sep} cells, "
+                    f"header {width} (GFM renders no table)"
+                )
+                stats["gfm_bad_separator"] += 1
             bad = [
                 (i + 1 + k, cells(ln))
                 for k, ln in enumerate(table)
