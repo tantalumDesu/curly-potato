@@ -20,9 +20,11 @@ import html
 import logging
 import math
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from typing import Callable, Optional
 
+from .footnotes import normalize_label
 from .text import Line, Word, layout_words, render_line
 
 logger = logging.getLogger(__name__)
@@ -58,6 +60,7 @@ class TableBlock:
     bbox: tuple
     detector: str  # "lines" or "text"
     grid: list[list[Optional[Cell]]]  # every position points at the cell covering it
+    has_header: bool = True  # False: the first grid row is a data row, not a header
 
     @property
     def nrows(self) -> int:
@@ -86,6 +89,289 @@ class TableBlock:
 class AlignedResult:
     table: TableBlock
     line_ids: set  # id() of every Line consumed by the table
+
+
+# ------------------------------------------------------------------ indexed tables
+
+IDX_DIGIT_RE = re.compile(r"\d{1,3}")
+IDX_MIN_ROWS = 3  # fewest numbered rows that make an indexed table
+IDX_HEADER_GAP = 3.0  # how far above the first row a header line may sit, in line sizes
+
+
+def find_indexed_tables(
+    lines: list[Line], body: float, ruled=(), refs=frozenset()
+) -> list[AlignedResult]:
+    """Numbered roll and lore tables: a digit index column beside prose cells.
+
+    The layout this reads fills whole sidebars and appendix pages (monster
+    lore tables, d20 hook tables, reputation tables):
+
+        Knowledge (the Planes) DC  Result      <- header line, two cells
+        18  This strange, rocky creature is…  <- row: index + wrapped prose
+            elemental. This result reveals…   <- wrapped cells continue
+        28  This creature is a black rock…
+
+    The general borderless reader passes these by twice over: its blocks
+    flush at a "18 This …" line (a digit and a capital look like a numbered
+    note), and its cells would average well over six words. Both are right
+    for prose protection and wrong for an indexed table, whose index column
+    is made of bare digits, runs non-decreasing, and sits at one x position
+    while the prose column starts at another. That shape — three or more
+    digit-led rows on one baseline grid, prose continuing at a fixed x
+    beside them — is what this reader claims. A two-cell header above the
+    run becomes the table's header row when it is there; without one the
+    table renders as an all-data-row HTML table (GFM has no headerless
+    form).
+
+    Two shapes must never be claimed, and the caller supplies the evidence
+    for both: ``ruled`` holds the bboxes of tables already read on the page
+    (ruled, matrix, strip, aligned) — the numbered notes below or beside
+    them share this run shape — and ``refs`` the labels referenced by
+    superscripts inside those tables. A run sitting in a table's x range
+    just above or below it, or carrying a referenced label, is a note chain.
+    """
+    results: list[AlignedResult] = []
+    claimed: set[int] = set()
+    runs = _indexed_runs(lines, body)
+    for rows, conts, header in runs:
+        # A run of single-line entries with no wrapped cell is a roll table
+        # of the kind the strip reader gates by length and anchoring (and
+        # deliberately leaves as text when short); a numbered list looks the
+        # same. Only prose cells that wrap make an indexed table.
+        if not conts:
+            continue
+        first = rows[0]
+        # A numbered note below a detected table is not a table of its own:
+        # any table close above in the same x range claims these. Entries
+        # are (x0, y0, x1, y1) bboxes.
+        if any(
+            tb[0] - 6 <= first.words[0].x0 <= tb[2] + 6
+            and 0 <= first.top - tb[3] <= 12 * first.size
+            for tb in ruled or ()
+        ):
+            continue
+        # Notes beside a table (their own column) share the table's page: a
+        # label referenced by a superscript inside that table marks the run
+        # as a note chain, wherever it sits.
+        if any(normalize_label(ln.words[0].text) in refs for ln in rows):
+            continue
+        # Below the full row count only a lore-table fragment passes: the
+        # caption above it (or a bare DC label where the Result column has
+        # no caption) is a shape a note chain never has.
+        short = len(rows) < IDX_MIN_ROWS
+        if short and not (
+            (header is not None and _caption_header(header, first))
+            or _dc_label(lines, first)
+        ):
+            continue
+        tb = _indexed_table(lines, rows, conts, header, body,
+                            2 if short else IDX_MIN_ROWS)
+        if tb is None:
+            continue
+        ids = {id(ln) for ln in rows + conts}
+        if header is not None:
+            ids.add(id(header))
+        results.append(AlignedResult(table=tb, line_ids=ids))
+        claimed.update(ids)
+    return results
+
+
+def _indexed_runs(lines: list[Line], body: float):
+    """Digit-led rows with their wrapped continuations and the header above.
+
+    Returns ``[(rows, conts, header), …]``. Rows are lines that open with a
+    bare 1–3 digit number at a steady x and non-decreasing value; conts are
+    the wrapped lines that follow each row at the prose column's x; header
+    is the two-cell line above the first row, or None when there is none.
+    Two-row runs are returned as well; whether a short run may be claimed
+    (only lore-table fragments) is decided by the caller.
+    """
+    runs: list[tuple[list, list, Optional[Line]]] = []
+    rows: list[Line] = []
+    conts: list[Line] = []
+    idx_x = text_x = 0.0
+    last_value = -1
+    # x starts that recur across rows are the table's columns (a three-column
+    # table "d8 | Color | Effect" wraps its last column's cells at the Effect
+    # column's x, not at the leftmost prose x). Conts may hang from any of
+    # them; one-off word positions do not qualify.
+    col_xs: list[tuple[float, int]] = []
+
+    def _note_cols(ln: Line) -> None:
+        for w in ln.words[1:]:
+            if w.sup and w.text.isdigit():
+                continue
+            for k, (x, n) in enumerate(col_xs):
+                if abs(w.x0 - x) <= 3.0:
+                    col_xs[k] = (x, n + 1)
+                    break
+            else:
+                col_xs.append((w.x0, 1))
+
+    def _at_col(x: float) -> bool:
+        return any(abs(x - cx) <= 4.0 for cx, n in col_xs if n >= 2)
+
+    def close():
+        nonlocal rows, conts, idx_x, text_x, last_value
+        if len(rows) >= 2:
+            header = _indexed_header(lines, rows[0], body)
+            runs.append((rows, conts, header))
+        rows, conts, idx_x, text_x, last_value = [], [], 0.0, 0.0, -1
+        col_xs.clear()
+
+    for ln in lines:
+        first = ln.words[0] if ln.words else None
+        if first is not None and IDX_DIGIT_RE.fullmatch(first.text) and len(ln.words) >= 2:
+            value = int(first.text)
+            if (
+                rows
+                and (abs(first.x0 - idx_x) > 3.0 or value < last_value)
+            ):
+                close()
+            if not rows:
+                rest = [w for w in ln.words[1:] if not (w.sup and w.text.isdigit())]
+                if not rest:
+                    continue
+                idx_x = first.x0
+                text_x = min(w.x0 for w in rest)
+            else:
+                rest = [w for w in ln.words[1:] if not (w.sup and w.text.isdigit())]
+                text_x = min([text_x, *(w.x0 for w in rest)])
+            _note_cols(ln)
+            rows.append(ln)
+            last_value = value
+            continue
+        if (
+            rows
+            and ln.words
+            and (
+                abs(ln.words[0].x0 - text_x) <= 4.0 or _at_col(ln.words[0].x0)
+            )
+            # The chain hangs from the previous line (row or cont), so a cell
+            # that wraps three or more times still holds together; measuring
+            # from the row would break the run on every extra wrap.
+            and ln.top - (conts[-1] if conts and conts[-1].top > rows[-1].top else rows[-1]).bottom
+            < 2.2 * max(ln.size, rows[-1].size)
+        ):
+            conts.append(ln)
+            continue
+        if rows:
+            close()
+    close()
+    return runs
+
+
+def _dc_label(lines: list[Line], first_row: Line) -> bool:
+    """True when a bare DC label sits directly above the run's first row."""
+    idx = next((i for i, ln in enumerate(lines) if ln is first_row), None)
+    if idx is None or idx == 0:
+        return False
+    label = lines[idx - 1]
+    if (
+        label.words
+        and first_row.top - label.bottom > IDX_HEADER_GAP * max(label.size, first_row.size)
+    ):
+        return False
+    return render_line(label).strip().upper() == "DC"
+
+
+def _caption_header(header: Line, first_row: Line) -> bool:
+    """True when a short run's header is a short caption, not a stolen row.
+
+    A two-row lore fragment keeps its caption above it, but a two-note chain
+    below an ordinary table has that table's last row directly above its
+    first note — wide as the table itself. A caption spans a fraction of the
+    data rows' width; a stolen row spans all of it.
+    """
+    if not header.words or not first_row.words:
+        return False
+    hspan = max(w.x1 for w in header.words) - min(w.x0 for w in header.words)
+    rspan = max(w.x1 for w in first_row.words) - min(w.x0 for w in first_row.words)
+    return rspan > 0 and hspan <= 0.5 * rspan
+
+
+def _indexed_header(lines: list[Line], first_row: Line, body: float) -> Optional[Line]:
+    """The two-cell header line above an indexed run, if there is one."""
+    idx = next((i for i, ln in enumerate(lines) if ln is first_row), None)
+    if idx is None or idx == 0:
+        return None
+    header = lines[idx - 1]
+    if (
+        header.words
+        and IDX_DIGIT_RE.fullmatch(header.words[0].text)
+    ):
+        return None
+    if first_row.top - header.bottom > IDX_HEADER_GAP * max(header.size, first_row.size):
+        return None
+    if len(_segments(header, GUTTER_FACTOR * body)) < 2:
+        return None
+    return header
+
+
+def _indexed_table(
+    lines, rows, conts, header, body, min_rows: int = IDX_MIN_ROWS
+) -> Optional[TableBlock]:
+    """Grid for one indexed run: an index column and a prose column."""
+    idx_x0 = min(ln.words[0].x0 for ln in rows)
+    idx_x1 = max(ln.words[0].x1 for ln in rows)
+    text_x0 = min(
+        w.x0 for ln in rows for w in ln.words[1:] if not (w.sup and w.text.isdigit())
+    )
+    text_x1 = max(
+        w.x1
+        for ln in rows + conts
+        for w in ln.words
+        if not (IDX_DIGIT_RE.fullmatch(w.text) and w.x1 <= text_x0)
+    )
+    mid = (idx_x1 + text_x0) / 2.0
+    if mid <= idx_x0 or mid >= text_x0:
+        return None
+
+    members = ([[header]] if header is not None else []) + [
+        [ln]
+        + [
+            c
+            for c in conts
+            if c.top > ln.top and (nxt is None or c.top < nxt.top)
+        ]
+        for ln, nxt in zip(rows, [*rows[1:], None])
+    ]
+    ext = [
+        (min(ln.top for ln in m) - 2.0, max(ln.bottom for ln in m) + 2.0)
+        for m in members
+    ]
+    y_lo = ext[0][0]
+    y_hi = ext[-1][1]
+    row_edges = _midpoints(ext)
+    x_lo, x_hi = idx_x0 - 3.0, text_x1 + 3.0
+    cells_bbox = []
+    for r in range(len(ext)):
+        y0 = y_lo if r == 0 else row_edges[r - 1]
+        y1 = y_hi if r == len(ext) - 1 else row_edges[r]
+        cells_bbox.append((x_lo, y0, mid, y1))
+        cells_bbox.append((mid, y0, x_hi, y1))
+
+    claimed = ([header] if header is not None else []) + rows + conts
+    words = [w for ln in claimed for w in ln.words]
+    tb = _build(cells_bbox, words, body, "text")
+    if tb is None or tb.nrows < min_rows + (0 if header else 1) or tb.ncols != 2:
+        return None
+    tb.has_header = header is not None
+    if tb.fill_ratio() < 0.5:
+        return None
+    # Every data row's index cell must be a bare digit, and its text cell
+    # must have content: anything else means the run was not an indexed
+    # table after all.
+    data = tb.grid[1:] if header is not None else tb.grid
+    for row in data:
+        idx_cell, text_cell = row[0], row[1]
+        if idx_cell is None or text_cell is None:
+            return None
+        if not IDX_DIGIT_RE.fullmatch(_plain(idx_cell).strip()):
+            return None
+        if text_cell.empty:
+            return None
+    return tb
 
 
 # ---------------------------------------------------------------- ruled tables
@@ -226,20 +512,69 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
     continuation line."""
     blocks: list[list[int]] = []
     cur: list[int] = []
+    # Segment-start xs of the block's rows, excluding their first (margin)
+    # segment, with counts: a wrapped cell continues at its column's x.
+    col_starts: dict = Counter()
 
     def is_row(i: int) -> bool:
         return len(segs[i]) >= 2
 
     def flush() -> None:
-        # Trailing text ends the table, except a lowercase line: that continues a wrapped label.
-        while cur and not is_row(cur[-1]) and not _continues(lines[cur[-1]]):
+        # Trailing text ends the table, except a lowercase line: that
+        # continues a wrapped label. A digit-led line at the rows' start x
+        # is a row whose columns printed too tight to segment ("95-100
+        # M282 +10 armor/shield" closing a d% list) - it stays in the block.
+        margin = (
+            min(segs[j][0][0] for j in cur if is_row(j))
+            if any(is_row(j) for j in cur)
+            else None
+        )
+
+        def row_shaped(k: int) -> bool:
+            ln = lines[k]
+            return (
+                margin is not None
+                and bool(ln.words)
+                and ln.words[0].text[:1].isdigit()
+                and abs(ln.words[0].x0 - margin) <= 3.0
+            )
+
+        while (
+            cur
+            and not is_row(cur[-1])
+            and not _continues(lines[cur[-1]])
+            and not row_shaped(cur[-1])
+        ):
             cur.pop()
         if sum(1 for i in cur if is_row(i)) >= 2:
             blocks.append(list(cur))
         cur.clear()
+        col_starts.clear()
+
+    def counts_row(i: int) -> None:
+        for s in segs[i][1:]:
+            col_starts[round(s[0])] += 1
+
+    def at_inner_col(ln: Line) -> bool:
+        x = ln.words[0].x0 if ln.words else 0.0
+        return any(abs(x - sx) <= 3.0 for sx, n in col_starts.items() if n >= 2)
 
     for i, ln in enumerate(lines):
-        if NOTE_RE.match(render_line(ln)):
+        # A note's marker sits at the column margin and its text is one
+        # prose run (a single segment at the block gutter): at the left edge
+        # of the block being built, or anywhere when no block is open. A row
+        # of a borderless table that starts with its index ("43 D247
+        # Apparatus of Kwalish", "15 Above plus Captain deVorn") splits into
+        # cell segments or sits inside the grid - that is a row, not a note.
+        if (
+            NOTE_RE.match(render_line(ln))
+            and len(segs[i]) == 1
+            and (
+                not cur
+                or ln.words[0].x0
+                <= min(lines[j].words[0].x0 for j in cur if lines[j].words) + 2.0
+            )
+        ):
             flush()
             continue
         if cur:
@@ -247,9 +582,34 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
             if ln.top - prev.bottom > 2.2 * max(ln.size, prev.size):
                 flush()
         if is_row(i):
+            counts_row(i)
             cur.append(i)
-        elif cur and (is_row(cur[-1]) or (_continues(ln) and any(is_row(j) for j in cur))):
-            # A cell label may wrap over several lines, each one continuing in lowercase.
+        elif cur and (
+            is_row(cur[-1])
+            or (
+                any(is_row(j) for j in cur)
+                and (
+                    _continues(ln)
+                    or at_inner_col(ln)
+                    # A d% row whose columns print too close to segment
+                    # ("04-05 M154 Cognizance crystal, 17 points" is one
+                    # segment at the block gutter) still starts at the rows'
+                    # x; consecutive tight rows must not end the block.
+                    or (
+                        bool(ln.words)
+                        and ln.words[0].text[:1].isdigit()
+                        and abs(
+                            ln.words[0].x0
+                            - min(segs[j][0][0] for j in cur if is_row(j))
+                        )
+                        <= 3.0
+                    )
+                )
+            )
+        ):
+            # A cell label may wrap over several lines, each one continuing
+            # in lowercase - or, for list-valued cells (a column of sage
+            # names, one per line), starting at the cell column's x.
             cur.append(i)
         else:
             flush()
@@ -301,8 +661,16 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
     # Columns come from the data rows (those with the most segments). Headers
     # and other rows are then attached to the column they overlap, or the
     # nearest one, so an offset header does not create a column of its own.
+    # The pattern is the largest segment count shared by several rows; a
+    # lone wider row is an artifact ("43 D247 Apparatus of Kwalish" in a d%
+    # list of 2-segment rows) and must not become the only data row - the
+    # fallback that follows would fold every segment into one column.
     seg_counts = [len(segs[members[0]]) for members in rows]
-    most = max(seg_counts)
+    shared = {n: seg_counts.count(n) for n in set(seg_counts)}
+    most = next(
+        (n for n in sorted(shared, reverse=True) if n >= 2 and shared[n] >= 3),
+        max(seg_counts),
+    )
     data = [r for r, n in enumerate(seg_counts) if n == most]
     if len(data) < 2:
         data = list(range(len(rows)))
@@ -362,9 +730,13 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
                 if gap > gutter:
                     return None  # stray segment far from any column: not a table
             # A header segment that spans two columns must not stretch one of them
-            # over the other: the column grows right only up to its neighbour.
+            # over the other: the column grows right only up to its neighbour,
+            # and a full-width row segment attached to a later column must not
+            # pull that column's left edge across its neighbour ("95-100 M282
+            # +10 armor/shield" would swing column 2 over the d% column).
             right_limit = cols[k + 1][0] - 2.0 if k + 1 < len(cols) else math.inf
-            cols[k][0] = min(cols[k][0], x0)
+            if k == 0 or x0 >= cols[k - 1][1]:
+                cols[k][0] = min(cols[k][0], x0)
             cols[k][1] = max(cols[k][1], min(x1, right_limit))
 
     # Row extents include their continuation lines.
@@ -542,8 +914,13 @@ def _cell_markdown(cell: Cell, resolve: Callable[[str], Optional[str]]) -> str:
 
 def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str:
     """Render as a GFM pipe table when the grid is plain, else as HTML."""
-    plain = all(c.rowspan == 1 and c.colspan == 1 for c in tb.origins()) and all(
-        cell is not None for row in tb.grid for cell in row
+    # GFM's first row is always the header, so a headerless table (e.g. an
+    # indexed run with no caption line above it) must fall through to HTML,
+    # where every row can stay a data row.
+    plain = (
+        tb.has_header
+        and all(c.rowspan == 1 and c.colspan == 1 for c in tb.origins())
+        and all(cell is not None for row in tb.grid for cell in row)
     )
     if plain and tb.ncols >= 2:
         rows = []
@@ -556,7 +933,7 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
 
     out = ["<table>"]
     for r, row in enumerate(tb.grid):
-        tag = "th" if r == 0 else "td"
+        tag = "th" if (r == 0 and tb.has_header) else "td"
         out.append("<tr>")
         for c, cell in enumerate(row):
             if cell is None or cell.row != r or cell.col != c:

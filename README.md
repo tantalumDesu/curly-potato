@@ -11,6 +11,12 @@ bulletins and academic papers.
 - **Borderless tables** whose columns line up by position. Headers that sit
   slightly off their numbers are still assigned to the right column. Prose is
   not mistaken for a table, and neither is a bulleted list.
+- **Numbered roll and lore tables** (a digit index column beside wrapped prose
+  cells — monster lore tables, d20 hook tables, reputation lists), with or
+  without a header line. A headerless one renders as an HTML table whose
+  every row stays a data row, since GFM pipe tables have no headerless form.
+  Numbered notes below or beside other tables share this shape and are kept
+  as footnotes instead.
 - **Footnotes**: small-font lines in the lower half of a page that start with a
   marker (`1`, `2.`, `(3)`, `*`, `†`, `¹`) become footnote definitions, and
   their wrapped continuation lines are joined back on. Superscript markers in
@@ -166,9 +172,9 @@ partial `.md` file behind.
   sub-columns beside a sidebar — can lose parts of the middle stream, and a
   page whose columns have no clean gutter (a table whose value column
   interleaves the prose column's ragged left edge) can fuse into one table.
-  Printed roll and lore tables (d20 hook tables, DC-led lore entries) stay in
-  place as text; only a lone lore row stranded on its page by a page break is
-  still read as a footnote definition.
+  A lore table whose fragment on one page has a single row, or a DC header of
+  its own only on the following page, can still be read as prose or as a
+  footnote definition.
 - **Roll tables that snake across strips** are detected only when they chain:
   the first strip starts at 0 or 1, every next strip continues the sequence
   side by side, and the whole table holds at least 16 entries. A shorter

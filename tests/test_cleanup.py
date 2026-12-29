@@ -114,3 +114,33 @@ def test_continuing_page_entries_are_dropped_until_prose():
     kept, still_open = strip_contents(next_page, lambda ln: 0, 9.0, continuing=True)
     assert kept == [prose]
     assert not still_open
+
+
+def test_a_lone_folio_on_the_body_baseline_is_removed():
+    # Some books set the folio on the last body line's own band, above the
+    # edge zone. Only its equality with the page number identifies it; a
+    # bare number that is not the page number (a wrapped stat value) stays.
+    words = [
+        _w("The", 50, 68, 300),
+        _w("vault", 72, 104, 300),
+        _w("yawns", 108, 140, 300),
+        _w("beyond", 144, 180, 300),
+    ]
+    page = _Page(words, height=800.0)
+    page.number = 167
+    page.words.append(_w("167", 560, 584, 704, size=9.0))
+    page.words.append(_w("13", 300, 312, 690, size=9.0))
+    strip_running_text([page], margin=0.07)
+    texts = [w.text for w in page.words]
+    assert "167" not in texts and "13" in texts
+
+
+def test_an_overprinted_folio_is_removed():
+    # Some books fake a bold folio by printing each glyph (or the whole
+    # number) twice; extraction yields "119922" for folio 192.
+    words = [_w("The", 50, 68, 300), _w("vault", 72, 104, 300)]
+    page = _Page(words, height=800.0)
+    page.number = 192
+    page.words.append(_w("119922", 560, 596, 704, size=9.0))
+    strip_running_text([page], margin=0.07)
+    assert "119922" not in [w.text for w in page.words]
