@@ -4,7 +4,13 @@ Notable changes to `pdf2md`. The package reads its version from the
 installed distribution metadata (`importlib.metadata`), so the version here
 tracks `pyproject.toml`.
 
-## Unreleased
+## 0.2.1 - 2026-12-29
+
+Table-shape fixes for the malformed tables in the sample-book conversions
+(Monster Manual, Player's Handbook, 3.5 Update Booklet), plus the corpus
+scans that measure them. No breaking API or CLI changes: every `Options`
+field and command-line flag of 0.2.0 keeps its meaning, and only the
+Markdown the table readers emit is affected. `md/` is regenerated.
 
 - **Stat matrices survive tall wrapped rows**: a monster stat table whose
   Skills or Feats cell wraps over many lines is no longer split in two at
