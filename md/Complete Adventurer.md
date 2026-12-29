@@ -535,9 +535,8 @@ Table 1–3: The Spellthief
 
 Base
 
-|  | Attack | Fort | Ref | Will |  | —— | Spells | per Day —— |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | ——<br>1st | Spells<br>2nd | per Day ——<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +0 | +0 | +0 | +2 | Sneak attack +1d6, steal spell (0 or 1st), trapfinding | — | — | — | — |
 | 2nd | +1 | +0 | +0 | +3 | Detect magic, spellgrace +1, steal spell effect | — | — | — | — |
 | 3rd | +2 | +1 | +1 | +3 | Steal energy resistance 10 | — | — | — | — |
@@ -832,9 +831,8 @@ Table 2–2: The Animal Lord
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +2 | +0 | Animal bond,<br>detect animals, wild<br>empathy |
 | 2nd | +2 | +3 | +3 | +0 | First totem, low-<br>light vision |
 | 3rd | +3 | +3 | +3 | +1 | Wild aspect 1/day |
@@ -1194,9 +1192,8 @@ Arcane Infusion (Su): At 7th level and higher, a daggerspell mage can infuse arc
 
 Table 2–5: The Daggerspell Mage Base
 
-|  | Attack | Fort | Ref | Will |  |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Spells per Day/Spells Known |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Spells per Day/Spells Known |
 | 1st | +0 | +0 | +2 | +2 | Daggercast | — |
 | 2nd | +1 | +0 | +3 | +3 | Invocation of the knife | +1 level of existing arcane spellcasting class |
 | 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 | +1 level of existing arcane spellcasting class |
@@ -2154,9 +2151,8 @@ Table 2–13: The Maester
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Bonus feat, |
 | 2nd | +1 | +0 | +0 | +3 | — |
 | 3rd | +1 | +1 | +1 | +3 | Identification |
@@ -2502,9 +2498,8 @@ Table 2–16: The Nightsong Infiltrator
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +0 | Teamwork trap sense +1, trapfinding |
 | 2nd | +1 | +0 | +3 | +0 | Steady stance, teamwork infiltration +2 |
 | 3rd | +2 | +1 | +3 | +1 | Break away, trackless step (self) |

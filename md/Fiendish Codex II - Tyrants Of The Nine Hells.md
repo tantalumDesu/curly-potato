@@ -3833,23 +3833,19 @@ Spellcasting
 
 immunity
 
-to charm +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+| 5th | +3 | +4 | +1 | +4 | Immunity to |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +5 | +2 | +5 | Dispel evil 2/day |
+| 7th | +5 | +5 | +2 | +5 | Purging radiance |
+| 8th | +6 | +6 | +2 | +6 | Resistance aura |
+| 9th | +6 | +6 | +3 | +6 | Dispel evil 3/day |
+| 10th | +7 | +7 | +3 | +7 | Dimensional anchor |
 
-| +3 | +4 | +1 | +4 | Immunity to |
-| --- | --- | --- | --- | --- |
-| +4 | +5 | +2 | +5 | Dispel evil 2/day |
-| +5 | +5 | +2 | +5 | Purging radiance |
-| +6 | +6 | +2 | +6 | Resistance aura |
-| +6 | +6 | +3 | +6 | Dispel evil 3/day |
-| +7<br>(4 + Int modifier per level): Concentration, Decipher<br>(religion), Knowledge (the planes), Sense Motive, | +7 | +3 | +7 | Dimensional anchor |
+to charm +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 compulsion
 
-5th 6th 7th 8th 9th 10th
-
-Class Skills Knowledge
-
-+1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+Class Skills (4 + Int modifier per level): Concentration, Decipher Knowledge (religion), Knowledge (the planes), Sense Motive, +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 Script, Diplomacy, Gather Information, Intimidate, Spellcraft.
 

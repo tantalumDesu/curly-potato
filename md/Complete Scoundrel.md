@@ -1344,10 +1344,8 @@ The combat trapsmith takes trapmaking to new heights, rapidly installing tempora
 
 ### Table 2–5: The Combat Trapsmith Hit Die: d6
 
-|  | Base |  |  |  | Combat |  |
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Combat<br>Traps<br>Special Known |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Attack | Fort | Ref | Will | Traps |  |
-| Level | Bonus | Save | Save | Save | Special Known |  |
 | 1st | +0 | +2 | +2 | +0 | Combat trapping,<br>trap sense +1 | 2 |
 | 2nd | +1 | +3 | +3 | +0 | Skill Focus (Craft<br>[trapmaking]) | 3 |
 | 3rd | +2 | +3 | +3 | +1 | Trap sense +2 | 4 |
@@ -2051,6 +2049,14 @@ Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
+| 1st | +0 | +0 | +0 | +2 | Deceptive summons, |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 | Planar binding |
+| 3rd | +1 | +1 | +1 | +3 | Skill Focus (Bluff) |
+| 4th | +2 | +1 | +1 | +4 | Deceptive summons (fury) |
+| 5th | +2 | +1 | +1 | +4 | Fiendish legion |
+| 6th | +3 | +2 | +2 | +5 | Deceitful bargaining |
+
 At least, not until that book appeared . Many malconvokers—too many for pure coincidence—were set upon their path by a seemingly serendipitous event: the appearance of a thin folio bound in black scales entitled the Vital Pact . This thesis, written in Celestial, discusses the limited ranks and resources of the extraplanar forces of good as opposed to the endless armies of the Lower Planes . It calls for vague new allies from realms only hinted at but also posits that, for the armies of light to survive, evil must be made to combat itself . Such a philosophical treatise would normally inspire few, were it not for the last page . Each copy of the work bears a name—a truename—handwritten in red ink along with notations to aid in summoning a specific fiend . (See the Tome of Magic supplement for more about truename magic .) With the essay’s radical ideas fresh in the reader’s mind, often echoing similar personal thoughts, the temptation to investigate the darker side of conjuration is usually too strong to resist .
 
 None can say who penned the Vital Pact, how the work mysteriously enters the possession of certain spellcasters, and where the unique closing notations come from . Even the fiends first summoned using the text seem wholly ignorant of its contents or how they became involved . Although many malconvokers accept the Vital Pact as a boon from some hidden patron or celestial power, some scholars fear a more sinister underlying motive .
@@ -2061,22 +2067,14 @@ As you grow in power, your involvement in the planar battle between good and evi
 
 Spellcasting
 
-| +0 | +0 | +0 | +2 | Deceptive summons, |
-| --- | --- | --- | --- | --- |
-| +1 | +0 | +0 | +3 | Planar binding |
-| +1 | +1 | +1 | +3 | Skill Focus (Bluff) |
-| +2 | +1 | +1 | +4 | Deceptive summons (fury) |
-| +2 | +1 | +1 | +4 | Fiendish legion |
-| +3 | +2 | +2 | +5 | Deceitful bargaining |
-
 unrestricted
-
-1st 2nd 3rd 4th 5th 6th conjuration — +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class
 
 | 7th | +3 | +2 | +2 | +5 | Deceptive summons |
 | --- | --- | --- | --- | --- | --- |
 | 8th | +4 | +2 | +2 | +6 | Improved calling |
 | 9th | +4 | +3 | +3 | +6 | Safe summoning |
+
+conjuration — +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class
 
 (resistance)
 

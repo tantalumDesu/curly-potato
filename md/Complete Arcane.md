@@ -122,9 +122,8 @@ Table 1–1: The Warlock
 
 Base
 
-| Attack | Fort | Ref Will Invocations |  |
+| Attack<br>Level Bonus | Fort<br>Save | Ref Will Invocations<br>Save Save Special Known |  |
 | --- | --- | --- | --- |
-| Level Bonus | Save | Save Save Special Known |  |
 | 1st +0 | +0 | +0 +2 Eldritch blast 1d6,<br>invocation (least) | 1 |
 | 2nd +1 | +0 | +0 +3 Detect magic | 2 |
 | 3rd +2 | +1 | +1 +3 Damage reduction | 2 |
@@ -1486,16 +1485,23 @@ Spells or Spell-Like
 
 Abilities: Arcane caster level 3rd.
 
-Sheris Liaday, an
+Sheris Liaday, an Table 2–8: The Enlightened Fist defeats a
 
-| Table 2–8: | The Enlightened |  | Fist |  | defeats a |
-| --- | --- | --- | --- | --- | --- |
 |  | Base Attack | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
 | Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +2 | Ki strike (magic), |
 | 2nd | +1 | +0 | +3 | +3 | Fist of energy |
 | 3rd | +2 | +1 | +3 | +3 | Arcane fist |
 | 4th | +3 | +1 | +4 | +4 | — |
+
+| 5th | +3 | +1 | +4 | +4 | Arcane |
+| --- | --- | --- | --- | --- | --- |
+| 6th | +4 | +2 | +5 | +5 | Fist of energy |
+| 7th | +5 | +2 | +5 | +5 | Hold ray |
+| 8th | +6 | +2 | +6 | +6 | — |
+| 9th | +6 | +3 | +6 | +6 | Diamond soul |
+| 10th | +7 | +3 | +7 | +7 | — |
 
 ## CLASS SKILLS
 
@@ -1517,17 +1523,7 @@ Spells per Day/Spells Known monk abilities —
 
 +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
-| +3 | +1 | +4 | +4 | Arcane |
-| --- | --- | --- | --- | --- |
-| +4 | +2 | +5 | +5 | Fist of energy |
-| +5 | +2 | +5 | +5 | Hold ray |
-| +6 | +2 | +6 | +6 | — |
-| +6 | +3 | +6 | +6 | Diamond soul |
-| +7 | +3 | +7 | +7 | — |
-
 rejuvenation
-
-5th 6th 7th 8th 9th 10th
 
 +1 level of existing arcane spellcasting class (burst) — +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
@@ -1930,9 +1926,8 @@ Warding (Sp): An Initiate of the Sevenfold Veil can create a warding. She can ch
 
 Table 2–12: The Initiate of the Sevenfold
 
-| Base | Attack | Fort | Ref | Will |
+| Base<br>Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +0 | +2 |
 | 2nd | +1 | +0 | +0 | +3 |
 | 3rd | +1 | +1 | +1 | +3 |
@@ -2630,9 +2625,8 @@ Table 2–18: The Sublime Chord
 
 Base does, including the ability to replace a known sublime chord spell with a new spell at every even-numbered class level beginning at 4th.
 
-|  | Attack | Fort | Ref | Will |  |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Bardic lore, bardic |
 | 2nd | +1 | +0 | +0 | +3 | Song of arcane power |
 | 3rd | +1 | +1 | +1 | +3 | — |
@@ -2797,24 +2791,26 @@ Spells Known er.
 | 9th | 4 | 4 | 3 |
 | 10th | 4 | 4 | 3 |
 
-4th — — — — — 1* 2 2 2 3
+| 4th | 5th |
+| --- | --- |
+| — | — |
+| — | — |
+| — | — |
+| — | — |
+| — | — |
+| 1* | — |
+| 2 | — |
+| 2 | 1* |
+| 2 | 2 |
+| 3 | 2 |
 
 Ignore Spell Failure Chance (Ex): A Suel arcanamach’s practice at merging spellcasting and swordplay results in a reduction in the arcane spell failure chance associated with using armor or shields. This reduction starts at 5% at 1st level and increases by 5% every three levels thereafter. The arcanamach subtracts the given percentage value from his total spell failure chance, if any. For example, a 1st-level arcanamach wearing a mithral shirt has a spell failure chance of 5%, not 10%. This ability only functions when the character casts a Suel arcanamach spell.
 
 Tenacious Spells (Ex): An arcanamach’s Suel arcanamach spells are particularly difficult to dispel; add 6 to the DC required to dispel the character’s arcanamach spells.
 
-| 5th | Dispelling Strike (Su): Once per day, a Suel arcanamach |
-| --- | --- |
-| — |  |
-| — | of 2nd level or higher can attempt a dispelling strike with |
-| — | one normal melee attack. If he hits, he deals normal dam- |
-| — | age, and the victim is subject to a targeted greater dispel magic. |
-| — | The arcanamach’s dispel check is 1d20 + class level + 6. If a |
-| — | Suel arcanamach makes a dispelling strike against a creature |
-| — |  |
-| 1* | with no spells or effects to dispel, the dispelling strike has |
-| 2 | no effect, but the ability is used up for that day. |
-| 2 | At 6th level, an arcanamach can use this power two times |
+Dispelling Strike (Su): Once per day, a Suel arcanamach of 2nd level or higher can attempt a dispelling strike with one normal melee attack. If he hits, he deals normal damage, and the victim is subject to a targeted greater dispel magic. The arcanamach’s dispel check is 1d20 + class level + 6. If a Suel arcanamach makes a dispelling strike against a creature with no spells or effects to dispel, the dispelling strike has no effect, but the ability is used up for that day.
+
+At 6th level, an arcanamach can use this power two times
 
 enough
 
@@ -2824,9 +2820,8 @@ Table 2–20: The Suel Arcanamach
 
 Base
 
-|  | Attack | Fort | Ref | Will |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save |
 | 1st | +0 | +0 | +2 | +2 |
 | 2nd | +1 | +0 | +3 | +3 |
 | 3rd | +2 | +1 | +3 | +3 |

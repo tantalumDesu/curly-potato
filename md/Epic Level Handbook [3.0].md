@@ -112,9 +112,8 @@ NO LIMITS Although most of the tables in this book only snow information up to a
 
 TABLE 1–2: EXPERIENCE AND LEVEL-DEPENDENT BENEFITS
 
-|  |  | Class | Cross-Class |  |  |
+| Character |  | Class<br>Skill Max | Cross-Class<br>Skill Max |  | Ability |
 | --- | --- | --- | --- | --- | --- |
-| Character |  | Skill Max | Skill Max |  | Ability |
 | Level | XP | Ranks | Ranks | Feats | Increases |
 | 20th | 190,000 | 23 | 11 1/2 | — | 5th |
 | 21st | 210,000 | 24 | 12 | 8th* | — |
@@ -831,9 +830,8 @@ Hit Die: d12.
 
 TABLE 1–18: THE EPIC DWARVEN DEFENDER Dwarven
 
-| Defender | AC |  |
+| Defender<br>Level | AC<br>Bonus | Special |
 | --- | --- | --- |
-| Level | Bonus | Special |
 | 11th | +4 | Defensive stance 6/day |
 | 12th | +4 | — |
 | 13th | +5 | Defensive stance 7/day, bonus feat |
@@ -1473,13 +1471,21 @@ Proselytize has three effects. First, any time the high proselytizer is speaking
 
 Type of Listener Effect
 
-| Followers of the same deity | Automatic if 10 or fewer HD,<br>otherwise Will save (DC 20 +<br>1/2 high proselytizer's class<br>level + Wis modifier) |
-| --- | --- |
+<table>
+<tr>
+<td>Followers of the same deity</td>
+<td>Automatic if 10 or fewer HD,<br>otherwise Will save (DC 20 +<br>1/2 high proselytizer&#x27;s class<br>level + Wis modifier)</td>
+</tr>
+</table>
 
 Others of the same alignment Automatic if 5 or fewer HD, otherwise Will save (as above)
 
-| All others | Will save (as above) |
-| --- | --- |
+<table>
+<tr>
+<td>All others</td>
+<td>Will save (as above)</td>
+</tr>
+</table>
 
 Enraptured audience members act as though affected by a symbol of persuasion (see the symbol spell), changing alignment as appropriate and otherwise functioning according to the charm person spell. The high proselytizer can inspire the crowd to take any of a number of actions depending on her alignment. She might urge an army to fight with courage or convince an urban crowd to do good deeds in the streets of the city. In the case of a chaotic or evil high proselytizer, she might incite a mob to wreak havoc and vandalize the city or seek out and punish nonbelievers. Any suicidal suggestion grants audience members a new saving throw to break the rapture 'with the exception of low-level followers of the same deity, who never got a save in the first place). This rapture lasts for 10 minutes plus an additional 5 minutes per high proselytizer level.
 
@@ -1851,13 +1857,21 @@ Alchemy You can create more powerful alchemical substances create alchemical sub
 
 Task DC (or DC Modifier)
 
-| Quick creation | +10 or more to DC |
-| --- | --- |
+<table>
+<tr>
+<td>Quick creation</td>
+<td>+10 or more to DC</td>
+</tr>
+</table>
 
 Quick identification DC 50
 
-| Create augmented substance | +20 or more to DC |
-| --- | --- |
+<table>
+<tr>
+<td>Create augmented substance</td>
+<td>+20 or more to DC</td>
+</tr>
+</table>
 
 Quick Creation: You can voluntarily increase the DC of creating an alchemical item or substance by any multiple of 10. This allows you to create an item more quickly (since you'll be multiplying this higher DC by yours skill check result to determine progress). You must decide the increase to the DC before you make the check.
 
@@ -1883,9 +1897,8 @@ You can create an item with multiple degrees of augmentation. For every addition
 
 Animal Empathy You can turn an animal into a fanatic follower. Refer to the accompanying table.
 
-| Initial –––––––––––––––––– |  | New Attitude | –––––––––––––––––– |  |
+| Initial ––––––––––––––––––<br>Attitude Hos | Unf | New Attitude<br>Indif | ––––––––––––––––––<br>Friend Help | Fanatic |
 | --- | --- | --- | --- | --- |
-| Attitude Hos | Unf | Indif | Friend Help | Fanatic |
 | Hostile Less than 20 | 20 | 25 | 35 50 | 150 |
 | Unfriendly Less than 5 | 5 | 15 | 25 40 | 120 |
 | Indifferent — | Less than 1 | 1 | 15 30 | 90 |
@@ -1942,8 +1955,12 @@ Climb You can climb otherwise unclimbable surfaces.
 
 DC Surface
 
-| 70 | A perfectly smooth,<br>flat, vertical surface |
-| --- | --- |
+<table>
+<tr>
+<td>70</td>
+<td>A perfectly smooth,<br>flat, vertical surface</td>
+</tr>
+</table>
 
 100 A perfectly smooth, flat, overhang or ceiling
 
@@ -1955,15 +1972,23 @@ Concentration You can cast spells with somatic components even while grappled.
 
 Task DC
 
-| Cast spell with somatic<br>component while grappled | 50 + spell level |
-| --- | --- |
+<table>
+<tr>
+<td>Cast spell with somatic<br>component while grappled</td>
+<td>50 + spell level</td>
+</tr>
+</table>
 
 Craft You can craft items more quickly than normal.
 
 Task DC
 
-| Quick creation | +10 or more to DC |
-| --- | --- |
+<table>
+<tr>
+<td>Quick creation</td>
+<td>+10 or more to DC</td>
+</tr>
+</table>
 
 Quick Creation: You can voluntarily increase the DC of crafting an item by any multiple of 10 (10, 20, 30, and so on). This allows you to create an item more quickly (since you'll be multiplying this higher DC by your skill check result to determine progress). You must decide the increase to the DC before you make the check.
 
@@ -1975,9 +2000,8 @@ Decipher Script You can decipher magic scrolls.
 
 Diplomacy You can turn a person into a fanatic follower. Refer to the accompanying table.
 
-| Initial | ––––––––––––––––––––– New Attitude |  | –––––––––––––––––– |  |
+| Initial<br>Attitude | ––––––––––––––––––––– New Attitude<br>Hos Unf Indif | Friend | ––––––––––––––––––<br>Help | Fanatic |
 | --- | --- | --- | --- | --- |
-| Attitude | Hos Unf Indif | Friend | Help | Fanatic |
 | Hostile | Less than 20 20 25 | 35 | 50 | 150 |
 | Unfriendly | Less than 5 5 15 | 25 | 40 | 120 |
 | Indifferent | — Less than 1 1 | 15 | 30 | 90 |
@@ -2000,18 +2024,30 @@ Disable Device You can rush your Disable Device attempt, reducing the amount of 
 | --- | --- |
 | Move-equivalent action | +50 |
 
-| 1 round | +20 |
-| --- | --- |
+<table>
+<tr>
+<td>1 round</td>
+<td>+20</td>
+</tr>
+</table>
 
-| Free action | +100 |
-| --- | --- |
+<table>
+<tr>
+<td>Free action</td>
+<td>+100</td>
+</tr>
+</table>
 
 Disguise You can change your apparent height and weight much more than normal.
 
 Disguise Modifier
 
-| Change height and/or weight 11% to 25% | –25* |
-| --- | --- |
+<table>
+<tr>
+<td>Change height and/or weight 11% to 25%</td>
+<td>–25*</td>
+</tr>
+</table>
 
 Change height and/or weight 26% to 50% –50*
 
@@ -2021,8 +2057,12 @@ Escape Artist You can pass through spaces smaller than your head, or even throug
 
 DC Task
 
-| 80 | Extremely tight space |
-| --- | --- |
+<table>
+<tr>
+<td>80</td>
+<td>Extremely tight space</td>
+</tr>
+</table>
 
 120 Pass through wall of force
 
@@ -2034,8 +2074,12 @@ Forgery You can forge handwriting that you haven't even seen.
 
 Condition Reader's Check Modifier
 
-| Forge document without sample | +50 |
-| --- | --- |
+<table>
+<tr>
+<td>Forge document without sample</td>
+<td>+50</td>
+</tr>
+</table>
 
 Forge Document without Sample: You can forge a document without having seen a similar document or having a sample of the handwriting to be copied.
 
@@ -2043,8 +2087,12 @@ Gather Information You can gather information without eliciting suspicion.
 
 Task Check Modifier
 
-| Avoid suspicion | –20 |
-| --- | --- |
+<table>
+<tr>
+<td>Avoid suspicion</td>
+<td>–20</td>
+</tr>
+</table>
 
 Avoid Suspicion: By accepting a –20 penalty on your Gather Information check, you can avoid any suspicions that might otherwise be aroused by someone pursuing sensitive information.
 
@@ -2073,8 +2121,12 @@ Heal You can greatly speed a patient's recovery of hit points.
 
 Task DC
 
-| Quicken recovery | 50 |
-| --- | --- |
+<table>
+<tr>
+<td>Quicken recovery</td>
+<td>50</td>
+</tr>
+</table>
 
 Perfect recovery 100
 
@@ -2086,8 +2138,12 @@ Hide You can hide others as well as hiding yourself.
 
 Task Check Modifier
 
-| Hide another | –30 |
-| --- | --- |
+<table>
+<tr>
+<td>Hide another</td>
+<td>–30</td>
+</tr>
+</table>
 
 Hide Another: By accepting a –30 penalty on your Hide check, you can hide another adjacent creature whose size is no more than one category larger than your own. Modifiers to the check for the size of the creature still apply, as do all other penalties, including those for moving faster than half speed. Likewise, you can only hide another
 
@@ -2120,8 +2176,12 @@ Listen You can pinpoint the location of an invisible creature, or detect an illu
 
 DC Task
 
-| 80 | Defeat illusion with auditory component |
-| --- | --- |
+<table>
+<tr>
+<td>80</td>
+<td>Defeat illusion with auditory component</td>
+</tr>
+</table>
 
 Defeat Illusion: You can automatically detect any illusion with an auditory component for what it truly is. No Will save is required, and you don't have to interact with the illusion (but you must be able to hear its auditory component).
 
@@ -2135,8 +2195,12 @@ Open Lock You can open locks more quickly than normal.
 | --- | --- |
 | Free action | +50 |
 
-| Move-equivalent action | +20 |
-| --- | --- |
+<table>
+<tr>
+<td>Move-equivalent action</td>
+<td>+20</td>
+</tr>
+</table>
 
 Perform You can sway an audience's attitude with your performance.
 
@@ -2163,8 +2227,12 @@ Pick Pocket You can lift another's weapon and perform major feats of legerdemain
 
 DC Task
 
-| 50 | Lift a sheathed weapon from another creature and<br>hide it on your person, if the weapon is no more than<br>one size category larger than your own size. |
-| --- | --- |
+<table>
+<tr>
+<td>50</td>
+<td>Lift a sheathed weapon from another creature and<br>hide it on your person, if the weapon is no more than<br>one size category larger than your own size.</td>
+</tr>
+</table>
 
 80 Make an adjacent, willing creature or object of your size or smaller "disappear" while in plain view. In fact, the willing creature or object is displaced up to 10 feet away — make a separate Hide check to determine how well the
 
@@ -2176,8 +2244,12 @@ Read Lips
 
 Task DC Modifier
 
-| Read lips while<br>moving at up to<br>full speed | +20 |
-| --- | --- |
+<table>
+<tr>
+<td>Read lips while<br>moving at up to<br>full speed</td>
+<td>+20</td>
+</tr>
+</table>
 
 Pronounce unfamiliar language +20
 
@@ -2190,11 +2262,19 @@ Ride You can stand upon your mount in combat.
 | 50 | Unconscious control |
 | Stand<br>mount's back even during movement or combat. You take<br>no penalties to actions while doing so. | on Mount: This allows you to stand on your |
 
-| 40 | Stand on mount |
-| --- | --- |
+<table>
+<tr>
+<td>40</td>
+<td>Stand on mount</td>
+</tr>
+</table>
 
-| 60 | Attack from cover |
-| --- | --- |
+<table>
+<tr>
+<td>60</td>
+<td>Attack from cover</td>
+</tr>
+</table>
 
 Unconscious Control: As a free action, you can attempt to control a light horse, pony, or heavy horse while in combat. If you fail, you control the mount as a moveequivalent action. You do not need to roll for warhorses or warponies.
 
@@ -2219,8 +2299,12 @@ You can sense the presence of magic in an area.
 
 Task DC
 
-| Sense magic | 60 |
-| --- | --- |
+<table>
+<tr>
+<td>Sense magic</td>
+<td>60</td>
+</tr>
+</table>
 
 Sense Magic: You sense the presence of any active magical effects in the area being searched. This might include an active spell, a magic trap, or even just a magic item lying amid a pile of mundane items. You can't determine the number, strength, or type of the effects.
 
@@ -2244,8 +2328,12 @@ Spellcraft You can identify properties of a magic item.
 
 DC Task
 
-| 50 + caster level | Identify basic property of magic item |
-| --- | --- |
+<table>
+<tr>
+<td>50 + caster level</td>
+<td>Identify basic property of magic item</td>
+</tr>
+</table>
 
 70 + caster level Identify all properties of magic item
 
@@ -2288,15 +2376,23 @@ Swim You can swim up vertical surfaces, or swim much faster than normal.
 
 DC Task
 
-| 80 | Swim up waterfall |
-| --- | --- |
+<table>
+<tr>
+<td>80</td>
+<td>Swim up waterfall</td>
+</tr>
+</table>
 
 Swim up Waterfall: This use of the skill allows you to swim an angled or vertical surface, as long as you remain completely or mostly immersed in water. Other examples might include swimming up a whirlpool or an incredibly large wave.
 
 Circumstance DC Modifier
 
-| Speed swimming | –20 |
-| --- | --- |
+<table>
+<tr>
+<td>Speed swimming</td>
+<td>–20</td>
+</tr>
+</table>
 
 Speed Swimming: By taking a –20 penalty on the check, you can swim your speed as a move-equivalent action, or double your speed as a fullround action.
 
@@ -2332,11 +2428,19 @@ Use Rope You can splice ropes together quickly, tie unique knots, and even anima
 | Tie unique knot | 60 |
 | Quick Splicing: You<br>move-equivalent action. | can |
 
-| Quick splicing | 50 |
-| --- | --- |
+<table>
+<tr>
+<td>Quick splicing</td>
+<td>50</td>
+</tr>
+</table>
 
-| Animate held rope | 80 |
-| --- | --- |
+<table>
+<tr>
+<td>Animate held rope</td>
+<td>80</td>
+</tr>
+</table>
 
 Tie Unique Knot: You can tie a knot that only you know how to untie. This doesn't affect any Escape Artist checks made to escape your bindings (since knots aren't the only part of bindings).
 
@@ -2346,13 +2450,21 @@ Wilderness Lore You can ignore the effects of terrain on movement and withstand 
 
 DC
 
-| 40 | Get along in the wild while moving at full speed.<br>You can provide food and water for one other<br>person for every 2 points by which your check result<br>exceeds 40. |
-| --- | --- |
+<table>
+<tr>
+<td>40</td>
+<td>Get along in the wild while moving at full speed.<br>You can provide food and water for one other<br>person for every 2 points by which your check result<br>exceeds 40.</td>
+</tr>
+</table>
 
 60
 
-| 60 | Ignore overland movement penalties of terrain. You<br>and your mount can move at full overland speed<br>regardless of terrain. You can extend this benefit to<br>one other character for every 5 points by which your<br>check result exceeds 60. |
-| --- | --- |
+<table>
+<tr>
+<td>60</td>
+<td>Ignore overland movement penalties of terrain. You<br>and your mount can move at full overland speed<br>regardless of terrain. You can extend this benefit to<br>one other character for every 5 points by which your<br>check result exceeds 60.</td>
+</tr>
+</table>
 
 60
 
@@ -3471,11 +3583,19 @@ Benefit: You can track creatures across water, underwater, or through the air by
 | --- | --- |
 | Underwater | 80 |
 
-| Water | 60 |
-| --- | --- |
+<table>
+<tr>
+<td>Water</td>
+<td>60</td>
+</tr>
+</table>
 
-| Air | 120 |
-| --- | --- |
+<table>
+<tr>
+<td>Air</td>
+<td>120</td>
+</tr>
+</table>
 
 Legendary Wrestler [Epic] You are exceptionally proficient at grappling.
 
@@ -5372,9 +5492,8 @@ All the epic spells described earlier in this chapter can be developed independe
 
 TABLE 2–1: EPIC SEEDS
 
-|  | Base |  | Base |
+|  | Base<br>Spellcraft |  | Base<br>Spellcraft |
 | --- | --- | --- | --- |
-|  | Spellcraft |  | Spellcraft |
 | Seed | DC | Seed | DC |
 | Afflict | 14 | Energy | 19 |
 | Animate | 25 | Foresee | 11 |
@@ -6260,9 +6379,8 @@ Walls In addition to the walls detailed in the DUNGEON MASTER’s Guide, walls i
 
 TABLE 3–1: WALLS
 
-|  | Typical | Break |  | Hit | Climb |
+| Wall Type | Typical<br>Thickness | Break<br>DC | Hardness | Hit<br>Points* | Climb<br>DC |
 | --- | --- | --- | --- | --- | --- |
-| Wall Type | Thickness | DC | Hardness | Points* | DC |
 | Paper | Paper-thin | 1 | — | 1 hp | 30 |
 | Wood | 6 in. | 20 | 5 | 60 hp | 21 |
 | Masonry | 1 ft. | 35 | 8 | 90 hp | 15 |
@@ -6283,9 +6401,8 @@ Doors While the dungeon doors described in the DUNGEON MASTER’s Guide may prov
 
 TABLE 3–2: DOORS
 
-|  | Typical |  | Hit | Break | DC |
+| Door Type | Typical<br>Thickness | Hardness | Hit<br>Points | Break<br>Stuck | DC<br>Locked |
 | --- | --- | --- | --- | --- | --- |
-| Door Type | Thickness | Hardness | Points | Stuck | Locked |
 | Simple wooden | 1 in. | 5 | 10 hp | 13 | 15 |
 | Good wooden | 1 1/2 in. | 5 | 15 hp | 16 | 18 |
 | Strong wooden | 2 in. | 5 | 20 hp | 23 | 25 |
@@ -7331,13 +7448,21 @@ Still, there will come times when you need an epic magic item in a hurry and wan
 
 Armor, Shields. Rings, Rods, Staffs, Wondrous Items:
 
-| 01 | The object is intelligent |
-| --- | --- |
+<table>
+<tr>
+<td>01</td>
+<td>The object is intelligent</td>
+</tr>
+</table>
 
 02–61 Something (a design, inscription, or the like) provides a clue to the object’s function.
 
-| 62–100 | The object has no special qualities. |
-| --- | --- |
+<table>
+<tr>
+<td>62–100</td>
+<td>The object has no special qualities.</td>
+</tr>
+</table>
 
 VARIANT: COOPERATIVE EXPERIENCE POINT COSTS Using the standard magic item creation rules, the experience point cost for constructing epic magic items can prove beyond the means of most would-be creators. For this reason, the DM may choose to allow the creator’s allies to contribute their own experience points toward this cost.
 
@@ -8327,8 +8452,12 @@ ABLE 4–20: SCROLL TYPES
 | --- | --- |
 | 71–100 | Divine |
 
-| 01–70 | Arcane |
-| --- | --- |
+<table>
+<tr>
+<td>01–70</td>
+<td>Arcane</td>
+</tr>
+</table>
 
 TABLE 4–21: EPIC SCROLL SPELL LEVELS
 
@@ -8874,11 +9003,23 @@ TABLE 4–26: MENTAL ABILITY SCORES FOR INTELLIGENT ITEMS
 | 4 | Charisma | Intelligence | Wisdom |
 | As with<br>design unusual epic magic items along special themes<br>and for specific campaign purposes, using the tables as<br>guidelines and for inspiration. Just because you roll a | any intelligent | magic item, you | should try |
 
-| 1 | Intelligence | Charisma | Wisdom |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>1</td>
+<td>Intelligence</td>
+<td>Charisma</td>
+<td>Wisdom</td>
+</tr>
+</table>
 
-| 3 | Wisdom | Intelligence | Charisma |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>3</td>
+<td>Wisdom</td>
+<td>Intelligence</td>
+<td>Charisma</td>
+</tr>
+</table>
 
 specific power doesn’t mean you have to assign it to the item. Feel free to change or ignore any results that don’t fit your vision of the item.
 
@@ -9284,13 +9425,21 @@ Activating any power requires both a Concentration check and a Spellcraft check 
 
 d% Catastrophe
 
-| 01–25 | Natural Fury: An earthquake spell centered on the<br>reader strikes every round for 1 minute, and an<br>intensified storm of vengeance spell is centered and<br>targeted on the reader. |
-| --- | --- |
+<table>
+<tr>
+<td>01–25</td>
+<td>Natural Fury: An earthquake spell centered on the<br>reader strikes every round for 1 minute, and an<br>intensified storm of vengeance spell is centered and<br>targeted on the reader.</td>
+</tr>
+</table>
 
 26–50 Fiendish Vengeance: A gate opens and 1d3+1 balor demons, pit fiends, or similar evil outsiders immediately step through and attempt to destroy the owner of the Codex.
 
-| 51–75 | Ultimate Imprisonment: Reader’s soul is captured<br>(as trap the soul; no save allowed) in a random gem<br>somewhere on the plane while his body is<br>entombed beneath the earth (as imprisonment). |
-| --- | --- |
+<table>
+<tr>
+<td>51–75</td>
+<td>Ultimate Imprisonment: Reader’s soul is captured<br>(as trap the soul; no save allowed) in a random gem<br>somewhere on the plane while his body is<br>entombed beneath the earth (as imprisonment).</td>
+</tr>
+</table>
 
 76–100 Death: The reader utters a wail of the banshee and then is subject to a destruction spell. This repeats every round for 10 rounds until the reader is dead.
 
@@ -10778,9 +10927,8 @@ EPIC DRAGON FACE AND REACH
 
 EPIC DRAGON ATTACKS
 
-|  |  |  |  | 1 Tail |  | 1 Tail |
+| Size 1 | Bite | 2 Claws 2 | Wings | 1 Tail<br>Slap 1 | Crush | 1 Tail<br>Sweep |
 | --- | --- | --- | --- | --- | --- | --- |
-| Size 1 | Bite | 2 Claws 2 | Wings | Slap 1 | Crush | Sweep |
 | Huge | 2d8 | 2d6 | 1d8 | 2d6 | 2d8 | 2d4 |
 | Gargantuan | 4d6 | 2d8 | 2d6 | 2d8 | 4d6 | 2d6 |
 | Colossal | 4d8 | 4d6 | 2d8 | 4d6 | 4d8 | 2d8 |
@@ -10790,11 +10938,19 @@ EPIC DRAGON ATTACKS
 | Gargantuan |  | 60 ft. |  |  |  |  |
 | Colossal+ |  | 80 ft. |  |  |  |  |
 
-| Huge | 50 ft. |
-| --- | --- |
+<table>
+<tr>
+<td>Huge</td>
+<td>50 ft.</td>
+</tr>
+</table>
 
-| Colossal | 70 ft. |
-| --- | --- |
+<table>
+<tr>
+<td>Colossal</td>
+<td>70 ft.</td>
+</tr>
+</table>
 
 - A cone is as high and wide as its length. Wyrmling epic dragons possess certain abilities that common dragons do not acquire until later in life, including frightful presence, spellcasting, and spell resistance. An epic dragon with a caster level above 20th gains the Improved Spell Capacity feat as a bonus feat once for every three caster levels above 20th. Any epic dragon can choose epic feats for which it otherwise meets the prerequisites. Epic dragons also have access to the dragon feats in the Monster Manual, as well as the additional feats described in this book.
 
@@ -10833,11 +10989,23 @@ Epic dragons fly even faster than common dragons, and can cover greater distance
 | Wyrm | C+ | 70d12+1,610 (2,065) | 95 (–8 size,<br>+24 deflection, +69 natural) | +92 | +60 | +37 | +61 | 55d12 (68) | 69 | 54 |
 | Great wyrm | C+ | 75d12+1,875 (2,362) | 102 (–8 size, | +99 | +64 | +39 | +65 | 60d12 (72) | 73 | 57 |
 
-| Normal | 40 miles | 50 miles | 60 miles |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>Normal</td>
+<td>40 miles</td>
+<td>50 miles</td>
+<td>60 miles</td>
+</tr>
+</table>
 
-| Normal | 320 miles | 400 miles | 480 miles |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>Normal</td>
+<td>320 miles</td>
+<td>400 miles</td>
+<td>480 miles</td>
+</tr>
+</table>
 
 +26 deflection, +74 natural)
 
@@ -11006,67 +11174,48 @@ Prismatic dragons make their lairs wherever they please. While some prefer remot
 
 Combat A prismatic dragon fights only if it is
 
-AC 35 (–2 size, +5 deflection, 42 (–2 size, +7 deflection, 47 (–4 size, +9 deflection, 54 (–4 size, +11 deflection, 61 (–4 size, +13 deflection, 64 (–8 size, +15 deflection, 71 (–8 size, +17 deflection, 78 (–8 size, +19 deflection, 85 (–8 size, +21 deflection, 92 (–8 size, +23 deflection, 99 (–8 size, +25 deflection, 106 (–8 size, +27 deflection,
+| AC | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will Breath<br>Save Weapon DC | Fear<br>DC | SR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 35 (–2 size, | +30 | + 19 | +13 | +18 27 | 26 | 24 |
+| +5 deflection, +22 natural) |  |  |  |  |  |  |
+| 42 (–2 size, | +37 | +23 | +16 | +23 31 | 31 | 30 |
+| +7 deflection, +27 natural) |  |  |  |  |  |  |
+| 47 (–4 size, | +42 | +27 | +18 | +27 35 | 35 | 36 |
+| +9 deflection, +32 natural) |  |  |  |  |  |  |
+| 54 (–4 size, | +49 | +32 | +21 | +32 40 | 40 | 42 |
+| +11 deflection, +37 natural) |  |  |  |  |  |  |
+| 61 (–4 size, | +56 | +36 | +23 | +36 44 | 44 | 48 |
+| +13 deflection, +42 natural) |  |  |  |  |  |  |
+| 64 (–8 size, | +59 | +41 | +26 | +41 49 | 49 | 54 |
+| +15 deflection, +47 natural) |  |  |  |  |  |  |
+| 71 (–8 size, | +66 | +45 | +28 | +45 53 | 53 | 60 |
+| +17 deflection, +52 natural) |  |  |  |  |  |  |
+| 78 (–8 size, | +73 | +50 | +31 | +50 58 | 58 | 66 |
+| +19 deflection, +57 natural) |  |  |  |  |  |  |
+| 85 (–8 size, | +80 | +54 | +33 | +54 62 | 62 | 68 |
+| +21 deflection, +62 natural) |  |  |  |  |  |  |
+| 92 (–8 size, | +87 | +59 | +36 | +59 67 | 67 | 74 |
+| +23 deflection, +67 natural) |  |  |  |  |  |  |
+| 99 (–8 size, | +94 | +63 | +38 | +63 71 | 71 | 80 |
+| +25 deflection, +72 natural) |  |  |  |  |  |  |
+| 106 (–8 size, | + 101 | +68 | +41 | +68 76 | 76 | 86 |
 
-| Str | Dex |
-| --- | --- |
-| 29 | 10 |
++27 deflection, +77 natural)
 
-| 33 | 10 |
-| --- | --- |
-| 37 | 10 |
-| 41 | 10 |
-| 45 | 10 |
-| 49 | 10 |
-| 53 | 10 |
-| 57 | 10 |
-| 61 | 10 |
-| 65 | 10 |
-| 69 | 10 |
-| 73 | 10 |
-
-attacked, preferring
-
-Attack Fort Ref Will Breath Fear
-
-Bonus Save Save Save Weapon DC DC SR +30 + 19 +13 +18 27 26 24 +22 natural)
-
-+37 +23 +16 +23 31 31 30 +27 natural)
-
-+42 +27 +18 +27 35 35 36 +32 natural)
-
-+49 +32 +21 +32 40 40 42 +37 natural)
-
-+56 +36 +23 +36 44 44 48 +42 natural)
-
-+59 +41 +26 +41 49 49 54 +47 natural)
-
-+66 +45 +28 +45 53 53 60 +52 natural)
-
-+73 +50 +31 +50 58 58 66 +57 natural)
-
-+80 +54 +33 +54 62 62 68 +62 natural)
-
-+87 +59 +36 +59 67 67 74 +67 natural)
-
-+94 +63 +38 +63 71 71 80 +72 natural)
-
-+ 101 +68 +41 +68 76 76 86 +77 natural)
-
-| Con | Int | Wis | Cha | Special Abilities | Caster Level |
-| --- | --- | --- | --- | --- | --- |
-| 23 | 20 | 21 | 20 | Damage reduction 15/+3, deflecting<br>force, hypnotic pattern, immune to<br>light and blindness | 5th |
-| 25 | 24 | 25 | 24 |  | 8th |
-| 29 | 28 | 29 | 28 | Damage reduction 20/+5 | 11th |
-| 33 | 32 | 33 | 32 | Rainbow pattern | 13th |
-| 37 | 36 | 37 | 36 | Damage reduction 30/+7 | 17th |
-| 41 | 40 | 41 | 40 | Sunbeam | 20th |
-| 45 | 44 | 45 | 44 | Damage reduction 40/+10 | 23rd |
-| 49 | 48 | 49 | 48 | Sunburst | 26th |
-| 53 | 52 | 53 | 52 | Damage reduction 50/+12 | 29th |
-| 57 | 56 | 57 | 56 | Prismatic wall | 32nd |
-| 61 | 60 | 61 | 60 | Damage reduction 60/+15 | 35th |
-| 65 | 64 | 65 | 64 | Prismatic sphere | 38th |
+| Str Dex | Con | Int | Wis | Cha | Special Abilities | Caster Level |
+| --- | --- | --- | --- | --- | --- | --- |
+| 29 10 | 23 | 20 | 21 | 20 | Damage reduction 15/+3, deflecting<br>force, hypnotic pattern, immune to<br>light and blindness | 5th |
+| 33 10 | 25 | 24 | 25 | 24 |  | 8th |
+| 37 10 | 29 | 28 | 29 | 28 | Damage reduction 20/+5 | 11th |
+| 41 10 | 33 | 32 | 33 | 32 | Rainbow pattern | 13th |
+| 45 10 | 37 | 36 | 37 | 36 | Damage reduction 30/+7 | 17th |
+| 49 10 | 41 | 40 | 41 | 40 | Sunbeam | 20th |
+| 53 10 | 45 | 44 | 45 | 44 | Damage reduction 40/+10 | 23rd |
+| 57 10 | 49 | 48 | 49 | 48 | Sunburst | 26th |
+| 61 10 | 53 | 52 | 53 | 52 | Damage reduction 50/+12 | 29th |
+| 65 10 | 57 | 56 | 57 | 56 | Prismatic wall | 32nd |
+| 69 10 | 61 | 60 | 61 | 60 | Damage reduction 60/+15 | 35th |
+| 73 10 | 65 | 64 | 65 | 64 | Prismatic sphere | 38th |
 
 When one does fight, it uses its breath weapon, melee attacks, and spell-like abilities in dreadful concert, carefully selecting the right attack for the right opponent.
 
@@ -11074,13 +11223,11 @@ Breath Weapon (Su): A prismatic dragon has one type of breath weapon, a prismati
 
 Deflecting Force (Su): A prismatic dragon is protected by a shield of shimmering light similar to a cloak of chaos that provides a deflection bonus to its AC. The deflection bonus is equal to the dragon’s Charisma bonus.
 
-Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation [Light] spells, searing lighl, and the various prismatic (sphere, spray, wall) spells. In addition, they are immune to any spell or effect that causes blindness.
-
-Spell-Like Abilities: At will—hypnotic pattern, rainbow expand pattern; 3/day—prismatic sphere, prismatic wall, sunbeam,
+Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation [Light] spells, searing lighl, and the various prismatic (sphere, spray, wall) spells. In addition, they are immune to any spell or effect that causes blindness. attacked, preferring Spell-Like Abilities: At will—hypnotic pattern, rainbow to expand pattern; 3/day—prismatic sphere, prismatic wall, sunbeam,
 
 conversation
 
-to engage unwitting intruders in its experience of the quirks and foibles to of other creatures. sunburst.
+to engage unwitting intruders in its experience of the quirks and foibles of other creatures. sunburst.
 
 Sample Prismatic Dragon, Old Colossal Dragon
 
@@ -12373,9 +12520,22 @@ Among the population of every kind of creature are some specimens that are its w
 
 The base creature’s type remains unchanged. The paragon creature uses all the base creature’s statistics and special abilities except as noted here.
 
-| HD:<br>has maximum hit points. Paragon crea-<br>tures also gain an additional 12 hit points<br>per HD. | A | paragon | creature | always |
-| --- | --- | --- | --- | --- |
-| Speed:<br>triples, for all movement types. | A | paragon | creature’s | speed |
+<table>
+<tr>
+<td>HD:<br>has maximum hit points. Paragon crea-<br>tures also gain an additional 12 hit points<br>per HD.</td>
+<td>A</td>
+<td>paragon</td>
+<td>creature</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Speed:<br>triples, for all movement types.</td>
+<td>A</td>
+<td>paragon</td>
+<td>creature’s</td>
+<td>speed</td>
+</tr>
+</table>
 
 AC: Paragon creatures gain a +12 insight bonus to AC and a +12 luck bonus to AC. They also gain a +5 natural armor bonus (if the creature already has natural armor, use whichever is better).
 
@@ -14500,11 +14660,25 @@ Rental
 | 3-person | 25 gp | Huge | 1 ton 10 ft. by 15 ft. |
 | Except as<br>similar specifications: Spd fly 90 ft. (poor), can only fly<br>in the void around Union, automatically lands on island<br>if attempt is made to fly over island or any other land-<br>scape; hull wood 6 in. thick; hardness 5; hp 60; AC 1;<br>break DC 30. | noted above, | Stephanos’s | skyships all have |
 
-| 1-person | 10 gp | Large | None | 5 ft. by 10 ft. |
-| --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>1-person</td>
+<td>10 gp</td>
+<td>Large</td>
+<td>None</td>
+<td>5 ft. by 10 ft.</td>
+</tr>
+</table>
 
-| 6-person | 40 gp | Huge | 2 tons | 10 ft. by 20 ft. |
-| --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>6-person</td>
+<td>40 gp</td>
+<td>Huge</td>
+<td>2 tons</td>
+<td>10 ft. by 20 ft.</td>
+</tr>
+</table>
 
 MILITARY QUARTER The Military Quarter is the domain of the Union Sentinels, the part of Union where the elite security organization maintains its headquarters. It is also the site of the court and many of the administration offices necessary for the running of such a large city. People who have no business in the administration of Union do not often visit the military district, since it is on the periphery of the city (only the High Quarter is beyond it), and it has no shops or other establishments that would be of any interest to the casual passerby. Foot traffic by any persons without specific business is discouraged, but not forbidden; plenty of visitors still cross over to attend to affairs with the courts or to visit prisoners slated for dispatch to an outer island. Of course, no one is permitted past the Military Quarter into the High Quarter without a specific invitation or accompaniment by a mercane.
 
@@ -16179,11 +16353,31 @@ SPELLS CAST/KNOWN
 | Level | 0 1st 2nd 3rd 4th 5th | 6th |
 | 27th | 4/6 7/5 6/5 6/5 6/5 6/5 | 6/4 |
 
-| 21st–26th | 4/6 | 6/5 | 6/5 | 6/5 | 6/5 | 5/5 | 6/4 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>21st–26th</td>
+<td>4/6</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>5/5</td>
+<td>6/4</td>
+</tr>
+</table>
 
-| 28th–30th | 4/6 | 7/5 | 6/5 | 6/5 | 6/5 | 6/5 | 7/4 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>28th–30th</td>
+<td>4/6</td>
+<td>7/5</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>6/5</td>
+<td>7/4</td>
+</tr>
+</table>
 
 NPC CLERIC
 
@@ -16261,11 +16455,19 @@ Starting Feats: Scribe Scroll, Track, Dodge, Combat Casting, Still Spell, Spell 
 
 Feats: 21st, Plant Wild Shape; 24th, Magical Beast Wild Shape; 27th, Dragon Wild Shape; 30th, Colossal Wild Shape.
 
-| 21st–27th | 6/7/7/7/7/6/5/5/5/4 |
-| --- | --- |
+<table>
+<tr>
+<td>21st–27th</td>
+<td>6/7/7/7/7/6/5/5/5/4</td>
+</tr>
+</table>
 
-| 29th–30th | 6/8/8/7/7/7/6/5/5/5 |
-| --- | --- |
+<table>
+<tr>
+<td>29th–30th</td>
+<td>6/8/8/7/7/7/6/5/5/5</td>
+</tr>
+</table>
 
 Class Bonus Feats: 24th Beast Wild Shape; 28th, Gargantuan Wild Shape.
 
@@ -16502,13 +16704,38 @@ Short Sword (Melee, Off-Hand): +1 (21st); +2 (21st–23rd); +3 (24th); +5 (25th�
 
 Composite Longbow (Ranged): +4 mighty (+4 Str bonus).
 
-## TABLE A3–8: NPC
+## TABLE A3–8: NPC RANGER
 
-Level hp 21st 157 22nd 165 23rd 172 24th 180 25th 187 26th 187 27th 202 28th 210 29th 217 30th 225
+Base Primary hand
+
+| Level hp | AC Init Spd Attack |
+| --- | --- |
+| 21st 157 | 25 +11 60 ft. +30* |
+| 22nd 165 | 25 +11 60 ft. +31* |
+| 23rd 172 | 28 +11 60 ft. +32* |
+| 24th 180 | 28 + 11 60 ft. +33* |
+| 25th 187 | 28 +11 60 ft. +34* |
+| 26th 187 | 31 +11 60 ft. +34* |
+| 27th 202 | 31 +11 60 ft. +34* |
+| 28th 210 | 34 +12 60 ft. +34* |
+| 29th 217 | 34 +12 60 ft. +34* |
+| 30th 225 | 34 +12 60 ft. +34* |
 
 Longsword (1d8) +28/23/18/13 (+8) +29/24/19/14 (+9) +30/25/20/15 (+9) +31/26/21/16 (+10) +32/27/22/17 (+10) +32/27/22/17 (+10) +33/28/23/18 (+10) +33/28/23/18 (+10) +35/30/25/20 (+10) +35/30/25/20 (+10)
 
-RANGER Base Primary hand Offhand Composite AC Init Spd Attack Shortsword (1d6) Longbow (1d8) F/R/W 25 +11 60 ft. +30* +25/+20/+15 (+5) +35/30/25/20 (+10) +15/+14/+9 25 +11 60 ft. +31* +26/+21/+16 (+6) +35/30/25/20 (+10) +16/+15/+10 28 +11 60 ft. +32* +27/+22/+17 (+6) +36/31/26/21 (+10) +16/+15/+10 28 + 11 60 ft. +33* +29/+24/+19 (+8) +36/31/26/21 (+10) +17/+16/+11 28 +11 60 ft. +34* +32/+27/+22 (+10) +41/36/31/26 (+14) +17/+16/+11 31 +11 60 ft. +34* +32/+27/+22 (+10) +41/36/31/26 (+14) +18/+17/+12 31 +11 60 ft. +34* +33/+28/+23 (+10) +42/37/32/27 (+14) +18/+17/+12 34 +12 60 ft. +34* +33/+2S/+23 (+10) +43/38/33/28 (+14) +19/+19/+13 34 +12 60 ft. +34* +35/+30/+25 (+10) +45/40/35/30 (+14) +19/+19/+13 34 +12 60 ft. +34* +35/+30/+25 (+10) +45/40/35/30 (+14) +20/+20/+14
+| Offhand | Composite |  |
+| --- | --- | --- |
+| Shortsword (1d6) | Longbow (1d8) | F/R/W |
+| +25/+20/+15 (+5) | +35/30/25/20 (+10) | +15/+14/+9 |
+| +26/+21/+16 (+6) | +35/30/25/20 (+10) | +16/+15/+10 |
+| +27/+22/+17 (+6) | +36/31/26/21 (+10) | +16/+15/+10 |
+| +29/+24/+19 (+8) | +36/31/26/21 (+10) | +17/+16/+11 |
+| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +17/+16/+11 |
+| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +18/+17/+12 |
+| +33/+28/+23 (+10) | +42/37/32/27 (+14) | +18/+17/+12 |
+| +33/+2S/+23 (+10) | +43/38/33/28 (+14) | +19/+19/+13 |
+| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +19/+19/+13 |
+| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +20/+20/+14 |
 
 longsword
 
@@ -16585,9 +16812,8 @@ Composite Shortbow (Ranged): +3 mighty (+2 Str bonus) (21st–27th); +5 mighty (
 
 Arrows: 25 +1 (21st); 25 +3 (22nd–23rd); 25 +5 (24th– 27th); 50 +5 (28th–30th).
 
-|  | Hi/M Sil/ | O | List/ | Srch/ | D | U M |
+| F/R/W | Hi/M Sil/<br>Tum | O<br>Lock | List/<br>Spot | Srch/<br>Appr | D<br>Dev | U M<br>Dev |
 | --- | --- | --- | --- | --- | --- | --- |
-| F/R/W | Tum | Lock | Spot | Appr | Dev | Dev |
 | +12/+26/+10 | +32 | +34 | +26 | +26 | +28 | +23 |
 | +13/+27/+11 | +33 | +35 | +27 | +27 | +29 | +24 |
 | +13/+27/+11 | +34 | +36 | +28 | +28 | +30 | +25 |

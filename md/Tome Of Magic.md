@@ -202,44 +202,41 @@ Base
 | 19th | +14/+9/+4 | +11 | +6 |
 | 20th | +15/+10/+5 | +12 | +6 |
 
-Class Skills (2 + Int modifier per level, × ability multiple
-
-Hit Die: d8
-
-Will Save +2 +3 +3 +4 +4 +5 +5 +6 +6 +7 +7 +8 +8 +9 +9 +10 +10 +11 +11 +12
-
-4 at 1st level):
+Class Skills (2 + Int modifier per level, ×
 
 Augmentation Abilities hit points resistance 5 (acid, cold, electricity, fire, or sonic) insight bonus on saving throws reduction 1/— insight bonus to Armor Class insight bonus on attack rolls insight bonus on damage rolls insight bonus on initiative checks
 
-Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities. times,
+Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities. ability multiple times,
 
-Maximum Vestige
+Hit Die: d8
 
-| Special | Level |
-| --- | --- |
-| Soul binding (1 vestige) | 1st |
-| Pact augmentation (1 ability), suppress sign | 1st |
-| — | 2nd |
-| Bonus feat | 2nd |
-| Pact augmentation (2 abilities) | 3rd |
-| Soul guardian (immune to fear) | 3rd |
-| — | 4th |
-| Soul binding (2 vestiges) | 4th |
-| Soul guardian (slippery mind) | 4th |
-| Pact augmentation (3 abilities) | 5th |
-| Bonus feat | 5th |
-| — | 6th |
-| Soul guardian (immune to energy drain and negative levels) | 6th |
-| Soul binding (3 vestiges) | 6th |
-| — | 7th |
-| Pact augmentation (4 abilities) | 7th |
-| — | 8th |
-| Bonus feat | 8th |
-| Soul guardian (mind blank) | 8th |
-| Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
+Maximum
 
-Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather
+| Will |  | Vestige |
+| --- | --- | --- |
+| Save | Special | Level |
+| +2 | Soul binding (1 vestige) | 1st |
+| +3 | Pact augmentation (1 ability), suppress sign | 1st |
+| +3 | — | 2nd |
+| +4 | Bonus feat | 2nd |
+| +4 | Pact augmentation (2 abilities) | 3rd |
+| +5 | Soul guardian (immune to fear) | 3rd |
+| +5 | — | 4th |
+| +6 | Soul binding (2 vestiges) | 4th |
+| +6 | Soul guardian (slippery mind) | 4th |
+| +7 | Pact augmentation (3 abilities) | 5th |
+| +7 | Bonus feat | 5th |
+| +8 | — | 6th |
+| +8 | Soul guardian (immune to energy drain and negative levels) | 6th |
+| +9 | Soul binding (3 vestiges) | 6th |
+| +9 | — | 7th |
+| +10 | Pact augmentation (4 abilities) | 7th |
+| +10 | — | 8th |
+| +11 | Bonus feat | 8th |
+| +11 | Soul guardian (mind blank) | 8th |
+| +12 | Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
+
+4 at 1st level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather
 
 (arcana),
 
@@ -1807,13 +1804,10 @@ As an anima mage, you walk a lonely path, but great rewards await you. Enemies a
 
 Because of your widespread unpopularity, you tend to stay on the move. You can choose to work alone, or you can join one of many groups known as covens that are made up of like-minded spellcasters. Covens face extermination if their presence is revealed, so they rarely settle in one city for long. Instead, they move from community to community, trying to stay one step ahead of the Seropaeneans (see page 90),
 
-Raeleus, a tiefling anima witch slayers (see page 67), and hostile binders that pursue them. A high-level anima mage, known as a vessel, periodically guides the members of his coven to new lairs where its members can safely pursue their art. As a member of a coven, you spend a portion of your time helping more experienced members research vestiges. In the process, you learn the techniques of summoning vestiges and how to make the most of them once they are bound. In time, you might grow powerful enough to instruct new anima mages, or even start your own coven.
+Raeleus, a tiefling anima Table 1–3: The Anima Mage Hit Die: d4 witch slayers (see page 67), and hostile binders that pursue them. A high-level anima mage, known as a vessel, periodically guides the members of his coven to new lairs where its members can safely pursue their art. As a member of a coven, you spend a portion of your time helping more experienced members research vestiges. In the process, you learn the techniques of summoning vestiges and how to make the most of them once they are bound. In time, you might grow powerful enough to instruct new anima mages, or even start your own coven.
 
-| Table 1–3: | The | Anima | Mage |  | Hit Die: d4 |
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |
-|  | Attack | Fort | Ref | Will |  |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Soul binding +1 |
 | 2nd | +1 | +0 | +0 | +3 | Exploit vestige, soul binding |
 | 3rd | +1 | +1 | +1 | +3 | Soul binding +3, vestigial |
@@ -2187,12 +2181,12 @@ You are part of a truly great royal lineage. The human kings and queens of today
 
 Because scions of Dantalion are all members of an extended royal family, your fellow scions deserve great respect and good treatment from you. Some scions claim closer relationships to the celestial royalty than others, but such assertions are largely meaningless. The one important fact is that other scions of Dantalion belong to the same legacy as you do, and are likewise committed to guiding humanity toward truth, justice, and unity. One day, your efforts, and those of scions like you, will allow all people to understand the essential righteousness of knowledge, art, and equality among humans, and the celestial empire can rise again. Until that day, you must lead by example, proving your nobility by your good works and steady guidance.
 
-COMBAT As a low-level scion of Dantalion, you can benefit from the same tactics as any other binder who makes a pact with that vestige. In particular, you can use your thought travel ability to move about a battlefield, covering lots of ground without provoking attacks of opportunity. Unlike other binders, however, you have access to the swift awe of Dantalion ability, which can be quite useful in protecting yourself from harm.
+COMBAT As a low-level scion of Dantalion, you can benefit from the same tactics as any other binder who makes a pact with that vestige. In particular, you can use your thought travel ability to
 
-| Table 1–5: | The Scion | of | Dantalion | Hit | Die: d8 |
+Table 1–5: The Scion of Dantalion Hit Die: d8 move about a battlefield, covering lots of ground without provoking attacks of opportunity. Unlike other binders, however, you have access to the swift awe of Dantalion ability, which can be quite useful in protecting yourself from harm.
+
+|  | Base<br>Attack | Fort | Ref | Will |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |
-|  | Attack | Fort | Ref | Will |  |
 | Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Favored |
 | 2nd | +1 | +3 | +0 | +3 | Improved |
@@ -4979,9 +4973,8 @@ Mysteries/Spellcasting: At 2nd level and every level thereafter, you gain new my
 
 A master of shadow’s servant is an unquestionably loyal, devoted companion. As the master increases in power, the shadow servant also becomes tougher, gaining Hit Dice and special abilities. A master of shadow can focus his power and will upon a servant and make it do his bidding.
 
-|  | Bonus | Dex | Master’s |
+| Level | Bonus<br>HD | Dex<br>Adj. Special | Master’s<br>Bidding |
 | --- | --- | --- | --- |
-| Level | HD | Adj. Special | Bidding |
 | 1st | +0 | — — | Interact with<br>corporeal,<br>fast healing 1 |
 | 2nd | +1 | — Resistance<br>to cold 5 | Extra attack |
 | 3rd | +2 | — Size becomes Large | — |
@@ -5172,11 +5165,10 @@ Shadow’s Persistence (Su): At 10th level, you gain temporary immunity to any m
 
 You are a rising master of two forms of magic, able to shape substance, shadow, and sorcery at your whim. You are most likely studious and knowledgeable, although some noctu-
 
-| Table 2–5: | The |  | Noctumancer |  | Hit Die: d4 |
+Table 2–5: The Noctumancer Hit Die: d4
+
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |
-|  | Attack | Fort | Ref | Will |  |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Capture magic’s shadow |
 | 2nd | +1 | +3 | +0 | +3 | Innate counterspell 1/day |
 | 3rd | +1 | +3 | +1 | +3 |  |
@@ -5481,11 +5473,10 @@ Skills: Craft (armorsmithing, blacksmithing, or weaponsmithing) 5 ranks, Knowled
 
 Special: Must have been exposed to shadow at some point prior to taking this class, either through travel on the Plane of Shadow, being subject to a mystery or a spell with the darkness descriptor, or physical contact with a shadow or dark creature (such as a shadow mastiff or a dark lion)
 
-| Table 2–7: | The |  | Shadowsmith |  | Hit Die: d8 |  |
+Table 2–7: The Shadowsmith Hit Die: d8
+
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Mysteries<br>Special Known |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |  |
-|  | Attack | Fort | Ref | Will | Mysteries |  |
-| Level | Bonus | Save | Save | Save | Special Known |  |
 | 1st | +1 | +0 | +2 | +0 | Touch of shadow | 1 |
 | 2nd | +2 | +0 | +3 | +0 | Shroud of shadow | 1 |
 | 3rd | +3 | +1 | +3 | +1 | Shadow craft (basic) | 1 |
@@ -7609,9 +7600,8 @@ more It grants its wearer a +2 bonus on Hide and Move Silently checks.
 
 Only armor that is made from cloth or leather can be crafted using shadow silk. Padded, leather, or hide armor can be made from the material. These shadow silk armors are treated as light armor. The maximum Dexterity bonus is increased by 2, and armor check penalties are lessened by 2 (to a minimum of 0). The arcane spell failure chance in areas of shadowy illumination or darkness is reduced by 15% (minimum 0%).
 
-| Shadow | Silk Armor | Maximum | Armor | Arcane Spell |
+| Shadow<br>Armor | Silk Armor<br>Cost | Maximum<br>Bonus | Armor<br>Dex Bonus | Arcane Spell<br>Check Penalty |
 | --- | --- | --- | --- | --- |
-| Armor | Cost | Bonus | Dex Bonus | Check Penalty |
 | Padded | 1,500 gp | +1 | +10 | 0 |
 | Leather | 1,750 gp | +2 | +8 | 0 |
 | Hide | 2,500 gp | +3 | +6 | –1 |
@@ -9415,63 +9405,33 @@ Starting Gold: 4d4×10 gp (100 gp).
 
 Starting Age: As wizard.
 
-| Table 3–2: | The Truenamer |  | Hit | Die: d6 |
-| --- | --- | --- | --- | --- |
-|  | Base |  |  |  |
-|  | Attack | Fort | Ref | Will |
-| Level | Bonus | Save | Save | Save |
-| 1st | +0 | +0 | +0 | +2 |
-| 2nd | +1 | +0 | +0 | +3 |
-| 3rd | +2 | +1 | +1 | +3 |
-| 4th | +3 | +1 | +1 | +4 |
-| 5th | +3 | +1 | +1 | +4 |
-| 6th | +4 | +2 | +2 | +5 |
-| 7th | +5 | +2 | +2 | +5 |
-| 8th | +6/+1 | +2 | +2 | +6 |
-| 9th | +6/+1 | +3 | +3 | +6 |
-| 10th | +7/+2 | +3 | +3 | +7 |
-| 11th | +8/+3 | +3 | +3 | +7 |
-| 12th | +9/+4 | +4 | +4 | +8 |
-| 13th | +9/+4 | +4 | +4 | +8 |
-| 14th | +10/+5 | +4 | +4 | +9 |
-| 15th | +11/+6/+1 | +5 | +5 | +9 |
-| 16th | +12/+7/+2 | +5 | +5 | +10 |
-| 17th | +12/+7/+2 | +5 | +5 | +10 |
-| 18th | +13/+8/+3 | +6 | +6 | +11 |
-| 19th | +14/+9/+4 | +6 | +6 | +11 |
-| 20th | +15/+10/+5 | +6 | +6 | +12 |
-| Class<br>individually), Truespeak, Use Magic Device. | Skills (4 + Int modifier | per | level, × | 4 at 1st level): |
+Table 3–2: The Truenamer Hit Die: d6
 
-Khetarin,
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | —————Utterances<br>Lexicon of the Lexicon<br>Evolving Mind Crafted | of the<br>Tool | Known—————<br>Lexicon<br>Perfected |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +0 | +0 | +2 | Known personal truename | 1 | — | — |
+| 2nd | +1 | +0 | +0 | +3 | Knowledge focus | 2 | — | — |
+| 3rd | +2 | +1 | +1 | +3 | — | 3 | — | — |
+| 4th | +3 | +1 | +1 | +4 | — | 4 | 1 | — |
+| 5th | +3 | +1 | +1 | +4 | — | 5 | 1 | — |
+| 6th | +4 | +2 | +2 | +5 | Truename Research | 6 | 1 | — |
+| 7th | +5 | +2 | +2 | +5 | Knowledge focus | 7 | 2 | — |
+| 8th | +6/+1 | +2 | +2 | +6 | Bonus recitation feat | 8 | 2 | 1 |
+| 9th | +6/+1 | +3 | +3 | +6 | See the named 1/day | 9 | 2 | 1 |
+| 10th | +7/+2 | +3 | +3 | +7 | Knowledge focus | 10 | 2 | 1 |
+| 11th | +8/+3 | +3 | +3 | +7 | — | 11 | 3 | 1 |
+| 12th | +9/+4 | +4 | +4 | +8 | — | 12 | 3 | 2 |
+| 13th | +9/+4 | +4 | +4 | +8 | Sending | 13 | 3 | 2 |
+| 14th | +10/+5 | +4 | +4 | +9 | Knowledge focus | 14 | 3 | 2 |
+| 15th | +11/+6/+1 | +5 | +5 | +9 | Bonus recitation feat | 15 | 4 | 2 |
+| 16th | +12/+7/+2 | +5 | +5 | +10 | — | 16 | 4 | 3 |
+| 17th | +12/+7/+2 | +5 | +5 | +10 | Speak unto the masses | 17 | 4 | 3 |
+| 18th | +13/+8/+3 | +6 | +6 | +11 | — | 18 | 4 | 3 |
+| 19th | +14/+9/+4 | +6 | +6 | +11 | — | 19 | 5 | 3 |
+| 20th | +15/+10/+5 | +6 | +6 | +12 | Say my name and I am there | 20 | 5 | 4 |
+| Class<br>individually), Truespeak, Use Magic Device. | Skills (4 + Int modifier | per | level, | ×4 at 1st level): | Concentration, Craft, | Perform (oratory), Knowledge | (all | skills, taken |
 
-—————Utterances Known————— Lexicon of the Lexicon of the Lexicon of the
-
-| Special | Evolving Mind Crafted | Tool | Perfected |
-| --- | --- | --- | --- |
-| Known personal truename | 1 | — | — |
-| Knowledge focus | 2 | — | — |
-| — | 3 | — | — |
-| — | 4 | 1 | — |
-| — | 5 | 1 | — |
-| Truename Research | 6 | 1 | — |
-| Knowledge focus | 7 | 2 | — |
-| Bonus recitation feat | 8 | 2 | 1 |
-| See the named 1/day | 9 | 2 | 1 |
-| Knowledge focus | 10 | 2 | 1 |
-| — | 11 | 3 | 1 |
-| — | 12 | 3 | 2 |
-| Sending | 13 | 3 | 2 |
-| Knowledge focus | 14 | 3 | 2 |
-| Bonus recitation feat | 15 | 4 | 2 |
-| — | 16 | 4 | 3 |
-| Speak unto the masses | 17 | 4 | 3 |
-| — | 18 | 4 | 3 |
-| — | 19 | 5 | 3 |
-| Say my name and I am there | 20 | 5 | 4 |
-
-Concentration, Craft, Perform (oratory), Knowledge (all skills, taken
-
-a half-elf truenamer
+Khetarin, a half-elf truenamer
 
 Table 3–3: Maximum Utterance Level Known
 

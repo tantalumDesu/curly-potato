@@ -8486,9 +8486,8 @@ Traits: A construct possesses the following traits (unless otherwise noted in a 
 
 —Because its body is a mass of unliving matter, a construct is hard to destroy. It gains bonus hit points based on size, as shown on the following table.
 
-|  | Bonus |  | Bonus |
+| Construct Size Hit | Bonus<br>Points | Construct Size Hit | Bonus<br>Points |
 | --- | --- | --- | --- |
-| Construct Size Hit | Points | Construct Size Hit | Points |
 | Fine | — | Large | 30 |
 | Diminutive | — | Huge | 40 |
 | Tiny | — | Gargantuan | 60 |

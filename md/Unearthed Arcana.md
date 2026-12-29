@@ -1739,47 +1739,205 @@ Table 1–3: Bloodline Strength
 | 56–85 | Intermediate |
 | 86–100 | Major |
 
-| 1–4:<br>d% | Minor Bloodlines<br>Bloodline Source | Table 1–5:<br>d% |
-| --- | --- | --- |
-| 01–05 | Celestial | 01–05 |
-| 06–10 | Demon | 06–10 |
-| 11–15 | Devil | 11–15 |
-| 16–19 | Doppelganger | 16–17 |
-| 20 | Dragon, black | 18–19 |
-| 21 | Dragon, blue | 20–21 |
-| 22–23 | Dragon, brass | 22–23 |
-| 24–25 | Dragon, bronze | 24–25 |
-| 26–27 | Dragon, copper | 26–28 |
-| 28–29 | Dragon, gold | 29–30 |
-| 30 | Dragon, green | 31–33 |
-| 31–32 | Dragon, red | 34–37 |
-| 33–35 | Dragon, silver | 38–39 |
-| 36 | Dragon, white | 40–44 |
-| 37–40 | Elemental, air | 45–49 |
-| 41–44 | Elemental, earth | 50–54 |
-| 45–48 | Elemental, fire | 55–59 |
-| 49–52 | Elemental, water | 60–65 |
-| 53–57 | Fey | 66–69 |
-| 58–60 | Genie, djinni | 70–72 |
-| 61–62 | Genie, efreeti | 73–75 |
-| 63–65 | Genie, jann | 76–78 |
-| 66–67 | Giant, cloud | 79–81 |
-| 68–69 | Giant, fire | 82–84 |
-| 70–71 | Giant, frost | 85–87 |
-| 72–74 | Giant, hill | 88 |
-| 75–76 | Giant, stone | 89 |
-| 77–78 | Giant, storm | 90–91 |
-| 79 | Githyanki | 92–93 |
-| 80 | Githzerai | 94–97 |
-| 81–82 | Hag | 98–100 |
-| 83–87 | Lycanthrope |  |
-| 88 | Minotaur |  |
-| 89–91 | Ogre |  |
-| 92 | Slaad |  |
-| 93 | Titan |  |
-| 94 | Troll |  |
-| 95–97 | Vampire |  |
-| 98–100 | Yuan-ti |  |
+Table 1–4: Minor Bloodlines Table 1–5: d% Bloodline Source d%
+
+<table>
+<tr>
+<td>01–05</td>
+<td>Celestial</td>
+<td>01–05</td>
+</tr>
+<tr>
+<td>06–10</td>
+<td>Demon</td>
+<td>06–10</td>
+</tr>
+<tr>
+<td>11–15</td>
+<td>Devil</td>
+<td>11–15</td>
+</tr>
+<tr>
+<td>16–19</td>
+<td>Doppelganger</td>
+<td>16–17</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Dragon, black</td>
+<td>18–19</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Dragon, blue</td>
+<td>20–21</td>
+</tr>
+<tr>
+<td>22–23</td>
+<td>Dragon, brass</td>
+<td>22–23</td>
+</tr>
+<tr>
+<td>24–25</td>
+<td>Dragon, bronze</td>
+<td>24–25</td>
+</tr>
+<tr>
+<td>26–27</td>
+<td>Dragon, copper</td>
+<td>26–28</td>
+</tr>
+<tr>
+<td>28–29</td>
+<td>Dragon, gold</td>
+<td>29–30</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Dragon, green</td>
+<td>31–33</td>
+</tr>
+<tr>
+<td>31–32</td>
+<td>Dragon, red</td>
+<td>34–37</td>
+</tr>
+<tr>
+<td>33–35</td>
+<td>Dragon, silver</td>
+<td>38–39</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Dragon, white</td>
+<td>40–44</td>
+</tr>
+<tr>
+<td>37–40</td>
+<td>Elemental, air</td>
+<td>45–49</td>
+</tr>
+<tr>
+<td>41–44</td>
+<td>Elemental, earth</td>
+<td>50–54</td>
+</tr>
+<tr>
+<td>45–48</td>
+<td>Elemental, fire</td>
+<td>55–59</td>
+</tr>
+<tr>
+<td>49–52</td>
+<td>Elemental, water</td>
+<td>60–65</td>
+</tr>
+<tr>
+<td>53–57</td>
+<td>Fey</td>
+<td>66–69</td>
+</tr>
+<tr>
+<td>58–60</td>
+<td>Genie, djinni</td>
+<td>70–72</td>
+</tr>
+<tr>
+<td>61–62</td>
+<td>Genie, efreeti</td>
+<td>73–75</td>
+</tr>
+<tr>
+<td>63–65</td>
+<td>Genie, jann</td>
+<td>76–78</td>
+</tr>
+<tr>
+<td>66–67</td>
+<td>Giant, cloud</td>
+<td>79–81</td>
+</tr>
+<tr>
+<td>68–69</td>
+<td>Giant, fire</td>
+<td>82–84</td>
+</tr>
+<tr>
+<td>70–71</td>
+<td>Giant, frost</td>
+<td>85–87</td>
+</tr>
+<tr>
+<td>72–74</td>
+<td>Giant, hill</td>
+<td>88</td>
+</tr>
+<tr>
+<td>75–76</td>
+<td>Giant, stone</td>
+<td>89</td>
+</tr>
+<tr>
+<td>77–78</td>
+<td>Giant, storm</td>
+<td>90–91</td>
+</tr>
+<tr>
+<td>79</td>
+<td>Githyanki</td>
+<td>92–93</td>
+</tr>
+<tr>
+<td>80</td>
+<td>Githzerai</td>
+<td>94–97</td>
+</tr>
+<tr>
+<td>81–82</td>
+<td>Hag</td>
+<td>98–100</td>
+</tr>
+<tr>
+<td>83–87</td>
+<td>Lycanthrope</td>
+<td></td>
+</tr>
+<tr>
+<td>88</td>
+<td>Minotaur</td>
+<td></td>
+</tr>
+<tr>
+<td>89–91</td>
+<td>Ogre</td>
+<td></td>
+</tr>
+<tr>
+<td>92</td>
+<td>Slaad</td>
+<td></td>
+</tr>
+<tr>
+<td>93</td>
+<td>Titan</td>
+<td></td>
+</tr>
+<tr>
+<td>94</td>
+<td>Troll</td>
+<td></td>
+</tr>
+<tr>
+<td>95–97</td>
+<td>Vampire</td>
+<td></td>
+</tr>
+<tr>
+<td>98–100</td>
+<td>Yuan-ti</td>
+<td></td>
+</tr>
+</table>
 
 | Intermediate Bloodlines | Table 1–6: Major | Bloodlines |
 | --- | --- | --- |
@@ -1879,9 +2037,8 @@ When deciding whether to create new paragon classes for subraces in your game, c
 
 Table 1–8: The Drow Paragon
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +2 | +0 | Improved spell-like |
 | 2nd | +1 | +0 | +3 | +0 | Improved darkvision |
 | 3rd<br>perhaps, but no more inherently valuable. This outlook chafes<br>against the drow paragon’s own belief that she is the elite of<br>her race. As a result, drow paragons are unlikely to follow re-<br>ligion of any kind when removed from the direct influence of<br>the drow priestesses. | +2 | +1 | +3 | +1 | Ability boost (Dex |
@@ -2123,9 +2280,8 @@ paragon
 
 Table 1–11: The Gnome Paragon
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +2 | Illusion aptitude, |
 | 2nd | +1 | +3 | +0 | +3 | Mirror image |
 | 3rd<br>in the nature of their race and the love of new experience that<br>they seldom realize they champion and demonstrate the greatest<br>virtues of gnomekind. | +2 | +3 | +1 | +3 | Ability boost (Cha |
@@ -3953,9 +4109,8 @@ selection is straightforward.
 
 Fractional Base Save and Base Attack Bonuses
 
-|  | Base | Base | Base | Base | Base |
+|  | Base<br>Save | Base<br>Save | Base<br>Attack | Base<br>Attack | Base<br>Attack |
 | --- | --- | --- | --- | --- | --- |
-|  | Save | Save | Attack | Attack | Attack |
 | Class | Bonus | Bonus | Bonus | Bonus | Bonus |
 | Level | (Good) | (Poor) | (Good) | (Average) | (Poor) |
 | 1st | +2-1/2 | +1/3 | +1 | +3/4 | +1/2 |
@@ -4109,9 +4264,8 @@ Hit Die: d6.
 
 Table 2–7: The Expert
 
-|  | Base | Good | Poor |  |
+| Level | Base<br>Attack Bonus | Good<br>Saves | Poor<br>Save | Special |
 | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Saves | Save | Special |
 | 1st | +0 | +2 | +0 | Bonus feat |
 | 2nd | +1 | +3 | +0 | Bonus feat |
 | 3rd | +2 | +3 | +1 | — |
@@ -6099,7 +6253,30 @@ Unlike an armor bonus, a defense bonus does improve a character’s AC against t
 
 A character’s defense bonus is derived from his character level and class, as shown on Table 4–1: Defense Bonus. For a multiclass character, use the highest defense bonus of those offered by the character’s classes. For example, a 2nd-level barbarian has a defense bonus of +4. If the character gains a level of cleric (becoming a 2nd-level barbarian/1st-level cleric), her defense bonus increases to +7, because the cleric’s +7 at 3rd character level is better than the barbarian’s +5 at 3rd character level.
 
-Table 4–1: Defense Level 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th 1 Use column 2 Use column 3 Use column 4 Use column
+Table 4–1: Defense Bonus
+
+| Level | A[^p110-1] | B[^p110-2] | C[^p110-3] | D[^p110-4] |
+| --- | --- | --- | --- | --- |
+| 1st | +2 | +3 | +4 | +6 |
+| 2nd | +2 | +3 | +4 | +6 |
+| 3rd | +3 | +4 | +5 | +7 |
+| 4th | +3 | +4 | +5 | +7 |
+| 5th | +3 | +4 | +5 | +7 |
+| 6th | +4 | +5 | +6 | +8 |
+| 7th | +4 | +5 | +6 | +8 |
+| 8th | +4 | +5 | +6 | +8 |
+| 9th | +5 | +6 | +7 | +9 |
+| 10th | +5 | +6 | +7 | +9 |
+| 11th | +5 | +6 | +7 | +9 |
+| 12th | +6 | +7 | +8 | +10 |
+| 13th | +6 | +7 | +8 | +10 |
+| 14th | +6 | +7 | +8 | +10 |
+| 15th | +7 | +8 | +9 | +11 |
+| 16th | +7 | +8 | +9 | +11 |
+| 17th | +7 | +8 | +9 | +11 |
+| 18th | +8 | +9 | +10 | +12 |
+| 19th | +8 | +9 | +10 | +12 |
+| 20th | +8 | +9 | +10 | +12 |
 
 ## DEFENSE BONUSES FOR OTHER CLASSES
 
@@ -6125,33 +6302,6 @@ If a creature has levels in a class, it gains a defense bonus just like any othe
 For instance, giants are considered proficient with whatever type of armor (light, medium, or heavy) they are described as wearing. Hill giants, described in the Monster Manual as wearing hide armor, therefore have a +2 defense bonus (hide armor is a medium armor). Since this is lower than the +3 armor bonus of hide armor, the typical hill giant probably prefers to wear his armor. A 1st-level hill giant barbarian, however, would have a defense bonus of +4, and would benefit from discarding his hide armor (though he’d gain a higher armor bonus by putting on chainmail or a breastplate).
 
 Table 4–3: Creature Defense Bonuses Armor Proficiency Defense Bonus None +0 Light +1 Light and medium +2 Light, medium, and heavy +4
-
-Bonus
-
-| A1 | B2 | C3 | D4 |
-| --- | --- | --- | --- |
-| +2 | +3 | +4 | +6 |
-| +2 | +3 | +4 | +6 |
-| +3 | +4 | +5 | +7 |
-| +3 | +4 | +5 | +7 |
-| +3 | +4 | +5 | +7 |
-| +4 | +5 | +6 | +8 |
-| +4 | +5 | +6 | +8 |
-| +4 | +5 | +6 | +8 |
-| +5 | +6 | +7 | +9 |
-| +5 | +6 | +7 | +9 |
-| +5 | +6 | +7 | +9 |
-| +6 | +7 | +8 | +10 |
-| +6 | +7 | +8 | +10 |
-| +6 | +7 | +8 | +10 |
-| +7 | +8 | +9 | +11 |
-| +7 | +8 | +9 | +11 |
-| +7 | +8 | +9 | +11 |
-| +8 | +9 | +10 | +12 |
-| +8 | +9 | +10 | +12 |
-| +8 | +9 | +10 | +12 |
-
-A for monk, sorcerer, or wizard. B for bard, ranger, or rogue. C for barbarian or druid. D for cleric, fighter, or paladin.
 
 BEHIND THE CURTAIN: CLASS DEFENSE Using the defense bonus variant in your game means that sometimes, at least, characters won’t want to wear armor—their defense bonus provides them with free protection that’s as good as armor. Funds that would otherwise be spent improving a character’s armor can instead be spent on other gear, means the characters’ power level will increase slightly.
 
@@ -9520,9 +9670,8 @@ Skill Points at Each Level: 2 + Int modifier.
 
 Table 5–8: The Battle Scion
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Bonus feat |
 | 2nd | +2 | +3 | +0 | +0 | — |
 | 3rd | +3 | +3 | +1 | +1 | — |
@@ -9827,9 +9976,8 @@ Skill Points at Each Level: 6 + Int modifier.
 
 Table 5–11: The Swift Scion
 
-| Base | Fort | Ref | Will |
+| Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save Special |
 | --- | --- | --- | --- |
-| Level Attack Bonus | Save | Save | Save Special |
 | 1st +0 | +0 | +2 | +0 Bonus class skill |
 | 2nd +1 | +1 | +3 | +0 Bonus special ability |
 | 3rd +2 | +1 | +3 | +1 — |
@@ -11276,9 +11424,8 @@ Tainted Metamagic: A tainted sorcerer who learns metamagic feats can apply them 
 
 Table 6–3: The Tainted Sorcerer
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +0 | +0 | Blood component,<br>tainted metamagic, |
 | 2nd | +1 | +3 | +0 | +0 | — |
 | 3rd | +2 | +3 | +1 | +1 | — |
@@ -12696,6 +12843,10 @@ Chapter 6: Campaigns
 [^p102-1]: Indicates a prestige class from the Dungeon Master’s Guide. Only available if the class is allowed in the campaign.
 [^p106-1]: Indicates a prestige class from the Dungeon Master’s Guide. Only available if the class is allowed in the campaign.
 [^p108-1]: Indicates a prestige class from the Dungeon Master’s Guide. Only available if the class is allowed in the campaign.
+[^p110-1]: Use column A for monk, sorcerer, or wizard.
+[^p110-2]: Use column B for bard, ranger, or rogue.
+[^p110-3]: Use column C for barbarian or druid.
+[^p110-4]: Use column D for cleric, fighter, or paladin.
 [^p111-1]: Add any enhancement bonus to this value.
 [^p136-1]: Use column A for bard, cleric, druid, sorcerer, and wizard levels.
 [^p136-2]: Use column B for monk, paladin, and ranger levels.

@@ -182,32 +182,32 @@ You begin an encounter with all your readied maneuvers unexpended, regardless of
 
 Crusaders are unique among martial adepts, relying on flashes of divine inspiration to use their martial maneuvers. As such, you do not control access to your readied maneuvers. Before you take your first action in an encounter, two of your readied maneuvers (randomly determined) are granted to you. The rest of your readied maneuvers are withheld, currently inaccessible. At the end of each turn, one previously withheld maneuver of Pelor (again, randomly determined) is granted to you, and thus becomes accessible for your next turn and subsequent turns. You can freely choose to initiate any maneuver that is currently granted when your turn begins, but you cannot initiate a withheld maneuver. If you choose not to employ a maneuver in a given round, your currently granted maneuvers remain available, and a previously withheld maneuver is granted, as described above. In other words, it doesn’t matter if you use your maneuvers or not—at the end of each of your turns, one withheld maneuver from your
 
-| Table 1–1: | The Crusader |  |  | Hit | Die: d10 |
-| --- | --- | --- | --- | --- | --- |
-|  | Base | Fort | Ref | Will | Maneuvers |
-| Level | Attack Bonus | Save | Save | Save | Special Known |
-| 1st | +1 | +2 | +0 | +0 | Furious counterstrike, steely resolve 5 |
-| 2nd | +2 | +3 | +0 | +0 | Indomitable soul |
-| 3rd | +3 | +3 | +1 | +1 | Zealous surge |
-| 4th | +4 | +4 | +1 | +1 | Steely resolve 10 |
-| 5th | +5 | +4 | +1 | +1 | — |
-| 6th | +6/+1 | +5 | +2 | +2 | Smite 1/day |
-| 7th | +7/+2 | +5 | +2 | +2 | — |
-| 8th | +8/+3 | +6 | +2 | +2 | Steely resolve 15 |
-| 9th | +9/+4 | +6 | +3 | +3 | — |
-| 10th | +10/+5 | +7 | +3 | +3 | Die Hard |
-| 11th | +11/+6/+1 | +7 | +3 | +3 | — |
-| 12th | +12/+7/+2 | +8 | +4 | +4 | Steely resolve 20 |
-| 13th | +13/+8/+3 | +8 | +4 | +4 | Mettle |
-| 14th | +14/+9/+4 | +9 | +4 | +4 | — |
-| 15th | +15/+10/+5 | +9 | +5 | +5 | — |
-| 16th | +16/+11/+6/+1 | +10 | +5 | +5 | Steely resolve 25 |
-| 17th | +17/+12/+7/+2 | +10 | +5 | +5 | — |
-| 18th | +18/+13/+8/+3 | +11 | +6 | +6 | Smite 2/day |
-| 19th | +19/+14/+9/+4 | +11 | +6 | +6 | — |
-| 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Steely resolve 30 |
+Table 1–1: The Crusader Hit Die: d10
 
-Class Skills (4 + Int modifier per level, ×4 at 1st level): Balance, Concentration, Craft, Diplomacy, Knowledge (history), Knowledge (religion), Martial Lore*, Ride. *New skill described on page 28.
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Maneuvers<br>Known | Maneuvers<br>Readied | Stances<br>Known |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +2 | +0 | +0 | Furious counterstrike, steely resolve 5 | 5 | 5 (2) | 1 |
+| 2nd | +2 | +3 | +0 | +0 | Indomitable soul | 5 | 5 (2) | 2 |
+| 3rd | +3 | +3 | +1 | +1 | Zealous surge | 6 | 5 (2) | 2 |
+| 4th | +4 | +4 | +1 | +1 | Steely resolve 10 | 6 | 5 (2) | 2 |
+| 5th | +5 | +4 | +1 | +1 | — | 7 | 5 (2) | 2 |
+| 6th | +6/+1 | +5 | +2 | +2 | Smite 1/day | 7 | 5 (2) | 2 |
+| 7th | +7/+2 | +5 | +2 | +2 | — | 8 | 5 (2) | 2 |
+| 8th | +8/+3 | +6 | +2 | +2 | Steely resolve 15 | 8 | 5 (2) | 3 |
+| 9th | +9/+4 | +6 | +3 | +3 | — | 9 | 5 (2) | 3 |
+| 10th | +10/+5 | +7 | +3 | +3 | Die Hard | 9 | 6 (3) | 3 |
+| 11th | +11/+6/+1 | +7 | +3 | +3 | — | 10 | 6 (3) | 3 |
+| 12th | +12/+7/+2 | +8 | +4 | +4 | Steely resolve 20 | 10 | 6 (3) | 3 |
+| 13th | +13/+8/+3 | +8 | +4 | +4 | Mettle | 11 | 6 (3) | 3 |
+| 14th | +14/+9/+4 | +9 | +4 | +4 | — | 11 | 6 (3) | 4 |
+| 15th | +15/+10/+5 | +9 | +5 | +5 | — | 12 | 6 (3) | 4 |
+| 16th | +16/+11/+6/+1 | +10 | +5 | +5 | Steely resolve 25 | 12 | 6 (3) | 4 |
+| 17th | +17/+12/+7/+2 | +10 | +5 | +5 | — | 13 | 6 (3) | 4 |
+| 18th | +18/+13/+8/+3 | +11 | +6 | +6 | Smite 2/day | 13 | 6 (3) | 4 |
+| 19th | +19/+14/+9/+4 | +11 | +6 | +6 | — | 14 | 6 (3) | 4 |
+| 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Steely resolve 30 | 14 | 7 (4) | 4 |
+
+Class Skills (4 + Int modifier per level, ×4 at 1st level): Balance, Concentration, Craft, Diplomacy, Intimidate, Jump, Knowledge (history), Knowledge (religion), Martial Lore*, Ride. *New skill described on page 28.
 
 selection of readied maneuvers is granted to you. Over the course of a few rounds, all your maneuvers will eventually be granted.
 
@@ -230,33 +230,6 @@ At 1st level, your delayed damage pool can hold up to 5 points of damage. Any da
 Furious Counterstrike (Ex): You can channel the pain of your injuries into a boiling rage that lets you lash out at your enemies with renewed vigor and power. Each attack that strikes you only pushes you onward to greater glory.
 
 During your turn, you gain a bonus on attack rolls and damage rolls equal to the current value of your delayed damage pool (see steely resolve, above) divided by 5, and rounding down (minimum +1). You can only gain a maximum bonus on attack rolls and damage rolls of +6 from furious counterstrike. Use the table below to quickly determine the attack bonus and damage bonus from furious counterstrike, based on the amount of damage in your
-
-Maneuvers Stances
-
-|  | Readied | Known |
-| --- | --- | --- |
-| 5 | 5 (2) | 1 |
-| 5 | 5 (2) | 2 |
-| 6 | 5 (2) | 2 |
-| 6 | 5 (2) | 2 |
-| 7 | 5 (2) | 2 |
-| 7 | 5 (2) | 2 |
-| 8 | 5 (2) | 2 |
-| 8 | 5 (2) | 3 |
-| 9 | 5 (2) | 3 |
-| 9 | 6 (3) | 3 |
-| 10 | 6 (3) | 3 |
-| 10 | 6 (3) | 3 |
-| 11 | 6 (3) | 3 |
-| 11 | 6 (3) | 4 |
-| 12 | 6 (3) | 4 |
-| 12 | 6 (3) | 4 |
-| 13 | 6 (3) | 4 |
-| 13 | 6 (3) | 4 |
-| 14 | 6 (3) | 4 |
-| 14 | 7 (4) | 4 |
-
-Intimidate, Jump,
 
 delayed damage pool. This ability’s benefits last until the end of your turn.
 
@@ -448,10 +421,10 @@ Upon reaching 4th level, and at every even-numbered swordsage level after that (
 
 Maneuvers Readied: You can ready four of your six maneuvers known at 1st level, and as you advance in level and learn more maneuvers, you are able to ready more, but you must still choose which maneuvers to ready. You ready your maneuvers by meditating and exercising for 5 minutes. The maneuvers you choose remain readied until you decide
 
-| Table 1–2: | The Swordsage |  |  | Hit | Die: d8 |  |  |  |
+Table 1–2: The Swordsage Hit Die: d8
+
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Maneuvers<br>Known | Maneuvers<br>Readied | Stances<br>Known |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Base | Fort | Ref | Will |  | Maneuvers | Maneuvers | Stances |
-| Level | Attack Bonus | Save | Save | Save | Special | Known | Readied | Known |
 | 1st | +0 | +0 | +2 | +2 | Quick to act +1,<br>discipline focus (Weapon Focus) | 6 | 4 | 1 |
 | 2nd | +1 | +0 | +3 | +3 | AC bonus | 7 | 4 | 2 |
 | 3rd | +2 | +1 | +3 | +3 | — | 8 | 5 | 2 |
@@ -657,10 +630,10 @@ Abilities: Pure physical perfection is a warblade’s ideal, so Strength, Dexter
 
 Races: The warrior cultures that give rise to warblades are most often found in human, elf, and hobgoblin lands. Admiration for athletic prowess, the martial ideal, and sheer physical daring is common among these races. The githyanki also take great pride in their martial skill, and a number of warblades can be found among this race. Dwarves appreciate a warblade’s martial prowess but might shy away from over-
 
-| Table 1–3: | The Warblade |  | Hit | Die: d12 |  |  |  |  |
+Table 1–3: The Warblade Hit Die: d12
+
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Maneuvers<br>Known | Maneuvers<br>Readied | Stances<br>Known |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Base | Fort | Ref | Will |  | Maneuvers | Maneuvers | Stances |
-| Level | Attack Bonus | Save | Save | Save | Special | Known | Readied | Known |
 | 1st | +1 | +2 | +0 | +0 | Battle clarity (Reflex saves),<br>weapon aptitude | 3 | 3 | 1 |
 | 2nd | +2 | +3 | +0 | +0 | Uncanny dodge | 4 | 3 | 1 |
 | 3rd | +3 | +3 | +1 | +1 | Battle ardor (critical confirmation) | 5 | 3 | 1 |
@@ -6140,9 +6113,8 @@ Table 5–1: The Bloodclaw Master Hit Die: d12
 
 Base
 
-|  | Attack | Fort | Ref | Will | Maneuvers | Maneuvers |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Known | Readied |
 | 1st | +0 | +2 | +2 | +0 | 1 | 0 |
 | 2nd | +1 | +3 | +3 | +0 | 0 | 0 |
 | 3rd | +2 | +3 | +3 | +1 | 1 | 1 |
@@ -6552,9 +6524,8 @@ Table 5–3: The Deepstone Sentinel Hit Die: d10
 
 Base
 
-|  | Attack | Fort | Ref | Will | Maneuvers | Maneuvers |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Known | Readied |
 | 1st | +0 | +2 | +0 | +0 | 1 | 0 |
 | 2nd | +1 | +3 | +0 | +0 | 0 | 0 |
 | 3rd | +2 | +3 | +1 | +1 | 1 | 1 |
@@ -6717,11 +6688,10 @@ If a blade guide must make a saving throw, it uses your save modifier. It lacks 
 
 Eternal Training (Ex): Your blade guide offers you intense martial training based on its years of combat experience in
 
-| Table 5–4: | The | Eternal | Blade |  | Hit Die: d10 |  |
+Table 5–4: The Eternal Blade Hit Die: d10
+
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |  |
-|  | Attack | Fort | Ref | Will | Maneuvers | Maneuvers |
-| Level | Bonus | Save | Save | Save | Known | Readied |
 | 1st | +1 | +2 | +0 | +0 | 1 | 0 |
 | 2nd | +2 | +3 | +0 | +0 | 0 | 0 |
 | 3rd | +3 | +3 | +1 | +1 | 1 | 1 |
@@ -7142,11 +7112,10 @@ Mastery of Nine (Ex): At 5th level, you have attained mastery of all nine discip
 
 To you, each of the individual styles is incomplete. Each discipline is like a single petal of a flower—beautiful, elegant and finely formed, perhaps, but each grants only a partial understanding of the whole. Masters of nine often speak of the Nine-Petal Blossom, the symbolic representation of this concept. You are driven, intent on learning the secrets of the
 
-| Table 5–6: | The | Master | of | Nine | Hit Die: d8 |  |
+Table 5–6: The Master of Nine Hit Die: d8
+
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |  |
-|  | Attack | Fort | Ref | Will | Maneuvers | Maneuvers |
-| Level | Bonus | Save | Save | Save | Known | Readied |
 | 1st | +0 | +0 | +0 | +2 | 2 | 1 |
 | 2nd | +1 | +0 | +0 | +3 | 1 | 1 |
 | 3rd | +2 | +1 | +1 | +3 | 2 | 1 |
@@ -7501,9 +7470,8 @@ You cannot use both aspects of this ability on the same round, nor can you use t
 
 Table 5–8: The Shadow Sun Ninja Hit Die: d8 Base
 
-|  | Attack | Fort | Ref | Will | Maneuvers | Maneuvers |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Known | Readied |
 | 1st | +0 | +2 | +2 | +2 | 1 | 0 |
 | 2nd | +1 | +3 | +3 | +3 | 0 | 0 |
 | 3rd | +2 | +3 | +3 | +3 | 1 | 0 |
@@ -7978,9 +7946,8 @@ Table 6–4: Kamate
 
 ———Personal Costs———
 
-| Wielder | Attack | Save | Hit Point | Legacy |
+| Wielder<br>Level | Attack<br>Penalty | Save<br>Penalty | Hit Point<br>Loss | Legacy<br>Abilities |
 | --- | --- | --- | --- | --- |
-| Level | Penalty | Penalty | Loss | Abilities |
 | 5th | — | — | — | Steel wind |
 | 6th | — | — | 4 | Shocking grasp |
 | 7th | — | — | — | — |
@@ -8410,9 +8377,8 @@ Table 6–9: Blade of the Last Citadel
 
 ———Personal Costs———
 
-| Wielder | Attack | Save | Hit Point | Legacy |
+| Wielder<br>Level | Attack<br>Penalty | Save<br>Penalty | Hit Point<br>Loss | Legacy<br>Abilities |
 | --- | --- | --- | --- | --- |
-| Level | Penalty | Penalty | Loss | Abilities |
 | 5th | — | — | — | Leading the attack |
 | 6th | — | — | 4 | +1 longsword |
 | 7th | — | — | — | — |

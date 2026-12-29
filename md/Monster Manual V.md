@@ -71,83 +71,52 @@ Items
 | Kugan, phantom ghast ninja | 7 | Ethereal defiler | 16 |
 | Kuo-toa exalted whip | 7 | Frostwind virago | 16 |
 
-Monster Malastor Siege beetle
-
-Dalmosh Merchurion Vampire, Red Widow
-
-Dragons of the great game, Chorranathau Scouring construct, scouring slinger Scouring construct, scouring stanchion Spirrax Wild hunt, hound of the hunt
-
-Vampire, Black Duke
-
-Garngrath
-
-Wild Hunt, master of the hunt
-
-## MONSTERS BY
-
-| Monster | HD |
-| --- | --- |
-| Arcadian avenger |  |
-| Banshrae | 15 |
-
-Elemental magi: Ken-kuni
-
-| Ken-li | 12 |
-| --- | --- |
-| Ken-sun | 17 |
-| Ethereal defiler | 22 |
-
-Greenspawn zealot Hobgoblin: Duskblade Spellscourge Warcaster Warsoul 10 Jaebrin Kuo-toa:
-
-Crazed Exalted whip 10 Harpooner Monitor Nozgûg Shaedling Singh the Immense 13 Troll, bladerager Ushemoi: Arkamoi Hadrimoi Lashemoi Turlemoi 12
-
-CR 16 16
-
-17 17 17
-
-18
-
-18
-
-18 18
-
-18
-
-19
-
-20
-
-22
-
-## ECL
-
-LA ECL
-
-| 8 | 2 | 10 |
-| --- | --- | --- |
-|  | 4 | 19 |
-| 8 | 5 | 13 |
-|  | 5 | 17 |
-|  | 5 | 22 |
-|  | 4 | 26 |
-| 6 | 2 | 8 |
-| 3 | 1 | 4 |
-| 5 | 2 | 7 |
-| 4 | 3 | 7 |
-|  | 4 | 14 |
-| 1 | 1 | 2 |
-| 4 | 3 | 7 |
-|  | 4 | 14 |
-| 4 | 3 | 7 |
-| 6 | 3 | 9 |
-| 7 | 1 | 8 |
-| 4 | 3 | 7 |
-|  | 2 | 15 |
-| 6 | 5 | 11 |
-| 4 | 4 | 8 |
-| 9 | 4 | 13 |
-| 2 | 2 | 4 |
-|  | 4 | 16 |
+| Monster |  |  | CR |
+| --- | --- | --- | --- |
+| Malastor |  |  | 16 |
+| Siege beetle |  |  | 16 |
+| Dalmosh |  |  | 17 |
+| Merchurion |  |  | 17 |
+| Vampire, Red Widow |  |  | 17 |
+| Dragons of the great | game, |  |  |
+| Chorranathau |  |  | 18 |
+| Scouring construct,<br>scouring slinger |  |  | 18 |
+| Scouring construct,<br>scouring stanchion |  |  | 18 |
+| Spirrax |  |  | 18 |
+| Wild hunt,<br>hound of the hunt |  |  | 18 |
+| Vampire, Black Duke |  |  | 19 |
+| Garngrath |  |  | 20 |
+| Wild Hunt,<br>master of the hunt |  |  | 22 |
+| MONSTERS BY |  | ECL |  |
+| Monster | HD | LA | ECL |
+| Arcadian avenger | 8 | 2 | 10 |
+| Banshrae | 15 | 4 | 19 |
+| Elemental magi: |  |  |  |
+| Ken-kuni | 8 | 5 | 13 |
+| Ken-li | 12 | 5 | 17 |
+| Ken-sun | 17 | 5 | 22 |
+| Ethereal defiler | 22 | 4 | 26 |
+| Greenspawn zealot | 6 | 2 | 8 |
+| Hobgoblin: |  |  |  |
+| Duskblade | 3 | 1 | 4 |
+| Spellscourge | 5 | 2 | 7 |
+| Warcaster | 4 | 3 | 7 |
+| Warsoul | 10 | 4 | 14 |
+| Jaebrin | 1 | 1 | 2 |
+| Kuo-toa: |  |  |  |
+| Crazed | 4 | 3 | 7 |
+| Exalted whip | 10 | 4 | 14 |
+| Harpooner | 4 | 3 | 7 |
+| Monitor | 6 | 3 | 9 |
+| Nozgûg | 7 | 1 | 8 |
+| Shaedling | 4 | 3 | 7 |
+| Singh the Immense | 13 | 2 | 15 |
+| Troll, bladerager | 6 | 5 | 11 |
+| Ushemoi: |  |  |  |
+| Arkamoi | 4 | 4 | 8 |
+| Hadrimoi | 9 | 4 | 13 |
+| Lashemoi | 2 | 2 | 4 |
+| Turlemoi | 12 | 4 | 16 |
 
 # Introduction
 
@@ -6196,9 +6165,8 @@ All siege beetles have long, paired wings that fold straight back underneath an 
 
 Alignment: Siege beetles have no concept of morality and are always neutral.
 
-|  |  | Max | Armor | Spell |
+|  | Armor | Max<br>Dex | Armor<br>Check | Spell<br>Failure |
 | --- | --- | --- | --- | --- |
-|  | Armor | Dex | Check | Failure |
 | Cost | Bonus | Bonus | Penalty | Chance |
 | 2,000 gp | +4 | +4 | –2 | 30% |
 
@@ -8923,9 +8891,8 @@ Spell-Like (Sp) Abilities: Spell-like abilities are magical and work like spells
 
 ### Creature Sizes
 
-| Size | AC/Attack | Grapple | Hide |  |  | Space | Reach (Tall) | Reach (Long) |
+| Size<br>Category | AC/Attack<br>Modifier | Grapple<br>Modifier | Hide<br>Modifier | Dimension* | Weight** | Space<br>(in squares) | Reach (Tall)<br>(in squares) | Reach (Long)<br>(in squares) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Category | Modifier | Modifier | Modifier | Dimension* | Weight** | (in squares) | (in squares) | (in squares) |
 | Fine | +8 | –16 | +16 | 6 in. or less | 1/8 lb. or less | 1/2 ft. (1/100) | 0 ft. (0) | — |
 | Diminutive | +4 | –12 | +12 | 6 in.–1 ft. | 1/8 lb. – 1 lb. | 1 ft. (1/25) | 0 ft. (0) | — |
 | Tiny | +2 | –8 | +8 | 1 ft.–2 ft. | 1 – 8 lb. | 2-1/2 ft. (1/4) | 0 ft. (0) | — |

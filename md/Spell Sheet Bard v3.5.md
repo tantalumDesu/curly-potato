@@ -1,5 +1,9 @@
-| Bard Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Bard Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 
@@ -155,11 +159,37 @@ LEVEL 0
 | Ench | V,S | 1 a | Touch | One creature | 10 min/lvl | Will negs | Yes | 240 |
 | Ench | V,S,F/DF | 1 a | Medium | One humaniod | 1 rnd/lvl (D) | Will negs | Yes | 241 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Hypnotic Pattern | Fascinates 2d4+1 HD/lvl creatures |
 | --- | --- |
@@ -315,11 +345,37 @@ LEVEL 4
 | Conj | V,S,F/DF | Round | Close | 4:1 3:1d3 2-1:1d4+1 | 1 rnd/lvl (D) | - | - | 286 |
 | Illus | V,S | Round | Self | 5-ft radius | 1 hr/lvl (D) | - | - | 303 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 £ Cure Light Wounds, Mass Cures 1d8+1/lvl (+25)
 

@@ -2665,9 +2665,8 @@ The infiltrator is a master of stealth and deception, an interpreter, and an esc
 
 Table 3–1: The Ebonmar Infilitrator Hit Die: d6 Base
 
-| Attack |  | Fort | Ref | Will |  |  | Spells per | Day |  |
+| Attack<br>Level | Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | Spells per<br>2nd | Day<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +0 | +0 | +2 | +0 | Piercing insight +1, speed reader, spells | 0 | — | — | — |
 | 2nd | +1 | +0 | +3 | +0 | Sneak attack +1d6 | 1 | — | — | — |
 | 3rd | +2 | +1 | +3 | +1 | Combat anticipation +1 | 2 | 0 | — | — |
@@ -5479,13 +5478,21 @@ Skilled City-Dweller
 
 Skill Gained Skill Replaced
 
-| Gather Information | Handle Animal |
-| --- | --- |
+<table>
+<tr>
+<td>Gather Information</td>
+<td>Handle Animal</td>
+</tr>
+</table>
 
 Knowledge (local) Knowledge (nature)
 
-| Sense Motive | Survival |
-| --- | --- |
+<table>
+<tr>
+<td>Sense Motive</td>
+<td>Survival</td>
+</tr>
+</table>
 
 Tumble Ride
 
@@ -5907,13 +5914,25 @@ Craft (alchemy)
 
 Item Weight Cost DC
 
-| False Paper | * | 15 gp | 20 |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>False Paper</td>
+<td>*</td>
+<td>15 gp</td>
+<td>20</td>
+</tr>
+</table>
 
 Liquid Light * 25 gp 22
 
-| Sewer Mask | * | 30 gp | 25 |
-| --- | --- | --- | --- |
+<table>
+<tr>
+<td>Sewer Mask</td>
+<td>*</td>
+<td>30 gp</td>
+<td>25</td>
+</tr>
+</table>
 
 - No significant weight
 
@@ -5943,13 +5962,35 @@ Dmg Range Martial Weapon Cost Dmg (S) (M) Critical Increment Weight Type Search 
 
 One-Handed Melee Weapons
 
-| Cloak, weighted | 95 gp | 1d4 | 1d6 | x2 | -- | 5 lb. | Bludgeoning | 25 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Cloak, weighted</td>
+<td>95 gp</td>
+<td>1d4</td>
+<td>1d6</td>
+<td>x2</td>
+<td>--</td>
+<td>5 lb.</td>
+<td>Bludgeoning</td>
+<td>25</td>
+</tr>
+</table>
 
 Swordcane 60 gp 1d4 1d6 18-20 -- 3 lb. Piercing 25 Ranged Weapons
 
-| Lute-bow | 250 gp | 1d4 | 1d6 | x3 | 40 ft. | 5 lb. | Piercing | 30 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Lute-bow</td>
+<td>250 gp</td>
+<td>1d4</td>
+<td>1d6</td>
+<td>x3</td>
+<td>40 ft.</td>
+<td>5 lb.</td>
+<td>Piercing</td>
+<td>30</td>
+</tr>
+</table>
 
 Cloak, Weighted: This cloak has an unusually thick lining at the bottom, which is filled with lead shot, a thin chain, or some other weight. When held with the other end wrapped around the hand, it can be wielded much as a flail, including bonuses to disarm and the ability to trip.
 

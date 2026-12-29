@@ -1,5 +1,9 @@
-| Paladin Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Paladin Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 

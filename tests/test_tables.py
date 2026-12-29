@@ -144,3 +144,42 @@ def test_ruled_table_detection_failure_degrades_and_logs(caplog):
         r.levelno == logging.DEBUG and "ruled-table detection failed on page 7" in r.getMessage()
         for r in caplog.records
     )
+
+
+def test_render_table_gives_a_single_row_no_header():
+    """A lone row is data: GFM would print a bare header line, HTML a <th>."""
+    left = Cell(bbox=(0, 0, 50, 10), row=0, col=0)
+    left.lines = [Line([_w("Gather Information", 0, 45, 0)])]
+    right = Cell(bbox=(50, 0, 100, 10), row=0, col=1)
+    right.lines = [Line([_w("Handle Animal", 50, 95, 0)])]
+    tb = TableBlock(bbox=(0, 0, 100, 10), detector="text", grid=[[left, right]])
+    md = render_table(tb, lambda marker: None)
+    assert md.startswith("<table>")
+    assert "<th" not in md and "| --- |" not in md
+    assert "<td>Gather Information</td>" in md and "<td>Handle Animal</td>" in md
+
+
+def test_label_column_cell_reads_labels_not_column_names():
+    """The label-column test looks at a cell's opening line only.
+
+    A stat-block row can absorb the paragraph printed beneath it, leaving
+    "Level Adjustment:" plus prose in one cell; the column is still a label
+    column, so the table must not be handed a header row.
+    """
+    from pdf2md.tables import _label_column_cell
+
+    label = Cell(bbox=(0, 0, 60, 10), row=0, col=0)
+    label.lines = [Line([_w("Attack:", 0, 40, 0)])]
+    absorbed = Cell(bbox=(0, 12, 60, 40), row=1, col=0)
+    absorbed.lines = [
+        Line([_w("Level Adjustment:", 0, 90, 12)]),
+        Line([_w("of the Dungeon Master's Guide, once the creature has", 0, 250, 24)]),
+    ]
+    wrapped = Cell(bbox=(0, 44, 60, 56), row=2, col=0)
+    wrapped.lines = []
+    column_name = Cell(bbox=(0, 0, 60, 10), row=0, col=1)
+    column_name.lines = [Line([_w("Speed", 0, 40, 0)])]
+    assert _label_column_cell(label)
+    assert _label_column_cell(absorbed)
+    assert _label_column_cell(wrapped)  # empty cell under a label: a wrapped value
+    assert not _label_column_cell(column_name)

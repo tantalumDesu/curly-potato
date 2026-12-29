@@ -135,32 +135,25 @@ Table 1–1: The Beguiler Hit Die: d6 Base Attack Fort Ref Will Level Bonus Save
 
 action)
 
-| +4 | +2 | +2 | +6 | Cloaked casting (+2 to | 6 | 6 | 5 | 3 | — — — — — |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| +4 | +3 | +3 | +6 | — | 6 | 6 | 6 | 4 | — — — — — |
-| +5 | +3 | +3 | +7 | Still Spell | 6 | 6 | 6 | 5 | 3 — — — — |
-| +5 | +3 | +3 | +7 | Advanced learning | 6 | 6 | 6 | 6 | 4 — — — — |
-| +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 5 3 — — — |
-| +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 4 — — — |
-| +7/+2 | +4 | +4 | +9 | Cloaked casting (+2 DC) | 6 | 6 | 6 | 6 | 6 5 3 — — |
-| +7/+2 | +5 | +5 | +9 | Advanced learning | 6 | 6 | 6 | 6 | 6 6 4 — — |
-| +8/+3 | +5 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 6 5 3 — |
-| +8/+3 | +5 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 6 6 4 — |
-| +9/+4 | +6 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 6 6 5 3 |
-| +9/+4 | +6 | +6 | +11 | Advanced learning | 6 | 6 | 6 | 6 | 6 6 6 6 4 |
-| +10/+5<br>(6 + Int modifier per level, ×4 at 1st level): Appraise, | +6 | +6 | +12 | Cloaked casting (overcomes | 6 | 6 | 6 | 6 | 6 6 6 6 5 |
+| 8th<br>9th | +4<br>+4 | +2<br>+3 | +2<br>+3 | +6<br>+6 | Cloaked casting (+2 to<br>— |
+| --- | --- | --- | --- | --- | --- |
+| 10th | +5 | +3 | +3 | +7 | Still Spell |
+| 11th | +5 | +3 | +3 | +7 | Advanced learning |
+| 12th | +6/+1 | +4 | +4 | +8 | — |
+| 13th | +6/+1 | +4 | +4 | +8 | — |
+| 14th | +7/+2 | +4 | +4 | +9 | Cloaked casting (+2 DC) |
+| 15th | +7/+2 | +5 | +5 | +9 | Advanced learning |
+| 16th | +8/+3 | +5 | +5 | +10 | — |
+| 17th | +8/+3 | +5 | +5 | +10 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | — |
+| 19th | +9/+4 | +6 | +6 | +11 | Advanced learning |
+| 20th | +10/+5 | +6 | +6 | +12 | Cloaked casting (overcomes |
 
 overcome
 
-8th 9th 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th
+Class Skills (6 + Int modifier per level, ×4 at 1st level): Appraise, SR) 6 6 6 5 3 — — — — — 6 6 6 6 4 — — — — — 6 6 6 6 5 3 — — — — 6 6 6 6 6 4 — — — — 6 6 6 6 6 5 3 — — — 6 6 6 6 6 6 4 — — — 6 6 6 6 6 6 5 3 — — 6 6 6 6 6 6 6 4 — — 6 6 6 6 6 6 6 5 3 — 6 6 6 6 6 6 6 6 4 — 6 6 6 6 6 6 6 6 5 3 6 6 6 6 6 6 6 6 6 4 SR) 6 6 6 6 6 6 6 6 6 5
 
-Class Skills
-
-SR) 6 6 6 6 6 6 6 6 6 6 6 6 SR) 6
-
-Balance, Bluff, Climb,
-
-Concentration, Decipher Script,
+Balance, Bluff, Climb, Concentration, Decipher Script,
 
 Gather
 
@@ -378,9 +371,8 @@ Table 1–2: The Dragon Shaman Hit Die: d10
 
 Base
 
-|  | Attack | Fort | Ref | Will |  | Draconic |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | Draconic<br>Auras Known |
 | --- | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special | Auras Known |
 | 1st | +0 | +2 | +0 | +2 | Draconic aura +1, totem dragon | 3 |
 | 2nd | +1 | +3 | +0 | +3 | Skill Focus | 3 |
 | 3rd | +2 | +3 | +1 | +3 | Draconic adaptation | 4 |
@@ -721,11 +713,10 @@ Spell Power (Ex): Starting at 6th level, you can more easily overcome the spell 
 
 duskblades
 
-| Table 1–3: | The Duskblade |  | Hit | Die: d8 |  |
+Table 1–3: The Duskblade Hit Die: d8
+
+| Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  |
-|  | Attack | Fort | Ref | Will |  |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +2 | Arcane attunement,<br>armored mage (light) |
 | 2nd | +2 | +3 | +0 | +3 | Combat Casting |
 | 3rd | +3 | +3 | +1 | +3 | Arcane channeling |

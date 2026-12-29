@@ -2028,9 +2028,8 @@ Bonus Feat: At 3rd level, and again at 6th and 9th level, the anointed knight ga
 
 Table 5–2: The Apostle of Peace
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +0 | +2 | +2 | +2 | Turn undead |
 | 2nd | +1 | +3 | +3 | +3 | Pacifying touch |
 | 3rd | +1 | +3 | +3 | +3 |  |
@@ -2141,9 +2140,8 @@ The beloved of Valarian (also called Valarian’s beloved) are women who have fo
 
 Table 5–3: The Beloved of Valarian
 
-|  | Base | Fort | Ref | Will |  |  | ——Spells | per | Day—— |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | ——Spells<br>2nd | per<br>3rd | Day——<br>4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +1 | +2 | +0 | +0 | Call unicorn, telepathic bond, timelessness | 0 | — | — | — |
 | 2nd | +2 | +3 | +0 | +0 | Ethereal jaunt | 1 | — | — | — |
 | 3rd | +3 | +3 | +1 | +1 | Forest dweller | 1 | 0 | — | — |
@@ -2352,9 +2350,8 @@ Spells: A champion of Gwynharwyf has the ability to cast a small number of divin
 
 Table 5–5: The Champion of Gwynharwyf
 
-|  | Base | Fort | Ref | Will |  |  | Spells | per Day |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special | 1st | Spells<br>2nd | per Day<br>3rd | 4th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | 1st | 2nd | 3rd | 4th |
 | 1st | +1 | +2 | +0 | +0 | Detect evil, rage, smite evil 1/day | 0 | — | — | — |
 | 2nd | +2 | +3 | +0 | +0 | Divine grace, furious casting | 1 | — | — | — |
 | 3rd | +3 | +3 | +1 | +1 | Damage reduction 2/—, resist enchantment | 1 | 0 | — | — |
@@ -2819,9 +2816,25 @@ Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex
 
 Nonviolence,
 
-Vow of Abstinence, Vow of Obedience,
+Vow of Abstinence, Vow of Chastity, Vow of Vow of Obedience, Vow of Poverty, or Vow of Purity.
 
-Table 5–12: The Base Level Attack 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th sider (native), and she gains damage reduction 10/unholy.
+A lion of Talisid
+
+Table 5–12: The Lion of Talisid sider (native), and she gains damage reduction 10/unholy.
+
+|  | Base | Fort | Ref | Will |
+| --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save |
+| 1st | +0 | +2 | +0 | +2 |
+| 2nd | +1 | +3 | +0 | +3 |
+| 3rd | +2 | +3 | +1 | +3 |
+| 4th | +3 | +4 | +1 | +4 |
+| 5th | +3 | +4 | +1 | +4 |
+| 6th | +4 | +5 | +2 | +5 |
+| 7th | +5 | +5 | +2 | +5 |
+| 8th | +6 | +6 | +2 | +6 |
+| 9th | +6 | +6 | +3 | +6 |
+| 10th | +7 | +7 | +3 | +7 |
 
 # LION OF TALISID
 
@@ -2843,26 +2856,6 @@ Like their guardinal patron, lions of Talisid usually work alone or in small gro
 | Wild shape (4/day) | +1 level of existing class |
 | Wild shape (Tiny) | +1 level of existing class |
 | Leonal’s roar | +1 level of existing class |
-
-Vow of Chastity, Vow of Vow of Poverty, or Vow of Purity.
-
-A lion of Talisid
-
-Lion of Talisid
-
-|  | Fort | Ref | Will |
-| --- | --- | --- | --- |
-| Bonus | Save | Save | Save |
-| +0 | +2 | +0 | +2 |
-| +1 | +3 | +0 | +3 |
-| +2 | +3 | +1 | +3 |
-| +3 | +4 | +1 | +4 |
-| +3 | +4 | +1 | +4 |
-| +4 | +5 | +2 | +5 |
-| +5 | +5 | +2 | +5 |
-| +6 | +6 | +2 | +6 |
-| +6 | +6 | +3 | +6 |
-| +7 | +7 | +3 | +7 |
 
 ness, fighting any who would defile the natural world with evil. They are particularly concerned with areas where some evil presence corrupts nature itself, manifesting evil weather and vile corrupted creatures.
 
@@ -3508,9 +3501,8 @@ The sword of righteousness prestige class is simply a way for a martially orient
 
 Table 5–20: The Sword of Righteousness
 
-|  | Base | Fort | Ref | Will |  |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +2 | Bonus exalted feat |
 | 2nd | +2 | +3 | +0 | +3 | Bonus exalted feat |
 | 3rd | +3 | +3 | +1 | +3 | Bonus exalted feat |
@@ -7540,9 +7532,8 @@ Qualities
 
 Table 7–1: Channel Celestial Paragon Conferred
 
-| Channeled |  | ––Conferred |  | Ability | Scores–– |  | Natural |
+| Channeled<br>Paragon | Str | ––Conferred<br>Dex | Con | Ability<br>Int | Scores––<br>Wis | Cha | Natural<br>AC Bonus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Paragon | Str | Dex | Con | Int | Wis | Cha | AC Bonus |
 | Barachiel | 22 | 29 | 22 | 22 | 15 | 24 | +7 |
 | Bharrai | 28 | 22 | 24 | 25 | 24 | 25 | +15 |
 | Domiel | 23 | 15 | 25 | 23 | 23 | 30 | +7 |
@@ -7586,9 +7577,8 @@ Summon (DC 14, +36 DC for minimum CR 20, +60 DC for unique individual), Transfor
 
 Dismissible by caster (+2 DC), up to five additional targets (+50 DC). Mitigating factors: Increase casting time by 9 minutes (–18 DC), abstinence component (–15 DC), sacrifice component (–120 DC), one additional caster contribut-
 
-| Deflection | Insight | Damage |  | Special |
+| Deflection<br>Bonus | Insight<br>Bonus | Damage<br>Reduction | SR | Special<br>Ability[^p122-1] |
 | --- | --- | --- | --- | --- |
-| Bonus | Bonus | Reduction | SR | Ability[^p122-1] |
 | +9 | +5 | 15/evil | 32 | Crown of brilliance[^p122-2] (Sp) |
 | +10 | +9 | 20/evil<br>and silver | 37 | Holy word (Sp) |
 | +12 | +9 | 15/evil | 35 | Finger of death (Sp) |

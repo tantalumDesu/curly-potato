@@ -1,5 +1,9 @@
-| Book of Vile Darkness Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Book of Vile Darkness Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 | £ Aberrate | +1 natural AC/4lvls becomes aberration | Trans | V,S,Fiend | 1 a | Touch |
 | --- | --- | --- | --- | --- | --- |

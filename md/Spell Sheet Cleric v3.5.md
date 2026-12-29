@@ -1,5 +1,9 @@
-| Cleric Spells | 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Cleric Spells</td>
+<td>3.5</td>
+</tr>
+</table>
 
 SPELLS PER DAY
 
@@ -159,11 +163,37 @@ LEVEL 2
 | Necro V,S | 1 a Touch | One living creature | 10 min / creat HD | Will negs | Yes 217 |
 | Conj V,S,DF | 1 a Touch | One creature | 1 hr/lvl | Fort negs | Yes 217 |
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Desecrate | Fill area with negative energy |
 | --- | --- |
@@ -308,11 +338,37 @@ LEVEL 4
 - Yes 283 Will negs Yes 284
 - - 286 Will negs Yes 297 Will negs Yes 303
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
-| Spell | Description | Schl | Comp | Time | Range | Target, Effect, Area | Duration | Save | SR | PHB |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+<table>
+<tr>
+<td>Spell</td>
+<td>Description</td>
+<td>Schl</td>
+<td>Comp</td>
+<td>Time</td>
+<td>Range</td>
+<td>Target, Effect, Area</td>
+<td>Duration</td>
+<td>Save</td>
+<td>SR</td>
+<td>PHB</td>
+</tr>
+</table>
 
 | £ Poison | Touch 1d10 Con dmg, repeats 1min | Necro V,S,DF | 1 a | Touch |
 | --- | --- | --- | --- | --- |

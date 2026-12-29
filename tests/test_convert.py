@@ -9,6 +9,7 @@ from make_fixture import build_fixture
 import pdf2md
 from pdf2md import Options, convert_pdf
 from pdf2md.footnotes import DEF_RE, normalize_label
+from pdf2md.text import Line, Word
 
 
 def _cli_env():
@@ -1067,3 +1068,154 @@ def test_tight_roll_rows_form_one_table(tmp_path):
     assert "<table>" not in md
     assert "Roll on the table to find one at random." in md
     assert "named is the one the party finds in the vault." in md
+
+
+# ------------------------------------------------------ virtual corridor guard
+
+def _cw(text, x0, top):
+    """A word box ~4.5pt per glyph wide, like body text at 10pt."""
+    return Word(
+        text=text, x0=x0, x1=x0 + len(text) * 4.5, top=top, bottom=top + 10.0, size=10.0
+    )
+
+
+def _class_grid_lines():
+    """A wide class table (Tome of Battle's): caption, two bold header lines, rows.
+
+    Every vertical band between the table's column groups is word-free, so
+    without the guard the corridor finds a cut that splits one table in two.
+    """
+    caption = [
+        ("Table", 108), ("1-1:", 135), ("The", 154), ("Crusader", 173),
+        ("Hit", 270), ("Die:", 288), ("d10", 308),
+    ]
+    head_a = [
+        ("Base", 153), ("Fort", 223), ("Ref", 249), ("Will", 272),
+        ("Maneuvers", 453), ("Maneuvers", 508), ("Stances", 561),
+    ]
+    head_b = [
+        ("Level", 120), ("Attack", 153), ("Bonus", 179), ("Save", 222), ("Save", 246),
+        ("Save", 270), ("Special", 303), ("Known", 461), ("Readied", 514), ("Known", 563),
+    ]
+    row = [
+        ("1st", 120), ("+1", 153), ("+2", 226), ("+0", 250), ("+0", 274),
+        ("Furious", 303), ("counterstrike,", 334), ("steely", 388), ("resolve", 412),
+        ("5", 441), ("5", 472), ("5", 520), ("(2)", 527), ("1", 574),
+    ]
+    lines = [
+        Line([_cw(t, x, top) for t, x in words]
+             ) for words, top in ((caption, 100.0), (head_a, 113.0), (head_b, 123.0))
+    ]
+    for i in range(20):
+        top = 133.0 + i * 10.0
+        lines.append(Line([_cw(t, x, top) for t, x in row]))
+    return lines
+
+
+def _prose_fused_with_roll_lines():
+    """A prose stream fused end to end with a roll table: the intended case."""
+    lines = []
+    for i in range(10):
+        top = 100.0 + i * 11.0
+        x = 72.0
+        words = []
+        for t in ["Goblins", "laws", "more", "easily", "than", "their", "smaller"]:
+            words.append(_cw(t, x, top))
+            x += len(t) * 4.5 + 2.8  # ordinary word spaces
+        words.append(_cw("10", 340.0, top))
+        words.append(_cw("Knows", 372.0, top))
+        words.append(_cw("lorem", 404.0, top))
+        lines.append(Line(words))
+    return lines
+
+
+def test_corridor_refuses_a_cut_through_a_column_grid():
+    from pdf2md.convert import _virtual_corridor
+
+    # Any cut here would split one wide table into two tables.
+    assert _virtual_corridor(_class_grid_lines()) is None
+
+
+def test_corridor_still_cuts_prose_from_a_fused_table():
+    from pdf2md.convert import _virtual_corridor
+
+    cut = _virtual_corridor(_prose_fused_with_roll_lines())
+    assert cut is not None and 300 < cut < 360
+
+
+def test_class_grid_keeps_one_table_and_folds_its_header(tmp_path):
+    """A wide class table stays one table, with its two-line header folded."""
+    from make_fixture import build_class_grid_fixture
+
+    path = tmp_path / "grid.pdf"
+    build_class_grid_fixture(path)
+    md = convert_pdf(str(path), Options(workers=1))
+    # The tail columns are not cut off into a second table.
+    assert md.count("<table>") == 0
+    assert md.count("\n| --- |") == 1
+    header, _sep, *rows = [ln for ln in md.splitlines() if ln.startswith("|")]
+    assert header == (
+        "| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save"
+        " | Special | Maneuvers<br>Known | Maneuvers<br>Readied | Stances<br>Known |"
+    )
+    assert rows[0] == (
+        "| 1st | +1 | +2 | +0 | +0 | Furious counterstrike | 5 | 5 (2) | 1 |"
+    )
+    assert rows[-1].startswith("| 8th | +8/+3 | +6 | +2 | +2 | Steely resolve 15 | 8 |")
+    # The caption is prose above the table, and the surrounding prose survives.
+    assert "Table 1-1: The Crusader" in md
+    assert "Crusaders train until the flash of divine inspiration" in md
+    assert "the page, which must stay out of the table above it entirely." in md
+
+
+def test_label_block_without_a_header_is_not_given_one(tmp_path):
+    """A headerless label:value stat block renders headerless, not with a
+    data row promoted to the GFM header."""
+    from make_fixture import build_label_block_fixture
+
+    path = tmp_path / "labels.pdf"
+    build_label_block_fixture(path)
+    md = convert_pdf(str(path), Options(workers=1))
+    assert "| Hit Dice: |" not in md  # not a header row
+    assert "<th>" not in md
+    assert "<td>Hit Dice:</td>" in md
+    assert "<td>Alignment:</td>" in md
+    assert "Always neutral evil" in md
+    assert "Below the block, ordinary prose continues" in md
+
+
+def _grid_lines_with_text_columns():
+    """A wide table's column grid at the same x where two text columns meet.
+
+    The Vassal of Bahamut page: the corridor between the class table's column
+    groups is also the boundary between the article's prose column and its
+    stat sidebar, so the cut must survive the cell test on the evidence the
+    text columns give it.
+    """
+    lines = []
+    for i in range(12):
+        top = 60.0 + i * 12
+        cells = [("+1", 150), ("+2", 250), ("+0", 300), ("feat", 356), ("1", 424), ("0", 480)]
+        lines.append(Line([_cw(t, x, top) for t, x in cells]))
+    for i in range(24):
+        top = 230.0 + i * 12
+        left = [("word", 72.0 + k * 26.0) for k in range(8)]
+        right = [("side", 400.0 + k * 26.0) for k in range(7)]
+        lines.append(Line([_cw(t, x, top) for t, x in left + right]))
+    return lines
+
+
+def test_corridor_keeps_a_cut_the_text_columns_need():
+    from pdf2md.convert import _separates_text_columns, _virtual_corridor
+
+    lines = _grid_lines_with_text_columns()
+    assert _separates_text_columns(lines, 356.0)
+    cut = _virtual_corridor(lines)
+    # Some corridor in the region is found: the page separates into columns.
+    assert cut is not None and cut > 300
+
+
+def test_corridor_has_no_text_evidence_in_a_table_alone():
+    from pdf2md.convert import _separates_text_columns
+
+    assert not _separates_text_columns(_class_grid_lines(), 471.0)

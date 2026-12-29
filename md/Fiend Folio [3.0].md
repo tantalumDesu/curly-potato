@@ -14441,12 +14441,33 @@ Editing: Miranda Horner
 
 Interior Illustrations: Thomas M. Baxa, Wayne Reynolds, Arnie Swekel
 
-| Typesetting: | Nancy Walker | PREPARATION |
-| --- | --- | --- |
-| Web Production: | Julia Martin |  |
-|  |  | You, the Dungeon Master (DM), need a copy of the |
-| Web Development: | Mark A. Jindra | Player’s Handbook, the DUNGEON MASTER’s Guide, and the |
-| Graphic Design: | Sean Glenn, Sherry Floyd, | Monster Manual to use this material. You may also want |
+<table>
+<tr>
+<td>Typesetting:</td>
+<td>Nancy Walker</td>
+<td>PREPARATION</td>
+</tr>
+<tr>
+<td>Web Production:</td>
+<td>Julia Martin</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>You, the Dungeon Master (DM), need a copy of the</td>
+</tr>
+<tr>
+<td>Web Development:</td>
+<td>Mark A. Jindra</td>
+<td>Player’s Handbook, the DUNGEON MASTER’s Guide, and the</td>
+</tr>
+<tr>
+<td>Graphic Design:</td>
+<td>Sean Glenn, Sherry Floyd,</td>
+<td>Monster Manual to use this material. You may also want</td>
+</tr>
+</table>
 
 Dawn Murin
 

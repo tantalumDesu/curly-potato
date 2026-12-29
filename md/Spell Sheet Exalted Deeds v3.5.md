@@ -1,5 +1,9 @@
-| Cleric Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Cleric Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -177,8 +181,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Cleric Domain Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Cleric Domain Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 Celestial Domain
 
@@ -419,8 +427,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Sanctified Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Sanctified Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 | Spell | Description | Schl | Comp | Time | Range |
 | --- | --- | --- | --- | --- | --- |
@@ -557,8 +569,12 @@ Description Schl Comp Time Range Calls celestials to fight for you Conj V,S,Sac 
 
 Evil creatures take your hps+50 dmg Evoc V,Sac 1 a 40-ft Traps soul and changes alignment Necro V,S,F,Sac 1 a Close
 
-| Bard Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Bard Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -634,8 +650,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Druid Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Druid Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -748,8 +768,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Paladin Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Paladin Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -819,8 +843,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Ranger Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Ranger Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
@@ -872,8 +900,12 @@ http://www.militaryfocus.com/dnd/index.htm Dungeons and Dragons 3.5 Exhalted Dee
 
 March 10, 2004
 
-| Wizard Spells | Exhalted Deeds 3.5 |
-| --- | --- |
+<table>
+<tr>
+<td>Wizard Spells</td>
+<td>Exhalted Deeds 3.5</td>
+</tr>
+</table>
 
 LEVEL 1
 
