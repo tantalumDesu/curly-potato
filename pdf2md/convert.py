@@ -28,6 +28,7 @@ from pdfplumber.utils.exceptions import PdfminerException
 
 from .cleanup import is_front_matter, strip_contents, strip_front_toc_tail, strip_running_text
 from .footnotes import DEF_RE, OR_COMPARATIVE_RE, normalize_label
+from .frames import Frames
 from .layout import LEFT, ReadingOrder, detect_gutter, group_columns, regroup_full_bands
 from .matrix import MPage, read_matrix
 from .sectioned import PageInfo, read_tables
@@ -81,6 +82,9 @@ class Options:
     sectioned_tables: bool = True  # read section-headed reference tables across columns and pages
     matrix_tables: bool = True  # read stat-style matrix tables (independent of sectioned_tables)
     strip_tables: bool = True  # read roll tables whose entries snake across page strips
+    # Consult the rules and bars a page draws when it draws them: a line above
+    # the box the printer started below it is a title, not a header row.
+    table_frames: bool = False
     workers: Optional[int] = None  # extraction processes; None = auto, 1 = serial
 
     def __post_init__(self) -> None:
@@ -106,6 +110,8 @@ class _Page:
     # rows never become lines, so readers downstream of layout cannot see
     # what a straddling table's other half sits beside.
     consumed_rows: frozenset = frozenset()
+    # The page's drawn regions, reduced to numbers for the same reason.
+    frames: Optional[Frames] = None
     # Deliberately no pdfplumber page object: retaining one per page would
     # keep the whole book's resolved objects alive (see _extract_serial).
 
@@ -251,11 +257,12 @@ MIN_PARALLEL_PAGES = 8  # pool startup is only worth it for longer documents
 _WORKER_STATE: dict = {}
 
 
-def _init_extract_worker(path: str, strip_margins: bool, margin: float, use_lines: bool) -> None:
+def _init_extract_worker(path, strip_margins, margin, use_lines, use_frames):
     _WORKER_STATE["pdf"] = pdfplumber.open(path)
     _WORKER_STATE["path"] = path
     _WORKER_STATE["opts"] = Options(strip_margins=strip_margins, margin=margin)
     _WORKER_STATE["use_lines"] = use_lines
+    _WORKER_STATE["use_frames"] = use_frames
 
 
 def _extract_page_task(number: int):
@@ -269,9 +276,10 @@ def _extract_page_task(number: int):
     try:
         height, words, filtered = _page_words(pdf.pages[number - 1], _WORKER_STATE["opts"])
         ruled = find_ruled_tables(filtered, words, 0.0) if _WORKER_STATE["use_lines"] else []
+        frames = Frames.from_page(filtered) if _WORKER_STATE["use_frames"] else None
     except PdfminerException as exc:
         raise ValueError(f"{_WORKER_STATE['path']}: could not read PDF ({exc})") from exc
-    return number, height, words, ruled
+    return number, height, words, ruled, frames
 
 
 def _worker_count(opts: Options, npages: int) -> int:
@@ -288,7 +296,7 @@ def _worker_count(opts: Options, npages: int) -> int:
 def _extract_parallel(path, npages: int, opts: Options, processes: int) -> list:
     use_lines = opts.table_strategy in ("auto", "lines")
     ctx = multiprocessing.get_context()
-    initargs = (str(path), opts.strip_margins, opts.margin, use_lines)
+    initargs = (str(path), opts.strip_margins, opts.margin, use_lines, opts.table_frames)
     with ctx.Pool(
         processes=processes,
         initializer=_init_extract_worker,
@@ -334,7 +342,8 @@ def _extract_serial(path, npages: int, opts: Options):
         with _open_pdf(path) as pdf:
             for i in range(start, min(start + _EXTRACT_BATCH, npages + 1)):
                 height, words, filtered = _page_words(pdf.pages[i - 1], opts)
-                pages.append(_Page(number=i, height=height, words=words))
+                frames = Frames.from_page(filtered) if opts.table_frames else None
+                pages.append(_Page(number=i, height=height, words=words, frames=frames))
                 ruled_by_page[i] = find_ruled_tables(filtered, words, 0.0) if use_lines else []
     return pages, ruled_by_page
 
@@ -364,8 +373,8 @@ def convert_pdf(path: Union[str, Path], options: Optional[Options] = None) -> st
     ruled_by_page: dict[int, list] = {}
     if processes > 1:
         extracted = _extract_parallel(path, npages, opts, processes)
-        pages = [_Page(number=n, height=h, words=w) for n, h, w, _r in extracted]
-        ruled_by_page = {n: r for n, _h, _w, r in extracted}
+        pages = [_Page(number=n, height=h, words=w, frames=f) for n, h, w, _r, f in extracted]
+        ruled_by_page = {n: r for n, _h, _w, r, _f in extracted}
     else:
         pages, ruled_by_page = _extract_serial(path, npages, opts)
 
@@ -580,7 +589,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         note_refs: set = set()
         for grp in groups.values():
             for a in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body
+                [ln for ln in grp if id(ln) not in fused], body, p.frames
             ):
                 near.append(a.table.bbox)
                 for cell in a.table.origins():
@@ -778,7 +787,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             # Fused two-stream lines cannot form a real table: their cells
             # mix both streams (see the virtual-gutter probe above).
             for res in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body
+                [ln for ln in grp if id(ln) not in fused], body, p.frames
             ):
                 aligned.append((g, res))
     # A table wider than one column is found as two fragments, one per column;
@@ -847,7 +856,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             if ln.virtual:
                 sgroups.setdefault(order.group_line(ln), []).append(ln)
         for g, grp in sgroups.items():
-            for res in find_aligned_tables(grp, body):
+            for res in find_aligned_tables(grp, body, p.frames):
                 tb = res.table
                 key = (order.band(tb.bbox[1]), g[1], tb.bbox[1])
                 sidebar_tables.append(

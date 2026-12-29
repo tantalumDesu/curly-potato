@@ -122,6 +122,50 @@ side, one per column - 46 of its rows reach both columns, and *none* enters the
 band, which is exactly the difference the stitch keys on. The Player's Handbook
 page 8 is the opposite: 12 rows inside the band, and Table 1-1 torn in half.
 
+## The frame scan
+
+`scan_frames.py` asks a different question from every other tool here: not what
+the markdown says, but what the **PDF draws**. pdf2md decides columns, rows,
+headers and captions from word positions; these books also state some of it with
+vectors — rules under rows, filled bars one row tall, ruled blocks with an extent
+the words never declare. The scan samples pages and reports, per book:
+
+| column | meaning |
+| --- | --- |
+| `framed` | pages drawing ≥3 horizontal edges in one x-range |
+| `pitch2x` | drawn regions whose row pitch is ~2× the text line pitch: one printed cell holding two lines |
+| `tall-head` | regions whose first band is taller than its successors: the print marks a header band |
+| `captions out/in` | `Table N-N:` lines lying outside / inside every drawn region |
+
+Measured on the first twelve books, most strikingly the *Dungeon Master's Guide*
+(163 framed pages, 219 regions):
+
+- **187 of its regions have rows two text lines tall.** The wrapped-row problem is
+  visible in the file as a rule every 20.8pt over text set every 10.4pt.
+- **132 of 139 table captions fall outside every drawn region** — the captions are
+  not in the boxes. Only 7 are inside, and those are the ones that really are
+  header cells.
+
+The second number is why *Player's Handbook* Table 1–1 works and page 96 of the
+DMG still does not: the caption-vs-header question has a printed answer, and the
+reader never looks at it. `pdf2md/frames.py` now reads that structure (regions,
+pitch, edges, `title_above_box`), plumbed from the extraction worker so the
+converter stays free of live pdfplumber pages.
+
+**The first application of it failed, and the failure is the useful part.** Wired
+as a veto — drop a leading table row whose ink sits above a box that starts under
+it — it vetoed genuine header rows (Cityscape's `Weekly Net`, DMG's `Base` over
+`Attack Bonus`, a data row of a snaking table) and still missed page 96, which is
+where the lesson is: by the time `tables.py` has a *row*, that row's ink spans all
+three blocks on the page, because fusing them is the defect. Coverage of a fused
+row against any one block is 11%, so any predicate that requires the ink to stand
+over the box is defeated by the very thing it is meant to detect. Frames have to
+be consulted **before rows are formed** — as the column-group partition, and as
+the row pitch inside each group — not as a post-hoc veto on the result. Two
+regularity bugs surfaced on the way and are fixed in `frames.py`: real tables omit
+rules (a strict spacing spread discarded two of page 96's three blocks), and a
+region must be under the ink rather than merely touching it.
+
 ## Baseline for the shipped `md/` corpus
 
 These are the numbers the committed corpus reports, so a detection change can

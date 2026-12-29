@@ -465,7 +465,7 @@ def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
     return out
 
 
-def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
+def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[AlignedResult]:
     """Borderless tables: blocks of lines whose segments line up in columns.
 
     A second pass uses a tighter gutter on the lines the first pass did not claim.
@@ -476,7 +476,7 @@ def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
     claimed: set[int] = set()
     segs = [_segments(ln, GUTTER_FACTOR * body) for ln in lines]
     for block in _split_at_new_tables(_blocks(lines, segs), segs):
-        res = _aligned_table(lines, segs, block, body)
+        res = _aligned_table(lines, segs, block, body, frames)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -490,7 +490,7 @@ def find_aligned_tables(lines: list[Line], body: float) -> list[AlignedResult]:
     for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
         if any(i in claimed or not small[i] for i in block):
             continue
-        res = _aligned_table(lines, segs2, block, body)
+        res = _aligned_table(lines, segs2, block, body, frames)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -664,6 +664,28 @@ def _is_caption(lines: list[Line], members: list[int]) -> bool:
     return bool(CAPTION_ROW_RE.match(text))
 
 
+def _framed_title(lines, members, frames, cols=()) -> bool:
+    """A line the page rules *under*: a title over the grid, not a header row.
+
+    ``_is_caption`` recognises the numbered case ("Table 1-1: The Crusader"),
+    which is the caption style of most of these books. A caption set without a
+    number -- and, worse, a multi-line title whose second line is the label of
+    the block below it -- is invisible to a regex, and the grid then swallows it
+    as the table's first column. The drawn structure says otherwise: the rules
+    start below the ink, so the ink is not in the table. DMG page 96 is that
+    case, and it is the last bogus header in the corpus.
+    """
+    if frames is None or not members:
+        return False
+    row = [lines[i] for i in members]
+    x0 = min(ln.x0 for ln in row)
+    x1 = max(ln.x1 for ln in row)
+    top = min(ln.top for ln in row)
+    bottom = max(ln.bottom for ln in row)
+    span = (cols[0][0], cols[-1][1]) if cols else None
+    return frames.title_above_box(x0, x1, top, bottom, *(span or ()))
+
+
 def _bold_row(lines: list[Line], members: list[int]) -> bool:
     """A row whose words are predominantly bold: a header line, not data.
 
@@ -694,7 +716,7 @@ def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
     return indented and unbalanced
 
 
-def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
+def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedResult]:
     # Group lines into rows. A row starts at a new label; continuation lines
     # (wrapped labels) join the row above them.
     rows: list[list[int]] = []
@@ -807,7 +829,10 @@ def _aligned_table(lines, segs, block, body) -> Optional[AlignedResult]:
         # header and are prose; the header itself is the run of rows between
         # them and the first data row.
         lead = 0
-        while lead < first_data and _is_caption(lines, rows[lead]):
+        while lead < first_data and (
+            _is_caption(lines, rows[lead])
+            or _framed_title(lines, rows[lead], frames, cols)
+        ):
             lead += 1
         if lead:
             caption_idx = {i for r in rows[:lead] for i in r}
