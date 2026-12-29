@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pdf2md"
-version = "0.2.1"
+version = "0.2.2"
 description = "Convert PDFs to Markdown, with irregular table and footnote handling"
 readme = "README.md"
 requires-python = ">=3.9"

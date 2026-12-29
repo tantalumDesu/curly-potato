@@ -4,7 +4,7 @@ Notable changes to `pdf2md`. The package reads its version from the
 installed distribution metadata (`importlib.metadata`), so the version here
 tracks `pyproject.toml`.
 
-## Unreleased
+## 0.2.2 - 2026-12-29
 
 Page-layout fixes rather than table fixes: the malformed tables that were left in
 the sample-book conversions share one cause — a page whose two columns were never
