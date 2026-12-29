@@ -13,11 +13,20 @@ bulletins and academic papers.
   whose cells print at varying gaps stay in one table: the column pattern most
   rows share is read as the table's shape, so a lone wider row (a single-value
   roll in a list of ranges) does not fold the grid into one column. Prose is
-  not mistaken for a table, and neither is a bulleted list.
+  not mistaken for a table, and neither is a bulleted list. Column names set
+  over two or three bold lines fold into a single header row (`Base` over
+  `Attack Bonus` prints as `Base<br>Attack Bonus`), and a numbered caption
+  above them ("Table 1-1: The Crusader") stays in the prose, where the page
+  prints it. A word-free band between a wide table's column groups is not
+  taken for a page gutter, so the table keeps its tail columns.
+- **Headerless tables** render as HTML, since GFM pipe tables have no
+  headerless form: a table with no header line above its grid, a stat block
+  whose every row opens with a colon-ended label (`Hit Dice:`, `Speed:`), and
+  a table of a single row, which has nothing to head. In each case every row
+  stays a data row instead of the first being printed as the column names.
 - **Numbered roll and lore tables** (a digit index column beside wrapped prose
   cells — monster lore tables, d20 hook tables, reputation lists), with or
-  without a header line. A headerless one renders as an HTML table whose
-  every row stays a data row, since GFM pipe tables have no headerless form.
+  without a header line; a headerless one renders as HTML, as above.
   Numbered notes below or beside other tables share this shape and are kept
   as footnotes instead.
 - **Footnotes**: small-font lines in the lower half of a page that start with a
@@ -27,8 +36,9 @@ bulletins and academic papers.
   properly in GitHub and most Markdown renderers. Markers printed as
   superscript digit glyphs (`¹²³`) are matched too, even when set at body
   size inside section-headed tables.
-- **Irregular layouts:** a table split across two columns is read as two
-  tables. A line that overhangs the column gutter is assigned to the column
+- **Irregular layouts:** a table whose rows flow across the page gutter, so
+  that each half sits in a different column, is read as two tables. A line
+  that overhangs the column gutter is assigned to the column
   holding most of its text, so a column intro is not read after the other
   column. Wrapped labels (a continuation line starting lowercase, or indented
   under an open bracket) join the row above them.

@@ -21,21 +21,27 @@ tracks `pyproject.toml`.
   column, and leftover entries in foreign columns must carry a page
   reference to be swept, so short prose fragments ("No.", "popular
   product.") are no longer dropped with the block.
-- **Wide class tables keep their tail columns**: the virtual column corridor no
-  longer cuts a page where a class table's rightmost value columns leave a
-  word-free band down the page, so those columns stay attached to their table
-  instead of becoming a second table (Tome of Battle and Tome of Magic together
-  lost 10 malformed tables this way).
+- **Wide class tables keep their tail columns**: the virtual column corridor
+  no longer cuts a page where a class table's rightmost value columns leave a
+  word-free band down the page. Those columns now stay attached to their table
+  instead of becoming a second table of orphan columns, and the table is no
+  longer left with a fabricated header: Tome of Battle and Tome of Magic
+  together went from 10 malformed tables to none. The refusal stands aside
+  where the same x is genuinely a column boundary - on the Book of Exalted
+  Deeds' Vassal of Bahamut page the prose/sidebar split sits at the class
+  table's column edge - so the corridor weighs how much running text lies
+  beside it before refusing.
 - **Multi-line headers fold, captions do not**: when several bold lines sit
   above a grid's first data row they fold into one header row
-  (`Base<br>Attack Bonus`), and a numbered caption above that run
-  ("Table 1-1: The Crusader") is left out of the table instead of being read as
-  its header row.
+  (`Base<br>Attack Bonus`), instead of a header row followed by body rows
+  holding half a column name each. A numbered caption above that run
+  ("Table 1-1: The Crusader") is left in the prose, where the page prints
+  it, rather than being read as the header row.
 - **Headerless tables stay headerless**: a table whose every row opens with a
   colon-ended label (`Hit Dice:`, `Speed:`) is a stat block rather than a
   headed table, and a table of one row has nothing to head; both now render
   every row as data, so GFM stops printing the first stat line as the column
-  names (Monster Manual III: 1 malformed table -> 0).
+  names (Monster Manual III: 2 malformed tables -> 0).
 
 ## 0.2.0 - 2026-12-29
 
