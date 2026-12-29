@@ -24,13 +24,16 @@ Homepage = "https://github.com/tantalumDesu/curly-potato"
 
 [project.optional-dependencies]
 # reportlab 5.x declares Python >=3.9 support but fails to import there, so
-# Python 3.9 gets the last 4.2.x release for generating test fixtures.
+# Python 3.9 gets the last 4.2.x release for generating test fixtures. On
+# newer Pythons the cap sits one major ahead of the newest line the suite
+# has exercised (4.x since the fixtures landed, 5.2.0 verified 2026-12), so
+# a future reportlab major cannot break CI before it is checked.
 dev = [
     "pytest>=8",
     "pytest-cov>=5",
     "ruff>=0.8",
     "reportlab>=4.2,<4.3; python_version < \"3.10\"",
-    "reportlab>=4; python_version >= \"3.10\"",
+    "reportlab>=4,<6; python_version >= \"3.10\"",
 ]
 
 [project.scripts]

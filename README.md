@@ -9,7 +9,10 @@ bulletins and academic papers.
 - **Ruled tables** (drawn grid lines), including merged cells. Merged cells
   are kept as HTML `rowspan`/`colspan`.
 - **Borderless tables** whose columns line up by position. Headers that sit
-  slightly off their numbers are still assigned to the right column. Prose is
+  slightly off their numbers are still assigned to the right column, and rows
+  whose cells print at varying gaps stay in one table: the column pattern most
+  rows share is read as the table's shape, so a lone wider row (a single-value
+  roll in a list of ranges) does not fold the grid into one column. Prose is
   not mistaken for a table, and neither is a bulleted list.
 - **Numbered roll and lore tables** (a digit index column beside wrapped prose
   cells — monster lore tables, d20 hook tables, reputation lists), with or
@@ -60,7 +63,9 @@ bulletins and academic papers.
 - **Running page numbers** (a bare number in the top or bottom margin) are not
   content: they are skipped, so they never split a table. Oversized decorative
   folios count as page numbers even when they share a baseline with the last
-  line of a column.
+  line of a column, and a body-sized folio printed on the last body line's
+  baseline, far right beside a border glyph, drops without taking the body
+  text with it.
 - **Print front matter** (the cover banner, the designer-credit page and the
   legal/address page) is dropped; sidebar-border ornament runs are dropped
   from the text while still shaping the layout. Disable with
@@ -75,7 +80,12 @@ bulletins and academic papers.
   box is read as its own stream after the main text, not interleaved with it
   line by line, and a paragraph that runs from the bottom of one column to
   the top of the next is joined when it clearly continues (mid-word, or a
-  lowercase start after an unfinished line).
+  lowercase start after an unfinished line). Two streams fused on shared
+  baselines with no visible gutter between them — a table set beside prose
+  whose lines end in digits, which defeats the gap-based split — are cut
+  apart at the word-free corridor that runs between them, and a stream cut
+  off this way gets its own table pass, so a table fused with the prose
+  beside it is still read.
 
 ## Install
 
@@ -167,11 +177,12 @@ partial `.md` file behind.
 - **Tables that share baselines with prose** cannot always be told apart from
   the prose around them. A captioned table whose rows are set at body-adjacent
   size and on the same baselines as surrounding prose defeats the guards that
-  separate tables from text (four instances across the roughly 2,600 audited
-  pages, each rendered as prose); pages with three text streams — two narrow
+  separate tables from text (rare, but it renders as prose when it happens);
+  pages with three text streams — two narrow
   sub-columns beside a sidebar — can lose parts of the middle stream, and a
   page whose columns have no clean gutter (a table whose value column
-  interleaves the prose column's ragged left edge) can fuse into one table.
+  interleaves the prose column's ragged left edge, so no word-free corridor
+  runs between them) can fuse into one table.
   A lore table whose fragment on one page has a single row, or a DC header of
   its own only on the following page, can still be read as prose or as a
   footnote definition.
@@ -202,7 +213,8 @@ pytest
 
 The test suite generates its own PDFs with reportlab (`tests/make_fixture.py`),
 so no sample documents are stored in the repository. CI runs `ruff check
-pdf2md tests` as a separate lint job and reports coverage on every test run.
+pdf2md tests tools` as a separate lint job and reports coverage on every test
+run (the pytest job gates at 90%).
 
 Any PDFs placed in the repository root (the large sample books are gitignored)
 are picked up by `tests/test_real_pdfs.py` as smoke tests: each file up to
@@ -210,3 +222,15 @@ are picked up by `tests/test_real_pdfs.py` as smoke tests: each file up to
 serial and parallel extraction, for unmapped glyphs, and for footnote
 references that resolve to a definition. The module skips when no PDFs are
 present; set `PDF2MD_SMOKE_MAX_BYTES` to include larger books.
+
+## Corpus tools
+
+The `tools/` directory holds the batch converter and audit scripts used to
+develop the readers against large book corpora (see `tools/README.md`):
+`convert_list.py` builds a corpus from a list of PDFs with or without page
+markers; `compare_corpora.py` diffs the book-by-book table and footnote
+profile of two corpora; `audit_word_loss.py` flags pages whose distinctive
+words vanish between an old and a new build; `scan_junk.py` sweeps for
+contents-line, folio and running-header remnants; and
+`scan_digit_runs.py` flags prose paragraphs shaped like a fused roll table.
+They are development aids and are linted but not run by CI.
