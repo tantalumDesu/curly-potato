@@ -171,14 +171,41 @@ def _find_chunks(p: MPage) -> list[_Chunk]:
     out: list[_Chunk] = []
     for g in groups:
         g.sort(key=lambda a: a.top)
+        lx = g[0].x0
         run: list[_Anchor] = []
         for a in g:
-            if run and a.top - run[-1].top > LABEL_GAP:
+            if (
+                run
+                and a.top - run[-1].top > LABEL_GAP
+                # A big gap between consecutive labels can be a table
+                # boundary (a second table stacked in the same label
+                # column) or just the band of a tall wrapped row (a
+                # variant stat block's Skills row spanning seven wrapped
+                # lines). Only a run with its own header words right
+                # above its first label is a new table; the reader
+                # requires headers, so a headerless gap is the same
+                # table continuing.
+                and _has_header(p, a, lx, label_ids)
+            ):
                 _try(p, run, out, label_ids, labels)
                 run = []
             run.append(a)
         _try(p, run, out, label_ids, labels)
     return out
+
+
+def _has_header(p: MPage, first_label: _Anchor, lx: float, label_ids: set) -> bool:
+    """Bold non-label words sit right above ``first_label``: a new table's header."""
+    return any(
+        w.bold
+        and not w.sup
+        and abs(w.size - p.body) <= 1.0
+        and not w.text.endswith(":")
+        and id(w) not in label_ids
+        and first_label.top - HEADER_WINDOW <= w.top <= first_label.top - 2
+        and w.x0 > lx + 10
+        for w in p.words
+    )
 
 
 def _try(
@@ -210,6 +237,35 @@ def _chunk(
     lx = min(w.x0 for w in labels)
     first_top = labels[0].top
     last_top = labels[-1].top
+    # Some rows carry a bold label without a colon ("Environment" in the
+    # stat-block tables). They are row labels of the same table but not
+    # anchors, so they get their own row band here; without one the row's
+    # words fall into the band of the label above them and its cell.
+    pseudo: list[_Anchor] = []
+    runs: list[list[Word]] = []
+    for w in sorted(
+        (
+            w
+            for w in p.words
+            if w.bold
+            and not w.sup
+            and abs(w.size - body) <= 1.0
+            and not w.text.endswith(":")
+            and id(w) not in label_ids
+            and w.x0 <= lx + 2.0
+            and first_top - 2 <= w.top <= last_top + LAST_ROW_HEIGHT
+        ),
+        key=lambda w: (w.top, w.x0),
+    ):
+        if runs and abs(runs[-1][-1].top - w.top) <= 2.5 and 0 <= w.x0 - runs[-1][-1].x1 <= 5.0:
+            runs[-1].append(w)
+        else:
+            runs.append([w])
+    for r in runs:
+        if any(abs(a.top - r[0].top) <= 2.5 for a in labels):
+            continue  # a bold fragment on a labelled row's line, not a new row
+        pseudo.append(_Anchor(x0=r[0].x0, top=r[0].top, text=" ".join(w.text for w in r), words=r))
+    rows_labels = sorted([*labels, *pseudo], key=lambda a: a.top)
     # A table's columns end at the next row-label column to its right on the same rows:
     # that column belongs to another table (for example a stat block beside it).
     own = {id(w) for a in labels for w in a.words}
@@ -251,11 +307,15 @@ def _chunk(
                 best = j
         return best
 
-    # Row bands, from the label tops.
+    # Row bands, from the row tops (real labels and colon-less pseudo rows).
     bands: list[tuple[float, float]] = []
-    for i, lab in enumerate(labels):
+    for i, lab in enumerate(rows_labels):
         top = lab.top - 3.0
-        bottom = labels[i + 1].top - 3.0 if i + 1 < len(labels) else last_top + LAST_ROW_HEIGHT
+        bottom = (
+            rows_labels[i + 1].top - 3.0
+            if i + 1 < len(rows_labels)
+            else last_top + LAST_ROW_HEIGHT
+        )
         bands.append((top, bottom))
     end = bands[-1][1]
 
@@ -265,7 +325,7 @@ def _chunk(
                 return i
         return None
 
-    own_ids = {id(w) for a in labels for w in a.words}
+    own_ids = {id(w) for a in rows_labels for w in a.words}
     label_cells: dict[int, list[Word]] = {}
     cells: dict[tuple[int, int], list[Word]] = {}
     consumed: list[Word] = []
@@ -302,7 +362,7 @@ def _chunk(
         kept_cells[key] = kept
         consumed.extend(kept)
 
-    nrows = len(labels)
+    nrows = len(rows_labels)
     # A column is a real value column only if most rows hold a value starting at its x.
     valid: list[int] = []
     for j, s in enumerate(starts):
@@ -334,7 +394,7 @@ def _chunk(
             consumed.extend(kept_cells.get((i, j), []))
 
     rows: list[tuple[str, list[str]]] = []
-    for i, lab in enumerate(labels):
+    for i, lab in enumerate(rows_labels):
         label = (
             " ".join(w.text for w in label_cells.get(i, []) if not w.hidden) or lab.text
         )

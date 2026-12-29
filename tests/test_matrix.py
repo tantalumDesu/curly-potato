@@ -6,6 +6,7 @@ from pdf2md.matrix import (
     _adjacent_runs,
     _Chunk,
     _continues_run,
+    _find_chunks,
     read_matrix,
 )
 from pdf2md.text import Word
@@ -147,3 +148,92 @@ def test_continuation_on_the_next_page_merges_into_one_table():
     assert sum(1 for ln in md.splitlines() if ln.startswith("| ---")) == 1
     assert "|  | Orc | Goblin | Orc | Goblin |" in md
     assert res.consumed[1] and res.consumed[2]
+
+
+def _variant_roll_page(number):
+    """A two-variant stat table with a tall wrapped Skills row (MM p9 aboleth).
+
+    The wrapped cell makes the gap between the Skills label and the Feats
+    label larger than LABEL_GAP; only a new table's own header words may
+    split the run there. The colon-less bold "Environment" label between
+    them is a row label, not a header.
+    """
+    words = [
+        _w("Aboleth", 115, 152, 48, bold=True),
+        _w("Mage", 307, 330, 48, bold=True),
+        _w("Huge", 115, 138, 58, bold=True),
+        _w("Aberration", 142, 196, 58, bold=True),
+        _w("Huge", 274, 297, 58, bold=True),
+        _w("Aberration", 301, 355, 58, bold=True),
+        _w("Hit", 24, 38, 68, bold=True),
+        _w("Dice:", 42, 66, 68, bold=True),
+        _w("Initiative:", 24, 70, 78, bold=True),
+        _w("Speed:", 24, 50, 88, bold=True),
+        _w("Skills:", 24, 50, 98, bold=True),
+        _w("Feats:", 24, 48, 171, bold=True),  # 73 pt below Skills: > LABEL_GAP
+        _w("Environment", 24, 78, 191, bold=True),  # no colon: a row label
+        _w("Challenge", 24, 62, 201, bold=True),
+        _w("Rating:", 66, 96, 201, bold=True),
+        _w("8d8+40", 115, 143, 68),
+        _w("8d8+56", 274, 302, 68),
+        _w("+1", 115, 122, 78),
+        _w("+7", 274, 281, 78),
+        _w("10", 115, 125, 88),
+        _w("10", 274, 284, 88),
+        _w("Concentration", 115, 170, 98),
+        _w("Bluff", 274, 294, 98),
+        _w("(any", 115, 133, 108),
+        _w("one)", 137, 155, 108),
+        _w("+13,", 159, 175, 108),
+        _w("Listen", 274, 300, 108),
+        _w("Swim", 115, 130, 118),
+        _w("+8", 134, 143, 118),
+        _w("Alertness,", 115, 158, 171),
+        _w("Combat", 274, 305, 171),
+        _w("Underground", 115, 168, 191),
+        _w("Underground", 274, 327, 191),
+        _w("7", 115, 120, 201),
+        _w("17", 274, 284, 201),
+    ]
+    return MPage(number=number, words=words, body=9.0, height=800.0)
+
+
+def test_tall_wrapped_row_does_not_split_a_stat_table():
+    page = _variant_roll_page(1)
+    chunks = _find_chunks(page)
+    assert len(chunks) == 1  # not two tables joined at a headerless gap
+    res = read_matrix([page])
+    (_bbox, md), = res.blocks[1]
+    rows = [ln for ln in md.splitlines() if ln.startswith("|")]
+    labels = [ln.split("|")[1].strip() for ln in rows[2:]]
+    assert "Feats:" in labels and "Environment" in labels
+    assert "Challenge Rating:" in labels
+    # the wrapped row's continuation joined its own cell, not the table below
+    feats_row = next(ln for ln in rows if ln.startswith("| Feats:"))
+    assert "Alertness," in feats_row
+    assert "Underground" in next(ln for ln in rows if ln.startswith("| Environment"))
+
+
+def test_stacked_table_with_own_header_still_splits():
+    page = _variant_roll_page(1)
+    words = list(page.words)
+    # a second table in the same label column, with its own header words:
+    # the gap now IS a table boundary.
+    words += [
+        _w("Pet", 115, 130, 251, bold=True),
+        _w("Mount", 274, 305, 251, bold=True),
+        _w("Hit", 24, 38, 261, bold=True),
+        _w("Dice:", 42, 66, 261, bold=True),
+        _w("Attack:", 24, 56, 271, bold=True),
+        _w("Challenge", 24, 62, 281, bold=True),
+        _w("Rating:", 66, 96, 281, bold=True),
+        _w("4d8", 115, 133, 261),
+        _w("6d10", 274, 300, 261),
+        _w("bite", 115, 135, 271),
+        _w("gore", 274, 296, 271),
+        _w("3", 115, 120, 281),
+        _w("5", 274, 279, 281),
+    ]
+    page2 = MPage(number=1, words=words, body=9.0, height=800.0)
+    chunks = _find_chunks(page2)
+    assert len(chunks) == 2

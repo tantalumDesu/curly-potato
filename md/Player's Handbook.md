@@ -1,3 +1,29 @@
+Table 3–11: Small or Large Monk
+
+Table 6–1: Creature, Race, and
+
+Table 6–6: Random Height
+
+Table 7–4 Tiny and Large
+
+Table 8–8: Common Armor, Weapon, and
+
+Table 9–5: Terrain and Overland
+
+Table 9–7: Light Sources
+
+Table 9–8: Common Armor, Weapon, and
+
+Table 9–9: Substance Hardness
+
+Table 9–10: Size and Armor Class
+
+Table 9–11: Object Hardness
+
+Table 9–12: DCs to Break or
+
+Table 10–1: Items Affected by
+
 # Introduction
 
 This is the Dungeons & Dragons® Roleplaying Game, the game that defines the genre and has set the standard for fantasy roleplaying for more than 30 years.
@@ -2236,18 +2262,6 @@ Diamond Body (Su): At 11th level, a monk is in such firm control of her own meta
 
 Abundant Step (Su): At 12th level or higher, a monk can slip magically between spaces, as if using the spell dimension door, once per day. Her caster level for this effect is one-half her monk level (rounded down).
 
-Diamond Soul (Ex): At 13th level, a monk gains spell resistance equal to her current monk level + 10. In order to affect the monk with a spell, a spellcaster must get a result on a caster level check (1d20 + caster level; see Spell Resistance, page 177) that equals or exceeds the monk’s spell resistance.
-
-Quivering Palm (Su): Starting at 15th level, a monk can set up vibrations within the body of another creature that can thereafter be fatal if the monk so desires. She can use this quivering palm attack once a week, and she must announce her intent before making her attack roll. Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be affected. Otherwise, if the monk strikes successfully and the target takes damage from the blow, the quivering palm attack succeeds. Thereafter the monk can try to slay the victim at any later time, as long as the attempt is made within a number of days equal to her monk level. To make such an attempt, the monk merely wills the target to die (a free action), and unless the target makes a Fortitude saving throw (DC 10 + 1/2 the monk’s level + the monk’s Wis modifier), it dies. If the saving throw is successful, the target is no longer in danger from that particular quivering palm attack, but it may still be affected by another one at a later time.
-
-Timeless Body (Ex): Upon attaining 17th level, a monk no longer takes penalties to her ability scores for aging and cannot be magically aged. Any such penalties that she has already taken, however, remain in place. Bonuses still accrue, and the monk still dies of old age when her time is up.
-
-Tongue of the Sun and Moon (Ex): A monk of 17th level or higher can speak with any living creature.
-
-Empty Body (Su): At 19th level, a monk gains the ability to assume an ethereal state for 1 round per monk level per day, as though using the spell etherealness. She may go ethereal on a number of different occasions during any single day, as long as the total number of rounds spent in an ethereal state does not exceed her monk level.
-
-Perfect Self: At 20th level, a monk has tuned her body with skill and quasi-magical abilities to the point that she becomes a magical creature. She is forevermore treated as an outsider (an extraplanar creature) rather than as a humanoid for the purpose of spells and magical effects. For instance, charm person does not affect her. Additionally, the monk gains damage reduction 10/magic, which allows her to ignore the first 10 points of damage from any attack made by a nonmagical weapon or by any natural attack made by a creature that doesn’t have similar damage reduction (see Damage Reduction, page 291 of the Dungeon Master’s Guide). Unlike other outsiders, the monk can still be brought back from the dead as if she were a member of her previous creature type.
-
 Ex-Monks A monk who becomes nonlawful cannot gain new levels as a monk but retains all monk abilities.
 
 Like a member of any other class, a monk may be a multiclass character, but multiclass monks face a special restriction. A monk who gains a new class or (if already multiclass) raises another class by a level may never again raise her monk level, though she retains all her monk abilities.
@@ -2262,32 +2276,60 @@ Sling (1d4, crit ×2, range inc. 50 ft., 0 lb., bludgeoning).
 
 Skill Selection: Pick a number of skills equal to 5 + Int modifier.
 
-| Skill | Ranks | Ability Armor | Check |
-| --- | --- | --- | --- |
-| Listen | 4 | Wis | — |
-| Climb | 4 | Str | 0 |
-| Move Silently | 4 | Dex | 0 |
-| Tumble | 4 | Dex | 0 |
-| Jump | 4 | Str | 0 |
-| Escape Artist | 4 | Dex | 0 |
-| Hide | 4 | Dex | 0 |
-| Swim | 4 | Str | 0 |
-| Balance | 4 | Dex | 0 |
-| Feat: If Dexterity<br>lower, Improved Initiative instead. | is 13 or higher, | Dodge; if Dexterity |  |
+|  | Skill |
+| --- | --- |
+| Diamond Soul (Ex): At 13th level, a monk gains spell resistance to her current monk level + 10. In order to affect the monk a spell, a spellcaster must get a result on a caster level check + caster level; see Spell Resistance, page 177) that equals or the monk’s spell resistance. | Listen Climb Move Tumble Jump |
+| Quivering Palm (Su): Starting at 15th level, a monk can set up within the body of another creature that can thereafter be if the monk so desires. She can use this quivering palm attack a week, and she must announce her intent before making her roll. Constructs, oozes, plants, undead, incorporeal creatures, creatures immune to critical hits cannot be affected. Otherwise, the monk strikes successfully and the target takes damage from blow, the quivering palm attack succeeds. Thereafter the monk try to slay the victim at any later time, as long as the attempt is within a number of days equal to her monk level. To make an attempt, the monk merely wills the target to die (a free and unless the target makes a Fortitude saving throw (DC 10 1/2 the monk’s level + the monk’s Wis modifier), it dies. If the throw is successful, the target is no longer in danger from particular quivering palm attack, but it may still be affected by one at a later time. | Escape Hide Swim Balance lower, 12 sack, The |
+| Timeless Body (Ex): Upon attaining 17th level, a monk no takes penalties to her ability scores for aging and cannot be aged. Any such penalties that she has already taken, remain in place. Bonuses still accrue, and the monk still of old age when her time is up. | power Few path, and bloodthirsty |
+| Tongue of the Sun and Moon (Ex): A monk of 17th level or can speak with any living creature. | hope |
+| Empty Body (Su): At 19th level, a monk gains the ability to an ethereal state for 1 round per monk level per day, as using the spell etherealness . She may go ethereal on a number different occasions during any single day, as long as the total of rounds spent in an ethereal state does not exceed her level. | penchant is, demonstrate find when looting |
+| Perfect Self: At 20th level, a monk has tuned her body with skill quasi-magical abilities to the point that she becomes a magical | special |
 
-Bonus Feat: If Dexterity is 13 or higher, Mobility; if Dexterity is 12 or lower, Blind-Fight instead.
+equal with (1d20 exceeds
 
-Gear: Backpack with waterskin, one day’s trail rations, bedroll, sack, and flint and steel. Three torches. Pouch with 10 sling stones.
+vibrations fatal once attack and if the can made such action), + saving that another
+
+longer magically however, dies
+
+higher
+
+assume though of number monk
+
+and creature. She is forevermore treated as an outsider (an extraplanar creature) rather than as a humanoid for the purpose of spells and magical effects. For instance, charm person does not affect her. Additionally, the monk gains damage reduction 10/magic, which allows her to ignore the first 10 points of damage from any attack made by a nonmagical weapon or by any natural attack made by a creature that doesn’t have similar damage reduction (see Damage Reduction, page 291 of the Dungeon Master’s Guide). Unlike other outsiders, the monk can still be brought back from the dead as if she were a member of her previous creature type.
+
+Ranks Ability Armor Check Penalty 4 Wis —
+
+4 Str 0
+
+Silently 4 Dex 0
+
+4 Dex 0
+
+4 Str 0
+
+Artist 4 Dex 0
+
+4 Dex 0
+
+4 Str 0
+
+4 Dex 0
+
+Feat: If Dexterity is 13 or higher, Dodge; if Dexterity is 12 or Improved Initiative instead.
+
+Bonus Feat: If Dexterity is 13 or higher, Mobility; if Dexterity is or lower, Blind-Fight instead.
+
+Gear: Backpack with waterskin, one day’s trail rations, bedroll, and flint and steel. Three torches. Pouch with 10 sling stones.
 
 Gold: 2d4 gp.
 
 # PALADIN
 
-The compassion to pursue good, the will to uphold law, and the power to defeat evil—these are the three weapons of the paladin. Few have the purity and devotion that it takes to walk the paladin’s path, but those few are rewarded with the power to protect, to heal, and to smite. In a land of scheming wizards, unholy priests, bloodthirsty dragons, and infernal fiends, the paladin is the final hope that cannot be extinguished.
+compassion to pursue good, the will to uphold law, and the to defeat evil—these are the three weapons of the paladin. have the purity and devotion that it takes to walk the paladin’s but those few are rewarded with the power to protect, to heal, to smite. In a land of scheming wizards, unholy priests, dragons, and infernal fiends, the paladin is the final that cannot be extinguished.
 
-Adventures: Paladins take their adventures seriously and have a penchant for referring to them as quests. Even a mundane mission is, in the heart of the paladin, a personal test—an opportunity to demonstrate bravery, to develop martial skills, to learn tactics, and to find ways to do good. Still, the paladin really comes into her own when leading a mighty campaign against evil, not when merely looting ruins.
+Adventures: Paladins take their adventures seriously and have a for referring to them as quests. Even a mundane mission in the heart of the paladin, a personal test—an opportunity to bravery, to develop martial skills, to learn tactics, and to ways to do good. Still, the paladin really comes into her own leading a mighty campaign against evil, not when merely ruins.
 
-Characteristics: Divine power protects the paladin and gives her special powers. It wards off harm, protects her from disease, lets her heal herself, and guards her heart against fear. The paladin can also direct this power to help others, healing their wounds or curing diseases. Finally, the paladin can use this power to destroy evil. Even the least experienced paladin can detect evil, and more experienced paladins can smite evil foes and turn away undead. In addition, this power draws a mighty steed to the paladin and imbues that mount with strength, intelligence, and magical protection.
+Characteristics: Divine power protects the paladin and gives her powers. It wards off harm, protects her from disease, lets her heal herself, and guards her heart against fear. The paladin can also direct this power to help others, healing their wounds or curing diseases. Finally, the paladin can use this power to destroy evil. Even the least experienced paladin can detect evil, and more experienced paladins can smite evil foes and turn away undead. In addition, this power draws a mighty steed to the paladin and imbues that mount with strength, intelligence, and magical protection.
 
 Alignment: Paladins must be lawful good, and they lose their divine powers if they deviate from that alignment. Additionally, paladins swear to follow a code of conduct that is in line with lawfulness and goodness.
 
@@ -2567,78 +2609,46 @@ often rangers as well, being adaptable enough to learn their way around the wood
 
 Among the savage humanoids, only gnolls are commonly rangers, using their skills to slyly stalk their prey.
 
-Classes: Rangers get along well with druids and to some extent with barbarians. They are known to bicker with paladins, mostly because they often share goals but differ in style, tactics, approach, philosophy, and esthetics. Since rangers don’t often look to other people for support or friendship, they find it easy to tolerate people who are quite different from themselves, such as bookish wizards and preachy clerics. They just don’t care enough to get upset about others’ differences.
-
-Role: The ranger’s best role is that of a scout and secondary combatant. Without the heavy armor of the fighter or the staying power of the barbarian, the ranger should focus on opportunistic and ranged attacks. Most rangers user their animal companions as sentries, scouts, or to assist them in melee combat.
-
-## GAME RULE INFORMATION
-
-Rangers have the following game statistics.
-
-Abilities: Dexterity is important for a ranger both because he tends to wear light armor and because several ranger skills are based on that ability. Strength is important because rangers frequently get involved in combat. Several ranger skills are based on Wisdom, and a Wisdom score of 14 or higher is required to get access to the most powerful ranger spells. A Wisdom score of 11 or higher is required to cast any ranger spells at all. One of the ranger’s trademark skills, his ability to track foes, is based on Wisdom.
-
-Alignment: Any.
-
-Hit Die: d8.
-
-Class Skills The ranger’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Craft (Int), Handle Animal (Cha), Heal (Wis), Hide (Dex), Jump (Str), Knowledge (dungeoneering) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Search (Int), Spot (Wis), Survival (Wis), Swim (Str), and Use Rope (Dex). See Chapter 4: Skills for skill descriptions.
-
-Skill Points at 1st Level: (6 + Int modifier) × 4.
-
-Skill Points at Each Additional Level: 6 + Int modifier.
-
-Class Features All of the following are class features of the ranger.
-
-Weapon and Armor Proficiency: A ranger is proficient with all simple and martial weapons, and with light armor and shields (except tower shields).
-
-Favored Enemy (Ex): At 1st level, a ranger may select a type of creature from among those given on Table 3–14: Ranger Favored Enemies. Due to his extensive study on his chosen type of foe and training in the proper techniques for combating such creatures, the ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.
+Classes: Rangers get along well with druids and to some extent with barbarians. They are known to bicker with paladins, mostly because they often share goals but differ in style, tactics, approach, philosophy, and esthetics. Since rangers don’t often look to other people for support or friendship, they find it easy to tolerate people who are quite different from themselves, such as bookish wizards
 
 At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2. For example, a 5th-level ranger has two favored enemies; against one he gains a +4 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and weapon damage rolls, and against the other he has a +2 bonus. At 10th level, he has three favored enemies, and he gains an additional +2 bonus, which he can allocate to the bonus against any one of his three favored enemies. Thus, his bonuses could be either +4, +4, +2 or +6, +2, +2.
 
 If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy (for instance, devils are both evil outsiders and lawful outsiders), the ranger’s bonuses do not stack; he simply uses whichever bonus is higher. See the Monster Manual for more information on types of creatures.
 
-Table 3–14: Ranger Favored Enemies
-
-| Type (Subtype) | Examples |
+|  | Type |
 | --- | --- |
-| Aberration | beholder |
-| Animal | bear |
-| Construct | golem |
-| Dragon | black dragon |
-| Elemental | invisible stalker |
-| Fey | dryad |
-| Giant | ogre |
-| Humanoid (aquatic) | merfolk |
-| Humanoid (dwarf) | dwarf |
-| Humanoid (elf) | elf |
-| Humanoid (goblinoid) | hobgoblin |
-| Humanoid (gnoll) | gnoll |
-| Humanoid (gnome) | gnome |
-| Humanoid (halfling) | halfling |
-| Humanoid (human) | human |
-| Humanoid (orc) | orc |
-| Humanoid (reptilian) | kobold |
-| Magical beast | displacer beast |
-| Monstrous humanoid | minotaur |
-| Ooze | gelatinous cube |
-| Outsider (air) | arrowhawk |
-| Outsider (chaotic) | demon |
-| Outsider (earth) | xorn |
-| Outsider (evil) | devil |
-| Outsider (fire) | salamander |
-| Outsider (good) | angel |
-| Outsider (lawful) | formian |
-| Outsider (native) | tiefling |
-| Outsider (water) | tojanida |
-| Plant | shambling mound |
-| Undead | zombie |
-| Vermin | monstrous spider |
+| Role: The ranger’s best role is that of a scout and secondary Without the heavy armor of the fighter or the staying of the barbarian, the ranger should focus on opportunistic ranged attacks. Most rangers user their animal companions as scouts, or to assist them in melee combat. RULE INFORMATION have the following game statistics. | Aberration Animal Construct Dragon Elemental Fey Giant Humanoid Humanoid |
+| Abilities: Dexterity is important for a ranger both because he to wear light armor and because several ranger skills are based that ability. Strength is important because rangers frequently get in combat. Several ranger skills are based on Wisdom, and score of 14 or higher is required to get access to the most ranger spells. A Wisdom score of 11 or higher is required cast any ranger spells at all. One of the ranger’s trademark skills, ability to track foes, is based on Wisdom. | Humanoid Humanoid Humanoid Humanoid Humanoid Humanoid Humanoid Humanoid |
+| Alignment: Any. | Magical |
+| Hit Die: d8. Skills ranger’s class skills (and the key ability for each skill) are Climb Concentration (Con), Craft (Int), Handle Animal (Cha), Heal Hide (Dex), Jump (Str), Knowledge (dungeoneering) (Int), (geography) (Int), Knowledge (nature) (Int), Listen Move Silently (Dex), Profession (Wis), Ride (Dex), Search Spot (Wis), Survival (Wis), Swim (Str), and Use Rope (Dex). Chapter 4: Skills for skill descriptions. | Monstrous Ooze Outsider Outsider Outsider Outsider Outsider Outsider Outsider Outsider Outsider |
+| Skill Points at 1st Level: (6 + Int modifier) × 4. | Plant |
+| Skill Points at Each Additional Level: 6 + Int modifier. Features of the following are class features of the ranger. | Undead Vermin |
+| Weapon and Armor Proficiency: A ranger is proficient with all and martial weapons, and with light armor and shields tower shields). | tions, bear |
+| Favored Enemy (Ex): At 1st level, a ranger may select a type of from among those given on Table 3–14: Ranger Favored | check rolls |
+
+and preachy clerics. They just don’t care enough to get upset about others’ differences.
+
+combatant. power and sentries,
+
+## GAME
+
+Rangers
+
+tends on involved a Wisdom powerful to his
+
+Class The (Str), (Wis), Knowledge (Wis), (Int), See
+
+Class All
+
+simple (except
+
+creature Enemies. Due to his extensive study on his chosen type of foe and training in the proper techniques for combating such creatures, the ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.
+
+Table 3–14: Ranger Favored Enemies (Subtype) Examples beholder bear golem black dragon invisible stalker dryad ogre (aquatic) merfolk (dwarf) dwarf (elf) elf (goblinoid) hobgoblin (gnoll) gnoll (gnome) gnome (halfling) halfling (human) human (orc) orc (reptilian) kobold beast displacer beast humanoid minotaur gelatinous cube (air) arrowhawk (chaotic) demon (earth) xorn (evil) devil (fire) salamander (good) angel (lawful) formian (native) tiefling (water) tojanida shambling mound zombie monstrous spider
 
 Track: A ranger gains Track (see page 101) as a bonus feat.
 
-Wild Empathy (Ex): A ranger can use body language, vocalizations, and demeanor to improve the attitude of an animal (such as a bear or a monitor lizard). This ability functions just like a Diplomacy check to improve the attitude of a person (see page 72). The ranger rolls 1d20 and adds his ranger level and his Charisma bonus to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly.
-
-To use wild empathy, the ranger and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal visibility conditions. Generally,
+Wild Empathy (Ex): A ranger can use body language, vocalizaand demeanor to improve the attitude of an animal (such as a or a monitor lizard). This ability functions just like a Diplomacy to improve the attitude of a person (see page 72). The ranger 1d20 and adds his ranger level and his Charisma bonus to determine the wild empathy check result. The typical domestic animal has a starting attitude of indifferent, while wild animals are usually unfriendly. To use wild empathy, the ranger and the animal must be able to study each other, which means that they must be within 30 feet of one another under normal visibility conditions. Generally,
 
 influencing an animal in this way takes 1 minute, but, as with influencing people, it might take more or less time.
 
@@ -3861,28 +3871,6 @@ Untrained: This entry indicates what a character without at least 1 rank in the 
 
 ## APPRAISE (INT)
 
-Use this skill to tell an antique from old junk, a sword that’s old and fancy from an elven heirloom, and high-quality jewelry from cheap stuff made to look good.
-
-Check: You can appraise common or well-known objects with a DC 12 Appraise check. Failure means that you estimate the value at 50% to 150%. The DM secretly rolls a 2d6+3, multiplies the result by 10%, multiplies the actual value by that percentage, then tells you the resulting value for the item. (For a common or well-known item, your chance of estimating the value within 10% is fairly high even if you fail the check—in such a case, you made a lucky guess.)
-
-Appraising a rare or exotic item requires a successful check against DC 15, 20, or higher. If the check is successful, you estimate the value correctly; failure means you cannot estimate the item’s value.
-
-A magnifying glass (page 130) gives you a +2 circumstance bonus on Appraise checks involving any item that is small or highly detailed, such as a gem. A merchant’s scale (page 130) gives you a +2 circumstance bonus on Appraise checks involving any items that are valued by weight, including anything made of precious metals. These bonuses stack.
-
-Action: Appraising an item takes 1 minute (ten consecutive full-round actions).
-
-Try Again: No. You cannot try again on the same object, regardless of success.
-
-Special: A dwarf gets a +2 racial bonus on Appraise checks that are related to stone or metal items because dwarves are familiar with valuable items of all kinds (especially those made of stone or metal).
-
-The master of a raven familiar (see the Familiars sidebar, page 52) gains a +3 bonus on Appraise checks.
-
-A character with the Diligent feat gets a +2 bonus on Appraise checks.
-
-Synergy: If you have 5 ranks in any Craft skill, you gain a +2 bonus on Appraise checks related to items made with that Craft skill (see Craft, page 70).
-
-Untrained: For common items, failure on an untrained check means no estimate. For rare items, success means an estimate of 50% to 150% (2d6+3 times 10%).
-
 BALANCE (DEX; ARMOR CHECK PENALTY) You can keep your balance while walking on a tightrope, a narrow beam, a slippery ledge, or an uneven floor.
 
 Check: You can walk on a precarious surface. A successful check lets you move at half your speed along the surface for 1 round. A failure by 4 or less means you can’t move for 1 round. A failure by 5 or more means you fall. The difficulty varies with the surface, as follows:
@@ -3893,17 +3881,45 @@ Check: You can walk on a precarious surface. A successful check lets you move at
 | 2–6 inches wide | 15 | Hewn stone floor | 10[^p67-2] |
 | Less than 2 inches wide | 20 | Sloped or angled floor | 10[^p67-2] |
 
-| Surface | DC Modifier[^p67-1-2] |
+|  | Surface |
 | --- | --- |
+| Check: You can appraise common or well-known objects with a 12 Appraise check. Failure means that you estimate the value at to 150%. The DM secretly rolls a 2d6+3, multiplies the result by multiplies the actual value by that percentage, then tells you resulting value for the item. (For a common or well-known your chance of estimating the value within 10% is fairly even if you fail the check—in such a case, you made a lucky Appraising a rare or exotic item requires a successful check DC 15, 20, or higher. If the check is successful, you the value correctly; failure means you cannot the item’s value. A magnifying glass (page 130) gives you a +2 bonus on Appraise checks any item that is small or highly such as a gem. A merchant’s scale 130) gives you a +2 circumstance bonus on checks involving any items that are by weight, including anything of precious metals. These bonuses | Severely Sloped 1 while you |
+| Action: Appraising an item takes 1 (ten consecutive full-round |  |
+| Try Again: No. You can- try again on the same object, of success. |  |
+| Special: A dwarf gets a +2 racial on Appraise checks that are related to or metal items because dwarves are with valuable items of all kinds (especially made of stone or metal). The master of a raven familiar (see the sidebar, page 52) gains a +3 bonus on checks. A character with the Diligent feat gets a +2 on Appraise checks. | You doublespeak character. misdirection, |
+| Synergy: If you have 5 ranks in any Craft skill, you gain a +2 on Appraise checks related to items made with that Craft skill Craft, page 70). | bluff where |
+| Untrained: For common items, failure on an untrained check no estimate. For rare items, success means an estimate of 50% | check. of |
+
+Use this skill to tell an antique from old junk, a sword that’s old and fancy from an elven heirloom, and high-quality jewelry from cheap stuff made to look good.
+
+DC 50% 10%, the item, high guess.)
+
+against estimate estimate
+
+circumstance involving detailed, (page Appraise valued made stack.
+
+minute actions).
+
+not regardless
+
+bonus stone familiar those
+
+Familiars Appraise
+
+bonus
+
+bonus (see
+
+means to 150% (2d6+3 times 10%).
+
 | Lightly obstructed (scree, light rubble) | +2 |
+| --- | --- |
 | Severely obstructed (natural cavern floor, dense rubble) | +5 |
-| Lightly slippery (wet floor) | +2 |
-| Severely slippery (ice sheet) | +5 |
-| Sloped or angled | +2 |
+| Lightly slippery (wet floor)<br>slippery (ice sheet)<br>or angled | +2<br>+5<br>+2 |
 
-Being Attacked while Balancing: You are considered flat-footed while balancing, since you can’t move to avoid a blow, and thus you lose your Dexterity bonus to AC (if any). If you have 5 or more ranks in Balance, you aren’t considered flat-footed while balancing. If you take damage while balancing, you must make another Balance check against the same DC to remain standing.
+Add the appropriate modifier to the Balance DC of a narrow surface. These modifiers stack.
 
-Accelerated Movement: You can try to walk across a precarious surface more quickly than normal. If you accept a –5 penalty, you can move your full speed as a move action. (Moving twice your speed in a round requires two Balance checks, one for each move action used.) You may also accept this penalty in order to charge across a precarious surface; charging requires one Balance check for each multiple of your speed (or fraction thereof ) that you charge.
+Being Attacked while Balancing: You are considered flat-footed balancing, since you can’t move to avoid a blow, and thus lose your Dexterity bonus to AC (if any). If you have 5 or more ranks in Balance, you aren’t considered flat-footed while balancing. If you take damage while balancing, you must make another Balance check against the same DC to remain standing. Accelerated Movement: You can try to walk across a precarious surface more quickly than normal. If you accept a –5 penalty, you can move your full speed as a move action. (Moving twice your speed in a round requires two Balance checks, one for each move action used.) You may also accept this penalty in order to charge across a precarious surface; charging requires one Balance check for each multiple of your speed (or fraction thereof ) that you charge.
 
 Action: None. A Balance check doesn’t require an action; it is made as part of another action or as a reaction to a situation.
 
@@ -3913,9 +3929,9 @@ Synergy: If you have 5 or more ranks in Tumble, you get a +2 bonus on Balance ch
 
 ## BLUFF (CHA)
 
-You can make the outrageous or the untrue seem plausible, or use doublespeak or innuendo to deliver a secret message to another character. The skill encompasses acting, conning, fast talking, misdirection, prevarication, and misleading body language. Use a bluff to sow temporary confusion, get someone to turn and look where you point, or simply look innocuous.
+can make the outrageous or the untrue seem plausible, or use or innuendo to deliver a secret message to another The skill encompasses acting, conning, fast talking, prevarication, and misleading body language. Use a to sow temporary confusion, get someone to turn and look you point, or simply look innocuous.
 
-Check: A Bluff check is opposed by the target’s Sense Motive check. See the accompanying table for examples of different kinds of bluffs and the modifier to the target’s Sense Motive check for each one.
+Check: A Bluff check is opposed by the target’s Sense Motive See the accompanying table for examples of different kinds bluffs and the modifier to the target’s Sense Motive check for each one.
 
 Bluff Examples Example Circumstances Sense Motive Modifier The target wants to believe you. –5 “These emeralds aren’t stolen. I’m just desperate for coin right now, so I’m offering them to you cheap.” The bluff is believable and doesn’t affect the target much. +0 “I don’t know what you’re talking about, sir. I’m just a simple peasant girl here for the fair.” The bluff is a little hard to believe or puts the target at some risk. +5 “You orcs want to fight? I’ll take you all on myself. I don’t need my friends’ help. Just don’t get your blood all over my new surcoat.” The bluff is hard to believe or puts the target at significant risk. +10 “This diadem doesn’t belong to the duchess. It just looks like hers. Trust me, I wouldn’t sell you jewelry that would get you hanged, would I?” The bluff is way out there; it’s almost too incredible to consider. +20 “You might find this hard to believe, but I’m actually a lammasu who’s been polymorphed into halfling form by an evil sorcerer. You know we lammasu are trustworthy, so you can believe me.”
 
@@ -4709,58 +4725,45 @@ OPEN LOCK (DEX; TRAINED ONLY) You can pick padlocks, finesse combination locks, 
 
 Check: The DC for opening a lock varies from 20 to 40, depending on the quality of the lock, as given on the table below.
 
-| Lock |  | Lock | DC |
+| Lock |  | Lock |  |
 | --- | --- | --- | --- |
 | Very simple lock | 20 | Good lock | 30 |
 | Average lock | 25 | Amazing lock | 40 |
 
-|  | DC |
-| --- | --- |
-| Action: Opening a | lock is a full-round |
-| Special: If you have Open Lock checks. | the Nimble |
-| Untrained: You force them | cannot pick locks open (see Smashing |
+|  | DC | DC |
+| --- | --- | --- |
+| Action: Opening a | lock is a full-round |  |
+| Special: If you have Open Lock checks. | the Nimble | bonus |
+| Untrained: You force them (CHA) are skilled in a a variety of specific Like Craft, Knowledge, of separate (act). Your ranks to make You could ranks, each purchased Each of the nine categories methods, instruments, for each category categories with as appropriate Act (comedy, drama, Comedy (buffoonery, Dance (ballet, waltz, Keyboard instruments Oratory (epic, ode, Percussion instruments String instruments Wind instruments Sing (ballad, chant, | cannot pick locks open (see Smashing type of artistic methods, and Profession, skills. For instance, in that skill for Perform have several as a separate of the or techniques, below. additional for his or her mime) limericks, joke-telling) jig) (harpsichord, storytelling) (bells, chimes, (fiddle, harp, (flute, pan pipes, melody) | might 165). encom- put on a a the skill you (string with its a variety which is any of or tech- |
+| Check: You can impress | audiences |  |
+| DC Performance 10 Routine performance. public is essentially | Trying begging. | in |
+| Surface |  |  |
+| 15 Enjoyable performance. 1d10 sp/day. 20 Great performance. 3d10 sp/day. fessional troupe 25 Memorable earn 1d6 gp/day. noble patrons 30 Extraordinary earn 3d6 gp/day. distant potential masterwork musical bonus on | In In a prosperous In time, you and may develop performance. In time, you and develop performance. In time, patrons, instrument Perform checks | earn of can a +2 cir- |
+| Action: Varies. Trying anywhere from at the DM’s discretion. are described in | to earn an evening’s The bard’s that class’s description | public perform- abil- |
+| Try Again: Yes. Retries failures, and an audience likely to be prejudiced by 2 for each previous | are allowed, that has against future failure.) | previ- the past the |
+| Special: A bard must courage in his | have at least allies, or to use | skill to fascinate |
 
 on
 
 successfully
 
-## PERFORM (CHA)
+## PERFORM
 
-You are skilled in a type of artistic expression, which may encompass a variety of specific methods, and you know how to put on a show.
+You pass show.
 
-Like Craft, Knowledge, and Profession, Perform is actually a number of separate skills. For instance, you could have the skill Perform (act). Your ranks in that skill don’t affect any checks you happen to make for Perform (oratory) or Perform (string instruments). You could have several Perform skills, each with its own ranks, each purchased as a separate skill.
+number Perform happen instruments). own
 
-Each of the nine categories of the Perform skill includes a variety of methods, instruments, or techniques, a small list of which is provided for each category below. The DM is free to expand any of these categories with additional methods, instruments, or techniques, as appropriate for his or her campaign.
-
-- Act (comedy, drama, mime)
-- Comedy (buffoonery, limericks, joke-telling)
-- Dance (ballet, waltz, jig)
-- Keyboard instruments (harpsichord, piano, pipe organ)
-- Oratory (epic, ode, storytelling)
-- Percussion instruments (bells, chimes, drums, gong)
-- String instruments (fiddle, harp, lute, mandolin)
-- Wind instruments (flute, pan pipes, recorder, shawm, trumpet)
-- Sing (ballad, chant, melody)
-
-Check: You can impress audiences with your talent and skill.
+of provided these niques, • • • • • • • • •
 
 Perform
 
-| DC | Performance |
-| --- | --- |
-| 10 | Routine performance. Trying to earn money by playing in<br>public is essentially begging. You can earn 1d10 cp/day. |
-| 15 | Enjoyable performance. In a prosperous city, you can earn<br>1d10 sp/day. |
-| 20 | Great performance. In a prosperous city, you can earn<br>3d10 sp/day. In time, you may be invited to join a pro-<br>fessional troupe and may develop a regional reputation. |
-| 25 | Memorable performance. In a prosperous city, you can<br>earn 1d6 gp/day. In time, you may come to the attention of<br>noble patrons and develop a national reputation. |
-| 30 | Extraordinary performance. In a prosperous city, you can<br>earn 3d6 gp/day. In time, you may draw attention from<br>distant potential patrons, or even from extraplanar beings. |
+A cumstance
 
-A masterwork musical instrument (page 130) gives you a +2 circumstance bonus on Perform checks that involve its use.
+requires ance, ities
 
-Action: Varies. Trying to earn money by playing in public requires anywhere from an evening’s work to a full day’s performance, at the DM’s discretion. The bard’s special Perform-based abilities are described in that class’s description (page 29).
+ous is DC
 
-Try Again: Yes. Retries are allowed, but they don’t negate previous failures, and an audience that has been unimpressed in the past is likely to be prejudiced against future performances. (Increase the DC by 2 for each previous failure.)
-
-Special: A bard must have at least 3 ranks in a Perform skill to inspire courage in his allies, or to use his countersong or his fascinate ability. A bard needs 6 ranks in a Perform skill to inspire com-
+inspire ability. A bard needs 6 ranks in a Perform skill to inspire com-
 
 petence, 9 ranks to use his suggestion ability, 12 ranks to inspire greatness, 15 ranks to use his song of freedom ability, 18 ranks to inspire heroics, and 21 ranks to use his mass suggestion ability. See Bardic Music in the bard class description, page 29.
 
@@ -4827,73 +4830,73 @@ Synergy: If you have 5 or more ranks in Handle Animal, you get a +2 bonus on Rid
 
 You can find secret doors, simple traps, hidden compartments, and other details not readily apparent. The Spot skill lets you notice something, such as a hiding rogue. The Search skill lets a character discern some small detail or irregularity through active effort.
 
-Search does not allow you to find complex traps unless you are a rogue (see Restriction, below).
-
-Check: You generally must be within 10 feet of the object or surface to be searched. The table below gives DCs for typical tasks involving the Search skill.
-
-| Task | Search DC |
-| --- | --- |
-| Ransack a chest full of junk to find a certain item | 10 |
-| Notice a typical secret door or a simple trap | 20 |
-| Find a difficult nonmagical trap (rogue only)[^p81-1] | 21 or higher |
-| Find a magic trap (rogue only)[^p81-1]<br>used to create trap | 25 + level of spell |
-| Notice a well-hidden secret door | 30 |
-| Find a footprint | Varies[^p81-2] |
-
-Action: It takes a full-round action to search a 5-foot-by-5-foot area or a volume of goods 5 feet on a side.
-
-Special: An elf has a +2 racial bonus on Search checks, and a halfelf has a +1 racial bonus. An elf (but not a half-elf) who simply passes within 5 feet of a secret or concealed door can make a Search check to find that door.
-
-If you have the Investigator feat, you get a +2 bonus on Search checks.
-
-The spells explosive runes, fire trap, glyph of warding, symbol, and teleportation circle create magic traps that a rogue can find by making a successful Search check and then can attempt to disarm by using Disable Device. Identifying the location of a snare spell has a DC of 23. Spike growth and spike stones create magic traps that can be found using Search, but against which Disable Device checks do not succeed. See the individual spell descriptions in Chapter 11: Spells for details.
-
-Active abjuration spells within 10 feet of each other for 24 hours or more create barely visible energy fluctuations. These fluctuations give you a +4 bonus on Search checks to locate such abjuration spells.
-
-Synergy: If you have 5 or more ranks in Search, you get a +2 bonus on Survival checks to find or follow tracks.
-
-If you have 5 or more ranks in Knowledge (architecture and engineering), you get a +2 bonus on Search checks to find secret doors or hidden compartments.
-
-Restriction: While anyone can use Search to find a trap whose DC is 20 or lower, only a rogue can use Search to locate traps with higher DCs. (Exception: The spell find traps temporarily enables a cleric to use the Search skill as if he were a rogue.)
-
-A dwarf, even one who is not a rogue, can use the Search skill to find a difficult trap (one with a DC higher than 20) if the trap is built into or out of stone. He gains a +2 racial bonus on the Search check from his stonecunning ability.
-
-## SENSE MOTIVE (WIS)
-
-Use this skill to tell when someone is bluffing you, to discern hidden messages in conversations, or to sense when someone is being magically influenced. This skill represents sensitivity to the body language, speech habits, and mannerisms of others.
-
-Check: A successful check lets you avoid being bluffed (see the Bluff skill, page 67). You can also use this skill to determine when
-
 “something is up” (that is, something odd is going on) or to assess someone’s trustworthiness. Your DM may decide to make your Sense Motive check secretly, so that you don’t necessarily know whether you were successful.
 
-| Task | Sense Motive DC |
+|  | Task |
 | --- | --- |
-| Hunch | 20 |
-| Sense enchantment | 25 or 15 |
-| Discern secret message | Varies |
-| Hunch: This use of the<br>the social situation. You can get the feeling from another’s behavior<br>that something is wrong, such as when you’re talking to an<br>impostor. Alternatively, you can get the feeling that someone is<br>trustworthy. | skill involves making |
+| Check: You generally must be within 10 feet of the object or to be searched. The table below gives DCs for typical tasks the Search skill. | Discern the |
+| Search DC a chest full of junk to find a certain item 10 a typical secret door or a simple trap 20 a difficult nonmagical trap (rogue only) 1 21 or higher a magic trap (rogue only) 1 25 + level of spell used to create trap a well-hidden secret door 30 a footprint Varies 2 (even if they are not rogues) can use Search to find traps built into or out of stone. successful Search check can find a footprint or similar sign of a creature’s passage, but it won’t let you find or follow a trail. See the Track feat for the appropriate DC. | that impostor. trustworthy. influenced ing The person ited hidden your character |
+| Action: It takes a full-round action to search a 5-foot-by-5-foot or a volume of goods 5 feet on a side. | relating on |
+| Special: An elf has a +2 racial bonus on Search checks, and a half- has a +1 racial bonus. An elf (but not a half-elf) who simply passes 5 feet of a secret or concealed door can make a Search check find that door. If you have the Investigator feat, you get a +2 bonus on Search The spells explosive runes , fire trap , glyph of warding , symbol , and circle create magic traps that a rogue can find by making Search check and then can attempt to disarm by using Device. Identifying the location of a snare spell has a DC of Spike growth and spike stones create magic traps that can be found Search, but against which Disable Device checks do not See the individual spell descriptions in Chapter 11: Spells details. Active abjuration spells within 10 feet of each other for 24 hours more create barely visible energy fluctuations. These fluctuations you a +4 bonus on Search checks to locate such abjuration | people penalty succeed communicated, content. understand hidden false takes to each using Motive +2 |
+| Synergy: If you have 5 or more ranks in Search, you get a +2 on Survival checks to find or follow tracks. If you have 5 or more ranks in Knowledge (architecture and you get a +2 bonus on Search checks to find secret or hidden compartments. SLEIGHT ARMOR | You |
+| Restriction: While anyone can use Search to find a trap whose is 20 or lower, only a rogue can use Search to locate traps with DCs. ( Exception: The spell find traps temporarily enables a to use the Search skill as if he were a rogue.) A dwarf, even one who is not a rogue, can use the Search skill to a difficult trap (one with a DC higher than 20) if the trap is built or out of stone. He gains a +2 racial bonus on the Search check his stonecunning ability. MOTIVE (WIS) this skill to tell when someone is bluffing you, to discern messages in conversations, or to sense when someone is magically influenced. This skill represents sensitivity to the language, speech habits, and mannerisms of others. | attended some of sized, such observer is doesn’t unnoticed. handaxe, or opposed |
+| Check: A successful check lets you avoid being bluffed (see the skill, page 67). You can also use this skill to determine when | check +4 |
 
-Sense Enchantment: You can tell that someone’s behavior is being influenced by an enchantment effect (by definition, a mind-affecting effect), such as charm person, even if that person isn’t aware of it. The usual DC is 25, but if the target is dominated (see dominate person in Chapter 11: Spells), the DC is only 15 because of the limited range of the target’s activities.
+Search does not allow you to find complex traps unless you are a rogue (see Restriction, below).
 
-Discern Secret Message: You may use Sense Motive to detect that a hidden message is being transmitted via the Bluff skill. In this case, your Sense Motive check is opposed by the Bluff check of the character transmitting the message. For each piece of information relating to the message that you are missing, you take a –2 penalty on your Sense Motive check. For example, if you eavesdrop on people planning to assassinate a visiting diplomat, you take a –2 penalty on your check if you don’t know about the diplomat. If you succeed by 4 or less, you know that something hidden is being communicated, but you can’t learn anything specific about its content. If you beat the DC by 5 or more, you intercept and understand the message. If you fail by 4 or less, you don’t detect any hidden communication. If you fail by 5 or more, you infer some false information.
+surface involving
 
-Action: Trying to gain information with Sense Motive generally takes at least 1 minute, and you could spend a whole evening trying to get a sense of the people around you.
+Task Ransack Notice Find Find
 
-Try Again: No, though you may make a Sense Motive check for each Bluff check made against you.
+Notice Find 1 Dwarves
 
-Special: A ranger gains a bonus on Sense Motive checks when using this skill against a favored enemy (see page 47).
+2 A
 
-If you have the Negotiator feat, you get a +2 bonus on Sense Motive checks.
+area
 
-Synergy: If you have 5 or more ranks in Sense Motive, you get a +2 bonus on Diplomacy checks.
+elf within to
 
-SLEIGHT OF HAND (DEX; TRAINED ONLY; ARMOR CHECK PENALTY) You can cut or lift a purse and hide it on your person, palm an unattended object, hide a light weapon in your clothing, or perform some feat of legerdemain with an object no larger than a hat or a loaf of bread.
+checks.
 
-Check: A DC 10 Sleight of Hand check lets you palm a coinsized, unattended object. Performing a minor feat of legerdemain, such as making a coin disappear, also has a DC of 10 unless an observer is determined to note where the item went.
+teleportation a successful Disable 23. using succeed. for
 
-When you use this skill under close observation, your skill check is opposed by the observer’s Spot check. The observer’s success doesn’t prevent you from performing the action, just from doing it unnoticed.
+or give spells.
 
-You can hide a small object (including a light weapon, such as a handaxe, or an easily concealed ranged weapon, such as a dart, sling, or hand crossbow) on your body. Your Sleight of Hand check is opposed by the Spot check of anyone observing you or the Search check of anyone frisking you. In the latter case, the searcher gains a +4 bonus on the Search check, since it’s generally easier to find such
+bonus
+
+engineering), doors
+
+DC higher cleric
+
+find into from
+
+## SENSE
+
+Use hidden being body
+
+Bluff
+
+Sense Motive DC Hunch 20 Sense enchantment 25 or 15 secret message Varies
+
+Hunch: This use of the skill involves making a gut assessment of social situation. You can get the feeling from another’s behavior something is wrong, such as when you’re talking to an Alternatively, you can get the feeling that someone is
+
+Sense Enchantment: You can tell that someone’s behavior is being by an enchantment effect (by definition, a mind-affecteffect), such as charm person, even if that person isn’t aware of it. usual DC is 25, but if the target is dominated (see dominate in Chapter 11: Spells), the DC is only 15 because of the limrange of the target’s activities. Discern Secret Message: You may use Sense Motive to detect that a message is being transmitted via the Bluff skill. In this case, Sense Motive check is opposed by the Bluff check of the transmitting the message. For each piece of information to the message that you are missing, you take a –2 penalty your Sense Motive check. For example, if you eavesdrop on planning to assassinate a visiting diplomat, you take a –2 on your check if you don’t know about the diplomat. If you by 4 or less, you know that something hidden is being but you can’t learn anything specific about its If you beat the DC by 5 or more, you intercept and the message. If you fail by 4 or less, you don’t detect any communication. If you fail by 5 or more, you infer some information.
+
+Action: Trying to gain information with Sense Motive generally at least 1 minute, and you could spend a whole evening trying get a sense of the people around you.
+
+Try Again: No, though you may make a Sense Motive check for Bluff check made against you.
+
+Special: A ranger gains a bonus on Sense Motive checks when this skill against a favored enemy (see page 47). If you have the Negotiator feat, you get a +2 bonus on Sense checks.
+
+Synergy: If you have 5 or more ranks in Sense Motive, you get a bonus on Diplomacy checks.
+
+OF HAND (DEX; TRAINED ONLY;
+
+CHECK PENALTY) can cut or lift a purse and hide it on your person, palm an unobject, hide a light weapon in your clothing, or perform feat of legerdemain with an object no larger than a hat or a loaf bread.
+
+Check: A DC 10 Sleight of Hand check lets you palm a coinunattended object. Performing a minor feat of legerdemain, as making a coin disappear, also has a DC of 10 unless an is determined to note where the item went. When you use this skill under close observation, your skill check opposed by the observer’s Spot check. The observer’s success prevent you from performing the action, just from doing it
+
+You can hide a small object (including a light weapon, such as a or an easily concealed ranged weapon, such as a dart, sling, hand crossbow) on your body. Your Sleight of Hand check is by the Spot check of anyone observing you or the Search of anyone frisking you. In the latter case, the searcher gains a bonus on the Search check, since it’s generally easier to find such
 
 an object than to hide it. A dagger is easier to hide than most light weapons, and grants you a +2 bonus on your Sleight of Hand check to conceal it. An extraordinarily small object, such as a coin, shuriken, or ring, grants you a +4 bonus on your Sleight of Hand check to conceal it, and heavy or baggy clothing (such as a cloak) grants you a +2 bonus on the check. Drawing a hidden weapon is a standard action and doesn’t provoke an attack of opportunity.
 
@@ -4908,17 +4911,39 @@ Sleight of Hand
 | 10 | Palm a coin-sized object, make a coin disappear |
 | 20 | Lift a small object from a person |
 
-Action: Any Sleight of Hand check normally is a standard action. However, you may perform a Sleight of Hand check as a free action by taking a –20 penalty on the check.
+Action: Any Sleight of Hand check normally is a standard action. However, you may perform a Sleight of Hand check as a free action
 
-Try Again: Yes, but after an initial failure, a second Sleight of Hand attempt against the same target (or while you are being watched by the same observer who noticed your previous attempt) increases the DC for the task by 10.
+Action: Not applicable.
 
-Special: If you have the Deft Hands feat, you get a +2 bonus on Sleight of Hand checks.
+Try Again: Not applicable. There are no Speak Language checks to fail.
 
-Synergy: If you have 5 or more ranks in Bluff, you get a +2 bonus on Sleight of Hand checks.
+The Speak Language skill doesn’t work like other skills. Languages work as follows.
 
-Untrained: An untrained Sleight of Hand check is simply a Dexterity check. Without actual training, you can’t succeed on any Sleight of Hand check with a DC higher than 10, except for hiding an object on your body.
+- You start at 1st level knowing one or two languages (based on your race), plus an additional number of languages equal to your starting Intelligence bonus (see Chapter 2: Races).
+- You can purchase Speak Language just like any other skill, but instead of buying a rank in it, you choose a new language that you can speak.
+- You don’t make Speak Language checks. You either know a language or you don’t.
+- A literate character (anyone but a barbarian who has not spent skill points to become literate) can read and write any language she speaks. Each language has an alphabet, though sometimes several spoken languages share a single alphabet.
 
-SPEAK LANGUAGE (NONE; TRAINED ONLY)
+SPELLCRAFT (INT; TRAINED ONLY) Use this skill to identify spells as they are cast or spells already in place.
+
+|  | Spellcraft DC | Task |
+| --- | --- | --- |
+| Try Again: Yes, but after an initial failure, a second Sleight of attempt against the same target (or while you are being by the same observer who noticed your previous attempt) the DC for the task by 10. | 13 15 + spell level | When using read magic , identify a glyph of warding . No action required. Identify a spell being cast. (You must see or hear the spell’s verbal or somatic components.) No action required. No retry. |
+| Special: If you have the Deft Hands feat, you get a +2 bonus on of Hand checks. | 15 + spell level | Learn a spell from a spellbook or scroll (wizard only). No retry for that spell until you gain at least |
+| Synergy: If you have 5 or more ranks in Bluff, you get a +2 bonus Sleight of Hand checks. |  | 1 rank in Spellcraft (even if you find another source to try to learn the spell from). Requires |
+| Untrained: An untrained Sleight of Hand check is simply a check. Without actual training, you can’t succeed on any | 15 + spell level | 8 hours. Prepare a spell from a borrowed spellbook (wizard |
+
+by taking a –20 penalty on the check.
+
+Hand watched increases
+
+Sleight
+
+on
+
+Dexterity Sleight of Hand check with a DC higher than 10, except for hiding an object on your body.
+
+SPEAK LANGUAGE (NONE; TRAINED ONLY) only). One try per day. No extra time required. 15 + spell level When casting detect magic, determine the school of magic involved in the aura of a single item or creature you can see. (If the aura is not a spell effect, the DC is 15 + one-half caster level.) No action required. 19 When using read magic, identify a symbol. No action required. 20 + spell level Identify a spell that’s already in place and in effect. You must be able to see or detect the effects of the spell. No action required. No retry. 20 + spell level Identify materials created or shaped by magic, such as noting that an iron wall is the result of a wall of iron spell. No action required. No retry. 20 + spell level Decipher a written spell (such as a scroll) without using read magic. One try per day. Requires a fullround action. 25 + spell level After rolling a saving throw against a spell targeted on you, determine what that spell was. No action required. No retry. 25 Identify a potion. Requires 1 minute. No retry. 20 Draw a diagram to allow dimensional anchor to be cast on a magic circle spell. Requires 10 minutes. No retry. The DM makes this check. 30 or higher Understand a strange or unique magical effect, such as the effects of a magic stream. Time required varies. No retry.
 
 | Language | Typical Speakers | Alphabet |
 | --- | --- | --- |
@@ -4944,65 +4969,7 @@ SPEAK LANGUAGE (NONE; TRAINED ONLY)
 | Undercommon | Drow | Elven |
 | Common languages<br>above. | and their alphabets are summarized on | the table |
 
-Action: Not applicable.
-
-Try Again: Not applicable. There are no Speak Language checks to fail.
-
-The Speak Language skill doesn’t work like other skills. Languages work as follows.
-
-- You start at 1st level knowing one or two languages (based on your race), plus an additional number of languages equal to your starting Intelligence bonus (see Chapter 2: Races).
-- You can purchase Speak Language just like any other skill, but instead of buying a rank in it, you choose a new language that you can speak.
-- You don’t make Speak Language checks. You either know a language or you don’t.
-- A literate character (anyone but a barbarian who has not spent skill points to become literate) can read and write any language she speaks. Each language has an alphabet, though sometimes several spoken languages share a single alphabet.
-
-SPELLCRAFT (INT; TRAINED ONLY) Use this skill to identify spells as they are cast or spells already in place.
-
-|  | Spellcraft DC Task |
-| --- | --- |
-| 13 | When using read magic, identify a glyph of warding.<br>No action required. |
-| 15 | + spell level Identify a spell being cast. (You must see or hear<br>the spell’s verbal or somatic components.) No<br>action required. No retry. |
-| 15 | + spell level Learn a spell from a spellbook or scroll (wizard<br>only). No retry for that spell until you gain at least |
-
-15 + spell level
-
-15 + spell level
-
-<table>
-<tr>
-<td>19</td>
-<td>When using read magic, identify a symbol. No<br>action required.</td>
-</tr>
-<tr>
-<td>20</td>
-<td>+ spell level Identify a spell that’s already in place and in effect.<br>You must be able to see or detect the effects of the<br>spell. No action required. No retry.</td>
-</tr>
-<tr>
-<td>20</td>
-<td>+ spell level Identify materials created or shaped by magic,<br>such as noting that an iron wall is the result of a<br>wall of iron spell. No action required. No retry.</td>
-</tr>
-<tr>
-<td>20</td>
-<td>+ spell level Decipher a written spell (such as a scroll) without<br>using read magic. One try per day. Requires a full-<br>round action.</td>
-</tr>
-<tr>
-<td>25</td>
-<td>+ spell level After rolling a saving throw against a spell targeted<br>on you, determine what that spell was. No action<br>required. No retry.</td>
-</tr>
-<tr>
-<td>25</td>
-<td>Identify a potion. Requires 1 minute. No retry.</td>
-</tr>
-</table>
-
-20
-
-30 or higher
-
 Check: You can identify spells and magic effects. The DCs for Spellcraft checks relating to various tasks are summarized on the table above.
-
-1 rank in Spellcraft (even if you find another source to try to learn the spell from). Requires 8 hours. Prepare a spell from a borrowed spellbook (wizard only). One try per day. No extra time required. When casting detect magic, determine the school of magic involved in the aura of a single item or creature you can see. (If the aura is not a spell effect, the DC is 15 + one-half caster level.) No action required.
-
-Draw a diagram to allow dimensional anchor to be cast on a magic circle spell. Requires 10 minutes. No retry. The DM makes this check. Understand a strange or unique magical effect, such as the effects of a magic stream. Time required varies. No retry.
 
 Action: Varies, as noted above.
 
@@ -6391,101 +6358,103 @@ Special: A fighter may select Spring Attack as one of his fighter bonus feats (s
 
 STEALTHY [GENERAL] You are particularly good at avoiding notice.
 
-Benefit: You get a +2 bonus on all Hide checks and Move Silently checks.
-
-STILL SPELL [METAMAGIC] You can cast spells without gestures.
-
-Benefit: A stilled spell can be cast with no somatic components. Spells without somatic components are not affected. A stilled spell uses up a spell slot one level higher than the spell’s actual level.
-
-## STUNNING FIST [GENERAL]
-
-You know how to strike opponents in vulnerable areas.
-
-Prerequisites: Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +8.
-
-Benefit: You must declare that you are using this feat before you make your attack roll (thus, a failed attack roll ruins the attempt). Stunning Fist forces a foe damaged by your unarmed attack to make a Fortitude saving throw (DC 10 + 1/2 your character level + your Wis modifier), in addition to dealing damage normally. A defender who fails this saving throw is stunned for 1 round (until just before your next action). See glossary (page 313) for effects of being stunned. You may attempt a stunning attack once per day for every four levels you have attained (but see Special), and no more than once per round. Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be stunned.
-
-Special: A monk may select Stunning Fist as a bonus feat at 1st level, even if she does not meet the prerequisites. A monk who selects this feat may attempt a stunning attack a number of times per day equal to her monk level, plus one more time per day for every four levels she has in classes other than monk.
-
-A fighter may select Stunning Fist as one of his fighter bonus feats (see page 38).
-
-## TOUGHNESS [GENERAL]
-
-You are tougher than normal.
-
-Benefit: You gain +3 hit points.
-
-Special: A character may gain this feat multiple times. Its effects stack.
-
-## TOWER SHIELD PROFICIENCY [GENERAL]
-
-You are proficient with tower shields.
-
-Prerequisite: Shield Proficiency.
-
-Benefit: You can use a tower shield and suffer only the standard penalties (see Table 7–6: Armor and Shields, page 123).
-
-Normal: A character who is using a shield with which he or she is not proficient takes the shield’s armor check penalty on attack rolls and on all skill checks that involve moving, including Ride.
-
-Special: Fighters automatically have Tower Shield Proficiency as a bonus feat. They need not select it.
-
-TRACK [GENERAL] You can follow the trails of creatures and characters across most types of terrain.
-
-Benefit: To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow, such as when other tracks cross them or when the tracks backtrack and diverge.
-
 You move at half your normal speed (or at your normal speed with a –5 penalty on the check, or at up to twice your normal speed with a –20 penalty on the check). The DC depends on the surface and the prevailing conditions, as given on the table below:
 
-| Surface | Survival DC | Surface Survival | DC |
-| --- | --- | --- | --- |
-| Very soft ground | 5 | Firm ground | 15 |
-| Soft ground | 10 | Hard ground | 20 |
-| Very Soft Ground:<br>that holds deep, clear impressions of footprints. | Any surface | (fresh snow, thick dust, wet |  |
+|  | Surface |
+| --- | --- |
+| Benefit: You get a +2 bonus on all Hide checks and Move checks. SPELL [METAMAGIC] can cast spells without gestures. | Very Soft that |
+| Benefit: A stilled spell can be cast with no somatic components. without somatic components are not affected. A stilled spell up a spell slot one level higher than the spell’s actual level. FIST [GENERAL] know how to strike opponents in vulnerable areas. | firmer frequent woods, (thick some |
+| Prerequisites: Dex 13, Wis 13, Improved Unarmed Strike, base bonus +8. | occasional |
+| Benefit: You must declare that you are using this feat before you your attack roll (thus, a failed attack roll ruins the attempt). Fist forces a foe damaged by your unarmed attack to make saving throw (DC 10 + 1/2 your character level + your modifier), in addition to dealing damage normally. A defender fails this saving throw is stunned for 1 round (until just before next action). See glossary (page 313) for effects of being You may attempt a attack once per day for every four levels you have attained see Special), and no more than once per round. Constructs, plants, undead, incorporeal creatures, and creatures immune critical hits cannot be stunned. | as category, away. pebbles). table Condition Every Size |
+| Special: A monk may select Stunning Fist as a bonus feat at 1st even if she does not meet the prerequisites. A monk who this feat may attempt a stunning attack a number of times per equal to her monk level, plus one more time per day for every levels she has in classes other than monk. A fighter may select Stunning Fist as one of his fighter bonus (see page 38). [GENERAL] are tougher than normal. | Every Every Fresh Poor |
+| Benefit: You gain +3 hit points. |  |
+| Special: A character may gain this feat multiple times. Its effects SHIELD PROFICIENCY [GENERAL] are proficient with tower shields. | Tracked 1 2 |
+| Prerequisite: Shield Proficiency. | If |
+| Benefit: You can use a tower shield and suffer only the standard (see Table 7–6: Armor and Shields, page 123). | 10 |
+| Normal: A character who is using a shield with which he or she not proficient takes the shield’s armor check penalty on attack and on all skill checks that involve moving, including Ride. | tracks, lower. or |
+| Special: Fighters automatically have Tower Shield Proficiency as feat. They need not select it. [GENER AL] can follow the trails of creatures and characters across most of terrain. | you already need subject |
+| Benefit: To find tracks or to follow them for 1 mile requires a Survival check. You must make another Survival check TRAMPLE |  |
 
-Soft Ground: Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which a creature leaves frequent but shallow footprints.
+Silently
 
-Firm Ground: Most normal outdoor surfaces (such as lawns, fields, woods, and the like) or exceptionally soft or dirty indoor surfaces (thick rugs and very dirty or dusty floors). The creature might leave some traces (broken branches or tufts of hair), but it leaves only occasional or partial footprints.
+## STILL
 
-Hard Ground: Any surface that doesn’t hold footprints at all, such as bare rock or an indoor floor. Most streambeds fall into this category, since any footprints left behind are obscured or washed away. The creature leaves only traces (scuff marks or displaced pebbles).
+You
 
-Several modifiers may apply to the Survival check, as given on the table below.
+Spells uses
 
-Condition Survival DC Modifier Every three creatures in the group being tracked –1 Size of creature or creatures being tracked:[^p101-1]
+## STUNNING
 
-Fine +8
+You
 
-Diminutive +4
+attack
 
-Tiny +2
+make Stunning a Fortitude Wis who your stunned. stunning (but oozes, to
 
-Small +1
+level, selects day four
 
-Medium +0
+feats
 
-Large –1
+## TOUGHNESS
 
-Huge –2
+You
 
-Gargantuan –4
+stack.
 
-Colossal –8 Every 24 hours since the trail was made +1 Every hour of rain since the trail was made +1 Fresh snow cover since the trail was made +10 Poor visibility:[^p101-2]
+## TOWER
 
-Overcast or moonless night +6
+You
 
-Moonlight +3
+penalties
 
-Fog or precipitation +3 Tracked party hides trail (and moves at half speed) +5
+is rolls
 
-If you fail a Survival check, you can retry after 1 hour (outdoors) or 10 minutes (indoors) of searching.
+a bonus
 
-Normal: Without this feat, you can use the Survival skill to find tracks, but you can follow them only if the DC for the task is 10 or lower. Alternatively, you can use the Search skill to find a footprint or similar sign of a creature’s passage using the DCs given above, but you can’t use Search to follow tracks, even if someone else has already found them.
+## TRACK
 
-Special: A ranger automatically has Track as a bonus feat. He need not select it.
+You types
 
-This feat does not allow you to find or follow the tracks made by a subject of a pass without trace spell.
+successful every time the tracks become difficult to follow, such as when other tracks cross them or when the tracks backtrack and diverge.
 
-TRAMPLE [GENERAL] You are trained in using your mount to knock down opponents.
+Survival DC soft ground 5 ground 10
+
+Very Soft Ground: Any surface (fresh snow, thick dust, wet mud) holds deep, clear impressions of footprints. Soft Ground: Any surface soft enough to yield to pressure, but than wet mud or fresh snow, in which a creature leaves but shallow footprints. Firm Ground: Most normal outdoor surfaces (such as lawns, fields, and the like) or exceptionally soft or dirty indoor surfaces rugs and very dirty or dusty floors). The creature might leave traces (broken branches or tufts of hair), but it leaves only or partial footprints. Hard Ground: Any surface that doesn’t hold footprints at all, such bare rock or an indoor floor. Most streambeds fall into this since any footprints left behind are obscured or washed The creature leaves only traces (scuff marks or displaced
+
+Several modifiers may apply to the Survival check, as given on the below.
+
+| three creatures in the group being tracked<br>of creature or creatures being tracked:1 | –1 |
+| --- | --- |
+| Fine | +8 |
+| Diminutive | +4 |
+| Tiny | +2 |
+| Small | +1 |
+| Medium | +0 |
+| Large | –1 |
+| Huge | –2 |
+| Gargantuan | –4 |
+| Colossal | –8 |
+| 24 hours since the trail was made<br>hour of rain since the trail was made<br>snow cover since the trail was made<br>visibility:2 | +1<br>+1<br>+10 |
+| Overcast or moonless night | +6 |
+| Moonlight | +3 |
+| Fog or precipitation<br>party hides trail (and moves at half speed) | +3<br>+5 |
+| For a group of mixed sizes, apply only the modifier for the<br>category. |  |
+
+Apply only the largest modifier from this category.
+
+you fail a Survival check, you can retry after 1 hour (outdoors) or minutes (indoors) of searching.
+
+Normal: Without this feat, you can use the Survival skill to find but you can follow them only if the DC for the task is 10 or Alternatively, you can use the Search skill to find a footprint similar sign of a creature’s passage using the DCs given above, but can’t use Search to follow tracks, even if someone else has found them.
+
+Special: A ranger automatically has Track as a bonus feat. He not select it. This feat does not allow you to find or follow the tracks made by a of a pass without trace spell.
+
+[GENERAL] You are trained in using your mount to knock down opponents.
 
 Prerequisites: Ride 1 rank, Mounted Combat.
+
+Surface Survival DC Firm ground 15 Hard ground 20
+
+Survival DC Modifier
 
 Benefit: When you attempt to overrun an opponent while mounted, your target may not choose to avoid you. Your mount may make one hoof attack against any target you knock down, gaining the standard +4 bonus on attack rolls against prone targets (see Overrun, page 157).
 
@@ -8462,25 +8431,28 @@ As an adventurer, you have more to worry about than taking damage. You also have
 
 Generally, when you are subject to an unusual or magical attack, you get a saving throw to avoid or reduce the effect. Like an attack roll, a saving throw is a d20 roll plus a bonus based on your class, level, and an ability score. Your saving throw modifier is:
 
-Base save bonus + ability modifier
+|  | Base save bonus + ability modifier |
+| --- | --- |
+| Saving Throw Types: Fortitude, Reflex, Fortitude: These or modifier can be made petrification, Reflex: These Dexterity be made against fireball , lighting Will: These as many magical saving throws. as charm person | The three different kinds of saving throws and Will: saves measure your ability to stand up to physical attacks against your vitality and health. Apply your to your Fortitude saving throws. Fortitude against attacks or effects such as poison, disease, energy drain, and disintegrate . saves test your ability to dodge area attacks. Apply modifier to your Reflex saving throws. Reflex saves attacks or effects such as pit traps, catching on bolt , and red dragon breath. saves reflect your resistance to mental influence as effects. Apply your Wisdom modifier to your Will saves can be made against attacks or effects , hold person , and most illusion spells. |
+| Saving Throw Difficulty Class: the attack itself. allows a allows a | The DC for a save is determined Two examples: A Medium monstrous centipede’s DC 11 Fortitude save. An ancient red dragon’s fiery DC 36 Reflex save. |
+| Automatic Failures and Successes: 1) on a saving items; natural 20 (the round, each checks, they act. | A natural 1 (the d20 comes throw is always a failure (and may cause damage to see Items Surviving after a Saving Throw, page 177). d20 comes up 20) is always a success. INITIATIVE combatant gets to do something. The combatants’ from highest to lowest, determine the order in |
+| Initiative Checks: initiative check. | At the start of a battle, each combatant makes An initiative check is a Dexterity check. Each |
 
-Saving Throw Types: The three different kinds of saving throws are Fortitude, Reflex, and Will:
+are
 
-Fortitude: These saves measure your ability to stand up to physical punishment or attacks against your vitality and health. Apply your Constitution modifier to your Fortitude saving throws. Fortitude saves can be made against attacks or effects such as poison, disease, paralysis, petrification, energy drain, and disintegrate.
+punishment Constitution saves paralysis,
 
-Reflex: These saves test your ability to dodge area attacks. Apply your Dexterity modifier to your Reflex saving throws. Reflex saves can be made against attacks or effects such as pit traps, catching on fire, fireball, lighting bolt, and red dragon breath.
+your can fire,
 
-Will: These saves reflect your resistance to mental influence as well as many magical effects. Apply your Wisdom modifier to your Will saving throws. Will saves can be made against attacks or effects such as charm person, hold person, and most illusion spells.
+well Will such
 
-Saving Throw Difficulty Class: The DC for a save is determined by the attack itself. Two examples: A Medium monstrous centipede’s poison allows a DC 11 Fortitude save. An ancient red dragon’s fiery breath allows a DC 36 Reflex save.
+by poison breath
 
-Automatic Failures and Successes: A natural 1 (the d20 comes up 1) on a saving throw is always a failure (and may cause damage to exposed items; see Items Surviving after a Saving Throw, page 177). A natural 20 (the d20 comes up 20) is always a success.
+up exposed A
 
-# INITIATIVE
+Every initiative which
 
-Every round, each combatant gets to do something. The combatants’ initiative checks, from highest to lowest, determine the order in which they act.
-
-Initiative Checks: At the start of a battle, each combatant makes an initiative check. An initiative check is a Dexterity check. Each character applies his or her Dexterity modifier to the roll. The DM finds out what order characters are acting in, counting down from highest result to lowest, and each character acts in turn. In every round that follows, the characters act in the same order (unless a character takes an action that results in his or her initiative changing; see Special Initiative Actions, page 160). Usually, the DM writes the names of the characters down in initiative order so that on subsequent rounds he can move quickly from one character to the next. If two or more combatants have the same initiative check result, the combatants who are tied act in order of total initiative modifier (highest first). If there is still a tie, the tied characters should roll again to determine which one of them goes before the other.
+an character applies his or her Dexterity modifier to the roll. The DM finds out what order characters are acting in, counting down from highest result to lowest, and each character acts in turn. In every round that follows, the characters act in the same order (unless a character takes an action that results in his or her initiative changing; see Special Initiative Actions, page 160). Usually, the DM writes the names of the characters down in initiative order so that on subsequent rounds he can move quickly from one character to the next. If two or more combatants have the same initiative check result, the combatants who are tied act in order of total initiative modifier (highest first). If there is still a tie, the tied characters should roll again to determine which one of them goes before the other.
 
 Monster Initiative: Typically, the DM makes a single initiative checks for monsters and other opponents. That way, each player gets a turn each round and the DM also gets one turn. At the DM’s option, however, he can make separate initiative checks for different
 
@@ -9368,65 +9340,77 @@ Feinting as a Move Action: With the Improved Feint feat, you can attempt a feint
 
 Grappling means wrestling and struggling hand-to-hand. It’s tricky to perform, but sometimes you want to pin foes instead of killing them, and sometimes you have no choice in the matter. For monsters, grappling can mean trapping you in a toothy maw (the purple worm’s favorite tactic) or holding you down so it can claw you to pieces (the dire lion’s trick).
 
-Grapple Checks Repeatedly in a grapple, you need to make opposed grapple checks against an opponent. A grapple check is like a melee attack roll. Your attack bonus on a grapple check is:
+Grapple Checks Repeatedly in a grapple, you need to make opposed grapple checks against an opponent. A grapple check is like a melee attack roll. Your attack bonus on a grapple check is: unarmed strike, natural weapon, or light weapon against another character you are grappling. You take a –4 penalty on such attacks. You can’t attack with two weapons while grappling, even if both are light weapons.
 
-Base attack bonus + Strength modifier + special size modifier
+Cast a Spell: You can attempt to cast a spell while grappling or even while pinned (see below), provided its casting time is no more
 
-Special Size Modifier: The special size modifier for a grapple check is as follows: Colossal +16, Gargantuan +12, Huge +8, Large +4, Medium +0, Small –4, Tiny –8, Diminutive –12, Fine –16. Use this number in place of the normal size modifier you use when making an attack roll.
+|  | attack bonus + Strength modifier + special size modifier |
+| --- | --- |
+| Special Size Modifier: attack start | The special size modifier for a grapple is as follows: Colossal +16, Gargantuan +12, Huge +8, Large +4, +0, Small –4, Tiny –8, Diminutive –12, Fine –16. Use this in place of the normal size modifier you use when making roll. + grapple a Grapple a grapple, you need to grab and hold your target. Starting a to requires a successful melee attack roll. If you get multiple grapple you can attempt to start a grapple multiple times (at damage lower base attack bonuses). attackers |
+| Step do | 1: Attack of Opportunity. You provoke an attack of oppor- If from the target you are trying to grapple. If the attack of grapple deals damage, the grapple attempt fails. (Certain mon- not provoke attacks of opportunity when they attempt to other nor do characters with the Improved Grapple feat.) If the choose of opportunity misses or fails to deal damage, proceed to Step without nonlethal |
+| Step fail | 2: Grab. You make a melee touch attack to grab the target. If to hit the target, the grapple attempt fails. If you succeed, action to Step 3. |
+| Step succeed, If you you In | 3: Hold. Make an opposed grapple check as a free action. If opposed you and your target are now grappling, and you deal an to the target as if with an unarmed strike. desire, lose, you fail to start the grapple. You automatically lose an nent to hold if the target is two or more size categories larger individual are. hold case of a tie, the combatant with the higher grapple check by wins. If this is a tie, roll again to break the tie. |
+| Step and If you must | 4: Maintain Grapple. To maintain the grapple for later in you must move into the target’s space. (This movement is requires doesn’t count as part of your movement in the round.) check as normal, provokes attacks of opportunity from opponents, but not from your target. opponent, can’t move into your target’s space, you can’t maintain the and must immediately let go of the target. To grapple again, begin at Step 1. Consequences you’re grappling, your ability to attack others and defend is limited. |
+| No Threatened Squares: | You don’t threaten any squares while another |
+| No Dexterity Bonus: have it | You lose your Dexterity bonus to AC (if one) against opponents you aren’t grappling. (You can still against opponents you are grappling.) |
+| No Movement: however, perform place attempt successively | You can’t move normally while grappling. You make an opposed grapple check (see below) to move weapon, grappling. check weapon Grappling you are grappling (regardless of who started the grapple), you any of the following actions. Some of these actions take of an attack (rather than being a standard action or a move If You’re If your base attack bonus allows you multiple attacks, you one of these actions in place of each of your attacks, but lower base attack bonuses. |
+| Activate a Magic Item: item | You can activate a magic item, as long as doesn’t require a spell completion trigger. You don’t need |
 
-Starting a Grapple To start a grapple, you need to grab and hold your target. Starting a grapple requires a successful melee attack roll. If you get multiple attacks, you can attempt to start a grapple multiple times (at successively lower base attack bonuses).
+Base
 
-Step 1: Attack of Opportunity. You provoke an attack of opportunity from the target you are trying to grapple. If the attack of opportunity deals damage, the grapple attempt fails. (Certain monsters do not provoke attacks of opportunity when they attempt to grapple, nor do characters with the Improved Grapple feat.) If the attack of opportunity misses or fails to deal damage, proceed to Step 2.
+check Medium number an
 
-Step 2: Grab. You make a melee touch attack to grab the target. If you fail to hit the target, the grapple attempt fails. If you succeed, proceed to Step 3.
+Starting To grapple attacks, successively
 
-Step 3: Hold. Make an opposed grapple check as a free action. If you succeed, you and your target are now grappling, and you deal damage to the target as if with an unarmed strike.
+tunity opportunity sters grapple, attack 2.
 
-If you lose, you fail to start the grapple. You automatically lose an attempt to hold if the target is two or more size categories larger than you are.
+you proceed
 
-In case of a tie, the combatant with the higher grapple check modifier wins. If this is a tie, roll again to break the tie.
+you damage
 
-Step 4: Maintain Grapple. To maintain the grapple for later rounds, you must move into the target’s space. (This movement is free and doesn’t count as part of your movement in the round.) Moving, as normal, provokes attacks of opportunity from threatening opponents, but not from your target.
+attempt than
 
-If you can’t move into your target’s space, you can’t maintain the grapple and must immediately let go of the target. To grapple again, you must begin at Step 1.
+modifier
 
-Grappling Consequences While you’re grappling, your ability to attack others and defend yourself is limited.
+rounds, free Moving, threatening
 
-No Threatened Squares: You don’t threaten any squares while grappling.
+grapple you
 
-No Dexterity Bonus: You lose your Dexterity bonus to AC (if you have one) against opponents you aren’t grappling. (You can still use it against opponents you are grappling.)
+Grappling While yourself
 
-No Movement: You can’t move normally while grappling. You may, however, make an opposed grapple check (see below) to move while grappling.
+grappling.
 
-If You’re Grappling When you are grappling (regardless of who started the grapple), you can perform any of the following actions. Some of these actions take the place of an attack (rather than being a standard action or a move action). If your base attack bonus allows you multiple attacks, you can attempt one of these actions in place of each of your attacks, but at successively lower base attack bonuses.
+you use
 
-Activate a Magic Item: You can activate a magic item, as long as the item doesn’t require a spell completion trigger. You don’t need to make a grapple check to activate the item.
+may, while
 
-Attack Your Opponent: You can make an attack with an unarmed strike, natural weapon, or light weapon against another character you are grappling. You take a –4 penalty on such attacks. You can’t attack with two weapons while grappling, even if both are light weapons.
+If You’re When can the action). can at
 
-Cast a Spell: You can attempt to cast a spell while grappling or even while pinned (see below), provided its casting time is no more than 1 standard action, it has no somatic component, and you have in hand any material components or focuses you might need. Any spell that requires precise and careful action, such as drawing a circle with powdered silver for protection from evil, is impossible to cast while grappling or being pinned. If the spell is one that you can cast while grappling, you must make a Concentration check (DC 20 + spell level) or lose the spell. You don’t have to make a successful grapple check to cast the spell.
+the to make a grapple check to activate the item.
 
-Damage Your Opponent: While grappling, you can deal damage to your opponent equivalent to an unarmed strike. Make an opposed grapple check in place of an attack. If you win, you deal nonlethal damage as normal for your unarmed strike (1d3 points for Medium attackers or 1d2 points for Small attackers, plus Strength modifiers). If you want to deal lethal damage, you take a –4 penalty on your grapple check.
+Attack Your Opponent: You can make an attack with an than 1 standard action, it has no somatic component, and you have in hand any material components or focuses you might need. Any spell that requires precise and careful action, such as drawing a circle with powdered silver for protection from evil, is impossible to cast while grappling or being pinned. If the spell is one that you can cast while grappling, you must make a Concentration check (DC 20 spell level) or lose the spell. You don’t have to make a successful check to cast the spell.
 
-Exception: Monks deal more damage on an unarmed strike than other characters, and the damage is lethal. However, they can choose to deal their damage as nonlethal damage when grappling without taking the usual –4 penalty for changing lethal damage to nonlethal damage (see Dealing Nonlethal Damage, page 146).
+Damage Your Opponent: While grappling, you can deal damage your opponent equivalent to an unarmed strike. Make an opposed check in place of an attack. If you win, you deal nonlethal as normal for your unarmed strike (1d3 points for Medium or 1d2 points for Small attackers, plus Strength modifiers). you want to deal lethal damage, you take a –4 penalty on your check.
 
-Draw a Light Weapon: You can draw a light weapon as a move action with a successful grapple check.
+Exception: Monks deal more damage on an unarmed strike than characters, and the damage is lethal. However, they can to deal their damage as nonlethal damage when grappling taking the usual –4 penalty for changing lethal damage to damage (see Dealing Nonlethal Damage, page 146).
 
-Escape from Grapple: You can escape a grapple by winning an opposed grapple check in place of making an attack. You can make an Escape Artist check in place of your grapple check if you so desire, but this requires a standard action. If more than one opponent is grappling you, your grapple check result has to beat all their individual check results to escape. (Opponents don’t have to try to hold you if they don’t want to.) If you escape, you finish the action by moving into any space adjacent to your opponent(s).
+Draw a Light Weapon: You can draw a light weapon as a move with a successful grapple check.
 
-Move: You can move half your speed (bringing all others engaged in the grapple with you) by winning an opposed grapple check. This requires a standard action, and you must beat all the other individual check results to move the grapple.
+Escape from Grapple: You can escape a grapple by winning an grapple check in place of making an attack. You can make Escape Artist check in place of your grapple check if you so but this requires a standard action. If more than one oppois grappling you, your grapple check result has to beat all their check results to escape. (Opponents don’t have to try to you if they don’t want to.) If you escape, you finish the action moving into any space adjacent to your opponent(s).
 
-Note: You get a +4 bonus on your grapple check to move a pinned opponent, but only if no one else is involved in the grapple.
+Move: You can move half your speed (bringing all others engaged the grapple with you) by winning an opposed grapple check. This a standard action, and you must beat all the other individual results to move the grapple.
+
+Note: You get a +4 bonus on your grapple check to move a pinned but only if no one else is involved in the grapple.
 
 Retrieve a Spell Component: You can produce a spell component from your pouch while grappling by using a full-round action. Doing so does not require a successful grapple check.
 
 Pin Your Opponent: You can hold your opponent immobile for 1 round by winning an opposed grapple check (made in place of an attack). Once you have an opponent pinned, you have a few options available to you (see below).
 
-Break Another’s Pin: If you are grappling an opponent who has another character pinned, you can make an opposed grapple check in place of an attack. If you win, you break the hold that the opponent has over the other character. The character is still grappling, but is no longer pinned.
+Break Another’s Pin: If you are grappling an opponent who has character pinned, you can make an opposed grapple check in place of an attack. If you win, you break the hold that the opponent has over the other character. The character is still grappling, but is no longer pinned.
 
-Use Opponent’s Weapon: If your opponent is holding a light weapon, you can use it to attack him. Make an opposed grapple check (in place of an attack). If you win, make an attack roll with the weapon with a –4 penalty (doing this doesn’t require another action). You don’t gain possession of the weapon by performing this action.
+Use Opponent’s Weapon: If your opponent is holding a light you can use it to attack him. Make an opposed grapple (in place of an attack). If you win, make an attack roll with the with a –4 penalty (doing this doesn’t require another action). You don’t gain possession of the weapon by performing this action.
 
-If You’re Pinning an Opponent Once you’ve pinned your opponent, he’s at your mercy. However, you don’t have quite the freedom of action that you did while grappling. You can attempt to damage your opponent with an opposed grapple check, you can attempt to use your opponent’s weapon against him, or you can attempt to move the grapple (all described above). At your option, you can prevent a pinned opponent from speaking.
+Pinning an Opponent Once you’ve pinned your opponent, he’s at your mercy. However, you don’t have quite the freedom of action that you did while grappling. You can attempt to damage your opponent with an opposed grapple check, you can attempt to use your opponent’s weapon against him, or you can attempt to move the grapple (all described above). At your option, you can prevent a pinned opponent from speaking.
 
 You can use a disarm action to remove or grab away a well secured object worn by a pinned opponent, but he gets a +4 bonus on his roll to resist your attempt (see Disarm, page 155).
 
@@ -9547,68 +9531,73 @@ If your attack succeeds, make a Strength check opposed by the defender’s Dexte
 
 Avoiding Attacks of Opportunity: If you have the Improved Trip feat,
 
+|  | Turning |
+| --- | --- |
+| Being Tripped (Prone): A tripped character is prone (see Table Armor Class Modifiers). Standing up is a move action. | 0 |
+| Tripping a Mounted Opponent: You may make a trip attack a mounted opponent. The defender may make a Ride check place of his Dexterity or Strength check. If you succeed, you pull rider from his mount. |  |
+| Tripping with a Weapon: Some weapons, including the spiked dire flail, heavy flail, light flail, guisarme, halberd, and whip, be used to make trip attacks. In this case, you make a melee attack with the weapon instead of an unarmed melee touch and you don’t provoke an attack of opportunity. If you are during your own trip attempt, you can drop the weapon to being tripped. OR REBUKE UNDEAD clerics and paladins and some neutral clerics can channel energy, which can halt, drive off (rout), or destroy undead. clerics and some neutral clerics can channel negative energy, can halt, awe (rebuke), control (command), or bolster undead. of the effect, the general term for the activity is “turning.” attempting to exercise their divine control over these crea- characters make turning checks. Checks undead is a supernatural ability that a character can per- as a standard action. It does not provoke attacks of opportunity. must present your holy symbol to turn undead. Turning is an attack. | 22 Jozan, by and the His than creatures (such (such many any ifier) result 10 |
+| Times per Day: You may attempt to turn undead a number of per day equal to 3 + your Charisma modifier. You can increase number by taking the Extra Turning feat (page 94). | the his |
+| Range: You turn the closest turnable undead first, and you can’t undead that are more than 60 feet away or that have total cover to you. You don’t need line of sight to a target, but you do line of effect (see page 176). | up so nearest HD |
+| Turning Check: The first thing you do is roll a turning check to how powerful an undead creature you can turn. This is a Charis- check (1d20 + your Charisma modifier). Table 8–9: Turning gives you the Hit Dice of the most powerful undead you affect, relative to your level. On a given turning attempt, you can no undead creature whose Hit Dice exceed the result on this | Evil (control) destroy check. |
+| Turning Damage: If your roll on Table 8–9: Turning Undead is enough to let you turn at least some of the undead within 60 roll 2d6 + your cleric level + your Charisma modifier for turn- damage. That’s how many total Hit Dice of undead you can turn. If your Charisma score is average or low, it’s possible (but to roll fewer Hit Dice of undead turned than indicated on 8–9 Turning Undead. For instance, 1 1st-level cleric with an Charisma score could get a turning check result of 19 level +3, or 4 HD), which is enough to turn a wight, but then only 3 on his turning damage roll—not enough to turn that after all. You may skip over already turned undead that are still within so that you do not waste your turning capacity on them. | that rolls mental action time, Hit command to to turning |
+| Effect and Duration of Turning: Turned undead flee from you the best and fastest means available to them. They flee for 10 (1 minute). If they cannot flee, they cower (giving any attack against them a +2 bonus). If you approach within 10 feet of however, they overcome being turned and act normally. (You stand within 10 feet without breaking the turning effect—you can’t approach them.) You can attack them with ranged attacks at least 10 feet away), and others can attack them in any without breaking the turning effect. | check the are cleric undead creatures attempting 8–9: |
+| Destroying Undead: If you have twice as many levels (or more) the undead have Hit Dice, you destroy any that you would | Dice than |
+
 or if you are tripping with a weapon (see below), you don’t provoke an attack of opportunity for making a trip attack.
 
-Being Tripped (Prone): A tripped character is prone (see Table 8–6: Armor Class Modifiers). Standing up is a move action.
+8–6:
 
-Tripping a Mounted Opponent: You may make a trip attack against a mounted opponent. The defender may make a Ride check in place of his Dexterity or Strength check. If you succeed, you pull the rider from his mount.
+against in the
 
-Tripping with a Weapon: Some weapons, including the spiked chain, dire flail, heavy flail, light flail, guisarme, halberd, and whip, can be used to make trip attacks. In this case, you make a melee touch attack with the weapon instead of an unarmed melee touch attack, and you don’t provoke an attack of opportunity. If you are tripped during your own trip attempt, you can drop the weapon to avoid being tripped.
+chain, can touch attack, tripped avoid
 
-## TURN OR REBUKE UNDEAD
+## TURN
 
-Good clerics and paladins and some neutral clerics can channel positive energy, which can halt, drive off (rout), or destroy undead. Evil clerics and some neutral clerics can channel negative energy, which can halt, awe (rebuke), control (command), or bolster undead. Regardless of the effect, the general term for the activity is “turning.” When attempting to exercise their divine control over these creatures, characters make turning checks.
+Good positive Evil which Regardless When tures,
 
-Turning Checks Turning undead is a supernatural ability that a character can perform as a standard action. It does not provoke attacks of opportunity. You must present your holy symbol to turn undead. Turning is considered an attack.
+Turning Turning form You considered
 
-Times per Day: You may attempt to turn undead a number of times per day equal to 3 + your Charisma modifier. You can increase this number by taking the Extra Turning feat (page 94).
+times this
 
-Range: You turn the closest turnable undead first, and you can’t turn undead that are more than 60 feet away or that have total cover relative to you. You don’t need line of sight to a target, but you do need line of effect (see page 176).
+turn relative need
 
-Turning Check: The first thing you do is roll a turning check to see how powerful an undead creature you can turn. This is a Charisma check (1d20 + your Charisma modifier). Table 8–9: Turning Undead gives you the Hit Dice of the most powerful undead you can affect, relative to your level. On a given turning attempt, you can turn no undead creature whose Hit Dice exceed the result on this table.
+see ma Undead can turn table.
 
-Turning Damage: If your roll on Table 8–9: Turning Undead is high enough to let you turn at least some of the undead within 60 feet, roll 2d6 + your cleric level + your Charisma modifier for turning damage. That’s how many total Hit Dice of undead you can turn. If your Charisma score is average or low, it’s possible (but unusual) to roll fewer Hit Dice of undead turned than indicated on Table: 8–9 Turning Undead. For instance, 1 1st-level cleric with an average Charisma score could get a turning check result of 19 (cleric’s level +3, or 4 HD), which is enough to turn a wight, but then roll only 3 on his turning damage roll—not enough to turn that wight after all.
+high feet, ing
 
-You may skip over already turned undead that are still within range, so that you do not waste your turning capacity on them.
+unusual) Table: average (cleric’s roll wight
 
-Effect and Duration of Turning: Turned undead flee from you by the best and fastest means available to them. They flee for 10 rounds (1 minute). If they cannot flee, they cower (giving any attack rolls against them a +2 bonus). If you approach within 10 feet of them, however, they overcome being turned and act normally. (You can stand within 10 feet without breaking the turning effect—you just can’t approach them.) You can attack them with ranged attacks (from at least 10 feet away), and others can attack them in any fashion, without breaking the turning effect.
+range,
 
-Destroying Undead: If you have twice as many levels (or more) as the undead have Hit Dice, you destroy any that you would normally turn.
+by rounds rolls them, can just (from fashion,
+
+as normally turn.
 
 Table 8–9: Turning Undead
 
-| Turning Check | Most Powerful Undead |
+| Check | Most Powerful Undead |
 | --- | --- |
-| Result | Affected (Maximum Hit Dice) |
-| 0 or lower | Cleric’s level – 4 |
+| Result<br>or lower | Affected (Maximum Hit Dice)<br>Cleric’s level – 4 |
 | 1–3 | Cleric’s level – 3 |
 | 4–6 | Cleric’s level – 2 |
 | 7–9 | Cleric’s level – 1 |
 | 10–12 | Cleric’s level |
 | 13–15 | Cleric’s level + 1 |
 | 16–18 | Cleric’s level + 2 |
-| 19–21 | Cleric’s level + 3 |
-| 22 or higher | Cleric’s level + 4 |
+| 19–21<br>or higher | Cleric’s level + 3<br>Cleric’s level + 4 |
+| Turning<br>the cleric, and his friends confront seven human zombies led<br>a wight. Calling on the power of Pelor, Jozan raises his sun disk<br>attempts to drive the undead away. | Works |
 
-## How Turning Works
+First, he makes a turning check (1d20 + Cha modifier) to see what most powerful undead creature is that he can turn in this action. result is 9, so he can only turn undead that have fewer Hit Dice he has levels. Jozan is 3rd level, so on this attempt, he can turn with 2 Hit Dice (such as human zombies) or 1 Hit Die as human skeletons) but nothing with more than 2 Hit Dice as the wight, which has 4 HD). He does not have twice as levels as either the zombies or wight, so he will not destroy of them. Next, he rolls his turning damage (2d6 + Jozan’s level + Cha modto see how many total Hit Dice of creatures he can turn. His is 11, enough to turn the five closest zombies (accounting for HD out of the maximum of 11). The remaining two zombies and wight are unaffected. On Jozan’s next turn, he attempts to turn undead again. This time, turning check result is 21—enough to turn undead creatures of to 6 HD (his level + 3). His turning damage roll is only 7, though, he can only turn 7 HD worth of creatures. He turns the two undead (the remaining 2 HD zombies), but the remaining 3 worth of turning isn’t enough to turn the 4-HD wight.
 
-Jozan, the cleric, and his friends confront seven human zombies led by a wight. Calling on the power of Pelor, Jozan raises his sun disk and attempts to drive the undead away.
+Clerics and Undead clerics channel negative energy to rebuke (awe) or command undead rather than channeling positive energy to turn or them. An evil cleric makes the equivalent of a turning Undead that would be turned are rebuked instead, and those would be destroyed are commanded.
 
-First, he makes a turning check (1d20 + Cha modifier) to see what the most powerful undead creature is that he can turn in this action. His result is 9, so he can only turn undead that have fewer Hit Dice than he has levels. Jozan is 3rd level, so on this attempt, he can turn creatures with 2 Hit Dice (such as human zombies) or 1 Hit Die (such as human skeletons) but nothing with more than 2 Hit Dice (such as the wight, which has 4 HD). He does not have twice as many levels as either the zombies or wight, so he will not destroy any of them.
+Rebuked: A rebuked undead creature cowers as if in awe (attack against the creature get a +2 bonus). The effect lasts 10 rounds.
 
-Next, he rolls his turning damage (2d6 + Jozan’s level + Cha modifier) to see how many total Hit Dice of creatures he can turn. His result is 11, enough to turn the five closest zombies (accounting for 10 HD out of the maximum of 11). The remaining two zombies and the wight are unaffected.
+Commanded: A commanded undead creature is under the control of the evil cleric. The cleric must take a standard to give mental orders to a commanded undead. At any one the cleric may command any number of undead whose total Dice do not exceed his level. He may voluntarily relinquish on any commanded undead creature or creatures in order command new ones.
 
-On Jozan’s next turn, he attempts to turn undead again. This time, his turning check result is 21—enough to turn undead creatures of up to 6 HD (his level + 3). His turning damage roll is only 7, though, so he can only turn 7 HD worth of creatures. He turns the two nearest undead (the remaining 2 HD zombies), but the remaining 3 HD worth of turning isn’t enough to turn the 4-HD wight.
+Dispelling Turning: An evil cleric may channel negative energy dispel a good cleric’s turning effect. The evil cleric makes a check as if attempting to rebuke the undead. If the turning result is equal to or greater than the turning check result that good cleric scored when turning the undead, then the undead no longer turned. The evil cleric rolls turning damage of 2d6 + level + Charisma modifier to see how many Hit Dice worth of he can affect in this way (as if he were rebuking them).
 
-Evil Clerics and Undead Evil clerics channel negative energy to rebuke (awe) or command (control) undead rather than channeling positive energy to turn or destroy them. An evil cleric makes the equivalent of a turning check. Undead that would be turned are rebuked instead, and those that would be destroyed are commanded.
-
-Rebuked: A rebuked undead creature cowers as if in awe (attack rolls against the creature get a +2 bonus). The effect lasts 10 rounds.
-
-Commanded: A commanded undead creature is under the mental control of the evil cleric. The cleric must take a standard action to give mental orders to a commanded undead. At any one time, the cleric may command any number of undead whose total Hit Dice do not exceed his level. He may voluntarily relinquish command on any commanded undead creature or creatures in order to command new ones.
-
-Dispelling Turning: An evil cleric may channel negative energy to dispel a good cleric’s turning effect. The evil cleric makes a turning check as if attempting to rebuke the undead. If the turning check result is equal to or greater than the turning check result that the good cleric scored when turning the undead, then the undead are no longer turned. The evil cleric rolls turning damage of 2d6 + cleric level + Charisma modifier to see how many Hit Dice worth of undead he can affect in this way (as if he were rebuking them).
-
-Bolstering Undead: An evil cleric may also bolster undead creatures against turning in advance. He makes a turning check as if attempting to rebuke the undead, but the Hit Dice result on Table 8–9: Turning Undead becomes the undead creatures’ effective Hit Dice as far as turning is concerned (provided the result is higher than the creatures’ actual Hit Dice). The bolstering lasts 10 rounds. An evil undead cleric can bolster himself in this manner.
+Bolstering Undead: An evil cleric may also bolster undead against turning in advance. He makes a turning check as if to rebuke the undead, but the Hit Dice result on Table Turning Undead becomes the undead creatures’ effective Hit as far as turning is concerned (provided the result is higher the creatures’ actual Hit Dice). The bolstering lasts 10 rounds. An evil undead cleric can bolster himself in this manner.
 
 Neutral Clerics and Undead A cleric of neutral alignment can either turn undead but not rebuke them, or rebuke undead but not turn them. See Turn or Rebuke Undead, page 33, for more information.
 
@@ -11741,17 +11730,21 @@ Good Domain Spells
 
 6 Blade Barrier: Wall of blades deals 1d6/level damage.
 
-7 Holy Word F: Kills, paralyzes, slows, or deafens nongood subjects.
+| 7 Holy<br>subjects. | F: Kills, paralyzes, slows, or deafens nongood |
+| --- | --- |
+| 8 | to AC, +4 resistance, and SR 25 against evil spells. |
+| 9 | Monster IX*: Calls extraplanar creature to fight for |
+| *Cast | only. |
 
-8 Holy Aura: +4 to AC, +4 resistance, and SR 25 against evil spells.
+|  | Word |
+| --- | --- |
+| Holy Aura: Summon you. as a | +4 good spell DOMAIN |
+| Deity: | Pelor. |
+| Granted Power: |  |
 
-9 Summon Monster IX*: Calls extraplanar creature to fight for you. *Cast as a good spell only.
+## HEALING
 
-## HEALING DOMAIN
-
-Deity: Pelor.
-
-Granted Power: You cast healing spells at +1 caster level.
+You cast healing spells at +1 caster level.
 
 Healing Domain Spells
 
@@ -13309,7 +13302,8 @@ Create Undead M: Create shadows, wraiths, spec- Meteor Swarm: Four exploding sph
 
 |  | Greater |
 | --- | --- |
-| Horrid Wilting: Symbol | of |
+| Horrid Wilting: |  |
+| Symbol | of |
 | Iron Body: |  |
 | Polymorph thing | else. |
 
@@ -27290,29 +27284,35 @@ nonintelligent: Lacking an Intelligence score. Mind-affecting spells do not affe
 
 nonlethal damage: Damage typically resulting from an unarmed attack, an armed attack delivered with intent to subdue, a forced march, or a debilitating condition such as heat or starvation.
 
-nonplayer character (NPC): A character controlled by the Dungeon Master rather than by one of the other players in a game session, as opposed to a player character.
+nonplayer (NPC): A character controlled by the Dungeon Master rather than by one of the other players in a game session, as opposed to a player character. weaker or less dexterous hand (usually the with the off hand incurs a –4 penalty on the bonus off
 
-off hand: A character’s weaker or less dexterous hand (usually the left). An attack made with the off hand incurs a –4 penalty on the attack roll. In addition, only one-half of a character’s Strength bonus may be added to the damage dealt with a weapon held in the off hand.
+|  | character |
+| --- | --- |
+| off hand: A left). An attack attack roll. may be hand. | character’s made In addition, added to the |
+| one-handed weapon: as a longsword, in the object one a Medium | often other hand. size category longsword |
+| orison: A divine | 0-level |
+| Outer Plane: beings beings, Planes associated | One of several go after such as typically exhibit with |
+| overlap: Coexist on the same instead, | with another target. Bonuses such that only |
+| paladin (Pal): justice and destroyers | A class made of |
+| panicked: A at top speed it encounters, In addition, skill checks, cowers in combat. spells, are the only | panicked from the along the creature and and does not A panicked to flee; indeed, way to escape. |
+| paralyzed: hold person Strength scores A winged paralyzed can’t occupied by a paralyzed | Frozen in place spell. A paralyzed of 0 and creature cannot swim and may by a paralyzed creature, |
+| party: A group | of adventurers. |
+| petrified: Turned If are joined Otherwise, hit point | to stone. a petrified with the loss and/or |
+| pinned: Held | immobile |
 
-one-handed weapon: A weapon designed for use in one hand, such as a longsword, often either along with a shield or a light weapon in the other hand. A one-handed weapon is considered to be an object one size category smaller than its designated wielder (for example, a Medium longsword is a Small object).
+A weapon designed for use in one hand, such weapon A one-handed weapon is considered to be an example, spell.
 
-orison: A divine 0-level spell.
+mortal death. These planes are the homes of powerful demons, devils, and deities. Individual Outer the traits of one or two specific alignments the beings who control them.
 
-Outer Plane: One of several planes of existence where spirits of mortal beings go after death. These planes are the homes of powerful beings, such as demons, devils, and deities. Individual Outer Planes typically exhibit the traits of one or two specific alignments associated with the beings who control them.
+or that do not stack with each other overlap
 
-overlap: Coexist with another effect or modifier in the same area or on the same target. Bonuses that do not stack with each other overlap instead, such that only the largest bonus provides its benefit.
+of evil, with an array of divine powers. creature must drop anything it holds and flee dangers actions. takes a –2 morale penalty on saving throws, ability checks. If cornered, a panicked creature action creature can use special abilities, including the creature must use such means if they
 
-paladin (Pal): A class made up of characters who are champions of justice and destroyers of evil, with an array of divine powers.
+the character has effective Dexterity and actions. becomes swimmer space creature—ally or not. Each square occupied however, counts as 2 squares.
 
-panicked: A panicked creature must drop anything it holds and flee at top speed from the source of its fear, as well as any other dangers it encounters, along a random path. It can’t take any other actions. In addition, the creature takes a –2 morale penalty on saving throws, skill checks, and ability checks. If cornered, a panicked creature cowers and does not attack, typically using the total defense action in combat. A panicked creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape.
+unconscious. character cracks or breaks, but the broken pieces the body as it returns to flesh, he is unharmed. manent
 
-paralyzed: Frozen in place and unable to move or act, such as by the hold person spell. A paralyzed character has effective Dexterity and Strength scores of 0 and is helpless, but can take purely mental actions. A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A paralyzed swimmer can’t swim and may drown. A creature can move through a space occupied by a paralyzed creature—ally or not. Each square occupied by a paralyzed creature, however, counts as 2 squares.
-
-party: A group of adventurers.
-
-petrified: Turned to stone. Petrified characters are considered unconscious. If a petrified character cracks or breaks, but the broken pieces are joined with the body as it returns to flesh, he is unharmed. Otherwise, the DM must assign some amount of permanent hit point loss and/or debilitation.
-
-pinned: Held immobile (but not helpless) in a grapple.
+(but not helpless) in a grapple.
 
 plane of existence: One of many dimensions that may be accessed by spells, spell-like abilities, magic items, or specific creatures. These planes include (but are not limited to) the Astral Plane, the Ethereal Plane, the Inner Planes, the Outer Planes, the Plane of Shadow, and various other realities. The “normal” world is part of the Material Plane.
 
@@ -27357,6 +27357,30 @@ ranger (Rgr): A class made up of characters who are particularly skilled at adve
 ray: A beam created by a spell. The caster must succeed on a ranged touch attack to hit with a ray.
 
 reach weapon: A long melee weapon, or one that has a long haft. Reach weapons allow the user to threaten or strike at opponents 10
+
+only one-half of a character’s Strength damage dealt with a weapon held in the
+
+either along with a shield or a light
+
+smaller than its designated wielder (for is a Small object).
+
+planes of existence where spirits of
+
+effect or modifier in the same area
+
+the largest bonus provides its benefit. up of characters who are champions
+
+source of its fear, as well as any other a random path. It can’t take any other
+
+attack, typically using the total defense
+
+and unable to move or act, such as by
+
+is helpless, but can take purely mental flying in the air at the time that it flap its wings and falls. A paralyzed drown. A creature can move through a
+
+Petrified characters are considered
+
+DM must assign some amount of perdebilitation.
 
 feet away with a melee attack roll. Most such weapons cannot be used to attack adjacent foes, however.
 
@@ -28155,8 +28179,7 @@ Penny Williams joined the roleplaying game industry as game questions expert for
 [^p64-1]: An Intimidate check is opposed by the target’s level check, not a skill check. See the Intimidate skill description, page 76, for more information.
 [^p66-1]: See page 165 for information on breaking down doors and smashing objects.
 [^p67-1]: Add modifiers from Narrow Surface Modifiers, below, as appropriate.
-[^p67-2]: Only if running or charging. Failure by 4 or less means the character can’t run or charge, but may otherwise act normally. Narrow Surface Modifiers
-[^p67-1-2]: Add the appropriate modifier to the Balance DC of a narrow surface. These modifiers stack.
+[^p67-2]: Only if running or charging. Failure by 4 or less means the character can’t run or charge, but may otherwise act normally. Narrow Surface Modifiers DC Modifier1
 [^p69-1]: These modifiers are cumulative; use any that apply.
 [^p71-1]: You must be a spellcaster to craft any of these items.
 [^p71-2]: Chapter 3 of the Dungeon Master’s Guide contains a set of rules for how to construct traps.
@@ -28169,12 +28192,8 @@ Penny Williams joined the roleplaying game industry as game questions expert for
 [^p77-2]: Requires a 20-foot running start. Without a running start, double the DC.
 [^p78-1]: If you beat the DC by 10 or more, you can make out what’s being said, assuming that you understand the language.
 [^p80-1]: Armor check penalty applies.
-[^p81-1]: Dwarves (even if they are not rogues) can use Search to find traps built into or out of stone.
-[^p81-2]: A successful Search check can find a footprint or similar sign of a creature’s passage, but it won’t let you find or follow a trail. See the Track feat for the appropriate DC.
 [^p84-1]: You can’t take 10 on a Swim check in stormy water, even if you aren’t otherwise being threatened or distracted.
 [^p84-1-2]: Tumbling is impossible in a deep bog.
-[^p101-1]: For a group of mixed sizes, apply only the modifier for the largest size category.
-[^p101-2]: Apply only the largest modifier from this category.
 [^p109-1]: At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
 [^p109-2]: At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.
 [^p109-3]: At venerable age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.

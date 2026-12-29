@@ -1,4 +1,18 @@
+Spell
+
+For Player Characters Creatable Creatures
+
+Mounts/Companion Creatures
+
+Race
+
+Summonable Creatures
+
 1 Requires a summon monster spell.
+
+2 Requires a summon monster or summon nature’s ally spell.
+
+Items
 
 | MONSTERS BY CR |  | Monster | CR |
 | --- | --- | --- | --- |

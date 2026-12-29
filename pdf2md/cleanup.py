@@ -145,6 +145,13 @@ def _is_contents_heading(line: Line) -> bool:
     rest = words[idx + 1:]
     if not rest:
         return True
+    # A column-scale gap after the heading words means what follows is a
+    # different column's text (the Update Booklet's contents page shares
+    # its top line with the article heading beside it), not the merged
+    # first entry the checks below are about: the heading stands alone.
+    head_word, next_word = line.words[idx], line.words[idx + 1]
+    if next_word.x0 - head_word.x1 > max(3.0 * line.size, 24.0):
+        return True
     rest_text = " ".join(rest)
     return len(rest) <= 3 or bool(
         LEADER_RE.search(rest_text) or ENTRY_TAIL_RE.search(rest_text)
@@ -271,10 +278,14 @@ def strip_contents(
                         # prose lines as entries, so the page-wide sweep
                         # demands a dot leader or a page-reference tail.
                         text_k = render_line(ln).strip()
+                        # A short leftover line is a page reference only when
+                        # it carries one: "30" or "(12)" yes, "No." or
+                        # "popular product." (a narrow column's real sentence
+                        # fragment) no.
                         entry_like = (
                             bool(LEADER_RE.search(text_k) or LEADER_TAIL_RE.search(text_k))
                             or bool(ENTRY_TAIL_RE.search(text_k))
-                            or len(ln.words) <= 3
+                            or (len(ln.words) <= 3 and any(ch.isdigit() for ch in text_k))
                         )
                     else:
                         entry_like = _is_entry(ln) or len(ln.words) <= 3
@@ -320,7 +331,20 @@ def _block(lines, start, group_of, body) -> tuple[int, list[int], int]:
                 else:
                     break
         elif words <= 3 or entry:
-            members.append(j)  # page-number or wrapped fragments in another column
+            # A cross-column line joins the block only as a *fragment* of an
+            # entry: short and digit/leader-bearing (a split page number like
+            # "3" or "Hells . . . 157"). Without the digit requirement this
+            # sweep eats neighbouring-column prose whose lines happen to read
+            # entry-like ("No.", or a seven-word section title that ends in a
+            # capitalised word), which is content, not a page reference.
+            text_j = render_line(ln)
+            strong = bool(
+                LEADER_RE.search(text_j)
+                or LEADER_TAIL_RE.search(text_j)
+                or ENTRY_TAIL_RE.search(text_j)
+            )
+            if strong or (words <= 3 and any(ch.isdigit() for ch in text_j)):
+                members.append(j)
         # Other lines in other columns (headings, prose) are kept and the
         # scan continues past them.
     # Lines are sorted column by column, so page-number fragments from another

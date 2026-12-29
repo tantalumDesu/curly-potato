@@ -1,3 +1,5 @@
+Keeping Track of Readied
+
 times called the Iron Dragon. It was I who defeated the High Inquisitor of Tiamat in the Dragonskull Temple. It was I who slew the demon Varrash-Kral in the Ebon Tower. And it was my comrades and I who excised the mind flayer infestation from Darkvale three years ago, though two of my friends died horribly in the process. Such are my deeds.
 
 I have wandered the world for twenty years, studying the Sublime Way and searching for my own true measure as a warrior and as a person. I like to think that I am a little wiser now than when I started, but I must leave that judgment to others. I spend my days teaching now, that I may honor the path I have followed my whole life.
@@ -2086,20 +2088,11 @@ Set
 
 Shadow Death in the Dark: Strike—Deal +15d6 damage
 
-| Stone | Ancient Hammer: Strike—Deal |
-| --- | --- |
-|  | +12d6 damage, overcome DR and hardness.<br>deals +6d6<br>backward. |
-| Tiger | Strike—Attack deals 1d8<br>speed has –10 penalty.<br>of opportunity |
+Stone
 
-|  | Mountain |
-| --- | --- |
-| Colossus Strike: damage, knocks | Strike—Strike opponent |
-| Hamstring Attack: Dexterity | damage, foe’s |
-| Prey on the Weak: with each | Stance—Attack foe that drops. |
-| Swooping Dragon Strike: foe, deal +10d6 | damage, |
-| Clarion Call: within 60 | Boost—If ft. can make |
+Tiger
 
-White you drop a foe, allies
+White
 
 ## 8TH LEVEL
 
@@ -2170,7 +2163,9 @@ One With Shadow: Counter—Become incoragainst weakened foe. poreal for 1 round.
 
 Adamantine Bones: Strike—Gain DR
 
-Scything Blade: Boost—Strike one foe, free attack against another one. 20/adamantine.
+Scything Blade: Boost—Strike one foe, free attack against another one.
+
+20/adamantine.
 
 Earthstrike Quake: Strike—Local quake knocks
 
@@ -2182,15 +2177,25 @@ Shadow Blink: Teleport 50 ft. through shadows
 
 Girallon Windmill Flesh Rip: Boost—Gain as swift action. ability to rend with successful attacks.
 
-Raging Mongoose: Boost—Make two extra attacks with each weapon carried (max four extra attacks).
+Ancient Mountain Hammer: Strike—Deal
 
-Wolf Pack Tactics: Stance—Free 5-ft. step with each successful attack.
+Raging Mongoose: Boost—Make two extra +12d6 damage, overcome DR and hardness. attacks with each weapon carried (max four
 
-Swarm Tactics: Stance—Allies gain +5 on attacks against enemy adjacent to you.
+Colossus Strike: Strike—Strike deals +6d6 extra attacks). damage, knocks opponent backward.
 
-White Raven Hammer: Strike—Deal +6d6 Strike—Jump over damage, stun opponent. stun.
+Wolf Pack Tactics: Stance—Free 5-ft. step with
 
-free attack or take move action.
+Hamstring Attack: Strike—Attack deals 1d8 each successful attack. Dexterity damage, foe’s speed has –10 penalty.
+
+Swarm Tactics: Stance—Allies gain +5 on attacks
+
+Prey on the Weak: Stance—Attack of opportunity against enemy adjacent to you. with each foe that drops.
+
+White Raven Hammer: Strike—Deal +6d6
+
+Swooping Dragon Strike: Strike—Jump over damage, stun opponent. foe, deal +10d6 damage, stun.
+
+Clarion Call: Boost—If you drop a foe, allies within 60 ft. can make free attack or take move action.
 
 Swarming Assault: Strike—Allies make free attacks against a foe you strike.
 
@@ -7925,15 +7930,7 @@ Supernal Clarity Wielder Requirements Base attack bonus +3 Weapon Proficiency (r
 
 All the following are legacy abilities of Supernal Clarity.
 
-Intimidating Strike (Ex): When you first unlock the legacy of Supernal Clarity, you gain a fragment of knowledge from the Diamond Mind discipline. At 5th level, you can use the sapphire nightmare blade maneuver (see page 65) five times per day, as if you knew it. If you already know sapphire nightmare strike, you gain a +2 bonus on your Concentration check made while using the maneuver.
-
-Diamond Strike (Su): Beginning at 7th level, you gain a small fraction of the insight shared by all Supernal Clarity’s previous wielders. You gain a +1 insight bonus on any attack roll made as part of a Diamond Mind strike delivered with Supernal Clarity.
-
-Psychic Poise (Su): Supernal Clarity hones your mental clarity to such an extent that it can actually guide your physical movements. At 8th level, you can choose to make a Concentration check in place of a Balance check three times per day. You must make this choice before attempting the check.
-
-Haste (Su): Beginning at 11th level, you can tap into the inherent speed held within Supernal Clarity. You can use haste (self only) for 1 round as a swift action. This ability is usable up to five times per day. Caster level 10th.
-
-Uncanny Dodge (Ex): As a wielder of Supernal Clarity, you learn to be ready for battle at all times. Beginning at 13th level, you cannot be caught flatfooted, and you react to danger before your senses would normally allow you to do so. See the barbarian class feature (PH 26).
+Intimidating Strike (Ex): When you first unlock the legacy of Supernal Clarity, you gain a fragment of knowledge from the Diamond Mind discipline. At 5th level, you can use the sapphire nightmare blade maneuver (see page 65) five times per day, as if you knew it. If you already know sapphire nightmare strike, you gain a +2 bonus on your Concentration check made while would normally allow you to do so. See the barbarian class feature (PH 26).
 
 Freedom of Movement (Sp): Losing control of his own body is every warrior’s worst nightmare, but Supernal Clarity grants you respite from that fear. Starting at 16th level, you can cast freedom of movement on yourself once per day as an immediate action. This ability functions as the spell, except that the duration is 1 minute. Caster level 10th.
 
@@ -7949,9 +7946,27 @@ Omen: Each time the wielder draws Kamate, he hears a faint voice that sounds lik
 
 ## HISTORY
 
-Hobgoblins claim that Kamate (which means “It is death” in Goblin), was the first sword ever created, forged before either the elves or the dwarves had learned the secrets of weaponcrafting. Elf and dwarf swordsmiths scoff at such claims, but the weapon’s great age is readily apparent to any viewer. (DC 15)
+Hobgoblins claim that Kamate (which means “It is death” in Goblin), was the first sword ever created, forged before either the elves or the dwarves had learned the secrets of weaponcrafting. Elf and dwarf swordsmiths scoff at such claims, but the weapon’s great age is readily apparent to any viewer. ( )
 
-Untold centuries ago, when humanoids still lived a primitive existence in the wild, a small hobgoblin tribe sought shelter from a great thunderstorm. That night, a powerful bolt of lightning sundered a mighty oak tree standing outside the cavern in which they slept. Not only did this event destroy the tree, but it also melted the very stones encircling it. The hobgoblin chieftain, whose name has been lost from memory, reasoned that if fire from the sky could reshape stone, then it could also shape metal—a concept not yet known to his people. Thus, the destruction of the tree gave birth (or so the legend says) to primitive metallurgy. Upon seeing the first blade so crafted, the chief wondered aloud what he had created. The tribe’s adept answered simply, “It is death.” Since that day, that first blade, Kamate, has been passed down through the generations of hobgoblins. (DC 18; The First Forge)
+|  | DC 15 |
+| --- | --- |
+| Diamond Strike (Su): Beginning at 7th level, gain a small fraction of the insight shared by Supernal Clarity ’s previous wielders. You gain insight bonus on any attack roll made as part a Diamond Mind strike delivered with Supernal . a primitive tribe sought night, a powerful oak tree standing slept. Not only also melted | existence in the wild, a small hobgoblin shelter from a great thunderstorm. That bolt of lightning sundered a mighty outside the cavern in which they did this event destroy the tree, but it the very stones encircling it. The hobgob- |
+| Psychic Poise (Su): Supernal Clarity hones your clarity to such an extent that it can actually your physical movements. At 8th level, you can to make a Concentration check in place of a check three times per day. You must make choice before attempting the check. lin chieftain, reasoned that stone, then it yet known to tree gave birth metallurgy. | whose name has been lost from memory, if fire from the sky could reshape could also shape metal—a concept not his people. Thus, the destruction of the (or so the legend says) to primitive Upon seeing the first blade so crafted, |
+| Haste (Su): Beginning at 11th level, you can tap the inherent speed held within Supernal Clarity . the chief wondered tribe’s adept | aloud what he had created. The answered simply, “It is death.” Since that |
+
+using the maneuver.
+
+you all a +1 of Clarity
+
+mental guide choose Balance this
+
+into You can use haste (self only) for 1 round as a swift action. This ability is usable up to five times per day. Caster level 10th.
+
+Uncanny Dodge (Ex): As a wielder of Supernal Clarity, you learn to be ready for battle at all times. Beginning at 13th level, you cannot be caught flatfooted, and you react to danger before your senses
+
+Untold centuries ago, when humanoids still lived
+
+day, that first blade, Kamate, has been passed down through the generations of hobgoblins. (DC 18; The First Forge)
 
 One of the earliest wielders of Kamate, a hobgoblin named Kuyibet, once fled from a horde of angry dwarf warriors bent on his destruction. Pursued day and night Kamate up steep cliffs and winding mountain pathways, the
 

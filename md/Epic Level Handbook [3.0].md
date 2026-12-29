@@ -777,13 +777,13 @@ Also, consult the epic paths for your other class or classes for alternative opt
 
 Hit Die: d10.
 
-Skill Points at Each Additional Level: 2 + Int modifier.
+Skill Level: 2 + Int modifier. equal to his class level. per day does not increase his class level to commands undead
 
-Spells: The blackguard’s caster level is equal to his class level. The blackguard’s number of spells per day does not increase after 10th level.
-
-Smite Good: The epic blackguard adds his class level to damage with any smite good attack, as normal.
-
-Command Undead: The blackguard commands undead as a cleric of two levels lower, as normal.
+|  | Points at Each Additional |
+| --- | --- |
+| Spells: The | The blackguard’s caster level is blackguard’s number of spells after 10th level. |
+| Smite Good: damage | The epic blackguard adds with any smite good attack, as normal. |
+| Command Undead: as a | The blackguard cleric of two levels lower, as normal. |
 
 Sneak Attack: The epic blackguard’s sneak attack damage increases by +1d6 every three levels after 10th
 
@@ -867,15 +867,22 @@ Also, consult the epic paths for your other class or classes for alternative opt
 
 Hit Die: d4.
 
-Skill Points at Each Additional Level: 4 + Int modifier.
+Skill Level: 4 + Int modifier.
 
-Spells: The epic loremaster’s caster level increases by 1 for each new loremancer level she attains. If she has more than one spellcasting class, she must decide, which class receives the increase in caster level. The epic loremancer’s number of spells per day (and number of spells known, if applicable) does not automatically increase after 10th level.
+|  | Points at Each Additional |
+| --- | --- |
+| Spells: each one class epic day (and applicable) | The epic loremaster’s caster level new loremancer level she attains. spellcasting class, she must decide, receives the increase in caster level. loremancer’s number of spells number of spells known, does not automatically after 10th level. |
+| Secret: after is the you secret Remember select | The loremaster gain additional 10th level, because a built-in limit number that can be gained, can choose a lore instead of a bonus that you the same secret twice. |
+| Lore: level all lore | Add the loremaster’s + Intelligence modifier checks, as normal. |
+| Bonus Feats: (selected | The epic loremaster gains from the list of epic loremaster |
 
-Secret: The loremaster doesn’t gain additional secrets after 10th level, because there is a built-in limit to the number of secrets that can be gained, but you can choose a lore master secret instead of a bonus feat. Remember that you can’t select the same secret twice.
+for If she has more than which The per if increase
 
-Lore: Add the loremaster’s class level + Intelligence modifier to all lore checks, as normal.
+doesn’t secrets there to of secrets but master feat. can’t
 
-Bonus Feats: The epic loremaster gains a bonus feat (selected from the list of epic loremaster feats) every three levels after 10th.
+class to
+
+feat feats) every three levels after 10th.
 
 Epic Loremaster Bonus Feat list: Augmented Alchemy, Automatic Quicken Spell, Automatic Silent Spell, Automatic Still Spell, Craft Epic Magic Arms and Armor, Craft Epic Rod, Craft Epic Staff, Craft Epic Wondrous Item, Efficient Item Creation, Enhance Epic Spell Penetration, Epic Spellcasting, Forge Epic Ring, Ignore Material Combat Casting, Improved Heighten magic, Improved Spell Capacity, Intensify Spell, Master Staff, Master Wand, Multispell, Permanent Ema-
 
@@ -924,6 +931,10 @@ Summon Shadow: Every three levels after 9th (12th, 15th, and so on), the shadowd
 Shadow Jump: The total distance of a shadowdancer’s shadow jump doubles every two levels after 10th (12th, 14th, and so on).
 
 Bonus Feats: The epic shadowdancer gains a bonus feat (selected from the list of epic shadowdancer feats) every three levels after 20th.
+
+increases by 1
+
+a bonus
 
 Spell, Epic Spell Focus,
 
@@ -1655,17 +1666,25 @@ Skill Points at Each Level: 2 + Int modifier.
 
 Class Features The following are class features of the Union Sentinel prestige class.
 
-Weapon and Armor Proficiency: Union Sentinels are proficient with all simple and martial weapons, all armor, and all shields.
+Weapon are proficient with all simple and martial weapons, all armor, and all shields.
 
-Sending (Sp): At 1st level, the Union Sentinel gains the use of the sending spell as a spell-like ability once per day, plus one additional time per day every seven levels thereafter (8th, 15th, 22nd, and so on). Union Sentinels normally use sending to contact their superiors if their patrol meets a threat they can't handle. This ability functions as the spell cast by a 15th-level caster.
+|  | and |
+| --- | --- |
+| Sending (Sp): of the sending one additional (8th, 15th, use sending a threat spell cast | At they by a |
+| Shield of the use per day, thereafter normally in the a 15th-level | Law of plus streets. caster. |
+| Freedom (Sp): use of the plus one (8th, as the spell | freedom additional cast |
+| Knock (Sp): of the knock one additional (6th, 10th, spell cast | At by a |
+| Dimensional Anchor gains | the |
 
-Shield of Law (Sp): At 1st level, the Union Sentinel gains the use of the shield of law spell as a spell-like ability once per day, plus one additional time per day every three levels thereafter (4th, 7th, 10th, and so on). Union Sentinels normally use shield of law prior to confronting a threat in the streets. This ability functions as the spell cast by a 15th-level caster.
+use plus time per day every seven levels thereafter mally meets can't handle. This ability functions as the 15th-level caster.
 
-Freedom (Sp): At 2nd level, the Union Sentinel gains the use of the freedom spell as a spell-like ability once per day, plus one additional time per day every six levels thereafter (8th, 14th, 20th, and so on). This ability functions as the spell cast by an 18th-level caster.
+(Sp): At 1st level, the Union Sentinel gains the shield of law spell as a spell-like ability once levels tinels threat This ability functions as the spell cast by
 
-Knock (Sp): At 2nd level, the Union Sentinel gains the use of the knock spell as a spell-like ability once per day, plus one additional time per day every four levels thereafter (6th, 10th, 14th, and so on). This ability functions as the spell cast by a 15th-level caster.
+At 2nd level, the Union Sentinel gains the spell as a spell-like ability once per day, time per day every six levels thereafter 14th, 20th, and so on). This ability functions by an 18th-level caster.
 
-Dimensional Anchor (Sp): At 3rd level, the Union Sentinel gains the use of the dimensional anchor spell as a spell-like ability once per day, plus one additional time per day every three levels thereafter (6th, 9th, 12th, and so on). This ability functions as the spell cast by a 15thlevel caster.
+2nd level, the Union Sentinel gains the use plus time per day every four levels thereafter 14th, and so on). This ability functions as the 15th-level caster.
+
+tinel use of the dimensional anchor spell as a spell-like ability once per day, plus one additional time per day every three levels thereafter (6th, 9th, 12th, and so on). This ability functions as the spell cast by a 15thlevel caster.
 
 Portal Guardian (Su): A 4th-level Union Sentinel can become a portal guardian once per day, plus one additional time per day every six levels thereafter (10th, 16th 22nd, and so on). The Union Sentinel must position himself within 5 feet of a portal or gate, and while he remains, the portal cannot be activated from either side by any means. The Union Sentinel can defend himself and use any of his other abilities normally, as long as he remains adjacent to the blocked portal. This ability only functions against portals and the gate spell, not against creatures with other spell-like or supernatural interplanar traveling abilities.
 
@@ -1701,6 +1720,18 @@ In the DUNGEON MASTER's Guide, Table 2–25 notes that no additional effects are
 All epic characters should automatically qualify for the “reputation of special power” Leadership modifier as noted on Table 2–26 in the DUNGEON MASTER's Guide, and most also qualify for the “reputation of great prestige” modifier as well.
 
 Table 1–34: Example Special Epic Cohorts presents some powerful creatures that make good cohorts for epic characters.
+
+Armor Proficiency: Union Sentinels
+
+1st level, the Union Sentinel gains the spell as a spell-like ability once per day,
+
+22nd, and so on). Union Sentinels norto contact their superiors if their patrol
+
+one additional time per day every three (4th, 7th, 10th, and so on). Union Senuse shield of law prior to confronting a
+
+spell as a spell-like ability once per day,
+
+(Sp): At 3rd level, the Union Sen-
 
 TABLE 1–33: EPIC LEADERSHIP
 
@@ -4017,54 +4048,7 @@ VARIANT: SPELLCRAFT KEY ABILITY Before the Epic Level Handbook introduced epic s
 
 greater than 20 + the spellcaster’s Spellcraft modifier. Epic spells with DCs higher than 10 + the spellcaster’s Spellcraft modifier are risky; a caster can take 10 when casting an epic spell, but she can’t take 20. When routinely casting epic spells, most spellcasters take 10 on their Spellcraft checks.
 
-Epic Spell Levels: Epic spells have no fixed level. However, for purposes of Concentration checks, spell resistance, and other possible situations where spell level is important, epic spells are all treated as if they were loth-level spells.
-
-Metamagic, Items, and Epic Spells: Metamagic feats and other epic feats that manipulate normal spells cannot be used with epic spells.
-
-You can’t craft a magic item that casts an epic spell, regardless of whether the item is activated with spell completion, a spell trigger, a command word, or simple use, Only major artifacts, which are beyond the means of even epic characters to create, can possibly contain magic of this power.
-
-The saving throw against your epic spell has a DC of 20 + your relevant ability score modifier. It’s possible to develop epic spells that have even higher DCs, however, by applying the relevant factor.
-
-# EPIC SPELLS
-
-Several dozen epic spells developed by epic spellcasters ate presented here. Your epic character can personally develop these spells if desired for his or her own arsenal of wondrous magic.
-
-EPIC SPELLS BY SPELLCRAFT DC
-
-<table>
-<tr>
-<td>27</td>
-<td>Peripety. Ranged attacks against you are reflected<br>back on your attacker.</td>
-</tr>
-<tr>
-<td>27</td>
-<td>Ruin. Object or target takes 20d6 damage.</td>
-</tr>
-<tr>
-<td>29</td>
-<td>Dreamscape. You physically travel the region of<br>dreams.</td>
-</tr>
-<tr>
-<td>35</td>
-<td>Mummy Dust. Create two Large 18 HD mummies.</td>
-</tr>
-<tr>
-<td>38</td>
-<td>Dragon Knight (ritual). An adult red dragon<br>appears and attacks your enemies.</td>
-</tr>
-</table>
-
-EPIC SPELL FORMULAS AND CALCULATIONS The following formulas are important to epic spellcasters.
-
-Epic Spells Per Day: Knowledge (arcana), Knowledge (religion), or Knowledge (nature) ranks ÷ 10 (round down).
-
-To Cast an Epic Spell: Spellcraft check (DC = epic spell’s Spellcraft DC).
-
-Level of an Epic Spell: Epic spells are considered 10th level for the purpose of Concentration checks, spell resistance, and other determinations.
-
-Saving Throw for an Epic Spell: DC = 20 + key ability modifier.
-
-DISPELLING, EPIC SPELLS, AND ANTIMAGIC FIELD A lucky nonepic spellcaster casting greater dispelling might be able to dispel an epic spell. The game mechanics do not change, and epic spells do not occupy any privileged position allowing them to resist being dispelled other than their presumably high caster level. Likewise, epic spells using the dispel seed (see the Seed Descriptions section below) can dispel nonepic spells. Such epic spells use the same game mechanic: The check to dispel is 1d20 + a specified number (usually dispeller’s level), and the DC is 11 + the spellcaster’s level.
+Epic Spell Levels: Epic spells have no fixed level. However, for purposes of Concentration checks, spell resistance, and other possible situations where spell level
 
 <table>
 <tr>
@@ -4089,83 +4073,47 @@ DISPELLING, EPIC SPELLS, AND ANTIMAGIC FIELD A lucky nonepic spellcaster casting
 </tr>
 <tr>
 <td>45</td>
-<td>Spell Worm. Subject abandons all her spells.</td>
-</tr>
-<tr>
-<td>46</td>
-<td>Epic Mage Armor. Subject gains +20 AC bonus.</td>
-</tr>
-<tr>
-<td>50</td>
-<td>Animus Blast. Victims of your 10d6 coldball<br>animate as skeletons and serve you.</td>
-</tr>
-<tr>
-<td>50</td>
-<td>Dragon Strike (ritual). Ten adult red dragons<br>appear and attack your enemies.</td>
-</tr>
-<tr>
-<td>50</td>
-<td>Lord of Nightmares. You are possessed by a<br>dream larva for 20 rounds and take 12d6 damage.</td>
-</tr>
-<tr>
-<td>50</td>
-<td>Rain of Fire. You create a 2-mile-radius fire storm<br>dealing 1 point of fire damage per round.</td>
-</tr>
-<tr>
-<td>52</td>
-<td>Contingent Resurrection. Subject automatically<br>resurrected if slain.</td>
-</tr>
-<tr>
-<td>52</td>
-<td>Epic Repulsion. One creature or object is warded<br>against one type of creature.</td>
-</tr>
-<tr>
-<td>55</td>
-<td>Mass Frog. All in 40-ft.-radius are transformed<br>into frogs.</td>
-</tr>
-<tr>
-<td>55</td>
-<td>Soul Scry. You experience everything the target<br>experiences.</td>
-</tr>
-<tr>
-<td>56</td>
-<td>Crown of Vermin. You have an aura of one<br>thousand venomous vermin.</td>
-</tr>
-<tr>
-<td>58</td>
-<td>Create Living Vault. You fashion a living vault<br>attuned to you.</td>
-</tr>
-<tr>
-<td>58</td>
-<td>Verdigris. 100-ft.-area overrun by tsunami of plant<br>growth dealing 10d6 damage.</td>
-</tr>
-<tr>
-<td>59</td>
-<td>Greater Ruin. Object or target takes 35d6 damage.</td>
-</tr>
-<tr>
-<td>59</td>
-<td>Superb Dispelling. As greater dispelling, but +40<br>on check.</td>
-</tr>
-<tr>
-<td>62</td>
-<td>Nailed to the Sky. Affix foe to the heavens.</td>
-</tr>
-<tr>
-<td>64</td>
-<td>Safe Time. You contingently duck damage in a<br>static time stream for 1 round.</td>
-</tr>
-<tr>
-<td>68</td>
-<td>Epic Spell Reflection (ritual). Creature or object<br>permanently warded against spells.</td>
-</tr>
-<tr>
-<td>69</td>
-<td>Epic Counterspell. Cancel another’s epic spell.</td>
+<td>Subject abandons all her spells.</td>
 </tr>
 </table>
 
-Antimagic field does not automatically suppress epic spells as it does standard spells. Instead, each time an epic spell is subject to an antimagic field, make a dispel check as a 20th-level caster (1d20 + 20). The epic spell has a DC of 11 + the epic spell’s spellcaster level. If the suppression check is successful, the epic spell is suppressed like any other spell. If the dispel check is unsuccessful, the epic spell functions normally.
+|  | Spell Worm.<br>Epic Mage Armor.<br>Animus Blast. |
+| --- | --- |
+| Metamagic, Items, and Epic Spells: Metamagic feats other epic feats that manipulate normal spells cannot used with epic spells. You can’t craft a magic item that casts an epic spell, of whether the item is activated with spell a spell trigger, a command word, or simple Only major artifacts, which are beyond the means of epic characters to create, can possibly contain magic this power. The saving throw against your epic spell has a DC of 20 your relevant ability score modifier. It’s possible to epic spells that have even higher DCs, however, applying the relevant factor. EPIC SPELLS dozen epic spells developed by epic spellcasters presented here. Your epic character can personally these spells if desired for his or her own arsenal wondrous magic. SPELLS BY SPELLCRAFT DC Peripety. Ranged attacks against you are reflected back on your attacker. Ruin. Object or target takes 20d6 damage. Dreamscape. You physically travel the region of dreams. Mummy Dust. Create two Large 18 HD mummies. Dragon Knight (ritual). An adult red dragon appears and attacks your enemies. 50 50 50 52 52 55 55 56 58 58 59 59 62 64 68 69 SPELL FORMULAS AND CALCULATIONS following formulas are important to epic spellcasters. and epic them to | animate as skeletons and serve you. Dragon Strike (ritual). Ten adult red dragons appear and attack your enemies. Lord of Nightmares. You are possessed by a dream larva for 20 rounds and take 12d6 damage. Rain of Fire. You create a 2-mile-radius fire storm dealing 1 point of fire damage per round. Contingent Resurrection. Subject automatically resurrected if slain. Epic Repulsion. One creature or object is warded against one type of creature. Mass Frog. All in 40-ft.-radius are transformed into frogs. Soul Scry. You experience everything the target experiences. Crown of Vermin. You have an aura of one thousand venomous vermin. Create Living Vault. You fashion a living vault attuned to you. Verdigris. 100-ft.-area overrun by tsunami of plant growth dealing 10d6 damage. Greater Ruin. Object or target takes 35d6 damage. Superb Dispelling. As greater dispelling, but +40 on check. Nailed to the Sky. Affix foe to the heavens. Safe Time. You contingently duck damage in a static time stream for 1 round. Epic Spell Reflection (ritual). Creature or object permanently warded against spells. Epic Counterspell. Cancel another’s epic spell. spells do not occupy any privileged position allowing resist being dispelled other than their presumably high |
+| Epic Spells Per Day: Knowledge (arcana), Knowledge (reli- or Knowledge (nature) ranks ÷ 10 (round down). caster Seed Descriptions | level. Likewise, epic spells using the dispel seed (see the section below) can dispel nonepic spells. |
+| To Cast an Epic Spell: Spellcraft check (DC = epic spell’s DC). Such epic dispel | spells use the same game mechanic: The check to is 1d20 + a specified number (usually dispeller’s level), |
+| Level of an Epic Spell: Epic spells are considered 10th level the purpose of Concentration checks, spell resistance, and determinations. and the Antimagic it does | DC is 11 + the spellcaster’s level. field does not automatically suppress epic spells as standard spells. Instead, each time an epic spell is |
+| Saving Throw for an Epic Spell: DC = 20 + key ability modifier. subject caster | to an antimagic field , make a dispel check as a 20th-level (1d20 + 20). The epic spell has a DC of 11 + the epic |
+
+is important, epic spells are all treated as if they were loth-level spells.
+
+and be
+
+regardless completion, use, even of
+
++ develop by
+
+Several ate develop of
+
+EPIC 27
+
+27 29
+
+35 38
+
+EPIC The
+
+gion),
+
+Spellcraft
+
+for other
+
+DISPELLING, EPIC SPELLS, AND ANTIMAGIC FIELD A lucky nonepic spellcaster casting greater dispelling might be able to dispel an epic spell. The game mechanics do not change, spell’s spellcaster level. If the suppression check is successful, the epic spell is suppressed like any other spell. If the dispel check is unsuccessful, the epic spell functions normally.
+
+| 46 | Subject gains +20 AC bonus. |
+| --- | --- |
+| 50 | Victims of your 10d6 coldball |
 
 <table>
 <tr>
@@ -9943,43 +9891,7 @@ Skills: Balance +11, Concentration +52, Diplomacy +13, Escape Artist +50, Hide +
 
 +49, Listen +53, Move Silently +50,
 
-Scry +49, Search +49, Sense Motive +51, Spellcraft +49, Spot +53,
-
-Tumble +50
-
-Feats: Alertness, Cleave, Great
-
-Cleave, Improved Initiative,
-
-Power Attack, Sunder, Weapon
-
-Focus (claw)
-
-Epic Feats: Blinding Speed (×2), Tenacious Magic (improved invisibility), Tenacious Magic (blur)
-
-Saves: Fort +31, Ref +29, Will +30
-
-Abilities: Str 43, Dex 25, Con 28, Int 22, Wis 26, Cha 29
-
-Climate/Terrain: Any
-
-Organization: Solitary or hell brigade (1 infernal and 1d4 balors, or 1 infernal and 1d4 pit fiends)
-
-Challenge Rating: 26
-
-Treasure: Standard
-
-Alignment: Lawful evil or chaotic evil
-
-Advancement: 41–50 HD (Large);
-
-51–56 HD (Huge); 57–72 HD
-
-(Gargantuan)
-
-Infernals are born of the ill-starred meeting of god and fiend.
-
-Even gods are seduced, and from the union of heaven and hell are born fiendish abominations called infernals. Those born of god and baatezu are lawful, and infernals born of god and tanar’ri are chaotic. All are horrors of fiendish form, pitch-black scaled humanoids standing 15 or more feet tall. Vast dragonlike wings enfold each infernal, but are unable to hide the tearing claws, the hellish maw, or the eyes from which gleam the promise of eternal damnation.
+Scry +49, Search +49, Sense Mo-
 
 Unlike many other abominations, infernals have more freedom to roam areas of their hells of origin, though they are proscribed by divine decree from moving farther afield. This suits the various princes of the Nine Hells and the Abyss, because many infernals are possessed of such might that they could challenge even a prince’s supremacy. For this reason, most powers of the lower planes seek to further isolate infernals if possible, or even slaying them when they can. For their part, infernals plot and scheme with malice unlike any other, until the time is right to tear the multiverse to ribbons.
 
@@ -9987,9 +9899,34 @@ Combat
 
 Infernals are mighty creatures, and crafty. If possible, they seek to neutralize spellcasting foes first, should any conflict arise. Their bite sucks the spells and minds of any it can catch. Infernals cast blur and improved invisibility on themselves as needed during combat.
 
-Improved Grab (Ex): If an infernal hits with a claw, it deals normal damage and attempts to start a grapple as a free action without provoking an attack of opportunity. Infernals can use this ability on Large and smaller creatures. The infernal has the option to conduct the grapple normally, or simply use its claw to hold the opponent. Each successful grapple check it makes during successive rounds automatically deals standard claw damage, in addition to automatic spell suck damage.
+(Ex): If an infernal
 
-Spell Suck (Su): If an infernal bites a foe, the foe loses one of its highestlevel prepared spells or one of the spell slots for this day that it has not used. The victim chooses the prepared spell to lose. If the victim has no prepared spells or unused spell slots (either because it has exhausted its spellcasting for the day or because the victim is not a spellcaster), the bite instead deals 2 points of temporary Intelligence damage.
+|  | Improved Grab |
+| --- | --- |
+| Feats: Alertness, Cleave, Great Cleave, Improved Initiative, Power Attack, Sunder, Weapon Focus (claw) | action without opportunity. ability on Large The infernal |
+| Epic Feats: Blinding Speed (×2), Tenacious Magic ( improved invis- ibility ), Tenacious Magic ( blur ) | the grapple normally, claw to hold cessful grapple |
+| Saves: Fort +31, Ref +29, Will +30 | successive rounds |
+| Abilities: Str 43, Dex 25, Con 28, Int 22, Wis 26, Cha 29 | standard claw automatic spell |
+| Climate/Terrain: Any | Spell Suck |
+| Organization: Solitary or hell brigade (1 infernal and 1d4 balors, or 1 infernal and 1d4 pit fiends) a level slots | foe, the foe prepared spells for this day victim chooses |
+| Challenge Rating: 26 | lose. If the |
+| Treasure: Standard | spells or |
+| Alignment: Lawful evil or chaotic evil | because |
+| Advancement: 41–50 HD (Large); 51–56 HD (Huge); 57–72 HD victim | spellcasting is not |
+
+tive +51, Spellcraft +49, Spot +53,
+
+Tumble +50
+
+(Gargantuan)
+
+Infernals are born of the ill-starred meeting of god and fiend.
+
+Even gods are seduced, and from the union of heaven and hell are born fiendish abominations called infernals. Those born of god and baatezu are lawful, and infernals born of god and tanar’ri are chaotic. All are horrors of fiendish form, pitch-black scaled humanoids standing 15 or more feet tall. Vast dragonlike wings enfold each infernal, but are unable to hide the tearing claws, the hellish maw, or the eyes from which gleam the promise of eternal damnation.
+
+hits with a claw, it deals normal damage and attempts to start a grapple as a free provoking an attack of Infernals can use this and smaller creatures. has the option to conduct or simply use its the opponent. Each succheck it makes during automatically deals damage, in addition to suck damage.
+
+(Su): If an infernal bites loses one of its highestor one of the spell that it has not used. The the prepared spell to victim has no prepared unused spell slots (either it has exhausted its for the day or because the a spellcaster), the bite instead deals 2 points of temporary Intelligence damage.
 
 Learned Spell Immunity (Su): If an infernal is affected by a spell cast by a particular spellcaster, the infernal thereafter becomes immune to that spell when cast by that spellcaster. For instance, if the infernal is hit by Mialee’s horrid wilting and is affected, it then becomes immune to horrid wilting if cast by Mialee ever again, though if Hennet casts horrid wilting on the infernal, it is subject to the spell’s effects (the first time).
 
@@ -10252,13 +10189,8 @@ Behemoths resemble natural animals in almost all respects, but they are grossly 
 | Special Qualities: | Evasion, SR 30, DR 20/+6 | Scent, SR 30, DR 20/+6 |
 | Saves: | Fort +18, Ref +24, Will +16 | Fort +24, Ref +20, Will +16 |
 | Abilities: | Str 25, Dex 34, Con 23, Int 17, Wis 19, Cha 16 | Str 31, Dex 26, Con 35, Int 6, Wis 15, Cha 12 |
-| Skills: | Diplomacy +24, Knowledge (geography) +27, Knowledge (history) +27, Knowledge (nature) | Balance +32, Climb +42, Intimidate +22, Jump +25, |
-
-+27, Knowledge (the planes) +27, Knowledge Move Silently +29, Spot +23 (religion) +27, Listen +30, Sense Motive +24, Spot +40*, Wilderness Lore +28
-
-| Feats: | Alertness, Flyby Attack, Improved | Dodge, Improved Initiative, Iron Will, |
-| --- | --- | --- |
-|  | Initiative, Weapon Finesse (claw) | Mobility, Power Attack, Spring Attack |
+| Skills: | Diplomacy +24, Knowledge (geography) +27, Knowledge (history) +27, Knowledge (nature) +27, Knowledge (the planes) +27, Knowledge (religion) +27, Listen +30, Sense Motive +24, Spot +40*, Wilderness Lore +28 | Balance +32, Climb +42, Intimidate +22, Jump +25, Move Silently +29, Spot +23 |
+| Feats: | Alertness, Flyby Attack, Improved Initiative, Weapon Finesse (claw) | Dodge, Improved Initiative, Iron Will, Mobility, Power Attack, Spring Attack |
 | Epic Feats: | Epic Skill Focus (Spot), Superior Initiative | — |
 | Climate/Terrain: | Any forest, hill, mountains, and plains | Warm forest and warm mountains |
 | Organization: | Solitary or pair | Solitary or company (5–8) |
@@ -10359,57 +10291,32 @@ Colossi are nigh unstoppable in combat, and rarely miss a target they have chose
 | Initiative: | –3 (Dex) | +2 (–2 Dex, +4 Improved Initiative) | –2 (Dex) |
 | Speed: | 40 ft. (can’t run) | 40 ft. (can’t run) | 50 ft. (can’t run) |
 | AC: | 44 (–8 size, –3 Dex, +45 natural) | 45 (–8 size, –2 Dex, +25 natural, +20 profane) | 60 (–8 size, –2 Dex, +60 natural) |
-| Attacks: | 2 slams +70 melee | Colossal club +79 melee or 2 slams +79 melee or | 2 slams +99 melee |
+| Attacks: | 2 slams +70 melee | Colossal club +79 melee or 2 slams +79 melee or thrown object +65 ranged | 2 slams +99 melee |
+| Damage: | Slam 8d6+30 | Colossal club 6d6+18 or 2 slams 4d6+12 or thrown object (weighing 10 tons or less) 4d6+12 | Slam 12d6+35 |
+| Face/Reach: | 40 ft. by 40 ft./25 ft. | 40 ft. by 40 ft./25 ft. (reach 40 ft. with Colossal club) | 40 ft. by 40 ft./25 ft. |
+| Special Attacks: | Shatter | Frightful presence, horrific appearance, stomp, stench | Breath weapon |
+| Special Qualities: | Construct traits, magic immunity, antimagic field, DR 30/+6 | Construct traits, magic immunity, DR20/+7, negative energy affinity | Construct traits, magic immunity, antimagic field, rustproof, DR 30/+7 |
+| Saves: | Fort +21, Ref +18, Will +21 | Fort +33, Ref +31, Will +33 | Fort +32, Ref +30, Will +33 |
+| Abilities: | Str 70, Dex 5, Con —, Int 7, Wis 10, Cha 5 | Str 35, Dex 6, Con —, Int 1 or as controlling spirit, Wis 11 or as controlling spirit, Cha 3 or as controlling spirit | Str 80, Dex 7, Con —, Int 9, Wis 12, Cha 7 |
+| Skills: | — | None or as controlling spirit | — |
+| Climate/Terrain: | Any | Any | Any |
+| Organization: | Solitary | Solitary | Solitary |
+| Challenge Rating: | 24 | 27 | 33 |
+| Treasure: | None | None | None |
+| Alignment: | Usually neutral | Neutral evil or neutral | Usually neutral |
+| Advancement: | 65–192 HD (Colossal) | None (abilities may vary by level of possessing spirit) | 97–288 HD (Colossal) |
 
-thrown object +65 ranged
+A colossus’s creator can command it if the colossus is within 120 feet and can see and hear its creator. If uncommanded, a colossus usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the colossus a simple program to govern its actions in his or her absence, such as “Attack all creatures that enter this demiplane” (or only a specific type of creature).
 
-| Damage: | Slam 8d6+30 | Colossal club 6d6+18 or |
-| --- | --- | --- |
-|  |  | 2 slams 4d6+12 or thrown<br>object (weighing 10 tons<br>or less) 4d6+12 |
-| Face/Reach: | 40 ft. by 40 ft./25 ft. | 40 ft. by 40 ft./25 ft. (reach<br>40 ft. with Colossal club) |
-| Special Attacks: | Shatter | Frightful presence, horrific<br>appearance, stomp, stench |
-| Special Qualities: | Construct traits, magic<br>immunity, antimagic field, | Construct traits, magic<br>immunity, DR20/+7, |
-|  | DR 30/+6 | negative energy affinity |
-| Saves: | Fort +21, Ref +18, Will +21 | Fort +33, Ref +31, Will +33 |
-| Abilities: | Str 70, Dex 5, Con —, | Str 35, Dex 6, Con —, |
-|  | Int 7, Wis 10, Cha 5 | Int 1 or as controlling spirit, |
-|  |  | Wis 11 or as controlling spirit, |
-|  |  | Cha 3 or as controlling spirit |
-| Skills: | — | None or as controlling spirit |
-| Climate/Terrain: | Any | Any |
-| Organization: | Solitary | Solitary |
-| Challenge Rating: | 24 | 27 |
-| Treasure: | None | None |
-| Alignment: | Usually neutral | Neutral evil or neutral |
-| Advancement: | 65–192 HD (Colossal) | None (abilities may vary<br>by level of possessing spirit) |
-
-A colossus’s creator can command it if the colossus is within 120 feet and can see and hear its creator. If uncommanded, a colossus usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the colossus a simple program to govern its actions in his or her absence, such as “Attack all creatures that enter this demiplane” (or only a specific type of creature). wise as an antimagic
-
-Construct Traits: Immune to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale Construction effects), and to poison, sleep, paralysis, stunning, disease, death effects, necromantic effects, and any effect that requires a Fortitude save unless it also works on objects. Cannot heal damage (though regeneration and fast healing still apply, if present). Not subject to critical hits, subdual damage, ability damage, ability drain, or energy ing a golem. drain. Not at risk of death from massive damage, but
-
-Slam 12d6+35
-
-40 ft. by 40 ft./25 ft.
-
-Breath weapon
-
-Construct traits, magic immunity, antimagic field, rustproof, DR 30/+7 Fort +32, Ref +30, Will +33 Str 80, Dex 7, Con —, Int 9, Wis 12, Cha 7
-
-— Any Solitary 33 None Usually neutral 97–288 HD (Colossal)
-
-Antimagic Field (Ex): A colossus constantly generates an antimagic field in a 100-foot-radius. The field is an invisible barrier that is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines, except for the colossus’s own supernatural abilities. This effect is otherfield cast by a 25th-level caster.
-
-The construction cost given for each colossus takes into account the physical body and all the materials and spell components that are consumed or become a permanent part of it. Except for the much tougher requirements, constructing a colossus is not unlike construct-
-
-COLOSSUS
-
-destroyed when reduced to 0 hit points or less; cannot be STONE raised or resurrected. Darkvision 60 ft.
+Construct Traits: Immune to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects), and to poison, sleep, paralysis, stunning, disease, death effects, necromantic effects, and any effect that requires a Fortitude save unless it also works on objects. Cannot heal damage (though regeneration and fast healing still apply, if present). Not subject to critical hits, subdual damage, ability damage, ability drain, or energy drain. Not at risk of death from massive damage, but destroyed when reduced to 0 hit points or less; cannot be raised or resurrected. Darkvision 60 ft.
 
 Magic Immunity (Ex): A colossus completely resists most magical and supernatural effects, except where otherwise noted below.
 
-70 feet tall and weighs around 250,000 of chiseled stone, frequently stylized For example, it may look like an exact egotistical creator.
+Antimagic Field (Ex): A colossus constantly generates an antimagic field in a 100-foot-radius. The field is an invisible barrier that is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines, except for the colossus’s own supernatural abilities. This effect is otherwise as an antimagic field cast by a 25th-level caster.
 
-A stone colossus is pounds. Its body is to suit its creator. carved replica of its
+Construction The construction cost given for each colossus takes into account the physical body and all the materials and spell components that are consumed or become a permanent part of it. Except for the much tougher requirements, constructing a colossus is not unlike constructing a golem.
+
+STONE COLOSSUS A stone colossus is 70 feet tall and weighs around 250,000 pounds. Its body is of chiseled stone, frequently stylized to suit its creator. For example, it may look like an exact carved replica of its egotistical creator.
 
 A stone colossus cannot speak or make any vocal noise.
 
@@ -11263,23 +11170,14 @@ Whirlwind (Su): The elemental can transform itself into a whirlwind once every 1
 | Saves: | Fort +43, Ref +68, Will +35 | Fort +60, Ref +33, Will +35 |
 | Abilities: | Str 32, Dex 43, Con 28, Int 8, Wis 13, Cha 13 | Str 43, Dex 8, Con 31, Int 8, Wis 13, Cha 13 |
 | Skills: | Listen +75, Spot +75 | Listen +75, Spot +75 |
-| Feats: | Alertness, Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved | Alertness, Cleave, Combat Reflexes, Great Cleave, Improved Critical (slam), Iron Will, |
-
-Initiative, Iron Will, Mobility, Lightning Reflexes, Spring Attack, Weapon Finesse (slam), Weapon Focus (slam)
-
-| Epic Feats: | Blinding Speed (×2), Improved Combat |
-| --- | --- |
-|  | Reflexes, Superior Initiative |
-| Climate/Terrain: | Any land |
-| Organization: | Solitary |
-| Challenge Rating: | 35 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | 97–288 HD (Colossal) |
-
-Lightning Reflexes, Power Attack, Sunder, Weapon Focus (slam)
-
-Damage Reduction (×3), Devastating Critical (slam), Epic Weapon Focus (slam), Overwhelming Critical (slam) Any land Solitary 35 None Usually neutral 97–288 HD (Colossal)
+| Feats: | Alertness, Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Initiative, Iron Will, Mobility, Lightning Reflexes, Spring Attack, Weapon Finesse (slam), Weapon Focus (slam) | Alertness, Cleave, Combat Reflexes, Great Cleave, Improved Critical (slam), Iron Will, Lightning Reflexes, Power Attack, Sunder, Weapon Focus (slam) |
+| Epic Feats: | Blinding Speed (×2), Improved Combat Reflexes, Superior Initiative | Damage Reduction (×3), Devastating Critical (slam), Epic Weapon Focus (slam), Over- whelming Critical (slam) |
+| Climate/Terrain: | Any land | Any land |
+| Organization: | Solitary | Solitary |
+| Challenge Rating: | 35 | 35 |
+| Treasure: | None | None |
+| Alignment: | Usually neutral | Usually neutral |
+| Advancement: | 97–288 HD (Colossal) | 97–288 HD (Colossal) |
 
 |  | Fire Elemental, Primal<br>Colossal Elemental (Fire) | Water Elemental, Primal<br>Colossal Elemental (Water) |
 | --- | --- | --- |
@@ -11295,22 +11193,14 @@ Damage Reduction (×3), Devastating Critical (slam), Epic Weapon Focus (slam), O
 | Saves: | Fort +43, Ref +66, Will +39 | Fort +60, Ref +48, Will +35 |
 | Abilities: | Str 32, Dex 39, Con 28, Int 8, Wis 13, Cha 13 | Str 42, Dex 38, Con 31, Int 8, Wis 13, Cha 13 |
 | Skills: | Listen +75, Spot +75 | Listen +75, Spot +75 |
-| Feats: | Alertness, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, | Alertness, Cleave, Combat Reflexes, Dodge, Great Cleave, Improved Critical (slam), Iron |
-
-Lightning Reflexes, Mobility, Power Attack, Spring Attack, Weapon Finesse (slam), Weapon Focus (slam)
-
-| Epic Feats: | Blinding Speed, Dire Charge, Epic Will, |
-| --- | --- |
-|  | Superior Initiative |
-| Climate/Terrain: | Any land |
-| Organization: | Solitary |
-| Challenge Rating:<br>feasure: | 35<br>None |
-| Alignment: | Usually neutral |
-| Advancement: | 97–288 HD (Colossal) |
-
-Will, Lightning Reflexes, Power Attack, Sunder, Weapon Focus (slam)
-
-Damage Reduction (×3), Devastating Critical (slam), Overwhelming Critical (slam) Any land Solitary 35 None Usually neutral 97–288 HD (Colossal)
+| Feats: | Alertness, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Power Attack, Spring Attack, Weapon Finesse (slam), Weapon Focus (slam) | Alertness, Cleave, Combat Reflexes, Dodge, Great Cleave, Improved Critical (slam), Iron Will, Lightning Reflexes, Power Attack, Sunder, Weapon Focus (slam) |
+| Epic Feats: | Blinding Speed, Dire Charge, Epic Will, Superior Initiative | Damage Reduction (×3), Devastating Critical (slam), Overwhelming Critical (slam) |
+| Climate/Terrain: | Any land | Any land |
+| Organization: | Solitary | Solitary |
+| Challenge Rating: | 35 | 35 |
+| feasure: | None | None |
+| Alignment: | Usually neutral | Usually neutral |
+| Advancement: | 97–288 HD (Colossal) | 97–288 HD (Colossal) |
 
 A primal air whirlwind is 10 feet wide at the base, 40 feet wide at the top, and up to 80 feet tall. The elemental controls its exact height, but it must be at least 10 feet.
 
@@ -11801,11 +11691,19 @@ Destabilize Form
 
 Alter Shape (Ex): A protean can assume the shape of any combination of physical nondeific creatures at the same time as a free action. In fact, a proteans form constantly boils, and it requires a move-equivalent
 
-action each round for a protean to maintain a certain HOARY HUNTER shape (even if that shape is a combination of several shapes). Whatever its present form, the protean retains all its own special qualities. Plus, it gains the advantage of up to four extraordinary abilities from the forms it mimics (but not spell-like or supernatural powers). The assumed form can be no smaller than a flea and no larger than 200 feet in its largest dimension (make sure to take into account rules for reach and size modifiers to AC and melee attacks). Incorporeal traits can also be assumed, which counts as a single extraordinary ability.
+action each round for a protean to maintain a certain shape (even if that shape is a combination of several shapes). Whatever its present form, the protean retains all its own special qualities. Plus, it gains the advantage of up to four extraordinary abilities from the forms it mimics (but not spell-like or supernatural powers). The assumed form can be no smaller than a flea and no larger than 200 feet in its largest dimension (make sure to take into account rules for reach and size modifiers to AC and melee attacks). Incorporeal traits can also be assumed, which counts as a single extraordinary ability.
 
 If a hagunemnon assumes a partial form that confers an extraordinary ability already possessed by the creature, only the better of the two abilities is retained.
 
-No matter its form, the protean can never make more than five attacks using a full-round action. However, it may substitute a melee attack form for one of its slam attacks, using its own base attack bonus and Strength modifier to damage, but dealing base damage appropriate to the attack type. For instance, if the protean gives itself the head of a dragon, it gives up one of its slam attacks for a bite attack, while retaining four other slam attacks, or some other combination of melee attacks that do not exceed four. glow of those eyes coming toward him through the mists.
+No matter its form, the protean can never make more than five attacks using a full-round action. However, it may substitute a melee attack form for one of its slam attacks, using its own base attack bonus and Strength modifier to damage, but dealing base damage appropriate to the attack type. For instance, if the protean gives itself the head of a dragon, it gives up one of its slam attacks for a bite attack, while retaining four other slam attacks, or some other combination of melee attacks that do not exceed four.
+
+# HOARY HUNTER
+
+Hoary hunters are malevolent fey that appear on frosty, moonlit nights to hunt travelers for sport, selecting their prey, chasing them down, and dragging them into the night realm of the Unseelie Court to be imprisoned forever.
+
+Though difficult to see because of its mount’s magical breath, a hoary hunter appears as a gaunt man or elf, but with sharp, exaggerated features that are always unsettling to behold. Everything about the hunter is white, from the wild mane of hair atop its head to the pearly, luminescent buttons on its coat. At midnight, when the temperature is below freezing, and any sort of moon shines upon the frozen ground, the hunter appears initially as a roiling fog accompanied by echoing hoof beats. Dismounted and out in the open, a hoary hunter seems to be some ghostly apparition in the moonlight, but it is not undead.
+
+A hoary hunter rides a magnificent flying horse, a snowy steed whose breath billows in great clouds of frosty vapors and whose blue eyes glow coldly in the darkness. It is often said that one who is selected as prey by a hoary hunter first knows his doom from the sound of hoofbeats and the starry glow of those eyes coming toward him through the mists.
 
 |  | Hoary Hunter<br>Medium-Size Fey (Cold) | Hoary Steed<br>Large Magical Beast (Cold) |
 | --- | --- | --- |
@@ -11817,35 +11715,18 @@ No matter its form, the protean can never make more than five attacks using a fu
 | Damage: | +6 keen longsword of binding 1d8+27/15–20 plus 1d6 plus binding | Hoof 3d6+6, bite 5d8+3 |
 | Face/Reach: | 5 ft. by 5 ft./5 ft. | 5 ft. by 10 ft./5ft. |
 | Special Attacks: | Spell-like abilities |  |
-| Special Qualities: | Cold resistance 50, SR 36, DR 20/+6 | Cold resistance 25, air walk, astral projection and etherealness, magic circle against good, |
-
-misty breath, SR 20, DR 10/+3, immunities
-
+| Special Qualities: | Cold resistance 50, SR 36, DR 20/+6 | Cold resistance 25, air walk, astral projection and etherealness, magic circle against good, misty breath, SR 20, DR 10/+3, immunities |
 | Saves: | Fort +28, Ref +36, Will +31 | Fort +11, Ref +12, Will +5 |
-| --- | --- | --- |
 | Abilities: | Str 38, Dex 33, Con 36, Int 31, Wis 23, Cha 26 | Str 22, Dex 18, Con 17, Int 6, Wis 13, Cha 14 |
-| Skills: | Intimidate +30, Intuit Direction +28, Listen | Listen +12, Spot +12 |
-|  | +35, Ride +33, Search +40, Spot +38, |  |
-|  | Wilderness Lore +36 |  |
-| Feats: | Alertness, Blind-Fight, Cleave, Dodge, | Flyby Attack, Improved Initiative, Multiattack |
-|  | Expertise, Great Cleave, Improved Critical<br>(longsword), Improved Initiative, Mobility, |  |
-|  | Mounted Combat, Power Attack, Ride-by Attack |  |
-|  | Spirited Charge, Spring Attack, Track, Trample, |  |
-|  | Weapon Focus (longsword), Whirlwind Attack |  |
-| Epic Feats: | Dire Charge, Epic Weapon Focus (longsword), |  |
-|  | Overwhelming Critical (longsword), Superior Initiative |  |
+| Skills: | Intimidate +30, Intuit Direction +28, Listen +35, Ride +33, Search +40, Spot +38, Wilderness Lore +36 | Listen +12, Spot +12 |
+| Feats: | Alertness, Blind-Fight, Cleave, Dodge, Expertise, Great Cleave, Improved Critical (longsword), Improved Initiative, Mobility, Mounted Combat, Power Attack, Ride-by Attack Spirited Charge, Spring Attack, Track, Trample, Weapon Focus (longsword), Whirlwind Attack | Flyby Attack, Improved Initiative, Multiattack |
+| Epic Feats: | Dire Charge, Epic Weapon Focus (longsword), Overwhelming Critical (longsword), Superior Initiative |  |
 | Climate/Terrain: | Any cold | Any cold |
 | Organization: | Solitary or company (2–5) | Solitary (with rider) |
 | Challenge Rating: | 25 | 9 |
 | Treasure: | None | None |
 | Alignment: | Always neutral evil | Always neutral evil |
 | Advancement: | 47+ HD (Medium) | 13–24 HD (Large); 25–36 HD (Huge) |
-
-Hoary hunters are malevolent fey that appear on frosty, moonlit nights to hunt travelers for sport, selecting their prey, chasing them down, and dragging them into the night realm of the Unseelie Court to be imprisoned forever.
-
-Though difficult to see because of its mount’s magical breath, a hoary hunter appears as a gaunt man or elf, but with sharp, exaggerated features that are always unsettling to behold. Everything about the hunter is white, from the wild mane of hair atop its head to the pearly, luminescent buttons on its coat. At midnight, when the temperature is below freezing, and any sort of moon shines upon the frozen ground, the hunter appears initially as a roiling fog accompanied by echoing hoof beats. Dismounted and out in the open, a hoary hunter seems to be some ghostly apparition in the moonlight, but it is not undead.
-
-A hoary hunter rides a magnificent flying horse, a snowy steed whose breath billows in great clouds of frosty vapors and whose blue eyes glow coldly in the darkness. It is often said that one who is selected as prey by a hoary hunter first knows his doom from the sound of hoofbeats and the starry
 
 COMBAT The hoary hunter prefers to charge its prey while upon horseback, slashing with its +6 keen longsword of binding as it rides by. A critical hit (or the blow that would kill or render a foe unconscious) from this blade does not wound the hunter’s prey. Instead, the victim is bodily transported as per a soul binding spell heightened to 16th level (DC 30) into a brilliant white diamond at the end of the sword’s hilt. The hunter then returns to its realm, taking its prisoner with it to be enslaved.
 
@@ -11944,24 +11825,19 @@ Fire Vulnerability (Ex): A hunefer takes double damage from fire attacks unless 
 
 # LAVAWIGHT
 
-COMBAT Lavawights like to use their claws and skull butt on foes, attempting to set them on blazefire.
+Medium-Size Undead (Fire)
 
-Rend (Ex): If the lavawight hits with both of its claws, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 6d8+31 points of damage.
+Hit Dice: 32d12 (208 hp)
 
-Blazefire (Su): Living creatures taking damage from
+Initiative: +12 (+8 Dex, +4 Improved Initiative)
 
-|  | Undead (Fire) |
-| --- | --- |
-| Hit Dice: 32d12 | (208 hp) |
-| Initiative: +12 | (+8 Dex, +4 Improved Initiative) |
-| Speed: 60 ft. | bodies, |
-| AC: 46 (+8 Dex, | +28 natural) |
-| Attacks: 2 claws | +38 melee, 1 skull butt +32 melee |
-| Damage: Claw plus blazefire, | 3d8+21/19–20 (+1d6 on critical hit) skull butt 2d6+10 plus |
+Speed: 60 ft.
 
-Medium-Size
+AC: 46 (+8 Dex, +28 natural)
 
-blazefire
+Attacks: 2 claws +38 melee, 1 skull butt +32 melee
+
+Damage: Claw 3d8+21/19–20 (+1d6 on critical hit) plus blazefire, skull butt 2d6+10 plus blazefire
 
 Face/Reach: 5 ft. by 5 ft./5 ft.
 
@@ -12015,7 +11891,11 @@ Lavawights are created from the remains of victims slain by shapes of fire.
 
 Lavawights speak Common and Infernal.
 
-a lavawight’s attack find themselves ignited with blazefire; white-hot, lambent flames cascade over their and they must succeed at a Fortitude save (DC 35) or permanently lose 4 hit points. The opponent must continue to save every round for the next 6 rounds (7 rounds total) to avoid being permanently drained of 4 more hit points each round. The lavawight heals the same amount of damage whenever a creature is drained of hit points, gaining any excess as temporary hit points. If an opponent is slain by blazefire, only blackened ash remains of the victim.
+COMBAT Lavawights like to use their claws and skull butt on foes, attempting to set them on blazefire.
+
+Rend (Ex): If the lavawight hits with both of its claws, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 6d8+31 points of damage.
+
+Blazefire (Su): Living creatures taking damage from a lavawight’s attack find themselves ignited with blazefire; white-hot, lambent flames cascade over their bodies, and they must succeed at a Fortitude save (DC 35) or permanently lose 4 hit points. The opponent must continue to save every round for the next 6 rounds (7 rounds total) to avoid being permanently drained of 4 more hit points each round. The lavawight heals the same amount of damage whenever a creature is drained of hit points, gaining any excess as temporary hit points. If an opponent is slain by blazefire, only blackened ash remains of the victim.
 
 Hit points lost to the blazefire never heal naturally and cannot be magically restored—they are gone for good. The temporary hit points gained by the lavawight’s blazefire last maximum of 1 hour.
 
@@ -13080,22 +12960,15 @@ Summon Slaad (Sp): Slaadi can summon other slaadi much as though casting a summo
 | Special Qualities: | Fast healing 15, DR 35/+5, resistances, alternate form | Fast healing 30, DR 45/+7, resistances, alternate form, darkvision 320 ft. |
 | Saves: | Fort +27, Ref +22, Will +22 | Fort +30, Ref +22, Will +26 |
 | Abilities: | Str 36, Dex 26, Con 37, Int 26, Wis 27, Cha 27 | Str 42, Dex 22, Con 38, Int 29, Wis 30, Cha 31 |
-| Skills: | Balance +39, Climb +40, Diplomacy +12, Escape Artist +35, Hide +31, Jump +44, | Balance +42, Bluff +42, Diplomacy +18, Escape Artist +38, Hide +30, Intimidate +14, |
-
-Knowledge (arcana) +35, Knowledge (local) +23, Knowledge (the planes) +35, Knowledge (religion) +26, Listen +35, Move Silently +35, Search +35,
-
-Sense Motive +35, Spot +35, Tumble +39
-
-| Feats: | Dodge, Improved Initiative, Multiattack, |
-| --- | --- |
-|  | Power Attack, Sunder |
-| Epic Feats: | Blinding Speed, Epic Toughness |
-| Climate/Terrain: | Any land and underground |
-| Organization: | Solitary or pair |
-| Challenge Rating: | 21 |
-| Treasure: | Double standard |
-| Alignment: | Always chaotic neutral |
-| Advancement: | 25–29 HD (Large); 30–44 HD (Huge) |
+| Skills: | Balance +39, Climb +40, Diplomacy +12, Escape Artist +35, Hide +31, Jump +44, Knowledge (arcana) +35, Knowledge (local) +23, Knowledge (the planes) +35, Knowledge (religion) +26, Listen +35, Move Silently +35, Search +35, Sense Motive +35, Spot +35, Tumble +39 | Balance +42, Bluff +42, Diplomacy +18, Escape Artist +38, Hide +30, Intimidate +14, Jump +52, Knowledge (arcana) +41, Knowledge (local) +41, Knowledge (the planes) +41, Knowledge (religion) +41, Listen +42, Move Silently +38, Scry +22, Search +41, Sense Motive +42, Spot +42, Tumble +42 |
+| Feats: | Dodge, Improved Initiative, Multiattack, Power Attack, Sunder | Cleave, Improved Critical (tongue), Improved Initiative, Multiattack, Power Attack, Sunder, Weapon Focus (tongue) |
+| Epic Feats: | Blinding Speed, Epic Toughness | Superior Initiative |
+| Climate/Terrain: | Any land and underground | Any land and underground |
+| Organization: | Solitary or pair | Solitary or pair |
+| Challenge Rating: | 21 | 25 |
+| Treasure: | Double standard | Double standard |
+| Alignment: | Always chaotic neutral | Usually chaotic neutral (sometimes chaotic evil) |
+| Advancement: | 25–29 HD (Large); 30–44 HD (Huge) | 30–45 HD (Huge); 56–70 HD (Gargantuan) |
 
 Most slaadi do not use this ability lightly, since they are generally distrustful and fearful of one another. In general, they use it only when necessary to save their own lives.
 
@@ -13103,35 +12976,7 @@ SLAADI CHARACTERS Slaadi rarely have the focus to devote themselves to a charact
 
 WHITE SLAAD A death slaad (see the Monster Manual) that survives for more than a century retreats into isolation for at least a year. It returns as a larger, stronger form of slaad—the white—and devotes most of its time and attention to the study of yet more lethal art. A white slaad is as pale as snow, seeming to glow in even the dimmest light.
 
-Combat A white slaad may wield a magic weapon if it can find
-
-Jump +52, Knowledge (arcana) +41,
-
-Knowledge (local) +41, Knowledge (the planes) +41, Knowledge (religion) +41, Listen
-
-+42, Move Silently +38, Scry +22, Search +41,
-
-Sense Motive +42, Spot +42, Tumble +42
-
-Cleave, Improved Critical (tongue), Improved
-
-Initiative, Multiattack, Power Attack, Sunder,
-
-Weapon Focus (tongue)
-
-Superior Initiative
-
-Any land and underground
-
-Solitary or pair
-
-25
-
-Double standard
-
-Usually chaotic neutral (sometimes chaotic evil) 30–45 HD (Huge); 56–70 HD (Gargantuan)
-
-one of sufficient power to compete with its fearsome natural abilities.
+Combat A white slaad may wield a magic weapon if it can find one of sufficient power to compete with its fearsome natural abilities.
 
 Stun (Ex): A white slaad can make an attacks as though it had the Stunning Fist feat (see Chapter 5 of the Player’s Handbook) nine times per day. The Fortitude save DC is 30.
 
@@ -13373,26 +13218,31 @@ Spells: An elder titan can use arcane spells as a 29thlevel wizard or divine spe
 
 # TREANT, ELDER
 
-Triple Damage against Objects (Ex): An elder treant that makes a full attack against an object or structure deals triple damage.
+Colossal Plant
 
-|  | Plant |
-| --- | --- |
-| Hit Dice: | 50d8+800 (1,025 hp) |
-| Initiative: | +3 (–1 Dex, +4 Improved Initiative) |
-| Speed: 60 | ft. |
-| AC: 41 (–1 | Dex, –8 size, +40 natural) |
-| Attacks: | 2 slams +49 melee |
-| Damage: | Slam 10d6+19/19–20 |
-| Face/Reach: | 40 ft. by 40 ft./25 ft. |
-| Special Attacks: against | Animate trees, trample, triple damage objects, spell-like abilities |
-| Special Qualities: 20/+6 | Plant traits, half damage, SR 29, DR bonus |
-| Saves: Fort | +45, Ref +17, Will +33 |
-| Abilities: | Str 48, Dex 8, Con 42, Int 19, Wis 33, Cha 35 |
-| Skills: Knowledge | Diplomacy +14, Hide –12*, Intimidate +32, thorns (any one) +14, Listen +43, Sense Motive + |
+Hit Dice: 50d8+800 (1,025 hp)
 
-Colossal
+Initiative: +3 (–1 Dex, +4 Improved Initiative)
 
-+18, Spot +23, Wilderness Lore +22
+Speed: 60 ft.
+
+AC: 41 (–1 Dex, –8 size, +40 natural)
+
+Attacks: 2 slams +49 melee
+
+Damage: Slam 10d6+19/19–20
+
+Face/Reach: 40 ft. by 40 ft./25 ft.
+
+Special Attacks: Animate trees, trample, triple damage against objects, spell-like abilities
+
+Special Qualities: Plant traits, half damage, SR 29, DR 20/+6
+
+Saves: Fort +45, Ref +17, Will +33
+
+Abilities: Str 48, Dex 8, Con 42, Int 19, Wis 33, Cha 35
+
+Skills: Diplomacy +14, Hide –12*, Intimidate +32, Knowledge (any one) +14, Listen +43, Sense Motive +18, Spot +23, Wilderness Lore +22
 
 Feats: Alertness, Great Fortitude, Improved Critical (slam), Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (slam)
 
@@ -13422,13 +13272,15 @@ Animate Trees (Sp): An elder treant can animate trees within 500 feet at will, c
 
 Trample (Ex): An elder treant can trample Gargantuan or smaller creatures for 8d20+40 points of damage, Opponents who do not make attacks of opportunity against the elder treant can attempt a Reflex save (DC 54) to halve the damage.
 
+Triple Damage against Objects (Ex): An elder treant that makes a full attack against an object or structure deals triple damage.
+
 Plant Traits: Immune to poison, sleep, paralysis, stunning, and polymorphing; not subject to critical hits or mind-affecting effects.
 
 Half Damage (Ex): Whenever an elder treant takes hit point damage, it only takes half the damage indicated; its woody form just doesn’t feel damage like flesh would.
 
-Skills and Feats: Elder treants receive skills and feats as though they were fey. *They have a +24 racial on Hide checks made in forested areas.
+Skills and Feats: Elder treants receive skills and feats as though they were fey. *They have a +24 racial bonus on Hide checks made in forested areas.
 
-Spell-Like Abilities: At will—animal messenger, control plants, speak with plants, stone tell; 3/day—healing circle (plants only), plant growth, sunburst, wall of ; 1/day—shambler. Caster level 23rd; save DC 22 spell level.
+Spell-Like Abilities: At will—animal messenger, control plants, speak with plants, stone tell; 3/day—healing circle (plants only), plant growth, sunburst, wall of thorns; 1/day—shambler. Caster level 23rd; save DC 22 + spell level.
 
 # UMBRAL BLOT (BLACKBALL)
 
@@ -15093,47 +14945,46 @@ This room is furnished with a comfortable bed, a linen chest, an armoire, a writ
 
 An altar dedicated to some deity of magic dominates the chamber. Arcane symbols adorn the walls as well as the altar itself. A plush black carpet lies down the center of the room, serving as a path to the altar from the double doorway. Standing directly opposite the doors is a sleek statue of a man who is completely bald and wearing only a tunic. The statue, nearly 20 feet tall, is constructed of silvery metal that has not tarnished. A spiral staircase leads up to the floors above.
 
-The altar is dedicated to no particular deity, although some of the trappings bear the markings and colors of Boccob.
+The altar is dedicated to no particular deity, although
 
-Creatures: The statue is actually a mithral golem constructed by Kerleth to prevent unauthorized beings from entering the chapel or moving up the stairs to the upper stories of the tower. It attacks anyone not accompanied by either Kerleth or Ignition/Inferno who passes through the doors (merely opening them does not trigger an attack). The golem pursues creatures who flee via the stairs (even if they originally entered the chamber from that direction), but it does not chase those who retreat through the double doors back into area 3.
+|  | 8. |
+| --- | --- |
+| Creatures: The statue is actually a mithral golem by Kerleth to prevent unauthorized beings entering the chapel or moving up the stairs to the stories of the tower. It attacks anyone not accom- by either Kerleth or Ignition/Inferno who through the doors (merely opening them does trigger an attack). The golem pursues creatures who via the stairs (even if they originally entered the from that direction), but it does not chase who retreat through the double doors back into 3. • Mithral Golem: hp 198; see full statistics in Chapter 5. | If freshly denly has indeed, Crocks overflowing had |
+| Treasure: Resting in a secret, magic-impervious com- within the altar (Search DC 40) are a mask of the and a cube of force . | would palette, hands |
+| Development: One round after any conflict begins this room, the two lava-wights descend the stairs room 7 and join any ongoing attack against the One round after that, Ignition/Inferno arrives room 10 (if the ettin still lives) and also attacks PCs. | 9. The magic effect |
+| Dining Hall (EL 25) This spacious chamber has a long table in the east- ernmost section with large, stout chairs around it. Eight large statues, depicting stylistically lean humanoids, stand along the walls. The statues are all immolated in flames, yet they are not charred. Several sets of doors lead off into other chambers, all shut. statues have continual flame cast upon them for effect. any effect dismiss the spell, continual flame up again of its own accord while each statue in one piece. Otherwise, the statues are mun- (with two exceptions), and close examination of reveals this to be the case. | that direction) nous” in clatters Device a ical password, |
+| Creatures: The two southwesternmost statues are lavawights, blending in among the other stat- (Spot DC 30 to notice something strange on first into the chamber). They were set here by Ker- and continue to guard his tower against intruders this day. • Lavawights (2): hp 208; see full statistics in Chapter 5. | The etchings and The |
+| Development: More than likely, the PCs fought lavawights prior to entering this chamber, as the | of monogrammed |
 
-•Mithral Golem: hp 198; see full statistics in Chapter 5.
+some of the trappings bear the markings and colors of Boccob.
 
-Treasure: Resting in a secret, magic-impervious compartment within the altar (Search DC 40) are a mask of the skull and a cube of force.
+constructed from upper panied passes not flee chamber those area
 
-Development: One round after any conflict begins in this room, the two lava-wights descend the stairs from room 7 and join any ongoing attack against the PCs. One round after that, Ignition/Inferno arrives from room 10 (if the ettin still lives) and also attacks the PCs.
+partment skull
 
-7. Dining Hall (EL 25)
+in from PCs. from the
 
-This spacious chamber has a long table in the easternmost section with large, stout chairs around it. Eight large statues, depicting stylistically lean humanoids, stand along the walls. The statues are all immolated in flames, yet they are not charred. Several sets of doors lead off into other chambers, all shut.
+7.
 
-The statues have continual flame cast upon them for effect. Should any effect dismiss the spell, continual flame springs up again of its own accord while each statue remains in one piece. Otherwise, the statues are mundane (with two exceptions), and close examination of them reveals this to be the case.
+The Should springs remains dane them
 
-Creatures: The two southwesternmost statues are actually lavawights, blending in among the other statues (Spot DC 30 to notice something strange on first glance into the chamber). They were set here by Kerleth, and continue to guard his tower against intruders to this day.
+actually ues glance leth, to
 
-•Lavawights (2): hp 208; see full statistics in Chapter 5.
+the lavawights respond to the sound of combat either above or below. Otherwise, the lavawights attack the PCs here.
 
-Development: More than likely, the PCs fought the lavawights prior to entering this chamber, as the lavawights respond to the sound of combat either above or below. Otherwise, the lavawights attack the PCs here.
+Pantry This chamber contains a single cabinet that stands against the far wall. The cabinet is clean, bright, and freshly polished, untouched by the dust that thickly cloaks the rest of the room.
 
-8. Pantry
+the cabinet is opened, aromas of stewing meats, baked bread, cheeses, pies, and fresh fruit sudwaft through the air. It smells as though someone been cooking up a feast fit for a monarch, and the cabinet is bursting with a bountiful spread. and platters of every size and shape are filled to with fine foods of every sort.
 
-This chamber contains a single cabinet that stands against the far wall. The cabinet is clean, bright, and freshly polished, untouched by the dust that thickly cloaks the rest of the room.
+Treasure: The cabinet is a cabinet of feasting. Kerleth this unusual magic item commissioned so that he never have to rely on a cook’s talents to please his nor would he need fear being poisoned at the of an unscrupulous chef.
 
-If the cabinet is opened, aromas of stewing meats, freshly baked bread, cheeses, pies, and fresh fruit suddenly waft through the air. It smells as though someone has been cooking up a feast fit for a monarch, and indeed, the cabinet is bursting with a bountiful spread. Crocks and platters of every size and shape are filled to overflowing with fine foods of every sort.
+Library (CR 10) door and window to the chamber is trapped.
 
-Treasure: The cabinet is a cabinet of feasting. Kerleth had this unusual magic item commissioned so that he would never have to rely on a cook’s talents to please his palette, nor would he need fear being poisoned at the hands of an unscrupulous chef.
-
-9. Library (CR 10) The door and window to the chamber is trapped.
-
-- Transfer to Mirror of Life Trapping Trap: CR 10; magic device; proximity trigger; automatic reset; spell effect (imprisonment variant); spell effect (any creature that passes through lintel of the door or window (either direction) without first uttering the password “exogenous” is transferred directly into the mirror of life trapping in room 12, no saving throw—equipment of the victim clatters to the floor in room 13); Search (DC 32); Disable Device (DC 32).
-
-Each time a victim is sent into the mirror of life trapping, a thorciasid is kicked out in room 12. This was the diabolical trap that caught Regalid (even though he knew the password, he forgot to use it just once).
+- Transfer to Mirror of Life Trapping Trap: CR 10; device; proximity trigger; automatic reset; spell (imprisonment variant); spell effect (any creature passes through lintel of the door or window (either without first uttering the password “exogeis transferred directly into the mirror of life trapping room 12, no saving throw—equipment of the victim to the floor in room 13); Search (DC 32); Disable (DC 32). Each time a victim is sent into the mirror of life trapping, thorciasid is kicked out in room 12. This was the diaboltrap that caught Regalid (even though he knew the he forgot to use it just once).
 
 The scent of glue and paper is strong in this chamber. Bookcases fill most of the available space from floor to ceiling, interspersed with the occasional overstuffed chair and elegant lamp. A single table sits between two of the chairs, and a half-eaten meal appears atop it. The room is pleasantly cool.
 
-The room is filled with books, tablets, scroll tubes, and etchings of all size, shape, and materials. Both magical and mundane materials can be found here.
-
-Regalid stayed in this room while he was in the tower. The meal is his, though it is quite stale now (composed of bread and cheese). The implements are of silver, and monogrammed with Regalid’s name. Agnimia recognizes them as belonging to her brother.
+room is filled with books, tablets, scroll tubes, and of all size, shape, and materials. Both magical mundane materials can be found here. Regalid stayed in this room while he was in the tower. meal is his, though it is quite stale now (composed bread and cheese). The implements are of silver, and with Regalid’s name. Agnimia recognizes them as belonging to her brother.
 
 Mundane Books: Among the hundreds of books and scrolls in the library are these gems of fame and antiquity: Chambliss: My Life in Flames by Belch Fardown, an
 
@@ -16163,19 +16014,15 @@ Artist checks. The wielder can call on each of the following powers twice per da
 
 Mordenkainen is one of the most feared and respected living mages in the Flanaess. Few spellcasters have not heard of his fabulous exploits and all recognize his skill and knowledge of matters both magical and political. In fact, most mages know at least one spell originally researched by Mordenkainen. Currently, Mordenkainen leads a powerful group of wizards known as the Circle of Eight, who work to ensure that no one power gains dominance over too much of the Flanaess, and that a balance of power remains constant throughout Eastern Oerik. Mordenkainen is in fine physical shape. He wears a dark beard trimmed to a point, sports a shaved head, and usually favors black satin coats. His apparent age is around 40 (though his true age is twice that). His penetrating eyes hold hints of genius tinged with madness. Few gainsay his desires after meeting his powerful gaze and listening to his persuasive oratory. Mordenkainen sees himself as a chief instrument of the Great Balance. His philosophies are more complex than simple equality—they are highly detailed and extremely theoretical ideals derived from decades of arcane research. Mordenkainen has fought ardently for the forces of good (most recently during the Greyhawk Wars) with his private army, the Obsidian Citadel, but just as often he has worked the side of infernal forces. He prefers to maneuver behind the scenes, manipulating events to ensure that no side gains the upper hand. As a result, the wizard is not trusted, even among the likewise neutral druidic Hierophants of the Cabal, who find his vision of balance wholly selfcentered and somewhat arbitrary. Others count him as an out-and-out enemy, including Evard the Black, Terik, and Rary.
 
-|  | Longbow |
-| --- | --- |
-| Arrows: 25 +5 | . |
-| Potions: 2 , 4 heroism . | neutralize poison |
-| Other Magic Gear: holding 2, belt | Boots of giant strength |
-
 # Appendix 3:
 
 bonus)
 
 # Epic NPCs
 
-haste This section provides baseline statistics for NPCs of every standard class from 21st level to 30th level. of The NPC descriptions summarize a lot of information about the NPCs. The format is identical with that presented in Chapter 2 of the DUNGEON MASTER’s Guide in the Reading the NPC Descriptions sidebar. Rules for how to adjust these statistics by race or kind of monster, as well as notes on NPC design, can also be found in Chapter 2 of the DUNGEON MASTER’s Guide. As with the NPCs in the DUNGEON MASTER’s Guide, you will find it is easiest to use an NPC by copying out the relevant information for an NPC of a given level onto a separate character record or character sheet.
+haste This section provides baseline statistics for NPCs of every standard class from 21st level to 30th level.
+
+The NPC descriptions summarize a lot of information about the NPCs. The format is identical with that presented in Chapter 2 of the DUNGEON MASTER’s Guide in the Reading the NPC Descriptions sidebar. Rules for how to adjust these statistics by race or kind of monster, as well as notes on NPC design, can also be found in Chapter 2 of the DUNGEON MASTER’s Guide. As with the NPCs in the DUNGEON MASTER’s Guide, you will find it is easiest to use an NPC by copying out the relevant information for an NPC of a given level onto a separate character record or character sheet.
 
 NPC NPC BARBARIAN
 
@@ -16195,7 +16042,7 @@ Class Features: 22nd, uncanny dodge (+5 against traps); 23rd, damage reduction 5
 
 Armor: +5 breastplate.
 
-Greataxe (Melee): +5 (21st–28th); +5 thundering ghost morph touch (29th); +5 shock thundering ghost touch (30th). ring (21st–28th); TABLE A3–1: NPC BARBARIAN rod of thunder and lightning; amulet of natural armor+3 (21st–22nd); ring of protection +3 (21st–25th); gloves of Dexterity +2 (21st–26th); amulet of natural armor +4 (23rd); manual of bodily health +5, used (24th); amulet of natural armor +5 (24th–30th); ring of protection +4 (26th–30th); gloves of Dexterity +6, ring of evasion (27th–30th); iridescent Ioun stone (28th–30th); cube of frost resistance (30th).
+Greataxe (Melee): +5 (21st–28th); +5 thundering ghost morph touch (29th); +5 shock thundering ghost touch (30th). ring (21st–28th); TABLE A3–1: NPC BARBARIAN
 
 | Level hp AC Init | Spd Greataxe (1d12) Composite Longbow |
 | --- | --- |
@@ -16209,6 +16056,8 @@ Greataxe (Melee): +5 (21st–28th); +5 thundering ghost morph touch (29th); +5 s
 | 28th 350 33 +3 | 60 ft. +37/32/27/22 (+12) +40/35/30/25 (+13) |
 | 29th 362 33 +3 | 60 ft. +38/33/28/23 (+12) +41/36/31/26 (+13) |
 | 30th 375 33 +3 | 60 ft. +38/33/28/23 (+12) +41/36/31/26 (+13) |
+
+Other Magic Gear: Boots of striding and springing, bug of holding 2, belt of giant strength +6, cloak of resistance +5, rod of thunder and lightning; amulet of natural armor+3 (21st–22nd); ring of protection +3 (21st–25th); gloves of Dexterity +2 (21st–26th); amulet of natural armor +4 (23rd); manual of bodily health +5, used (24th); amulet of natural armor +5 (24th–30th); ring of protection +4 (26th–30th); gloves of Dexterity +6, ring of evasion (27th–30th); iridescent Ioun stone (28th–30th); cube of frost resistance (30th).
 
 Other Normal Gear: Climber’s kit, dagger, silver dagger, 3 flasks alchemist’s fire.
 
@@ -16228,11 +16077,11 @@ Light Crossbow (Ranged): Masterwork (21st–24th); + 1 (25th); +5 (26th–30th).
 
 Bolts: 25 +1 (21st); 25 +2 (22nd); 25 +5 (23rd–24th); 25 +5 bane (choose monster) (25th–30th).
 
-Composite (Ranged): +3 mighty (+4 Str (21st–24th); +5 mighty (+5 Str bonus) (25th–30th).
+Composite Longbow (Ranged): +3 mighty (+4 Str (21st–24th); +5 mighty (+5 Str bonus) (25th–30th).
 
-, 4 cure serious wounds, 4
+Arrows: 25 +5.
 
-of striding and springing, bug +6, cloak of resistance +5,
+Potions: 2 neutralize poison, 4 cure serious wounds, 4 , 4 heroism.
 
 BARD
 

@@ -46,6 +46,10 @@ This WIZARDS OF THE COAST” game product contains no Open Game Content. No port
 
 ## ISBN10: 0-7869-3937-0 First Printing: October 2006 ISBN–13: 987-0-7869-3937-4
 
+Sidebars
+
+A Wizard Describes
+
 # Introduction
 
 Welcome to Complete Mage, a rules supplement for the DUN- GEONS & DRAGONS® game.
@@ -7854,79 +7858,76 @@ Crawling Eye: Your eye leaves your head and grows spidery legs, enabling it to s
 
 Disembodied Hand: Detach one of your hands and send it forth to manipulate objects or attack.
 
-Mask of Flesh: Touch attack imposes 1d6 Cha penalty and transforms you to look like target.
-
-Relentless Dispelling: As targeted dispel magic, with additional targeted dispel magic the next turn.
-
-Witchwood Step: Walk on water and move through some obstacles unimpeded.
-
-GREATER INVOCATIONS
-
-Caustic Mire: Acidic sludge slows progress, deals damage.
-
-Hellspawned Grace: Transform into a hellcat for 1 round/2 warlock levels.
-
-Hindering Blast: Target of your eldritch blast must succeed on a Will save or be slowed for 1 round.
-
-Nightmares Made Real: Create illusory terrain that damages foes and allows you to hide.
-
-Painful Slumber of Ages: Creature falls asleep, takes damage when awakened.
-
-DARK INVOCATIONS
-
-Binding Blast: Target of your eldritch blast must make Will save or be stunned for 1 round.
-
-Caster's Lament: Your touch can break enchantment, and you can counterspell.
-
-Steal Summoning: Take control of another caster's summoned monster.
-
 # INVOCATION DESCRIPTION
 
-The warlock invocations below are presented in alphabetical order. CAUSTIC
+The warlock invocations below are presented in alphabetical order. CAUSTIC MIRE
 
-## ALL-SEEING EYES
+ALL-SEEING EYES You can use caustic mire as the spell (see Least; 2nd
 
-Least; 2nd
+You gain a supernaturally precise vision of the world around you. You gain the benefits of comprehend languages, albeit for written words only. COLD COMFORT Additionally, you gain a +6 bonus on Search and Spot checks. All-seeing eyes Your unnatural aura renders you lasts for 24 hours.
 
-You gain a supernaturally precise vision of the world around you. You gain the benefits of comprehend languages, albeit for written words only. COLD Additionally, you gain a +6 bonus on Search and Spot checks. All-seeing eyes lasts for 24 hours.
-
-BINDING BLAST Dark; 7th; Eldritch Essence
-
-You transform your eldritch blast into a binding blast. Any creature struck by a binding blast must succeed on a Will save or be stunned for 1 round. This is a mind-affecting effect.
-
-CRAWLING BANEFUL BLAST Lesser; 3rd; Eldritch Essence
-
-You transform your eldritch blast into a baneful blast. This blast deals an extra 2d6 points of damage against creatures of a specific type. You must select the creature type when you first gain this invocation, and you can't later change your mind (though you can take this invocation more than once, choosing a new creature type each time). You choose your creature type from the categories offered for a ranger's favored enemy (PH 47), including a subtype if you choose humanoid or outsider.
-
-CALL OF THE BEAST Least; 2nd
-
-You gain a rapport with the beasts of the world. You gain the wild empathy ability as a druid of your warlock level and can communicate with animals as if under the effect of speak with animals. This invocation lasts for 24 hours.
-
-CASTER'S LAMENT Dark; 8th
-
-You can produce a break enchantment effect (as the spell) with your touch. You can only attempt to affect any single magical effect an ongoing spell, a permanent transformation, a magic item, or the like once per 24-hour period.
-
-In addition, you can use casters lament
+BINDING BLAST
 
 to counterspell another caster's spell (of 7th level or lower) as if casting greater dispel magic.
 
-MIRE Greater; 4th
+Greater; 4th
 
-You can use caustic mire as the spell (see page 98). If you use this invocation a second time while a previous caustic mire is still present, the previous effect ends.
+page 98). If you use this invocation a second time while a previous caustic mire is still present, the previous effect ends.
 
-COMFORT Lesser; 2nd
+Lesser; 2nd
 
-Your unnatural aura renders you partly immune to the ravages of the environment. You remain cool in hot weather and warm in cold weather, as the spell endure elements. Additionally, you radiate a small aura of warmth or cold; allies within 30 feet of you also benefit from this effect. This invocation lasts for 24 hours.
+partly immune to the ravages of the environment. You remain cool in hot weather and warm in cold weather, as the spell endure elements. Additionally,
 
-EYE Lesser; 3rd
+|  | Dark; 7th; Eldritch Essence |
+| --- | --- |
+| Mask of Flesh: Touch attack imposes 1d6 Cha penalty and transforms you to look like target. | You transform your eldritch blast into you radiate a small aura of warmth or a binding blast. Any creature struck by a binding blast must succeed on a Will |
+| Relentless Dispelling: As targeted dispel magic, with additional targeted dispel magic the next turn. | save or be stunned for 1 round. This is lasts for 24 hours. a mind-affecting effect. CRAWLING EYE |
+| Witchwood Step: Walk on water and move through some obstacles unimpeded. INVOCATIONS BANEFUL | BLAST Lesser; 3rd; Eldritch Essence You transform your eldritch blast into and sprouts spidery legs. You can see a baneful blast. This blast deals an extra through the eye no matter where it 2d6 points of damage against creatures goes, so you can use it to scout or spy. |
+| Caustic Mire: Acidic sludge slows progress, deals damage. | of a specific type. You must select the creature type when you first gain this but you can direct it to move or climb |
+| Hellspawned Grace: Transform into a hellcat for 1 round/2 warlock levels. | invocation, and you can't later change up to 20 feet as a move action. Its Climb your mind (though you can take this invocation more than once, choosing +8. You can direct a crawling eye in |
+| Hindering Blast: Target of your eldritch blast must succeed on a Will save or be slowed for 1 round. | a new creature type each time). You your space to climb back into your eye choose your creature type from the socket as a move action. categories offered for a ranger's favored |
+| Nightmares Made Real: Create illusory terrain that damages foes and allows you to hide. | enemy ( PH 47), including a subtype if current and full normal hit point totals you choose humanoid or outsider. detached. The eye is considered a Fine |
+| Painful Slumber of Ages: Creature falls asleep, takes damage when awakened. INVOCATIONS CALL | OF THE BEAST Least; 2nd You gain a rapport with the beasts of the world. You gain the wild empathy other purposes, its statistics are equal ability as a druid of your warlock level to yours. |
+| Binding Blast: Target of your eldritch blast must make Will save or be stunned for 1 round. | and can communicate with animals as if under the effect of speak with animals. spells through the eye, but any spells This invocation lasts for 24 hours. |
+| Caster's Lament: Your touch can break enchantment, and you can CASTER'S | sight such as devil's sight, all-seeing eyes, LAMENT |
 
-One of your eyes leaves your head and sprouts spidery legs. You can see through the eye no matter where it goes, so you can use it to scout or spy. The eye can't crawl of its own volition, but you can direct it to move or climb up to 20 feet as a move action. Its Climb modifier is equal to your warlock level +8. You can direct a crawling eye in your space to climb back into your eye socket as a move action.
+GREATER
 
-When you use this invocation, your current and full normal hit point totals are reduced by 2 for as long as the eye is detached. The eye is considered a Fine creature with AC 20 and 2 hit points. Its Hide and Move Silently modifiers are equal to your warlock level. For all other purposes, its statistics are equal to yours.
+DARK
 
-You can't cast most invocations or spells through the eye, but any spells or invocations that affect your sense of sight such as devil's sight, all-seeing eyes, or detect magic function through the eye as though it was still attached.
+counterspell.
 
-If your crawling eye is destroyed, you are dazzled for 1d4 hours, during which time the eye regrows. (If you normally have only one eye, you are blinded instead.) At the end of this period, you regain the 2 lost hit points, and the dazzled condition ends.
+Steal Summoning: Take control of another caster's summoned monster.
+
+Dark; 8th
+
+You can produce a break enchantment If your crawling eye is destroyed, you effect (as the spell) with your touch. You can only attempt to affect any single magical effect an ongoing spell, a permanent transformation, a magic item, or the like once per 24-hour period.
+
+In addition, you can use casters lament
+
+cold; allies within 30 feet of you also benefit from this effect. This invocation
+
+Lesser; 3rd
+
+One of your eyes leaves your head
+
+The eye can't crawl of its own volition,
+
+modifier is equal to your warlock level
+
+When you use this invocation, your
+
+are reduced by 2 for as long as the eye is
+
+creature with AC 20 and 2 hit points. Its Hide and Move Silently modifiers are equal to your warlock level. For all
+
+You can't cast most invocations or
+
+or invocations that affect your sense of
+
+or detect magic function through the eye as though it was still attached.
+
+are dazzled for 1d4 hours, during which time the eye regrows. (If you normally have only one eye, you are blinded instead.) At the end of this period, you regain the 2 lost hit points, and the dazzled condition ends.
 
 Only one of your eyes can be used for HINDERING crawling eye at any time; if your crawling eye is destroyed, you can't use this invocation again until your eye regrows.
 

@@ -1,3 +1,9 @@
+### Sidebars
+
+Behind the Curtain: World-Specific
+
+Behind the Curtain: Epic Levels and
+
 # Introduction
 
 The Complete Warrior book is a rules accessory for the DUNGEONS & DRAGONS® Roleplaying Game. It is primarily a player resource focusing on new options and expanded rules for D&D players who want to create or advance martial characters. DMs can use this book as a resource for creating or optimizing their own creations.
@@ -537,29 +543,7 @@ note that they all use either the best or near-best attack progression, but only
 
 Every aspect of each prestige class is meant to balance with every other. You should not only be able to find a few prestige classes that appeal to you (as a player or as a DM), but combinations that work extraordinarily well together or in conjunction with the character classes from the Player’s Handbook or Chapter 1 of this book. The combination of classes that qualifies you for a prestige class at the lowest possible character level is not always the most effective one, though it is a place to start.
 
-If you’re interested in building your own martial prestige classes, refer to the Dungeon Master’s Guide.
-
-Meeting Class Requirements: It’s possible for a character to take levels in a prestige class and later be in a position where the character no longer qualifies to be a member of the class. An alignment change, levels lost because of character death, or the loss of a magic item that granted an important ability are examples of events that can make a character ineligible to advance farther in a prestige class.
-
-If a character no longer meets the requirements for a prestige class, he or she loses the benefit of any class features or other special abilities granted by the class. The character retains Hit Dice gained from advancing in the class as well as any improvements to base attack bonus and base save bonuses that the class provided.
-
-## BEAR WARRIOR
-
-Many people, particularly those in “uncivilized” regions of the world, revere bears as symbols of the warrior’s strength and battle prowess. By adopting the bear as a totem anima, warriors of these people hope to tap into some of the bear’s strength. Bear warriors, through a special relationship with bear spirits, literally adopt a bear’s strength in the rage of battle, actually transforming into bears while they fight.
-
-Only characters who can already tap into a spiritual power of rage can heighten that power to become bear warriors. Most bear warriors are barbarians, but other multiclass characters sometimes become bear warriors. Characters with another prestige class that grants a rage or frenzy ability occasionally adopt this class.
-
-NPC bear warriors are usually the champions of barbarian tribes, rustic villages, or warlike temples. They lead other warriors not through discipline and order, but by the inspiring example they present.
-
-Hit Die: d12.
-
-Requirements To qualify to become a bear warrior, a character must fulfill all the following criteria.
-
-Base Attack Bonus: +7.
-
-Feats: Power Attack.
-
-Special: Rage or frenzy ability.
+If you’re interested in building your own martial prestige
 
 Class Skills The bear warrior’s class skills (and the key ability for each skill) are Climb (Str), Handle Animal (Cha), Intimidate (Cha), Jump (Str), Listen (Wis), Ride (Dex), Survival (Wis), and Swim (Str).
 
@@ -569,9 +553,10 @@ Table 2–2: The Bear Warrior
 
 Base
 
-|  | Attack | Fort | Ref | Will |  |
+Attack Fort Ref Will
+
+|  | Bonus | Save | Save | Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| Level | Bonus | Save | Save | Save | Special |
 | 1st | +1 | +2 | +0 | +0 | Bear form (black) |
 | 2nd | +2 | +3 | +0 | +0 | — |
 | 3rd | +3 | +3 | +1 | +1 | Scent |
@@ -581,19 +566,38 @@ Base
 | 7th | +7 | +5 | +2 | +2 | Rage +1/day |
 | 8th | +8 | +6 | +2 | +2 | — |
 | 9th | +9 | +6 | +3 | +3 | — |
-| 10th | +10 | +7 | +3 | +3 | Bear form (dire) |
+|  | +10 | +7 | +3 | +3 | Bear form (dire) |
+| of the following are class features of the bear warrior | Features<br>class. |  |  |  |  |
 
-Class Features All of the following are class features of the bear warrior prestige class.
+|  | Level |
+| --- | --- |
+| Meeting Class Requirements: It’s possible for a charac- to take levels in a prestige class and later be in a position the character no longer qualifi es to be a member of the An alignment change, levels lost because of character or the loss of a magic item that granted an important are examples of events that can make a character ineli- to advance farther in a prestige class. If a character no longer meets the requirements for a class, he or she loses the benefi t of any class features other special abilities granted by the class. The character Hit Dice gained from advancing in the class as well as improvements to base attack bonus and base save bonuses the class provided. WARRIOR people, particularly those in “uncivilized” regions of world, revere bears as symbols of the warrior’s strength battle prowess. By adopting the bear as a totem anima, of these people hope to tap into some of the bear’s Bear warriors, through a special relationship bear spirits, literally adopt a bear’s strength in the of battle, actually transforming into bears while they Only characters who can already tap into a spiritual power rage can heighten that power to become bear warriors. bear warriors are barbarians, but other multiclass char- sometimes become bear warriors. Characters with prestige class that grants a rage or frenzy ability adopt this class. NPC bear warriors are usually the champions of barbarian rustic villages, or warlike temples. They lead other not through discipline and order, but by the inspir- example they present. Class | 10th All prestige profi (similar only bear frenzy, the +2 raging, frenzy bonuses normal physical bonus, ext as transformation gain when |
+| Hit Die: d12. qualify to become a bear warrior, a character must fulfi ll the following criteria. | when due per Strength, |
+| Base Attack Bonus: +7. | tion. |
+| Feats: Power Attack. |  |
+| Special: Rage or frenzy ability. | day While |
 
-Weapon and Armor Proficiency: Bear warriors gain no proficiency with any weapon or armor.
+classes, refer to the Dungeon Master’s Guide.
 
-Bear Form (Su): A bear warrior can transform into a bear (similar to the polymorph spell) while in a rage or frenzy. His only limit on the number of times per day he can assume a bear form is the number of times per day he enters a rage or frenzy, and the bear warrior returns to his own form once the rage or frenzy ends. The bear warrior retains the normal +2 bonus on Will saves and –2 penalty to Armor Class while raging, but the ability score bonuses granted by rage or frenzy are replaced by Strength, Dexterity, and Constitution bonuses appropriate to the bear form taken (see below). As normal for polymorph, the bear warrior gains the bear form’s physical qualities (including size, movement, natural armor bonus, natural weapons, space, and reach), as well as any extraordinary special attacks possessed by the form (such as improved grab in the brown bear or dire bear form). The transformation lasts for the duration of the rage or frenzy.
+ter where class. death, ability gible
 
-Unlike with the polymorph spell, a bear warrior doesn’t gain the bear’s Strength, Dexterity, and Constitution scores when he takes bear form, nor does he regain any hit points when he transforms. However, his current hit points increase due to his new Constitution, as normal for a rage ability.
+prestige or retains any that
 
-Any bear warrior can assume the form of a black bear once per day. While in black bear form, he gains a +8 bonus to Strength, a +2 bonus to Dexterity, and a +4 bonus to Constitution.
+## BEAR
 
-At 5th level, a bear warrior can assume bear form twice per day and can choose between black and brown bear forms. While in brown bear form, he gains a +16 bonus to Strength, a +2 bonus to Dexterity, and a +8 bonus to Constitution.
+Many the and warriors strength. with rage fight.
+
+of Most acters another occasionally
+
+tribes, warriors ing
+
+Requirements To all
+
+Weapon and Armor Proficiency: Bear warriors gain no ciency with any weapon or armor.
+
+Bear Form (Su): A bear warrior can transform into a bear to the polymorph spell) while in a rage or frenzy. His limit on the number of times per day he can assume a form is the number of times per day he enters a rage or and the bear warrior returns to his own form once rage or frenzy ends. The bear warrior retains the normal bonus on Will saves and –2 penalty to Armor Class while but the ability score bonuses granted by rage or are replaced by Strength, Dexterity, and Constitution appropriate to the bear form taken (see below). As for polymorph, the bear warrior gains the bear form’s qualities (including size, movement, natural armor natural weapons, space, and reach), as well as any raordinary special attacks possessed by the form (such improved grab in the brown bear or dire bear form). The lasts for the duration of the rage or frenzy. Unlike with the polymorph spell, a bear warrior doesn’t the bear’s Strength, Dexterity, and Constitution scores he takes bear form, nor does he regain any hit points he transforms. However, his current hit points increase to his new Constitution, as normal for a rage ability. Any bear warrior can assume the form of a black bear once day. While in black bear form, he gains a +8 bonus to a +2 bonus to Dexterity, and a +4 bonus to Constitu-
+
+At 5th level, a bear warrior can assume bear form twice per and can choose between black and brown bear forms. in brown bear form, he gains a +16 bonus to Strength, a +2 bonus to Dexterity, and a +8 bonus to Constitution.
 
 A bear warrior
 
@@ -783,21 +787,31 @@ Table 2–4: The Cavalier
 
 Weapon and Armor Proficiency: Cavaliers are proficient with all simple and martial weapons, all types of armor, and shields.
 
-Special Mount (Sp): A cavalier’s class levels stack with any Sample paladin levels the character may have for determining the characteristics of a paladin’s mount.
+Special (Sp): A cavalier’s class levels stack with any Sample paladin levels the character may have for determining the characteristics of a paladin’s mount.
 
-Mounted Weapon Bonus (Ex): A cavalier gains a competence bonus on his attack roll when using the indicated weapon while mounted. For the lance, this bonus starts out at +1 at 1st level and increases by +1 every four levels thereafter. For the sword, this bonus starts out at +1 at 2nd level and increases by +1 every four levels thereafter.
+|  | Mount |
+| --- | --- |
+| Mounted Weapon bonus mounted. and this every four | on his increases bonus levels |
+| Ride Bonus checks. level, | This +6 at 7th |
+| Courtly Knowledge Knowledge | (nobility |
+| Deadly Charge a before attempt). (or stack | cavalier making If quadruple with the |
+| Burst of Speed his mount ability when can additional to of of | doubles making be used make the charge; damage. |
+| Full Mounted more would with | cavalier than carry a charge. |
+| Unstoppable | cavalier |
 
-Ride Bonus (Ex): A cavalier gains a competence bonus on Ride checks. This bonus starts out at +2 and improves to +4 at 4th level, +6 at 7th level, and +8 at 9th level.
+Bonus (Ex): A cavalier gains a competence attack roll when using the indicated weapon while For the lance, this bonus starts out at +1 at 1st level by +1 every four levels thereafter. For the sword, starts out at +1 at 2nd level and increases by +1 thereafter.
 
-Courtly Knowledge (Ex): A cavalier adds his class level to his Knowledge (nobility and royalty) checks as a competence bonus.
+(Ex): A cavalier gains a competence bonus on Ride bonus starts out at +2 and improves to +4 at 4th level, and +8 at 9th level.
 
-Deadly Charge (Ex): When mounted and using the charge action, a cavalier of 2nd level or higher may declare a “deadly charge” before making his attack roll (thus, a failed attack ruins the attempt). If he hits, he deals triple damage with a melee weapon (or quadruple damage with a lance). This ability does not stack with the benefit of the Spirited Charge feat.
+(Ex): A cavalier adds his class level to his and royalty) checks as a competence bonus.
 
-Burst of Speed (Ex): At 3rd level and higher, a cavalier can urge his mount to greater than normal speed when charging. This ability doubles the maximum distance the mount can travel when making a charge, up to four times its speed. This ability can be used once per day without penalty to the mount. Each additional use of the ability in a single day requires the mount to make a DC 20 Will save immediately after the conclusion of the charge; failure results in the mount taking 2d6 points of damage.
+(Ex): When mounted and using the charge action, of 2nd level or higher may declare a “deadly charge” his attack roll (thus, a failed attack ruins the he hits, he deals triple damage with a melee weapon damage with a lance). This ability does not benefit of the Spirited Charge feat.
 
-Full Mounted Attack (Ex): At 6th level and higher, a mounted cavalier can make a full attack when his mount DARK moves more than 5 feet but no farther than a single move action would carry it. The cavalier cannot combine this full attack with a charge.
+(Ex): At 3rd level and higher, a cavalier can urge to greater than normal speed when charging. This the maximum distance the mount can travel a charge, up to four times its speed. This ability once per day without penalty to the mount. Each use of the ability in a single day requires the mount a DC 20 Will save immediately after the conclusion failure results in the mount taking 2d6 points
 
-Unstoppable Charge (Ex): When making a deadly charge, a 10th-level cavalier deals quadruple damage with a melee weapon (or quintuple damage with a lance).
+Attack (Ex): At 6th level and higher, a mounted can make a full attack when his mount DARK moves 5 feet but no farther than a single move action it. The cavalier cannot combine this full attack
+
+Charge (Ex): When making a deadly charge, a 10th-level deals quadruple damage with a melee weapon (or quintuple damage with a lance).
 
 20 ft. (25 ft. mounted); AC 24, touch 12, flat-footed 22; Base Atk +10; Grp +14; Atk +16 melee (1d8+6/19–20/×3, +1 lance) or +16 melee (1d8+6/19–20, +1 longsword); Full Atk +16/+11 melee (1d8+6/19–20/×3, +1 lance) or +16/+11 melee (1d8+6/19–20, +1 longsword); SQ deadly charge 1/day, mounted weapon bonus (lance) +1, mounted weapon bonus (sword) +1, Ride bonus +2; AL CN; SV Fort +10, Ref+4, Will +6; Str 19, Dex 14, Con 13, Int 10, Wis 12, Cha 8.
 
@@ -1370,13 +1384,27 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 
 Class Features All of the following are class features of the eye of Gruumsh prestige class.
 
-Weapon and Armor Proficiency: Eyes of Gruumsh gain no proficiency with any weapon or armor.
+Weapon ciency: Eyes of Gruumsh gain no proficiency with any weapon or armor.
 
-Blind-Fight: An eye of Gruumsh gains Blind-Fight as a bonus feat. In addition, he suffers no adverse effects from the loss of one of his eyes.
+|  | and Armor Profi |
+| --- | --- |
+| Blind-Fight: feat. of one | An eye of Gruumsh In addition, he suffers of his eyes. |
+| Command the Horde (Ex): the actions 30 feet level. morale willingly this bonus | of any nongood of him and whose Those who follow bonus on Will saves. goes against the immediately. |
+| Rage (Ex): can, | An eye of Gruumsh with all the same |
 
-Command the Horde (Ex): An eye of Gruumsh can direct the actions of any nongood orcs or half-orcs that are within 30 feet of him and whose Hit Dice are lower than his character level. Those who follow the character’s orders gain a +2 morale bonus on Will saves. Any eligible orc or half-orc who willingly goes against the eye of Gruumsh’s directions loses this bonus immediately.
+bonus loss
 
-Rage (Ex): An eye of Gruumsh can fly into a rage just as a barbarian can, with all the same benefits and drawbacks (see page 25 of the Player’s Handbook). An eye of Gruumsh’s class levels stack with his barbarian levels (if any) for determining the number of times per day he can use his rage ability. Add together the character’s levels in the eye of Gruumsh and barbarian classes and refer to Table 3–3: The Barbarian on page 25 of the Player’s Handbook to determine the number of rages per day. For example, a 6th-level barbarian/2nd-level eye of
+direct orcs or half-orcs that are within character a +2 who loses
+
+barbarian page 25 of the Player’s Handbook). An eye of Gruumsh’s class levels stack with his barbarian levels (if any) for determining the number of times per day he can use his rage ability. Add together the character’s levels in the eye of Gruumsh and barbarian classes and refer to Table 3–3: The Barbarian on page 25 of the Player’s Handbook to determine the number of rages per day. For example, a 6th-level barbarian/2nd-level eye of
+
+gains Blind-Fight as a no adverse effects from the
+
+An eye of Gruumsh can
+
+Hit Dice are lower than his the character’s orders gain Any eligible orc or half-orc eye of Gruumsh’s directions
+
+can fly into a rage just as a benefits and drawbacks (see
 
 ORGANIZATION: THE EYES OF GRUUMSH “The cycle of my father’s people is a simple one. You kill, you get better at killing, and you kill again. Break the cycle, and you die.” —Krusk
 
@@ -1679,19 +1707,27 @@ Attack AC Fort Ref Will Level Bonus Bonus Save Save Save Special
 
 Class Features All of the following are class features of the halfling outrider prestige class.
 
-Weapon and Armor Proficiency: Halfling outriders gain no proficiency with any weapon or armor.
+Weapon no proficiency with any weapon or armor.
 
-AC Bonus: A halfling outrider gains a dodge bonus to the character’s Armor Class when she is mounted. This benefit is lost in any situation in which the character would lose her Dexterity bonus to Armor Class.
+|  | and Armor Profi |
+| --- | --- |
+| AC Bonus: lost in any bonus | A halfl ing outrider Armor Class when situation in which to Armor Class. |
+| Mount: resources attempt train or harness wish to Halfl ing levels or an | A halfl ing outrider of her halfl ing community. to provide A halfl ing outrider purchase a more is also provided, purchase masterwork outrider class levels for determining animal companion. |
+| Alertness: | A halfl ing outrider |
+| Ride Bonus: equal | A halfl ing to her class level |
+| Defensive Riding (Ex): higher knows | A the tricks of |
 
-Mount: A halfling outrider gains a mount appropriate to the resources of her halfling community. Most halfling communities attempt to provide an outrider with a riding dog or a warpony. A halfling outrider may, of course, choose to find and train or purchase a more exotic mount. Standard tack and harness is also provided, though, again, the character may wish to purchase masterwork or magic gear.
+character’s is the character would lose her Dexterity
 
-Halfling outrider class levels stack with paladin, druid, and ranger levels for determining the characteristics of a paladin’s mount or an animal companion.
+the Most halfling communities an outrider with a riding dog or a warpony. and and may or magic gear.
 
-Alertness: A halfling outrider gains Alertness as a bonus feat.
+ranger mount
 
-Ride Bonus: A halfling outrider gains a competence bonus equal to her class level on all Ride checks.
+feat.
 
-Defensive Riding (Ex): A halfling outrider of 2nd level or higher knows the tricks of defensive riding. If she does nothing else while mounted (she cannot attack when riding defensively), she gains a +2 bonus on Reflex saves and a +4 dodge bonus to Armor Class. In addition, her mount gains a +20 ft. bonus to its speed, a +2 bonus on all Will saves, and a +4 dodge bonus to its Armor Class.
+bonus
+
+or nothing else while mounted (she cannot attack when riding defensively), she gains a +2 bonus on Reflex saves and a +4 dodge bonus to Armor Class. In addition, her mount gains a +20 ft. bonus to its speed, a +2 bonus on all Will saves, and a +4 dodge bonus to its Armor Class.
 
 Unbroken Charge (Ex): At 3rd level and higher, a mounted halfling outrider can charge through difficult terrain or squares occupied by friendly creatures by making a DC 15 Ride check.
 
@@ -1712,6 +1748,20 @@ Quick Turn (Ex): A 10th-level halfling outrider can make a DC 25 Ride check as a
 Sample Halfling Outrider
 
 Altesia Coopersmith: Halfling ranger 5/halfling outrider 5; CR 10; Small humanoid; HD 5d8+10 plus 5d8+10; hp 56; Init +4; Spd 20 ft., 40 ft. when mounted; AC 22 (25 when mounted), touch 15, flat-footed 18; Base Atk +10; Grp +7; Atk +13 melee (1d6+2/×3, +1 lance) or +16 ranged (1d6+2/×3, +1
+
+ciency: Halfling outriders gain
+
+gains a dodge bonus to the she is mounted. This benefit
+
+gains a mount appropriate to
+
+may, of course, choose to find exotic mount. Standard tack though, again, the character
+
+stack with paladin, druid, and the characteristics of a paladin’s
+
+gains Alertness as a bonus
+
+outrider gains a competence on all Ride checks. halfling outrider of 2nd level defensive riding. If she does
 
 A
 
@@ -1772,15 +1822,21 @@ Skill Points at Each Level: 2 + Int modifier.
 
 Class Features All the following are class features of the hulking hurler.
 
-Weapon and Armor Proficiency: Hulking hurlers gain no proficiency with any weapon or armor.
+Weapon no proficiency with any weapon or armor.
 
-Catch Weapon (Ex): A hulking hurler gains the Snatch Arrows feat even if he does not meet the prerequisites. He may catch weapons of his size or smaller (and hurl them back at the attacker immediately if he chooses).
+|  | and Armor Profi |
+| --- | --- |
+| Catch Weapon (Ex): feat catch weapons the attacker | A hulking even if he does not of his size immediately if |
+| Really Throw Anything (Ex): Anything a bonus brute strength just weapons) of the to determine The range wielded category cation | feat (described feat. However, since more than he can lift weapon, he takes normal –4. Use the amount increment of a thrown by a hulking the hulking hurler of the Throw Anything |
+| Two-Handed Hurl Trick 3rd level, | a hulking hurler |
 
-Really Throw Anything (Ex): A hulking hurler gains the Throw Anything feat (described in Chapter 3 of this book) as a bonus feat. However, since a hulking hurler depends on brute strength more than skill, he can throw anything (not just weapons) he can lift as a light load. If the item is an improvised weapon, he takes a –2 penalty on his attack roll instead of the normal –4. Use the rules in Chapter 4 of this book to determine the amount of damage the thrown weapon does.
+Arrows meet the prerequisites. He may at
 
-The range increment of a thrown weapon or improvised weapon wielded by a hulking hurler is 10 feet + 5 feet per size category the hulking hurler is beyond Large (this is a modification of the Throw Anything feat).
+Throw in Chapter 3 of this book) as a hulking hurler depends on (not improvised instead book does.
 
-Two-Handed Hurl Trick (Ex): At 2nd level and again at 3rd level, a hulking hurler chooses one of the following tricks. In order to use any of these abilities, the hulking hurler must grip the weapon or improvised weapon in two hands and throw it as a full-round action.
+weapon size is beyond Large (this is a modififeat).
+
+at tricks. In order to use any of these abilities, the hulking hurler must grip the weapon or improvised weapon in two hands and throw it as a full-round action.
 
 Area Attack: The character makes an attack roll against a square the target creature occupies (AC 10) rather than the creature itself. Any creature in the square must succeed on a Reflex save (DC 10 + the hulking hurler’s ranged attack bonus) or take full damage. This ability may only be used with a Huge or larger weapon.
 
@@ -1799,6 +1855,20 @@ Wellsy: Stone giant hulking hurler 3; CR 11; Large giant; HD 14d8+72 plus 3d10+1
 A hulking hurler
 
 Atk +20/ +15/+10 melee (2d8+13, +1 Large greatclub) or +14/+9 ranged (2d8+8, rock); SA meteor strike, ranged power attack, really throw anything, rock throwing; SQ catch weapon, low-light vision, rock catching; AL CE; SV Fort +15, Ref +8, Will +6; Str 27, Dex 17, Con 23, Int 6, Wis 12, Cha 5.
+
+ciency: Hulking hurlers gain
+
+hurler gains the Snatch
+
+or smaller (and hurl them back he chooses).
+
+A hulking hurler gains the
+
+skill, he can throw anything as a light load. If the item is an a –2 penalty on his attack roll the rules in Chapter 4 of this of damage the thrown weapon
+
+weapon or improvised hurler is 10 feet + 5 feet per
+
+(Ex): At 2nd level and again chooses one of the following
 
 Skills and Feats: Climb +9, Intimidate +0, Jump +8, Listen +4, Spot +7; Cleave, Improved Sunder, Point Blank Shot, Power Attack, Quick Draw, Snatch Arrows, Throw Anything, Weapon Focus (rock).
 
@@ -1846,15 +1916,27 @@ Skill Points at Each Level: 2 + Int modifier.
 
 Class Features All of the following are class features of the hunter of the dead prestige class.
 
-Weapon and Armor Proficiency: Hunters of the dead gain no proficiency with any weapon or armor.
+Weapon ciency: Hunters of the dead gain no proficiency with any weapon or armor.
 
-Spells: Beginning at 1st level, a hunter of the dead gains the ability to cast a number of divine spells. To cast a spell, a hunter of the dead must have a Wisdom score of at least 10 + the spell’s level, so a hunter of the dead with a Wisdom of 10 or lower cannot cast these spells. Hunter of the dead bonus spells are based on Wisdom, and saving throws against these spells have a DC of 10 + spell level + the hunter of the dead’s Wisdom bonus (if any). When the hunter of the dead gets 0 spells per day of a given spell level (for instance, 1st-level spells for a 1st-level hunter of the dead), she gains only the bonus spells she would be entitled to based on her Wisdom score for that spell level.
+|  | and Armor Profi |
+| --- | --- |
+| Spells: Beginning ability to of the spell’s level, lower cannot are based have bonus spells per for a spells for that The hunter to any A hunter does cast a cure | at 1st level, cast a number of dead must have a so a hunter of cast these spells. on Wisdom, and a DC of 10 + spell level (if any). When day of a given spell 1st-level hunter of she would be entitled spell level. of the dead’s spell spell on the list and of the dead prepares (though a hunter spell in its place). |
+| Detect Undead (Sp): undead | At will, as if casting the spell |
+| Smite Undead (Su): 2nd level | Once or higher can attempt |
 
-The hunter of the dead’s spell list appears below; she has access to any spell on the list and can freely choose which to prepare. A hunter of the dead prepares and casts spells just as a cleric does (though a hunter of the dead cannot lose a spell to cast a cure spell in its place).
+the divine spells. To cast a spell, a hunter the the dead with a Wisdom of 10 or spells spells + the hunter of the dead’s Wisdom 0 spells the dead), she gains only the bonus to based on her Wisdom score
 
-Detect Undead (Sp): At will, a hunter of the dead can use detect undead as if casting the spell of the same name.
+access prepare. and casts spells just as a cleric of the dead cannot lose a spell to a hunter of the dead can use detect of the same name. per day, a hunter of the dead of to smite undead with one normal melee attack. She adds her Wisdom modifier (if positive) to her attack roll and deals 1 extra point of damage per level. For example, an 8th-level hunter of the dead armed with a longsword would deal 1d8+8 points of damage, plus any additional bonuses for Strength and magical effects that normally apply. If a hunter of the dead accidentally smites
 
-Smite Undead (Su): Once per day, a hunter of the dead of 2nd level or higher can attempt to smite undead with one normal melee attack. She adds her Wisdom modifier (if positive) to her attack roll and deals 1 extra point of damage per level. For example, an 8th-level hunter of the dead armed with a longsword would deal 1d8+8 points of damage, plus any additional bonuses for Strength and magical effects that normally apply. If a hunter of the dead accidentally smites
+a hunter of the dead gains
+
+Wisdom score of at least 10 +
+
+Hunter of the dead bonus saving throws against these
+
+the hunter of the dead gets level (for instance, 1st-level
+
+list appears below; she has can freely choose which to
 
 a creature that is not undead, the smite has no effect but it is still used up for that day. Note: A paladin/hunter of the dead can both smite evil and smite undead in the same day, potentially against the same target (if it’s an evil undead). Spurn Death’s
 
@@ -1993,17 +2075,19 @@ Skill Points at Each Level: 4 + Int modifier.
 
 Class Features All of the following are class features of the invisible blade prestige class.
 
-Weapon and Armor Proficiency: Invisible blades gain no proficiency with any weapon or armor.
+Weapon ciency: Invisible blades gain no proficiency with any weapon or armor.
 
-Dagger Sneak Attack (Ex): An invisible blade gains the sneak attack ability (see the description of the dark hunter, earlier in this chapter) if he does not already have it, but the extra damage applies only to sneak attacks made with a dagger, kukri, or punching dagger (the DM may allow other similar weapons). When making a sneak attack with one of these weapons, he deals an extra 1d6 points of damage at 1st level, and this increases to 2d6 at 3rd level and to 3d6 at 5th level. If he already has the sneak attack ability from a previous class, the applicable bonuses on damage rolls stack.
+|  | and Armor Profi |
+| --- | --- |
+| Dagger Sneak Attack (Ex): attack in this extra damage kukri, weapons). weapons, and this If he class, the | ability (see the description chapter) if he applies only or punching dagger When making he deals an extra increases to 2d6 already has the sneak applicable bonuses |
+| Unfettered Defense (Ex): an increased this sixth per invisible to any other blade modifi not wearing or punching | survival instinct sense, he adds 1 point blade class level modifi ers he is caught fl at-footed er to Armor Class, defense functions armor and is armed daggers as |
+| Bleeding Wound (Ex): higher who to deal extra damage deals Thereafter, bleeds from wounds bleeding application circle, are | An makes a successful a bleeding wound, from the dagger damage as normal the wound caused for 1 point of the weapon result for 2 points of damage can only be stopped of any cure spell and so on). Creatures immune to bleeding |
+| Uncanny Feint (Ex): ability to ) as a move the character blade kukri, | At 3rd feint in combat (see action rather than can feint in can use uncanny or punching dagger. |
+| Feint Mastery (Ex): a dagger, | At 4th kukri, or punching |
 
-Unfettered Defense (Ex): An invisible blade benefits from an increased survival instinct during combat. Because of this sixth sense, he adds 1 point of Intelligence bonus (if any) per invisible blade class level to his Armor Class in addition to any other modifiers he would normally receive. If the invisible blade is caught flat-footed or is otherwise denied his Dexterity modifier to Armor Class, he also loses this bonus. Unfettered defense functions only when an invisible blade is not wearing armor and is armed with one or more daggers, kukris, or punching daggers as his only weapons.
+An invisible blade gains the sneak of the dark hunter, earlier does not already have it, but the to sneak attacks made with a dagger, similar these level, at 3rd level and to 3d6 at 5th level. ous
 
-Bleeding Wound (Ex): An invisible blade of 2nd level or higher who makes a successful dagger sneak attack can choose to deal a bleeding wound, sacrificing 1d6 points of the extra damage from the dagger sneak attack. Such an attack deals damage as normal in the round when the attack hits. Thereafter, the wound caused by the invisible blade’s dagger bleeds for 1 point of damage per round. Multiple wounds from the weapon result in cumulative bleeding loss (two wounds for 2 points of damage per round, and so on). The bleeding can only be stopped by a DC 15 Heal check or the application of any cure spell or other healing spell (heal, healing circle, and so on). Creatures immune to sneak attack damage are immune to bleeding wounds as well.
-
-Uncanny Feint (Ex): At 3rd level, an invisible blade gains the ability to feint in combat (see page 68 of the Player’s Handbook) as a move action rather than a standard action. At 5th level, the character can feint in combat as a free action. An invisible blade can use uncanny feint only when armed with a dagger, kukri, or punching dagger.
-
-Feint Mastery (Ex): At 4th level, an invisible blade armed with a dagger, kukri, or punching dagger becomes so sure of his ability to mislead opponents that he can take 10 on all Bluff checks when feinting in combat (see page 68 of the Player’s Handbook), even if stress and distractions would normally prevent him from doing so.
+An invisible blade benefits from during combat. Because of of Intelligence bonus (if any) tion would normally receive. If the invisible Dexterity he also loses this bonus. Unfettered only when an invisible blade is kukris, his only weapons. invisible blade of 2nd level or dagger sneak attack can choose sacrificing 1d6 points of the sneak attack. Such an attack in the round when the attack hits. by the invisible blade’s dagger damage per round. Multiple wounds (two per round, and so on). The the healing immune to sneak attack damage level, an invisible blade gains the book level, invisible a dagger, level, an invisible blade armed with dagger becomes so sure of his ability to mislead opponents that he can take 10 on all Bluff checks when feinting in combat (see page 68 of the Player’s Handbook), even if stress and distractions would normally prevent him from doing so.
 
 Sample Invisible Blade
 
@@ -2030,6 +2114,24 @@ Uncanny Dodge (Ex): Tallis can react to danger before his senses would normally 
 Unfettered Defense (Ex): Tallis adds his +2 Intelligence bonus to his Armor Class when he is not wearing armor and is armed with one or more daggers, kukris, or punching daggers as his only weapons. If he is denied his Deterity modifier to AC, he loses this bonus.
 
 Possessions: 2 +1 returning daggers, headband of intellect +2, bracers of armor +1, cloak of elvenkind, boots of striding and springing.
+
+(the DM may allow other a sneak attack with one of 1d6 points of damage at 1st
+
+attack ability from a previon damage rolls stack.
+
+to his Armor Class in addi-
+
+or is otherwise denied his
+
+with one or more daggers,
+
+in cumulative bleeding loss
+
+by a DC 15 Heal check or or other healing spell (heal,
+
+wounds as well.
+
+page 68 of the Player’s Handa standard action. At 5th combat as a free action. An feint only when armed with
 
 ## JUSTICIAR
 
@@ -2453,11 +2555,17 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 
 Class Features All of the following are class features of the knight protector prestige class.
 
-Weapon and Armor Proficiency: Knight protectors gain proficiency with tower shields.
+Weapon ciency: Knight protectors gain proficiency with tower shields.
 
-Defensive Stance (Ex): At the start of any turn when a knight protector is within 5 feet of an ally who has fewer Hit Dice than he does, the knight protector can transfer up to 2 points of Armor Class to the ally (making his own Armor Class worse by the same number). The maximum number of points he can transfer increases by 1 for every three levels beyond 1st.
+|  | and Armor Profi |
+| --- | --- |
+| Defensive Stance (Ex): protector than points of worse he can 1st. | At is within 5 feet he does, the knight Armor Class to the by the same number). transfer increases |
+| Shining Beacon (Su): spiritual morale bonus 10 feet unconscious, this bonus. CODE knight protector and must | A knight embodiment of on saves against of the character. or otherwise OF THE KNIGHT must be of lawful adhere to the |
+| Support: to receive | The order supports room and board, |
 
-Shining Beacon (Su): A knight protector is the physical and spiritual embodiment of high ideals. All his allies gain a +4 morale bonus on saves against fear effects when they stand within 10 feet of the character. If the knight protector is paralyzed, unconscious, or otherwise rendered helpless, his allies lose this bonus.
+knight Dice 2 Class The maximum number of points by 1 for every three levels beyond
+
+and high ideals. All his allies gain a +4 within lyzed, lose
 
 Best Effort (Ex): The daunting nature of the knight protector’s goals often requires special focus of effort. Beginning at 2nd level, a knight protector gains a bonus on any one skill check he makes, once per day. The character must declare that he is using this ability before he makes the skill check. This bonus increases by 1 for every three levels beyond 2nd.
 
@@ -2479,11 +2587,19 @@ Sample Knight Protector
 
 Mathurin: Dwarf paladin 6/knight protector 10; CR 16; Medium humanoid; HD 6d10+12 plus 10d10+20; hp 120; Init +1; Spd 20 ft.; AC 26, touch 11, flat-footed 25; Base Atk +16; Grp +21; Atk +24 melee (1d10+7/×3, +2 dwarven waraxe) or +18 ranged (1d8+6/×3, +1 composite longbow [+5 Str bonus]); Full Atk +24/+19/+14/+9 melee (1d10+7/×3, +2 dwarven waraxe) or +18/+13/+8/+3 ranged (1d8+6/×3, +1 composite longbow [+5 Str
 
-THE CODE OF THE KNIGHT PROTECTOR A knight protector must be of lawful neutral or lawful good alignment, and must adhere to the order’s code of conduct.
+the start of any turn when a of an ally who has fewer Hit protector can transfer up to ally (making his own Armor
 
-Support: The order supports its own. A knight protector can expect to receive room and board, as well as a mount with appropriate gear, from the order for as long as he remains in its ranks and adheres to the Code.
+protector is the physical
+
+fear effects when they stand If the knight protector is pararendered helpless, his allies
+
+THE A ment, order’s code of conduct. its own. A knight protector can expect propriate gear, from the order for as long as he remains in its ranks and adheres to the Code.
 
 The Code: Courage and enterprise in obedience to the order. Defense of any mission unto death. Respect for all peers and equals; courtesy to all lessers. Combat is glory; battle is the true test of self-worth; war is the flowering of the chivalric ideal. Personal glory above all in battle. Death before dishonor.
+
+PROTECTOR neutral or lawful good align-
+
+as well as a mount with ap-
 
 A knight protector
 
@@ -2990,17 +3106,7 @@ Weapon Bond (Su): Any hit Harlech scores with his composite longbow deals an ext
 
 Animal Companion (Ex): Harlech has an owl as an animal companion. Its statistics are as described on page 277 of the Monster Manual, except that Harlech can handle it as a free action and share spells if the companion is within 5 feet (see page 36 of the Player’s Handbook).
 
-Auravision (Su): Harlech can see magical auras within 60 feet as a free action, but can tell only the number of different auras, not their strength or school.
-
-Blank Thoughts (Ex): Harlech can induce within himself a state of mental absence, thereby becoming immune to mind-affecting effects (charms, compulsions, patterns, phantasms, and morale effects). He can suppress or resume this ability as a free action.
-
-Nondetection Cloak (Su): Harlech gains magical protection from divinations equivalent to a nondetection spell from a 5th-level caster, except that it affects only himself and his possessions.
-
-Combat Style (Ex): Harlech has selected archery. He gains the Rapid Shot feat without having to meet the normal prerequisites.
-
-Favored Enemy (Ex): Harlech gains a +4 bonus on his Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against elementals. He gets the same bonus on weapon damage rolls against elementals.
-
-Against evil outsiders, he gains a +2 bonus on these skill checks and on weapon damage rolls.
+Auravision (Su): Harlech can see magical auras within 60 feet as a free action, but can tell only the number of different
 
 Magical Defense (Ex): Harlech gains a +3 bonus on saves against spells and spell-like effects.
 
@@ -3026,27 +3132,66 @@ Table 2–26: The Order of the Bow Initiate
 
 Base
 
-Attack Fort Ref Will Level Bonus Save Save Save Special
+Attack Fort Ref Will
 
-| 1st | +1 | +0 | +2 | +2 | Ranged precision +1d8 |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +0 | +3 | +3 | Close combat shot |
-| 3rd | +3 | +1 | +3 | +3 | Ranged precision +2d8 |
-| 4th | +4 | +1 | +4 | +4 | Greater Weapon Focus |
-| 5th | +5 | +1 | +4 | +4 | Ranged precision +3d8 |
-| 6th | +6 | +2 | +5 | +5 | Sharp-Shooting |
-| 7th | +7 | +2 | +5 | +5 | Ranged precision +4d8 |
-| 8th | +8 | +2 | +6 | +6 | — |
-| 9th | +9 | +3 | +6 | +6 | Ranged precision +5d8 |
-| 10th | +10 | +3 | +7 | +7 | Extended precision |
+|  | Level |
+| --- | --- |
+| Blank Thoughts (Ex): Harlech can induce within him- a state of mental absence, thereby becoming imm une mind-affecting effects (charms, compulsions, patterns, and morale effects). He can suppress or resume ability as a free action. |  |
+| Nondetection Cloak (Su): Harlech gains magical protec- from divinations equivalent to a nondetection spell from caster, except that it affects only himself and his | 10th |
+| Combat Style (Ex): Harlech has selected archery. He the Rapid Shot feat without having to meet the normal Requirements | To must |
+| Favored Enemy (Ex): Harlech gains a +4 bonus on his Listen, Sense Motive, Spot, and Survival checks when |  |
 
-Requirements To qualify to become an Order of the Bow initiate, a character must fulfill all the following criteria:
+auras, not their strength or school.
 
-Base Attack Bonus: +5.
+self to phantasms, this
 
-Skills: Craft (bowmaking) 5 ranks, Knowledge (religion) 2 ranks.
+tion a 5th-level possessions.
 
-Feats: Point Blank Shot, Precise Shot, Rapid Shot, Weapon Focus (longbow, shortbow, or the composite version of either).
+gains prerequisites.
+
+Bluff, using these skills against elementals. He gets the same bonus on weapon damage rolls against elementals. Against evil outsiders, he gains a +2 bonus on these skill checks and on weapon damage rolls.
+
+Bonus Save Save
+
+| 1st | +1 | +0 |
+| --- | --- | --- |
+| 2nd | +2 | +0 |
+| 3rd | +3 | +1 |
+| 4th | +4 | +1 |
+| 5th | +5 | +1 |
+| 6th | +6 | +2 |
+| 7th | +7 | +2 |
+| 8th | +8 | +2 |
+| 9th | +9 | +3 |
+|  | +10 | +3 |
+
+qualify to become an fulfill all the following
+
+Base Attack Bonus:
+
+Skills: Craft (bowmaking) 2 ranks.
+
+Feats: Point Blank Shot, Focus (longbow, shortbow, either).
+
+Save Special
+
+| +2 | +2 | Ranged precision +1d8 |
+| --- | --- | --- |
+| +3 | +3 | Close combat shot |
+| +3 | +3 | Ranged precision +2d8 |
+| +4 | +4 | Greater Weapon Focus |
+| +4 | +4 | Ranged precision +3d8 |
+| +5 | +5 | Sharp-Shooting |
+| +5 | +5 | Ranged precision +4d8 |
+| +6 | +6 | — |
+| +6 | +6 | Ranged precision +5d8 |
+| +7 | +7 | Extended precision |
+
+Order of the Bow initiate, a character criteria: +5.
+
+5 ranks, Knowledge (religion)
+
+Precise Shot, Rapid Shot, Weapon or the composite version of
 
 Class Skills The Order of the Bow initiate’s class skills (and the key ability for each skill) are Climb (Str), Craft (Int), Knowledge (religion) (Int), Ride (Dex), Spot (Wis), and Swim (Str).
 
@@ -3086,33 +3231,7 @@ Skills and Feats: Craft (bowmaking) +4, Intimidate +3, Knowledge (religion) +1, 
 
 Ranged Precision (Ex): As a standard action, Garrick may make a single precisely aimed attack with a ranged weapon, dealing an extra 4d8 points of damage if the attack hits. When making a ranged precision attack, Garrick must be within 30 feet of his target. A ranged precision attack only works against living creatures with discernible anatomies. Any creature that is immune to critical hits (including undead, constructs, oozes, plants, and incorporeal creatures) is not vulnerable to a ranged precision attack.
 
-Close Combat Shot (Ex): Garrick can attack with a ranged weapon while in a threatened square without provoking an attack of opportunity.
-
-Half-Elf Traits (Ex): Immunity to magic sleep spells and effects; +2 racial bonus on saving throws against enchantment spells or effects; elven blood.
-
-Possessions: +3 composite longbow (+2 Str bonus), +2 leather armor, +1 greatsword, lesser bracers of archery, gloves of Dexterity +2, 2 lesser arrows of undead slaying, 40 arrows, heavy warhorse.
-
-## PURPLE DRAGON KNIGHT
-
-The famous Purple Dragons are regarded across the land as exemplars of disciplined, skilled, loyal soldiers. Their reputation is deserved partly because of the heroic actions of their leaders, the Purple Dragon knights.
-
-Purple Dragon knights develop uncanny skills related to coordinating and leading soldiers. Most are fighters, rangers, or paladins, but a few bards, clerics, and rogues have been known to become Purple Dragon knights. Sorcerers and wizards tend to join the War Wizards, an elite brigade of fighting spellcasters allied with the Purple Dragons, while barbarians are too undisciplined, and druids and monks “lack the commitment” to measure up to the Purple Dragons’ exacting standards.
-
-In general, NPC Purple Dragon knights are responsible for leading the Purple Dragons on and off the battlefield. Player character knights either are retirees, special liaisons to the army, or recipients of honorary titles. A character’s level in this prestige class is irrelevant to his rank in the military, although higher-ranked knights tend to be of higher level. It is not necessary to have this prestige class to serve in the Purple Dragons at large, or even to be an officer in their ranks. Likewise, a Purple Dragon knight might serve her entire career on “detached duty,” away from the unit as a whole.
-
-Hit Die: d10.
-
-Requirements To qualify to become a Purple Dragon knight, a character must fulfill all the following criteria.
-
-Alignment: Lawful good, neutral good, lawful neutral, or neutral.
-
-Base Attack Bonus: +5.
-
-Skills: Diplomacy 1 rank or Intimidate 1 rank, Listen 2 ranks, Ride 2 ranks, Spot 2 ranks.
-
-Feats: Mounted Combat, Negotiator.
-
-Special: Membership in the Purple Dragons.
+Close Combat Shot (Ex): Garrick can attack with a ranged
 
 Class Skills The Purple Dragon knight’s class skills (and the key ability for each skill) are Climb (Str), Diplomacy (Cha), Handle Animal (Cha), Intimidate (Cha), Knowledge (local) (Int), Jump (Str), Ride (Dex), and Swim (Str).
 
@@ -3122,7 +3241,37 @@ Table 2–27: The Purple Dragon Knight
 
 Base
 
-Attack Fort Ref Will Level Bonus Save Save Save Special
+Attack Fort Ref Will
+
+|  | Level |
+| --- | --- |
+| Half-Elf Traits (Ex): Immunity to magic sleep spells and +2 racial bonus on saving throws against enchant- spells or effects; elven blood. Possessions: +3 composite longbow (+2 Str bonus), +2 leather +1 greatsword, lesser bracers of archery, gloves of Dexter- +2, 2 lesser arrows of undead slaying, 40 arrows, heavy DRAGON KNIGHT famous Purple Dragons are regarded across the land as of disciplined, skilled, loyal soldiers. Their reputa- is deserved partly because of the heroic actions of their the Purple Dragon knights. Purple Dragon knights develop uncanny skills related to and leading soldiers. Most are fi ghters, rangers, or but a few bards, clerics, and rogues have been known become Purple Dragon knights. Sorcerers and wizards tend join the War Wizards, an elite brigade of fi ghting spellcast- allied with the Purple Dragons, while barbarians are too and druids and monks “lack the commitment” measure up to the Purple Dragons’ exacting standards. In general, NPC Purple Dragon knights are responsible for the Purple Dragons on and off the battlefi eld. Player knights either are retirees, special liaisons to the or recipients of honorary titles. A character’s level in prestige class is irrelevant to his rank in the military, higher-ranked knights tend to be of higher level. is not necessary to have this prestige class to serve in the Dragons at large, or even to be an offi cer in their ranks. a Purple Dragon knight might serve her entire on “detached duty,” away from the unit as a whole. Class | All knight gain aid Armor action, allies next knight’s is has knight against affected, effect for but tion (such saving bonus |
+| Hit Die: d10. qualify to become a Purple Dragon knight, a character fulfi ll all the following criteria. | knight use of knight’s |
+| Alignment: Lawful good, neutral good, lawful neutral, or | fear immune |
+| Base Attack Bonus: +5. |  |
+| Skills: Diplomacy 1 rank or Intimidate 1 rank, Listen 2 Ride 2 ranks, Spot 2 ranks. | of feet |
+| Feats: Mounted Combat, Negotiator. | encounter, |
+| Special: Membership in the Purple Dragons. |  |
+
+weapon while in a threatened square without provoking an attack of opportunity.
+
+effects; ment
+
+armor, ity warhorse.
+
+## PURPLE
+
+The exemplars tion leaders,
+
+coordinating paladins, to to ers undisciplined, to
+
+leading character army, this although It Purple Likewise, career
+
+Requirements To must
+
+neutral.
+
+ranks, Bonus Save Save Save Special
 
 | 1st | +1 | +2 | +0 | +0 | Heroic shield, rallying cry |
 | --- | --- | --- | --- | --- | --- |
@@ -3130,20 +3279,22 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 3rd | +3 | +3 | +1 | +1 | Fear |
 | 4th | +4 | +4 | +1 | +1 | Inspire courage 2/day,<br>oath of wrath |
 | 5th | +5 | +4 | +1 | +1 | Final stand |
+| of the following are class features of the Purple Dragon<br>prestige class. | Features |  |  |  |  |
+| Weapon<br>proficiency with tower shields. |  |  |  | ciency: | Purple Dragon knights |
 
-Class Features All of the following are class features of the Purple Dragon knight prestige class.
+|  | and Armor Profi |
+| --- | --- |
+| Heroic Shield (Ex): another Class | A Purple action to give an instead of the normal |
+| Rallying Cry (Su): a knight within attack next used when | Up to can utter a 60 feet to gain roll and increases turn. Traditionally, a formation of soldiers |
+| Inspire Courage (Su): the same makes fear an lasts 5 rounds cannot (such as as wands). throws on attack may it twice | This effect as the bard an inspirational and improving ally must be able for as long as the thereafter. While cast spells, activate scrolls), or activate Affected allies against charm and weapon use this ability once per day. |
+| Fear (Su): 3rd level class , using to | Once per day or higher can evoke level + the knight’s her class level as the effect. |
+| Oath of Wrath (Su): 4th level | Once or higher can select |
 
-Weapon and Armor Proficiency: Purple Dragon knights gain proficiency with tower shields.
+Dragon knight can use the ally a +4 circumstance bonus to +2. three times per day as a free powerful shout that causes all a +1 morale bonus on their their speed by 5 feet until the this mind-affecting ability is about to charge. ability, gained at 2nd level, ability of the same name. The speech, bolstering her allies their combat abilities. To be to hear the knight speak. The ally hears the knight speak and speaking, the knight can fight magic items by spell complemagic items by magic word receive a +2 morale bonus on and fear effects and a +1 morale damage rolls. At 2nd level, a per day; at 4th level, she may
 
-Heroic Shield (Ex): A Purple Dragon knight can use the aid another action to give an ally a +4 circumstance bonus to Armor Class instead of the normal +2.
+as a standard action, a knight a fear effect (DC 10 + the Cha modifier) as the spell the caster level. Her allies are
 
-Rallying Cry (Su): Up to three times per day as a free action, a knight can utter a powerful shout that causes all allies within 60 feet to gain a +1 morale bonus on their next attack roll and increases their speed by 5 feet until the knight’s next turn. Traditionally, this mind-affecting ability is used when a formation of soldiers is about to charge.
-
-Inspire Courage (Su): This ability, gained at 2nd level, has the same effect as the bard ability of the same name. The knight makes an inspirational speech, bolstering her allies against fear and improving their combat abilities. To be affected, an ally must be able to hear the knight speak. The effect lasts for as long as the ally hears the knight speak and for 5 rounds thereafter. While speaking, the knight can fight but cannot cast spells, activate magic items by spell completion (such as scrolls), or activate magic items by magic word (such as wands). Affected allies receive a +2 morale bonus on saving throws against charm and fear effects and a +1 morale bonus on attack and weapon damage rolls. At 2nd level, a knight may use this ability once per day; at 4th level, she may use it twice per day.
-
-Fear (Su): Once per day as a standard action, a knight of 3rd level or higher can evoke a fear effect (DC 10 + the knight’s class level + the knight’s Cha modifier) as the spell fear, using her class level as the caster level. Her allies are immune to the effect.
-
-Oath of Wrath (Su): Once per day as a free action, a knight of 4th level or higher can select a single opponent within 60 feet and swear an oath to defeat him. For the duration of the encounter, the knight has a +2 morale bonus on melee attack
+per day as a free action, a knight a single opponent within 60 and swear an oath to defeat him. For the duration of the the knight has a +2 morale bonus on melee attack
 
 rolls, weapon damage rolls, saving throws, and skill checks made against the challenged target.
 
@@ -3257,14 +3408,6 @@ Kalya Spearblossom: Human sorcerer 6/barbarian 1/rage mage 7; CR 14; Medium huma
 
 Skills and Feats: Concentration +19, Jump +7, Spellcraft +15; Combat Casting, Craft Magic Arms and Armor, Craft Staff, Spell Focus (evocation), Spell Focus (transmutation), Spell Penetration.
 
-Overcome Spell Failure (Ex): Kalya’s arcane spell failure chance when wearing light or medium armor decreases by 10%.
-
-Rage (Ex): +4 to Str, +4 to Con, +2 on Will saves, –2 to AC for up to 8 rounds.
-
-Spell Fury (Sp): Once per rage, Kalya can quicken a spell of 4th level or lower without adjusting the spell’s level or casting time.
-
-Spell Rage (Ex): Kalya can enter spell rage twice per day. This allows her to cast spells whose casting time is no more than 1 full round while in a spell rage, using her character level as her caster level. The spell rage lasts for 6 rounds, or until she wills it to end. Kalya is fatigued for the rest of the current encounter when her spell rage ends.
-
 Sorcerer Spells Known (6/6/6/6/6/4; save DC 16 + spell level, 17 + spell level for evocation or transmutation spells, +4 during rage for abjuration, conjuration, evocation, necromancy, or transmutation spells): 0—dancing lights, detect magic, detect poison, light, mage hand, message, read magic, resistance; 1st—cause fear, magic missile, protection from evil, shield, shocking grasp; 2nd—bear’s endurance, invisibility, mirror image, scorching ray, web; 3rd—flame arrow, fly, heroism, lightning bolt; 4th—fear, ice storm, polymorph; 5th—cone of cold, teleport.
 
 Possessions: +1 greatsword, staff of fire, +2 mithral chain shirt, cloak of Charisma +4, amulet of health +2.
@@ -3281,22 +3424,24 @@ All ravagers are readily identified by the bizarre and fearsome facial tattoos t
 
 Hit Die: d10.
 
-Table 2–29: The Ravager
+|  | Fort<br>Save | Ref<br>Save | Will<br>Save Special |
+| --- | --- | --- | --- |
+| Rage (Ex): +4 to Str, +4 to Con, +2 on Will saves, –2 to AC up to 8 rounds. | +2 +3 | +0 +0 | +0 Pain touch 1/day +0 Aura of fear 10 ft. 1/day |
+| Spell Fury (Sp): Once per rage, Kalya can quicken a spell of level or lower without adjusting the spell’s level or casting | +3 +4 +4 +5 | +1 +1 +1 +2 | +1 Cruelest cut 1/day +1 Pain touch 2/day +1 Aura of fear 20 ft. 2/day +2 Cruelest cut 2/day |
+| Spell Rage (Ex): Kalya can enter spell rage twice per day. allows her to cast spells whose casting time is no more | +5 +6 | +2 +2 | +2 Pain touch 3/day +2 Aura of fear 30 ft. 3/day |
 
-Base
+Overcome Spell Failure (Ex): Kalya’s arcane spell failure chance when wearing light or medium armor decreases by 10%.
 
-Attack Fort Ref Will Level Bonus Save Save Save Special
+for
 
-| 1st | +1 | +2 | +0 | +0 | Pain touch 1/day |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +3 | +0 | +0 | Aura of fear 10 ft. 1/day |
-| 3rd | +3 | +3 | +1 | +1 | Cruelest cut 1/day |
-| 4th | +4 | +4 | +1 | +1 | Pain touch 2/day |
-| 5th | +5 | +4 | +1 | +1 | Aura of fear 20 ft. 2/day |
-| 6th | +6 | +5 | +2 | +2 | Cruelest cut 2/day |
-| 7th | +7 | +5 | +2 | +2 | Pain touch 3/day |
-| 8th | +8 | +6 | +2 | +2 | Aura of fear 30 ft. 3/day |
+4th time.
+
+This than 1 full round while in a spell rage, using her character level as her caster level. The spell rage lasts for 6 rounds, or until she wills it to end. Kalya is fatigued for the rest of the current encounter when her spell rage ends.
+
+Table 2–29: The Ravager Base Attack Level Bonus
+
 | 9th | +9 | +6 | +3 | +3 | Cruelest cut 3/day |
+| --- | --- | --- | --- | --- | --- |
 | 10th | +10 | +7 | +3 | +3 | Visage of terror |
 
 Requirements To qualify to become a ravager, a character must fulfill all the following criteria.
@@ -3672,69 +3817,73 @@ Stoneskin (Sp): Once per day, a stonelord with this ability can give herself the
 
 Summon Earth Elemental (Sp): Once per day, a stonelord with this ability can summon an earth elemental as if she had cast a summon monster spell. The size of the summoned earth elemental depends on the stonelord’s class level, as follows: 1st–3rd, Small; 4th–6th, Medium; 7th–9th, Large; 10th, Huge.
 
-Stone Shape (Sp): Once per day, a stonelord of 3rd level or higher can use a stone shape effect (caster level equal to the stonelord’s class level).
+Stone Shape (Sp): Once per day, a stonelord of 3rd level or Earth’s
 
-Meld into Stone (Sp): Once per day per class level, a stonelord of 5th level or higher can use a meld into stone effect (caster level equal to the stonelord’s class level).
+(Sp): By using a clump of mud, Chertia can
 
-Stone Tell (Sp): Once per day, a stonelord of 7th level or higher can speak with stone as if she had cast stone tell (caster level equal to the stonelord’s class level).
+|  | Blood |
+| --- | --- |
+| Earth’s Endurance a | +4 bonus spell, |
+| Earth’s Strength a +4 that | bonus lasts |
+| Lay on Hands per | day. |
+| Meld into Stone into | stone effect |
+| Special Mount (see a +4 share mount | page bonus Chertia spells once |
+| Stone Shape (Sp): (caster | level |
+| Stone Tell (Sp): (caster | level |
+| Stoneskin (Sp): a stoneskin of Paladin restoration. Possessions: cloak of monastic on skin. cryptic countryside and The great monks. adopt regions, favor The ranks monks—those overcome leave monks NPCs fulfi fi | spell damage Spells Maul Charisma. their These riddles conquering majority A small the monks though of the of if their are can ll roles nd answers problems. |
+| Hit Die: | d8. |
 
-Earthquake (Sp): Once per day, a stonelord of 9th level or higher can use an earthquake effect (caster level equal to the stonelord’s class level).
+higher can use a stone shape effect (caster level equal to the heal 1d8+8 stonelord’s class level).
 
-Sample Stonelord
+Meld into Stone (Sp): Once per day per class level, a stone- herself lord of 5th level or higher can use a meld into stone effect endurance (caster level equal to the stonelord’s class level).
 
-Chertia Granitegallow: Dwarf paladin 5/stonelord 8; CR 13; Medium humanoid; HD 5d10+10 plus 8d8+16; hp 90; Init +0; Spd 20 ft.; AC 19, touch 10, flat-footed 19; Base Atk +13; Grp +17; Atk +21 melee (1d10+7, +3 greatclub); Full Atk +21/+16/+11 melee (1d10+7, +3 greatclub); SA smite evil 2/day, turn undead 5/day; SQ aura of courage, aura of good, detect evil, divine grace, divine health, dwarf traits, earth power, earth’s blood, earth’s endurance, earth’s strength, lay on hands, meld into stone, special mount, stone shape, stone tell, stoneskin; AL LG; SV Fort +10, Ref +3, Will +3; Str 18, Dex 10, Con 15, Int 10, Wis 12, Cha 14.
+Stone Tell (Sp): Once per day, a stonelord of 7th level or self higher can speak with stone as if she had cast stone tell (caster spell, level equal to the stonelord’s class level).
 
-Skills and Feats: Craft (stoneworking) +12, Jump –7, Knowledge (dungeoneering) +12, Ride +3, Speak Language (Terran), Spellcraft +3; Endurance, Improved Bull Rush, Improved Sunder, Power Attack, Weapon Focus (greatclub).
+Earthquake (Sp): Once per day, a stonelord of 9th level or wounds higher can use an earthquake effect (caster level equal to the stonelord’s class level). meld
 
-Smite Evil (Su): Chertia may attempt to smite evil with one normal melee attack. She adds +2 to her attack roll and deals 5 extra points of damage. Smiting a creature that is not evil has no effect but counts as a use of the ability for that day.
+Sample Stonelord horse
 
-Turn Undead (Su): As a 2nd-level cleric.
+Chertia Granitegallow: Dwarf paladin 5/stonelord 8; Dice, CR 13; Medium humanoid; HD 5d10+10 plus 8d8+16; hp 90; evasion. Init +0; Spd 20 ft.; AC 19, touch 10, flat-footed 19; Base Atk can +13; Grp +17; Atk +21 melee (1d10+7, +3 greatclub); Full Atk her +21/+16/+11 melee (1d10+7, +3 greatclub); SA smite evil 2/day, action. turn undead 5/day; SQ aura of courage, aura of good, detect evil, divine grace, divine health, dwarf traits, earth power, effect earth’s blood, earth’s endurance, earth’s strength, lay on hands, meld into stone, special mount, stone shape, stone tell, stoneskin; effect AL LG; SV Fort +10, Ref +3, Will +3; Str 18, Dex 10, Con 15, Int 10, Wis 12, Cha 14. of Skills and Feats: Craft (stoneworking) +12, Jump –7, Knowl- points edge (dungeoneering) +12, Ride +3, Speak Language (Terran), Spellcraft +3; Endurance, Improved Bull Rush, Improved lesser Sunder, Power Attack, Weapon Focus (greatclub).
 
-Aura of Courage (Su): Chertia is immune to fear (magical or otherwise). Allies within 10 feet of her gain a +4 morale bonus on saving throws against fear effects.
+Smite Evil (Su): Chertia may attempt to smite evil with one +2, normal melee attack. She adds +2 to her attack roll and deals 5 points of damage to herself once per day.
 
-Aura of Good (Ex): Chertia’s aura of good (see the detect good spell) is equal to that of a 5th-level cleric.
+(Sp): Once per day, Chertia can grant to her Constitution score, as with a bear’s that lasts for 8 minutes.
 
-Detect Evil (Sp): At will, as the spell of the same name.
+(Sp): Once per day, Chertia can grant herto her Strength score, as with a bull’s strength for 8 minutes.
 
-Divine Grace (Su): Chertia gains a +2 bonus on saving throws (already figured into the above statistics).
+(Su): Chertia can cure 10 hit points of
 
-Divine Health (Ex): Chertia is immune to all diseases, including magical diseases such as mummy rot and lycanthropy.
+(Sp): Eight times per day, Chertia can use a (caster level 8th).
 
-Dwarf Traits (Ex): +4 bonus on ability checks to resist being bull rushed or tripped; +2 bonus on saving throws against poison, spells, and spell-like effects; +1 bonus on attack rolls against orcs and goblinoids; +4 bonus to AC against giants; +2 bonus on Appraise or Craft checks related to stone or metal.
+(Sp): Chertia’s special mount is a heavy war- 45 of the Player’s Handbook) that has +2 Hit to natural armor, +1 Strength, and improved has an empathic link with the mount and and saving throws with it. She can call per day for up to 10 hours as a full-round
 
-Earth Power (Su): Once per day as a free action, Chertia can grant herself a +2 attack bonus and a +2d6 damage bonus on all attacks in a single round.
+Once per day, Chertia can use a stone shape 8th). Once per day, Chertia can use a stone tell 8th). Once per day, Chertia can gain the benefit (damage reduction 10/adamantine until 80 are absorbed) for 80 minutes. Prepared (1; save DC 11 + spell level): 1st—
 
-Earth’s Blood (Sp): By using a clump of mud, Chertia can heal 1d8+8 points of damage to herself once per day.
+of the titans, +1 full plate, gloves of Dexterity
 
-Earth’s Endurance (Sp): Once per day, Chertia can grant herself a +4 bonus to her Constitution score, as with a bear’s endurance spell, that lasts for 8 minutes.
+## TATTOOED
 
-Earth’s Strength (Sp): Once per day, Chertia can grant herself a +4 bonus to her Strength score, as with a bull’s strength spell, that lasts for 8 minutes.
+extra points of damage. Smiting a creature that is not evil has no effect but counts as a use of the ability for that day. Certain
 
-Lay on Hands (Su): Chertia can cure 10 hit points of wounds per day.
+Turn Undead (Su): As a 2nd-level cleric. powers
 
-Meld into Stone (Sp): Eight times per day, Chertia can use a meld into stone effect (caster level 8th).
+Aura of Courage (Su): Chertia is immune to fear (magical their or otherwise). Allies within 10 feet of her gain a +4 morale in bonus on saving throws against fear effects. the
 
-Special Mount (Sp): Chertia’s special mount is a heavy warhorse (see page 45 of the Player’s Handbook) that has +2 Hit Dice, a +4 bonus to natural armor, +1 Strength, and improved evasion. Chertia has an empathic link with the mount and can share spells and saving throws with it. She can call her mount once per day for up to 10 hours as a full-round action.
+Aura of Good (Ex): Chertia’s aura of good (see the detect facing good spell) is equal to that of a 5th-level cleric.
 
-Stone Shape (Sp): Once per day, Chertia can use a stone shape effect (caster level 8th).
+Detect Evil (Sp): At will, as the spell of the same name. as
 
-Stone Tell (Sp): Once per day, Chertia can use a stone tell effect (caster level 8th).
+Divine Grace (Su): Chertia gains a +2 bonus on saving clerics throws (already figured into the above statistics). tattooed
 
-Stoneskin (Sp): Once per day, Chertia can gain the benefit of a stoneskin spell (damage reduction 10/adamantine until 80 points of damage are absorbed) for 80 minutes.
+Divine Health (Ex): Chertia is immune to all diseases, wild including magical diseases such as mummy rot and lycan- the thropy.
 
-Paladin Spells Prepared (1; save DC 11 + spell level): 1st— lesser restoration.
+Dwarf Traits (Ex): +4 bonus on ability checks to resist worldly being bull rushed or tripped; +2 bonus on saving throws be against poison, spells, and spell-like effects; +1 bonus on rarely attack rolls against orcs and goblinoids; +4 bonus to AC tooed against giants; +2 bonus on Appraise or Craft checks related but to stone or metal. often
 
-Possessions: Maul of the titans, +1 full plate, gloves of Dexterity +2, cloak of Charisma.
+Earth Power (Su): Once per day as a free action, Chertia others can grant herself a +2 attack bonus and a +2d6 damage bonus unusual on all attacks in a single round.
 
-## TATTOOED MONK
+## MONK
 
-Certain monastic orders bestow supernatural or spell-like powers on their members by inscribing magic tattoos on their skin. These tattooed monks shave their heads, speak in cryptic riddles and maxims, and—in many cases—travel the countryside furthering their quest for enlightenment by facing and conquering temptation.
-
-The great majority of tattooed monks begin their careers as monks. A small number of fighters, druids, and even a few clerics adopt the tattooed monk prestige class. In general, tattooed monks are drawn almost exclusively from rural or wild regions, though more “civilized” individuals who gain the favor of the order are sometimes allowed to join.
-
-The ranks of the tattooed monks are divided between worldly monks—those who believe that temptation can only be overcome if it is squarely faced—and ascetic monks, who rarely leave their mountaintop retreats. Player character tattooed monks are assumed to fall into the former category, but NPCs can be found in both roles. NPC tattooed monk often fulfill roles as philosophers and mystics, helping others find answers to esoteric questions and solutions to unusual problems.
-
-Hit Die: d8.
+orders bestow supernatural or spell-like members by inscribing magic tattoos on tattooed monks shave their heads, speak and maxims, and—in many cases—travel furthering their quest for enlightenment by temptation. of tattooed monks begin their careers number of fighters, druids, and even a few tattooed monk prestige class. In general, are drawn almost exclusively from rural or more “civilized” individuals who gain order are sometimes allowed to join. the tattooed monks are divided between who believe that temptation can only it is squarely faced—and ascetic monks, who mountaintop retreats. Player character tatassumed to fall into the former category, be found in both roles. NPC tattooed monk as philosophers and mystics, helping to esoteric questions and solutions to
 
 Table 2–34: The Tattooed Monk
 
@@ -3850,23 +3999,19 @@ Flurry of Blows (Ex): Akulya may use a full attack action to make one extra atta
 
 Ki Strike (Su): Akulya’s unarmed strike can deal damage to a creature with damage reduction as if the blow were made with a magic weapon.
 
-Crab Tattoo (Su): This tattoo provides Akulya with damage reduction 8/magic.
+Crab (Su): This tattoo provides Akulya with damage reduction 8/magic.
 
-Falcon Tattoo (Su): This tattoo gives Akulya immunity to fear, and allies within 10 feet of his gain a +4 morale bonus on their saving throws against fear effects.
+|  | Tattoo |
+| --- | --- |
+| Falcon Tattoo and saving | allies within throws |
+| Evasion (Ex): | allows his he takes |
+| Lion Tattoo (Su): a foe, | gaining |
 
-Evasion (Ex): If Akulya is exposed to any effect that normally allows his to attempt a Reflex saving throw for half damage, he takes no damage with a successful saving throw.
+(Su): This tattoo gives Akulya immunity to fear, 10 feet of his gain a +4 morale bonus on their
 
-Lion Tattoo (Su): This tattoo gives Akulya the ability to smite a foe, gaining a +4 bonus on a single melee attack and a +7 bonus on the damage roll if the attack hits. He can make a smite attempt up to four times per day.
+If Akulya is exposed to any effect that normally damage, no damage with a successful saving throw.
 
-Phoenix Tattoo (Su): This tattoo provides Akulya with spell resistance 22.
-
-Purity of Body (Ex): Akulya has immunity to all diseases except for magical diseases such as mummy rot and lycanthropy.
-
-Slow Fall (Ex): When within arm’s reach of a wall, Akulya can use it to slow his descent while falling. He takes damage as if the fall were 20 feet shorter than it actually is.
-
-Still Mind (Ex): +2 bonus on saving throws against spells and effects from the enchantment school.
-
-Possessions: Monk’s belt, minor circlet of blasting, bracers of armor +2, gauntlets of ogre power +2, masterwork nunchaku.
+smite
 
 ## THAYAN KNIGHT
 
@@ -3896,20 +4041,36 @@ Class Skills The Thayan knight’s class skills (and the key ability for each sk
 
 Skill Points at Each Level: 2 + Int modifier.
 
-Table 2–35: The Thayan Knight
+against fear effects.
 
-Base
+to attempt a Reflex saving throw for half
 
-Attack Fort Ref Will Level Bonus Save Save Save Special
+This tattoo gives Akulya the ability to a +4 bonus on a single melee attack and a
 
-| 1st | +1 | +2 | +0 | +0 | Horrors of Thay (+2 fear,<br>+1 charm), zulkir’s favor |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +3 | +0 | +0 | Zulkir’s defender |
-| 3rd | +3 | +3 | +1 | +1 | Fighter feat |
-| 4th | +4 | +4 | +1 | +1 | Horrors of Thay (+4 fear,<br>+2 charm), final stand |
-| 5th | +5 | +4 | +1 | +1 | Zulkir’s champion |
+|  | Fort | Knight<br>Ref | Will |
+| --- | --- | --- | --- |
+| Phoenix Tattoo (Su): This tattoo provides Akulya with resistance 22. | Save +2 | Save +0 | Save Special +0 Horrors of Thay (+2 fear, |
+| Purity of Body (Ex): Akulya has immunity to all diseases for magical diseases such as mummy rot and lycan- | +3 +3 +4 | +0 +1 +1 | +1 charm), zulkir’s favor +0 Zulkir’s defender +1 Fighter feat +1 Horrors of Thay (+4 fear, |
+| Slow Fall (Ex): When within arm’s reach of a wall, Akulya use it to slow his descent while falling. He takes damage if the fall were 20 feet shorter than it actually is. | +4 | +1 | +2 charm), fi nal stand +1 Zulkir’s champion |
+| Still Mind (Ex): +2 bonus on saving throws against spells effects from the enchantment school. |  |  |  |
 
-Class Features All of the following are class features of the Thayan knight prestige class.
++7 bonus on the damage roll if the attack hits. He can make a smite attempt up to four times per day.
+
+spell
+
+except thropy.
+
+can as
+
+and
+
+Possessions: Monk’s belt, minor circlet of blasting, bracers of armor +2, gauntlets of ogre power +2, masterwork nunchaku.
+
+Table 2–35: The Thayan Base
+
+Attack
+
+All of the following are class features of the Thayan knight prestige class.
 
 A Thayan knight stands vigilant while protecting a
 
@@ -4003,19 +4164,21 @@ Skill Points at Each Level: 4 + Int modifier.
 
 Class Features All of the following are class features of the war chanter prestige class.
 
-Weapon and Armor Proficiency: War chanters gain no proficiency with any weapon or armor.
+Weapon ciency: War chanters gain no proficiency with any weapon or armor.
 
-Inspire Toughness (Su): A war chanter with 9 or more ranks in Perform (sing) or Perform (oratory) can use her song or poetics to impart a kind of berserk resiliency on hher allies (including himself). To be affected, an ally must be able to hear the war chanter sing (or speak). The effect lasts for as long as the ally hears the war chanter sing and for 5 rounds thereafter. An affected ally receives +2 temporary hit points for every class level of the war chanter. At 6th level and higher, a war chanter also grants affected allies the benefit of the Diehard feat when using this ability.
+|  | and Armor Profi |
+| --- | --- |
+| Inspire Toughness (Su): in Perform poetics to the war as the An every class a war Diehard | (sing) or Perform impart a kind of berserk himself). To be affected, chanter sing (or ally hears the war affected ally receives level of the war chanter also grants feat when using this |
+| War Chanter Music: as bardic levels how music. determining | War music (see page stack with bard often a character War chanter levels which songs a |
+| Inspire Recklessness (Su): higher with song or ferocity The sing war chanter ability to equal to her melee attack On her action, affected her Armor rolls and the action. | 12 or more ranks poetics to inspire in one of her effect lasts for as and for 5 rounds herself) is inspired decrease her Armor base attack bonus rolls as a morale before making character must Class and add (this number may bonus on attack |
+| Combine Songs (Su): 12 or more of bardic ts of | A war ranks in any Perform music or war both (normal stacking |
+| Inspire Awe (Su): 15 or more | A war ranks in any Perform |
 
-War Chanter Music: War chanter music follows the same rules as bardic music (see page 29 of the Player’s Handbook). War chanter levels stack with bard levels for the purpose of determining how often a character can use war chanter music or bardic music. War chanter levels do not stack with bard levels for determining which songs a bard has access to.
+A war chanter with 9 or more ranks (oratory) can use her song or resiliency on hher allies (including an ally must be able to hear speak). The effect lasts for as long chanter sing and for 5 rounds thereafter. +2 temporary hit points for higher, the chanter music follows the same rules 29 of the Player’s Handbook). War chanter levels for the purpose of determining can use war chanter music or bardic for bard has access to.
 
-Inspire Recklessness (Su): A War chanter of 3rd level or higher with 12 or more ranks in any Perform skill can use her song or poetics to inspire an often dangerous, but very effective, ferocity in one of her allies within 60 feet (or in himself). The effect lasts for as long as the ally hears the war chanter sing and for 5 rounds thereafter. An affected ally (or the war chanter herself) is inspired to recklessness, gaining the ability to decrease her Armor Class by a number less than or equal to her base attack bonus and add the same number to her melee attack rolls as a morale bonus.
+or her an often dangerous, but very effective, himself). chanter thereafter. An affected ally (or the to recklessness, gaining the or her
 
-On her action, before making any attack rolls in a round, the affected character must choose to subtract a number from her Armor Class and add the same number to all melee attack rolls (this number may be 0). The penalty to Armor Class and the bonus on attack rolls apply until the character’s next action.
-
-Combine Songs (Su): A war chanter of 5th level or higher with 12 or more ranks in any Perform skill can combine two types of bardic music or war chanter music to provide the benefits of both (normal stacking rules for bonus types apply).
-
-Inspire Awe (Su): A war chanter of 7th level or higher with 15 or more ranks in any Perform skill can inspire uneasiness, fear, or even terror in her foes. To be affected, a foe must be within 60 feet of the war chanter and must be able to hear the war chanter. Foes get a Will save (DC 10 + war chanter’s class level + war chanter’s Cha modifier) to resist the effect. The severity of the effect depends on the difference between the foe’s Hit Dice and the war chanter’s Hit Dice (character level). Subtract the foe’s HD from the war chanter’s HD and consult the following table.
+the choose to subtract a number from the same number to all melee attack Class rolls apply until the character’s next chanter of 5th level or higher with skill can combine two types chanter music to provide the benefirules for bonus types apply). chanter of 7th level or higher with skill can inspire uneasiness, fear, or even terror in her foes. To be affected, a foe must be within 60 feet of the war chanter and must be able to hear the war chanter. Foes get a Will save (DC 10 + war chanter’s class level + war chanter’s Cha modifier) to resist the effect. The severity of the effect depends on the difference between the foe’s Hit Dice and the war chanter’s Hit Dice (character level). Subtract the foe’s HD from the war chanter’s HD and consult the following table.
 
 The effect lasts for as long as the foe can hear the war chanter and 1 round thereafter. If a foe’s hearing of the war chanter’s song is interrupted, the foe needs to make another saving throw when he hears the war chanter’s song again.
 
@@ -4044,6 +4207,18 @@ Skills and Feats: Balance +3, Bluff +18, Concentration +7, Diplomacy +31, Gather
 Combine Songs (Su): Firreli can combine two types of bardic music or war chanter music at the same time, providing the benefits of both (subject to the normal stacking rules).
 
 Effect Foe is paralyzed with fear Foe is panicked Foe is frightened Foe is shaken
+
+chanter. At 6th level and affected allies the benefit of ability.
+
+do not stack with bard levels
+
+A War chanter of 3rd level in any Perform skill can use
+
+allies within 60 feet (or in long as the ally hears the war
+
+Class by a number less than and add the same number to bonus. any attack rolls in a round,
+
+be 0). The penalty to Armor
 
 Countersong (Su): Firreli can counter magical effects that depend on sound by making a Perform check for each round of countersong. Any creature within 30 feet of her who is affected by a sonic or language-dependent magical attack may use Firreli’s Perform check result in place of his or her saving throw if desired. Countersong lasts for 10 rounds.
 

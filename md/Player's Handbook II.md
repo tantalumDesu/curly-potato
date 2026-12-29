@@ -20,6 +20,8 @@ Sug. Retail U.S. $34.95 CAN $44.00 953747200 Visit our website at www.wizards.co
 
 Players Handbook II.indd
 
+Suggested Cleric Spells
+
 # Introduction
 
 When you play a character in a DUNGEONS & DRAGONS® game, it’s all about the choices you make. Every facet of your Characters are defined not only by who they are as indicharacter that makes him or her unique is the product of a conscious decision on your part.
@@ -4775,14 +4777,11 @@ such as the sleep spell, though it uses the new form’s base 2nd-Level Assassin
 
 2nd-Level Bard Spells In all other ways, the target’s normal game statistics are effectively replaced by those of the new form. The target loses two creatures, but both suffer effects if the saves fail. all of the special abilities it has in its normal form, including its class features (even if the new form would normally be dazed for a round. able to use these class features).
 
-If the new form’s size is different from the target’s normal to gain +8. size, its new space must share as much of the original form’s space as possible, squeezing into the available space (see PH 148) if necessary. If insufficient space exists for the new form, result. the spell fails. immediate +4 bonus on a Any gear worn or carried by the target melds into the new form and becomes nonfunctional. When the target reverts can only attack once per round, to its true form, any objects previously melded into the new ft. penalty to speed. form reappear in the same location on its body they previously gains 5 ft. of reach for one occupied and are once again functional. Any new items worn in the assumed form fall off and land at the target’s feet. succeed on a DC 10 Balance The spellcaster can freely designate the new form’s minor physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form’s 3rd-Level Bard Spells significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s control, but they must fall within the norms for the new form’s kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
+If the new form’s size is different from the target’s normal to gain +8. size, its new space must share as much of the original form’s space as possible, squeezing into the available space (see PH 148) if necessary. If insufficient space exists for the new form, result. the spell fails.
 
-|  | of Good Fortune |
-| --- | --- |
-| Master’s Touch: skill check. | Subject gains |
-| Ray of the Python: cannot | Creature make attacks of opportunity,–10 |
-| Stretch Weapon: attack. | Melee weapon |
-| Vertigo: check | Subject creature must to move each round. |
+Any gear worn or carried by the target melds into the new skill check. form and becomes nonfunctional. When the target reverts to its true form, any objects previously melded into the new cannot make attacks of opportunity,–10 ft. penalty to speed. form reappear in the same location on its body they previously occupied and are once again functional. Any new items worn attack. in the assumed form fall off and land at the target’s feet.
+
+The spellcaster can freely designate the new form’s minor check to move each round. physical qualities (such as hair color and skin color) within the normal ranges for a creature of that kind. The new form’s 3rd-Level Bard Spells significant physical qualities (such as height, weight, and gender) are also under the spellcaster’s control, but they must fall within the norms for the new form’s kind. The target of a polymorph spell is effectively camouflaged as a creature of its new form, and gains a +10 bonus on Disguise checks if it uses this ability to create a disguise.
 
 If the target of a polymorph spell is slain or rendered unconscious, the spell ends. Any part of the body that is separated from the whole remains polymorphed until the effect ends. Incorporeal or gaseous creatures are immune to polymorph spells, as are creatures of the plant type. A creature with the shapechanger subtype (such as a lycanthrope or doppelganger) can revert to its natural form as a standard action. for a round.
 
@@ -4822,7 +4821,15 @@ Celerity, Lesser: Take a move action immediately, but be
 
 Crown of Veils: Gain +2 to Disguise and Hide, discharge
 
-Increase Virulence: Poison’s DC increases by 2. Insight M: Subject rolls twice, takes best
+Increase Virulence: Poison’s DC increases by 2. Insight of Good FortuneM: Subject rolls twice, takes best
+
+Master’s Touch: Subject gains immediate +4 bonus on a
+
+Ray of the Python: Creature can only attack once per round,
+
+Stretch Weapon: Melee weapon gains 5 ft. of reach for one
+
+Vertigo: Subject creature must succeed on a DC 10 Balance
 
 Healing Spirit: Ball of light heals 1d8/round.
 
@@ -4986,35 +4993,44 @@ Radiance: Creates daylight that dazzles undead.
 
 Renewed Vigor: Remove fatigue and +2 bonus to Constitution for 1 round/level.
 
-6th-Level 6th-Level Cleric Spell Chasing PerfectionM: Subject gains +4 to all abilities.
+6th-Level 6th-Level Cleric Spell Chasing M: Subject gains +4 to all abilities.
+
+|  | Perfection |
+| --- | --- |
+| Animalistic Power, subjects. |  |
+| Plague: disease. | One creature/level |
+| Pulse of Hate: | Nearby |
+| Righteous damage | Burst M +1/level (max Cleric Spells |
+| Chain Dispel: creatures. | Dispel |
+| Visions of the Future: bonus caster level. | to AC; discharge Cleric Spell |
+| Summon Golem: from a | Summon small amount SPELLS Druid Spells |
+| Animalistic Power: and Con. |  |
+| Drifts of the Shalm: leaves, | or ash. |
+| Linked Perception: on Listen | and Spot |
 
 7th-Level Cleric Spells
 
-Animalistic Power, Mass: As animalistic power, but multiple subjects. 7th-Level
+Mass: As animalistic power, but multiple 7th-Level contracts quickly terminal
 
-Plague: One creature/level contracts quickly terminal disease.
+enemies take 2d6 damage/round.
 
-Pulse of Hate: Nearby enemies take 2d6 damage/round. Righteous BurstM: Allies healed, enemies damaged 1d8 damage +1/level (max +35).
+: Allies healed, enemies damaged 1d8 +35).
 
-8th-Level Cleric Spells
+8th-Level multiple magical effects in multiple
 
-Chain Dispel: Dispel multiple magical effects in multiple creatures. DUSKBLADE
+## DUSKBLADE
 
-Visions of the Future: +2 sacred bonus on saves, +2 dodge bonus to AC; discharge spell to gain bonus equal to half 1st-Level caster level.
++2 sacred bonus on saves, +2 dodge spell to gain bonus equal to half 1st-Level
 
-9th-Level Cleric Spell
+9th-Level a clay, flesh, iron, or stone golem of like material.
 
-Summon Golem: Summon a clay, flesh, iron, or stone golem from a small amount of like material.
+## DRUID
 
-## DRUID SPELLS
+2nd-Level
 
-2nd-Level Druid Spells
+Subject gains +2 bonus to Str, Dex, 2nd-Level Create difficult terrain made of snow,
 
-Animalistic Power: Subject gains +2 bonus to Str, Dex, and Con. 2nd-Level
-
-Drifts of the Shalm: Create difficult terrain made of snow, leaves, or ash.
-
-Linked Perception: Allies gain +2 bonus/ally in spell area on Listen and Spot checks.
+Allies gain +2 bonus/ally in spell area checks.
 
 Druid Spells Alter FortuneX: Cause one creature to reroll any die roll.
 
@@ -5242,114 +5258,113 @@ Illus
 
 Necro Crown of the Grave: Command undead, discharge
 
-Trans Crown of Might: Gain +2 Strength, discharge to
+Trans Crown of Might: Gain +2 Strength, discharge to gain +8 bonus for 1 round.
 
-4th-Level Sorcerer/Wizard Spells Abjur Condemnation: Lowers subject outsider’s SR and
+Crown of Protection: +1 deflection bonus to AC, +1 resistance bonus on saves; discharge to gain +4 for 1 round.
 
-Conj
+Curse of Arrow Attraction: Subject takes –5 penalty to AC against ranged attacks.
+
+Energy Surge: As lesser energy surge, but 2d6 damage.
+
+Evard’s Menacing Tentacles: Grow two tentacles with 10-ft. reach that deal 1d8 damage each.
+
+Halt: Subject’s feet become stuck to ground.
+
+4th-Level Sorcerer/Wizard Spells Abjur Condemnation: Lowers subject outsider’s SR and stuns for 1 round.
+
+Slashing Dispel: As dispel magic, but creatures take damage for spells dispelled.
+
+Stifle Spell: Subject must concentrate or botch spell. Conj Bright Worms: Fiery worms damage enemies within 20-ft. spread.
+
+Doom Scarabs: Scarab swarm deals 1d6/2 levels, gives you temporary hit points. Explosive M: Area is covered with runes that explode on contact with creatures.
 
 |  | Rune Field |
 | --- | --- |
 | Whelm, Mass: 10d6) to 1 | 1d6 nonlethal creature/level. |
 | Bleakness: grants undead | 1d6 damage/round turn resistance |
 | Channeled Pyroburst: and radius | based on casting |
-| Crushing Grip: saves, and | Subject AC and –20 ft. |
+| Crushing Grip: saves, and paralyzed. | Subject AC and –20 ft. |
+| Slashing Dispel: damage for | As dispel spells dispelled. |
+| Crown of Veils: discharge | Gain to gain +8. |
+| Mirror Image, Greater: an additional | image each |
+| Phantom Battle: and denies | Illusion attacks of opportunity. |
+| Doom Scarabs: gives you temporary | Scarab hit |
+| Baleful Blink: attacks and | Subject has spells. |
+| Call of Stone: | Slowly turn |
+| Celerity: Take dazed for a | a standard round. |
+| Trollshape: a troll. | You take on |
+| Mystic Surge: level. Sorcerer/Wizard | Ally’s spell |
+| Field of Resistance: level. | Zone |
+| Mana Flux: | Magic in area |
 
 | Ench | damage/level (max |
 | --- | --- |
 | Evoc<br>and fast healing. | to living creatures, |
 
-Illus
+Deal fire damage, amount time. takes –2 on attacks, checks, penalty to speed, might be
 
-Necro Doom Scarabs: Scarab swarm deals 1d6/2 levels,
+magic, but creatures take
 
-Trans Baleful Blink: Subject has 50% chance of failure on
+| Illus | +2 to Disguise and Hide, |
+| --- | --- |
+|  | As mirror image, but gain<br>round.<br>of battle flanks creatures |
+| Necro | swarm deals 1d6/2 levels,<br>points. |
+| Trans | 50% chance of failure on<br>subject to stone.<br>action immediately, but be<br>the form and abilities of |
+| Univ | gains +2 DC and +1 caster |
 
-Univ
+| 5th-Level | Spells |
+| --- | --- |
+| Abjur | provides SR 11 + caster<br>has 20% failure chance. |
 
-5th-Level Sorcerer/Wizard Spells Abjur Field of Resistance: Zone provides SR 11 + caster
+Electric Vengeance: 2d8 damage +1/level (max +10) to opponent who damages you in melee.
 
-Electric Vengeance: 2d8 damage +1/level (max +10) gain +8 bonus for 1 round. to opponent who damages you in melee.
+Seeking Ray: Ray deals 4d6 electricity damage, ignores concealment and cover; you gain +4 on attacks with rays against the subject.
 
-Crown of Protection: +1 deflection bonus to AC,
-
-Seeking Ray: Ray deals 4d6 electricity damage, +1 resistance bonus on saves; discharge to gain +4 ignores concealment and cover; you gain +4 on for 1 round. attacks with rays against the subject.
-
-Blinding Color Surge: Blind subject for 1 round,
-
-Curse of Arrow Attraction: Subject takes –5 penalty gain invisibility. to AC against ranged attacks.
-
-Energy Surge: As lesser energy surge, but 2d6 damage.
+Blinding Color Surge: Blind subject for 1 round, gain invisibility.
 
 Vertigo: Subject creature must succeed on a DC 10 Balance check to move each round.
 
-Evard’s Menacing Tentacles: Grow two tentacles with 10-ft. reach that deal 1d8 damage each. fatigue, partially ignore SR.
-
-Halt: Subject’s feet become stuck to ground.
+fatigue, partially ignore SR.
 
 Dex, and Con.
 
-Celerity, Lesser: Take a move action immediately, but be dazed for 1 round. stuns for 1 round.
+Celerity, Lesser: Take a move action immediately, but be dazed for 1 round.
 
-Slashing Dispel: As dispel magic, but creatures take
-
-Energy Surge, Lesser: One attack deals an extra 1d6 energy damage. damage for spells dispelled.
+Energy Surge, Lesser: One attack deals an extra 1d6 energy damage.
 
 Increase Virulence: Poison’s DC increases by 2.
 
-Stifle Spell: Subject must concentrate or botch
+Share Talents: Subjects gain +2 bonus on skill checks.
 
-Share Talents: Subjects gain +2 bonus on skill spell. checks.
+Stretch Weapon: Melee weapon gains 5 ft. of reach for one attack.
 
-Bright Worms: Fiery worms damage enemies within
-
-Stretch Weapon: Melee weapon gains 5 ft. of reach 20-ft. spread. for one attack.
-
-Doom Scarabs: Scarab swarm deals 1d6/2 levels, gives you temporary hit points. Explosive M: Area is covered with runes that explode on contact with creatures. one energy type for one attack.
+one energy type for one attack.
 
 Energy Vulnerability: Subjects gain vulnerability to the specified energy.
 
 Dimension Step: Allies can immediately teleport a distance equal to their speed.
 
-Deal fire damage, amount
-
-Luminous Assassin, Lesser: Summons an assassin time. to attack the subject. takes –2 on attacks, checks, Melf’s Unicorn ArrowF: 1d8+8 damage and bull penalty to speed, might be rush; +1 unicorn arrow/3 levels beyond 5th. paralyzed.
-
-Slashing Dispel: As dispel magic, but creatures take
+Luminous Assassin, Lesser: Summons an assassin to attack the subject. Melf’s Unicorn ArrowF: 1d8+8 damage and bull rush; +1 unicorn arrow/3 levels beyond 5th.
 
 Regroup: Teleports nearby allies to your side.
 
-Scattering Trap: Imbue one 5-ft. square/2 levels damage for spells dispelled. with teleport trap.
+Scattering Trap: Imbue one 5-ft. square/2 levels with teleport trap. Alter FortuneX: Cause one creature to reroll any die roll.
 
-Crown of Veils: Gain +2 to Disguise and Hide, Alter FortuneX: Cause one creature to reroll any discharge to gain +8.
+Crown of Clarity: +2 to Listen and Spot, discharge spell to gain +8.
 
-Mirror Image, Greater: As mirror image, but gain die roll.
+Inevitable Defeat: Subject takes 3d6 nonlethal damage/round.
 
-Crown of Clarity: +2 to Listen and Spot, discharge an additional image each round. spell to gain +8.
+Bigby’s Disrupting Hand: Hand disrupts opponent’s spellcasting.
 
-Phantom Battle: Illusion of battle flanks creatures and denies attacks of opportunity.
+Prismatic Mist: Multicolored mist has random effect.
 
-Inevitable Defeat: Subject takes 3d6 nonlethal damage/round. gives you temporary hit points.
+Ray of the Python: Creature can only attack once per round, cannot make attacks of opportunity,–10 ft. penalty to speed.
 
-Bigby’s Disrupting Hand: Hand disrupts opponent’s spellcasting. attacks and spells.
+Legion of Sentinels: Ghostly swordsmen threaten a 10-foot radius, deal 1d8 damage +1/3 levels (max +5).
 
-Prismatic Mist: Multicolored mist has random
+Vertigo Field: Creatures have 20% miss chance and possibly become nauseated.
 
-Call of Stone: Slowly turn subject to stone. effect.
-
-Celerity: Take a standard action immediately, but be
-
-Ray of the Python: Creature can only attack once dazed for a round. per round, cannot make attacks of opportunity,–10
-
-Trollshape: You take on the form and abilities of ft. penalty to speed. a troll.
-
-Legion of Sentinels: Ghostly swordsmen threaten
-
-Mystic Surge: Ally’s spell gains +2 DC and +1 caster a 10-foot radius, deal 1d8 damage +1/3 levels (max level. +5).
-
-Vertigo Field: Creatures have 20% miss chance and possibly become nauseated. level. to gain +4 on turn or rebuke.
-
-Mana Flux: Magic in area has 20% failure chance.
+to gain +4 on turn or rebuke.
 
 Conj Dimension Shuffle: Teleport multiple creatures 7th-Level Sorcerer/Wizard Spells short distances within line of sight. Conj Luminous Assassin, Greater: As luminous assassin,
 
@@ -7090,44 +7105,33 @@ A phalanx of spectral swordfighters appears. Their blades are drawn, and they st
 
 A ghostly, incorporeal swordfighter appears in each square covered by this spell’s area. A swordfighter can share a space with another creature or object. Each swordfighter
 
-threatens the squares adjacent to it and Luminous Assassin can make one attack of opportunity per round. The swordfighters do not hinder movement, block terrain, or block line of effect. They can flank an opponent with each other and with your allies. Each swordfighter has hit points equal to twice your caster level and an Armor Class of 25. It makes saving Luminous Assassin CR 3 throws or checks with a bonus equal to your caster level.
+threatens the squares adjacent to it and Luminous can make one attack of opportunity per round. The swordfighters do not hinder movement, block terrain, or block line of effect. They can flank an opponent with each other and with your allies. Each swordfighter has hit points equal to twice your caster level and an Armor Class of 25. It makes saving Luminous throws or checks with a bonus equal to your caster level.
 
-Material Component: A pewter sword- extraplanar) fighter miniature figure.
+Material Component: A pewter swordfighter miniature figure.
 
-Speed 30 ft. (6 squares) Melee mwk rapier +5 (1d6+1/18–20) Ranged +1 shortbow +7 (1d6+1/×3) Base Atk +3; Grp +4 Atk Options sneak attack +3d6 Combat Gear potion of cure serious wounds, potion of darkvision Abilities Str 12, Dex 16, Con 13, Int 14, Wis 10, Cha 8 SQ trap sense +1 Feats Dodge, Improved Initiative, Mobility Skills Appraise +10, Balance +11, Disable Device +10, Escape Artist +11, Hide +11, Listen +8, Move
+Linked Perception Divination
 
-Silently +11, Open Lock +11, Search
+Level: Druid 2, ranger 1
 
-Conjuration (Summoning)
+Components: V, DF
 
-Level: Sorcerer/wizard 5
+Casting Time: 1 standard action
 
-This spell functions like lesser luminous assassin, except that the assassin has the statistics provided below.
+Range: 20 ft.
 
-Male human rogue 3 N Medium humanoid (human,
+Area: 20-ft.-radius emanation centered on you
 
-Init +6; Senses Listen +6, Spot +6 Languages Common, Dwarven, Elven , touch 12, flat-footed 14; Dodge,
+Duration: 1 minute/level (D)
 
-|  | AC 16 |
-| --- | --- |
-| Level: Druid 2, ranger 1 | hp 16 (3 HD) |
-| Components: V, DF | Resist evasion |
-| Casting Time: 1 standard action | Fort +3, Ref +6, Will +2 |
-| Range: 20 ft. | Speed 30 ft. (6 squares) |
-| Area: 20-ft.-radius emanation centered on you | Melee mwk rapier +4 (1d6+1/18–20) Ranged mwk shortbow +5 (1d6+1/×3) Luminous Base Atk +2; Grp +3 |
-| Duration: 1 minute/level (D) | Atk Options sneak attack +2d6 |
-| Saving Throw: Will negates (harmless) | Combat Gear potion of cure moderate |
-| Spell Resistance: Yes (harmless) | wounds, potion of darkvision Abilities Str 12, Dex 15, Con 13, Int 14, |
+Saving Throw: Will negates (harmless)
 
-| Linked Perception | Mobility |
-| --- | --- |
-| Divination | (+2 Dex, +3 armor, +1 shield) |
+Spell Resistance: Yes (harmless)
 
-Your senses are muddied for a moment, but Wis 10, Cha 8 when they clear, your sight and hearing are improved. Mobility
+Your senses are muddied for a moment, but when they clear, your sight and hearing are improved.
 
-This spell imparts to all allies in its area Device +8, Escape Artist +8, Hide a shared awareness of their surround- +8, Listen +6, Move Silently +8, ings. Each ally in the area (including Tumble +8 yourself) gains a +2 bonus on Spot and Listen checks per each ally in the masterwork studded leather armor, area. For example, if you and three masterwork rapier, masterwork allies are in the area, each of you gains buckler, cloak of resistance +1, a +6 bonus. masterwork shortbow, 200 gp
+This spell imparts to all allies in its area a shared awareness of their surroundings. Each ally in the area (including yourself) gains a +2 bonus on Spot and Listen checks per each ally in the area. For example, if you and three allies are in the area, each of you gains a +6 bonus.
 
-Longstrider, Mass Luminous Assassin, Greater Transmutation
+Longstrider, Mass Luminous Transmutation
 
 Level: Druid 5, ranger 4
 
@@ -7139,19 +7143,23 @@ Range: 60 ft.
 
 Area: 60-ft.-radius emanation centered on you
 
-Duration: 1 hour/level (D) Luminous Assassin CR 5
+Duration: 1 hour/level (D) Luminous
 
 Saving Throw: Fortitude negates (harmless)
 
-Spell Resistance: Yes (harmless) extraplanar)
+Spell Resistance: Yes (harmless)
 
-Reality bends at your behest, speeding up your allies. Mobility, uncanny dodge
+Reality bends at your behest, speeding up your allies.
 
 All allies in the area gain a +10-foot enhancement bonus to their speed scores.
 
-+10, Spot +8, Tumble +11 Possessions combat gear plus masterwork studded leather armor, masterwork rapier, masterwork buckler, cloak of resistance +1, +1 shortbow, 200 gp
+Speed 30 ft. (6 squares) Melee mwk rapier +5 (1d6+1/18–20) Ranged +1 shortbow +7 (1d6+1/×3) Base Atk +3; Grp +4 Atk Options sneak attack +3d6 Combat Gear potion of cure serious wounds, potion of darkvision Abilities Str 12, Dex 16, Con 13, Int 14, Wis 10, Cha 8 SQ trap sense +1 Feats Dodge, Improved Initiative, Mobility Skills Appraise +10, Balance +11, Disable Device +10, Escape Artist
 
-Assassin, Lesser Conjuration (Summoning)
++11, Hide +11, Listen +8, Move
+
+Silently +11, Open Lock +11, Search +10, Spot +8, Tumble +11 Possessions combat gear plus masterwork studded leather armor, masterwork rapier, masterwork buckler, cloak of resistance +1, +1 shortbow, 200 gp
+
+Luminous Assassin, Lesser Conjuration (Summoning)
 
 Level: Sorcerer/wizard 3
 
@@ -7175,23 +7183,31 @@ A lesser luminous assassin appears above one creature within range and drops ont
 
 After its initial attack, a luminous assassin attacks its target every round, taking its turn after your turn is completed. It fights intelligently and does not need to be directed by you. If the creature flees, the assassin pursues it to the best of its ability. If the creature dies or escapes, the assassin waits for you to direct it to another creature (a free action). You cannot command the assassin to do anything except attack creatures or wait (do nothing but defend itself), nor can you direct
 
-Feats Dodge, Improved Initiative,
+Assassin Conjuration (Summoning)
 
-Skills Appraise +8, Balance +8, Disable
+Level: Sorcerer/wizard 5
 
-Open Lock +8, Search +8, Spot +6,
+This spell functions like lesser luminous assassin, except that the assassin has the statistics provided below.
 
-Possessions combat gear plus
+### Assassin CR 3
 
-Conjuration (Summoning)
+Male human rogue 3 N Medium humanoid (human, extraplanar) Init +6; Senses Listen +6, Spot +6 Languages Common, Dwarven, Elven AC 16, touch 12, flat-footed 14; Dodge, Mobility
+
+(+2 Dex, +3 armor, +1 shield) hp 16 (3 HD) Resist evasion Fort +3, Ref +6, Will +2 Speed 30 ft. (6 squares) Melee mwk rapier +4 (1d6+1/18–20) Ranged mwk shortbow +5 (1d6+1/×3) Base Atk +2; Grp +3 Atk Options sneak attack +2d6 Combat Gear potion of cure moderate wounds, potion of darkvision Abilities Str 12, Dex 15, Con 13, Int 14, Wis 10, Cha 8 Feats Dodge, Improved Initiative,
+
+Mobility Skills Appraise +8, Balance +8, Disable Device +8, Escape Artist +8, Hide +8, Listen +6, Move Silently +8,
+
+Open Lock +8, Search +8, Spot +6, Tumble +8 Possessions combat gear plus masterwork studded leather armor, masterwork rapier, masterwork buckler, cloak of resistance +1, masterwork shortbow, 200 gp
+
+Assassin, Greater Conjuration (Summoning)
 
 Level: Sorcerer/wizard 7
 
 This spell functions like luminous assassin, except that the assassin has the statistics provided below.
 
-Male human rogue 5 N Medium humanoid (human,
+### Assassin CR 5
 
-Init +7; Senses Listen +8, Spot +8 Languages Common, Dwarven, Elven AC 17, touch 13, flat-footed 14; Dodge,
+Male human rogue 5 N Medium humanoid (human, extraplanar) Init +7; Senses Listen +8, Spot +8 Languages Common, Dwarven, Elven AC 17, touch 13, flat-footed 14; Dodge, Mobility, uncanny dodge
 
 (+3 Dex, +3 armor, +1 shield) hp 25 (5 HD) Resist evasion Fort +3, Ref +8, Will +2
 
@@ -9710,57 +9726,100 @@ Criterion Affiliation Score Modifier Character level +1/2 PC’s level 5 or more
 
 Titles, Benefits, and Duties: As you rise through the ranks of the Consortium, you learn to increase your negotiating skills, and you gain access to great wealth.
 
-Affiliation Score Title: Benefits and Duties 3 or lower No affiliation. 4–10 Freelancer: The Consortium occasionally calls on you to help on specific jobs. 11–20 Associate: +1 competency bonus on
+Affiliation
 
-Diplomacy checks when speaking about business matters. 21–29 Subguild Head: Placed in charge of one of the many subguilds and commanding the services of five 4th-level experts (allot skill points as you like, for you can choose from the many clerks in the Consortium). Once per month, your experts must each make a DC 20 Appraise check and a DC 15 Gather Information check. If three or more fail the Appraise check, business is bad, and you lose 1 point from your affiliation score. If all five fail the Gather Information check, you fail to anticipate and deter a kidnap and ransom attempt targeting you or your family, and an EL 10 band of rogues arrives to carry out the deed. 30 or higher Secretary of the Overguild: Can borrow up to 30,000 gp in cash from guild coffers, but this debt must be repaid within one year.
+| Score | Title: |
+| --- | --- |
+| 3 or lower | No affiliation. |
+| 4–10 |  |
+| 11–20 |  |
+
+|  | Benefi ts and Duties |
+| --- | --- |
+| Freelancer: calls | The Consortium occasionally on you to help on specifi c jobs. |
+| Associate: Diplomacy business | +1 competency bonus on checks when speaking about matters. |
+| Subguild Head: the many services points the many per month, DC 20 Information Appraise lose 1 all fi ve you fail ransom and an out the | Placed in charge of one of subguilds and commanding the of fi ve 4th-level experts (allot skill as you like, for you can choose from clerks in the Consortium). Once your experts must each make a Appraise check and a DC 15 Gather check. If three or more fail the check, business is bad, and you point from your affi liation score. If fail the Gather Information check, to anticipate and deter a kidnap and attempt targeting you or your family, EL 10 band of rogues arrives to carry deed. |
+| Secretary of the Overguild: 30,000 | Can borrow up to gp in cash from guild coffers, but this |
+
+21–29
+
+30 or higher
+
+debt must be repaid within one year.
 
 Executive Powers: Craft, gift, trade.
 
 ## CARAVAN OF SHADOWS
 
-Symbol: Once affiliated, you receive a tattoo of a game token on the back of your left hand in a solemn ceremony. When other members see the tattoo, they’re more likely to talk to you and believe what you say.
+|  | Affiliation |
+| --- | --- |
+| Symbol: Once affi liated, you receive a tattoo of a game on the back of your left hand in a solemn ceremony. other members see the tattoo, they’re more likely to to you and believe what you say. | Score 23–29 30 |
+| Background, Goals, and Dreams: On the surface, the of Shadows is a prosperous halfl ing clan. But as with halfl ing affairs, there’s more going on beneath the Halfl ing characters with a connection to the Caravan Shadows are part of a network of thieves, spies, and con that stretches across a wide swath of civilization. The Caravan of Shadows travels from city to city in a long train, staying at each major settlement for a few days. caravan’s bards, acrobats, and other entertainers hold a of performances, and the clan’s merchants buy and spices and other valuable but easily portable goods. Less members of the caravan pick the pockets of the larger commit burglaries on a nightly basis, or fl eece the naïve games of chance or shady business deals. CASTLE | breastplate the below one Fort |
+| Type: Business (racial). | Regdar |
+| Scale: 7 (city and outliers). | oases |
+| Affi liation Score Criteria: Only halfl ings are eligible join the caravan. Nonhalflings are sometimes allowed travel with them—especially on dangerous roads—but travelers don’t get a glimpse of the inner workings of caravan. | leaving, small through, in provides |
+| Affi liation Score Modifi er level +1/2 PC’s level +2 +1 or more ranks in Sleight of Hand +2 or more ranks in Perform +1 another caravan member elude law enforcement +1 or cheat others out of at least 10,000 gp, donate proceeds to the caravan +1 | recruits arms, rogues. and als of Reviled, |
+| Titles, Benefits, and Duties: The reward for greater liation with the Caravan of Shadows is a keener talent | castle |
 
-Background, Goals, and Dreams: On the surface, the Caravan of Shadows is a prosperous halfling clan. But as with many halfling affairs, there’s more going on beneath the surface. Halfling characters with a connection to the Caravan of Shadows are part of a network of thieves, spies, and con artists that stretches across a wide swath of civilization.
+token When talk
 
-The Caravan of Shadows travels from city to city in a long wagon train, staying at each major settlement for a few days. The caravan’s bards, acrobats, and other entertainers hold a series of performances, and the clan’s merchants buy and sell spices and other valuable but easily portable goods. Less savory members of the caravan pick the pockets of the larger folk, commit burglaries on a nightly basis, or fleece the naïve in games of chance or shady business deals.
+Caravan many surface. of artists
 
-Type: Business (racial).
+wagon The series sell savory folk, in
 
-Scale: 7 (city and outliers).
+to to fellow the
 
-Affiliation Score Criteria: Only halflings are eligible to join the caravan. Nonhalflings are sometimes allowed to travel with them—especially on dangerous roads—but fellow travelers don’t get a glimpse of the inner workings of the caravan.
+Criterion Character Rogue Bard 10 10 Help Steal then
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level Rogue +2 Bard +1 10 or more ranks in Sleight of Hand +2 10 or more ranks in Perform +1 Help another caravan member elude law enforcement +1 Steal or cheat others out of at least 10,000 gp, then donate proceeds to the caravan +1
+affi for the skills that have the made the caravan so prosperous. And if the caravan is in town, you can sell the loot from your adventures to them at an advantageous rate.
 
-Titles, Benefits, and Duties: The reward for greater affiliation with the Caravan of Shadows is a keener talent for the skills that have the made the caravan so prosperous. And if the caravan is in town, you can sell the loot from your adventures to them at an advantageous rate.
+Affiliation
 
-Affiliation Score Title: Benefits and Duties 3 or lower Not affiliated or junior member with no benefits. 4–10 Caravan Member: +2 racial bonus on Bluff, Gather Information, and Sleight of Hand checks. 11–15 Shadow Pawn: Can sell jewelry, art, and magic items to the caravan masters for 60% of their purchase price. +2 circumstance bonus on attempts to influence the attitude of caravan members. 16–22 Shadow Knight: Additional +2 racial bonus on all saving throws. +4 racial bonus on
+| Score | Title: |
+| --- | --- |
+| 3 or lower | Not affiliated or junior member with no<br>benefits. |
+| 4–10 |  |
 
-Bluff, Gather Information, and Sleight of
+Title: Benefits and Duties
 
-Hand checks. +4 circumstance bonus on attempts to influence the attitude of caravan members.
-
-Affiliation Score Title: Benefits and Duties 23–29 Shadow Rook: You can sell jewelry, art, and magic items to the caravan masters for 70% of their purchase price. 30 or higher Shadow Castle: +6 racial bonus on Bluff, Gather Information, and Sleight of Hand checks. +8 circumstance bonus on attempts to influence the attitude of caravan members.
+Shadow Rook: You can sell jewelry, art, and magic items to the caravan masters for 70% of their purchase price. or higher Shadow Castle: +6 racial bonus on Bluff, Gather Information, and Sleight of Hand checks. +8 circumstance bonus on attempts to influence the attitude of caravan members.
 
 Executive Powers: Pariah, shadow war, trade.
 
-## CASTLE MAIRO
+## MAIRO
 
-Symbol: The symbol of Castle Mairo is the battered breastplate of Herridek I. In more intricate heraldic designs, the broken flint hammers of troglodytes can be seen lying below the shield.
+Symbol: The symbol of Castle Mairo is the battered of Herridek I. In more intricate heraldic designs, broken flint hammers of troglodytes can be seen lying the shield.
 
-Background, Goals, and Dreams: Three centuries and one day after the Third Troglodytic Ruin razed the original Fort Mairo to the ground, Castle Mairo was raised in its place. Regdar had defeated Iathra, Pharaoh of the Reviled, and the oases on the edges of the desert were once again safe. Before leaving, Regdar helped his brother, Herridek II, to found a small keep on the border of the dunes.
+Background, Goals, and Dreams: Three centuries and day after the Third Troglodytic Ruin razed the original Mairo to the ground, Castle Mairo was raised in its place. had defeated Iathra, Pharaoh of the Reviled, and the on the edges of the desert were once again safe. Before Regdar helped his brother, Herridek II, to found a keep on the border of the dunes. Life in the oasis can be harsh when the sandstorms roll but the presence of copper, platinum, and mithral the surrounding hills and even the bubbling oasis itself ample reason for the castle’s continued existence.
 
-Life in the oasis can be harsh when the sandstorms roll through, but the presence of copper, platinum, and mithral in the surrounding hills and even the bubbling oasis itself provides ample reason for the castle’s continued existence.
-
-Members: Herridek II rules the castle wisely, and he recruits all manner of citizens to his nascent barony: men-atarms, certainly, but also wizards, bards, rangers, and skilled rogues. The castle is especially desperate for divine casters and healers.
-
-Herridek II is a beneficent monarch and allows individuals to enter and leave his domain at their leisure. In times of crisis—if a new pharaoh were to rise in the lands of the Reviled, for instance—all those nearby are drawn inside the castle walls and expected to aid in its defense.
+Members: Herridek II rules the castle wisely, and he all manner of citizens to his nascent barony: men-atcertainly, but also wizards, bards, rangers, and skilled The castle is especially desperate for divine casters healers. Herridek II is a beneficent monarch and allows individuto enter and leave his domain at their leisure. In times crisis—if a new pharaoh were to rise in the lands of the for instance—all those nearby are drawn inside the walls and expected to aid in its defense.
 
 Type: Government.
 
 Scale: 9 (regional/barony).
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base attack bonus +5 or higher +1 Base attack bonus +10 or higher* +2 5 or more ranks in Survival +1 Can cast cure spells 2nd level or higher +4 Explored the shafts of +1 for each the Raptor-Pharaohs tomb shaft fully explored Slew Raptor-Pharaoh mummy +1/4 Hit Dice of mummy Knew Regdar or Herridek I +4 Takes part in defense of the fort against raiders +4 Is an outlaw –2 Retreats in battle –2 Commits a crime within the barony –10 Is member of a thieves guild –10
+Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base attack bonus +5 or higher +1 Base attack bonus +10 or higher* +2
+
+|  | Benefi ts and Duties |
+| --- | --- |
+| Caravan Member: Gather checks. | +2 racial bonus on Bluff, the Raptor-Pharaohs Information, and Sleight of Hand Slew Raptor-Pharaoh mummy +1/4 Hit Dice of mummy Knew Regdar or Herridek I |
+| Shadow Pawn: magic of their bonus of caravan | Can sell jewelry, art, and Takes part in defense of the fort against raiders items to the caravan masters for 60% Is an outlaw purchase price. +2 circumstance Retreats in battle on attempts to influence the attitude Commits a crime within the barony members. Is member of a thieves guild |
+| Shadow Knight: on all | Additional +2 racial bonus * Overlaps (does not stack with) the modifier for a base saving throws. +4 racial bonus on |
+
+11–15
+
+16–22
+
+Bluff, Gather Information, and Sleight of Hand checks. +4 circumstance bonus on attempts to influence the attitude of caravan members.
+
+| 5 or more ranks in Survival | +1 |
+| --- | --- |
+| Can cast cure spells 2nd level or higher | +4 |
+| Explored the shafts of<br>tomb shaft fully explored | +1 for each |
+
++4 +4 –2 –2 –10 –10
+
+attack bonus of +5 or higher.
 
 Titles, Benefits, and Duties: As you advance in the hierarchy of the barony, you gain access to its riches and
 
@@ -9776,14 +9835,19 @@ Affiliation
 | 4–10 |  |
 | 11–20 |  |
 | 21–29 |  |
-|  | Gather Information checks made within the<br>barony. |
-| 30 or higher | Knight Baronet: Command the services of<br>an honor guard consisting of twelve 1st-level<br>fighters, two 5th-level fighters, one 5th-level<br>wizard, and two 7th-level halfling rangers<br>mounted on giant eagles. |
+
+Heironeous millennia ago—not by Dis, but by Hextor, who attempted to shirk responsibility for his deed (and to better secure his prize) by loaning the chalice to the Iron Lord of the Second—was not a powerful magic item, nor even an artifact. As revealed to Arbinget Ivenay by the solar Tomal on the eve of St. Vorgan’s Day 1,223 years ago, the Chalice of Heironeous is in fact the daughter of Heironeous, a young goddess-angel now held in durance vile deep in Dispater’s Iron Tower. Every day, the Lightning Councilors dream of
 
 |  | Benefi ts and Duties |
 | --- | --- |
 | Free Citizen: gain | Are a citizen of the barony but no special status. |
 | Hero: checks | +2 circumstance bonus on Diplomacy involving other cirizens of the barony. |
-| Knight: which | Gain the patronage of Herridek II, grants a +4 bonus on Diplomacy and |
+| Knight: which Gather barony. | Gain the patronage of Herridek II, grants a +4 bonus on Diplomacy and Information checks made within the Knight |
+| Knight Baronet: an honor | Command the services of guard consisting of twelve 1st-level |
+
+30 or higher
+
+fighters, two 5th-level fighters, one 5th-level wizard, and two 7th-level halfling rangers mounted on giant eagles.
 
 Executive Powers: Law, raid, war.
 
@@ -9797,15 +9861,13 @@ Members: Many members of the Chalice are paladins, priests, and fighters; many o
 
 The Chalice is not a vengeful organization, and freely allows members to leave its ranks. If a member departs due to falling from paladinhood, fiendish possession, or alignment change—or tries to covertly corrupt the Chalice from within after suffering one of these fates—the Lightning Council dispatches an EL 14 exorcism squad (typically a 13th-level paladin and a 13th-level cleric of Olidammara) that is more inclined to smite first and ask for repentance by means of speak with dead much later.
 
-Secrets: When you attain the rank of Lightning Councilor, the other councilors lead you somberly to the Eyrie of Heironeous. There, among the lightning rods of the order, under a clouding sky, they inform you of the true nature of the Chalice of Heironeous. What was stolen from
-
-Heironeous millennia ago—not by Dis, but by Hextor, who attempted to shirk responsibility for his deed (and to better secure his prize) by loaning the chalice to the Iron Lord of the Second—was not a powerful magic item, nor even an artifact. As revealed to Arbinget Ivenay by the solar Tomal on the eve of St. Vorgan’s Day 1,223 years ago, the Chalice of Heironeous is in fact the daughter of Heironeous, a young goddess-angel now held in durance vile deep in Dispater’s Iron Tower. Every day, the Lightning Councilors dream of rescuing her; every day, they come no closer.
+Secrets: When you attain the rank of Lightning Councilor, the other councilors lead you somberly to the Eyrie of Heironeous. There, among the lightning rods of the order, under a clouding sky, they inform you of the true nature of the Chalice of Heironeous. What was stolen from rescuing her; every day, they come no closer.
 
 Type: Fighting company.
 
 Scale: 12 (multiregional/kingdom).
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base attack bonus +10 or higher +1 Can cast divine spells +1 Knight of the Chalice prestige class +1 per two levels Wields a holy avenger +8 Has slain a fiend with more than 9 HD +1 per fiend Has written a treatise on slaying fiends +2 Successful mission on behalf of the Chalice +2 per mission Successful mission on behalf of the Lightning Council +4 per mission Neutral alignment –15 Evil alignment –25 Defeated by a fiend –4 Friends with a half-fiend, tiefling, or other tainted –10
+Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base attack bonus +10 or higher +1 Can cast divine spells +1 of the Chalice prestige class +1 per two levels Wields a holy avenger +8 Has slain a fiend with more than 9 HD +1 per fiend Has written a treatise on slaying fiends +2 Successful mission on behalf of the Chalice +2 per mission Successful mission on behalf of the Lightning Council +4 per mission Neutral alignment –15 Evil alignment –25 Defeated by a fiend –4 Friends with a half-fiend, tiefling, or other tainted –10
 
 Titles, Benefits, and Duties: As you advance within the ranks of the Chalice, you learn demon-fighting techniques and how to resist the temptations of fiends.
 
@@ -9876,15 +9938,39 @@ Dragon Island, humans and dragons live together in harmony
 
 do than fly around with humans on their backs. Those who become dragonspeakers imbibe a ritual draught containing dragon blood; this liquid lengthens the human life span and makes the dragons more likely to regard you as a suitable rider. But only the best dragonspeakers are offered the ritual that turns them into dragonriders, who are able to command a dragon for as long as it takes a moon to wax and then wane into nothingness. The greatest heroes of Dragon Island mystically bond with their mounts, creating an ongoing relationship between willing steed and rider.
 
-Affiliation Score Title: Benefits and Duties 3 or lower Not affiliated or junior member with no benefits. 4–10 Dragon Island Native: +2 circumstance bonus on attempts to influence the attitude of Dragon Island residents. Your age categories (see page 109 of the Player’s
+Affiliation
 
-Handbook) become twice as long, although you don’t revert to a younger age category. 11–15 Dragonspeaker: +4 bonus on saving throws against a dragon’s frightful presence. +2 racial bonus on Knowledge (arcana) and
+| Score | Title: |
+| --- | --- |
+| 3 or lower | Not affiliated or junior member with no<br>benefits. |
+| 4–10 |  |
 
-Knowledge (history) checks. 15–22 Dragonrider: +4 racial bonus on Ride checks when riding a dragon. 23–29 Dragonknight: If you take the Leadership feat, you can have a dragon cohort. 30 or higher Dragonmaster: +8 racial bonus on
+The Elves of the High Forest have a semicommunal lifestyle, so they favor characters with skills or class abilites that make a woodland lifestyle easier. The fastest way to gain status within the Elves of the High Forest is to perform missions on their behalf. The elves particularly favor missions that protect the forest as a whole from interlopers—from human woodcutters to drow raiders.
 
-Ride checks when riding a dragon. +8 circumstance bonus on attempts to influence the attitude of Dragon Island residents.
+| Criterion | Affiliation Score Modifier |
+| --- | --- |
+| Character level | +1/2 PC’s level |
+| Druid or ranger | +1 |
+| 10 or more ranks in Knowledge | (nature) or |
+| Profession (herbalist) | +2 |
 
-Immune to the frightful presence of dragons. Your age categories
+|  | Benefi ts and Duties |
+| --- | --- |
+| Dragon Island Native: bonus of Dragon categories Handbook you don’t | +2 circumstance mission” on attempts to infl uence the attitude Island residents. Your age (see page 109 of the Player’s ) become twice as long, although revert to a younger age category. |
+| Dragonspeaker: against racial Knowledge | +4 bonus on saving throws a dragon’s frightful presence. +2 of bonus on Knowledge (arcana) and the (history) checks. |
+| Dragonrider: when | +4 racial bonus on Ride checks riding a dragon. |
+| Dragonknight: feat, | If you take the Leadership you can have a dragon cohort. dangerous |
+| Dragonmaster: Ride | +8 racial bonus on night, checks when riding a dragon. +8 stealth, |
+
+11–15
+
+15–22
+
+23–29
+
+30 or higher
+
+circumstance bonus on attempts to influence the attitude of Dragon Island residents. Immune to the frightful presence of dragons. Your age categories
 
 (see page 109 of the Player’s
 
@@ -9904,29 +9990,20 @@ Scale: 6 (city).
 
 Affiliation Score Criteria: To gain affiliation with the Elves of the High Forest, you need only be an elf or half-elf. The elves have many non-elf friends in the forest, but only those with elf blood can partake in the privileged Hunt of the Full Moon. You don’t need to grow up among the Elves of the High Forest; you can be from a far-off elf community, and you’ll still gain affiliation with these elves normally.
 
-The Elves of the High Forest have a semicommunal lifestyle, so they favor characters with skills or class abilites that make a woodland lifestyle easier. The fastest way to gain status within the Elves of the High Forest is to perform missions on their behalf. The elves particularly favor missions that protect the forest as a whole from interlopers—from human woodcutters to drow raiders.
-
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level Druid or ranger +1 10 or more ranks in Knowledge (nature) or Profession (herbalist) +2 Each successful mission +2 Each successful forest defense mission* +4
-
-- Overlaps (does not stack with) the “each successful mission” bonus.
+| Each successful mission | +2 |
+| --- | --- |
+| Each successful forest defense mission* | +4 |
+| * Overlaps (does not stack with) the “each successful<br>bonus. |  |
 
 Titles, Benefits, and Duties: The Elves of the High Forest offer specialized training in woodcraft for those they favor.
 
-Those who reach a new level of status within the Elves of the High Forest attain the new benefits after attending the Hunt of the Full Moon—a combination night-hunt and ritual. The greatest hunters among the elves take you on an all-night hunt for elusive game. The target is traditionally a half-fey white stag, but sometimes the elves hunt more dangerous quarry by necessity or for variety. During the night, they teach you specialized techniques in perception, stealth, and moving through the wilderness. Some say the hunters leave the Material Plane entirely and wind up hunting mystical game among the fey of Arborea. You’ll return in the morning exhausted, but with the sharper perceptions and peerless camouflage of the greatest elf hunters.
+Those who reach a new level of status within the Elves the High Forest attain the new benefits after attending Hunt of the Full Moon—a combination night-hunt and ritual. The greatest hunters among the elves take you on an all-night hunt for elusive game. The target is traditionally a half-fey white stag, but sometimes the elves hunt more quarry by necessity or for variety. During the they teach you specialized techniques in perception, and moving through the wilderness. Some say the hunters leave the Material Plane entirely and wind up hunting mystical game among the fey of Arborea. You’ll return in the morning exhausted, but with the sharper perceptions and peerless camouflage of the greatest elf hunters.
 
 The Elves of the High Forest take part in the Hunt of the Full Moon
 
 Affiliation Score Title: Benefits and Duties 3 or lower Not affiliated or junior member with no benefits. 4–10 Friend of the High Forest: +2 circumstance bonus on attempts to influence the attitude of High Forest elves. 11–15 Guardian of the Branch: +4 racial bonus on Listen, Search, and Spot checks. 16–22 Guardian of the Trunk: +4 racial bonus on Hide and Move Silently checks performed outdoors. +4 circumstance bonus on attempts to influence the attitude of High Forest elves. 23–29 Guardian of the Root: +8 racial bonus on Listen, Search, and Spot checks, and the woodland stride ability (PH 48). +8 circumstance bonus on attempts to influence the attitude of High Forest elves. 30 or higher Guardian of the Forest’s Heart: +2 effective caster level to all druid and ranger spells when casting spells within the boundaries of the High Forest.
 
-Executive Powers: Craft, harvest, plague.
-
-## THE GOLDEN HELM GUILD
-
-Symbol: A golden helm is the symbol of the guild, naturally. Working in their smithies and forges, the gnomes often wear yellow skullcaps to indicate their affiliation.
-
-Background, Goals, and Dreams: The Golden Helm Guild is a network of expert master crafters that spans dozens of gnome communities, making fine armor, weapons, and other gear for the greatest heroes of the gnomes. But the Golden Helm is no mere blacksmithing guild. It focuses on
-
-The gnomes of the Golden Helm Guild make fine weapons and armor— and they’re capable of using them creating rare items invested with potent magic, each one a testament to its maker’s skill and power.
+creating rare items invested with potent magic, each one a testament to its maker’s skill and power.
 
 Missions on behalf of the Golden Helm Guild often involve securing rare ores or finding other special ingredients that the guild can use in its most potent creations.
 
@@ -9938,15 +10015,53 @@ Scale: 10 (regional/march).
 
 Affiliation Score Criteria: Guild membership is open only to gnomes, but anyone who can swing a hammer is welcome to sign up for an apprenticeship. Unless you have some talent for crafting either mundane or magic items, you won’t derive any benefit from your affiliation.
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level 10 or more ranks in at least one Craft skill +2 10 or more ranks in a second Craft skill +2 20 or more ranks in at least one Craft skill +4 Per item creation feat* +1 Each successful mission +1 Per magic item worth at least 10,000 gp made for guild +1
+|  | Criterion |
+| --- | --- |
+| Executive Powers: Craft, harvest, plague. GOLDEN HELM GUILD | Character level 10 or more ranks in at least one 10 or more ranks in a second Craft 20 or more ranks in at least one |
+| Symbol: A golden helm is the symbol of the guild, natu- Working in their smithies and forges, the gnomes often yellow skullcaps to indicate their affi liation. | Per item creation feat* Each successful mission Per magic item worth at least |
+| Background, Goals, and Dreams: The Golden Helm is a network of expert master crafters that spans dozens | 10,000 gp made for guild * Does not include the item creation |
 
-- Does not include the item creation feat gained by someone who becomes a Golden Helm Master (see below).
+## THE
+
+rally. wear
+
+Guild of gnome communities, making fine armor, weapons, and other gear for the greatest heroes of the gnomes. But the Golden Helm is no mere blacksmithing guild. It focuses on
+
+The gnomes of the Golden Helm Guild make fine weapons and armor— and they’re capable of using them
+
+Affiliation Score Modifier
+
++2
+
++2
+
++4
+
+someone who becomes a Golden Helm Master (see below).
 
 Titles, Benefits, and Duties: When you’ve earned enough affiliation to attain new benefits, you need only apply for a promotion at the nearest Golden Helm chapterhouse, which exists in any gnome community of large town size or larger. After a series of examinations, the guild will award you the new rank and hold a lavish feast in your honor.
 
-Affiliation Score Title: Benefits and Duties 3 or lower Not affiliated or junior member with no benefits. 4–10 Golden Helm Apprentice: +2 racial bonus on Appraise checks relating to stone or metal objects. +4 racial bonus on any one Craft skill. 11–15 Golden Helm Journeyman: +6 racial bonus on Appraise checks relating to stone or metal objects. +6 racial bonus on the Craft skill you chose when you were a journeyman, and a +4 racial bonus on another Craft skill. 15–22 Golden Helm Master: Gain Craft Magic
+Affiliation
 
-Arms and Armor as a bonus feat. You can craft magic arms and armor as if you had a caster level equal to 1/2 your Hit Dice. This ability does not allow you to meet any other prerequisites of crafting a magic item. 23–29 Golden Helm Grandmaster: Craft magic arms and armor as if you had a caster level equal to your Hit Dice.
+| Score | Title: |
+| --- | --- |
+| 3 or lower | Not affiliated or junior member with no<br>benefits. |
+| 4–10 |  |
+
+|  | Benefi ts and Duties |
+| --- | --- |
+| Golden Helm Apprentice: Appraise objects. | +2 racial bonus on checks relating to stone or metal +4 racial bonus on any one Craft skill. |
+| Golden Helm Journeyman: on Appraise metal skill you and a | +6 racial bonus checks relating to stone or objects. +6 racial bonus on the Craft chose when you were a journeyman, +4 racial bonus on another Craft skill. |
+| Golden Helm Master: Arms craft caster ability prerequisites | Gain Craft Magic and Armor as a bonus feat. You can magic arms and armor as if you had a level equal to 1/2 your Hit Dice. This does not allow you to meet any other of crafting a magic item. |
+| Golden Helm Grandmaster: arms | Craft magic and armor as if you had a caster level |
+
+11–15
+
+15–22
+
+23–29
+
+equal to your Hit Dice.
 
 Affiliation
 
@@ -10012,9 +10127,38 @@ Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base atta
 
 Titles, Benefits, and Duties: As you learn the ways of the Merata, you learn to make these smoke signals yourself as you increase your survival skills and become closer to nature.
 
-Affiliation Score Title: Benefits and Duties 3 or lower No affiliation. 4–10 Lowborn: The Merata Kon hold less contempt for you than for most. 11–20 Setaf Kon: +2 competence bonus on
+Affiliation half-orcs, dwarves, and gnomes, two centaurs and one gynosphinx are known to be associated with the affiliation.
 
-Diplomacy checks involving your clanmates and a +2 competency bonus on Survival checks made when traveling with clanmates. 21–29 Trebor Kon: Become a subchief and have a 3rd-level adept to assist you. By a system of bonfires and smoke, you can transmit signals 200 miles across the Stalking Plains in 1d2 days. 30 or higher Clan Chief: You are accompanied by four chief’s men (6th-level barbarians), and your counsel is a 4th-level cleric/4th-level bard.
+| Score | Title: |
+| --- | --- |
+| 3 or lower | No affiliation. |
+| 4–10 |  |
+| 11–20 |  |
+
+No one knows what happens if you try to leave the One and the Five. For some reason, no one ever has—or at least, no one is talking about it.
+
+Secrets: Once you reach an affiliation score of 30, you must defeat one of the current One and Five in a mortal spell duel. After killing your opponent, you are inducted into the heart of the cabal, where you learn that the order is devoted to Vecna, and that the One represents his Eye, and the Five represent the fingers of his severed hand.
+
+You need not worry about converting to worship of Vecna at this point—when you first attained an affiliation score of 25 or higher and the subtle wooings of the inner cabal did not persuade you to convert to the service of the Maimed Lord, EL 14 assault squads of summoned monsters and golems are sent to kill you before you learn the cabal’s secret.
+
+Type: Cabal.
+
+Scale: 10 (regional/march).
+
+Criterion Affiliation Score Modifier Character level +1/2 PC’s level 5 or more ranks in Knowledge (arcana) +1 Can prepare arcane spells +1 Can cast arcane spells of 3rd level or higher +1
+
+|  | Benefi ts and Duties |
+| --- | --- |
+| Lowborn: contempt | The Merata Kon hold less Donates magic item valued at 1,000 gp for you than for most. or more to the cabal |
+| Setaf Kon: Diplomacy and a checks | +2 competence bonus on Shares 5th-level or higher-level spell with other checks involving your clanmates wizards at cabal Grand Convocation, held twice/year +2 +2 competency bonus on Survival Completes mission for the leaders of the made when traveling with clanmates. cabal, the One and the Five |
+| Trebor Kon: 3rd-level of bonfi signals in 1d2 | Become a subchief and have a Can cast divine spells adept to assist you. By a system Divulges identities of members or res and smoke, you can transmit other secrets of the cabal 200 miles across the Stalking Plains Is known to investigate days. the identities or the nature |
+| Clan Chief: chief’s | You are accompanied by four of the One and the Five men (6th-level barbarians), and your Is a member of a spy ring |
+
+21–29
+
+30 or higher
+
+counsel is a 4th-level cleric/4th-level bard.
 
 Executive Powers: Harvest, raid, terrorize.
 
@@ -10026,15 +10170,17 @@ Background, Goals, and Dreams: A secret ring of six wizards and sorcerers is at 
 
 Enemies and Allies: The cabal has strained relations with most other organizations. Its secretive core, the six wizards and sorcerers known as the titular One and the Five, frustrate the attempts of spy rings and thieves guilds to penetrate and gather information, while their subsidization of spell books, research, and material components irks arcane colleges and many business guilds.
 
-Members: Most of the members are human, but the One and the Five welcome all to their cabal, and in addition to half-orcs, dwarves, and gnomes, two centaurs and one gynosphinx are known to be associated with the affiliation. No one knows what happens if you try to leave the One and the Five. For some reason, no one ever has—or at least, no one is talking about it.
+Members: Most of the members are human, but the One and the Five welcome all to their cabal, and in addition to
 
-Secrets: Once you reach an affiliation score of 30, you must defeat one of the current One and Five in a mortal spell duel. After killing your opponent, you are inducted into the heart of the cabal, where you learn that the order is devoted to Vecna, and that the One represents his Eye, and the Five represent the fingers of his severed hand. You need not worry about converting to worship of Vecna at this point—when you first attained an affiliation score of 25 or higher and the subtle wooings of the inner cabal did not persuade you to convert to the service of the Maimed Lord, EL 14 assault squads of summoned monsters and golems are sent to kill you before you learn the cabal’s secret.
+| Can cast divination spells of 5th level or higher | +2 |
+| --- | --- |
+| Has over 2,500 gp in magic items | +1 |
 
-Type: Cabal.
++1 per item, max six/year
 
-Scale: 10 (regional/march).
++2 per mission –6
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level 5 or more ranks in Knowledge (arcana) +1 Can prepare arcane spells +1 Can cast arcane spells of 3rd level or higher +1 Can cast divination spells of 5th level or higher +2 Has over 2,500 gp in magic items +1 Donates magic item valued at 1,000 gp or more to the cabal +1 per item, max six/year Shares 5th-level or higher-level spell with other wizards at cabal Grand Convocation, held twice/year +2 Completes mission for the leaders of the cabal, the One and the Five +2 per mission Can cast divine spells –6 Divulges identities of members or other secrets of the cabal –4 Is known to investigate –10, and an EL 12 coterie of the identities or the nature sorcerer wraiths is sent of the One and the Five to dissuade or dispose of you Is a member of a spy ring –6
+–4 –10, and an EL 12 coterie of sorcerer wraiths is sent to dissuade or dispose of you –6
 
 Titles,Benefits,andDuties: Asyouadvanceinthecabal,your knowledge of the arcane increases. You also gain access to spells and discounted components, paraphernalia, and research.
 
@@ -10042,21 +10188,7 @@ Affiliation Score Title: Benefits and Duties 3 or lower No affiliation. 4–10 O
 
 Executive Powers: Craft, research, shadow war.
 
-Eyeless Errol listens to a suggestion for the Restenford Guild’s next job
-
-## RESTENFORD GUILD OF INSURERS, SOLICITORS, AND BEGGARS
-
-Symbol: The symbol of the guild is a hand placing a gold piece into a beggar’s uplifted cup.
-
-Background, Goals, and Dreams: The Guild of Insurers, Solicitors, and Beggars exists for the aggrandizement of its members. This legitimate businessman’s guild is run by Eyeless Errol, a sightless dwarf who spends much of his time on a chair in the guildhouse listening to his subordinates report. Eyeless Errol dresses neatly, always matching the color of kerchief that winds around his eyeless sockets to the color of his pants, and he smiles with distant awareness.
-
-Enemies and Allies: This affiliation enjoys comfortable relations with the Restenford Assassins Guild and the worker guilds of the city (including the Sewerworkers and the Chimney Sweeps), walking a fine line between respectability and ruthless underworld efficiency.
-
-Members: Most members are rogues, fighters, or arcane casters, with a few priests of Olidammara rounding out the roster.
-
-The guild is highly vengeful. An EL 12 hit squad (typically two 8th-level fighters and two 8th-level rogues) is dispatched to squelch any member who attempts to leave the guild without Errol’s express permission.
-
-Secrets: Behind the façade of an honest businessman and a dandified hands-off owner, Eyeless Errol runs his guild according to best practices, using double-entry accounting and double-team extortion, and he is very hands-on despite being eyes-off. Some whisper that he is, in fact, not blind at all, but is simply a polymorphed dragon with blindsense; others claim he is a mindspy doppelganger who sees through the eyes of his victims, watching himself as he attacks. No one ever really expects to unseat Eyeless Errol, but many aspire to become the Insurance Boss, the Chief Solicitor, or the Beggarmaster.
+Eyeless Errol listens to a suggestion for the Restenford Guild’s next job all, but is simply a polymorphed dragon with blindsense; others claim he is a mindspy doppelganger who sees through the eyes of his victims, watching himself as he attacks. No one ever really expects to unseat Eyeless Errol, but many aspire to become the Insurance Boss, the Chief Solicitor, or the Beggarmaster.
 
 After becoming Insurance Boss, Chief Solicitor, or Beggarmaster, you must deal with regular assassination attempts. Either an ambitious underling or Eyeless Errol himself, wary of your own ambition, attempts to rub you out. If you succeed on a DC 30 Gather Information check, you learn of the plot and do not have to face an assassination attempt that month. If you fail to uncover the plot, you must either succeed on a DC 15 Fortitude save, with failure indicating you have been assassinated, or play out the attack with your DM’s help (the assassin typically has a CR of your level minus 3).
 
@@ -10066,15 +10198,36 @@ Scale: 6 (city).
 
 Affiliation Score Criteria: To join, you must be a probationary footpad for some months, while the guild surveys your work. If you are sufficiently skilled, the guild invites you to run its gauntlet, a maze of mechanical and magic traps (and, according to some, an otyugh assassin retained by the guild to challenge overconfident wouldbe initiates).
 
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level 10 or more ranks in Hide, Sleight of Hand, Forgery, Disguise, or Open Lock +2 per skill Sneak attack +3d6 or higher +2 Runs the gauntlet in initiation +4 Spends one day per week appraising for the guild (requires 10 ranks in Appraise) +1 Performs a heist or swindle for the guild that nets 1,000 gp or more +1 Spends time in the City Watch gaol +1 Tips off the guild about incoming City Watch raid +2 Has no ranks in Hide, Sleight of Hand, Forgery, Disguise, or Open Lock –2 per skill Participates in a nonguild job, first time –8, and an EL 8 team of thugs is dispatched to rough you up Participates in a nonguild job, second time –15, and an EL 12 team of rogues is dispatched to maim or kill you Steals from someone under the guild’s protection –6
-
-Titles, Benefits, and Duties: As you advance through the guild’s ranks, you improve your skills as a rogue and gain access to equipment that will help you perform cons, heists, rackets, and shakedowns for the guild. You also become the beneficiary of the guild’s skill at procuring lucre.
-
-Affiliation
-
-| Score | Title: Benefits and Duties |
+|  | Criterion |
 | --- | --- |
+| Symbol: The symbol of the guild is a hand placing a gold into a beggar’s uplifted cup. | Sneak Runs |
+| Background, Goals, and Dreams: The Guild of Insur- Solicitors, and Beggars exists for the aggrandizement its members. This legitimate businessman’s guild is by Eyeless Errol, a sightless dwarf who spends much his time on a chair in the guildhouse listening to his report. Eyeless Errol dresses neatly, always the color of kerchief that winds around his eye- sockets to the color of his pants, and he smiles with awareness. | Spends the Performs that Spends Tips Has Forgery, Participates |
+| Enemies and Allies: This affi liation enjoys comfortable with the Restenford Assassins Guild and the worker of the city (including the Sewerworkers and the Chim- Sweeps), walking a fi ne line between respectability and underworld effi ciency. | Participates Steals |
+| Members: Most members are rogues, fighters, or arcane with a few priests of Olidammara rounding out roster. The guild is highly vengeful. An EL 12 hit squad (typically 8th-level fi ghters and two 8th-level rogues) is dispatched squelch any member who attempts to leave the guild Errol’s express permission. | the access rackets, benefi |
+| Secrets: Behind the façade of an honest businessman and ed hands-off owner, Eyeless Errol runs his guild | Affiliation Score |
+
+## RESTENFORD GUILD OF INSURERS, SOLICITORS, AND BEGGARS
+
+piece
+
+ers, of run of subordinates matching less distant
+
+relations guilds ney ruthless
+
+casters, the
+
+two to without
+
+a dandifi according to best practices, using double-entry accounting and double-team extortion, and he is very hands-on despite being eyes-off. Some whisper that he is, in fact, not blind at
+
+Affiliation Score Modifier Character level +1/2 PC’s level 10 or more ranks in Hide, Sleight of Hand, Forgery, Disguise, or Open Lock +2 per skill attack +3d6 or higher +2 the gauntlet in initiation +4 one day per week appraising for guild (requires 10 ranks in Appraise) +1 a heist or swindle for the guild nets 1,000 gp or more +1 time in the City Watch gaol +1 off the guild about incoming City Watch raid +2 no ranks in Hide, Sleight of Hand, Disguise, or Open Lock –2 per skill in a nonguild job, first time –8, and an EL 8 team of thugs is dispatched to rough you up in a nonguild job, second time –15, and an EL 12 team of rogues is dispatched to maim or kill you from someone under the guild’s protection –6
+
+Titles, Benefits, and Duties: As you advance through guild’s ranks, you improve your skills as a rogue and gain to equipment that will help you perform cons, heists, and shakedowns for the guild. You also become the ciary of the guild’s skill at procuring lucre.
+
+Title: Benefits and Duties
+
 | 3 or lower | No affiliation. |
+| --- | --- |
 | 4–10 | Probationary Footpad: Your jobs are<br>sanctioned so you do not incur the<br>score penalty for an out-of-guild job. |
 
 Affiliation Score Title: Benefits and Duties 11–15 Hood: You must run the gauntlet and be initiated. If you survive, you gain an income of 200 gp/month. you must purchase equipment only from the guild, which maintains supply houses selling everything in the Player’s Handbook and items of 1,000 gp value or less from the Dungeon Master’s Guide. 16–22 Bravo: In the city, +4 insight bonus on Hide and Move Silently checks and +2 circumstance bonus on Sleight of Hand checks. The City Watch recognizes you if its Spot check beats your opposed Disguise check and attacks on sight. 23–29 Made Man: You can fence up to 3,000 gp of items for 90% market value each month. Income of 400 gp/month to spend at guild supply houses as above. Travel with impunity through the Sewerworkers Union’s sewers and the Chimney Sweeps’ rooftops. 30 or higher Insurance Boss, Chief Solicitor, or Beggar-
@@ -10156,54 +10309,56 @@ Executive Powers: Gift, research, trade.
 
 ## SUN FANE
 
-Symbol: The symbol of the Sun Fane is the same as that of Pelor: a shining sun.
-
-Background, Goals, and Dreams: The Sun Fane is a powerful Pelorite temple. A cyclopean golden dome, representing the sun, rests atop colossal blue marble walls, representing the sky, and both are supported by golden flying buttresses, completing the tableau by representing the sun’s rays shining down on the earth.
-
-The goal of the temple is to witness for Pelor and spread the glory of its merciful diety. All members of the temple turn a stern eye on those who disparage Pelor as a “part-time god” who only works half the day.
-
-The prelates, canons, and bishops of the Sun Fane are all ardent in their worship of Pelor, but this does not stop them from engaging in heated internal politics. The One Sun is the archcanon of the temple, and when a leader steps down or passes away into the sun’s brilliant radiance, the infighting is fierce.
-
-Members: Most of the Sun Fane’s members are clerics, and only a cleric can rise to become the One Sun. Paladins, rogue scholars, and a few druids also climb the ecclesiastical ladder of the Sun Fane’s hierarchy.
-
-In keeping with its merciful teachings, the Sun Fane holds no grudge against those who leave its ranks. The temple is notoriously persistent, however, in trying to win back souls, and those who leave the Sun Fane hierarchy can expect many old friends to come calling with news of brilliant grace and blessed light.
-
-Type: Temple.
-
-Scale: 12 (kingdom).
-
-Affiliation Score Criteria: The Sun Fane is open only to those of non-evil alignment.
-
-Criterion Affiliation Score Modifier Character level +1/2 PC’s level 5 or more ranks in Heal +1 Can cast divine spells of 3rd level or higher +1 Can cast divine spells of 5th level or higher* +2 Undertakes missionary voyage +1 per voyage Converts creature to Pelor’s faith (convert must remain a believer) +1 per convert Raises or resurrects an innocent soul with own funds +2 Donates 15% or more of treasure to Sun Fane +2 Cannot cast divine spells –2 Sells spells to neutral creature –2 Sells spells to evil creature for nonevil purpose –6 Acts against alignment –10 ,and cannot improve affiliation score until undergoing atonement
-
-Titles, Benefits, and Duties: As you advance in the ranks of the Pelorite priesthood, you learn to win converts to your faith, to spread the healing light of your faith, and to scourge the undead (along with, some would say, rivals for the archbishopric).
-
-Affiliation
-
-| Score | Title: Benefits and Duties |
+|  | Affiliation |
 | --- | --- |
-| 3 or lower | No affiliation. |
-| 4–10 | Lay Worshiper: The Sun Fane welcomes you<br>as a faithful member of the congregation. |
-| 11–20 | Ordained: +2 competence bonus on |
-|  | Knowledge (religion) checks when<br>consulting the Sun Fane’s library. |
-| 21–29 | Canon: +1 competence bonus on Diplomacy<br>checks. |
-| 30 or higher | Archbishop: The Sun Fane brooch, vestment<br>of your office (does not take up space on<br>the body) grants you a +2 bonus on turning<br>checks. |
+| Symbol: The symbol of the Sun Fane is the same as that of a shining sun. | Score 3 4–10 |
+| Background, Goals, and Dreams: The Sun Fane is a pow- Pelorite temple. A cyclopean golden dome, representing sun, rests atop colossal blue marble walls, representing sky, and both are supported by golden fl ying buttresses, the tableau by representing the sun’s rays shining on the earth. The goal of the temple is to witness for Pelor and spread the of its merciful diety. All members of the temple turn a eye on those who disparage Pelor as a “part-time god” only works half the day. The prelates, canons, and bishops of the Sun Fane are all in their worship of Pelor, but this does not stop them engaging in heated internal politics. The One Sun is archcanon of the temple, and when a leader steps down passes away into the sun’s brilliant radiance, the infi ghting fi erce. THE | 11–20 21–29 30 sails |
+| Members: Most of the Sun Fane’s members are clerics, only a cleric can rise to become the One Sun. Paladins, scholars, and a few druids also climb the ecclesiastical of the Sun Fane’s hierarchy. In keeping with its merciful teachings, the Sun Fane holds grudge against those who leave its ranks. The temple is persistent, however, in trying to win back souls, those who leave the Sun Fane hierarchy can expect many friends to come calling with news of brilliant grace and light. | the and becalmed horizon, knots brigantines: Maelstrom with |
+| Type: Temple. | quarters |
+| Scale: 12 (kingdom). | Slightly |
+| Affi liation Score Criteria: The Sun Fane is open only to of non-evil alignment. | sphere near talon. |
+| Affi liation Score Modifi er level +1/2 PC’s level or more ranks in Heal +1 cast divine spells of 3rd level or higher +1 cast divine spells of 5th level or higher* +2 missionary voyage +1 per voyage creature to Pelor’s faith (convert remain a believer) +1 per convert or resurrects an innocent soul with own funds +2 15% or more of treasure to Sun Fane +2 cast divine spells –2 spells to neutral creature –2 spells to evil creature for nonevil purpose –6 against alignment –10 ,and cannot improve affiliation score until undergoing atonement Overlaps (does not stack with) the bonus for casting spells of 3rd level or higher. | harpy-leg locker, while mad, doesn’t as or important as sailing sing the ranks—and crew the |
+| Titles, Benefits, and Duties: As you advance in the of the Pelorite priesthood, you learn to win converts | informs |
+
+Pelor:
+
+erful the the completing down
+
+glory stern who
+
+ardent from the or is
+
+and rogue ladder
+
+no notoriously and old blessed
+
+those
+
+Criterion Character 5 Can Can Undertakes Converts must Raises Donates Cannot Sells Sells Acts
+
+* divine
+
+ranks to your faith, to spread the healing light of your faith, and to scourge the undead (along with, some would say, rivals for the archbishopric).
+
+Title: Benefits and Duties or lower No affiliation.
+
+Lay Worshiper: The Sun Fane welcomes you as a faithful member of the congregation.
+
+Ordained: +2 competence bonus on Knowledge (religion) checks when consulting the Sun Fane’s library.
+
+Canon: +1 competence bonus on Diplomacy checks. or higher Archbishop: The Sun Fane brooch, vestment of your office (does not take up space on the body) grants you a +2 bonus on turning checks.
 
 Executive Powers: Crusade, excommunicate, holiday.
 
-## THE THUNDER SAIL ARGOSY
+## THUNDER SAIL ARGOSY
 
-Symbol: The symbol of the Argosy is emblazoned on the sails of all three brigantines: a gold lightning bolt on sable.
+Symbol: The symbol of the Argosy is emblazoned on the of all three brigantines: a gold lightning bolt on sable.
 
-Background, Goals, and Dreams: The gentle heaving of the deck underfoot slows, then stops. The gulls overhead quiet, and the only sound is the rhythmic lapping of the suddenly becalmed salt sea at the hull. A peal of thunder cracks over the horizon, and clouds come scudding across the sky only a few knots slower than the bolt-on-sable Thunder Sails.
+Background, Goals, and Dreams: The gentle heaving of deck underfoot slows, then stops. The gulls overhead quiet, the only sound is the rhythmic lapping of the suddenly salt sea at the hull. A peal of thunder cracks over the and clouds come scudding across the sky only a few slower than the bolt-on-sable Thunder Sails. Captain Jonas Jakes commands an outlaw fleet of three the Rain Hawk, the Red Lightning, and the flagship Aria. Few of the current pirates in his fleet were him when he started, and those few who have been in his wonder about the strange crystal sphere kept there. larger than the glass buoys used by fisherfolk, the contains a swirling turquoise mist, and it rests clutched the captain’s bedstand in a preserved and upended harpy’s During battle, Captain Jakes hauls the crystal sphere and monopod onto the aft deck, where he sits on a closed hunches over the sphere, and strokes it possessively barking orders to his mates and crew. He appears quite but the Thunder Sail Argosy has survived, and the crew care whether that is due to cunning or luck as long the gold is good and the grog is thick.
 
-Captain Jonas Jakes commands an outlaw fleet of three brigantines: the Rain Hawk, the Red Lightning, and the flagship Maelstrom Aria. Few of the current pirates in his fleet were with him when he started, and those few who have been in his quarters wonder about the strange crystal sphere kept there. Slightly larger than the glass buoys used by fisherfolk, the sphere contains a swirling turquoise mist, and it rests clutched near the captain’s bedstand in a preserved and upended harpy’s talon. During battle, Captain Jakes hauls the crystal sphere and harpy-leg monopod onto the aft deck, where he sits on a closed locker, hunches over the sphere, and strokes it possessively while barking orders to his mates and crew. He appears quite mad, but the Thunder Sail Argosy has survived, and the crew doesn’t care whether that is due to cunning or luck as long as the gold is good and the grog is thick.
+Members: Most members of the Argosy are fighter/rogues swashbucklers, and many take levels in duelist. A few officers are sorcerers or druids, and they function artillery and environmental control. Finally, like every ship, each Thunder Sail vessel has at least one bard, to shanties in time with the hauling of ropes and alleviate thirsty, languorous days between plunderings. The Argosy is not concerned about those who leave its in fact it frequently asks men to leave the (often at the end of a plank after they have crossed captain).
 
-Members: Most members of the Argosy are fighter/rogues or swashbucklers, and many take levels in duelist. A few important officers are sorcerers or druids, and they function as artillery and environmental control. Finally, like every sailing ship, each Thunder Sail vessel has at least one bard, to sing shanties in time with the hauling of ropes and alleviate the thirsty, languorous days between plunderings.
-
-The Argosy is not concerned about those who leave its ranks—and in fact it frequently asks men to leave the crew (often at the end of a plank after they have crossed the captain).
-
-Secrets: When you rise to a captaincy, Captain Jakes informs you of the Thunder Sail Argosy’s hidden power and purpose. Once a prominent plantation owner in a southern kingdom, Jonas Jakes saw his daughter, a powerful druid who helped him tend his crops, polymorphed into a green mist by a chaotic, mad archmage who rode his horse through town one day and casually sowed destruction in his wake. By
+Secrets: When you rise to a captaincy, Captain Jakes you of the Thunder Sail Argosy’s hidden power and purpose. Once a prominent plantation owner in a southern kingdom, Jonas Jakes saw his daughter, a powerful druid who helped him tend his crops, polymorphed into a green mist by a chaotic, mad archmage who rode his horse through town one day and casually sowed destruction in his wake. By
 
 some arcane accident, Jonas’s daughter Ellyrese retained her intelligence and spellcasting ability. Jonas keeps her in the crystal sphere on the harpy-leg monopod in his quarters, and now she uses her druid magic to cast spells for him to turn the tide of a battle or to speed the Argosy on its way. Jonas is desperately searching for an island with a white alabaster cliff dwelling containing “no more than one eye, no less than five mouths,” which a seer once told him would be the key to restoring his daughter.
 
@@ -10215,29 +10370,9 @@ Criterion Affiliation Score Modifier Character level +1/2 PC’s level Base atta
 
 Titles, Benefits, and Duties: As you advance in the Argosy, you develop your seamanship, win plunder, and perhaps even rise to the captaincy.
 
-Affiliation
+Affiliation Score Title: Benefits and Duties 3 or lower No affiliation. 4–10 Able-Bodied Seaman: The affiliation does not recruit you, but does recognize your seamanship. 11–20 Corsair: +2 competence bonus on Profession (sailor), Balance, and Climb checks while on board one of the Argosy’s ships. 21–29 Ship’s Officer: Gain an average of 200 gp per month in plunder. 30 or higher Captain of the Rain Hawk or the Red
 
-| Score | Title: |
-| --- | --- |
-| 3 or lower | No affiliation. |
-| 4–10 |  |
-
-|  | Benefi ts and Duties |
-| --- | --- |
-| Able-Bodied Seaman: not recruit seamanship. | The affi liation does you, but does recognize your |
-| Corsair: (sailor), board | +2 competence bonus on Profession Balance, and Climb checks while on one of the Argosy’s ships. |
-| Ship’s Offi cer: month Captain | Gain an average of 200 gp per in plunder. of the Rain Hawk or the Red |
-| Lightning: pirate | You assume the captaincy of a ship; you can command a group of ten |
-
-11–20
-
-21–29
-
-30 or higher
-
-pirates (eight 1st-level fighter/1st-level rogues, one 3rd-level fighter/4th-level rogue, and one
-
-7th-level druid) on one mission per month.
+Lightning: You assume the captaincy of a pirate ship; you can command a group of ten pirates (eight 1st-level fighter/1st-level rogues, one 3rd-level fighter/4th-level rogue, and one 7th-level druid) on one mission per month.
 
 Executive Powers: Plunder, raid, terrorize.
 
@@ -12572,7 +12707,17 @@ If you want to create a character with a random personality, use the tables belo
 | 6th: Acid fog, greater dispel magic, Bigby’s forceful hand. | Traits |  |
 | 7th: Prismatic spray, limited wish, ethereal jaunt. | Trait | Trait |
 | 8th: Horrid wilting, iron body, prismatic wall. | Ambitious | Kind |
-| 9th: Meteor swarm, wish, time stop. | Angry Bold | Loyal Merciful |
+| 9th: Meteor swarm, wish, time stop. WARLOCK 1 | Angry Bold Boastful Brutal Carefree | Loyal Merciful Militant Mysterious Naïve |
+| Least: See the unseen, sickening blast, eldritch spear. | Calm | Quiet |
+| Lesser: Eldritch chain, fell fl ight, beshadowed blast. | Charming | Patriotic |
+| Greater: Vitriolic blast, devour magic, eldritch cone. | Connected Conservative | Peaceful Philosophical |
+| Dark: Retributive invisibility, eldritch doom, utterdark blast. 1 See Complete Arcane. WIZARD SPELLS | Cowardly Cruel Dark Disciplined | Phobic Proper Reformed Religious |
+| 0: Detect magic, read magic, disrupt undead, mage hand. | Driven | Reluctant |
+| 1st: Magic missile, mage armor, charm person, color spray, silent disguise self, enlarge person, alarm. | Energetic Erudite Exotic | Rude Secretive Self-absorbed |
+| 2nd: Scorching ray, invisibility, mirror image, alter self, levitate, climb, see invisibility, knock, darkvision. | Famous Fatalistic | Self-righteous Selfi sh |
+| 3rd: Fireball, dispel magic, displacement, haste, fl y, suggestion, water breathing. | Flamboyant Friendly | Serious Skilled |
+| 4th: Stoneskin, polymorph, greater invisibility, charm monster, globe of invulnerability, scrying, wall of fi re, confusion. | Foul-mouthed Funny | Threatening Tragic |
+| 5th: Cone of cold, teleport, Bigby’s interposing hand, dominate hold monster, permanency, persistent image, passwall. | Greedy Hooked | Unpredictable Vengeful |
 
 ## SUGGESTED SORCERER SPELLS
 
@@ -12586,63 +12731,29 @@ killer.
 
 person.
 
-## SUGGESTED WARLOCK INVOCATIONS[^1]
+## SUGGESTED INVOCATIONS
 
-Least: See the unseen, sickening blast, eldritch spear.
+## SUGGESTED
 
-Lesser: Eldritch chain, fell flight, beshadowed blast.
+image,
 
-Greater: Vitriolic blast, devour magic, eldritch cone.
+spider
 
-Dark: Retributive invisibility, eldritch doom, utterdark blast. 1 See Complete Arcane.
+tongues,
 
-## SUGGESTED WIZARD SPELLS
+lesser
 
-0: Detect magic, read magic, disrupt undead, mage hand.
-
-1st: Magic missile, mage armor, charm person, color spray, silent image, disguise self, enlarge person, alarm.
-
-2nd: Scorching ray, invisibility, mirror image, alter self, levitate, spider climb, see invisibility, knock, darkvision.
-
-3rd: Fireball, dispel magic, displacement, haste, fly, suggestion, tongues, water breathing.
-
-4th: Stoneskin, polymorph, greater invisibility, charm monster, lesser globe of invulnerability, scrying, wall of fire, confusion.
-
-5th: Cone of cold, teleport, Bigby’s interposing hand, dominate person, hold monster, permanency, persistent image, passwall.
-
-Random Personality d%
-
-07–08 09–10 11–12 13–14 15–16 17–18 19–20 21 22 23–24 25–26 27–28 29–30 31–32 33–34 35–36 37–38 39–40 41–42 43–44 45–46 47 48–49 50–51
-
-d% 53–56 57–61 62–65 66–69 70–73 74–78 79–82 83–86 87–90 91–95 96–100
+person, Random Personality d% d% 53–56 57–61 62–65 66–69 70–73 74–78 79–82 83–86 87–90 91–95 96–100
 
 52–53 54–55
 
-| Boastful | 57–58 | Militant |
-| --- | --- | --- |
-| Brutal | 59–60 | Mysterious |
-| Carefree | 61 | Naïve |
-| Calm | 62–63 | Quiet |
-| Charming | 64–65 | Patriotic |
-| Connected | 66–67 | Peaceful |
-| Conservative | 68–69 | Philosophical |
-| Cowardly | 70 | Phobic |
-| Cruel | 71–72 | Proper |
-| Dark | 73–74 | Reformed |
-| Disciplined | 75–76 | Religious |
-| Driven | 77–78 | Reluctant |
-| Energetic | 79–80 | Rude |
-| Erudite | 81–82 | Secretive |
-| Exotic | 83–84 | Self-absorbed |
-| Famous | 85–86 | Self-righteous |
-| Fatalistic | 87 | Selfish |
-| Flamboyant | 88–89 | Serious |
-| Friendly | 90–91 | Skilled |
-| Foul-mouthed | 92–93 | Threatening |
-| Funny | 94–95 | Tragic |
-| Greedy | 96–97 | Unpredictable |
-| Hooked | 98–99 | Vengeful |
-| Interested | 100 | Violent |
+57–58 59–60
+
+62–63 64–65 66–67 68–69
+
+71–72 73–74 75–76 77–78 79–80 81–82 83–84 85–86
+
+88–89 90–91 92–93 94–95 96–97 98–99 50–51 Interested 100 Violent
 
 Supplement
 
@@ -12672,8 +12783,6 @@ Players Handbook II.indd 1
 [^p24-star]: Class features described on page 20
 [^p30-star]: Class features described on pages 25–28
 [^p121-star]: Each time a victim takes 2 or more points of Strength damage from blinding sickness, he or she must make another Fortitude save (using the plague spell’s save DC) or be permanently blinded.
-[^p169-star]: Overlaps (does not stack with) the modifier for a base attack bonus of +5 or higher.
-[^p180-star]: Overlaps (does not stack with) the bonus for casting divine spells of 3rd level or higher.
 [^1]: Races of Stone
 [^2]: Races of Eberron
 [^3]: Races of the Dragon

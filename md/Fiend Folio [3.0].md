@@ -2325,16 +2325,15 @@ Light Sensitivity (Ex): When exposed to sunlight, or to light Dark stalker equiv
 
 Skills: When in shadowy areas, a dark one has a +8 racial bonus on Hide checks and a +4 racial bonus on Move Silently checks.
 
-DARK CREEPER Small
+DARK CREEPER Small Humanoid
 
-|  | Humanoid |
-| --- | --- |
-| Hit Dice: | 1d8+1 (5 hp) |
-| Initiative: | +3 |
-| Speed: | 30 ft. |
-| AC: 17 +2 leather | (+1 size, +3 Dex, armor, +1 |
+Hit Dice: 1d8+1 (5 hp)
 
-natural), touch 14, flat-footed 14
+Initiative: +3
+
+Speed: 30 ft.
+
+AC: 17 (+1 size, +3 Dex, +2 leather armor, +1 natural), touch 14, flat-footed 14
 
 Base Attack/Grapple:
 
@@ -8904,27 +8903,29 @@ Electricity Healing (Ex): Because of a mechanatrix’s electricity affinity, any
 
 Skills: Mechanatrixes have a +2 racial bonus on Spot checks and a +4 racial bonus on Knowledge (architecture and engineering) checks.
 
-SHYFT
+SHYFT Medium-Size Outsider
 
-Shyfts are planetouched beings descended from one of the native races of the Ethereal Plane. Belonging fully to neither
+Hit Dice: 1d8 (4 hp)
 
-|  | Outsider |
-| --- | --- |
-| Hit Dice: 1d8 | (4 hp) |
-| Initiative: +5 | ability to move back and forth between both planes. |
-| Speed: 30 ft. | Shyfts appear as regular, unassuming humans. In fact, |
-| AC: 14 (+1 Dex, | +3 studded leather), touch 11, flat-footed 13 |
-| Base Attack/Grapple: | +1/+0 |
-| Attack: Short | sword +0 melee, or light crossbow +2 ranged |
-| Full Attack: Short ranged | sword +0 melee, or light crossbow +2 They are excellent spies, since they can listen in on conver- |
-| Damage: Short | sword 1d6–1, light crossbow 1d8 |
-| Face/Reach: 5 | ft./5 ft. |
-| Special Attacks: | — |
-| Special Qualities: resistance 5, | Cold resistance 5, ethereal jaunt, fire low-light vision, outsider traits, sonic |
+Initiative: +5
 
-Medium-Size
+Speed: 30 ft.
 
-resistance 5
+AC: 14 (+1 Dex, +3 studded leather), touch 11, flat-footed 13
+
+Base Attack/Grapple: +1/+0
+
+Attack: Short sword +0 melee, or light crossbow +2 ranged
+
+Full Attack: Short sword +0 melee, or light crossbow +2 ranged
+
+Damage: Short sword 1d6–1, light crossbow 1d8
+
+Face/Reach: 5 ft./5 ft.
+
+Special Attacks: —
+
+Special Qualities: Cold resistance 5, ethereal jaunt, fire resistance 5, low-light vision, outsider traits, sonic resistance 5
 
 Saves: Fort +2, Ref +3, Will +3
 
@@ -8948,11 +8949,9 @@ Advancement: By character class
 
 Level Adjustment: +3
 
-Maeluth the Ethereal Plane nor the Material Plane, they have the
+Shyfts are planetouched beings descended from one of the native races of the Ethereal Plane. Belonging fully to neither the Ethereal Plane nor the Material Plane, they have the ability to move back and forth between both planes.
 
-almost everything about them is forgettable and easy to overlook. They prefer to wear dark, simple clothing that does not draw any attention. Shyfts do not seem to mind that they are so inconspicuous and use it to their advantage.
-
-sations from the safety of the Ethereal Plane and sell any information they hear to the highest bidder. Shyfts are also known to specialize in assassination, thievery, and other criminal pursuits.
+Shyfts appear as regular, unassuming humans. In fact, almost everything about them is forgettable and easy to overlook. They prefer to wear dark, simple clothing that does not draw any attention. Shyfts do not seem to mind that they are so inconspicuous and use it to their advantage. They are excellent spies, since they can listen in on conversations from the safety of the Ethereal Plane and sell any information they hear to the highest bidder. Shyfts are also known to specialize in assassination, thievery, and other criminal pursuits.
 
 Shyfts speak Common.
 
@@ -8963,6 +8962,8 @@ Ethereal Jaunt (Sp): Once per day, a shyft can make an ethereal jaunt as if by a
 Skills: Shyfts have a +4 racial bonus on Hide and Move Silently checks.
 
 Mechanatrix
+
+Maeluth
 
 Wispling Shyft
 
@@ -9196,13 +9197,25 @@ Antithesis (Su): Any creature that is hit by the aurumach’s melee attack or th
 
 Spell-Like Abilities: At will—charm monster, cone of cold, greater dispelling, magic circle against chaos, magic circle against evil, magic circle against good, magic circle against law, magic missile, mass suggestion, teleport without error (self plus maximum load of objects only); 3/day—dismissal, fly, forbiddance, heal, mind blank, prismatic spray, true seeing. Caster level 17th; save DC 18 + spell level.
 
-Summon Rilmani (Sp): Once per day, an aurumach can automatically summon 2d4 ferrumachs or 1d2 cuprilachs (aurumach’s choice).
+Summon (Sp): Once per day, an aurumach can automatically summon 2d4 ferrumachs or 1d2 cuprilachs (aurumach’s choice).
 
-Fast Healing (Ex): An aurumach regains lost hit points at the rate of 5 per round as long as it has at least 1 hit point. Fast healing does not restore hit points lost from starvation, thirst, or suffocation, and it does not allow an aurumach to regrow or reattach lost body parts.
+|  | Rilmani |
+| --- | --- |
+| Fast Healing (Ex): rate of healing or suffocation, or reattach | 5 per round does not lost |
+| Summon Armor but suit of to help armor or skill | when threatened golden defend after. The but it can never affects checks. |
+| Summon Weapon instant by | magically |
 
-Summon Armor (Su): An aurumach rilmani wears no armor, but when threatened by any attack, a semitranslucent suit of golden +4 full plate appears on its body just in time to help defend against the attack and then vanishes immediately after. The appearance of this armor cannot be prevented, but it can be suppressed in an antimagic field. The armor never affects an aurumach’s speed, weight carried, or skill checks.
+An aurumach regains lost hit points at the Fast thirst, regrow
 
-Summon Weapon (Su): An aurumach can be armed in an instant by magically summoning a golden Huge +3 halberd. When separated from the aurumach, the weapon vanishes. An aurumach can summon or dispel its own weapon as a free action.
+(Su): An aurumach rilmani wears no armor, by any attack, a semitranslucent +4 full plate appears on its body just in time immediately prevented, The an aurumach’s speed, weight carried,
+
+an summoning a golden Huge +3 halberd. When separated from the aurumach, the weapon vanishes. An aurumach can summon or dispel its own weapon as a free action.
+
+as long as it has at least 1 hit point. restore hit points lost from starvation, and it does not allow an aurumach to body parts.
+
+against the attack and then vanishes appearance of this armor cannot be be suppressed in an antimagic field.
+
+(Su): An aurumach can be armed in
 
 CUPRILACH Medium-Size Outsider (Extraplanar)
 
@@ -9662,16 +9675,15 @@ Skills: Sea drakes have a +8 racial bonus on any Swim check to perform some spec
 
 # SELKIE
 
-Medium-Size
+Medium-Size Humanoid (Aquatic, Shapechanger)
 
-|  | Humanoid (Aquatic, Shapechanger) |
-| --- | --- |
-| Hit Dice: 3d8 | (13 hp) |
-| Initiative: +1 |  |
-| Speed: 30 ft., swim | 90 ft. |
-| AC: 16 (+1 Dex, form; 15 (+1 | +5 natural), touch 11, flat-footed 15 in seal Dex, +4 mithral shirt), touch 11, flat-footed |
+Hit Dice: 3d8 (13 hp)
 
-14 in humanoid form
+Initiative: +1
+
+Speed: 30 ft., swim 90 ft.
+
+AC: 16 (+1 Dex, +5 natural), touch 11, flat-footed 15 in seal form; 15 (+1 Dex, +4 mithral shirt), touch 11, flat-footed 14 in humanoid form
 
 Base Attack/Grapple: +2/+1
 
@@ -10638,25 +10650,15 @@ Spell-Like Abilities: At will—produce flame, scare, shatter. Caster level 8th;
 | Special Qualities: | Low-light vision, size change | Low-light vision, size change |
 | Saves: | Fort +2, Ref +9, Will +3 | Fort +5, Ref +7, Will +3 |
 | Abilities: | Str 10, Dex 20, Con 12, Int 11, Wis 9, Cha 11 | Str 18, Dex 16, Con 18, Int 11, Wis 9, Cha 11 |
-| Skills: | Climb +5, Disable Device +7, Hide +14, Listen +6, Move Silently +10, | Climb +9, Disable Device +4, Hide +4, Listen +6, Move Silently +8, Open Lock +10, |
-
-Open Lock +12, Sleight of Hand
-
-| Feats: | Improved Initiative, Weapon<br>(short sword) |
-| --- | --- |
-| Climate/Terrain: | Any forest |
-| Organization: | Solitary or pack (3–12) |
-| Challenge Rating: | 3 |
-| Treasure: | Standard |
-| Alignment: | Usually chaotic (any) |
-| Advancement: | By character class |
-| Level Adjustment: | +2 |
-
-| +10 | Sleight of Hand +8 |
-| --- | --- |
-| Finesse | Improved Initiative, Weapon Finesse<br>(short sword) |
-
-Any forest Solitary or pack (3–12) 3 Standard Usually chaotic (any) By character class +2
+| Skills: | Climb +5, Disable Device +7, Hide +14, Listen +6, Move Silently +10, Open Lock +12, Sleight of Hand +10 | Climb +9, Disable Device +4, Hide +4, Listen +6, Move Silently +8, Open Lock +10, Sleight of Hand +8 |
+| Feats: | Improved Initiative, Weapon Finesse (short sword) | Improved Initiative, Weapon Finesse (short sword) |
+| Climate/Terrain: | Any forest | Any forest |
+| Organization: | Solitary or pack (3–12) | Solitary or pack (3–12) |
+| Challenge Rating: | 3 | 3 |
+| Treasure: | Standard | Standard |
+| Alignment: | Usually chaotic (any) | Usually chaotic (any) |
+| Advancement: | By character class | By character class |
+| Level Adjustment: | +2 | +2 |
 
 Size Change (Su): At will, spriggans can change their size in a fashion similar to the effect of an enlarge spell. The size change from Small to Large gains +8 Strength, –4 Dexterity, +6 Constitution and –2 to attack bonus and Armor class. A spriggan’s short sword has the same attributes as a Large short sword when enlarged. An enlarged spriggan is unable to make a sneak attack or use its spelllike abilities.
 

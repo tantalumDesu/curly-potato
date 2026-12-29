@@ -840,15 +840,36 @@ Death Attack (Ex): If Seith studies his victim for 3 rounds and then makes a sne
 
 Evasion (Ex): If Seith makes a successful Reflex save against an attack that normally deals half damage on a successful save, he instead takes no damage.
 
-Fateful Stride (Sp): Once per day Seith can take a single step and pass through obstacles or distance as the spell dimension door. Seith’s caster level is 6th for this spell.
+Fateful step and pass through obstacles or distance as the spell dimension door. Seith’s caster level is 6th for this spell.
 
-Poison Use (Ex): Seith has the ability to use poison safely.
+|  | Stride |
+| --- | --- |
+| Poison Use |  |
+| Sacred Flame in points its normal can in | his possession of fi weapon instead his possession |
+| Sneak Attack opponents immune | Creatures to |
+| Zealous Heart |  |
 
-Sacred Flame (Su): Seith can command a single melee weapon in his possession to gain the flaming ability, dealing 1d6 points of fire damage per successful attack in addition to its normal weapon damage. Once per day, as a free action Seith can instead bestow the flaming burst property on a weapon in his possession for 1 minute.
+safely.
 
-Sneak Attack (Ex): +3d6 points of damage against flatfooted opponents within 30 feet, or against targets Seith is flanking. Creatures without discernible anatomies or that are immune to critical hits are immune to sneak attacks.
+weapon to gain the flaming ability, dealing 1d6 to damage. Once per day, as a free action Seith bestow the flaming burst property on a weapon for 1 minute.
 
-Zealous Heart (Su): Seith is immune to fear, magical or otherwise.
+footed within 30 feet, or against targets Seith is flanking. without discernible anatomies or that are
+
+otherwise.
+
+(Sp): Once per day Seith can take a single
+
+(Ex): Seith has the ability to use poison
+
+(Su): Seith can command a single melee
+
+re damage per successful attack in addition
+
+(Ex): +3d6 points of damage against flat-
+
+critical hits are immune to sneak attacks.
+
+(Su): Seith is immune to fear, magical or
 
 Cleric Spells Prepared (5/4+1/4+1/2+1; save DC 12 + spell level): 0—detect magic, detect poison, guidance, light, resistance; 1st—burning hands*, cure light wounds, entropic shield, obscuring mist, shield of faith; 2nd—aid, bear’s endurance, divine favor (extend), shatter*, silence; 3rd—blindness/deafness, magic vestments, resist energy (fire)*
 
@@ -1093,19 +1114,22 @@ Skills and Feats: Concentration +13 (+17 when casting defensively), Decipher Scr
 
 *New feat described in Chapter 3.
 
-Detect Evil (Sp): At will, Darek can use detect evil, as the spell.
+Detect (Sp): At will, Darek can use detect evil, as the spell.
 
-Dwarf Traits: Darek has stonecunning, which grants him a +2 racial bonus on Search checks to notice unusual stonework. A dwarf who merely comes within 10 feet of it can make a Search check as if actively searching.
+|  | Evil |
+| --- | --- |
+| Dwarf Traits: a +2 make When and bull rolls bonus them to †Dwarves and | racial A a Search standing have rushed against a stone spell-like |
+| Immune |  |
+| Pierce Disguise Spot | checks |
+| Pierce Illusion | at will. |
 
-When standing on the ground, dwarves are exceptionally stable and have a +4 bonus on ability checks made to resist being bull rushed or tripped. They have a +1 racial bonus on attack rolls against orcs and goblinoids. Dwarves have a +4 racial bonus to Armor Class against giants. Their race also gives them a +2 bonus on Appraise or Craft checks that are related to stone or metal items.
+him bonus on Search checks to notice unusual stonework. dwarf who merely comes within 10 feet of it can on the ground, dwarves are exceptionally stable a +4 bonus on ability checks made to resist being attack racial to Armor Class against giants. Their race also gives +2 bonus on Appraise or Craft checks that are related or metal items. have a +2 racial bonus on saving throws against spells
 
-†Dwarves have a +2 racial bonus on saving throws against spells and spell-like effects.
+to Charms (Ex): Darek is immune to all enchantment (charm) spells and effects.
 
-Immune to Charms (Ex): Darek is immune to all enchantment (charm) spells and effects.
+on against the Disguise skill.
 
-Pierce Disguise (Ex): Darek has a +4 competence bonus on Spot checks against the Disguise skill.
-
-Pierce Illusion (Su): Darek can penetrate illusions and disguises at will. Whenever he sees an illusion or disguise spell of any sort, he immediately makes a Will save to see through it. He need not interact with or touch the illusion; visual contact is enough.
+disguises spell of any sort, he immediately makes a Will save to see through it. He need not interact with or touch the illusion; visual contact is enough.
 
 Cleric Spells Prepared (6/6/6/5/3/2; save DC 13 + spell level, caster level 9th): 0—detect magic, detect poison, guidance, light, read magic, virtue; 1st—bless, command, detect chaosD, entropic shield, sanctuary, shield of faith; 2nd—aid, bear’s endurance, hold person, remove paralysis, shield other, zone of truthD; 3rd—dispel magic (2), invisibility purge, protection from energyD, searing light; 4th—dismissal, divine power, spell resistanceD; 5th—righteous might, true seeingD.
 
@@ -1150,6 +1174,18 @@ All of the following are class features of the consecrated harrier prestige clas
 Weapon and Armor Proficiency: Consecrated harriers gain no weapon or armor proficiencies.
 
 Spells per Day: A consecrated harrier gains the ability to cast a small number of divine spells. To cast a spell, the consecrated harrier must have a Wisdom score of at least 10 + the spell’s level, so a consecrated harrier with a Wisdom of 10 or lower cannot cast spells. Consecrated harrier bonus spells are based on Wisdom, and saving throws against these
+
+Darek has stonecunning, which grants
+
+check as if actively searching.
+
+or tripped. They have a +1 racial bonus on orcs and goblinoids. Dwarves have a +4
+
+effects.
+
+(Ex): Darek has a +4 competence bonus
+
+(Su): Darek can penetrate illusions and Whenever he sees an illusion or disguise
 
 spells have a DC of 10 + spell level + Wis modifier. When the consecrated harrier gets 0 spells of a given level (for instance 0 1st-level spells at 1st level), the harrier gets only the bonus spells she would be entitled to based on her Wisdom score for that spell level.
 
@@ -1561,49 +1597,55 @@ Entropomancers can summon and control a small shard of absolute nothingness simi
 
 revel in destruction for its own sake, but some take a more CLASS SKILLS nuanced approach to their terrifying discoveries, trying to understand the power of entropy that it might someday be controlled or even reversed.
 
-Entropomancers generally work in small groups or cabals. Most have patron deities of death, destruction, or fate. NPC entropomancers often form cults that kidnap victims to be sacrificed to the Great Nothingness. Skill Points at Each Level: 2 + Int modifier.
+Entropomancers generally work in small groups or cabals. Most have patron deities of death, destruction, or fate. NPC entropomancers often form cults that kidnap victims to be for skill descriptions. sacrificed to the Great Nothingness. Skill Points
 
-Adaptation: Gods of entropy and insensate destruction (such as Tharizdun, described in Chapter 5) are good CLASS FEATURES choices if you want to tie the entropomancer to worship of a specific deity. A well-organized group devoted to entropy is pretty weird, but at least it’s possible in the short term. Weapon and Armor Proficiency:
+Adaptation: Gods of entropy and insensate destruction (such as Tharizdun, described in Chapter 5) are good CLASS FEATURES choices if you want to tie the entropomancer to worship of a All of the following specific deity. A well-organized group devoted to entropy is prestige class. pretty weird, but at least it’s possible in the short term.
 
-Hit Die: d8. Entropomancers gain no profi- Xannifer Fluxwind, ciency with weapons, armor, or an entropomancer shields of any type.
+|  | Weapon |
+| --- | --- |
+| Hit Die: d8. qualify to become an entropomancer, character must fulfi ll all the following touch shard deals get (Fortitude Wis modifi er). The Xannifer Fluxwind, an entropomancer | Entropomancers per across, feet tro po attack half, shard |
+| Alignment: Any nongood. cent to the entropomancer |  |
+| Skills: Concentration 5 ranks, Knowledge (arcana) 5 used to attack on the round The shard of entropy | lurches, |
+| Feats: Great Fortitude, Magical Aptitude. the square it’s in. Any | creature |
+| Spells: Able to cast 4th-level divine spells. shard’s square takes damage titude half), as does any | creature |
 
-REQUIREMENTS touch attack to hit, and if successful the To qualify to become an entropomancer, shard deals 3d6 points of damage to the tara character must fulfill all the following get (Fortitude half, DC 12 + the entropomancer’s criteria. Wis modifier). The shard appears in any square adja-
+## REQUIREMENTS
 
-Alignment: Any nongood.
+To a criteria.
 
-Skills: Concentration 5 ranks, Knowledge (arcana) 5 ranks. The shard of entropy lurches, jumps, and bounces around
-
-Feats: Great Fortitude, Magical Aptitude.
-
-Spells: Able to cast 4th-level divine spells.
+ranks.
 
 Table 2–9: The Entropomancer
 
-| Class | Base | Fort | Ref | Will |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special | Spells per Day |
-| 1st | +0 | +2 | +0 | +2 | Shard of entropy 2/day | — |
-| 2nd | +1 | +3 | +0 | +3 | — | +1 level of existing divine spellcasting class |
-| 3rd | +2 | +3 | +1 | +3 | Entropic field 2/day | — |
-| 4th | +3 | +4 | +1 | +4 | — | +1 level of existing divine spellcasting class |
-| 5th | +3 | +4 | +1 | +4 | Entropic field (reroll),<br>shard of entropy (5d6) | — |
-| 6th | +4 | +5 | +2 | +5 | — | +1 level of existing divine spellcasting class |
-| 7th | +5 | +5 | +2 | +5 | Entropic field (wounding) | — |
-| 8th | +6 | +6 | +2 | +6 | — | +1 level of existing divine spellcasting class |
-| 9th | +6 | +6 | +3 | +6 | Shard of entropy<br>(7d6, consuming) | — |
-| 10th | +7 | +7 | +3 | +7 | Control sphere | +1 level of existing divine spellcasting class |
+| Class | Base | Fort | Ref | Will |  |
+| --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |
+| 1st | +0 | +2 | +0 | +2 | Shard of entropy 2/day |
+| 2nd | +1 | +3 | +0 | +3 | — |
+| 3rd | +2 | +3 | +1 | +3 | Entropic field 2/day |
+| 4th | +3 | +4 | +1 | +4 | — |
+| 5th | +3 | +4 | +1 | +4 | Entropic field (reroll),<br>shard of entropy (5d6) |
+| 6th | +4 | +5 | +2 | +5 | — |
+| 7th | +5 | +5 | +2 | +5 | Entropic field (wounding) |
+| 8th | +6 | +6 | +2 | +6 | — |
+| 9th | +6 | +6 | +3 | +6 | Shard of entropy<br>(7d6, consuming) |
+| 10th | +7 | +7 | +3 | +7 | Control sphere |
 
 The entropomancer’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (local) (Int), Knowledge (religion) (Int), Profession (Wis), and Spellcraft (Int). See Chapter 4 of the Player’s Handbook
 
-for skill descriptions.
+at Each Level: 2 + Int modifier.
 
-All of the following are class features of the entropomancer prestige class.
+are class features of the entropomancer
 
-Shard of Entropy (Su): Twice per day, for a maximum of 1 round per entropomancer level, the character can create a miniature shard of entropy. The shard is a chunk of absolute blackness, 2 inches across, and can be moved up to 30 feet by the entropomancer as a standard action. Against objects, the shard deals 3d6 points of damage, bypassing the object’s hardness. Against creatures, the entropomancer must make a ranged
+and Armor Proficiency: gain no proficiency with weapons, armor, or shields of any type.
 
-cent to the entropomancer when it is created, and it can be used to attack on the round it is formed.
+Shard of Entropy (Su): Twice day, for a maximum of 1 round per entropomancer level, the character can create a miniature shard of entropy. The shard is a chunk of absolute blackness, 2 inches and can be moved up to 30 by the entropomancer as a standard action. Against objects, the shard deals 3d6 points of damage, bypassing the object’s hardness. Against creatures, the enmancer must make a ranged to hit, and if successful the 3d6 points of damage to the tar- DC 12 + the entropomancer’s appears in any square adjawhen it is created, and it can be it is formed. jumps, and bounces around who passes through the as if the shard struck him (Forthat’s in the same square
 
-the square it’s in. Any creature who passes through the shard’s square takes damage as if the shard struck him (Fortitude half), as does any creature that’s in the same square
+Spells per Day — +1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class —
+
++1 level of existing divine spellcasting class — +1 level of existing divine spellcasting class —
+
++1 level of existing divine spellcasting class
 
 as the shard at the beginning of the entropomancer’s turn. The entropomancer can move the shard into another square with a move action, or aim it at a specific creature (dealing damage immediately) as a standard action.
 
@@ -2077,17 +2119,39 @@ Skill Points at Each Level: 2 + Int modifier.
 
 All of the following are class features of the hospitaler prestige class.
 
-Weapon and Armor Proficiency: Hospitalers gain proficiency with all simple and martial weapons, with all types of armor, and with shields.
+Weapon ciency: Hospitalers gain proficiency with all simple and martial weapons, with all types of armor, and with shields.
 
-Lay on Hands (Su): A hospitaler with a Charisma score of 12 or higher can heal wounds by touch. Each day she can heal a total number of hit points of damage equal to her hospitaler level times her Charisma modifier. A hospitaler may choose to divide her healing among multiple recipients, and she doesn’t have to use it all at once. Using lay on hands is a standard action.
+|  | and Armor Profi |
+| --- | --- |
+| Lay on Hands (Su): 12 or higher a total level to divide doesn’t action. If the hospitaler in those hit points | A hospitaler can heal wounds number of hit points times her Charisma her healing among have to use it all at has this ability classes stack to of damage she can |
+| Spells per Day/Spells Known: in skills of is gained gains applicable) class t a character of controlling the smite than the level and spells | divine spellcasting the hospitalers. (except for 1st, new divine spells as if she had gained class to which she level. She does of that class or rebuking evil ability, and one divine spellcasting player must decide for the purposes known. |
+| Bonus Feat: a bonus | At the indicated feat. These feats |
 
-If the hospitaler has this ability from another class, her levels in those classes stack to determine the total number of hit points of damage she can heal each day.
+of heal pitaler choose multiple recipients, and she once. Using lay on hands is a standard
 
-Spells per Day/Spells Known: A hospitaler continues advancing in divine spellcasting ability as well as learning the skills of the hospitalers. Thus, when a new hospitaler level is gained (except for 1st, 5th, and 9th levels), the character gains new divine spells per day (and spells known, if applicable) as if she had gained a level in the a divine spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained (improved chance of controlling or rebuking undead, greater damage with the smite evil ability, and so on). If the character had more than one divine spellcasting class before becoming a hospitaler, the player must decide to which class to add each hospitaler level for the purposes of determining spells per day and spells known.
+levels of
 
-Bonus Feat: At the indicated levels, a hospitaler may take a bonus feat. These feats are drawn from the feats designated as fighter bonus feats (in the Player’s Handbook and elsewhere).
+advancing the Thus, when a new hospitaler level 5th, and 9th levels), the character if a level in the a divine spellcasting prestige not, however, gain any other benefiwould have gained (improved chance undead, greater damage with more class before becoming a hospitaler, to which class to add each hospitaler day
+
+take are drawn from the feats designated as fighter bonus feats (in the Player’s Handbook and elsewhere).
 
 Remove Disease (Sp): Beginning at 3rd level, a hospitaler can use remove disease as a spell-like ability once per week. At 7th level and higher, she can use this ability twice per week.
+
+with a Charisma score by touch. Each day she can of damage equal to her hosmodifier. A hospitaler may
+
+from another class, her determine the total number heal each day.
+
+A hospitaler continues ability as well as learning
+
+per day (and spells known,
+
+belonged before adding the
+
+so on). If the character had
+
+of determining spells per
+
+levels, a hospitaler may
 
 Code of Conduct: Hospitalers take an oath of poverty, obedience, and defense of those in their care. This does not mean that hospitalers live mean, penny-pinching lives. They share their wealth among themselves and give any excess to their order. Obedience is not related to character or social rank, but rather to position assigned within the order, and often changes with the situation. Regardless of their relative ranks, all hospitalers defer to the head of a facility while on the grounds. Hospitalers must be willing to lay down their lives to protect the pilgrims or hospitaler facilities under their care, but should not do so recklessly.
 
@@ -2652,17 +2716,19 @@ Skill Points at Each Level : 4 + Int modifier.
 
 All of the following are class features of the sacred fist prestige class.
 
-Weapon and Armor Proficiency: Sacred fists gain no proficiency with any weapons, armor, or shields.
+Weapon ciency: Sacred fists gain no proficiency with any weapons, armor, or shields. st is highly trained at dodging that lets him avoid even unanticipated unencumbered and wearing light This
 
-AC Bonus (Ex): A sacred fist is highly trained at dodging blows, and he has a sixth sense that lets him avoid even unanticipated attacks. When unencumbered and wearing light or no armor, a sacred fist gains a +1 bonus to his AC. This bonus increases to +2 at 5th level and to +3 at 10th.
+|  | and Armor Profi |
+| --- | --- |
+| AC Bonus (Ex): blows, and or no bonus This bonus the sacred is immobilized than carries a | A sacred fi he has a sixth sense attacks. When armor, a sacred fi st increases to +2 at 5th to AC applies even fi st is fl at-footed. or helpless, light armor, when medium or heavy |
+| Spells per Day/Spells Known: is gained, known, whatever before gain any gained wild that other If a character he could the player sacred fi st spells known. | the character gains if applicable) as spellcasting class he added the prestige other benefi t a (improved chance shape ability, and he adds the level spellcasting class spells per day accordingly. had more than cast divine spells must decide which for the purpose of |
+| Unarmed Damage (Ex): his monk | A levels (if any) |
 
-This bonus to AC applies even against touch attacks or when the sacred fist is flat-footed. He loses the bonus when he is immobilized or helpless, when he wears any armor heavier than light armor, when he carries a shield, or when he carries a medium or heavy load.
+when He loses the bonus when he heavier he load.
 
-Spells per Day/Spells Known: When a new sacred fist level is gained, the character gains new spells per day (and spells known, if applicable) as if he had also gained a level in whatever spellcasting class in which he could cast divine spells before he added the prestige class. He does not, however, gain any other benefit a character of that class would have gained (improved chance of controlling or rebuking undead, wild shape ability, and so on). This essentially means that he adds the level of sacred fist to the level of whatever other spellcasting class the character has, then determines spells per day accordingly.
+level new spells per day (and spells in in which he could cast divine spells class. He does not, however, character of that class would have undead, so on). This essentially means of sacred fist to the level of whatever the character has, then determines
 
-If a character had more than one spellcasting class in which he could cast divine spells before he became a sacred fist, the player must decide which class to assign each level of sacred fist for the purpose of determining spells per day and spells known.
-
-Unarmed Damage (Ex): A sacred fist’s class levels stack with his monk levels (if any) for the purpose of determining his unarmed damage. If a sacred fist doesn’t have monk levels prior to becoming a sacred fist, treat him as a monk of the same class level as his sacred fist class level for determining his unarmed damage.
+which fist, class to assign each level of and sacred fist’s class levels stack with for the purpose of determining his unarmed damage. If a sacred fist doesn’t have monk levels prior to becoming a sacred fist, treat him as a monk of the same class level as his sacred fist class level for determining his unarmed damage.
 
 Fast Movement (Ex): At 3rd level, a sacred fist gains an enhancement bonus to his speed, as shown on Table 2–18: The Sacred Fist. A sacred fist in medium or heavy armor or carrying a medium or heavy load loses this extra speed.
 
@@ -2683,6 +2749,20 @@ Alaraster: Male human cleric 1/monk 6/sacred fist 4; CR 11; Medium humanoid; HD 
 Skills and Feats: Balance +11, Concentration +14, Heal +18, Jump +27, Knowledge (religion) +8, Listen +9, Spot +9, Tumble +15; Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Improved Trip, Improved Unarmed Strike, Mobility, Spring Attack, Stunning Fist.
 
 Evasion (Ex): If Alaraster makes a successful Reflex save against an attack that normally deals half damage on a successful save, he instead takes no damage.
+
+gains a +1 bonus to his AC. level and to +3 at 10th. against touch attacks or
+
+when he wears any armor he carries a shield, or when
+
+When a new sacred fist
+
+if he had also gained a level
+
+of controlling or rebuking
+
+one spellcasting class in before he became a sacred
+
+determining spells per day
 
 Ki Strike (Su): Alaraster’s unarmed attacks are treated as magic weapons for the purpose of dealing damage to creatures with damage reduction.
 
@@ -2887,13 +2967,17 @@ Skill Points at Each Level: 2 + Int modifier.
 
 All of the following are class features of the shining blade of Heironeous prestige class.
 
-Weapon and Armor Proficiency: The shining blades of Heironeous are proficient with all simple and martial weapons, with all armor, and with shields.
+Weapon of Heironeous are proficient with all simple and martial weapons, with all armor, and with shields.
 
-Shock Blade (Su): Twice per day as a standard action, a shining blade of Heironeous can cause a slashing or piercing weapon he is holding to become a shock weapon, dealing an extra 1d6 points of electricity damage on a successful hit. The weapon is enhanced this way for up to a number of rounds equal to the shining blade’s level plus his Charisma modifier (if any), but only so long as the shining blade is holding the weapon. If he is disarmed or gives the weapon to another character, the magical effect ends.
+|  | and Armor Profi |
+| --- | --- |
+| Shock Blade (Su): blade weapon an extra The weapon equal er (if the another character, | Twice per of Heironeous can he is holding to become 1d6 points of electricity is enhanced this to the shining blade’s any), but only so weapon. If he is disarmed the magical |
+| Spells per Day/Spells Known: level is spells had also he could class level. more than cast 1st-level must decide for the known. | gained, the shining per day (and spells gained a level in whatever cast divine spells He does not, however, of that class would one divine spellcasting spells before to which class purpose of determining |
+| Holy Blade (Su): | At 5th can bestow two magical |
 
-Spells per Day/Spells Known: When an even-numbered level is gained, the shining blade of Heironeous gains new spells per day (and spells known, if applicable) as if he had also gained a level in whatever spellcasting class in which he could cast divine spells before he added the prestige class level. He does not, however, gain any other benefit a character of that class would have gained. If a character had more than one divine spellcasting class in which he could cast 1st-level spells before he became a shining blade, he must decide to which class he adds each level of shining blade for the purpose of determining spells per day and spells known.
+shining cause a slashing or piercing a shock weapon, dealing damage on a successful hit. rounds level plus his Charisma modifilong as the shining blade is holding or gives the weapon to
 
-Holy Blade (Su): At 5th level, the shining blade of Heironeous can bestow two magical enhancements upon his weapon. This supernatural ability replaces the shock blade ability and can be used three times per day. With each use of this ability, he can choose to make the weapon a shock weapon dealing +1d6 points of damage or a holy weapon dealing +2d6 points of bonus damage against evil creatures. The weapon is enhanced this way for up to a number of rounds equal to the shining blade’s level plus his Charisma modifier (if any), but only so long as the shining blade is holding the weapon. If he is disarmed or gives the weapon to another character, the magical effect ends. The two uses of this ability can overlap, so in a given combat a shining blade can spend one standard action to make his blade holy and another to make it a shock weapon. The weapon cannot be made to be doubly holy or doubly shocking.
+bered new he spellcasting class in which tige gain any other benefit a character had class in which he could he he adds each level of shining blade spells per day and spells level, the shining blade of Heironeous enhancements upon his weapon. This supernatural ability replaces the shock blade ability and can be used three times per day. With each use of this ability, he can choose to make the weapon a shock weapon dealing +1d6 points of damage or a holy weapon dealing +2d6 points of bonus damage against evil creatures. The weapon is enhanced this way for up to a number of rounds equal to the shining blade’s level plus his Charisma modifier (if any), but only so long as the shining blade is holding the weapon. If he is disarmed or gives the weapon to another character, the magical effect ends. The two uses of this ability can overlap, so in a given combat a shining blade can spend one standard action to make his blade holy and another to make it a shock weapon. The weapon cannot be made to be doubly holy or doubly shocking.
 
 Brilliant Blade (Su): At 9th level, a shining blade can bestow three magical enhancements upon his weapon. This supernatural ability replaces the holy blade ability and can be used six times per day. With each use of this ability, he can choose to make the weapon a shock weapon dealing an extra 1d6 points of electricity damage, a holy weapon dealing an extra 2d6 points of damage against evil creatures, or a brilliant energy weapon, which sheds light as a torch and ignores nonliving matter (including armor, undead, constructs, and objects). The weapon is enhanced this way for up to a number of rounds equal to the shining blade’s level plus his Charisma modifier (if any), but only so long as the shining blade is holding the weapon. If he is disarmed or gives the weapon to another character, the magical effect ends. The three uses of this ability can overlap, so in a given combat a shining blade can spend one standard action to make his blade holy, another to make it a shock weapon, and another to make it a brilliant energy weapon. The weapon cannot be made to be doubly holy, doubly shocking, or doubly brilliant.
 
@@ -2910,6 +2994,22 @@ Aura of Good (Ex): The power of Dekelor’s aura of good (see the detect good sp
 Detect Evil (Sp): At will, Dekelor can use detect evil, as the spell.
 
 Divine Grace (Su): Dekelor gains a bonus equal to his Charisma bonus (+2) on all saving throws.
+
+ciency: The shining blades
+
+day as a standard action, a
+
+way for up to a number of
+
+effect ends.
+
+When an even-numblade of Heironeous gains known, if applicable) as if
+
+before he added the pres-
+
+have gained. If a character
+
+he became a shining blade,
 
 Divine Health (Ex): Dekelor is immune to all diseases, including supernatural and magical diseases (such as mummy rot and lycanthropy).
 
@@ -3087,19 +3187,22 @@ Skill Points at Each Level: 4 + Int modifier.
 
 All of the following are class features of the temple raider prestige class.
 
-Weapon and Armor Proficiency: Temple raiders gain proficiency with all simple weapons and with the rapier. In addition, they gain proficiency with light and medium armor.
+Weapon ciency: Temple raiders gain proficiency with all simple weapons and with the rapier. In addition, they gain proficiency with light and medium armor.
 
-Spells per Day: A temple raider has the ability to cast a small number of divine spells. To cast a temple raider spell, a temple raider must have a Wisdom score of at least 10 + the spell’s level, so a temple raider with a Wisdom of 10 or lower cannot cast these spells. Temple raider bonus spells are based on Wisdom, and saving throws against these spells have a DC of 10 + spell level + the temple raider’s Wisdom modifier. When the temple raider gets 0 spells per day of a given level (for instance, 1st-level spells for a 1st-level temple raider), he gains only the bonus spells he would be entitled to based on his Wisdom score for that spell level. The temple raider’s spell list appears below. A temple raider has access to any spell on the list and can freely choose which to prepare, just as a cleric. A temple raider prepares and casts spells just as a cleric does (though a temple raider cannot spontaneously cast cure or inflict spells).
+|  | and Armor Profi |
+| --- | --- |
+| Spells per Day: number temple raider spell’s level, cannot based on a DC of er. When level (for he gains based on spell spell on as a cleric. a cleric does cure or infl A temple daily allotment on whether | A temple raider of divine spells. must have a Wisdom so a temple raider cast these spells. Wisdom, and saving 10 + spell level + the temple raider instance, 1st-level only the bonus his Wisdom score for list appears below. the list and can freely A temple raider (though a temple ict spells). raider must spend and supplication of spells. he can prepare |
+| Trapfi nding (Ex): Search skill higher to disarm A temple Device and | Like rogues, to locate traps than 20. They can magic traps. raider who beats a check can study bypass it (with her |
+| Trap Sense (Ex): alerts him Refl ex saves against +1 at 7th, and | A temple to danger from made to avoid attacks made by traps. every three levels +4 at 10th). |
+| Sneak Attack (Ex): to sneak | At 2nd level, attack opponents. |
 
-A temple raider must spend 1 hour each night in quiet contemplation and supplication to Olidammara to regain his daily allotment of spells. Time spent resting has no effect on whether he can prepare spells.
+small a score of at least 10 + the with a Wisdom of 10 or lower are have modifigets 0 spells per day of a given raider), to raider’s any choose which to prepare, just as cast
 
-Trapfinding (Ex): Like rogues, temple raiders can use the Search skill to locate traps when the task has a Difficulty Class higher than 20. They can also use the Disable Device skill to disarm magic traps.
+contemplation his effect
 
-A temple raider who beats a trap’s DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.
+the when the task has a Difficulty Class skill trap’s DC by 10 or more with a Disable a trap, figure out how it works, party) without disarming it. raider has an intuitive sense that on traps and a +1 dodge bonus to AC These bonuses rise by an additional +3
 
-Trap Sense (Ex): A temple raider has an intuitive sense that alerts him to danger from traps, giving him a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses rise by an additional +1 every three levels above 1st (to +2 at 4th level, +3 at 7th, and +4 at 10th).
-
-Sneak Attack (Ex): At 2nd level, a temple raider gains the ability to sneak attack opponents. This functions identically to the rogue’s sneak attack ability (see the Rogue section in Chapter 3 of the Player’s Handbook). At 2nd level, the temple raider’s extra damage on a successful sneak attack is +1d6, and this rises by +1d6 per three temple raider levels thereafter. If he already has the sneak attack ability from a previous class, the damage bonuses stack.
+ability to the rogue’s sneak attack ability (see the Rogue section in Chapter 3 of the Player’s Handbook). At 2nd level, the temple raider’s extra damage on a successful sneak attack is +1d6, and this rises by +1d6 per three temple raider levels thereafter. If he already has the sneak attack ability from a previous class, the damage bonuses stack.
 
 Uncanny Dodge (Ex): At 3rd level, a temple raider gains the ability to react to danger before his senses would normally allow him to do so. He retains his Dexterity modifier to AC (if any) even if he is caught flat-footed or struck by an invisible attacker. However, he still loses his Dexterity modifier to AC if immobilized.
 
@@ -3124,6 +3227,24 @@ Temple Raider Spell List Temple raiders choose their spells from the following l
 4th Level: air walk, confusion, death ward, freedom of movement, neutralize poison, restoration, spell immunity.
 
 In addition, 10th-level temple raiders add the 1st- through 4th-level spells from the Luck domain to their spell list.
+
+has the ability to cast a To cast a temple raider spell,
+
+Temple raider bonus spells throws against these spells the temple raider’s Wisdom
+
+spells for a 1st-level temple spells he would be entitled that spell level. The temple A temple raider has access to
+
+prepares and casts spells just raider cannot spontaneously
+
+1 hour each night in quiet to Olidammara to regain Time spent resting has no spells. temple raiders can use
+
+also use the Disable Device
+
+traps, giving him a +1 bonus
+
+above 1st (to +2 at 4th level,
+
+a temple raider gains the This functions identically
 
 SAMPLE TEMPLE RAIDER Animal Companion (Ex): Jernit has an owl named
 
@@ -5115,25 +5236,48 @@ oversleep
 
 [action] is [assessment].” For example, “To or “To smite evil is laudable.” is folly,”
 
-Boccob Greater God (Neutral) Boccob is described in Chapter 6 of the Player’s Handbook.
+Boccob thwart the drow at every opportunity. Corellon’s followers find themselves protecting villages from gnoll incursions,
 
-Portfolio: Magic, knowledge
+|  | God (Neutral) |
+| --- | --- |
+| Portfolio: | Magic, knowledge |
+| Domains: | Knowledge, Magic, Mind*, Oracle*, Trickery. |
+| Cleric Training: to learn temple-college. | Boccob’s clerics are alert for signs of aptitude among youngsters, and they offer edu- often any youth they deem worthy of the privilege, “Corellon, noble or commoner. Clerics of Boccob almost their prayers and sacraments in a classroom at ethian In |
+| Quests: followers are a | Anything that involves powerful magic involves a of Boccob. Creating or destroying artifacts, Most new kinds of magic, and traveling the Outer can—and all common quests. A follower of Boccob might drow. sorcerer captured by bugbears, brave a ruin to an ancient spellbook, or break up a cult of ur-priests to cut off magic power to all but themselves. |
+| Prayers: One known | Prayers to Boccob have remarkably fl orid lan- of common one begins, “Hail and I greet you, Master of Magic, All-Seeing, All-Potent Revealer of Beyond Compare, Whose Perspicacity knows no mate most puissant protector of the eldritch realms, and unknown…” |
+| Temples: Almost | Boccob favors tall, round towers for his tem- all have colleges for the study of both divine Ehlonna |
 
-Domains: Knowledge, Magic, Mind*, Oracle*, Trickery.
+Greater Boccob is described in Chapter 6 of the Player’s Handbook.
 
-Cleric Training: Boccob’s clerics are alert for signs of magical aptitude among youngsters, and they offer education to any youth they deem worthy of the privilege, whether noble or commoner. Clerics of Boccob almost always learn their prayers and sacraments in a classroom at a major temple-college.
+magical cation whether always a major
 
-Quests: Anything that involves powerful magic involves the followers of Boccob. Creating or destroying artifacts, uncovering new kinds of magic, and traveling the Outer Planes are all common quests. A follower of Boccob might rescue a sorcerer captured by bugbears, brave a ruin to retrieve an ancient spellbook, or break up a cult of ur-priests seeking to cut off magic power to all but themselves.
+the uncovering Planes rescue retrieve seeking
 
-Prayers: Prayers to Boccob have remarkably florid language. One common one begins, “Hail and I greet you, Boccob, Master of Magic, All-Seeing, All-Potent Revealer of Mysteries Beyond Compare, Whose Perspicacity knows no boundaries, most puissant protector of the eldritch realms, both known and unknown…”
+guage. Boccob, Mysteries boundaries, both
 
-Temples: Boccob favors tall, round towers for his temples. Almost all have colleges for the study of both divine and arcane magic, and visitors are as likely to meet wizards as clerics inside. Most Boccob temples provide magic item identification and a number of divinations to the public.
+ples. and arcane magic, and visitors are as likely to meet wizards stealing into evil temples to recover ancient elven tomes of lore, and destroying underground fortresses full of vampiric drow clerics.
 
-Rites: Boccob’s followers celebrate powerful magic in all its forms, performing ceremonies when a magic item is made or a new spell discovered. Many high-level followers make pilgrimages to other planes to see magic in action.
+Prayers: Corellon’s prayers are always in Elvish. They begin, “Hei-Corollon shar-shelevu,” which means may your grace grant…”
 
-Herald and Allies: On the rare occasions when Boccob deigns to use a herald, it’s almost always a 20th-level wizard. Allies are janni genies, invisible stalkers, and Huge elementals (any kind).
+Temples: In an elven city, the temple to Corellon Laris often an alabaster wonder of minarets and parapets. smaller communities, the temple often takes the form of massive treehouse hundreds of feet above the forest floor. temples are eager to aid traveling elves in any way they other races as well if they’re fighting the hated
 
-Relics: Rod of reversal, tome of ancient lore.
+Rites: Corellon’s rites are integrated with elven society, celebrating births, honoring deceased believers, and blessing marriages. Before a battle, believers often recite a Litany the Arrows.
+
+Herald and Allies: Corellon uses celestial elves who are 20th-level clerics as his heralds. They are always consumarchers. Allies are bralani eladrins, ghaele eladrins, and planetars.
+
+Relics: Bow of the wintermoon, millennial chainmail.
+
+|  | Intermediate |
+| --- | --- |
+| Rites: Boccob’s followers celebrate powerful magic in its forms, performing ceremonies when a magic item is or a new spell discovered. Many high-level followers pilgrimages to other planes to see magic in action. | one-on-one classroom. |
+| Herald and Allies: On the rare occasions when Boccob to use a herald, it’s almost always a 20th-level wizard. are janni genies, invisible stalkers, and Huge elemen- (any kind). | leaf of out |
+| Relics: Rod of reversal, tome of ancient lore. | fi res, evil |
+
+as clerics inside. Most Boccob temples provide magic item identification and a number of divinations to the public.
+
+all made make
+
+deigns Allies tals
 
 Corellon Larethian Greater God (Chaotic Good) Corellon Larethian is described in Chapter 6 of the Player’s Handbook.
 
@@ -5143,27 +5287,17 @@ Domains: Chaos, Community*, Good, Protection, War.
 
 Cleric Training: Because elves are so long-lived, Corellon’s clerics can afford to spend years observing potential recruits before initiating them into the mysteries of the faith. Once a new cleric-to-be gets an invitation to join the clergy, he spends much time in meditation, quiet academic study, and artistic endeavors.
 
-Quests: Corellon wants to protect the elven people from harm, naturally. Beyond that, he wants to return to the elves the lost artistic masterpieces of their heritage, and he tries to thwart the drow at every opportunity. Corellon’s followers find themselves protecting villages from gnoll incursions, stealing into evil temples to recover ancient elven tomes of lore, and destroying underground fortresses full of vampiric drow clerics.
+Quests: Corellon wants to protect the elven people from harm, naturally. Beyond that, he wants to return to the elves the lost artistic masterpieces of their heritage, and he tries to
 
-Prayers: Corellon’s prayers are always in Elvish. They often begin, “Hei-Corollon shar-shelevu,” which means “Corellon, may your grace grant…”
-
-Temples: In an elven city, the temple to Corellon Larethian is often an alabaster wonder of minarets and parapets. In smaller communities, the temple often takes the form of a massive treehouse hundreds of feet above the forest floor. Most temples are eager to aid traveling elves in any way they can—and other races as well if they’re fighting the hated drow.
-
-Rites: Corellon’s rites are integrated with elven society, celebrating births, honoring deceased believers, and blessing marriages. Before a battle, believers often recite a Litany of the Arrows.
-
-Herald and Allies: Corellon uses celestial elves who are 20th-level clerics as his heralds. They are always consummate archers. Allies are bralani eladrins, ghaele eladrins, and planetars.
-
-Relics: Bow of the wintermoon, millennial chainmail.
-
-Ehlonna Intermediate Goddess (Neutral Good) Ehlonna is described in Chapter 6 of the Player’s Handbook.
+Goddess (Neutral Good) Ehlonna is described in Chapter 6 of the Player’s Handbook.
 
 Portfolio: Forests, flora and fauna, fertility.
 
 Domains: Animal, Celerity*, Good, Plant, Sun.
 
-Cleric Training: Clerics of Ehlonna are often trained one-on-one by higher-level clerics, and the forest is the classroom. Even a low-level cleric can identify a tree by its leaf and a bird by its song.
+Cleric Training: Clerics of Ehlonna are often trained by higher-level clerics, and the forest is the Even a low-level cleric can identify a tree by its and a bird by its song.
 
-Quests: Anything that threatens the health and growth of the forest is anathema to Ehlonna’s followers. They root out goblin warbands hiding in the woods, stop raging forest fires, and defeat evil blighters who twist the forest to their evil ends.
+Quests: Anything that threatens the health and growth the forest is anathema to Ehlonna’s followers. They root goblin warbands hiding in the woods, stop raging forest and defeat evil blighters who twist the forest to their ends.
 
 Prayers: A typical prayer to Ehlonna first references two positive aspects of the forest. For example, a sunset prayer might start with “Golden leaves/And tall trees/Shelter us this night.”
 
@@ -5175,41 +5309,59 @@ Herald and Allies: Ehlonna’s herald is a planetar angel riding a celestial cha
 
 Relics: Ehlonna’s seed-pouch, raptor’s arrow.
 
-Erythnul Intermediate God (Chaotic Evil) Erythnul is described in Chapter 6 of the Player’s Handbook.
+Erythnul ceremony that inspires Erythnul’s followers to greater slaughters.
 
-Portfolio: Slaughter, panic.
+|  | God (Chaotic Evil) |
+| --- | --- |
+| Portfolio: Slaughter, | panic. |
+| Domains: Chaos, | Evil, Madness*, Trickery, War. |
+| Cleric Training: in large live sacrifi of war). novice clerics, they’ve chosen. become Erythnul’s | Clerics of Erythnul get most of their temples (where they’ll witness live sacrifi ce ce) or in the army (where they’ll witness the Fharlanghn A higher-level cleric looks over a number trying to frighten them into rejecting the Fharlanghn Those who don’t fl inch after repeated new clerics. |
+| Quests: Anything pleases dying on a or simply they | that creates mass slaughter or mass Erythnul, so his followers might fi nish off battlefi eld, make sure a shaky cease-fi re falls pillage the countryside, killing or maiming fi nd. |
+| Prayers: Erythul the subject fl ay!/From | favors simple rhyming chants—and the of matter, the better. “First we slay and then skin to bone, you beg and moan!” |
+| Temples: Erythnul elds, where god. If the their a prime lair | raises massive altars quickly at their followers slaughter in the name of Fharlanghn tides of war take them elsewhere, they may explore altars, leaving the area unhallowed, desecrated, between for other evil creatures. |
+| Rites: For obvious cial. Captured | reasons, Erythnul’s rites are generally many soldiers from a previous battle are often |
 
-Domains: Chaos, Evil, Madness*, Trickery, War.
+Intermediate Erythnul is described in Chapter 6 of the Player’s
 
-Cleric Training: Clerics of Erythnul get most of their training in large temples (where they’ll witness live sacrifice after live sacrifice) or in the army (where they’ll witness the horrors of war). A higher-level cleric looks over a number of novice clerics, trying to frighten them into rejecting the path they’ve chosen. Those who don’t flinch after repeated tests become Erythnul’s new clerics.
+training after horrors of path tests
 
-Quests: Anything that creates mass slaughter or mass hysteria pleases Erythnul, so his followers might finish off the dying on a battlefield, make sure a shaky cease-fire falls apart, or simply pillage the countryside, killing or maiming everyone they find.
+hysteria the apart, everyone
 
-Prayers: Erythul favors simple rhyming chants—and the gorier the subject matter, the better. “First we slay and then we flay!/From skin to bone, you beg and moan!”
+gorier we
 
-Temples: Erythnul raises massive altars quickly at battlefields, where their followers slaughter in the name of their god. If the tides of war take them elsewhere, they may abandon their altars, leaving the area unhallowed, desecrated, and a prime lair for other evil creatures.
+battlefi their abandon and
 
-Rites: For obvious reasons, Erythnul’s rites are generally sacrificial. Captured soldiers from a previous battle are often sacrificed at dawn before combat starts in a “Bloody Howl”
+sacrifi sacrificed at dawn before combat starts in a “Bloody
 
 # Sacrificial Altar of Erythnul
 
-Tiefling cleric 8• in living quarters ceremony that inspires Erythnul’s followers to greater slaughters.
+Tiefling cleric 8• in living quarters
 
-Herald and Allies: A balor is Erythnul’s favorite choice for herald. Allies are howlers, glabrezu demons, and nalfeshnee demons.
+Altar steep stairs
+
+Both grandstands have • rooms below them.
+
+One square equals 5 feet
+
+Handbook. Herald and Allies: A balor is Erythnul’s favorite choice for herald. Allies are howlers, glabrezu demons, and nalfeshnee demons.
 
 Relics: Executioner’s hood, morningstar of the many.
 
-Fharlanghn Intermediate God (Neutral) Fharlanghn is described in Chapter 6 of the Player’s Handbook.
+Intermediate is described in Chapter 6 of the Player’s Handbook.
 
-Portfolio: Roads, travel, distance.
+|  | God (Neutral) |
+| --- | --- |
+| Portfolio: Roads, | travel, distance. |
+| Domains: Celerity*, | Luck, Protection, Travel, Weather*. |
+| Cleric Training: of Fharlanghn. so recruits see the misadventures. is to ask to Fharlanghn | “The road is the best teacher,” say the wor- A higher-level cleric takes a half-dozen on a long journey, where they’ll help fellow wider world, and take part in any number The only way to fl unk out of Fharlanghn’s when the journey will be over—those faith- know that the journey never ends. |
+| Quests: Any as mysterious worlds. | quest involving long journeys can involve well. His followers often guard caravans, islands, and maintain a series of portals |
+| Prayers: Fharlanghn of which | teaches through short anecdotes, feature a wise old man traveling with a fool- |
 
-Domains: Celerity*, Luck, Protection, Travel, Weather*.
+shipers or travelers,
 
-Cleric Training: “The road is the best teacher,” say the worshipers of Fharlanghn. A higher-level cleric takes a half-dozen or so recruits on a long journey, where they’ll help fellow travelers, see the wider world, and take part in any number of misadventures. The only way to flunk out of Fharlanghn’s training is to ask when the journey will be over—those faithful to Fharlanghn know that the journey never ends.
+training ful
 
-Quests: Any quest involving long journeys can involve Fharlanghn as well. His followers often guard caravans, explore mysterious islands, and maintain a series of portals between worlds.
-
-Prayers: Fharlanghn teaches through short anecdotes, many of which feature a wise old man traveling with a foolish young man. There are more than a hundred stories that involve the two of them crossing a river, for example.
+ish young man. There are more than a hundred stories that Howl” involve the two of them crossing a river, for example.
 
 Ogre mage headsman (CR 8)
 
@@ -5217,25 +5369,27 @@ Ogre mage headsman (CR 8)
 
 Treasury has three• 8th-level treasures.
 
-desecrated
-
-Altar is steep stairs
-
-Both grandstands have • rooms below them.
-
-One square equals 5 feet steep stairs
+is desecrated steep stairs
 
 2 half-orc barbarian 5
 
 Locked door (DC 30)• has power word stun• trap (CR 8).
 
-Temples: Fharlanghn doesn’t have many large temples, but wayside shrines to him are common. At major crossroads and port cities, shrines to Fharlanghn provide fast horses and sturdy sailing ships.
+Temples: Fharlanghn doesn’t have many large temples, but wayside shrines to him are common. At major cross- Gruumsh
 
-Rites: Because his followers are often on the move, Fharlanghn’s rites are often short and to the point. Many Fharlanghn worshipers rely the ceremonies of allied deities for such things as marriages and funerals.
+|  | Greater |
+| --- | --- |
+| Rites: Because his followers are often on the move, rites are often short and to the point. Many worshipers rely the ceremonies of allied deities such things as marriages and funerals. | Gruumsh |
+| Herald and Allies: Fharlanghn uses 17 HD ghaele as his heralds. Allies are Medium elementals (any), elementals (any), and elder arrowhawks. | a army major |
+| Relics: Boots of the unending journey, rapier of unerring | fi rst |
 
-Herald and Allies: Fharlanghn uses 17 HD ghaele eladrins as his heralds. Allies are Medium elementals (any), Large elementals (any), and elder arrowhawks.
+roads and port cities, shrines to Fharlanghn provide fast horses and sturdy sailing ships.
 
-Relics: Boots of the unending journey, rapier of unerring direction.
+Fharlanghn’s Fharlanghn for
+
+eladrins Large
+
+direction.
 
 Garl Glittergold Greater God (Neutral Good) Garl Glittergold is described in Chapter 6 of the Player’s Handbook.
 
@@ -5247,23 +5401,15 @@ Cleric Training: Most of Garl Glittergold’s rituals involve the whole communit
 
 Quests: Followers of Garl Glittergold find themselves guarding the welfare of gnome communities, delving deep for gems, and fighting the goblinoid enemies of the race. Typical quests include battling a tribe of kobold raiders, pulling a good-natured prank on an arrogant human king, and seeking the long-lost Ebondark Gem Mine on the Elemental Plane of Earth.
 
-Prayers: Many of Garl Glittergold’s prayers are performed call-and-response style, with the leader posing a riddle and everyone answering it in unison. “Glittergold asks: What is our joy?/To delve for treasures and guard our hearth.”
+Prayers: Many of Garl Glittergold’s prayers are performed call-and-response style, with the leader posing a riddle and
 
-Temples: Garl Glittergold’s temples take the form of unassuming, often magically hidden shrines and chapels. Many are underground. The temple clergy are usually eager to help a traveling gnome any way they can.
-
-Rites: The ceremonies of Garl Glittergold are flashy affairs full of illusion and mystery, often attracting curious gnomes from miles around. Most rites extol the gnome virtues of cleverness and craftsmanship—blessing a masterwork item, a new gem mine, or the top students in a school are common.
-
-Herald and Allies: The heralds of Garl Glittergold are 20th-level celestial gnome bards. Allies are bralani eladrins, leonal guardinals, and elder xorns.
-
-Relics: Gem of the glitterdepth, hooked hammer of the hearthfire.
-
-Gruumsh Greater God (Chaotic Evil) Gruumsh is described in Chapter 6 of the Player’s Handbook.
+God (Chaotic Evil) Gruumsh is described in Chapter 6 of the Player’s Handbook.
 
 Portfolio: Orcs, war, territory.
 
 Domains: Chaos, Domination*, Evil, Strength, War.
 
-Cleric Training: Most orc warbands have a cleric of Gruumsh attached to them, and sometimes she’ll “adopt” a soldier, passing on the teachings of Gruumsh while the army is on the march. At some point, generally during a major battle, the student-soldier graduates by casting his first spell.
+Cleric Training: Most orc warbands have a cleric of attached to them, and sometimes she’ll “adopt” soldier, passing on the teachings of Gruumsh while the is on the march. At some point, generally during a battle, the student-soldier graduates by casting his spell.
 
 Quests: Followers of Gruumsh feel they have a duty to direct and organize the natural proclivity of orcs for warfare. They’ll hunt down elves in their forest homes, encourage tribal chieftains to sack human cities, and act as emissaries to the goblinoid tribes that often join their great hordes.
 
@@ -5277,17 +5423,36 @@ Herald and Allies: Gruumsh sends 20th-level fiendish orc barbarians to the Mater
 
 Relics: Shield of the severed hand, spear of retribution.
 
-Heironeous Intermediate God (Lawful Good) Heironeous is described in Chapter 6 of the Player’s Handbook.
+Heironeous
+
+|  | Intermediate |
+| --- | --- |
+| Temples: Garl Glittergold’s temples take the form of often magically hidden shrines and chapels. are underground. The temple clergy are usually eager help a traveling gnome any way they can. | their |
+| Rites: The ceremonies of Garl Glittergold are fl ashy full of illusion and mystery, often attracting curious from miles around. Most rites extol the gnome vir- of cleverness and craftsmanship—blessing a master- item, a new gem mine, or the top students in a school common. | absorbing their then and the |
+| Herald and Allies: The heralds of Garl Glittergold are celestial gnome bards. Allies are bralani eladrins, guardinals, and elder xorns. | dragon, in |
+| Relics: Gem of the glitterdepth, hooked hammer of the hearth- | of always |
+
+everyone answering it in unison. “Glittergold asks: What is our joy?/To delve for treasures and guard our hearth.”
+
+unassuming, Many to
+
+affairs gnomes tues work are
+
+20th-level leonal
+
+fire.
+
+God (Lawful Good) Heironeous is described in Chapter 6 of the Player’s Handbook.
 
 Portfolio: Valor, chivalry, war, daring.
 
 Domains: Glory*, Good, Inquisition*, Law, War.
 
-Cleric Training: Many of Heironeous’s clerics begin their training as pages to a cleric or paladin of Heironeous, absorbing the code of chivalry as they see it lived before their very eyes. Pages that show promise become squires, then full-fledged clerics.
+Cleric Training: Many of Heironeous’s clerics begin training as pages to a cleric or paladin of Heironeous, the code of chivalry as they see it lived before very eyes. Pages that show promise become squires, full-fledged clerics.
 
-Quests: The traditional chivalric quests are the bread and butter of a follower of Heironeous. They joust against the mysterious Black Knight, rescue the princess from the dragon, and lead the vanguard of a shining army of good.
+Quests: The traditional chivalric quests are the bread butter of a follower of Heironeous. They joust against mysterious Black Knight, rescue the princess from the and lead the vanguard of a shining army of good.
 
-Prayers: Many of Heironeous’s teachings are collected in a series of numbered analects, which worshipers are fond of quoting: “The 34th Analect states, ‘Never die easy; strive always for a valorous end.’ ”
+Prayers: Many of Heironeous’s teachings are collected a series of numbered analects, which worshipers are fond quoting: “The 34th Analect states, ‘Never die easy; strive for a valorous end.’ ”
 
 Temples: A typical temple to Heironeous looks like a fortified castle. Most feature a large, grassy area where knights can joust and soldiers can drill. Most temples provide healing and other spellcasting for those fighting the forces of evil.
 
@@ -5307,21 +5472,7 @@ Cleric Training: Hextor’s religion is organized in military style, so “super
 
 Quests: Hextor’s followers are obsessed with having “lessers” under their heel. They establish themselves as the state religion wherever they can, join the crusades of despotic conquerors, and force local lords to kneel before them.
 
-Prayers: Worshipers of Hextor generally express concepts as laws, such as “The slave shall not contradict the master, for such is the Law of Hextor.” They also exclaim, “He will be obeyed!” a lot.
-
-Temples: Hextor’s followers build their fortress-temples at mountain passes, river crossings, and other sites of strategic importance. They often have massive forges where they build weapons and armor for those aiding the cause of tyranny.
-
-Rites: The hierarchical structure of Hextor-worship lends itself to a number of rites that honor relationships between two unequal partners, such as master-slave or officer-soldier.
-
-Herald and Allies: Hextor sends a pit fiend to the Material Plane when he needs a herald. Allies are bearded devils, barbed devils, and horned devils.
-
-Relics: Chain of obeisance, gauntlets of the blood-lord.
-
-Kord Intermediate God (Chaotic Good) Kord is described in Chapter 6 of the Player’s Handbook.
-
-Portfolio: Strength, athletics, courage.
-
-Domains: Chaos, Competition*, Good, Luck, Strength.
+Prayers: Worshipers of Hextor generally express concepts as laws, such as “The slave shall not contradict the
 
 Cleric Training: Would-be clerics of Kord come into the faith one of two ways. Most succeed on some feat of strength (often at a local carnival or sporting competition), drawing the admiration of a cleric of Kord. Less often, a youth attains notoriety for his sickly nature, but a cleric of Kord notices how passionately the child craves strength. Either way, becoming a cleric of Kord involves rigorous physical training, including calisthenics, running, and practice in any number of specific sports.
 
@@ -5337,15 +5488,38 @@ Herald and Allies: A titan is Kord’s favorite herald. Allies are bralani eladr
 
 Relics: Belt of the champion, sword of mighty thews.
 
-Kurtulmak Intermediate God (Lawful Evil) Kurtulmak is a savage deity who teaches the kobolds to defend themselves and assault the unwary by any means necessary, including the traps of which he’s fond. He appears as a particularly massive, green-and-black kobold. He has a particular hatred for gnomes.
+Kurtulmak
+
+|  | Intermediate |
+| --- | --- |
+| Temples: Hextor’s followers build their fortress-temples mountain passes, river crossings, and other sites of stra- importance. They often have massive forges where build weapons and armor for those aiding the cause of | necessary, appears He |
+| Rites: The hierarchical structure of Hextor-worship itself to a number of rites that honor relationships two unequal partners, such as master-slave or offi - | under ambushes, kobold |
+| Herald and Allies: Hextor sends a pit fi end to the Mate- Plane when he needs a herald. Allies are bearded devils, devils, and horned devils. | vive kobolds |
+| Relics: Chain of obeisance, gauntlets of the blood-lord. | gnome tribe, |
+
+master, for such is the Law of Hextor.” They also exclaim, “He will be obeyed!” a lot.
+
+at tegic they tyranny.
+
+lends between cer-soldier.
+
+rial barbed
+
+Kord Intermediate God (Chaotic Good) Kord is described in Chapter 6 of the Player’s Handbook.
+
+Portfolio: Strength, athletics, courage.
+
+Domains: Chaos, Competition*, Good, Luck, Strength.
+
+God (Lawful Evil) Kurtulmak is a savage deity who teaches the kobolds to defend themselves and assault the unwary by any means including the traps of which he’s fond. He as a particularly massive, green-and-black kobold. has a particular hatred for gnomes.
 
 Portfolio: Kobolds, traps
 
 Domains: Evil, Law, Luck, Trickery.
 
-Cleric Training: Kurtulmak insists that his clerics train under military discipline, learning doctrines for setting ambushes, building defenses, and otherwise defending the kobold people. The final test for a would-be cleric is to survive a run down a corridor filled with deadly traps.
+Cleric Training: Kurtulmak insists that his clerics train military discipline, learning doctrines for setting building defenses, and otherwise defending the people. The final test for a would-be cleric is to sura run down a corridor filled with deadly traps.
 
-Quests: Anything that enhances the stature of the kobolds is a boon to Kurtulmak. Collapsing a series of gnome burrows, convincing a dragon to live among a kobold tribe, and building a trap-filled set of kobold warrens are all typical quests.
+Quests: Anything that enhances the stature of the is a boon to Kurtulmak. Collapsing a series of burrows, convincing a dragon to live among a kobold and building a trap-filled set of kobold warrens are all typical quests.
 
 Prayers: Many of Kurtulmak’s prayers reference dragons and reptiles, such as “O Watcher, I slither before your scaly majesty.”
 
@@ -5379,25 +5553,37 @@ Herald and Allies: A bebilith with 18 HD is a common herald for Lolth. Allies ar
 
 Relics: Robe of ebonsilk, rod of the recluse.
 
-Moradin Greater God (Lawful Good) Moradin is described in Chapter 6 of the Player’s Handbook.
+Moradin Greater Moradin is described in Chapter 6 of the Player’s Handbook.
 
-Portfolio: Dwarves, smithing, engineering.
+|  | God (Lawful Good) |
+| --- | --- |
+| Portfolio: | Dwarves, smithing, engineer- |
+| Domains: Protection. | Creation*, Earth, Good, |
+| Cleric Training: have who their a father | Many of Moradin’s parents and grandpar- were also clerics of the so many clerics train calling from childhood or mother as teacher. |
+| Quests: make followers from line the Elemental | Defense of dwarven the traditions it strong—is paramount of Moradin. They protect new goblinoid invaders, track down a of dwarven warrior-kings, and journey Plane of Fire to light a forge that a new artifact. |
+| Prayers: common burn the iron | Moradin’s prayers are replete with to metals and smithing. One of the prayers for intercession begins, the dross from me, remains.” |
+| Temples: temple and weaponsmiths | At the center of to Moradin is a forge, where the weap- armor that defend the people are made. The in the world work in Moradin’s |
+| Rites: are Moradin’s a Moradin grand, chants of back | Genealogy and heri- important aspects rites. A funeral worshiper is solemn spectacle, that describe the the deceased stretch- thousands of years. |
+| Herald and Allies: Moradin’s planetars. | A 20th-level dwarf fi ghter (or 10th-level dwarven defender) herald. Allies are archons, trumpet archons, |
+| Relics: resolute | Axe of ancestral virtue, shield of . |
 
-Domains: Creation*, Earth, Good, Law, Protection.
+ing.
 
-Cleric Training: Many of Moradin’s clerics have parents and grandparents who were also clerics of the Soul-Forger, so many clerics train for their calling from childhood with a father or mother as teacher.
+Law,
 
-Quests: Defense of dwarven civilization—and the traditions that make it strong—is paramount to followers of Moradin. They protect new mines from goblinoid invaders, track down a lost line of dwarven warrior-kings, and journey to the Elemental Plane of Fire to light a forge that tempers a new artifact.
+clerics ents Soul-Forger, for with
 
-Prayers: Moradin’s prayers are replete with references to metals and smithing. One of the most common prayers for intercession begins, “You burn the dross from me, but the iron remains.”
+civilization—and that to mines lost to tempers
 
-Temples: At the center of every temple to Moradin is a massive forge, where the weapons and armor that defend the dwarven people are made. The best weaponsmiths in the world probably work in Moradin’s temples.
+references most “You but
 
-Rites: Genealogy and heritage are important aspects of Moradin’s rites. A funeral for a Moradin worshiper is a grand, solemn spectacle, with chants that describe the lineage of the deceased stretching back thousands of years.
+every massive ons dwarven best probably temples.
 
-Herald and Allies: A 20th-level celestial dwarf fighter (or 10th-level fighter/10th-level dwarven defender) is Moradin’s herald. Allies are hound archons, trumpet archons, and planetars.
+tage of for a with lineage ing
 
-Relics: Axe of ancestral virtue, shield of the resolute.
+celestial fighter/10th-level is hound and
+
+the
 
 Lolth
 
@@ -5461,25 +5647,48 @@ Herald and Allies: A 24-HD death slaad is Olidammara’s herald, although it rar
 
 Relics: Pipes of amorous revelry, rapier of desperate measures.
 
-Pelor Greater God (Neutral Good) Pelor is described in Chapter 6 of the Player’s Handbook.
+Pelor who slew Sir Cyrrus the Bold, and liberating a province conquered by demon armies are all crusades that a follower
 
-Portfolio: Sun, light, healing.
+|  | God (Neutral Good) |
+| --- | --- |
+| Portfolio: | Sun, light, healing. |
+| Domains: | Glory*, Good, Healing, Strength, Sun. |
+| Cleric Training: tending basic world the well-meaning | Because Pelor’s clerics spend a lot of to the sick, blessing crops, and providing for spiritual needs of their communities, they attract of earnest, forthright youths who want to make a better place. While not unduly harsh, training followers of Pelor is rigorous enough to send quotations youths back to their farms and cob- unfaithful.” |
+| Quests: undead. break and Pelor. | More so than adherents of any other faith, the magic, of Pelor often fi nd themselves striving against are They also undertake healing whenever they that healing is physical or spiritual. Quests up a cabal of necromancers, broker a peace accord rival warlords, or destroy an ancient lich-queen closely for all are good examples of missions for the glory in |
+| Prayers: affi Mercy | Pelor’s prayers often take the form of fi rst- herald. rmations, such as “I am merciful, just as the Sun planetars. shines on me.” |
+| Temples: large | Temples to Pelor are tall structures that often windows, often with decorative stained glass. Tiamat |
 
-Domains: Glory*, Good, Healing, Strength, Sun.
+Greater Pelor is described in Chapter 6 of the Player’s Handbook.
 
-Cleric Training: Because Pelor’s clerics spend a lot of time tending to the sick, blessing crops, and providing for the basic spiritual needs of their communities, they attract a number of earnest, forthright youths who want to make the world a better place. While not unduly harsh, training among the followers of Pelor is rigorous enough to send many well-meaning youths back to their farms and cobbler-shops.
+time the a number the among many bler-shops.
 
-Quests: More so than adherents of any other faith, the followers of Pelor often find themselves striving against the undead. They also undertake healing whenever they can—whether that healing is physical or spiritual. Quests that break up a cabal of necromancers, broker a peace accord between rival warlords, or destroy an ancient lich-queen once and for all are good examples of missions for the glory of Pelor.
+followers the can—whether that between once of
 
-Prayers: Pelor’s prayers often take the form of firstperson affirmations, such as “I am merciful, just as the Sun of Mercy shines on me.”
+person of
 
-Temples: Temples to Pelor are tall structures that often feature large windows, often with decorative stained glass. They’re a good source of healing magic and often easy to find because Pelor-worship is so prevalent in civilized lands.
+feature They’re a good source of healing magic and often easy to find of St. Cuthbert would lend his sword to.
 
-Rites: As befits a sun god, Pelor’s major festivals take place on solstices and equinoxes, and many weddings and rites of passage take place on the cusp of a new season. The Blessing of the Sun-Kissed Field is a common rite requested by farmers.
+Prayers: St. Cuthbert’s religious teachings are passed on in the form of commandments, all of which begin “Thou shalt” or “Thou shalt not.” In general, clerics of St. Cuthbert are more likely than most to pepper their speech with “thee,” “thine,” and other archaic pronouns.
 
-Herald and Allies: Pelor uses a solar as his herald. Allies are hound archons, astral devas, and planetars.
+Temples: Solid, imposing buildings are favored by the architects of St. Cuthbert’s temples. Many feature engraved such as “Chaos and evil prevail where good folk do nothing” or “Obstinacy brings lumps to the heads of the The clergy there offer healing and protective but they’re careful to make sure that those they help worthy of St. Cuthbert’s favor.
 
-Relics: Dawnstar, shard of the sun.
+Rites: All of St. Cuthbert’s ceremonies include a brief but fiery sermon from a member of the clergy, who exhorts the listeners to turn from their chaotic ways and adhere more to the laws of St. Cuthbert.
+
+Herald and Allies: The hound archon hero (described the archon entry in the Monster Manual) is St. Cuthbert’s Allies are hound archons, half-celestial paladins, and
+
+Relics: Cudgel that never forgets, tabard of the great crusade.
+
+|  | Lesser |
+| --- | --- |
+| Rites: As befi ts a sun god, Pelor’s major festivals take on solstices and equinoxes, and many weddings and of passage take place on the cusp of a new season. The of the Sun-Kissed Field is a common rite requested farmers. | dragon She humanoid the desire |
+| Herald and Allies: Pelor uses a solar as his herald. Allies hound archons, astral devas, and planetars. |  |
+| Relics: Dawnstar, shard of the sun. | dark |
+
+because Pelor-worship is so prevalent in civilized lands.
+
+place rites Blessing by
+
+are
 
 St. Cuthbert Intermediate God (Lawful Neutral) St. Cuthbert is described in Chapter 6 of the Player’s Handbook.
 
@@ -5489,25 +5698,15 @@ Domains: Destruction, Domination*, Law, Protection, Strength.
 
 Cleric Training: St. Cuthbert teaches new clerics with specially recruited mentors that have drill-sergeant attitudes and stern demeanors. Day and night his acolytes pray, train, and fight, until they can recite entire books of St. Cuthbert’s scripture from memory.
 
-Quests: Like Heironeous, St. Cuthbert urges his followers to undertake quests that uphold the chivalric ideal. But more of the Cudgel’s quests involve righting a wrong or avenging a fallen hero. Tracking down the bandits that stole the viscount’s tax collections, imprisoning the blackguard who slew Sir Cyrrus the Bold, and liberating a province conquered by demon armies are all crusades that a follower of St. Cuthbert would lend his sword to.
+Quests: Like Heironeous, St. Cuthbert urges his followers to undertake quests that uphold the chivalric ideal. But more of the Cudgel’s quests involve righting a wrong or avenging a fallen hero. Tracking down the bandits that stole the viscount’s tax collections, imprisoning the blackguard
 
-Prayers: St. Cuthbert’s religious teachings are passed on in the form of commandments, all of which begin “Thou shalt” or “Thou shalt not.” In general, clerics of St. Cuthbert are more likely than most to pepper their speech with “thee,” “thine,” and other archaic pronouns.
-
-Temples: Solid, imposing buildings are favored by the architects of St. Cuthbert’s temples. Many feature engraved quotations such as “Chaos and evil prevail where good folk do nothing” or “Obstinacy brings lumps to the heads of the unfaithful.” The clergy there offer healing and protective magic, but they’re careful to make sure that those they help are worthy of St. Cuthbert’s favor.
-
-Rites: All of St. Cuthbert’s ceremonies include a brief but fiery sermon from a member of the clergy, who exhorts the listeners to turn from their chaotic ways and adhere more closely to the laws of St. Cuthbert.
-
-Herald and Allies: The hound archon hero (described in the archon entry in the Monster Manual) is St. Cuthbert’s herald. Allies are hound archons, half-celestial paladins, and planetars.
-
-Relics: Cudgel that never forgets, tabard of the great crusade.
-
-Tiamat Lesser Goddess (Lawful Evil) Also called the Chromatic Dragon, Tiamat is a massive dragon with five heads: black, blue, green, red, and white. She urges her followers—mostly other dragons, but some humanoid cults—to conquer as much as they can, gathering the spoils of war in rich hoards. No cruelty is beyond her desire for plunder and victory in battle.
+Goddess (Lawful Evil) Also called the Chromatic Dragon, Tiamat is a massive with five heads: black, blue, green, red, and white. urges her followers—mostly other dragons, but some cults—to conquer as much as they can, gathering spoils of war in rich hoards. No cruelty is beyond her for plunder and victory in battle.
 
 Portfolio: Evil dragons, conquest.
 
 Domains: Destruction, Evil, Law, Trickery.
 
-Cleric Training: The Chromatic Dragon has enough dark mystique that humanoid cults often worship her. Sometimes she sends a dragon or two to teach new clerics the way of rapacious conquest. Would-be clerics try their utmost to please their instructors, because students who fail are eaten by their teachers.
+Cleric Training: The Chromatic Dragon has enough mystique that humanoid cults often worship her. Sometimes she sends a dragon or two to teach new clerics the way of rapacious conquest. Would-be clerics try their utmost to please their instructors, because students who fail are eaten by their teachers.
 
 Quests: Tiamat cares about treasure, cruelty, and conquest—and she’s not even particular whether something conquered is retained thereafter. Her followers form cabals that secretly rule cities, raid the treasure-hoards of metallic dragons, and engage in great wars to conquer some new portion of the lower planes, sending its looted wealth back to Tiamat.
 
@@ -6296,19 +6495,28 @@ he new spells in the following lists supplement those found in the Player’s Ha
 
 Wave of Grief*: Cone imposes –3 penalty on attacks, checks, and saves. attacks, checks, and saves.
 
+|  | of |
+| --- | --- |
+| Zeal*: you | You want. |
+| Resurgence, targets. |  |
+| Implacable |  |
+| long | as it’s |
+
 5TH-LEVEL BARD SPELL attacks, checks, and saves.
 
-Blink, Improved*: As blink, but safer and with more control. you want.
+Blink, Improved*: As blink, but safer and with more move through foes to attack the enemy control.
 
 ## 6TH-LEVEL BARD SPELL 3RD-LEVEL BLACKGUARD
 
-Bestow Curse, Greater*: As bestow curse, but more severe SPELL penalties.
+Bestow Curse, Greater*: As bestow curse, but more severe SPELL penalties. Mass*: As resurgence, but multiple
 
 # NEW BLACKGUARD SPELLS 4TH-LEVEL BLACKGUARD
 
-## SPELLS 1ST-LEVEL BLACKGUARD SPELLS
+## SPELLS
 
-Divine Sacrifice*: You sacrifice hit points to deal extra long as it’s moving. damage.
+| 1ST-LEVEL BLACKGUARD SPELLS | Pursuer*: You know where prey is, as |
+| --- | --- |
+| Divine Sacrifice*: You sacrifice hit points to deal extra<br>damage. | moving. |
 
 Golden Barding*: Your mount gets force armor.
 
@@ -6320,13 +6528,7 @@ Blessed Aim*: +2 bonus for allies’ ranged attacks.
 
 Curse of Ill Fortune*: Target suffers –3 penalty on
 
-Wave of Grief*: Cone imposes –3 penalty on
-
-Zeal*: You move through foes to attack the enemy
-
-Resurgence, Mass*: As resurgence, but multiple targets.
-
-Implacable Pursuer*: You know where prey is, as
+Wave Grief*: Cone imposes –3 penalty on
 
 Revenance*: Restores dead creature to life for 1 min./ level.
 
@@ -6662,45 +6864,47 @@ Force Domain Spells
 
 3 Blast of Force*: Ray deals 1d6 damage/two caster levels (max 5d6).
 
-4 Otiluke’s Resilient SphereM: Force globe protects but traps one subject.
+4 Otiluke’s SphereM: Force globe protects but traps one subject.
+
+|  | Resilient |
+| --- | --- |
+| Repulsion: |  |
+| Forcecage | M |
+| Otiluke’s sphere , | Telekinetic but |
+| Bigby’s Crushing pushes, DOMAIN Deities: Deities: Power: check and Domain | or Spells |
+| Disrupt Undead: |  |
+| Bless Weapon: |  |
+| Searing Light: against | undead. |
+| Holy Smite: |  |
+| Holy Sword: against | evil. |
+| Bolt of Glory*: to evil | outsiders |
+| Sunbeam: |  |
+| Crown of | Glory |
 
 5 Wall of ForceM: Wall is immune to damage.
 
-6 Repulsion: Creatures can’t approach you.
+| 6 | Creatures can’t approach you. |
+| --- | --- |
+| 7 | : Cube or cage of force imprisons all inside. |
+| 8 | SphereM: As Otiluke’s resilient<br>you move sphere telekinetically. |
+| 9 | HandM: Large hand provides cover,<br>crushes your foes. |
 
-7 ForcecageM: Cube or cage of force imprisons all inside.
+## GLORY
 
-8 Otiluke’s Telekinetic SphereM: As Otiluke’s resilient sphere, but you move sphere telekinetically.
-
-9 Bigby’s Crushing HandM: Large hand provides cover, pushes, or crushes your foes.
-
-## GLORY DOMAIN
-
-Core Deities: Heironeous, Pelor.
-
-Other Deities: None.
-
-Granted Power: Turn undead with a +2 bonus on the turning check and +1d6 on the turning damage roll.
-
-Glory Domain Spells
-
-1 Disrupt Undead: Deals 1d6 damage to one undead.
-
-2 Bless Weapon: Weapon strikes true against evil foes.
-
-3 Searing Light: Ray deals 1d8/two levels damage, more against undead.
-
-4 Holy Smite: Damages and blinds evil creatures.
-
-5 Holy Sword: Weapon becomes +5, deals +2d6 damage against evil.
-
-6 Bolt of Glory*: Positive energy ray deals extra damage to evil outsiders and undead.
-
-7 Sunbeam: Blinds and deals 4d6 damage.
-
-8 Crown of GloryM *: You gain +4 Charisma and enthrall those who hear you.
-
-9 Gate: Connects two planes for travel or summoning.
+| Core | Heironeous, Pelor. |
+| --- | --- |
+| Other | None. |
+| Granted<br>ing | Turn undead with a +2 bonus on the turn-<br>+1d6 on the turning damage roll. |
+| Glory |  |
+| 1 | Deals 1d6 damage to one undead. |
+| 2 | Weapon strikes true against evil foes. |
+| 3 | Ray deals 1d8/two levels damage, more |
+| 4 | Damages and blinds evil creatures. |
+| 5 | Weapon becomes +5, deals +2d6 damage |
+| 6 | Positive energy ray deals extra damage<br>and undead. |
+| 7 | Blinds and deals 4d6 damage. |
+| 8<br>those who hear you. | M *: You gain +4 Charisma and enthrall |
+| 9 Gate: | Connects two planes for travel or summoning. |
 
 ## INQUISITION DOMAIN
 

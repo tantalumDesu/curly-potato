@@ -1,5 +1,7 @@
 ™
 
+Sample Prestige Class Epic Progression:
+
 Complete Adventurer is a rules accessory for the DUNGEONS & DRAGONS® game. It is primarily a player resource focused on skills and other game elements that characters of any class can use. It looks at nearly every aspect The large number of prestige classes in this book is of the D&D game with skills in mind, and it allows characters with the proper number of skill ranks access to new combat options, new spells, new equipment, and new classes. DMs can also use this book as a resource for creating or optimizing single creatures or even entire campaign worlds.
 
 # EVERYONE HAS SKILL
@@ -2777,17 +2779,23 @@ Absolute Conviction (Ex): Kalva does not lose any shadowbane inquisitor class ab
 
 Aura of Courage (Su): Immune to fear, and each ally within 10 feet gains a +4 morale bonus on saving throws against fear effects.
 
-Detect Evil (Sp): Kalva can use detect evil at will. See the spell, page 218 of the Player’s Handbook.
+Detect (Sp): Kalva can use detect evil at will. See the spell, page 218 of the Player’s Handbook.
 
-Divine Health (Ex): Immunity to disease.
+|  | Evil |
+| --- | --- |
+| Divine Health |  |
+| Evasion (Ex): half damage, throw. | allows |
+| Pierce Shadows of his area with lasts | turn a 30-foot for |
+| Sacred Stealth from Move 2 plus the | memory Silently level |
+| Trapfinding with | a DC |
 
-Evasion (Ex): If Kalva is exposed to any effect that normally allows him to attempt a Reflex saving throw for half damage, he takes no damage with a successful saving throw.
+normally for saving
 
-Pierce Shadows (Su): Kalva can spend one of his daily uses of his turn undead ability to brightly illuminate an area with a 30-foot radius centered on himself. This radiance lasts for 20 minutes.
+uses an radius centered on himself. This radiance
 
-Sacred Stealth (Su): Kalva can lose a prepared divine spell from memory to gain a +4 sacred bonus on Hide and Move Silently checks for a number of minutes equal to 2 plus the level of spell given up in this manner.
+spell to gain a +4 sacred bonus on Hide and to
 
-Trapfinding (Ex): Kalva can find, disarm, or bypass traps with a DC of 20 or higher. He can use the Search skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If his Disable Device result exceeds the trap’s DC by 10 or more, he discovers how to bypass the trap without triggering or disarming it.
+(Ex): Kalva can find, disarm, or bypass traps skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If his Disable Device result exceeds the trap’s DC by 10 or more, he discovers how to bypass the trap without triggering or disarming it.
 
 Paladin Spell Prepared (caster level 2nd): 1st—bless weapon.
 
@@ -2800,6 +2808,18 @@ Possessions: +2 full plate, +1 greatsword, cloak of resistance +1, scroll of ble
 Those they name as heretics or servants of evil call them zealots. Those they protect from darkness call them saviors and defenders of the truth. Whatever their label, shadowbane stalkers rank as some of the most feared individuals wherever they go.
 
 All shadowbane stalkers belong to the Order of Illumination (see page 179), a fellowship of holy knights dedicated to finding and rooting out hidden evil. The Order of Illumination hunts evil—from liars and petty con artists to mind flayer cabals hidden in the heart of a
+
+(Ex): Immunity to disease. If Kalva is exposed to any effect that him to attempt a Reflex saving throw he takes no damage with a successful
+
+(Su): Kalva can spend one of his daily undead ability to brightly illuminate
+
+20 minutes.
+
+(Su): Kalva can lose a prepared divine
+
+checks for a number of minutes equal of spell given up in this manner.
+
+of 20 or higher. He can use the Search
 
 Kalva, a shadowbane inquisitor
 
@@ -2909,13 +2929,27 @@ Language: Common.
 
 Sneak Attack (Ex): Farsi deals an extra 3d6 points of damage on any successful attack against flat-footed or flanked targets, or against a target that has been denied its Dexterity bonus for any reason. This damage also applies to ranged attacks against targets up to 30 feet away. Creatures with concealment, creatures without discernible anatomies, and creatures immune to extra damage from critical hits are all immune to sneak attacks. Farsi can choose to deliver nonlethal damage with her sneak attack, but only when using a weapon designed for that purpose, such as a sap (blackjack).
 
-Detect Evil (Sp): Farsi can use detect evil at will. See the spell, page 218 of the Player’s Handbook.
+Detect the spell, page 218 of the Player’s Handbook.
 
-Evasion (Ex): If Farsi is exposed to any effect that normally allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw.
+|  | Evil |
+| --- | --- |
+| Evasion (Ex): damage, | allows she |
+| Sacred Stealth from Move the level | memory Silently of spell |
+| Trapfinding with | a DC |
 
-Sacred Stealth (Su): Farsi can lose a prepared divine spell from memory to gain a +4 sacred bonus on Hide and Move Silently checks for a number of minutes equal to the level of spell given up in this manner.
+normally half throw.
 
-Trapfinding (Ex): Farsi can find, disarm, or bypass traps with a DC of 20 or higher. She can use the Search skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If
+spell to gain a +4 sacred bonus on Hide and checks for a number of minutes equal to given up in this manner.
+
+traps skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If
+
+(Sp): Farsi can use detect evil at will. See
+
+If Farsi is exposed to any effect that her to attempt a Reflex saving throw for takes no damage with a successful saving
+
+(Su): Farsi can lose a prepared divine
+
+(Ex): Farsi can find, disarm, or bypass of 20 or higher. She can use the Search
 
 her Disable Device result exceeds the trap’s DC by 10 or more, she discovers how to bypass the trap without triggering or disarming it.
 

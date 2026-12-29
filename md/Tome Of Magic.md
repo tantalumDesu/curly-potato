@@ -154,57 +154,98 @@ As long as you are bound to a vestige, you manifest a specific physical sign of 
 
 Vestiges are bound to your soul by the pact. They cannot be targeted or expelled by any means except the Expel Vestige
 
-feat, nor can they be suppressed except by an antimagic field or similar effect.
+feat, nor can they be suppressed except or similar effect.
 
-The Difficulty Class for a saving throw against any supernatural power granted by a vestige is 10 + 1/2 your effective binder level + your Cha modifier.
+The Difficulty Class for a saving throw natural power granted by a vestige is 10 binder level + your Cha modifier.
 
-Suppress Sign (Ex): At 2nd level and higher, when you make a good pact, you can choose not to exhibit the physical sign that normally accompanies a pact with a vestige. You can suppress or reveal the sign at will as a swift action. With a poor pact, you gain the powers of the vestige, but you cannot suppress its sign. You show it for the duration of the pact and are influenced by it as normal.
+by an antimagic field and their effects stack. For instance, at 16th level you could choose bonus hit points twice and damage reduction twice, against any super- gaining +10 hit points and damage reduction 2/—. + 1/2 your effective
 
-Bonus Feats: At 4th level, and again at 11th and 18th level, you gain a bonus feat of your choice from the following list: Armor Proficiency (medium), Armor Proficiency (heavy), Diligent, Investigator, Martial Weapon Proficiency, Negotiator, Persuasive, Shield Proficiency, and the feats presented in this chapter. Feats not described in this book can be found in the Player’s Handbook. These feats are in addition to those normally gained for attaining higher levels, but you must still meet any prerequisites for the bonus feats you choose.
+|  | Pact |
+| --- | --- |
+| Suppress Sign (Ex): At 2nd level and higher, when you a good pact, you can choose not to exhibit the physical that normally accompanies a pact with a vestige. You can or reveal the sign at will as a swift action. With a pact, you gain the powers of the vestige, but you cannot its sign. You show it for the duration of the pact and infl uenced by it as normal. | +5 Energy +1 Damage +1 +1 +1 +2 |
+| Bonus Feats: At 4th level, and again at 11th and 18th you gain a bonus feat of your choice from the follow- list: Armor Profi ciency (medium), Armor Profi ciency Diligent, Investigator, Martial Weapon Profi ciency, Persuasive, Shield Profi ciency, and the feats pre- in this chapter. Feats not described in this book can found in the Player’s Handbook. These feats are in addition those normally gained for attaining higher levels, but must still meet any prerequisites for the bonus feats choose. | immunity As with additional for allows otherwise |
+| Pact Augmentation (Su): Beginning at 2nd level, you draw additional power from the vestiges you bind. As | against again |
 
-Pact Augmentation (Su): Beginning at 2nd level, you can draw additional power from the vestiges you bind. As long as you are bound to at least one vestige, you can choose one ability from the following list. Each time you rebind a vestige, you also reselect your pact augmentation ability.
+make sign suppress poor suppress are
 
-As you attain higher levels, you can make additional selections from the list. You gain one additional ability at 5th, 10th, 16th, and 20th level (to a maximum of five selections at 20th level). You can choose a single ability multiple times,
+level, ing (heavy), Negotiator, sented be to you you
 
-| Table 1–1: | The Binder |  |  | Hit Die: d8 |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | Base |  |  |  |  | Maximum |
-|  | Attack | Fort | Ref | Will |  | Vestige |
-| Level | Bonus | Save | Save | Save | Special | Level |
-| 1st | +0 | +2 | +0 | +2 | Soul binding (1 vestige) | 1st |
-| 2nd | +1 | +3 | +0 | +3 | Pact augmentation (1 ability), suppress sign | 1st |
-| 3rd | +2 | +3 | +1 | +3 | — | 2nd |
-| 4th | +3 | +4 | +1 | +4 | Bonus feat | 2nd |
-| 5th | +3 | +4 | +1 | +4 | Pact augmentation (2 abilities) | 3rd |
-| 6th | +4 | +5 | +2 | +5 | Soul guardian (immune to fear) | 3rd |
-| 7th | +5 | +5 | +2 | +5 | — | 4th |
-| 8th | +6/+1 | +6 | +2 | +6 | Soul binding (2 vestiges) | 4th |
-| 9th | +6/+1 | +6 | +3 | +6 | Soul guardian (slippery mind) | 4th |
-| 10th | +7/+2 | +7 | +3 | +7 | Pact augmentation (3 abilities) | 5th |
-| 11th | +8/+3 | +7 | +3 | +7 | Bonus feat | 5th |
-| 12th | +9/+4 | +8 | +4 | +8 | — | 6th |
-| 13th | +9/+4 | +8 | +4 | +8 | Soul guardian (immune to energy drain and negative levels) | 6th |
-| 14th | +10/+5 | +9 | +4 | +9 | Soul binding (3 vestiges) | 6th |
-| 15th | +11/+6/+1 | +9 | +5 | +9 | — | 7th |
-| 16th | +12/+7/+2 | +10 | +5 | +10 | Pact augmentation (4 abilities) | 7th |
-| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 8th |
-| 18th | +13/+8/+3 | +11 | +6 | +11 | Bonus feat | 8th |
-| 19th | +14/+9/+4 | +11 | +6 | +11 | Soul guardian (mind blank) | 8th |
-| 20th | +15/+10/+5 | +12 | +6 | +12 | Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
+can long as you are bound to at least one vestige, you can choose one ability from the following list. Each time you rebind a vestige, you also reselect your pact augmentation ability.
 
-Class Skills (2 + Int modifier per level, ×4 at 1st level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather Information, Intimidate, Knowledge (arcana), Knowledge (history), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive.
+As you attain higher levels, you can make additional selections from the list. You gain one additional ability at 5th, 10th, 16th, and 20th level (to a maximum of five selections at 20th level). You can choose a single
 
-Soul Guardian (Su): Beginning at 6th level, you have immunity to fear effects as long as you are bound to a vestige. As you attain higher binder levels, the vestige guards its time with you even more jealously, granting you protection from additional effects that would harm your soul and life energy for as long as the pact lasts.
+Table 1–1: The Binder
 
-At 9th level, you gain the slippery mind ability, which allows you to wriggle free from magical effects that would otherwise control or compel you. If you fail your saving throw against an enchantment spell or effect, you can attempt it again 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw.
+Base
 
-At 13th level, you gain immunity to energy drain and negative levels.
+|  | Attack | Fort | Ref |
+| --- | --- | --- | --- |
+| Level | Bonus | Save | Save |
+| 1st | +0 | +2 | +0 |
+| 2nd | +1 | +3 | +0 |
+| 3rd | +2 | +3 | +1 |
+| 4th | +3 | +4 | +1 |
+| 5th | +3 | +4 | +1 |
+| 6th | +4 | +5 | +2 |
+| 7th | +5 | +5 | +2 |
+| 8th | +6/+1 | +6 | +2 |
+| 9th | +6/+1 | +6 | +3 |
+| 10th | +7/+2 | +7 | +3 |
+| 11th | +8/+3 | +7 | +3 |
+| 12th | +9/+4 | +8 | +4 |
+| 13th | +9/+4 | +8 | +4 |
+| 14th | +10/+5 | +9 | +4 |
+| 15th | +11/+6/+1 | +9 | +5 |
+| 16th | +12/+7/+2 | +10 | +5 |
+| 17th | +12/+7/+2 | +10 | +5 |
+| 18th | +13/+8/+3 | +11 | +6 |
+| 19th | +14/+9/+4 | +11 | +6 |
+| 20th | +15/+10/+5 | +12 | +6 |
 
-When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities.
+Class Skills (2 + Int modifier per level, × ability multiple
 
-and their effects stack. For instance, at 16th level you could choose bonus hit points twice and damage reduction twice, gaining +10 hit points and damage reduction 2/—.
+Hit Die: d8
 
-Pact Augmentation Abilities +5 hit points Energy resistance 5 (acid, cold, electricity, fire, or sonic) +1 insight bonus on saving throws Damage reduction 1/— +1 insight bonus to Armor Class +1 insight bonus on attack rolls +1 insight bonus on damage rolls +2 insight bonus on initiative checks
+Will Save +2 +3 +3 +4 +4 +5 +5 +6 +6 +7 +7 +8 +8 +9 +9 +10 +10 +11 +11 +12
+
+4 at 1st level):
+
+Augmentation Abilities hit points resistance 5 (acid, cold, electricity, fire, or sonic) insight bonus on saving throws reduction 1/— insight bonus to Armor Class insight bonus on attack rolls insight bonus on damage rolls insight bonus on initiative checks
+
+Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities. times,
+
+Maximum Vestige
+
+| Special | Level |
+| --- | --- |
+| Soul binding (1 vestige) | 1st |
+| Pact augmentation (1 ability), suppress sign | 1st |
+| — | 2nd |
+| Bonus feat | 2nd |
+| Pact augmentation (2 abilities) | 3rd |
+| Soul guardian (immune to fear) | 3rd |
+| — | 4th |
+| Soul binding (2 vestiges) | 4th |
+| Soul guardian (slippery mind) | 4th |
+| Pact augmentation (3 abilities) | 5th |
+| Bonus feat | 5th |
+| — | 6th |
+| Soul guardian (immune to energy drain and negative levels) | 6th |
+| Soul binding (3 vestiges) | 6th |
+| — | 7th |
+| Pact augmentation (4 abilities) | 7th |
+| — | 8th |
+| Bonus feat | 8th |
+| Soul guardian (mind blank) | 8th |
+| Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
+
+Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather
+
+(arcana),
+
+Information, Intimidate, Knowledge Profession, Sense Motive.
+
+Knowledge (history), Knowledge (religion), Knowledge (the planes),
 
 ## PLAYING A BINDER
 
@@ -4175,43 +4216,48 @@ Seropaenean Officer (1): hp 69; see area 12 for statistics.
 
 (EL 13) This room lies just beyond the golden doors. Read or paraphrase the following when the PCs enter.
 
-This great chamber is dominated by a sweeping staircase that leads to a landing, then branches into two more stairways giving access to the level above. Steel-gray tiles cover the floor and walls, and flaming globes hang from the ceiling at intervals to provide light. An impossibly tall armored figure stands at attention in the middle of the room.
-
-The tiles are made of cold iron.
-
-Creature: The armored figure is an iron golem.
-
-Iron Golem: hp 128; MM 136.
-
-Tactics: The golem attacks anyone who is neither wearing the livery of the Order of Seropaenes nor accompanied by someone who is. Anyone wearing the livery of the order can command the iron golem to attack someone not wearing it.
-
-## 6. AUDIENCE HALL (EL 13)
-
-Both sets of stairs from area 5 end at a landing before continuing upward. These landings overlook a square auditorium. Read or paraphrase the following when the characters first view the audience hall.
-
-The seating in the chamber below is arranged on different tiers, each row lower than the last. In a small clear space at the bottom stands a podium. The walls depict various symbols similar to those outside the tower. Hanging from the ceiling is a massive, imposing iron chandelier with white marble figures perched on its many arms.
-
-The symbols are those of the order’s patron deities. The audience hall contains nothing of value.
-
-Creatures: The figures on the chandelier are advanced sanctified gargoyles (see Book of Exalted Deeds, page 186, for information on the sanctified template). These watchers keep the peace in this chamber and serve as one more defense in case attackers breach the lower areas. They remain perfectly still until they detect intruders.
+This great chamber is dominated by a sweeping staircase that leads to a landing, then branches into two more stairways giving access to the level above. Steel-gray tiles cover the floor and walls, and flaming globes hang from the ceiling at intervals to provide light. An impossibly tall armored figure stands at attention in the
 
 ### Holy Watchers (10) CR 6
 
 Advanced sanctified gargoyles CG Large monstrous humanoid (earth) Init +2; Senses darkvision 60 ft.; Listen +4, Spot +4 Aura menace (20 ft., DC 11) Languages Common, Terran AC 16, touch 11, flat-footed 14 hp 76 (7 HD); DR 10/magic Fort +8, Ref +6, Will +5 Speed 40 ft. (8 squares), fly 60 ft. (average) Melee 2 claws +12 (1d6+6) and bite +10 (1d8+3) Base Atk +7; Grp +17 Atk Options Flyby Attack Special Actions light ray (1/round, ranged touch +8, 3d6 damage to evil only) Spell-Like Abilities (CL 7th):
 
-Always Active—magic circle against evil, tongues Abilities Str 23, Dex 12, Con 22, Int 6, Wis 11, Cha 7 SQ freeze Feats Flyby Attack, Multiattack, Toughness Skills Hide +6 (+14 against stony background), Listen +6, Spot +5 Possessions none
+Always Active—magic circle against evil, tongues Abilities Str 23, Dex 12, Con 22, Int 6, Wis 11, Cha 7 SQ freeze Feats Flyby Attack, Multiattack, Toughness Skills Hide +6 (+14 against stony background), Listen +6, Spot +5 none
+
+|  | Possessions |
+| --- | --- |
+| Creature: The armored fi gure is an iron golem. |  |
+| Iron Golem: hp 128; MM 136. |  |
+| Tactics: The golem attacks anyone who is neither wearing livery of the Order of Seropaenes nor accompanied by who is. Anyone wearing the livery of the order can the iron golem to attack someone not wearing it. AUDIENCE HALL (EL 13) sets of stairs from area 5 end at a landing before continu- upward. These landings overlook a square auditorium. or paraphrase the following when the characters fi rst the audience hall. seating in the chamber below is arranged on different tiers, row lower than the last. In a small clear space at the bottom a podium. The walls depict various symbols similar to those the tower. Hanging from the ceiling is a massive, imposing chandelier with white marble figures perched on its many symbols are those of the order’s patron deities. The audi- hall contains nothing of value. 7. (EL | Both ally hallway the The of with rooms The will tioning from up ers |
+| Creatures: The fi gures on the chandelier are advanced ed gargoyles (see Book of Exalted Deeds, page 186, for | the |
+
+middle of the room.
+
+The tiles are made of cold iron.
+
+the someone command
+
+## 6.
+
+Both ing Read view
+
+The each stands outside iron arms.
+
+The ence
+
+sanctifi information on the sanctified template). These watchers keep the peace in this chamber and serve as one more defense in case attackers breach the lower areas. They remain perfectly still until they detect intruders.
 
 Aura of Menace (Su) Any hostile creature within the aura that fails the save takes a –2 penalty on attack rolls, AC, and saves for 1 day or until it hits the holy watcher.
 
-## 7. BLEAK HALL AND CELLS
+## BLEAK HALL AND CELLS
 
-(EL VARIES) Both staircases from area 5 continue up from area 6, eventually converging on a single landing that connects to a stone hallway ending in yet another staircase. Read or paraphrase the following when the PCs enter this hallway.
+VARIES) staircases from area 5 continue up from area 6, eventuconverging on a single landing that connects to a stone ending in yet another staircase. Read or paraphrase following when the PCs enter this hallway.
 
-The stench of fear, sweat, and excrement fills the air, as if dozens of people were sharing too small a space. Smaller corridors lined with cell doors extend from both sides of the hall. From these small rooms emanate moans of suffering.
+stench of fear, sweat, and excrement fills the air, as if dozens people were sharing too small a space. Smaller corridors lined cell doors extend from both sides of the hall. From these small emanate moans of suffering.
 
-The Seropaeneans house captives here after breaking their will in the interrogation room (see area 13). After the questioning (and often torture), the Seropaeneans rip the tongues from their captives’ mouths (to prevent them from calling up vestiges) and place them in cells.
+Seropaeneans house captives here after breaking their in the interrogation room (see area 13). After the ques- (and often torture), the Seropaeneans rip the tongues their captives’ mouths (to prevent them from calling vestiges) and place them in cells.
 
-Creatures: At any time, these cells house ten to forty binders and binder sympathizers of various levels. In addition, the jailer (see area 8) sometimes walks these halls.
+Creatures: At any time, these cells house ten to forty bindand binder sympathizers of various levels. In addition, jailer (see area 8) sometimes walks these halls.
 
 Binders (10–40): hp varies; create statistics as desired.
 
@@ -5461,17 +5507,22 @@ Almost anyone can become a shadowsmith under the proper circumstances. Rangers, 
 
 Your abilities allow you to create tools and weapons out of darkness itself.
 
-Weapon and Armor Proficiency: You are proficient with simple and martial weapons, with light armor, and with shields (except tower shields).
+Weapon with simple and martial weapons, with light armor, and with shields (except tower shields).
 
-Mysteries Known: You have the ability to cast a small number of mysteries. To cast a mystery, you must have an Intelligence score of at least 10 + the mystery level, so if you have an Intelligence of 10 or lower, you cannot cast mysteries. High ability scores do not provide bonus mysteries. Saving throws against your mysteries have a DC of 10 + mystery level + your Int modifier.
+|  | and Armor Profi |
+| --- | --- |
+| Mysteries Known: of mysteries. an Intelligence ability against Int modifi Your selection this class levels thereafter known. ahead in an apprentice You can not gain | You have To cast a score of at least 10 of 10 or lower, scores do not provide your mysteries have er. of mysteries is knowing only a single (at 5th and As with the shadowcaster a given path. Your path, and use each mystery fundamentals. |
+| Touch of Shadow (Su): shadow but you shadow. This to your evenly, 1 minute day equal | At 1st is undeveloped. You can surround your ability grants you class level. Further, so you cannot be tracked. per class level and to your class level. |
+| Shroud of Shadow (Su): your Hide checks Shroud usable a number | Starting body in a thin layer and Move Silently of shadow lasts for of times per |
+| Shadow Craft (Su): such | As of 3rd as tools or weapons, |
 
-Your selection of mysteries is extremely limited. You begin in this class knowing only a single 1st-level mystery. Every four levels thereafter (at 5th and 9th), you gain an additional mystery known. As with the shadowcaster class, you may not skip ahead in a given path. Your mysteries must all be drawn from an apprentice path, and you cast them all as arcane spells. You can use each mystery you know once per day. You do not gain fundamentals.
+number Intelligence have you cannot cast mysteries. High bonus mysteries. Saving throws a DC of 10 + mystery level + your extremely limited. You begin in 1st-level mystery. Every four mystery class, you may not skip from spells. do
 
-Touch of Shadow (Su): At 1st level, your ability to manipulate shadow is undeveloped. You cannot yet create actual items, but you can surround your hands and feet in a layer of shadow. This ability grants you a bonus on Climb checks equal to your class level. Further, it distributes your weight more evenly, so you cannot be tracked. Touch of shadow lasts for 1 minute per class level and is usable a number of times per day equal to your class level.
+late cannot yet create actual items, hands and feet in a layer of a bonus on Climb checks equal it distributes your weight more Touch of shadow lasts for per
 
-Shroud of Shadow (Su): Starting at 2nd level, you can surround your body in a thin layer of shadow. You gain a bonus on Hide checks and Move Silently checks equal to your class level. Shroud of shadow lasts for 1 minute per class level and is usable a number of times per day equal to your class level.
+round on checks equal to your class level. is
 
-Shadow Craft (Su): As of 3rd level, you can create small items, such as tools or weapons, from shadow. You need merely place your hands into any shadow and draw forth the desired item. It cannot possess moving or flexible parts, so you could not create a crossbow, a rope, a flail, or a cabinet. You can create nearly any other weapon, simple tool, or small item, however.
+items, from shadow. You need merely place your hands into any shadow and draw forth the desired item. It cannot possess moving or flexible parts, so you could not create a crossbow, a rope, a flail, or a cabinet. You can create nearly any other weapon, simple tool, or small item, however.
 
 You can create one item weighing a number of pounds up to twice your class level, or two items whose combined weight does not exceed that limit. Using shadow craft is a standard action. If the item leaves your possession, it fades away in 1d4 rounds. Otherwise, it lasts for 1 hour per class level. Shadow craft is usable a number of times per day equal to one-half your class level. Items created by shadow craft cannot be employed as material components or foci in spellcasting. If you want to create an item that mimics a specific item you have seen, you must succeed on a DC 20 Craft check of the appropriate sort (weaponsmithing, for instance).
 
@@ -5496,6 +5547,22 @@ Widen Shroud (Su): Starting at 5th level, you can widen your touch of shadow abi
 You are self-reliant and skillful, a master of craft and combat. You do not necessarily devote your life to shadow, instead seeing it as a tool and a weapon. While you must be at least somewhat learned to have developed your abilities, you are more interested in actions than words.
 
 While the various shadow-based organizations all welcome shadowsmiths, finding their abilities useful and fascinating, none permit their kind to advance far in the ranks. Shadow-
+
+ciency: You are proficient
+
+the ability to cast a small mystery, you must have an + the mystery level, so if you
+
+9th), you gain an additional
+
+mysteries must all be drawn you cast them all as arcane you know once per day. You
+
+level, your ability to manipu-
+
+is usable a number of times
+
+at 2nd level, you can surof shadow. You gain a bonus
+
+1 minute per class level and day equal to your class level. level, you can create small
 
 smiths lack the mystical abilities required for advancement in the Tenebrous Cabal, and they rarely have sufficient power to force their way into the upper echelons of the Votaries or the Nightshade Covenant. Like the shadowblades, they often occupy guard and support positions, although some have made names as field operatives and even assassins for the various factions.
 
@@ -7213,23 +7280,17 @@ target, which must succeed on a Fortitude saving throw or also be slowed. While 
 | Level/School: | 8th/Transmutation |
 | Range: | Personal |
 | Target: | You |
-| Duration: | 1 round/level (D) open hand, you can cast other mysteries or spells normally, |
+| Duration: You become You gain advantages | 1 round/level (D) open hand, you can cast a being of shadow, rather than one of substance. another touch mystery the incorporeal subtype (see page 164) and all and traits associated with it. successful HAND |
+| Fundamental |  |
+| Level/School: | 1st/Transmutation |
+| Range: 2 levels) | Close (25 ft. + 5 ft./ |
+| Target: object | One unattended weighing up to |
 
 Master,
 
-You become a being of shadow, rather than one of
+## UMBRAL
 
-You gain the incorporeal subtype (see page advantages and traits associated with it.
-
-## UMBRAL HAND
-
-Fundamental
-
-Level/School: 1st/Transmutation
-
-Range: Close (25 ft. + 5 ft./ 2 levels)
-
-Target: One unattended object weighing up to 5 lb./level
+5 lb./level
 
 Duration: 1 round/ level (D)
 
@@ -7259,11 +7320,13 @@ Spell Resistance: Yes
 
 Darkness surrounds your hand, turning it into a
 
-Umbral touch infuses one of your hands with energy, allowing you to make debilitating attacks. A successful strike deals 5d6 points area as if you were armed and can make attacks of opportunity with your umbral touch.
+Umbral touch infuses one of your hands with energy, allowing you to make debilitating attacks. A successful strike deals 5d6 points of area as if you were armed and can make attacks of opportunity with your umbral touch.
 
 This mystery completely occupies one of your hands, as if you were holding an object in that hand. If you have another
 
-substance. even those with a range of touch, but you cannot deliver another touch mystery or touch spell and make an attack 164) and all with umbral touch in the same round.
+even those with a range of touch, but you cannot deliver
+
+with umbral touch in the same round.
 
 This effect normally lasts for 1 minute per level, but each
 
@@ -7277,11 +7340,15 @@ This mystery immediately ends any of the following adverse conditions: ability d
 
 Apprentice, Ebon Whispers melee touch
 
-Level/School: 1st/Enchantment (Compulsion) [Languageof damage to a
+Level/School: 1st/Enchantment (Compulsion) [Languagedamage to a
 
 Dependent, Mind-Affecting] or Necromancy; see text
 
-successful touch attack shortens the duration by 1 minute (allowing you to make one successful attack per level before the effect is discharged).
+other mysteries or spells normally,
+
+or touch spell and make an attack
+
+touch attack shortens the duration by 1 minute (allowing you to make one successful attack per level before the effect is discharged).
 
 ## UNRAVEL DWEOMER
 
@@ -7437,29 +7504,41 @@ In addition to potions, scrolls, staffs, and wands, shadow magic-specific varian
 
 METASHADOW ROD This item grants its wielder access to a particular metashadow feat, usable three times a day. For instance, a rod of empower mystery allows the wielder to empower three mysteries per day. As with metamagic rods, metashadow rods come in three varieties: lesser (usable with fundamentals and apprentice path mysteries), normal (usable with initiate path mysteries), and greater (usable with master path mysteries).
 
-Metashadow, Empower Mystery
+Metashadow,
 
-Aura/Caster Level: Strong (no school). CL 17th.
+|  | Empower Mystery |
+| --- | --- |
+| Aura/Caster Level: | Strong (no school). CL 17th. |
+| Construction: XP, 9 days gp, 2,920 | Craft Rod, Empower Mystery; 4,500 gp, (lesser); 16,250 gp, 1,300 XP, 33 days (normal); XP, 73 days (greater). |
+| Price: 9,000 | gp (lesser), 32,500 gp (normal), 73,000 gp |
 
-Construction: Craft Rod, Empower Mystery; 4,500 gp, 360 XP, 9 days (lesser); 16,250 gp, 1,300 XP, 33 days (normal); 36,500 gp, 2,920 XP, 73 days (greater).
+360 36,500
 
-Price: 9,000 gp (lesser), 32,500 gp (normal), 73,000 gp (greater).
+(greater).
 
-Metashadow, Enlarge Mystery
+Metashadow,
 
-Aura/Caster Level: Strong (no school). CL 17th.
+|  | Enlarge Mystery |
+| --- | --- |
+| Aura/Caster Level: | Strong (no school). CL 17th. |
+| Construction: 3 days (lesser); 980 XP, 25 | Craft Rod, Enlarge Mystery; 1,500 gp, 120 5,500 gp, 440 XP, 11 days (normal); 12,250 days (greater). |
+| Price: 3,000 | gp (lesser), 11,000 gp (normal), 24,500 gp |
 
-Construction: Craft Rod, Enlarge Mystery; 1,500 gp, 120 XP, 3 days (lesser); 5,500 gp, 440 XP, 11 days (normal); 12,250 gp, 980 XP, 25 days (greater).
+XP, gp,
 
-Price: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater).
+(greater).
 
-Metashadow, Extend Mystery
+Metashadow,
 
-Aura/Caster Level: Strong (no school). CL 17th.
+|  | Extend Mystery |
+| --- | --- |
+| Aura/Caster Level: | Strong (no school). CL 17th. |
+| Construction: 3 days (lesser); 980 XP, 25 | Craft Rod, Extend Mystery; 1,500 gp, 120 5,500 gp, 440 XP, 11 days (normal); 12,250 days (greater). |
+| Price: 3,000 | gp (lesser), 11,000 gp (normal), 24,500 gp |
 
-Construction: Craft Rod, Extend Mystery; 1,500 gp, 120 XP, 3 days (lesser); 5,500 gp, 440 XP, 11 days (normal); 12,250 gp, 980 XP, 25 days (greater).
+XP, gp,
 
-Price: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater).
+(greater).
 
 Metashadow, Line of Shadow
 
@@ -7493,23 +7572,40 @@ Construction: Craft Rod, Reach Mystery; 7,000 gp, 560 XP, 14 days (lesser); 27,0
 
 Price: 14,000 gp (lesser), 54,000 gp (normal), 121,500 gp (greater).
 
-Metamagic, Still Mystery
+An item made from shadow silk weighs approximately one-quarter as much as the same item made from other materials. Armor fashioned from shadow silk is always masterwork; the masterwork cost is included in the prices given below.
 
-Aura/Caster Level: Strong (no school). CL 17th.
+Shadow silk armor has 10 hit points and hardness 1. The material knits itself back together in areas of shadowy illumination or darkness, restoring 1 hit point per round unless it is destroyed (hit points 0 or lower).
 
-Construction: Craft Rod, Still Mystery; 1,500 gp, 120 XP, 3 days (lesser); 5,500 gp, 440 XP, 11 days (normal); 12,250 gp, 980 XP, 25 days (greater).
+## NEW WEAPON SPECIAL ABILITY: SHADOW STRIKING
 
-Price: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater).
+Although mystery users are not normally martial combatants, they have developed the shadow striking weapon special ability to aid them and their companions in battle.
 
-## NEW ARMOR SPECIAL MATERIAL: SHADOW SILK
+|  | Still Mystery |
+| --- | --- |
+| Aura/Caster Level: 17th. | Strong (no school). |
+| Construction: gp, 120 11 days (greater). | Craft Rod, Still Mystery; XP, 3 days (lesser); 5,500 gp, 440 (normal); 12,250 gp, 980 XP, 25 |
+| Price: 3,000 (greater). ARMOR material | gp (lesser), 11,000 gp (normal), 24,500 not ing SPECIAL made SHADOW SILK crossbows, is woven from shadow itself. |
+| Description: and black silk. | S hadow silk is a very faint material, fl imsy. It has the look and feel of has |
+| Activation: wearer its benefi in areas of lightweight | Shadow silk armor continually grants ts. In brighter light, it feels heavier shadowy illumination or darkness, it and fl uid. |
+| Effect: The quietly | wearer of shadow silk armor moves and blends into shadow more effectively. |
 
-This material is woven from shadow itself.
+Metamagic,
 
-Description: Shadow silk is a very faint material, translucent and flimsy. It has the look and feel of deep black silk.
+CL
 
-Activation: Shadow silk armor continually grants its wearer its benefits. In brighter light, it feels heavier and in areas of shadowy illumination or darkness, it feels lightweight and fluid.
+1,500 XP, days
 
-Effect: The wearer of shadow silk armor moves more quietly and blends into shadow more effectively. It grants its wearer a +2 bonus on Hide and Move Silently checks.
+gp
+
+## NEW MATERIAL:
+
+This
+
+translucent deep
+
+its and feels
+
+more It grants its wearer a +2 bonus on Hide and Move Silently checks.
 
 Only armor that is made from cloth or leather can be crafted using shadow silk. Padded, leather, or hide armor can be made from the material. These shadow silk armors are treated as light armor. The maximum Dexterity bonus is increased by 2, and armor check penalties are lessened by 2 (to a minimum of 0). The arcane spell failure chance in areas of shadowy illumination or darkness is reduced by 15% (minimum 0%).
 
@@ -7520,19 +7616,13 @@ Only armor that is made from cloth or leather can be crafted using shadow silk. 
 | Leather | 1,750 gp | +2 | +8 | 0 |
 | Hide | 2,500 gp | +3 | +6 | –1 |
 
-An item made from shadow silk weighs approximately one-quarter as much as the same item made from other materials. Armor fashioned from shadow silk is always masterwork; the masterwork cost is included in the prices given below. Shadow silk armor has 10 hit points and hardness 1. The material knits itself back together in areas of shadowy illumination or darkness, restoring 1 hit point per round unless it is destroyed (hit points 0 or lower).
-
-## NEW WEAPON SPECIAL ABILITY: SHADOW STRIKING
-
-Although mystery users are not normally martial combatants, they have developed the shadow striking weapon special ability to aid them and their companions in battle.
-
 A shadow striking weapon takes on the properties of a creature it hits, developing the ability to overcome damage reduction.
 
-Description: A shadow striking weapon is an unreflective jet black. It seems almost to ripple on occasion, like an object viewed under a thin layer of uneasy water. It is uncomfortably cold, but not painful, to the touch.
+Description: A shadow striking weapon is an unreflective jet black. It seems almost to ripple on occasion, like an object viewed under a thin layer of uneasy water. It is uncomfortably cold, but painful, to the touch.
 
-Prerequisite: The striking surface of a shadow striking weapon must be made of metal. Weapons that are made entirely of wood cannot be shadow striking. Bows, crossbows, and slings cannot benefit from the shadow striking ability, but metal ammunition can.
+Prerequisite: The striking surface of a shadow strikweapon must be made of metal. Weapons that are entirely of wood cannot be shadow striking. Bows, and slings cannot benefit from the shadow striking ability, but metal ammunition can.
 
-Activation: A shadow striking weapon automatically attunes itself to the target. When it strikes a target that has damage reduction, it adjusts itself to overcome the damage reduction of that creature.
+Activation: A shadow striking weapon automatically attunes itself to the target. When it strikes a target that damage reduction, it adjusts itself to overcome the damage reduction of that creature.
 
 Effect: Shadow striking weapons draw on the reflective nature of shadow to alter their nature and overcome damage reduction. A shadow striking weapon can adjust to emulate any alignment or substance required to overcome damage reduction.
 
@@ -8095,127 +8185,49 @@ An incorporeal creature’s natural weapons affect both incorporeal and corporea
 
 Any equipment worn or carried by an incorporeal creature is also incorporeal as long as it remains in the creature’s possession. An object that the creature relinquishes loses its incorporeal quality (and the creature loses the ability to manipulate the object). If an incorporeal creature uses a thrown weapon or a ranged weapon, the projectile becomes corporeal as soon as
 
-|  | Shadow Elemental, Small<br>Small Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Medium<br>Medium Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Large<br>Large Elemental<br>(Extraplanar, Incorporeal) |
-| --- | --- | --- | --- |
-| Hit Dice: | 2d8 (9 hp) | 4d8+8 (26 hp) | 8d8+24 (60 hp) |
-| Initiative: | +4 | +5 | +6 |
-| Speed: | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) |
-| Armor Class: | 12 (+1 size, +1 defl ection), touch 12, fl at-footed 12 | 12 (+1 Dex, +1 defl ection), touch 12, fl at-footed 11 | 12 (–1 size, +2 Dex, +1 defl ec- tion), touch 12, fl at-footed 10 |
-| Base Attack/Grapple: | +1/–3 | +3/+3 | +6/+10 |
-| Attack: | Incorporeal touch +2 melee (1d4 plus 1d4 cold) | Incorporeal touch +4 melee (1d6 plus 1d6 cold) | Incorporeal touch +7 melee (1d8 plus 1d8 cold) |
-| Full Attack: | Incorporeal touch +2 melee | Incorporeal touch +4 melee | 2 incorporeal touches +7 melee |
+|  | Shadow Elemental, Small<br>Small Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Medium<br>Medium Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Large<br>Large Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Huge<br>Huge Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Greater<br>Huge Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Elder<br>Huge Elemental<br>(Extraplanar, Incorporeal) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hit Dice: | 2d8 (9 hp) | 4d8+8 (26 hp) | 8d8+24 (60 hp) | 16d8+64 (136 hp) | 21d8+84 (178 hp) | 24d8+96 (204 hp) |
+| Initiative: | +4 | +5 | +6 | +8 | +9 | +10 |
+| Speed: | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) |
+| Armor Class: | 12 (+1 size, +1 defl ection), touch 12, fl at-footed 12 | 12 (+1 Dex, +1 defl ection), touch 12, fl at-footed 11 | 12 (–1 size, +2 Dex, +1 defl ec- tion), touch 12, fl at-footed 10 | 13 (–2 size, +4 Dex, +1 defl ection), touch 13, fl at-footed 9 | 14 (–2 size, +5 Dex, +1 defl ection), touch 14, fl at-footed 9 | 15 (–2 size, +6 Dex, +1 defl ection, touch 14, fl at-footed 9 |
+| Base Attack/Grapple: | +1/–3 | +3/+3 | +6/+10 | +12/+20 | +15/+23 | +18/+26 |
+| Attack: | Incorporeal touch +2 melee (1d4 plus 1d4 cold) | Incorporeal touch +4 melee (1d6 plus 1d6 cold) | Incorporeal touch +7 melee (1d8 plus 1d8 cold) | Incorporeal touch +15 melee (2d6 plus 2d6 cold) | Incorporeal touch +19 melee (2d6 plus 4d6 cold) | Incorporeal touch +23 melee (2d6 plus 6d6 cold) |
+| Full Attack: | Incorporeal touch +2 melee (1d4 plus 1d4 cold) | Incorporeal touch +4 melee (1d6 plus 1d6 cold) | 2 incorporeal touches +7 melee (1d8 plus 1d8 cold) | 2 incorporeal touches +15 melee (2d6 plus 2d6 cold) | 2 incorporeal touches +19 melee (2d6 plus 4d6 cold) | 2 incorporeal touches +23 melee (2d6 plus 6d6 cold) |
+| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. | 10 ft./10 ft. | 15 ft./15 ft. | 15 ft./15 ft. | 15 ft./15 ft. |
+| Special Attacks: | Shadow mastery, dusk and dawn | Shadow mastery, dusk and dawn | Shadow mastery, dusk and dawn | Shadow mastery, dusk and dawn | Shadow mastery, dusk and dawn | Shadow mastery, dusk and dawn |
+| Special Qualities: | Blindsight 60 ft., elemental traits, incorporeal traits | Blindsight 60 ft., elemental traits, incorporeal traits | Blindsight 60 ft., elemental traits, incorporeal traits | Blindsight 60 ft., elemental traits, incorporeal traits | Blindsight 60 ft., elemental traits, incorporeal traits | Blindsight 60 ft., elemental traits, incorporeal traits |
+| Saves: | Fort +0, Ref +3, Will +0 | Fort +3, Ref +5, Will +1 | Fort +5, Ref +8, Will +2 | Fort +9, Ref +16, Will +5 | Fort +11, Ref +19, Will +7 | Fort +12, Ref +22, Will +10 |
+| Abilities: | Str —, Dex 10, Con 10, Int 4, Wis 11, Cha 11 | Str —, Dex 12, Con 14, Int 4, Wis 11, Cha 11 | Str —, Dex 14, Con 16, Int 6, Wis 11, Cha 11 | Str —, Dex 18, Con 18, Int 6, Wis 11, Cha 11 | Str —, Dex 20, Con 18, Int 8, Wis 11, Cha 11 | Str —, Dex 22, Con 18, Int 10, Wis 11, Cha 11 |
+| Skills: | Listen +2, Spot +3 | Listen +3, Spot +4 | Listen +7, Spot +8 | Listen +11, Spot +12 | Listen +14, Spot +14 | Listen +29, Spot +29 |
+| Feats: | Improved Initiative | Combat Refl exes, Improved Initiative | Alertness, Combat Refl exes, Improved Initiative | Alertness, Combat Refl exes, Flyby Attack, Improved Initiative, Lightning Refl exes, Weapon Focus (incorporeal touch) | Alertness, Combat Refl exes, Dodge, Flyby Attack, Improved Initiative, Lightning Refl exes, Mobility, Weapon Focus (incorporeal touch) | Alertness, Combat Refl exes, Dodge, Flyby Attack, Improved Initiative, Iron Will, Lightning Refl exes, Mobility, Weapon Focus (incorporeal touch) |
+| Environment: | Plane of Shadow | Plane of Shadow | Plane of Shadow | Plane of Shadow | Plane of Shadow | Plane of Shadow |
+| Organization: | Solitary | Solitary | Solitary | Solitary | Solitary | Solitary |
+| Challenge Rating: | 2 | 4 | 7 | 9 | 11 | 13 |
+| Treasure: | None | None | None | None | None | None |
+| Alignment: | Usually neutral evil | Usually neutral evil | Usually neutral evil | Usually neutral evil | Usually neutral evil | Usually neutral evil |
+| Advancement: | 3 HD (Small) | 5–7 HD (Medium) | 9–15 HD (Large) | 17–20 HD (Huge) | 22–23 HD (Huge) | 25–48 HD (Huge) |
+| Level Adjustment: | — | — | — | — | — | — |
 
-(1d4 plus 1d4 cold)
-
-| Space/Reach: | 5 ft./5 ft. |
-| --- | --- |
-| Special Attacks: | Shadow mastery,<br>dusk and dawn |
-| Special Qualities: | Blindsight 60 ft., elemental<br>traits, incorporeal traits |
-| Saves: | Fort +0, Ref +3, Will +0 |
-| Abilities: | Str —, Dex 10, Con 10, |
-|  | Int 4, Wis 11, Cha 11 |
-| Skills: | Listen +2, Spot +3 |
-| Feats: | Improved Initiative |
-| Environment: | Plane of Shadow |
-| Organization: | Solitary |
-| Challenge Rating: | 2 |
-| Treasure: | None |
-| Alignment: | Usually neutral evil |
-| Advancement: | 3 HD (Small) |
-| Level Adjustment: | — |
-
-it is fired and can affect a corporeal target normally (no miss chance). Magic items possessed by an incorporeal creature work normally with respect to their effects on the creature or on another target. Similarly, spells cast by an incorporeal creature affect corporeal creatures normally.
+it is fired and can affect a corporeal target normally (no miss chance). Magic items possessed by an incorporeal creature work normally with respect to their effects on the creature or on Incorporeal creatures pass through and operate in water another target. Similarly, spells cast by an incorporeal creature affect corporeal creatures normally.
 
 An incorporeal creature has no natural armor bonus but has a deflection bonus equal to its Charisma bonus (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
 
-An incorporeal creature can enter or pass through solid objects, but must remain adjacent to the object’s exterior, and so cannot pass entirely through an object whose space is larger than its own. It can sense the presence of creatures or objects within a square adjacent to its current location, but enemies have total concealment from an incorporeal creature that is inside an object. In order to see clearly and attack normally, the incorporeal creature must emerge. An incorporeal creature inside an object has total cover, but when it attacks a creature outside the object it only has cover, so a creature outside a readied action could strike at it as it attacks. An incorporeal creature cannot pass through a force effect.
+An incorporeal creature can enter or pass through solid objects, but must remain adjacent to the object’s exterior, and so cannot pass entirely through an object whose space is larger An incorporeal creature moves silently and cannot be heard than its own. It can sense the presence of creatures or objects within a square adjacent to its current location, but enemies have total concealment from an incorporeal creature that is inside an object. In order to see clearly and attack normally, the incorporeal creature must emerge. An incorporeal creature inside an object has total cover, but when it attacks a creature outside the object it only has cover, so a creature outside with
 
-| (1d6 plus 1d6 cold) | (1d8 plus 1d8 cold) |
-| --- | --- |
-| 5 ft./5 ft. | 10 ft./10 ft. |
-| Shadow mastery,<br>dusk and dawn | Shadow mastery,<br>dusk and dawn |
-| Blindsight 60 ft., elemental<br>traits, incorporeal traits | Blindsight 60 ft., elemental<br>traits, incorporeal traits |
-| Fort +3, Ref +5, Will +1 | Fort +5, Ref +8, Will +2 |
-| Str —, Dex 12, Con 14, | Str —, Dex 14, Con 16, |
-| Int 4, Wis 11, Cha 11 | Int 6, Wis 11, Cha 11 |
-| Listen +3, Spot +4 | Listen +7, Spot +8 |
-| Combat Reflexes, Improved | Alertness, Combat Reflexes, |
-| Initiative | Improved Initiative |
-| Plane of Shadow | Plane of Shadow |
-| Solitary | Solitary |
-| 4 | 7 |
-| None | None |
-| Usually neutral evil | Usually neutral evil |
-| 5–7 HD (Medium) | 9–15 HD (Large) |
-| — | —<br>(table continued on next page) |
+(table continued on next page)
 
-Incorporeal creatures pass through and operate in water as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Incorporeal creature cannot make trip or grapple attacks against corporeal creatures, nor can they be tripped or grappled by such creatures. In fact, they cannot take any physical action that would move or manipulate a corporeal being or its equipment, nor are they subject to such actions. Incorporeal creatures have no weight and do not set off traps that are triggered by weight.
+a readied action could strike at it as it attacks. An incorporeal creature cannot pass through a force effect.
 
-An incorporeal creature moves silently and cannot be heard with Listen checks if it doesn’t wish to be. It has no Strength score, so its Dexterity modifier applies to both its melee attacks and its ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to incorporeal creatures. Incorporeal creatures have an innate sense of direction and can move at full speed even when with they cannot see.
+as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Incorporeal creature cannot make trip or grapple attacks against corporeal creatures, nor can they be tripped or grappled by such creatures. In fact, they cannot take any physical action that would move or manipulate a corporeal being or its equipment, nor are they subject to such actions. Incorporeal creatures have no weight and do not set off traps that are triggered by weight.
 
-|  | Shadow Elemental, Huge<br>Huge Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Greater<br>Huge Elemental<br>(Extraplanar, Incorporeal) | Shadow Elemental, Elder<br>Huge Elemental<br>(Extraplanar, Incorporeal) |
-| --- | --- | --- | --- |
-| Hit Dice: | 16d8+64 (136 hp) | 21d8+84 (178 hp) | 24d8+96 (204 hp) |
-| Initiative: | +8 | +9 | +10 |
-| Speed: | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) | Fly 40 ft. (perfect) (8 squares) |
-| Armor Class: | 13 (–2 size, +4 Dex, +1 defl ection), touch 13, | 14 (–2 size, +5 Dex, +1 defl ection), touch 14, | 15 (–2 size, +6 Dex, +1 defl ection, touch 14, |
-
-flat-footed 9
-
-Base Attack/Grapple: +12/+20
-
-| Attack: | Incorporeal touch +15 melee<br>(2d6 plus 2d6 cold) |
-| --- | --- |
-| Full Attack: | 2 incorporeal touches +15<br>melee (2d6 plus 2d6 cold) |
-| Space/Reach: | 15 ft./15 ft. |
-| Special Attacks: | Shadow mastery,<br>dusk and dawn |
-| Special Qualities: | Blindsight 60 ft., elemental<br>traits, incorporeal traits |
-| Saves: | Fort +9, Ref +16, Will +5 |
-| Abilities: | Str —, Dex 18, Con 18, |
-|  | Int 6, Wis 11, Cha 11 |
-| Skills: | Listen +11, Spot +12 |
-| Feats: | Alertness, Combat Reflexes, |
-|  | Flyby Attack, Improved |
-|  | Initiative, Lightning |
-|  | Reflexes, Weapon Focus<br>(incorporeal touch) |
-| Environment: | Plane of Shadow |
-| Organization: | Solitary |
-| Challenge Rating: | 9 |
-| Treasure: | None |
-| Alignment: | Usually neutral evil |
-| Advancement: | 17–20 HD (Huge) |
-| Level Adjustment: | — |
+with Listen checks if it doesn’t wish to be. It has no Strength score, so its Dexterity modifier applies to both its melee attacks and its ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to incorporeal creatures. Incorporeal creatures have an innate sense of direction and can move at full speed even when they cannot see.
 
 ## COMBAT
 
 When confronting a threat or light-bearing creatures, shadow elementals slash at foes with freezing tendrils of absolute darkness. If possible, they retreat from combat in lighted areas, or blot out light sources with dusk and dawn, to gain the advantages of their shadow mastery power.
 
 Shadow Mastery (Ex): A shadow elemental gains a +1 bonus on attack rolls and damage rolls if both it and its foe are in an area of darkness or shadowy illumination. While in an area of bright light (such as sunlight or that caused by a daylight spell), shadow elementals take a –4 penalty on attack rolls and damage rolls.
-
-| flat-footed 9 | flat-footed 9 |
-| --- | --- |
-| +15/+23 | +18/+26 |
-| Incorporeal touch +19 melee<br>(2d6 plus 4d6 cold) | Incorporeal touch +23 melee<br>(2d6 plus 6d6 cold) |
-| 2 incorporeal touches +19<br>melee (2d6 plus 4d6 cold) | 2 incorporeal touches +23<br>melee (2d6 plus 6d6 cold) |
-| 15 ft./15 ft. | 15 ft./15 ft. |
-| Shadow mastery,<br>dusk and dawn | Shadow mastery,<br>dusk and dawn |
-| Blindsight 60 ft., elemental<br>traits, incorporeal traits | Blindsight 60 ft., elemental<br>traits, incorporeal traits |
-| Fort +11, Ref +19, Will +7 | Fort +12, Ref +22, Will +10 |
-| Str —, Dex 20, Con 18, | Str —, Dex 22, Con 18, |
-| Int 8, Wis 11, Cha 11 | Int 10, Wis 11, Cha 11 |
-| Listen +14, Spot +14 | Listen +29, Spot +29 |
-| Alertness, Combat Reflexes, | Alertness, Combat Reflexes, |
-| Dodge, Flyby Attack, | Dodge, Flyby Attack, |
-| Improved Initiative, | Improved Initiative, Iron |
-| Lightning Reflexes, Mobility, | Will, Lightning Reflexes, |
-| Weapon Focus (incorporeal<br>touch) | Mobility, Weapon Focus<br>(incorporeal touch) |
-| Plane of Shadow | Plane of Shadow |
-| Solitary | Solitary |
-| 11 | 13 |
-| None | None |
-| Usually neutral evil | Usually neutral evil |
-| 22–23 HD (Huge) | 25–48 HD (Huge) |
-| — | — |
 
 Dusk and Dawn (Su): Three times per day, a shadow elemental can use dusk and dawn, as the mystery. It has a caster level equal to one-half its HD.
 
@@ -12254,31 +12266,11 @@ Hidden Truename: Subject’s personal truename is hard to discover through resea
 
 ## 8TH LEVEL
 
-Expunge X: Permanently eliminates a
+Expunge the SupernaturalX: Permanently eliminates a foe’s supernatural ability. Ritual of RenamingX: You give a creature a new personal truename, expunging the old one.
 
-Ritual of RenamingX: You give a creature a new personal truename, expunging the old one.
+True Banishment: Banishes an extraplanar creature whose personal truename you know.
 
 Truename Dispel: Cancels spells and magical effects on a creature whose personal truename you know.
-
-# PALADIN SPELLS
-
-## 2ND LEVEL
-
-True Prayer of the Faithful: Allies gain +1 bonus on most rolls.
-
-## 3RD LEVEL
-
-Bane of the Archrival: +4 to AC and saves, counter mind control, and keep specific truenamed enemy away.
-
-True Prayer of the Chosen: You gain +3 AC and save bonus.
-
-|  | the Supernatural |
-| --- | --- |
-| Ritual of Renaming : truename, | X You give a creature a new personal 1ST LEVEL expunging the old one. Conj |
-| True Banishment: personal | Banishes an extraplanar creature whose truename you know. |
-| Truename Dispel: creature | Cancels spells and magical effects on a whose personal truename you know. |
-
-foe’s supernatural ability.
 
 ## 9TH LEVEL
 
@@ -12306,15 +12298,35 @@ Hidden Truename: Subject’s personal truename is hard to discover through resea
 
 Expunge the SupernaturalX: Permanently eliminates a foe’s supernatural ability.
 
+Ritual of RenamingX: You give a creature a new personal truename, expunging the old one.
+
+Truename Dispel: Cancels spells and magical effects on a creature whose personal truename you know.
+
+# PALADIN SPELLS
+
+## 2ND LEVEL
+
+True Prayer of the Faithful: Allies gain +1 bonus on most rolls.
+
+## 3RD LEVEL
+
+Bane of the Archrival: +4 to AC and saves, counter mind control, and keep specific truenamed enemy away.
+
+True Prayer of the Chosen: You gain +3 AC and save bonus.
+
 # SORCERER/WIZARD SPELLS
 
-Bulwark of Reality: Bonus to AC equal to half your level (+5 minimum).
+## 1ST LEVEL
+
+Conj Bulwark of Reality: Bonus to AC equal to half your level (+5 minimum).
 
 Scramble True Position: You teleport your foes 10 feet in a random direction, knocking them over. Ench Beckon Person: Force a humanoid to approach you against its will.
 
 ## 2ND LEVEL
 
-Necro Horror of the Spoken Name: Frighten creature that hears its own truename. Trans Augment Truefriend: Subject gains +2 to Str, Dex, and Con for 1 min./level.
+Necro Horror of the Spoken Name: Frighten creature that hears its own truename. Trans Augment Truefriend: Subject gains +2 to Str,
+
+Dex, and Con for 1 min./level.
 
 ## 3RD LEVEL
 
@@ -12338,13 +12350,23 @@ Conj Truename BindingX: Enslaves extraplanar creature of CR 10 or less with the 
 
 ## 8TH LEVEL
 
-Abjur Expunge the SupernaturalX: Permanently eliminates a foe’s supernatural ability.
+Abjur Expunge X: Permanently eliminates a foe’s supernatural ability. spells and magical personal truename you
 
-Truename Dispel: Cancels spells and magical effects on a creature whose personal truename you know. Trans Ritual of RenamingX: You give a creature a new personal truename, expunging the old one.
+|  | the Supernatural |
+| --- | --- |
+| Truename Dispel: effects on know. | Cancels a creature whose |
+| Ritual of personal truename, | Renaming X expunging |
+| Truename Binding, Greater extraplanar power of its | creature of truename. |
+| Unname: | Erase a creature |
+
+Trans : You give a creature a new the old one.
 
 ## 9TH LEVEL
 
-Conjur Truename Binding, GreaterX: Enslaves extraplanar creature of CR 14 or less with the power of its truename. Necro Unname: Erase a creature from reality.
+| Conjur | X: Enslaves |
+| --- | --- |
+|  | CR 14 or less with the |
+| Necro | from reality. |
 
 ## AUGMENT TRUEFRIEND
 
@@ -13064,23 +13086,25 @@ Truename monsters are physical embodiments of Truespeech—living examples of th
 
 # ARCHON, WORD
 
-Medium
+Medium Outsider (Archon, Extraplanar, Lawful, Good)
 
-|  | Outsider (Archon, Extraplanar, Lawful, |
-| --- | --- |
-| Hit Dice: | 10d8+60 (105 hp) |
-| Initiative: | +1 |
-| Speed: 30 | ft. (6 squares), fl y 80 ft. (good) |
-| Armor Class: touch 11, | 24 (+1 Dex, +6 natural, +7 +2 breastplate ), fl at-footed 23 |
-| Base Attack/Grapple: | +10/+16 |
-| Attack: +1 2d6 holy) | holy warhammer +17 melee (1d8+10/ × 3 plus |
-| Full Attack: plus 2d6 | +1 holy warhammer +17/+12 melee (1d8+10/ × 3 holy) |
-| Special Attacks: | Utterances |
-| Special Qualities: 10/evil, | Aura of menace, damage reduction darkvision 60 ft., immunity to electricity and |
+Hit Dice: 10d8+60 (105 hp)
 
-Good)
+Initiative: +1
 
-petrification, magic circle against evil, spell resistance 18, tongues
+Speed: 30 ft. (6 squares), fly 80 ft. (good)
+
+Armor Class: 24 (+1 Dex, +6 natural, +7 +2 breastplate), touch 11, flat-footed 23
+
+Base Attack/Grapple: +10/+16
+
+Attack: +1 holy warhammer +17 melee (1d8+10/×3 plus 2d6 holy)
+
+Full Attack: +1 holy warhammer +17/+12 melee (1d8+10/×3 plus 2d6 holy)
+
+Special Attacks: Utterances
+
+Special Qualities: Aura of menace, damage reduction 10/evil, darkvision 60 ft., immunity to electricity and petrification, magic circle against evil, spell resistance 18, tongues
 
 Saves: Fort +13 (+17 against poison), Ref +8, Will +10
 

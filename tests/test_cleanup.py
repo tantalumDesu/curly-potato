@@ -1,6 +1,6 @@
 """Unit tests for running-text and contents removal (pdf2md.cleanup)."""
 
-from pdf2md.cleanup import _is_entry, strip_contents, strip_running_text
+from pdf2md.cleanup import _is_contents_heading, _is_entry, strip_contents, strip_running_text
 from pdf2md.text import Line, Word
 
 
@@ -144,3 +144,35 @@ def test_an_overprinted_folio_is_removed():
     page.words.append(_w("119922", 560, 596, 704, size=9.0))
     strip_running_text([page], margin=0.07)
     assert "119922" not in [w.text for w in page.words]
+
+
+def test_a_heading_shared_with_another_column_is_still_a_heading():
+    # The Update Booklet's contents page: "Table of Contents" shares its
+    # line with the article heading beside it, across a clear column gap.
+    # What follows the heading is column text, not an entry, so only the
+    # gap identifies the first words as the contents heading.
+    words = [
+        _w("Table", 37, 62, 48),
+        _w("of", 66, 78, 48),
+        _w("Contents", 82, 130, 48),
+        _w("The", 320, 342, 48),
+        _w("Nature", 346, 386, 48),
+        _w("of", 390, 402, 48),
+        _w("the", 406, 424, 48),
+        _w("Core", 428, 452, 48),
+        _w("Changes", 456, 492, 48),
+    ]
+    assert _is_contents_heading(_line(words))
+    # Without the gap the following text is ambiguous and must not trigger.
+    tight = [
+        _w("Table", 37, 62, 48),
+        _w("of", 66, 78, 48),
+        _w("Contents", 82, 130, 48),
+        _w("The", 134, 156, 48),
+        _w("Nature", 160, 200, 48),
+        _w("of", 204, 216, 48),
+        _w("the", 220, 238, 48),
+        _w("Core", 242, 266, 48),
+        _w("Changes", 270, 306, 48),
+    ]
+    assert not _is_contents_heading(_line(tight))

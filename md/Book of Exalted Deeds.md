@@ -666,33 +666,33 @@ Level
 | Lantern archon | Lawful good | 5th |
 | Pixie2 | Chaotic good | 5th |
 | Blink dog | Lawful good | 6th |
-| Brass dragon (wyrmling)[^p25-4] | Chaotic good | 6th |
+| Brass dragon (wyrmling)[^4] | Chaotic good | 6th |
 | Pegasus | Chaotic good | 6th |
-| Copper dragon (wyrmling)[^p25-4] | Chaotic good | 7th |
+| Copper dragon (wyrmling)[^4] | Chaotic good | 7th |
 | Coure eladrin[^6] | Chaotic good | 7th |
 | Musteval guardinal[^6] | Neutral good | 7th |
 | Rhek[^6] | Lawful good | 8th |
 | Unicorn[^p25-3] | Chaotic good | 8th |
 | Cervidal guardinal[^7] | Neutral good | 9th |
-| Brass dragon (very young)[^p25-4] | Chaotic good | 10th |
-| Bronze dragon (wyrmling)[^p25-4] | Lawful good | 10th |
+| Brass dragon (very young)[^4] | Chaotic good | 10th |
+| Bronze dragon (wyrmling)[^4] | Lawful good | 10th |
 | Werebear | Lawful good | 10th |
 | Bralani eladrin | Chaotic good | 11th |
-| Copper dragon (very young)[^p25-4] | Chaotic good | 11th |
+| Copper dragon (very young)[^4] | Chaotic good | 11th |
 | Hound archon | Lawful good | 11th |
-| Silver dragon (wyrmling)[^p25-4] | Lawful good | 11th |
-| Gold dragon (wyrmling)[^p25-4] | Lawful good | 12th |
+| Silver dragon (wyrmling)[^4] | Lawful good | 11th |
+| Gold dragon (wyrmling)[^4] | Lawful good | 12th |
 | Leskylor[^6] | Neutral good | 12th |
 | Treant | Neutral good | 12th |
-| Bronze dragon (very young)[^p25-4] | Lawful good | 13th |
+| Bronze dragon (very young)[^4] | Lawful good | 13th |
 | Djinni | Chaotic good | 13th |
 | Equinal guardinal[^6] | Neutral good | 13th |
 | Lillend | Chaotic good | 13th |
 | Asura[^6] | Chaotic good | 14th |
-| Brass dragon (young)[^p25-4] | Chaotic good | 14th |
-| Silver dragon (very young)[^p25-4] | Lawful good | 14th |
+| Brass dragon (young)[^4] | Chaotic good | 14th |
+| Silver dragon (very young)[^4] | Lawful good | 14th |
 | Avoral guardinal | Neutral good | 15th |
-| Copper dragon (young)[^p25-4] | Chaotic good | 15th |
+| Copper dragon (young)[^4] | Chaotic good | 15th |
 | Hollyphant[^6] | Neutral good | 15th |
 
 ### ESTANNA
@@ -714,8 +714,8 @@ Level
 | Lupinal guardinal[^7] | Neutral good | 15th |
 | Warden archon[^6] | Lawful good | 15th |
 | Couatl | Lawful good | 16th |
-| Gold dragon (very young)[^p25-4] | Lawful good | 16th |
-| Brass dragon (juvenile)[^p25-4] | Chaotic good | 17th |
+| Gold dragon (very young)[^4] | Lawful good | 16th |
+| Brass dragon (juvenile)[^4] | Chaotic good | 17th |
 | Moon dog[^6] | Neutral good | 17th |
 | Quesar[^6] | Neutral good | 17th |
 | Bronze dragon (young)4, 5 | Lawful good | 18th |
@@ -724,12 +724,12 @@ Level
 | Owl archon5, 6 | Lawful good | 18th |
 | Silver dragon (young)4, 5 | Lawful good | 18th |
 | Ursinal guardinal5, 6 | Neutral good | 18th |
-| Astral deva (angel)[^p25-5] | Any good | 20th |
-| Ghaele eladrin[^p25-5] | Chaotic good | 20th |
+| Astral deva (angel)[^5] | Any good | 20th |
+| Ghaele eladrin[^5] | Chaotic good | 20th |
 | Gold dragon (young)4, 5 | Lawful good | 20th |
-| Leonal guardinal[^p25-5] | Neutral good | 20th |
+| Leonal guardinal[^5] | Neutral good | 20th |
 | Sword archon5, 6 | Lawful good | 20th |
-| Trumpet archon[^p25-5] | Lawful good | 20th |
+| Trumpet archon[^5] | Lawful good | 20th |
 | Shiradi eladrin5, 6 | Chaotic good | 24th |
 
 Lastai teaches that sensual pleasures are meant to be enjoyed, and is not shy about teaching the proper way to enjoy them. As goddess of love as well as passion, she stresses the importance of equality in all kinds of relationships, from business dealings to sexual intimacy. She teaches the enjoyment of food without gluttony, the enjoyment of rest without sloth, the enjoyment of luxury without greed, and the enjoyment of sex without exploitation. Her symbol is a peach, and her favored weapon is the grasping pole (described in Chapter 3: Exalted Equipment). The domains Lastai is associated with are Chaos, Good, and Pleasure. She is chaotic good.
@@ -1457,71 +1457,74 @@ Benefit: Your special mount gains the celestial creature template. It gains the 
 
 ### CONSECRATE SPELL [METAMAGIC]
 
-You can imbue your spells with the raw energy of good, by the grace of a celestial power.
-
-Prerequisites: Any good alignment.
-
-Benefit: A spell you modify with this feat gains the good descriptor. Furthermore, if the spell deals damage, half that damage (rounded down) results from divine power and can’t be reduced by resistance or immunity to energy-based attacks. For example, if a consecrated lightning bolt cast by a 7th-level wizard deals 24 points of damage, 12 points of that is electricity damage and the other 12 points is not. Thus, a nongood creature immune to electricity still takes 12 points of damage if it fails its Reflex save. A consecrated spell uses up a spell slot one level higher than the spell’s actual level.
-
-### CONSECRATE SPELL-LIKE ABILITY
-
-[GENERAL] You can channel holy power into your spell-like abilities.
-
-Prerequisites: Any good alignment.
-
-Benefit: This feat adds the good descriptor to a spell-like ability. Furthermore, if the ability deals damage, half that damage (rounded down) results from divine power and can’t be reduced by resistance or immunity to energy-based attacks. For example, if a consecrated lightning bolt from an avoral deals 31 points of damage, 16 points of that is electricity damage and the other 15 points is not. Thus, a nongood creature immune to electricity still takes 15 points of damage if it fails its Reflex save.
-
-Each of your spell-like abilities can be consecrated three times per day, though this feat does not allow you to exceed your normal usage limit for any ability. Thus, if a tulani eladrin chooses to consecrate its chain lightning ability, it can use a consecrated chain lightning up to three times that day. Thereafter, it could use its chain lightning ability again normally (since it can use chain lightning at will), or it could consecrate another of its spell-like abilities, such as meteor swarm.
-
-### CONSECRATE SPELL TRIGGER [EXALTED]
-
-You can channel holy power through a spell trigger item, such as a wand or staff.
-
-Prerequisites: Craft Wand or Craft Staff, ability to turn undead.
-
-Benefit: When you use a spell trigger item, such as a wand or staff, you can use one of your turning attempts for the day to trigger the item. You still expend a charge from the wand or staff. The spell cast by the item is modified as though it had the Consecrate Spell feat applied to it.
-
-### EXALTED COMPANION [EXALTED]
-
-Instead of an animal companion, you have a magical beast of good alignment.
+You can imbue your spells with the raw energy of good, by the
 
 Prerequisites: Able to acquire a new animal companion, minimum level requirement (see below).
 
 Benefit: When choosing an animal companion, you may choose a magical beast as shown on the table below. You must choose a companion whose alignment is the same as yours, so only a ranger can have a blink dog, pegasus, or unicorn as a companion. Even though your companion is a magical beast, you can cast spells on it as though it were an animal. The exalted companion has all the normal abilities of a typical creature of its kind, as well as the characteristics of an animal companion determined by the druid or ranger’s level.
 
-| Companion | Alignment | Druid Level1, 2 |
-| --- | --- | --- |
-| Celestial animal[^p42-3] | Any good | 4 |
-| Blink dog | Lawful good | 4th (–3) |
-| Asperi[^p42-5] | Neutral good | 7th (–6) |
-| Giant eagle | Neutral good | 7th (–6) |
-| Giant owl | Neutral good | 7th (–6) |
-| Pegasus | Chaotic good | 7th (–6) |
-| Unicorn | Chaotic good | 7th (–6) |
+Alignment Druid Level1, 2
 
-### EXALTED SMITE [EXALTED]
+|  | Companion |
+| --- | --- |
+| Prerequisites: Any good alignment. | Celestial Blink |
+| Benefit: A spell you modify with this feat gains the good Furthermore, if the spell deals damage, half that (rounded down) results from divine power and can’t be by resistance or immunity to energy-based attacks. For if a consecrated lightning bolt cast by a 7th-level wizard 24 points of damage, 12 points of that is electricity damage the other 12 points is not. Thus, a nongood creature immune electricity still takes 12 points of damage if it fails its Reflex save. A consecrated spell uses up a spell slot one level higher than spell’s actual level. SPELL-LIKE ABILITY can channel holy power into your spell-like abilities. | Asperi Giant Giant Pegasus Unicorn 1 2 3 4 |
+| Prerequisites: Any good alignment. |  |
+| Benefit: This feat adds the good descriptor to a spell-like abil- Furthermore, if the ability deals damage, half that damage down) results from divine power and can’t be reduced resistance or immunity to energy-based attacks. For example, a consecrated lightning bolt from an avoral deals 31 points of 16 points of that is electricity damage and the other 15 is not. Thus, a nongood creature immune to electricity takes 15 points of damage if it fails its Reflex save. Each of your spell-like abilities can be consecrated three per day, though this feat does not allow you to exceed your usage limit for any ability. Thus, if a tulani eladrin to consecrate its chain lightning ability, it can use a con- chain lightning up to three times that day. Thereafter, it use its chain lightning ability again normally (since it can chain lightning at will), or it could consecrate another of its abilities, such as meteor swarm. SPELL TRIGGER [EXALTED] can channel holy power through a spell trigger item, such a wand or staff. EXALTED Your considered tion. EXALTED You and ance EXALTED You damage. | 5 |
+| Prerequisites: Craft Wand or Craft Staff, ability to turn undead. |  |
+| Benefit: When you use a spell trigger item, such as a wand or you can use one of your turning attempts for the day to of |  |
 
-Your smite ability is empowered with holy energy.
+grace of a celestial power.
+
+descriptor. damage reduced example, deals and to
+
+the
+
+### CONSECRATE
+
+[GENERAL] You
+
+ity. (rounded by if damage, points still
+
+times normal chooses secrated could use spell-like
+
+### CONSECRATE
+
+You as
+
+staff, trigger the item. You still expend a charge from the wand or staff. The spell cast by the item is modified as though it had the Consecrate Spell feat applied to it.
+
+### EXALTED COMPANION [EXALTED]
+
+Instead of an animal companion, you have a magical beast of good alignment.
+
+animal3 Any good 4 dog Lawful good 4th (–3)
+
+5 Neutral good 7th (–6) eagle Neutral good 7th (–6) owl Neutral good 7th (–6)
+
+Chaotic good 7th (–6)
+
+Chaotic good 7th (–6) A ranger’s effective druid level, for purposes of this feat, is half his ranger level. Subtract the number in parentheses from the druid’s level (or the ranger’s effective druid level) for purposes of determining the companion’s characteristics and special abilities as shown on page 36 of the Player’s Handbook. Apply the celestial creature template to a potential animal companion listed in the Player’s Handbook. Subtract an extra –1 from the druid’s level (or the ranger’s effective druid level) for purposes of determining the companion’s characteristics and special abilities. Monster detailed in the Monster Manual II.
+
+SMITE [EXALTED] smite ability is empowered with holy energy.
 
 Prerequisites: Smite evil class ability.
 
-Benefit: When you use your smite evil ability, your weapon is considered good-aligned for purposes of bypassing damage reduction.
+Benefit: When you use your smite evil ability, your weapon is good-aligned for purposes of bypassing damage reduc-
 
-### EXALTED SPELL RESISTANCE [EXALTED]
+### SPELL RESISTANCE [EXALTED]
 
-You are particularly resistant to evil spells.
+are particularly resistant to evil spells.
 
 Prerequisites: Cha 15, spell resistance.
 
-Benefit: Against evil spells (spells with the evil designator) and spell-like abilities used by evil outsiders, your spell resistance increases by +4.
+Benefit: Against evil spells (spells with the evil designator) spell-like abilities used by evil outsiders, your spell resistincreases by +4.
 
-### EXALTED TURNING [EXALTED]
-
-You turn undead with such power that affected undead take damage.
+TURNING [EXALTED] turn undead with such power that affected undead take
 
 Prerequisites: Ability to turn undead.
 
-Benefit: Any undead creature that you turn takes 3d6 points of damage in addition to the normal turning effect.
+Benefit: Any undead creature that you turn takes 3d6 points damage in addition to the normal turning effect.
 
 ### EXALTED WILD SHAPE [EXALTED, WILD]
 
@@ -2507,26 +2510,6 @@ Table 5–7: The Emissary of Barachiel
 | 8th | +6 | +2 | +2 | +6 |
 | 9th | +6 | +3 | +3 | +6 |
 | 10th | +7 | +3 | +3 | +7 |
-| Weapon<br>gain no proficiency with any weapon or armor. | and Armor | Proficiency: | Emissaries | of |
-
-Spells: An emissary of Barachiel has the ability to cast a small number of divine spells. To cast an emissary of Barachiel spell, the emissary must have a Charisma score of at least 10 + the spell’s level, so an emissary with a Charisma of 10 or lower cannot cast these spells. Emissary of Barachiel bonus spells are based on Charisma, and saving throws against these spells have a DC of 10 + spell level + the emissary’s Charisma modifier. When the emissary gets 0 spells of a given level (for instance, 1st-level spells for a 1st-level emissary of Barachiel), he gets only the bonus spells he would be entitled to based on his Charisma score for that spell level. The emissary’s spell list appears below. An emissary of Barachiel casts spells just as a bard does, except that his spells are divine and not arcane.
-
-Calling (Su): An emissary of Barachiel’s most fundamental ability is the power to issue a celestial call, stirring the conscience of those who hear it. An emissary can use this ability once per day per class level, spending a full-round action to issue the call. Humanoid creatures within 30 feet of the emissary are potentially affected. The emissary makes a Diplomacy check, and the result is the DC for affected creatures’ Will saving throws. Creatures that fail their saves suffer effects that depend on their alignment, as follows:
-
-| Alignment | Effect |
-| --- | --- |
-| Lawful good | Inspired |
-| Neutral good or chaotic good | Blessed |
-| Lawful neutral | Enthralled |
-| Neutral or chaotic neutral | Enthralled,<br>disheartened |
-| Any evil | Stunned, demoralized |
-| Inspired: Affected creatures receive a<br>attack rolls, saving throws, skill and ability checks, and weapon<br>damage rolls for 10 minutes. | +2 morale bonus on |
-
-Blessed: Affected creatures receive a +1 morale bonus on attack rolls and on saving throws against fear effects for 10 minutes. Enthralled: Affected creatures act as if subject to an enthrall spell for as long as you continue to speak and for 1d3 rounds thereafter. For the duration of the effect and for 1 day afterward, affected creatures take a –1 penalty on Will saves related to redemption (see Chapter 2).
-
-Disheartened: Affected creatures take a –1 penalty on attack rolls, saving throws, skill checks, and ability checks for 10 minutes.
-
-Stunned: Affected creatures are stunned for 1 round.
 
 Spells per Day
 
@@ -2543,24 +2526,49 @@ Spells per Day
 |  | 3 | 3 | 3 | 2 |
 |  | 3 | 3 | 3 | 3 |
 
-Table 5–8: Emissary of Barachiel Spells Known
+|  | Emissary of Barachiel Spells Known |
+| --- | --- |
+| Weapon and Armor Proficiency: Emissaries of Barachiel no proficiency with any weapon or armor. | —Spells Known— Level |
+| Spells: An emissary of Barachiel has the ability to cast a small of divine spells. To cast an emissary of Barachiel spell, emissary must have a Charisma score of at least 10 + the level, so an emissary with a Charisma of 10 or lower cast these spells. Emissary of Barachiel bonus spells are on Charisma, and saving throws against these spells have DC of 10 + spell level + the emissary’s Charisma modifier. the emissary gets 0 spells of a given level (for instance, spells for a 1st-level emissary of Barachiel), he gets only bonus spells he would be entitled to based on his Charisma for that spell level. The emissary’s spell list appears below. emissary of Barachiel casts spells just as a bard does, except his spells are divine and not arcane. | 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th the emissary has sufficient Charisma to have a spell of this level. Affected creatures take a –2 penalty on attack |
+| Calling (Su): An emissary of Barachiel’s most fundamental is the power to issue a celestial call, stirring the conscience | throws, skill checks, ability checks, and weapon for 10 minutes (including the 1 round during |
 
-—Spells Known—
+gain
 
-| Level | 1 | 2 | 3 | 4 |
-| --- | --- | --- | --- | --- |
-| 1st | 2[^p60-1] | — | — | — |
-| 2nd | 3 | — | — | — |
-| 3rd | 3 | 2[^p60-1] | — | — |
-| 4th | 4 | 3 | — | — |
-| 5th | 4 | 3 | 2[^p60-1] | — |
-| 6th | 4 | 4 | 3 | — |
-| 7th | 4 | 4 | 3 | 2[^p60-1] |
-| 8th | 4 | 4 | 4 | 3 |
-| 9th | 4 | 4 | 4 | 3 |
-| 10th | 4 | 4 | 4 | 4 |
+number the spell’s cannot based a When 1st-level the score An that
 
-Demoralized: Affected creatures take a –2 penalty on attack rolls, saving throws, skill checks, ability checks, and weapon damage rolls for 10 minutes (including the 1 round during which they are stunned).
+ability of those who hear it. An emissary can use this ability once per day per class level, spending a full-round action to issue the call. Humanoid creatures within 30 feet of the emissary are potentially affected. The emissary makes a Diplomacy check, and the result is the DC for affected creatures’ Will saving throws. Creatures that fail their saves suffer effects that depend on their alignment, as follows:
+
+| Alignment | Effect |
+| --- | --- |
+| Lawful good | Inspired |
+| Neutral good or chaotic good | Blessed |
+| Lawful neutral | Enthralled |
+| Neutral or chaotic neutral | Enthralled,<br>disheartened |
+| Any evil | Stunned, demoralized |
+| Inspired: Affected creatures receive a<br>attack rolls, saving throws, skill and ability checks, and weapon<br>damage rolls for 10 minutes. | +2 morale bonus on |
+
+Blessed: Affected creatures receive a +1 morale bonus on attack rolls and on saving throws against fear effects for 10 minutes. Enthralled: Affected creatures act as if subject to an enthrall spell for as long as you continue to speak and for 1d3 rounds thereafter. For the duration of the effect and for 1 day afterward, affected creatures take a –1 penalty on Will saves related to redemption (see Chapter 2).
+
+Disheartened: Affected creatures take a –1 penalty on attack rolls, saving throws, skill checks, and ability checks for 10 minutes.
+
+Stunned: Affected creatures are stunned for 1 round.
+
+Table 5–8:
+
+| 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- |
+| 21 | — | — | — |
+| 3 | — | — | — |
+| 3 | 21 | — | — |
+| 4 | 3 | — | — |
+| 4 | 3 | 21 | — |
+| 4 | 4 | 3 | — |
+| 4 | 4 | 3 | 21 |
+| 4 | 4 | 4 | 3 |
+| 4 | 4 | 4 | 3 |
+| 4 | 4 | 4 | 4 |
+
+which they are stunned).
 
 Using any manifestation of the calling class ability requires the use of the Words of Creation and deals 3d4 points of nonlethal damage to the emissary. Calling is an Enchantment (Compulsion) [Language-Dependent, Mind-Affecting] effect.
 
@@ -3898,17 +3906,20 @@ Vision of Heaven: Evil creature is dazed for 1 round.
 
 Ease Pain: Remove lingering effects of pain.
 
-Elation: Allies gain +2 to Strength and Dexterity, +5 ft. of speed. Estanna’s Stew F: Conjures stew that heals 1d6+1 per serving. Lastai’s Caress M: Intense feelings of good leave evil subject cowering, frightened, nauseated, or shaken.
+Elation: Allies gain +2 to Strength and Dexterity, +5 ft. of speed. Estanna’s F: Conjures stew that heals 1d6+1 per serving. Lastai’s Caress M: Intense feelings of good leave evil subject cowering, frightened, nauseated, or shaken.
 
-Remove Addiction: Cures target of drug addictions.
+|  | Stew |
+| --- | --- |
+| Remove Addiction: Cleric |  |
+| Affliction: | Infects |
+| Blessed Sight: | Evil |
+| Energize | Potion |
 
-3rd-Level Cleric Spells
+Cures target of drug addictions.
 
-Affliction: Infects evil subject with chosen affliction.
+3rd-Level Spells evil subject with chosen affliction. auras become visible to you.
 
-Blessed Sight: Evil auras become visible to you.
-
-Energize PotionM: Transforms potion into a grenade that deals energy damage in a 10-ft.-radius burst.
+M: Transforms potion into a grenade that deals energy damage in a 10-ft.-radius burst.
 
 Heart’s Ease: Removes fear, despair, confusion, insanity and some mind-influencing effects; restores 2d4 points of temporary Wisdom damage.
 
@@ -4578,6 +4589,28 @@ Abstinence Component: You must fast for 24 hours before casting this spell.
 
 Blessed Sight Divination
 
+Level: Apostle of peace 3, champion of Gwynharwyf 3, cleric 3, paladin 3, Celestial 3, slayer of Domiel 3
+
+Components: V, S
+
+Casting Time: 1 standard action
+
+Range: Personal
+
+Target: You
+
+Duration: 1 minute/level (D)
+
+This spell makes your eyes glow with white light and allows you to see evil auras within 120 feet of you. The effect is similar to a detect evil spell, but does not require concentration and discerns aura location and strength more quickly. You know the location and strength of all evil auras within your sight. An aura’s strength depends on the type and Hit Dice of any evil creature, as noted in the description of the detect evil spell in the Player’s Handbook.
+
+Blinding Beauty Transmutation [Good]
+
+Level: Beloved of Valarian 4, bard 4, druid 4, Fey 4, ranger 4
+
+Components: V, S, Abstinence
+
+Casting Time: 1 standard action
+
 Range: Personal
 
 Target: You
@@ -4606,51 +4639,7 @@ Saving Throw: None
 
 Spell Resistance: No
 
-A brilliant radiance spreads from you,
-
-range. You must transfer at least 20 points. Transferred hit points are damage to you. The creature takes your transferred hit points as if receiving a cure wounds spell and cannot gain more hit points than its maximum allows; any excess points are lost. This spell transfers only actual hit points, not temporary hit points. An unconscious target is considered a “willing creature” for purposes of this spell.
-
-Evocation [Good]
-
-Level: Exalted arcanist 6, Glory 6
-
-Components: V, S, DF
-
-Casting Time: 1 standard action
-
-Range: Close (25 ft. + 5 ft./level)
-
-Effect: Ray
-
-Duration: Instantaneous
-
-Saving Throw: None
-
-Spell Resistance: Yes
-
-By casting this spell, you project a bolt of energy from the Positive Energy Plane against one creature. You must succeed on a ranged touch attack to strike your target. A creature struck takes varying damage, depending on its nature and home plane of existence:
-
-|  | Damage |
-| --- | --- |
-| Components: V, S or dispels it. Furthermore, evil-aligned | none |
-| Casting Time: 1 standard action creatures are blinded within this light. | 10d8 |
-| Range: Personal Blinding glory brought into an area of | 15d8 |
-| Target: You magical darkness (or vice versa), includ- |  |
-| Duration: 1 minute/level (D) ing an utterdark spell, is temporarily negated, so that the otherwise prevailing Brilliant Evocation |  |
-
-Level: Apostle of peace 3, champion of Gwynharwyf 3, cleric 3, paladin 3, Celestial 3, slayer of Domiel 3
-
-This spell makes your eyes glow with white light and allows you to see evil auras within 120 feet of you. The effect is similar to a detect evil spell, but does not require concentration and discerns aura location and strength more quickly. You know the location and strength of all evil auras within your sight. An aura’s strength depends on the type and Hit Dice of any evil creature, as noted in the description of the detect evil spell in the Player’s Handbook.
-
-Blinding Beauty Transmutation [Good]
-
-Level: Beloved of Valarian 4, bard 4, druid 4, Fey 4, ranger 4
-
-Components: V, S, Abstinence
-
-Casting Time: 1 standard action brightly illuminating the area. The light is similar to that created by the daylight spell, but no magical darkness counters
-
-light conditions exist in the overlapping areas of effect.
+A brilliant radiance spreads from you, brightly illuminating the area. The light is similar to that created by the daylight spell, but no magical darkness counters or dispels it. Furthermore, evil-aligned creatures are blinded within this light. Blinding glory brought into an area of magical darkness (or vice versa), including an utterdark spell, is temporarily Brilliant Emanation negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect.
 
 Arcane Material Component: A polished rod of pure silver.
 
@@ -4674,7 +4663,39 @@ Spell Resistance: Yes
 
 You may transfer your own hit points directly to a target creature within
 
-Creature’s Origin Material Plane 5d8 Elemental, neutral outsider 5d6 Positive Energy Plane,
+range. You must transfer at least 20 points. Transferred hit points are damage to you. The creature takes your transferred hit points as if receiving a cure wounds spell and cannot gain more hit points than its maximum allows; any excess points are lost. This spell transfers only actual hit points, not temporary hit points. An unconscious target is considered a “willing creature” for purposes of this spell.
+
+Evocation [Good]
+
+Level: Exalted arcanist 6, Glory 6
+
+Components: V, S, DF
+
+Casting Time: 1 standard action
+
+Range: Close (25 ft. + 5 ft./level)
+
+Effect: Ray
+
+Duration: Instantaneous
+
+Saving Throw: None
+
+Spell Resistance: Yes
+
+By casting this spell, you project a bolt of energy from the Positive Energy Plane against one creature. You must succeed on a ranged touch attack to strike your target. A creature struck takes varying damage, depending on its nature and home plane of existence:
+
+Creature’s Origin Damage Material Plane 5d8
+
+Elemental, neutral outsider 5d6
+
+Positive Energy Plane, good outsider none
+
+Evil outsider, undead creature 10d8
+
+Negative Energy Plane 15d8
+
+Evocation [Good]
 
 Level: Sanctified 3
 
@@ -8655,16 +8676,15 @@ Scent (Ex): Corrus can detect approaching enemies, sniff out hidden foes, and tr
 
 ### SATHIA, THE SKY DUCHESS
 
-Large
+Large Outsider (Extraplanar, Good, Guardinal)
 
-|  | Outsider (Extraplanar, Good, Guardinal) |
-| --- | --- |
-| Hit Dice: | 34d8+306 (459 hp) |
-| Initiative: | +14 |
-| Speed: | 40 ft. (8 squares), fly 90 ft. (good) |
-| Armor Class: ral, | 47 (–1 size, +10 Dex, +8 natu- +10 deflection, +10 insight), touch 29, |
+Hit Dice: 34d8+306 (459 hp)
 
-flat-footed 37
+Initiative: +14
+
+Speed: 40 ft. (8 squares), fly 90 ft. (good)
+
+Armor Class: 47 (–1 size, +10 Dex, +8 natural, +10 deflection, +10 insight), touch 29, flat-footed 37
 
 Base Attack/Grapple: +34/+47
 
@@ -8754,19 +8774,14 @@ Medium
 | --- | --- |
 | Initiative: | +13 |
 | Speed: | 50 ft. (10 squares) |
-| Armor Class: ral, +9 | 43 (+9 Dex, +6 natu- deflection, +9 insight), |
+| Armor Class: ral, +9 touch Base Attack/Grapple: | 43 (+9 Dex, +6 natu- deflection, +9 insight), 37, flat-footed 34 +26/+37 |
+| Attack: Attack: | Slam +37 melee (1d6+11) 2 slams +37 melee |
 
 Good, Guardinal)
 
 Hit Dice: 26d8+208 (325 hp)
 
-touch 37, flat-footed 34
-
-Base Attack/Grapple: +26/+37
-
-Attack: Slam +37 melee (1d6+11)
-
-Full Attack: 2 slams +37 melee
+Full
 
 (1d6+11) and gore +35 melee (1d6+5)
 
@@ -10130,9 +10145,13 @@ The creature looks a bit defender like a centaur, but Ysgard itmixes the forms o
 
 Bariaurs travel the rolling hills and woods of Ysgard, protecting all who call that plain their home. When evil is afoot, they track it to its source, then charge into glorious battle. Creatures of wanderlust, bariaurs rarely remain in one place for long. Their flocks follow a single leader who remains in charge as long as he or she can defeat opponents in a “clash of horns” (a sequence of charge attacks similar to a jousting competition). Bariaurs love contests, which tend to be sources of good-natured amusement rather than rigorous tests of fitness.
 
-Bariaurs revere Ehlonna, strict herbivores. Only bariaur erally from woodland creatures Bariaurs stand 6 feet tall pounds. They speak Celestial
+Bariaurs revere Ehlonna, deity of the woodlands, and are strict herbivores. Only bariaur rangers tend to eat meat—generally from woodland creatures they’ve hunted themselves. Bariaurs stand 6 feet tall at the shoulder and weigh 800 pounds. They speak Celestial and Common.
 
-Combat Bariaurs relish a good fight, heads lowered. Once they’ve
+Combat Bariaurs relish a good fight, charging into battle with their heads lowered. Once they’ve pounded their way through the front ranks of their foes, they press the attack in melee while other bariaur archers pepper the defenders with a hail of arrows.
+
+Powerful Charge (Ex): A bariaur often begins a battle by charging at an opponent, lowering its head to smash its horns against a foe. In addition to the normal benefits and hazards of a charge, this allows the bariaur to make a single gore attack that deals 2d6+2 points of bludgeoning damage.
+
+Bariaur Traits (Ex): Bariaurs benefit from the following racial traits:
 
 |  | Bariaur<br>Large Outsider (Chaotic, Extraplanar,<br>Good) | Bariaur Defender of Ysgard (ranger 6)<br>Large Outsider (Chaotic, Extraplanar,<br>Good) |
 | --- | --- | --- |
@@ -10141,68 +10160,22 @@ Combat Bariaurs relish a good fight, heads lowered. Once they’ve
 | Speed: | 30 ft. in scale mail barding (6 squares); base 40 ft. | 40 ft. (8 squares) |
 | Armor Class: | 14 (–1 size, +4 scale mail barding, +1 buckler), touch 9, flat-footed 14 | 15 (–1 size, +4 +1 studded leather barding , +2 +1 light spiked wooden shield ), touch 9, flat-footed 15 |
 | Base Attack/Grapple: | +3/+8 | +9/+15 |
-| Attack: | Scimitar +4 melee (1d6+2/18–20) or composite longbow +2 ranged | +1 scimitar +12 melee (1d6+3/18–20) or masterwork composite longbow +9 ranged |
-
-Full Attack:
-
-Space/Reach:
-
-Special Attacks:
-
-Special Qualities:
-
-Saves:
-
-Abilities:
-
-Skills:
-
-Feats:
-
-Environment:
-
-Organization:
-
-Challenge Rating:
-
-Treasure:
-
-Alignment:
-
-Advancement:
-
-Level Adjustment:
-
-deity of the woodlands, and are front ranks of their foes, they press the attack in melee while rangers tend to eat meat—gen- other bariaur archers pepper the defenders with a hail of arrows. they’ve hunted themselves. Powerful Charge (Ex): A bariaur often begins a battle by at the shoulder and weigh 800 charging at an opponent, lowering its head to smash its horns and Common. against a foe. In addition to the normal benefits and hazards of a charge, this allows the bariaur to make a single gore attack that deals 2d6+2 points of bludgeoning damage. charging into battle with their Bariaur Traits (Ex): Bariaurs benefit from the following pounded their way through the racial traits:
-
-| (1d8+1/19–20) or hoof +4 melee (1d6+2) | (1d8+3/×3) or hoof +10 melee (1d6+2) |
-| --- | --- |
-| Scimitar +3 melee (1d6+1/18–20) and | +1 scimitar +12/+7 melee (1d6+3/18–20) or |
-| 2 hooves –1 melee (1d6+2) or composite<br>longbow +2 ranged (1d8+1/×3) or | +1 scimitar +10/+5 melee (1d6+3/18–20)<br>and +1 light spiked shield +10/+5 melee |
-| 2 hooves +4 melee (1d6+2) | (1d4+1) or masterwork composite longbow |
-|  | +9/+4 ranged (1d8+3/×3) |
-| 10 ft./10 ft. | 10 ft./10 ft. |
-| Powerful charge 2d6+2 | Powerful charge 2d6+2, favored enemies (+4 against<br>evil outsiders, +2 against evil humanoids),<br>improved combat style (two-weapon combat) |
-| Bariaur traits, spell resistance 11 | Animal companion, spell resistance 17,<br>wild empathy |
-| Fort +4, Ref +3, Will +3 (+5 against<br>spells and spell-like qualities) | Fort +9, Ref +8, Will +5 (+7<br>against spells and spell-like qualities) |
-| Str 15, Dex 10, Con 13, Int 10, Wis 10, Cha 9 | Str 15, Dex 10, Con 13, Int 10, Wis 11, Cha 9 |
-| Diplomacy +1, Handle Animal +5, | Diplomacy +1, Handle Animal +9, Heal +9, |
-| Hide –1, Jump +5, Listen +8, | Hide +8, Jump +8, Listen +8, |
-| Move Silently +3, Ride +2, | Move Silently +11, Ride +2, |
-| Sense Motive +6, Spot +8, Survival +6, | Sense Motive +6, Spot +8, Survival +6, |
-| Tumble –1 | Tumble +2 |
-| Point Blank Shot, Power Attack | EnduranceB, Improved Two-Weapon FightingB, |
-|  | Improved Two-Weapon FightingB, Point Blank Shot, |
-|  | Power Attack, Precise Shot, Stealthy, TrackB, |
-|  | Two-Weapon FightingB, Weapon Focus (scimitar) |
-| Heroic Domains of Ysgard | Heroic Domains of Ysgard |
-| Solitary, patrol (3–12 plus 1 3rd-level<br>sergeant and 1 leader of 3rd–6th level), or<br>flock (10–40 plus 100% noncombatants plus | Solitary or patrol (3–12) |
-| 1 3rd-level sergeant per 10 adults, plus 2 5th-<br>level lieutenants, and 2 7th-level captains) |  |
-| 3 | 9 |
-| Standard | Standard |
-| Often chaotic good | Always chaotic good |
-| By character class | By character class |
-| +2 | +2 |
+| Attack: | Scimitar +4 melee (1d6+2/18–20) or composite longbow +2 ranged (1d8+1/19–20) or hoof +4 melee (1d6+2) | +1 scimitar +12 melee (1d6+3/18–20) or masterwork composite longbow +9 ranged (1d8+3/ × 3) or hoof +10 melee (1d6+2) |
+| Full Attack: | Scimitar +3 melee (1d6+1/18–20) and 2 hooves –1 melee (1d6+2) or composite longbow +2 ranged (1d8+1/ × 3) or 2 hooves +4 melee (1d6+2) | +1 scimitar +12/+7 melee (1d6+3/18–20) or +1 scimitar +10/+5 melee (1d6+3/18–20) and + 1 light spiked shield +10/+5 melee (1d4+1) or masterwork composite longbow +9/+4 ranged (1d8+3/ × 3) |
+| Space/Reach: | 10 ft./10 ft. | 10 ft./10 ft. |
+| Special Attacks: | Powerful charge 2d6+2 | Powerful charge 2d6+2, favored enemies (+4 against evil outsiders, +2 against evil humanoids), improved combat style (two-weapon combat) |
+| Special Qualities: | Bariaur traits, spell resistance 11 | Animal companion, spell resistance 17, wild empathy |
+| Saves: | Fort +4, Ref +3, Will +3 (+5 against spells and spell-like qualities) | Fort +9, Ref +8, Will +5 (+7 against spells and spell-like qualities) |
+| Abilities: | Str 15, Dex 10, Con 13, Int 10, Wis 10, Cha 9 | Str 15, Dex 10, Con 13, Int 10, Wis 11, Cha 9 |
+| Skills: | Diplomacy +1, Handle Animal +5, Hide –1, Jump +5, Listen +8, Move Silently +3, Ride +2, Sense Motive +6, Spot +8, Survival +6, Tumble –1 | Diplomacy +1, Handle Animal +9, Heal +9, Hide +8, Jump +8, Listen +8, Move Silently +11, Ride +2, Sense Motive +6, Spot +8, Survival +6, Tumble +2 |
+| Feats: | Point Blank Shot, Power Attack | Endurance B , Improved Two-Weapon Fighting B , Improved Two-Weapon Fighting B , Point Blank Shot, Power Attack, Precise Shot, Stealthy, Track B , Two-Weapon Fighting B , Weapon Focus (scimitar) |
+| Environment: | Heroic Domains of Ysgard | Heroic Domains of Ysgard |
+| Organization: | Solitary, patrol (3–12 plus 1 3rd-level sergeant and 1 leader of 3rd–6th level), or flock (10–40 plus 100% noncombatants plus 1 3rd-level sergeant per 10 adults, plus 2 5th- level lieutenants, and 2 7th-level captains) | Solitary or patrol (3–12) |
+| Challenge Rating: | 3 | 9 |
+| Treasure: | Standard | Standard |
+| Alignment: | Often chaotic good | Always chaotic good |
+| Advancement: | By character class | By character class |
+| Level Adjustment: | +2 | +2 |
 
 - Resistant to Spells: +2 racial bonus on Will saves against spells and spell-like qualities.
 - Quadruped: As quadrupeds, bariaurs gain a +4 bonus on checks to resist bull rush and trip attacks. They have a carrying capacity 1 1/2 times greater than normal for their Strength. They must wear barding instead of normal armor (see the Armor for Unusual Creatures sidebar in Chapter 7: Equipment of the Player’s Handbook) and cannot wear boots designed for humanoids.
@@ -10557,37 +10530,24 @@ Skills: Shiradis get a +10 racial bonus on Sense Motive checks.
 
 ### TULANI
 
-Medium Outsider (Chaotic, Eladrin, Extraplanar, Good)
+Medium
 
-Hit Dice: 18d8+108 (189 hp)
+|  | Outsider (Chaotic, Eladrin, Extraplanar, Good) |
+| --- | --- |
+| Hit Dice: | 18d8+108 (189 hp) |
+| Initiative: | +10 |
+| Speed: 40 | ft. (8 squares), fly 90 ft. (perfect) |
+| Armor Class: 30 | 36 (+6 Dex, +20 natural), touch 16, flat-footed |
+| Base Attack/Grapple: | +18/+23 |
+| Attack: +4 (1d8+9/19–20 (1d6 Cha) | brilliant energy holy longsword +27 melee plus 2d6 holy) or dream ray +24 ranged touch |
+| Full Attack: melee (1d8+9/19–20 ranged | +4 brilliant energy holy longsword +27/+22/+17/+12 plus 2d6 holy) or dream ray +24 touch (1d6 Cha) |
+| Special Attacks: light | Dream ray, gaze, spell-like abilities, sword of |
+| Special Qualities: form, bardic 15/cold tongues, | Acid and cold resistance 10, alternate music, eladrin subtype, damage reduction iron or unholy, protective aura, spell resistance 30, +4 racial bonus on saves against poison |
+| Saves: Fort | +17 (+21 against poison), Ref +17, Will +18 |
+| Abilities: | Str 20, Dex 22, Con 22, Int 24, Wis 24, Cha 26 |
+| Skills: Bluff +8 (+10 | +29, Concentration +27, Diplomacy +33, Disguise acting), Gather Information +31, Hide +27, |
 
-Initiative: +10
-
-Speed: 40 ft. (8 squares), fly 90 ft. (perfect)
-
-Armor Class: 36 (+6 Dex, +20 natural), touch 16, flat-footed
-
-30
-
-Base Attack/Grapple: +18/+23
-
-Attack: +4 brilliant energy holy longsword +27 melee
-
-(1d8+9/19–20 plus 2d6 holy) or dream ray +24 ranged touch (1d6 Cha)
-
-Full Attack: +4 brilliant energy holy longsword +27/+22/+17/+12 melee (1d8+9/19–20 plus 2d6 holy) or dream ray +24 ranged touch (1d6 Cha)
-
-Special Attacks: Dream ray, gaze, spell-like abilities, sword of light
-
-Special Qualities: Acid and cold resistance 10, alternate form, bardic music, eladrin subtype, damage reduction
-
-15/cold iron or unholy, protective aura, spell resistance 30, tongues, +4 racial bonus on saves against poison
-
-Saves: Fort +17 (+21 against poison), Ref +17, Will +18
-
-Abilities: Str 20, Dex 22, Con 22, Int 24, Wis 24, Cha 26
-
-Skills: Bluff +29, Concentration +27, Diplomacy +33, Disguise +8 (+10 acting), Gather Information +31, Hide +27, Intimidate +31, Knowledge (arcana) +17, Knowledge (local) +28, Knowledge (nature) +18, Knowledge (the planes) +28, Listen +28, Move Silently +27, Perform (any one) +29, Sense Motive +28, Sleight of Hand +8, Spellcraft +30, Spot +28,
+Intimidate +31, Knowledge (arcana) +17, Knowledge (local) +28, Knowledge (nature) +18, Knowledge (the planes) +28, Listen +28, Move Silently +27, Perform (any one) +29, Sense Motive +28, Sleight of Hand +8, Spellcraft +30, Spot +28,
 
 Survival +7 (+9 in aboveground natural environments or on other planes)
 
@@ -10733,26 +10693,21 @@ Lay on Hands (Su): This works just like the paladin’s ability, but the equinal
 
 ### MUSTEVAL
 
-Although the least powerful of the guardinals, mustevals nevertheless are unstinting foes against evil. They serve greater celestials as spies, and they often aid humanoid heroes by delivering information about powerful evil creatures. They are the only guardinal variety not represented among the Five Companions of Talisid, the Celestial Lion, and harbor some resentment over that fact, which they regard as a simple oversight bound to be corrected very soon.
-
-Mustevals are agile and seldom remain still for long. Clever use of their change self ability usually keeps their animalistic features concealed when dealing with other creatures. Mustevals stand 2 feet tall and weigh 30 pounds. They speak Celestial.
-
-Combat
-
-In combat, mustevals remain in constant motion, combining their focused move-
-
-|  | Guardinal) |
-| --- | --- |
-| Hit Dice: (11 | 2d8+2 A musteval’s natu- |
-| Initiative: | +4 |
-| Speed: burrow | ft. (6 squares), 10 ft. |
-| Armor Class: Dex, | 20 (+2 size, +4 natural), touch 16, flat- |
-
 Tiny Outsider
 
-(Extraplanar, Good,
+(Extraplanar, Good, Guardinal)
 
-footed 16
+Hit Dice: 2d8+2
+
+(11 hp)
+
+Initiative: +4
+
+Speed: 30 ft. (6 squares), burrow 10 ft.
+
+Armor Class: 20 (+2 size, +4
+
+Dex, +4 natural), touch 16, flatfooted 16
 
 Base Attack/Grapple: +2/–8
 
@@ -10790,9 +10745,15 @@ Level Adjustment: +5
 
 This slim humanoid creature has the elongated snout, tufted ears, and furtive eyes of a ferret. It has slender limbs, white fur covering its body, and pink eyes.
 
-ment and magic missile abilities to good effect.
+Although the least powerful of the guardinals, mustevals nevertheless are unstinting foes against evil. They serve greater celestials as spies, and they often aid humanoid heroes by delivering information about powerful evil creatures. They are the only guardinal variety not represented among the Five Companions of Talisid, the Celestial Lion, and harbor some resentment over that fact, which they regard as a simple oversight bound to be corrected very soon.
 
-ral weapons, as well as any weapons it wields, are treated as having the good alignment for the purpose of overcoming damage reduction.
+Mustevals are agile and seldom remain still for long. Clever use of their change self ability usually keeps their animalistic features concealed when dealing with other creatures. Mustevals stand 2 feet tall and weigh 30 pounds. They speak Celestial.
+
+Combat
+
+In combat, mustevals remain in constant motion, combining their focused movement and magic missile abilities to good effect.
+
+A musteval’s natural weapons, as well as any weapons it wields, are treated as having the good alignment for the purpose of overcoming damage reduction.
 
 Spell-Like Abilities: At will—detect evil, detect magic, disguise self, magic missile, protection from evil (self only) and see invisibility; 1/day— Musteval invisibility (DC 13). Caster level 3rd. The save DCs are Charisma-based.
 
@@ -10909,45 +10870,28 @@ Uncanny Dodge (Ex): While on Elysium, ursinals can react to danger before their 
 | Full Attack: | 2 gores +7 melee (1d3) | 2 slams +11 melee (1d8+6) and gore +6 melee (2d6+3) |
 | Space/Reach: | 5 ft./5 ft. | 10 ft./10 ft. |
 | Special Attacks: | Psionics, spell-like abilities, summon celestial , trumpet | Psionics, spell-like abilities, summon celestial , trumpet |
-| Special Qualities: | Alternate form, damage reduction 10/cold iron or evil, immunity to, disease | Alternate form, damage reduction 10/cold iron or evil, immunity to disease and poison, |
-
-and poison, invulnerability, spell resistance 18 (22 against evil spells and spells cast by evil outsiders), telepathy
-
-| Saves: | Fort +6, Ref +6, Will +9 |
-| --- | --- |
-| Abilities: | Str 10, Dex 13, Con 12, Int 17, Wis 18, Cha |
-| Skills: | Concentration +10, Diplomacy +14, |
-|  | Heal +13, Hide +14, Knowledge (the planes) |
-|  | +12, Listen +13, Move Silently +10, |
-|  | Search +12, Sense Motive +13, |
-|  | Spellcraft +12, Spot +13 |
-| Feats: | Combat Casting, Exalted Spell |
-|  | Resistance, Improved Initiative |
-| Environment: | Wilderness of the Beastlands |
-| Organization: | Solitary or family (2–4) |
-| Challenge Rating: | 8 |
-| Treasure: | None |
-| Alignment: | Always neutral good |
-| Advancement: | By character class |
-| Level Adjustment: | +9 |
+| Special Qualities: | Alternate form, damage reduction 10/cold iron or evil, immunity to, disease and poison, invulnerability, spell resistance 18 (22 against evil spells and spells cast by evil outsiders), telepathy | Alternate form, damage reduction 10/cold iron or evil, immunity to disease and poison, spell resistance 18 (22 against evil spells and spells cast by evil outsiders), telepathy |
+| Saves: | Fort +6, Ref +6, Will +9 | Fort +6, Ref +6, Will +9 |
+| Abilities: | Str 10, Dex 13, Con 12, Int 17, Wis 18, Cha 17 | Str 22, Dex 13, Con 12, Int 17, Wis 18, Cha 17 |
+| Skills: | Concentration +10, Diplomacy +14, Heal +13, Hide +14, Knowledge (the planes) +12, Listen +13, Move Silently +10, Search +12, Sense Motive +13, Spellcraft +12, Spot +13 | Concentration +10, Diplomacy +14, Heal +13 Hide +6, Knowledge (the planes) +12, Listen +13, Move Silently +10, Search +12, Sense Motive +13, Spellcraft +12, Spot +13, Survival +4 (+6 on other planes) |
+| Feats: | Combat Casting, Exalted Spell Resistance, Improved Initiative | Combat Casting, Exalted Spell Resistance, Improved Initiative |
+| Environment: | Wilderness of the Beastlands | Wilderness of the Beastlands |
+| Organization: | Solitary or family (2–4) | Solitary or family (2–4) |
+| Challenge Rating: | 8 | 8 |
+| Treasure: | None | None |
+| Alignment: | Always neutral good | Always neutral good |
+| Advancement: | By character class | By character class |
+| Level Adjustment: | +9 | +9 |
 
 # HOLLYPHANT
 
-A hollyphant has two forms. Its smaller form can be described as follows:
+A hollyphant has two forms. Its smaller form can Hollyphant be described as follows:
 
 This creature looks like a small, golden-furred elephant about 2 feet long, with a pair of shining white wings sprouting from its back. Its coat shimmers and gleams, and its eyes dance with a rainbow of colors.
 
 The hollyphant’s larger form can be described as follows:
 
 Immense leathery wings sprout from the broad shoulders of this bipedal mastodon. It has bright eyes, shaggy black fur covering most of its great bulk, and curved tusks like gleaming scimitars.
-
-spell resistance 18 (22 against evil spells and spells cast by evil outsiders), telepathy
-
-Fort +6, Ref +6, Will +9 17 Str 22, Dex 13, Con 12, Int 17, Wis 18, Cha 17 Concentration +10, Diplomacy +14, Heal +13 Hide +6, Knowledge (the planes) +12, Listen +13, Move Silently +10, Search +12, Sense Motive +13, Spellcraft +12, Spot +13, Survival +4 (+6 on other planes) Combat Casting, Exalted Spell Resistance, Improved Initiative
-
-Wilderness of the Beastlands Solitary or family (2–4) 8 None Always neutral good By character class +9
-
-Hollyphant
 
 Hollyphants are servants of the powers of good, found throughout the Upper Planes on missions for such exalted deities as Chaav and Lastai. They act as messengers and helpers for any good deity, carry messages to mortals, and help celestial agents in their tasks. Their harmless, even comical appearance has proven the downfall of many evil creatures that grossly underestimate their significant magical and psionic power.
 
@@ -11000,16 +10944,14 @@ Leskylors are intelligent creatures native to Eronia, the second layer of Elysiu
 | Saves: | Fort +8, Ref +5, Will +3 | Fort +12, Ref +7, Will +4 |
 | Abilities: | Str 22, Dex 11, Con 17, Int 15, Wis 13 Cha 14 | Str 22, Dex 11, Con 21, Int 15, Wis 13, Cha 14 |
 | Skills: | Hide +2, Listen +7, Move Silently +6, Search +8, Spot +7, Swim +12 | Hide +5, Listen +14, Move Silently +9, Search +14, Spot +14, Swim +14 |
-| Feats: | Flyby Attack, Improved Initiative, Touch of Golden Ice | Combat Reflexes, Flyby Attack, Improved Initiative, Multiattack B , |
-
-| Environment: | Blessed Fields of Elysium |
-| --- | --- |
-| Organization: | Solitary or pair |
-| Challenge Rating: | 7 |
-| Treasure: | Standard |
-| Alignment: | Usually neutral good |
-| Advancement: | 7–18 HD (Large); 19–36 HD (Huge) |
-| Level Adjustment: | +6 |
+| Feats: | Flyby Attack, Improved Initiative, Touch of Golden Ice | Combat Reflexes, Flyby Attack, Improved Initiative, Multiattack B , Improved Multiattack B , Touch of Golden Ice |
+| Environment: | Blessed Fields of Elysium | Blessed Fields of Elysium |
+| Organization: | Solitary or pair | Solitary |
+| Challenge Rating: | 7 | 10 |
+| Treasure: | Standard | Standard |
+| Alignment: | Usually neutral good | Usually neutral good |
+| Advancement: | 7–18 HD (Large); 19–36 HD (Huge) | 11–22 HD (Large); 23–40 HD (Huge) |
+| Level Adjustment: | +6 | +9 |
 
 evil. Though solitary by nature, they sometimes ally themselves with crusaders for good, often agreeing to serve as mounts or companions.
 
@@ -11024,22 +10966,6 @@ Pounce (Ex): If a leskylor charges a foe, it can make a full attack, including t
 Rake (Ex): Attack bonus +11 melee, damage 1d8+3.
 
 Spell-Like Abilities: 1/day—blessed sight*, cause fear (DC 12), cure moderate wounds (DC 13), eyes of the avoral, hold person (DC 13), obscuring mist, vision of heaven*. Caster level 6th. The save DCs are Wisdom-based.
-
-Improved MultiattackB, Touch of Golden Ice
-
-Blessed Fields of Elysium
-
-Solitary
-
-10
-
-Standard
-
-Usually neutral good
-
-11–22 HD (Large); 23–40 HD (Huge)
-
-+9
 
 *New spell described in Chapter 6 of this book.
 
@@ -11256,33 +11182,26 @@ Unarmed Strike: The rhek chaosgrinder gains Improved Unarmed Strike as a bonus f
 | Hit Dice: | 5d8+20 (42 hp) | 5d8+20 plus 8d8+32 (110 hp) |
 | Initiative: | +0 | +0 |
 | Speed: | 20 ft. in banded mail (4 squares); 30 ft. base | 50 ft. (10 squares) |
-| Armor Class: | 23 (+7 natural, +6 masterwork banded mail), touch 10, flat-footed 23 | 25 (+1 Dex, +3 Wis, +1 monk, +7 natural, +2 bracers of armor , +1 deflection), touch 15, |
+| Armor Class: | 23 (+7 natural, +6 masterwork banded mail), touch 10, flat-footed 23 | 25 (+1 Dex, +3 Wis, +1 monk, +7 natural, +2 bracers of armor , +1 deflection), touch 15, flat-footed 24 |
+| Base Attack/Grapple: | +5/+9 | +11/+15 |
+| Attack: | Gore +9 melee (1d8+4) | Gore +15 melee (1d8+4 plus 1 holy) or unarmed strike +15 melee (1d10+4) |
+| Full Attack: | Masterwork halberd +6 melee (1d10+4/ × 3) and gore +1 melee (1d8+2) | Unarmed strike +15/+10/+5 melee (1d10+4) and gore +10 melee (1d8+2 plus 1 holy); or unarmed flurry of blows +14/+14/+9/+4 melee (1d10+4) and gore +9 melee (1d8+2 plus 1 holy) |
+| Space/Reach: | 5 ft./5 ft. | 5 ft./5 ft. |
+| Special Attacks: | Powerful charge 2d8+8, smite chaos | Flurry of blows, ki strike (magic), powerful charge 2d8+8, smite chaos, unarmed strike |
+| Special Qualities: | Detect chaos , darkvision 60 ft., instant stability | Detect chaos , darkvision 60 ft., evasion, instant stability, purity of body, slow fall, still mind, wholeness of body |
+| Saves: | Fort +8, Ref +4, Will +3 | Fort +14, Ref +10, Will +10 (+12 against enchantments) |
+| Abilities: | Str 19, Dex 10, Con 19, Int 10, Wis 15, Cha 15 | Str 19, Dex 12, Con 19, Int 10, Wis 17, Cha 15 |
+| Skills: | Intimidate +9, Listen +5, Search +3, Spot +5 | Balance +3, Diplomacy +10, Intimidate +9, Jump +14, Listen +14, Search +3, Spot +14, Tumble +9 |
+| Feats: | Power Attack, Resounding Blow | Improved Grapple B , Improved Overrun, Improved Trip B , Improved Unarmed Strike B , Power Attack, Quell the Profane, Resounding Blow, Sanctify Natural Attack (gore) |
+| Environment: | Peaceable Kingdoms of Arcadia | Peaceable Kingdoms of Arcadia |
+| Organization: | Solitary, patrol (2–5), regiment (6–24 plus 1 6th-level sergeant) or battalion (25–48 plus 1d4 6th-level sergeants, plus 1 8th-level commander) | Solitary or pair |
+| Challenge Rating: | 4 | 12 |
+| Treasure: | Standard | Standard |
+| Alignment: | Always lawful good | Always lawful good |
+| Advancement: | 6–8 HD (Medium); 9–16 HD (Large) | By character class |
+| Level Adjustment: | +3 | +3 |
 
-| Base Attack/Grapple: | +5/+9 |
-| --- | --- |
-| Attack: | Gore +9 melee (1d8+4) |
-| Full Attack: | Masterwork halberd +6 melee<br>(1d10+4/×3) and gore +1 melee<br>(1d8+2) |
-
-| Space/Reach: | 5 ft./5 ft. |
-| --- | --- |
-| Special Attacks: | Powerful charge 2d8+8, smite chaos |
-| Special Qualities: | Detect chaos, darkvision 60 ft.,<br>instant stability |
-| Saves: | Fort +8, Ref +4, Will +3 |
-| Abilities: | Str 19, Dex 10, Con 19, Int 10, Wis 15, |
-|  | Cha 15 |
-| Skills: | Intimidate +9, Listen +5, Search +3, |
-|  | Spot +5 |
-| Feats: | Power Attack, Resounding Blow |
-
-| Environment: | Peaceable Kingdoms of Arcadia |
-| --- | --- |
-| Organization: | Solitary, patrol (2–5), regiment (6–24<br>plus 1 6th-level sergeant) or battalion<br>(25–48 plus 1d4 6th-level sergeants,<br>plus 1 8th-level commander) |
-| Challenge Rating: | 4 |
-| Treasure: | Standard |
-| Alignment: | Always lawful good |
-| Advancement: | 6–8 HD (Medium); 9–16 HD (Large) |
-| Level Adjustment: | +3 |
-| Evasion (Ex): If the<br>attack that normally allows a Reflex saving throw for half<br>damage, it takes no damage if it makes a successful saving throw. | rhek chaosgrinder is subjected to an |
+Evasion (Ex): If the rhek chaosgrinder is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.
 
 Fast Movement (Ex): Rhek chaosgrinders gain a +20 ft. enhancement bonus to their speed.
 
@@ -11292,15 +11211,9 @@ Slow Fall (Ex): When within arm’s reach of a wal, a rhek chaosgrinder may trea
 
 Still Mind (Ex): A rhek chaosgrinder gains a +2 bonus on saving throws against spells and effects from the school of enchantment (already included in the above statistics).
 
-flat-footed 24 +11/+15 Gore +15 melee (1d8+4 plus 1 holy) or unarmed strike +15 melee (1d10+4) Unarmed strike +15/+10/+5 melee (1d10+4) and gore +10 melee (1d8+2 plus 1 holy); or unarmed flurry of blows +14/+14/+9/+4 melee (1d10+4) and gore +9 melee (1d8+2 plus 1 holy) 5 ft./5 ft. Flurry of blows, ki strike (magic), powerful charge 2d8+8, smite chaos, unarmed strike Detect chaos, darkvision 60 ft., evasion, instant stability, purity of body, slow fall, still mind, wholeness of body Fort +14, Ref +10, Will +10 (+12 against enchantments) Str 19, Dex 12, Con 19, Int 10, Wis 17, Cha 15
+Wholeness of Body (Su): A rhek chaosgrinder can cure its own wounds. It can cure up to 16 hp each day, and it can spread this healing out among several uses.
 
-Balance +3, Diplomacy +10, Intimidate +9, Jump +14, Listen +14, Search +3, Spot +14, Tumble +9 Improved GrappleB, Improved Overrun, Improved TripB, Improved Unarmed StrikeB, Power Attack, Quell the Profane, Resounding Blow, Sanctify Natural Attack (gore)
-
-Peaceable Kingdoms of Arcadia Solitary or pair
-
-12 Standard Always lawful good By character class +3
-
-Wholeness of Body (Su): A rhek chaosgrinder can cure its own wounds. It can cure up to 16 hp each day, and it can spread this healing out among several uses. Possessions: Bracers of armor +2, ring of protection +1, gloves of Dexterity +2.
+Possessions: Bracers of armor +2, ring of protection +1, gloves of Dexterity +2.
 
 # SACRED WATCHER
 
@@ -11418,18 +11331,19 @@ Level Adjustment: Same as the base creature +5.
 
 # SAINT
 
-Medium
+Medium Outsider (Augmented Humanoid, Native)
 
-|  | Outsider (Augmented Humanoid, Native) |
-| --- | --- |
-| Hit Dice: | 7d10+14 (57 hp) |
-| Initiative: | –1 |
-| Speed: 20 | ft. in full plate armor (4 squares); 30 ft. base |
-| Armor Class: shield, | 23 (–1 Dex, +9 +1 full plate, +2 heavy steel +3 insight), touch 12, flat-footed 23 |
-| Base Attack/Grapple: | +7/+9 |
-| Attack: +1 masterwork | longsword +11 melee (1d8+3/17–20 plus holy); or composite longbow (+2 Str bonus) with +1 |
+Hit Dice: 7d10+14 (57 hp)
 
-arrows +8 ranged (1d8+3/×3)
+Initiative: –1
+
+Speed: 20 ft. in full plate armor (4 squares); 30 ft. base
+
+Armor Class: 23 (–1 Dex, +9 +1 full plate, +2 heavy steel shield, +3 insight), touch 12, flat-footed 23
+
+Base Attack/Grapple: +7/+9
+
+Attack: +1 longsword +11 melee (1d8+3/17–20 plus holy); or masterwork composite longbow (+2 Str bonus) with +1 arrows +8 ranged (1d8+3/×3)
 
 Full Attack: +1 longsword +11/+6 melee (1d8+3/17–20 plus holy); or masterwork composite longbow (+2 Str bonus) with +1 arrows +8/+3 ranged (1d8+3/×3)
 
@@ -12125,8 +12039,8 @@ Penny Williams keeps busy with freelance projects for several different game com
 
 [^p25-1]: Upon taking a level in a class, an aasimar loses the base attack bonus, base save bonuses, and skill points it had as a monster and gains the base attack bonus, base save bonuses, and skill points of the class. The aasimar retains its racial bonuses to skills, darkvision, spell-like abilities, and energy resistances. 2A pixie cohort cannot use Otto’s irresistible dance.
 [^p25-3]: Leader must be a human, elf, or half-elf female.
-[^p25-4]: The dragon ages but does not gain XP.
-[^p25-5]: This creature cohort is available only to epic-level characters and requires the Epic Leadership feat described in the Epic Level Handbook.
+[^4]: The dragon ages but does not gain XP.
+[^5]: This creature cohort is available only to epic-level characters and requires the Epic Leadership feat described in the Epic Level Handbook.
 [^6]: New creature described in Chapter 8 of this book.
 [^7]: From Monster Manual II.
 [^p34-1]: Reach weapon.
@@ -12135,12 +12049,6 @@ Penny Williams keeps busy with freelance projects for several different game com
 [^p41-1]: A fighter may select this feat as one of his fighter bonus feats.
 [^p41-2]: You can gain this feat multiple times. Its effects do not stack. Each
 [^p41-1-2]: Apply the celestial template to any animal from the standard familiar list. Unlike other celestial familiars, a celestial animal grants its master the standard benefit for having an animal familiar of that type.
-[^p42-1]: A ranger’s effective druid level, for purposes of this feat, is half his ranger level.
-[^p42-2]: Subtract the number in parentheses from the druid’s level (or the ranger’s effective druid level) for purposes of determining the companion’s characteristics and special abilities as shown on page 36 of the Player’s Handbook.
-[^p42-3]: Apply the celestial creature template to a potential animal companion listed in the Player’s Handbook.
-[^p42-4]: Subtract an extra –1 from the druid’s level (or the ranger’s effective druid level) for purposes of determining the companion’s characteristics and special abilities.
-[^p42-5]: Monster detailed in the Monster Manual II.
-[^p60-1]: Provided the emissary has sufficient Charisma to have a bonus spell of this level.
 [^p109-1]: Except for evil elementals, undead, and outsiders, which have their own entries on the table.
 [^p109-2]: Some characters who are not clerics may radiate an aura of equivalent power. The class description will indicate whether this applies.
 [^p122-1]: Either an extraordinary, spell-like, or supernatural ability. Abilities supernatural abilities have an effective caster level of 20th.

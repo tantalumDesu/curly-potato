@@ -1779,31 +1779,7 @@ Prerequisite: Poison special attack as an extraordinary ability, Poison Resistan
 
 Benefit: Your poisonous nature grants you immunity to poison attacks.
 
-POISON RESISTANCE [MONSTROUS] You can resist poison better than you otherwise could.
-
-Prerequisite: Poison special attack as an extraordinary ability.
-
-Benefit: Your poisonous nature grants you a greater than normal ability to withstand poison attacks. You gain a +2 competence bonus on your Fortitude saves to resist the effects of poison. If a creature of the same kind as you produces the poison, this bonus is +4 instead, assuming that you are not already immune to the poison of your own kind.
-
-POWER DIVE [GENERAL] You can fall upon an opponent from the sky.
-
-Prerequisite: Str 15, fly speed (average maneuverability).
-
-Benefit: When flying, you can dive and land on an opponent to deal additional damage. Using this feat is a standard action, and it can affect only creatures one or more size categories smaller than you. To use this feat, make an overrun attack, but the opponent cannot choose to avoid you. If you knock down the target, you may make an additional slam attack (at the usual +4 attack bonus against prone opponents). The attack deals the base damage given on the table below for your size category plus 1 1/2 times your Strength bonus (rounded down).
-
-| Size Category | Power Dive Base Damage |
-| --- | --- |
-| Fine | 1d2 |
-| Diminutive | 1d3 |
-| Tiny | 1d4 |
-| Medium-size | 1d6 |
-| Large | 1d8 |
-| Huge | 2d6 |
-| Gargantuan | 2d8 |
-| Colossal | 4d6 |
-| Normal:<br>natural weapon and do not have a chance to knock down<br>the opponent. | Without this feat, you can attack with just one |
-
-Special: If you fail in your overrun attempt and are tripped in turn, you are knocked down, and you deal the slam damage for the attack to yourself.
+POISON RESISTANCE [MONSTROUS]
 
 PREHENSILE TAIL [MONSTROUS] You can use your tail to manipulate objects.
 
@@ -1819,38 +1795,47 @@ Prerequisite: Dex 15, alternate form special quality.
 
 Benefit: The time it takes for you to change forms is reduced as follows.
 
-| Normal | Reduces to |
+|  | Normal |
 | --- | --- |
-| More than one round | Half as many rounds, rounded up |
-| Full-round action | Standard action |
-| Standard action | Move-equivalent action |
-| Move-equivalent action | Free action |
-| This feat cannot reduce<br>less than the time required for a free action. | the time it takes to change forms to |
+| Prerequisite: Poison special attack as an extraordinary | More Full-round Standard |
+| Benefit: Your poisonous nature grants you a greater than ability to withstand poison attacks. You gain a +2 bonus on your Fortitude saves to resist the of poison. If a creature of the same kind as you pro- the poison, this bonus is +4 instead, assuming that you not already immune to the poison of your own kind. DIVE [GENERAL] can fall upon an opponent from the sky. QUICKEN | Move-equivalent This less You |
+| Prerequisite: Str 15, fly speed (average maneuverability). | to |
+| Benefit: When flying, you can dive and land on an oppo- to deal additional damage. Using this feat is a standard and it can affect only creatures one or more size cat- smaller than you. To use this feat, make an overrun but the opponent cannot choose to avoid you. If you down the target, you may make an additional slam (at the usual +4 attack bonus against prone oppo- The attack deals the base damage given on the table for your size category plus 1 1/2 times your Strength (rounded down). Quicken | ity less, per Spell Level 0 1st 2nd 3rd 4th |
+| Category Power Dive Base Damage 1d2 1d3 1d4 1d6 1d8 2d6 2d8 4d6 | 5th 6th 7th 8th 9th does another ability—in |
+| Normal: Without this feat, you can attack with just one weapon and do not have a chance to knock down opponent. | like ity |
+| Special: If you fail in your overrun attempt and are in turn, you are knocked down, and you deal the | with (round |
 
-QUICKEN SPELL-LIKE ABILITY [GENERAL] You can use a spell-like ability with a moment’s thought.
+You can resist poison better than you otherwise could.
+
+ability.
+
+normal competence effects duces are
+
+POWER You
+
+nent action, egories attack, knock attack nents). below bonus
+
+Size Fine Diminutive Tiny Medium-size Large Huge Gargantuan Colossal
+
+natural the
+
+tripped slam damage for the attack to yourself.
+
+than one round action action action
+
+feat cannot reduce the time it takes to change forms to than the time required for a free action.
+
+SPELL-LIKE ABILITY [GENERAL] can use a spell-like ability with a moment’s thought.
 
 Prerequisite: Spell-like ability caster level 8th.
 
-Benefit: Choose one of your spell-like abilities, subject to the restrictions described below. You can use that ability as a quickened spell-like ability three times per day (or less, if the ability is normally usable only once or twice per day).
+Benefit: Choose one of your spell-like abilities, subject the restrictions described below. You can use that abilas a quickened spell-like ability three times per day (or if the ability is normally usable only once or twice day).
 
-Quicken Spell-Like Ability
+Spell-Like Ability Caster Level to Quicken 8th 10th 12th 14th 16th 18th 20th — — —
 
-| Spell | Caster Level |
-| --- | --- |
-| Level | to Quicken |
-| 0 | 8th |
-| 1st | 10th |
-| 2nd | 12th |
-| 3rd | 14th |
-| 4th | 16th |
-| 5th | 18th |
-| 6th | 20th |
-| 7th | — |
-| 8th | — |
-| 9th | — |
-| Using<br>does not provoke an attack of opportunity. You can perform<br>another action—including the use of another spell-like<br>ability—in the same round that you use a quickened spell-<br>like ability. You may use only one quickened spell-like abil-<br>ity per round. | a quickened spell-like ability is a free action that |
+Using a quickened spell-like ability is a free action that not provoke an attack of opportunity. You can perform action—including the use of another spell-like the same round that you use a quickened spellability. You may use only one quickened spell-like abilper round. You can only select a spell-like ability duplicating a spell a level less than or equal to one-half your caster level down), –4. See the table below. For example, a creature that uses its spell-like abilities as a 15th-level caster can
 
-You can only select a spell-like ability duplicating a spell with a level less than or equal to one-half your caster level (round down), –4. See the table below. For example, a creature that uses its spell-like abilities as a 15th-level caster can
+Reduces to Half as many rounds, rounded up Standard action Move-equivalent action Free action
 
 only quicken spell-like abilities duplicating spells of 3rd level or lower. In addition, a spell-like ability that duplicates a spell with a casting time greater than 1 full round cannot be quickened.
 
@@ -1938,19 +1923,7 @@ Existing DR After Thick-Skinned x/silver x+2/silver x/+1 x+2/+1 x/+2 x+2/+2 x/+3
 
 Special: You can gain this feat multiple times. Each time you take it, it improves your damage reduction by 2, up to a maximum of twice your original damage reduction.
 
-THUNDERCLAP [GENERAL] You create a cone of deafening sound by clapping two limbs together.
-
-Prerequisite: Str 30, Improved Unarmed Strike, Power Attack.
-
-Benefit: You may, as a full-round action, clap two of your limbs together and create a cone of sound that starts at your position and continues out for a number of feet equal to 5 × your Hit Dice. A storm giant using this feat creates a cone 95 feet (5 × 19 Hit Dice) long. Creatures in the cone get a Fortitude save (DC 10 + 1/2 your Hit Dice + your Con modifier) to resist the effect. Those who fail their save are deafened for the duration of the encounter. Those who fail their save by 5 or more are also knocked down. See the Condition Summary in Chapter 3 of the DUNGEON MASTER’s Guide for the results of being deafened and knocked down.
-
-Special: This effect automatically extinguishes unprotected flames (candles, torches, and the like).
-
-TREEFRIEND [GENERAL] You are adapted to a forest environment.
-
-Prerequisite: Forest terrain.
-
-Benefit: You are completely at home in the forest. You gain a +2 competence bonus on Climb checks and on Survival checks to avoid becoming lost in the forest.
+THUNDERCLAP [GENERAL]
 
 UNCANNY SCENT [GENERAL] You can pinpoint scents at a greater distance.
 
@@ -1980,21 +1953,40 @@ Benefit: As a full-round action, you can hover in place and use your wings to cr
 
 The wind strength also depends on your size, as shown on the table below.
 
-| Size | Wind Effect | Radius | Max. Height |
+|  | Wind Effect | Radius | Max. Height |
 | --- | --- | --- | --- |
 | Large | Severe | 10 feet | 40 feet |
 | Huge | Windstorm | 20 feet | 80 feet |
 | Gargantuan | Hurricane | 30 feet | 100 feet |
-| Colossal | Tornado | 40 feet | 120 feet |
-| Because the<br>ignore the checked effect unless they are airborne (in<br>which case they are blown back 1d6×5 feet). | blast of air only | lasts for your | turn, creatures |
+| the blast of air only lasts for your turn, creatures<br>the checked effect unless they are airborne (in<br>case they are blown back 1d6×5 feet). | Tornado | 40 feet | 120 feet |
 
-Special: You can use this feat for a full round instead of as a full-round action. If you do, the wind lasts until your next turn (and you can choose to continue the effect during your next turn). Anyone in or entering the cylinder is affected. Because you are producing a continuous blast of air, the checked effect works normally while the wind lasts (checked creatures cannot move forward against the force of the wind, or they are blown back 1d6×5 feet if airborne).
+|  | Size |
+| --- | --- |
+| Prerequisite: Str 30, Improved Unarmed Strike, Power | Colossal |
+| Benefit: You may, as a full-round action, clap two of limbs together and create a cone of sound that starts your position and continues out for a number of feet to 5 × your Hit Dice. A storm giant using this feat a cone 95 feet (5 × 19 Hit Dice) long. Creatures in cone get a Fortitude save (DC 10 + 1/2 your Hit Dice + Con modifier) to resist the effect. Those who fail save are deafened for the duration of the encounter. who fail their save by 5 or more are also knocked See the Condition Summary in Chapter 3 of the M ASTER ’s Guide for the results of being deafened knocked down. | Because ignore which a turn next Because checked (checked the |
+| Special: This effect automatically extinguishes unpro- flames (candles, torches, and the like). [GENERAL] are adapted to a forest environment. WINTER’S | You DC |
+| Prerequisite: Forest terrain. | cold |
+| Benefit: You are completely at home in the forest. You a +2 competence bonus on Climb checks and on Sur- | D throw |
 
-WINTER’S CHILD [GENERAL] You are adapted to a cold environment.
+You create a cone of deafening sound by clapping two limbs together.
+
+Attack.
+
+your at equal creates the your their Those down. DUNGEON and
+
+tected
+
+TREEFRIEND You
+
+gain vival checks to avoid becoming lost in the forest.
+
+Special: You can use this feat for a full round instead of as full-round action. If you do, the wind lasts until your next (and you can choose to continue the effect during your turn). Anyone in or entering the cylinder is affected. you are producing a continuous blast of air, the effect works normally while the wind lasts creatures cannot move forward against the force of wind, or they are blown back 1d6×5 feet if airborne).
+
+CHILD [GENERAL] are adapted to a cold environment.
 
 Prerequisite: Cold terrain.
 
-Benefit: As an arctic dweller, you are more hardy. The DC of your Fortitude save to avoid subdual damage from cold is reduced to 10 (see Cold Dangers in Chapter 3 of the DUNGEON MASTER’s Guide). In addition, you can make a saving throw each minute (DC 10, +1 for each previous check) to resist the effects of hypothermia in very cold water.
+Benefit: As an arctic dweller, you are more hardy. The of your Fortitude save to avoid subdual damage from is reduced to 10 (see Cold Dangers in Chapter 3 of the UNGEON MASTER’s Guide). In addition, you can make a saving each minute (DC 10, +1 for each previous check) to resist the effects of hypothermia in very cold water.
 
 any monsters can use equipment designed for standard-race characters, as described in Chapter 7 of the Player’s Handbook. In addition, certain monsters may be able—or may be required—to use some of the “monster equipment” presented in this chapter.
 
@@ -4913,39 +4905,46 @@ The sybil is by her very nature solitary. Such beings rarely if ever leave their
 
 Hit Die: d4.
 
-REQUIREMENTS To qualify to become a sybil, a character must fulfill all the following criteria.
+REQUIREMENTS
 
-Alignment: Neutral.
+(Sp): Beginning at 3rd level, a sybil gains the gift of
 
-Skills: Concentration 10 ranks, Knowledge (arcana) 8 ranks, Sense Motive 8 ranks.
+|  | Riddle |
+| --- | --- |
+| Alignment: Neutral. These | revelations |
+| Skills: Concentration 10 ranks, Knowledge (arcana) 8 Sense Motive 8 ranks. experience price | be |
+| Feats: Empower Spell-Like Ability. earns | the |
+| Special: Must have an innate spell-like divination ability. SKILLS sybil’s class skills (and the key ability for each skill) are (Con), Craft (any) (Int), Diplomacy (Cha), Information (Cha), Hide (Dex), Knowledge (arcana) Knowledge (religion) (Int), Listen (Wis), Profession (Wis), Scry (exclusive skill, Int), and Sense Motive (Wis). spell, ever, cult of earns An temporary The | with carries the Conundrum: prophecy. the incorrect sybil |
+| Skill Points at Each Level: 6 + Int modifier. Features of the following are class features of the sybil prestige cise. earns An temporary | Mystery: The the incorrect |
+| Weapon and Armor Proficiency: A sybil neither gains loses proficiency with any weapons, armor, or shields by levels in this class. sybil riddle | can Koan: is |
+| Divine Insight (Su): A sybil is able to touch the essence reality, albeit in a mind-bending way. She gains an score” equal to her level in this prestige class that three effects. 1. Add the insight score to Wisdom when determining spells or save DCs when casting divine spells or using spell-like abilities. 2. Subtract this score from her Wisdom score when any other checks or saving throws involving alone. 3. Once per day, the sybil can add her insight score to when making a check or save. She must choose to this power before making the roll. commune (the philosophical tioner score. class with rect requires person person, while | sybil to The levels Enigma: preternatural answer place, rumors |
+| Reclusive Insight (Su): At 2nd level, a sybil learns to inwardly and discern hidden truths. By spending 24 rect rary | answer damage |
 
-Feats: Empower Spell-Like Ability.
+To qualify to become a sybil, a character must fulfill all the following criteria.
 
-Special: Must have an innate spell-like divination ability.
+ranks,
 
-CLASS SKILLS The sybil’s class skills (and the key ability for each skill) are Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Gather Information (Cha), Hide (Dex), Knowledge (arcana) (Int), Knowledge (religion) (Int), Listen (Wis), Profession (any) (Wis), Scry (exclusive skill, Int), and Sense Motive (Wis).
+CLASS The Concentration Gather (Int), (any)
 
-Skill Points at Each Level: 6 + Int modifier.
+Class All class.
 
-Class Features All of the following are class features of the sybil prestige class.
+nor gaining
 
-Weapon and Armor Proficiency: A sybil neither gains nor loses proficiency with any weapons, armor, or shields by gaining levels in this class.
+of “insight has
 
-Divine Insight (Su): A sybil is able to touch the essence of reality, albeit in a mind-bending way. She gains an “insight score” equal to her level in this prestige class that has three effects.
+bonus divine
 
-1. Add the insight score to Wisdom when determining bonus spells or save DCs when casting divine spells or using divine spell-like abilities.
+making Wisdom
 
-2. Subtract this score from her Wisdom score when making any other checks or saving throws involving Wisdom alone.
+Wisdom use
 
-3. Once per day, the sybil can add her insight score to Wisdom when making a check or save. She must choose to use this power before making the roll.
-
-Reclusive Insight (Su): At 2nd level, a sybil learns to focus inwardly and discern hidden truths. By spending 24 hours in complete solitude, she gains two additional effects of her insight score for the next 24 hours.
+focus hours in complete solitude, she gains two additional effects of her insight score for the next 24 hours.
 
 1. This score is added to her Intelligence score when making any checks that depend on Intelligence, such as Scry or bardic knowledge.
 
 2. This score is subtracted from Intelligence to determine bonus spells or save DCs when casting arcane spells or using arcane spell-like abilities.
 
-Table 7–8: The Sybil
+Table 7–8: The Sybil prophecy and can see more clearly as she increases in experience. However, the truths she sees are couched in mystery. are always accurate and carry no cost in points or material components, but demand a paid—answer the sybil’s riddle. A correct answer questioner the benefit of the specified divination no chance of failure. An incorrect answer, howa penalty, which is more severe the more diffiriddle becomes.
 
 |  |  | Fort | Ref | Will |
 | --- | --- | --- | --- | --- |
@@ -4961,13 +4960,11 @@ Table 7–8: The Sybil
 | 9th | +4 | +3 | +3 | +6 |
 | 10th | +5 | +4 | +3 | +7 |
 
-Riddle (Sp): Beginning at 3rd level, a sybil gains the gift of prophecy and can see more clearly as she increases in experience. However, the truths she sees are couched in mystery. These revelations are always accurate and carry no cost in experience points or material components, but demand a price be paid—answer the sybil’s riddle. A correct answer earns the questioner the benefit of the specified divination spell, with no chance of failure. An incorrect answer, however, carries a penalty, which is more severe the more difficult the riddle becomes.
+At 3rd level, a sybil begins to express her gift The riddle is a simple one. A correct answer benefit of an augury spell, with no chance of failure. answer causes the questioner to take 1 point of damage to an ability score of the sybil’s choice. can use this ability once per day per class level. At 5th level, a sybil’s prophecy becomes more preriddle is moderately challenging. A correct answer benefit of a divination spell, with no chance of failure. answer causes the questioner to take 2 points of damage to an ability score of the sybil’s choice. The use this ability once per day per class level.
 
-Conundrum: At 3rd level, a sybil begins to express her gift of prophecy. The riddle is a simple one. A correct answer earns the benefit of an augury spell, with no chance of failure. An incorrect answer causes the questioner to take 1 point of temporary damage to an ability score of the sybil’s choice. The sybil can use this ability once per day per class level. Mystery: At 5th level, a sybil’s prophecy becomes more precise. The riddle is moderately challenging. A correct answer earns the benefit of a divination spell, with no chance of failure. An incorrect answer causes the questioner to take 2 points of temporary damage to an ability score of the sybil’s choice. The sybil can use this ability once per day per class level.
+At 7th level, a sybil’s prophecy is uncanny. The challenging. A correct answer earns the benefit of a spell as cast by a cleric of the sybil’s character level contacts a powerful extraplanar being of like bent). An incorrect answer causes the questake 2 points of temporary damage to each ability sybil can use this ability once per day per two (round down).
 
-Koan: At 7th level, a sybil’s prophecy is uncanny. The riddle is challenging. A correct answer earns the benefit of a commune spell as cast by a cleric of the sybil’s character level (the sybil contacts a powerful extraplanar being of like philosophical bent). An incorrect answer causes the questioner to take 2 points of temporary damage to each ability score. The sybil can use this ability once per day per two class levels (round down).
-
-Enigma: At 8th level, a sybil can supplement prophecy with preternatural knowledge. The riddle is difficult. A correct answer earns the benefit of a legend lore spell, but it requires only 1d4×10 rounds to gain an answer about a person or item at hand. Detailed information about a person, place, or thing requires 1d4×10 minutes to retrieve, while rumors require 1d10 days to garner details. An incorrect answer causes the questioner to take 2 points of temporary damage to each ability score, to a maximum of –8. Ability scores are not reduced below 1. The sybil can use this ability no more than three times per week.
+At 8th level, a sybil can supplement prophecy knowledge. The riddle is difficult. A corearns the benefit of a legend lore spell, but it only 1d4×10 rounds to gain an answer about a or item at hand. Detailed information about a or thing requires 1d4×10 minutes to retrieve, require 1d10 days to garner details. An incorcauses the questioner to take 2 points of tempoto each ability score, to a maximum of –8. Ability scores are not reduced below 1. The sybil can use this ability no more than three times per week.
 
 Apocrypha: At 10th level, a sybil’s preternatural clarity is near infallible. The riddle is nearly impossible. A correct answer earns the benefit of a discern location spell, but the sybil need not have come into contact with the person or thing sought. An incorrect answer bestows 2d6 negative levels on the questioner. The sybil can use this ability once per week.
 
@@ -5888,18 +5885,19 @@ Feral creatures appear larger, tougher, and meaner than their more sophisticated
 
 SAMPLE FERAL CREATURE This example uses a minotaur as the base creature.
 
-FERAL MINOTAUR Large
-
-|  | Monstrous |
-| --- | --- |
-| Hit Dice: (51 | 6d10+18 hp) |
-| Initiative: | –1 |
-| Speed: | 40 ft. |
-| AC: 14 –1 | (–1 size, Dex, +6 natu- |
+FERAL MINOTAUR Large Monstrous
 
 Humanoid
 
-ral), touch 8, flatfooted 14
+Hit Dice: 6d10+18
+
+(51 hp)
+
+Initiative: –1
+
+Speed: 40 ft.
+
+AC: 14 (–1 size, –1 Dex, +6 natural), touch 8, flatfooted 14
 
 Attacks: 2 claws +11, or Huge greataxe +11/+6 and gore +6 melee
 
@@ -5968,7 +5966,8 @@ Special Qualities: A feral creature gains additional special qualities depending
 | Speed: Land speed +10 ft., other movement modes |  |
 | AC: +6 natural armor bonus or the base creature’s natural bonus, whichever is better. | Wis. |
 | Attacks: A feral creature gains two claw attacks if it did already have them. |  |
-| Damage: The base damage for a feral creature’s claw varies with its size as follows: Fine 1d2, Diminutive | HD CR |
+| Damage: The base damage for a feral creature’s claw varies with its size as follows: Fine 1d2, Diminutive Tiny 1d4, Small 1d6, Medium-size 1d8, Large 2d6, 2d8, Gargantuan 4d6, Colossal 4d8. If the base crea- already has a claw attack, the feral creature uses the base damage. | HD CR scrolls. |
+| Special Attacks: A feral creature gains additional special depending on its Hit Dice, as shown on the table FERAL | Feral |
 
 base creature’s characteristics except as noted here.
 
@@ -5980,9 +5979,9 @@ armor
 
 not
 
-attack 1d3, Tiny 1d4, Small 1d6, Medium-size 1d8, Large 2d6, Huge 2d8, Gargantuan 4d6, Colossal 4d8. If the base creature already has a claw attack, the feral creature uses the better base damage.
+attack 1d3, Huge ture better
 
-Special Attacks: A feral creature gains additional special attacks depending on its Hit Dice, as shown on the table below. It gains the special attacks indicated in the row corresponding to its monster Hit Dice, plus all those in previous rows. If the base creature possesses a duplicate ability, the feral creature uses whichever version of the ability is better.
+attacks below. It gains the special attacks indicated in the row corresponding to its monster Hit Dice, plus all those in previous rows. If the base creature possesses a duplicate ability, the feral creature uses whichever version of the ability is better.
 
 Hit Dice Special Attack 1–3 Improved grab 4–7 Pounce 8–11 Rake 12+ Rend
 
@@ -6010,11 +6009,11 @@ Organization: Solitary, pair, gang (3–5), or tribe (61+).
 
 Challenge Rating: Up to 3 HD, base creature’s CR +1; 4 to 7 HD, base creature’s CR +2; 8–11 HD, base creature’s +3; 12+ HD, base creature’s CR +4.
 
-Treasure: 50% coins, standard goods and items, no scrolls.
+Treasure: 50% coins, standard goods and items, no
 
 Level Adjustment: +1.
 
-FERAL CHARACTERS Feral characters with class levels usually have levels of barbarian, and barbarian is their preferred class. Some multiclass to cleric, druid, or ranger. Few ever become bards, paladins, wizards, or sorcerers.
+CHARACTERS characters with class levels usually have levels of barbarian, and barbarian is their preferred class. Some multiclass to cleric, druid, or ranger. Few ever become bards, paladins, wizards, or sorcerers.
 
 # GELATINOUS CREATURE
 
@@ -6076,15 +6075,7 @@ Resilient (Ex): A gelatinous grizzly bear has a less defined shape than a normal
 
 - Cannot be flanked;
 - Takes 1d6 less damage from a successful sneak attack;
-- Takes one-half the additional damage dealt by a critical hit.
-
-Immunities (Ex): A gelatinous grizzly bear is immune to polymorphing and stunning.
-
-Saving Throw Bonuses (Ex): A gelatinous grizzly bear gains a +4 racial bonus on saves against mind-affecting effects, poison, sleep, and paralysis.
-
-Scent (Ex): A gelatinous grizzly bear can detect approaching enemies, sniff out hidden foes, and track by sense of smell.
-
-Skills: A gelatinous grizzly bear has a +4 racial bonus on Hide checks due to its translucent form.
+- Takes one-half the additional damage dealt by a critical
 
 CREATING A GELATINOUS CREATURE “Gelatinous creature” is an inherited template that can be added to any living creature except an ooze (hereafter referred to as the base creature). A gelatinous creature has all the base creature’s characteristics except as noted here.
 
@@ -6108,15 +6099,34 @@ Damage: Gelatinous creatures have slam attacks. If the base creature did not hav
 | Small | 1d4 | Colossal | 4d6 |
 | Medium-size | 1d6 |  |  |
 | Special<br>attack. If the gelatinous creature hits with any of its natural<br>attacks, it deals an additional amount of acid damage as set<br>out in the table below. | Attacks: A | gelatinous creature | gains an |
-| Size | Damage | Size | Damage |
-| Fine | — | Large | 1d6 |
-| Diminutive | 1 | Huge | 1d8 |
-| Tiny | 1d2 | Gargantuan | 2d4 |
-| Small | 1d3 | Colossal | 2d6 |
-| Medium-size | 1d4 |  |  |
-| Special<br>ing special qualities. | Qualities: Gelatinous | creatures gain | the follow- |
 
-Blindsight (Ex): The oozy substance of the creature’s body acts as a primitive sensory organ that can ascertain prey within 60 feet.
+| Damage | Size | Damage |
+| --- | --- | --- |
+| — | Large | 1d6 |
+| 1 | Huge | 1d8 |
+| 1d2 | Gargantuan | 2d4 |
+| 1d3 | Colossal | 2d6 |
+
+|  | Size |
+| --- | --- |
+| Immunities (Ex): A gelatinous grizzly bear is immune polymorphing and stunning. | Fine Diminutive Tiny |
+| Saving Throw Bonuses (Ex): A gelatinous grizzly bear a +4 racial bonus on saves against mind-affecting poison, sleep, and paralysis. | Small Medium-size |
+| Scent (Ex): A gelatinous grizzly bear can detect enemies, sniff out hidden foes, and track by of smell. | ing |
+| Skills: A gelatinous grizzly bear has a +4 racial bonus on checks due to its translucent form. | acts |
+
+hit.
+
+to
+
+gains effects,
+
+approaching sense
+
+Hide
+
+1d4
+
+Special Qualities: Gelatinous creatures gain the followspecial qualities. Blindsight (Ex): The oozy substance of the creature’s body as a primitive sensory organ that can ascertain prey within 60 feet.
 
 Resilient (Ex): Gelatinous creatures have less defined shapes than the normal creatures they resemble. As a result, it is more difficult to score crippling or killing blows against them. A gelatinous creature:
 
@@ -6534,44 +6544,48 @@ Combat
 
 Trample (Ex): As a standard action during its turn each round, a monstrous stag beetle can trample opponents at least one size category smeller than itself. This attack deals
 
+|  | Size | Minimum CR |
+| --- | --- | --- |
+| Breath Weapon (Su): A monstrous stag beetle can a 30-foot cone of fire for 2d8 points of fire damage half DC 16). Once it has used its breath weapon, it wait 2d4 rounds before it can do so again. | Small Medium-size Large Huge | 1 2 4 6 |
+| Vermin Traits: A monstrous stag beetle is immune to all effects (charms, compulsions, phantasms, and morale effects). It also has darkvision (60-foot | Gargantuan Colossal Charm (Sp): The | 8 10 for charm is Charisma, a |
+| Fire Subtype (Ex): A monstrous stag beetle is immune fire damage and takes a –10 penalty on saves against cold If a cold attack does not allow a saving throw, the takes double damage instead. A MONSTROUS BEAST is an inherited template that can be added to animal or vermin (here- referred to as the base A monstrous has all the base crea- characteristics except noted here. | successful Will save Challenge Rating functions like a charm Dice; range 30 feet). Petrifying Gaze gaze is Wisdom, effect, and the minimum | and the minimum ability is 1. This ability (caster level equal to Hit score for petrifying save negates the Rating to qualify for the ability is 5. Any creature within 30 feet that meets the mon- strous beast’s gaze turns to stone. Poison (Ex): The key |
+| Size and Type: The crea- type changes to magi- beast. |  | ability score for poison is Constitution, a suc- cessful Fortitude save |
+| Special Attacks: A mon- beast gains one spe- |  | negates the effect, and the minimum Chal- |
+
 2d8+9 points of bludgeoning damage. A trampled opponent can attempt either an attack of opportunity at a –4 penalty or a Reflex save (DC 19) for half damage.
 
-Breath Weapon (Su): A monstrous stag beetle can breathe a 30-foot cone of fire for 2d8 points of fire damage (Reflex half DC 16). Once it has used its breath weapon, it must wait 2d4 rounds before it can do so again.
+breathe (Reflex must
 
-Vermin Traits: A monstrous stag beetle is immune to all mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects). It also has darkvision (60-foot range).
+mind-affecting patterns, range).
 
-Fire Subtype (Ex): A monstrous stag beetle is immune to fire damage and takes a –10 penalty on saves against cold attacks. If a cold attack does not allow a saving throw, the creature takes double damage instead.
+to attacks. creature
 
-CREATING A MONSTROUS BEAST “Monstrous” is an inherited template that can be added to any animal or vermin (hereafter referred to as the base creature). A monstrous beast has all the base creature’s characteristics except as noted here.
+CREATING “Monstrous” any after creature). beast ture’s as
 
-Size and Type: The creature’s type changes to magical beast.
+ture’s cal
 
-Special Attacks: A monstrous beast gains one special attack chosen from those given below. Each ability specifies a key ability score modifier used to determine the DC of saving throws, the type of saving throw, and a minimum Challenge Rating. The base creature’s CR must be at least this high for the monstrous beast to take the associated special attack.
+strous cial attack chosen from those given below. Each ability specifies a key ability score modifier used to determine the DC of saving throws, the type of saving throw, and a minimum Challenge Rating. The base creature’s CR must be at least this high for the monstrous beast to take the associated special attack.
 
 Saving throws against the attack have a DC of 10 + 1/2 monstrous beast’s HD + key ability score modifier.
 
 Breath Weapon (Su): The key ability score for a breath weapon is Constitution, a successful Reflex save halves the damage, and the minimum CR to qualify for the ability depends on the base creature’s size, according to the table below. Once every 2d4 rounds, a monstrous beast can breathe a 30-foot cone of energy (choose from cold, fire, or sonic). If you choose cold or fire, the creature also gains the corresponding subtype as a special quality (see below). If you choose sonic, the creature is blind but gains the blindsight special quality (see below). Any creature hit by the breath weapon is allowed a Reflex save for half damage.
 
-| Size | Damage | Minimum CR |
-| --- | --- | --- |
+Damage
+
 | Fine | 1d4 | Any |
+| --- | --- | --- |
 | Diminutive | 1d6 | Any |
 | Tiny | 1d6 | Any |
-| Small | 1d8 | 1 |
-| Medium-size | 2d6 | 2 |
-| Large | 2d8 | 4 |
-| Huge | 3d6 | 6 |
-| Gargantuan | 6d6 | 8 |
-| Colossal | 10d6 | 10 |
-| Charm (Sp):<br>successful Will save negates the effect, and the minimum | The key ability | score for charm is Charisma, a |
 
-Challenge Rating to qualify for the ability is 1. This ability functions like a charm monster spell (caster level equal to Hit Dice; range 30 feet). Petrifying Gaze (Su): The key ability score for petrifying gaze is Wisdom, a successful Fortitude save negates the effect, and the minimum Challenge Rating to qualify for the ability is 5. Any creature within 30 feet that meets the monstrous beast’s gaze turns to stone.
-
-Poison (Ex): The key ability score for poison is Constitution, a successful Fortitude save negates the effect, and the minimum Challenge Rating to qualify for the ability is 3. Select one of the monstrous beast’s natural attacks to deliver an injury poison. The primary and secondary damage is the same (1d6 Str, Dex, or Wis, or 1d4 Con).
+lenge Rating to qualify for the ability is 3. Select one of the monstrous beast’s natural attacks to deliver an injury poison. The primary and secondary damage is the same (1d6 Str, Dex, or Wis, or 1d4 Con).
 
 Special
 
-Qualities: A monstrous beast gains one special quality chosen from those given below. If the creature has already selected a special attack that provides a specific special quality, it gains no additional ones. Blindsight (Ex): A monstrous beast can ascertain its surroundings by nonvisual means (mostly hearing and scent, but also by noticing vibrations and other environmental clues). This ability enables it to discern objects and creatures within 100 feet. A sonic breath weapon provides this special quality. Damage Reduction (Ex): A Small or smaller monstrous beast gains damage reduction 5/+1. A Medium-size to Huge creature gains damage reduction 10/+1. A Huge or larger creature gains damage reduction 15/+1.
+Qualities: A monstrous beast gains one special quality chosen from those given below. If the creature has already selected a special attack that provides a specific special quality, it gains no additional ones.
+
+Blindsight (Ex): A monstrous beast can ascertain its surroundings by nonvisual means (mostly hearing and scent, but also by noticing vibrations and other environmental clues). This ability enables it to discern objects and creatures within 100 feet. A sonic breath weapon provides this special quality.
+
+Damage Reduction (Ex): A Small or smaller monstrous beast gains damage reduction 5/+1. A Medium-size to Huge creature gains damage reduction 10/+1. A Huge or larger creature gains damage reduction 15/+1.
 
 Telepathy (Su): A monstrous beast can communicate telepathically with all creatures within 100 feet that have a language, and with all associated creatures. (For example, a monstrous cat can communicate with other felines.)
 
@@ -6664,17 +6678,7 @@ Limit on Additional Heads: The number of heads possible for a multiheaded creatu
 | Colossal | 29 |
 | Hit Dice: Each<br>creature’s total. | additional head adds 2 HD to the base |
 
-Attacks: A base creature with a bite, gore, or tongue attack gains one additional such attack for each additional head. This additional attack has the same attack bonus as its counterpart in the base creature. The base attack bonus increases for additional Hit Dice as appropriate for the creature’s type.
-
-Damage: The damage bonus for an extra natural attack gained by the addition of a head is the Strength modifier for a primary attack, or 1/2 the Strength modifier for a secondary attack.
-
-Special Attacks: If the base creature has a breath weapon, the extra heads also have breath weapons. All weapons activate on the same round but can aim in different directions. This rule also applies if the base creature has a spit, spray, ray, or cone attack, so long as that attack comes from the head. A multiheaded creature does not gain extra gaze attacks, fear auras, and the like for its additional heads. A multiheaded creature that can use weapons gains the Superior Two-Weapon Fighting or Superior Multiweapon Fighting ability (see below), as applicable. A multiheaded creature that has only natural attacks instead gains the Improved Multiattack feat as a bonus feat if it has any secondary attacks available at all, even if it does not have three or more natural weapons.
-
-Superior Two-Weapon Fighting or Superior Multiweapon Fighting (Ex): Because each head controls one arm (or analogous weapon-using limb), a multiheaded creature has no penalty on attack rolls for attacking with multiple weapons, and the number of attacks and the damage bonus for each weapon are calculated as though the weapon were held in a primary hand.
-
-AC: Natural armor bonus increases by +1 per additional head.
-
-Special Qualities: Multiheaded creatures have darkvision to a range of 90 feet. Having a redundant head makes a creature more able to survive otherwise lethal attacks.
+Attacks: A base creature with a bite, gore, or tongue attack gains one additional such attack for each additional head. This additional attack has the same attack bonus as its
 
 Thus, a vorpal blade would have to remove all heads to have its usual effect. Severing a head requires hitting the creature’s neck (same AC as creature) with a slashing weapon and dealing damage equal to the multiheaded creature’s original hit point total divided by the original number of heads. (The player must declare an attack against the neck just before making the attack roll.) The severed head dies, and a natural reflex seals the neck shut to prevent further blood loss. The creature can no longer attack with the severed head but takes no other penalties. A severed head cannot regrow naturally.
 
@@ -6688,31 +6692,44 @@ Organization: Solitary.
 
 Challenge Rating: The multiheaded creature’s Challenge Rating depends upon how many additional heads it has and on any head-based special attacks, as given on the table below.
 
-| Number of Additional Heads | CR Adjustment 1 |
+of Additional Heads CR Adjustment 1
+
+|  | Number |
 | --- | --- |
+| Damage: The damage bonus for an extra natural attack by the addition of a head is the Strength modifier for attack, or 1/2 the Strength modifier for a second- attack. | 8–10 11–15 16–20 21–25 |
+| Special Attacks: If the base creature has a breath the extra heads also have breath weapons. All activate on the same round but can aim in differ- directions. This rule also applies if the base creature has spray, ray, or cone attack, so long as that attack comes the head. A multiheaded creature does not gain extra attacks, fear auras, and the like for its additional heads. A multiheaded creature that can use weapons gains the Two-Weapon Fighting or Superior Multiweapon ability (see below), as applicable. A multiheaded that has only natural attacks instead gains the Multiattack feat as a bonus feat if it has any sec- attacks available at all, even if it does not have three more natural weapons. Superior Two-Weapon Fighting or Superior Multiweapon (Ex): Because each head controls one arm (or analo- weapon-using limb), a multiheaded creature has no on attack rolls for attacking with multiple weapons, the number of attacks and the damage bonus for each are calculated as though the weapon were held in a hand. | 26–29 1 Adjust special or adjustment on ture Number 1 2–4 5–7 8–10 11–15 16–20 21–25 26–29 1 Adjust head-based breath |
+| AC: Natural armor bonus increases by +1 per additional Lernaean, |  |
+| Special Qualities: Multiheaded creatures have dark- to a range of 90 feet. Having a redundant head makes | Some various |
+
+counterpart in the base creature. The base attack bonus increases for additional Hit Dice as appropriate for the creature’s type.
+
+gained a primary ary
+
+weapon, weapons ent a spit, from gaze
+
+Superior Fighting creature Improved ondary or
+
+Fighting gous penalty and weapon primary
+
+head.
+
+vision a creature more able to survive otherwise lethal attacks.
+
 | 1 | +2 |
+| --- | --- |
 | 2–4 | +3 |
 | 5–7 | +4 |
-| 8–10 | +5 |
-| 11–15 | +6 |
-| 16–20 | +7 |
-| 21–25 | +8 |
-| 26–29 | +9 |
+|  | +5 |
+|  | +6 |
+|  | +7 |
+|  | +8 |
+| the CR by an additional +1 for every head-based<br>attack of the base creature, such as a breath weapon<br>a gaze attack. | +9 |
 
-Level Adjustment: A multiheaded creature’s level adjustment depends on the number of heads it has, as given on the table below. These figures assume that the base creature has sufficient Intelligence to be a player character.
+Level Adjustment: A multiheaded creature’s level depends on the number of heads it has, as given the table below. These figures assume that the base creahas sufficient Intelligence to be a player character.
 
-| Number of Additional Heads | Level Adjustment 1 |
-| --- | --- |
-| 1 | +2 |
-| 2–4 | +3 |
-| 5–7 | +4 |
-| 8–10 | +5 |
-| 11–15 | +6 |
-| 16–20 | +7 |
-| 21–25 | +8 |
-| 26–29 | +9 |
+of Additional Heads Level Adjustment 1 +2 +3 +4 +5 +6 +7 +8 +9 the level adjustment by an additional +1 for every special attack of the base creature, such as a weapon or a gaze attack.
 
-Lernaean, Pyro, and Cryo Creatures Some multiheaded creatures have abilities similar to the various forms of hydras. The three different types each have a special ability, as detailed below.
+Pyro, and Cryo Creatures multiheaded creatures have abilities similar to the forms of hydras. The three different types each have a special ability, as detailed below.
 
 Lernaean Creatures These multiheaded creatures have bodies that are immune to attack (but see below). The only way to slay a Lernaean creature is to sever all its heads. However, each time a head is severed, two new heads spring from the stump in 1d4 rounds. A Lernaean creature may never have more than twice its original number of heads; any heads it gains beyond that number wither and die within a day.
 
@@ -6798,50 +6815,50 @@ An afflicted creature that dies shrivels away into sand and dust that blow away 
 
 Undead Traits: Immune to mind-affecting effects, poison, sleep, paralysis, stunning, and disease. Not subject to
 
-critical hits, subdual damage, ability damage, energy drain, or death from massive damage.
-
-Resistant to Blows (Ex): Physical attacks deal only half damage to mummified ogres. Apply this effect before damage reduction.
-
-Fire Vulnerability (Ex): A mummified ogre takes double damage from fire attacks unless a save is allowed for half damage. A successful save halves the damage, and a failure doubles it.
-
-CREATING A MUMMIFIED CREATURE “Mummified” is an acquired template that can be added to any corporeal animal, giant, or humanoid (referred to hereafter as the base creature). A mummified creature has all the base creature’s characteristics except as noted here.
-
-Size and Type: The creature’s type changes to undead.
-
-Hit Dice: All the creature’s Hit Dice become d12s.
-
-Speed: A mummified creature’s land speed decreases by 10 feet (to a minimum of 10 feet). The speeds corresponding to any other movement modes are unchanged.
-
-JJ
-
-AC: +8 natural armor bonus or the base creature’s natural armor bonus, whichever is higher.
-
-Attacks: A mummified creature gains a slam attack if it did not already have one.
-
-Damage: The base damage for a mummified creature’s slam attack depends on its size, as given on the table below. Use this value or the base damage for the base creature’s slam attack (if any), whichever is higher.
-
-| Size | Damage | Size | Damage |
+|  | Damage | Size | Damage |
 | --- | --- | --- | --- |
 | Fine | 1d2 | Large | 2d6 |
 | Diminutive | 1d3 | Huge | 2d8 |
-| Tiny | 1d4 | Gargantuan | 2d10 |
-| Small | 1d6 | Colossal | 4d8 |
-| Medium-size | 1d8 |  |  |
-| A mummified<br>(see below) with all of its natural weapons. | creature can | infect a foe with | mummy |
+|  | 1d4 | Gargantuan | 2d10 |
+|  | 1d6 | Colossal | 4d8 |
+| mummified creature can infect a foe with mummy rot<br>below) with all of its natural weapons. | 1d8 |  |  |
 
-Special Attacks: A mummified creature gains the two special attacks described below. Saves have a DC of 10 + 1/2 mummified creature’s HD + mummified creature’s Wis modifier unless otherwise noted.
+|  | Size |
+| --- | --- |
+| Resistant to Blows (Ex): Physical attacks deal only half to mummified ogres. Apply this effect before reduction. | Tiny Small Medium-size |
+| Fire Vulnerability (Ex): A mummified ogre takes damage from fire attacks unless a save is allowed for damage. A successful save halves the damage, and a fail- doubles it. A MUMMIFIED CREATURE is an acquired template that can be added to corporeal animal, giant, or humanoid (referred to here- as the base creature). A mummified creature has all the creature’s characteristics except as noted here. | A (see special mummified modifier the with |
+| Size and Type: The creature’s type changes to undead. |  |
+| Hit Dice: All the creature’s Hit Dice d12s. |  |
+| Speed: A mummified crea- land speed decreases 10 feet (to a mini- of 10 feet). The correspon- to any other modes unchanged. JJ |  |
+| AC: +8 natural bonus or the base creature’s natural armor bonus, is higher. | critical energy creature |
+| Attacks: A mummified creature gains a slam attack if it not already have one. | willing. |
+| Damage: The base damage for a mummified creature’s attack depends on its size, as given on the table below. | body |
 
-Despair (Su): At the mere sight of a mummified creature, the viewer must succeed on a Will save or be paralyzed with fear for 1d4 rounds. Whether or not the save is successful, that creature cannot be affected again by that mummy’s despair ability for one day.
+critical hits, subdual damage, ability damage, energy drain, or death from massive damage.
+
+damage damage
+
+double half ure
+
+CREATING “Mummified” any after base
+
+become
+
+ture’s by mum speeds ding movement are
+
+armor whichever
+
+did
+
+slam Use this value or the base damage for the base creature’s slam attack (if any), whichever is higher.
+
+Special Attacks: A mummified creature gains the two attacks described below. Saves have a DC of 10 + 1/2 creature’s HD + mummified creature’s Wis unless otherwise noted. Despair (Su): At the mere sight of a mummified creature, viewer must succeed on a Will save or be paralyzed fear for 1d4 rounds. Whether or not the save is successful, that creature cannot be affected again by that mummy’s despair ability for one day.
 
 Mummy Rot (Su): Any creature hit by any of a mummified creature’s natural weapons must succeed on a Fortitude save (DC 20) or contract mummy rot. The incubation period is 1 day, and the disease deals 1d6 points of Constitution damage. Because it is a supernatural disease, mummy rot continues until the victim reaches Constitution 0 (and dies) or receives a remove disease spell or similar magic (see Disease in Chapter 3 of the DUN- GEON MASTER’s Guide). An afflicted creature that dies shrivels away into sand and dust, blowing away into nothing at the first wind, unless both remove disease and raise dead are cast on the remains within 6 rounds.
 
 Special Qualities: A mummy gains the four special attacks described below.
 
-Undead Traits: A mummified creature is immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, necromantic effects, and any effect that requires a Fortitude save unless is also works on objects. It is not subject to critical hits, subdual damage, ability damage, ability drain, energy drain, or death from massive damage. A mummified creature cannot be raised, and resurrection works only if it is willing. The creature has darkvision (60-foot range).
-
-Damage Reduction (Ex): A mummified creature’s undead body is tough, giving it damage reduction 5/+1.
-
-Resistant to Blows (Ex): Physical attacks deal only half damage to mummies. Apply this effect before damage reduction.
+Undead Traits: A mummified creature is immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, necromantic effects, and any effect that requires a Fortitude save unless is also works on objects. It is not subject to hits, subdual damage, ability damage, ability drain, drain, or death from massive damage. A mummified cannot be raised, and resurrection works only if it is The creature has darkvision (60-foot range). Damage Reduction (Ex): A mummified creature’s undead is tough, giving it damage reduction 5/+1. Resistant to Blows (Ex): Physical attacks deal only half damage to mummies. Apply this effect before damage reduction.
 
 Fire Vulnerability (Ex): A mummified creature takes double damage from fire attacks unless a save for half damage is allowed. A successful save halves the damage, and a failure doubles it.
 
@@ -9236,62 +9253,47 @@ plane shift. The table indicates how the ability improves as the efreeti gains l
 
 Aberration Weird, spiderlike creatures, ettercaps are cunning but not particularly strong or intelligent. They are good at sneaking
 
-conditions of poor illumination. They retain the ability to Poison (Ex): The ettercap’s bite injects a poison that deals
+conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions. the indicated primary and secondary damage (DC 10 + 1/2
 
-conditions.
+- Skills: +4 racial bonus on Hide checks and Spot checks in ettercap’s HD from class levels + ettercap’s Con modifier). shadow.
+- Automatic Languages: Common. attacks that are natural weapons dealing the indicated
+- Favored Class: Ettercap. The best multiclassing choice for damage plus 1/2 Strength bonus. an ettercap is rogue, and ettercaps also make good monks. spin sticky webs suitable for combat. These work like nets (see Chapter 7 of the Player’s Handbook) and have the abili- Class Skills ties given in the Monster Manual ettercap description. Spin- The ettercap’s class skills (and the key ability for each skill) ning and throwing the web is a standard action. At first the are Climb (Str), Craft (Int), Hide (Dex), Listen (Wis), Pro- ettercap can use this ability only one time per day; at 5th, fession (Wis), and Spot (Wis). 7th, and 9th level this increases to two, four, and eight times per day. Class Features All of the following are class features of the ettercap mon- FIRE ELEMENTAL, LARGE ster class.
 
-distinguish color and detail under these
+|  | Elemental (Fire) |
+| --- | --- |
+| Weapon and Armor Proficiency: Ettercaps are not pro- with any weapons, armor, or shields. | These beings of sentient, animate fire are capable of incred- ible destruction, able to burn an entire village with a mini- |
+| Feats: An ettercap receives one feat at 1st level and one at 5th level. After 9th level it gains feats nor- according to its character level, as shown on Table 2–5: and Level-Dependent Benefits. | mum of effort. The fascination of fire and the strangeness of being an elemental creature are two strong attractions of this monster class, and a fire elemental player character can make a powerful fighter or even a respectable sorcerer, |
+| Bite: An ettercap has a bite attack that a natural weapon dealing the indi- | particularly if the character focuses on “ground-zero” |
 
-- Skills: +4 racial bonus on Hide checks and Spot shadow.
-- Automatic Languages: Common.
-- Favored Class: Ettercap. The best multiclassing the indicated primary and secondary damage (DC 10 + 1/2 checks in ettercap’s HD from class levels + ettercap’s Con modifier).
+ficient
 
-Claws: Starting at 2nd level, an ettercap has two claw attacks that are natural weapons dealing the indicated choice for damage plus 1/2 Strength bonus.
+another mally Experience
 
-make
+is cated damage plus Strength bonus. fire magic. When part of a
 
-an ettercap is rogue, and ettercaps also monks.
+Table A–15: The Ettercap JJ
 
-Class Skills The ettercap’s class skills (and the key ability for are Climb (Str), Craft (Int), Hide (Dex), Listen fession (Wis), and Spot (Wis).
+Hit Base Attack Fort Ref Will Skill Level Dice Bonus Save Save Save Points 1st 1d8 +0 +0 +0 +2 (2 + Int mod) × 4 1 Feat, +1 natural armor, bite 1d6, poison (1d4 Dex,
 
-Class Features All of the following are class features of the ettercap monster class.
+2nd 1d8 +0 +0 +0 +2 — 3rd 2d8 +1 +0 +0 +3 2 + Int mod 4th 2d8 +1 +0 +0 +3 — 5th 3d8 +2 +1 +1 +3 2 + Int mod 6th 3d8 +2 +1 +1 +3 — 7th 4d8 +3 +1 +1 +4 2 + Int mod 8th 4d8 +3 +1 +1 +4 — 9th 5d8 +3 +1 +1 +4 2 + Int mod
 
-Weapon and Armor Proficiency: Ettercaps are not proficient with any weapons, armor, or shields.
+Poison (Ex): The ettercap’s bite injects a poison that deals
 
-Feats: An ettercap receives one feat at 1st level and another one at 5th level. After 9th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Claws: Starting at 2nd level, an ettercap has two claw
 
-Bite: An ettercap has a bite attack that is a natural weapon dealing the indicated damage plus Strength bonus.
+Web (Ex): Beginning at 2nd level, ettercaps are able to
 
-Table A–15: The Ettercap good Web (Ex): Beginning at 2nd level, ettercaps are able to spin sticky webs suitable for combat. These work like nets (see Chapter 7 of the Player’s Handbook) and have the abilities given in the Monster Manual ettercap description. Spineach skill) ning and throwing the web is a standard action. At first the (Wis), Pro- ettercap can use this ability only one time per day; at 5th, 7th, and 9th level this increases to two, four, and eight times per day.
-
-|  | Hit | Base Attack | Fort | Ref | Will |
-| --- | --- | --- | --- | --- | --- |
-| Level | Dice | Bonus | Save | Save | Save |
-| 1st | 1d8 | +0 | +0 | +0 | +2 |
-| 2nd | 1d8 | +0 | +0 | +0 | +2 |
-| 3rd | 2d8 | +1 | +0 | +0 | +3 |
-| 4th | 2d8 | +1 | +0 | +0 | +3 |
-| 5th | 3d8 | +2 | +1 | +1 | +3 |
-| 6th | 3d8 | +2 | +1 | +1 | +3 |
-| 7th | 4d8 | +3 | +1 | +1 | +4 |
-| 8th | 4d8 | +3 | +1 | +1 | +4 |
-| 9th | 5d8 | +3 | +1 | +1 | +4 |
-
-FIRE ELEMENTAL, LARGE Elemental (Fire) These beings of sentient, animate fire are capable of incredible destruction, able to burn an entire village with a minimum of effort. The fascination of fire and the strangeness of being an elemental creature are two strong attractions of this monster class, and a fire elemental player character can make a powerful fighter or even a respectable sorcerer, particularly if the character focuses on “ground-zero” fire magic. When part of a
-
-JJ Skill Points CR Special (2 + Int mod) × 4 1 Feat, +1 natural armor, bite 1d6, poison (1d4 Dex,
+CR Special
 
 1d4 Dex)
 
-| — | 1 Web 1/day, 2 claws 1d3 |
-| --- | --- |
-| 2 + Int mod | 2 +2 Con |
-| — | 2 Web 2/day, +2 Wis |
-| 2 + Int mod | 3 Feat, bite 1d8, poison (1d6 Dex, 1d6 Dex) |
-| — | 3 +2 Dex |
-| 2 + Int mod | 3 Web 4/day |
-| — | 4 +2 Wis, poison (1d6 Dex, 2d6 Dex) |
-| 2 + Int mod | 4 Web 8/day |
+1 Web 1/day, 2 claws 1d3 2 +2 Con
+
+2 Web 2/day, +2 Wis
+
+3 Feat, bite 1d8, poison (1d6 Dex, 1d6 Dex) 3 +2 Dex 3 Web 4/day 4 +2 Wis, poison (1d6 Dex, 2d6 Dex)
+
+4 Web 8/day
 
 group that does not mind some reckless action and collat- Class Features eral damage, a fire elemental can be a valuable party member. The fire elemental class begins with a Small elemental that eventually progresses to Large size. Weapon and Armor Proficiency: Fire elementals are Creating the fire elemental monster class is centered on the creature’s attack ability. While its slam does a respectable amount of damage, it is the additional fire damage and potential for igniting the target that really make the elemental’s attacks dangerous. The fire elemental also has favorable ability score modifiers that must accrue over several levels, and at the highest levels in the class it gains enough damage reduction to negate most attacks Slam: The elemental has a slam attack that is a natural from weak creatures.
 
@@ -10064,19 +10066,25 @@ Table A–28: The Hound Archon
 | 10th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 4 Immunities (electricity, petrification), +9 natural armor |
 | 11th | 6d8 | +6/+1 | +5 | +5 | +5 | — | 4 +2 Str, magic circle against evil, teleport without error |
 
-Weapon and Armor Proficiency: Hound archons are proficient with all simple and martial weapons, but not with armor or shields.
+Weapon : Hound archons are proficient with all simple and martial weapons, but not with armor or shields.
 
-Feats: A hound archon receives one feat at 1st level and additional ones at 3rd and 9th level. After 11th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+|  | and Armor Proficiency |
+| --- | --- |
+| Feats: A ones After normally its character on Table and Benefits. | hound archon receives one feat at 1st level and at 3rd and 9th 11th level it gains according level, as 2–5: Ex- Level-De- |
+| Bite: The has a that is weapon indicated Strength | hound ar- bite at- a natu- dealing damage bonus. |
+| Slams: Beginning level, the gains that are dealing plus | at hound ar- two slam at- natural weap- the indicated 1/2 Strength |
+| Spell-Like At will— flame, evil, and The archon’s level to its from | Abili- aid, de- mes- is Hit class |
+| Tongues (Su): at | 4th |
 
-Bite: The hound archon has a bite attack that is a natural weapon dealing the indicated damage plus Strength bonus.
+additional level. feats to shown perience pendent
 
-Slams: Beginning at 3rd level, the hound archon gains two slam attacks that are natural weapons dealing the indicated damage plus 1/2 Strength bonus.
+chon tack ral the plus
 
-Spell-Like Abilities: At will—aid, continual flame, detect evil, and message. The archon’s caster level is equal to its Hit Dice from class levels.
+3rd chon tacks ons damage bonus.
 
-Tongues (Su): Beginning at 4th level, a hound archon can speak with any creature that has a language. The hound archon’s caster level for this effect is its Hit Dice from hound archon class levels + 8. This ability is always active unless the hound archon chooses to disable it as a free action. The effect can be dispelled, but the hound archon can create it again on its next turn as a free action.
+ties: continual tect sage. caster equal Dice levels.
 
-Aura of Menace
+Beginning level, a hound archon can speak with any creature that has a language. The hound archon’s caster level for this effect is its Hit Dice from hound archon class levels + 8. This ability is always active unless the hound archon chooses to disable it as a free action. The effect can be dispelled, but the hound archon can create it again on its next turn as a free action. Aura of Menace
 
 (Su): A hound archonof 7th level or higher is surrounded by a 20-foot aura.
 
@@ -10508,26 +10516,30 @@ Weapon and Armor Proficiency: Magmins are not proficient with any weapons, armor
 
 mod
 
-Feats: A magmin receives one feat at 1st level. After 6th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Feats: A magmin receives one feat at 1st level. After 6th level it gains feats normally according to its character level, MEDUSA
 
-Fire Subtype (Ex): A magmin is immune to fire damage and takes a –10 penalty on saves against cold attacks. If a cold attack does not allow a saving throw, the creature takes double damage instead.
+|  | Monstrous Humanoid |
+| --- | --- |
+| Fire Subtype (Ex): A magmin is immune to fire damage takes a –10 penalty on saves against cold attacks. If a attack does not allow a saving throw, the creature takes damage instead. | film, the idea of a creature that can turn a human into unmoving stone with a glance is terrifying. What if a player character could threaten the denizens of a dungeon or the enemy within a foreign keep with a petrifying counte- |
+| Burning Touch: The magmin has a burning touch attack is a natural weapon dealing the indicated damage. If magmin uses a metal weapon, it adds half its burning damage to the weapon damage. | nance? The troubling side of playing a medusa character is that unless the medusa’s face is concealed (in which case the medusa suffers from all the consequences of blindness), its allies risk becoming realistic sculptures. |
+| Fiery Aura (Ex): Anyone within a certain distance from of 2nd level or higher must succeed on a Forti- save (DC 10 + 1/2 magmin’s HD from class levels + Con modifier) or take the indicated damage from intense heat. The radius of the emanation increases 5 feet at 2nd level to 30 feet at 6th level. | The important question in building the medusa monster class is where to place its petrifying gaze. Since it is the most important feature of the class, and the most likely to present game balance concerns to a Dungeon Master, the gaze lies close to the top of the range. At lower levels, the medusa must make do with ability score increases, natural armor, |
+| Combustion (Ex): Starting at 3rd level, a magmin gains ability. Anyone it hits with its burning touch must suc- on a Reflex save (DC 10 + 1/2 magmin’s HD from class + magmin’s Con modifier) or take additional fire equal to the magmin’s burning touch damage as ignite or armor becomes searing hot. The damage for another 1d4+2 rounds after the magmin’s last attack. Magmins can also ignite flammable mate- with a touch. Attacks from a magmin with a weapon do cause the target to combust. Racial | and poisonous snakes. The snakes deal Strength damage, a relatively weak poison that doesn’t upset game balance. At higher levels, the medusa’s poison grows in efficiency, even- tually becoming powerful enough to debilitate a strong war- rior with a single snakes attack. Eventually, the monster class at its highest level offers the medusa the power to con- trol its gaze attacks so it strikes down foes, not friends. Traits • Starting Ability Score Adjustments: +2 Dex, +2 Cha. |
+| Melt Weapons (Ex): Any metal weapon that strikes a must succeed on a | Medusas are quick and have a strong sense of self. • Speed: Medusa land speed is 30 feet. |
 
-Burning Touch: The magmin has a burning touch attack that is a natural weapon dealing the indicated damage. If the magmin uses a metal weapon, it adds half its burning touch damage to the weapon damage.
+as shown on Table 2–5: Experience and Level-Dependent Benefits.
 
-Fiery Aura (Ex): Anyone within a certain distance from a magmin of 2nd level or higher must succeed on a Fortitude save (DC 10 + 1/2 magmin’s HD from class levels + magmin’s Con modifier) or take the indicated damage from the intense heat. The radius of the emanation increases from 5 feet at 2nd level to 30 feet at 6th level.
+and cold double
 
-Combustion (Ex): Starting at 3rd level, a magmin gains this ability. Anyone it hits with its burning touch must succeed on a Reflex save (DC 10 + 1/2 magmin’s HD from class levels + magmin’s Con modifier) or take additional fire damage equal to the magmin’s burning touch damage as clothes ignite or armor becomes searing hot. The damage continues for another 1d4+2 rounds after the magmin’s last successful attack. Magmins can also ignite flammable materials with a touch. Attacks from a magmin with a weapon do not cause the target to combust.
+that the touch
 
-Melt Weapons (Ex): Any metal weapon that strikes a magmin must succeed on a Fortitude save (DC 10 + 1/2 magmin’s HD from class levels + magmin’s Con modifier) or melt away into slag.
+a magmin tude magmin’s the from
 
-MEDUSA Monstrous Humanoid Whether the image of this snake-haired being emerges from literary description, the imagination, or from a fantasy film, the idea of a creature that can turn a human into unmoving stone with a glance is terrifying. What if a player character could threaten the denizens of a dungeon or the enemy within a foreign keep with a petrifying countenance? The troubling side of playing a medusa character is that unless the medusa’s face is concealed (in which case the medusa suffers from all the consequences of blindness), its allies risk becoming realistic sculptures.
+this ceed levels damage clothes continues successful rials not
 
-The important question in building the medusa monster class is where to place its petrifying gaze. Since it is the most important feature of the class, and the most likely to present game balance concerns to a Dungeon Master, the gaze lies close to the top of the range. At lower levels, the medusa must make do with ability score increases, natural armor, and poisonous snakes. The snakes deal Strength damage, a relatively weak poison that doesn’t upset game balance. At higher levels, the medusa’s poison grows in efficiency, eventually becoming powerful enough to debilitate a strong warrior with a single snakes attack. Eventually, the monster class at its highest level offers the medusa the power to control its gaze attacks so it strikes down foes, not friends.
+magmin Fortitude save (DC 10 + 1/2 magmin’s HD from class levels + magmin’s Con modifier) or melt away into slag.
 
-Racial Traits
+Whether the image of this snake-haired being emerges from literary description, the imagination, or from a fantasy
 
-- Starting Ability Score Adjustments: +2 Dex, +2 Cha. Medusas are quick and have a strong sense of self.
-- Speed: Medusa land speed is 30 feet.
 - Darkvision: Medusas can see in the dark up to 60 feet.
 - Automatic Languages: Common.
 - Favored Class: Medusa. The best multiclassing choice for a medusa is fighter, but its high Charisma and gaze attack make it better suited for some class that does not put the character on the front line of the war, such as bard or sorcerer.
@@ -10893,33 +10905,7 @@ Table A–40: The Pixie
 
 Class Skills The pixie’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Craft (Int), Escape Artist (Dex), Heal (Wis), Hide (Dex), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Search (Int), Sense Motive (Wis), and Spot (Wis).
 
-Class Features All of the following are class features of the pixie monster class.
-
-Weapon and Armor Proficiency: Pixies are proficient with all simple weapons, with the short sword, and with the composite longbow, but not with armor or shields.
-
-Feats: A pixie receives one feat at 1st level. It gains Dodge as a bonus feat at 2nd level. After 5th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
-
-Lesser Pixie Powers (Sp): A pixie can use the following spell-like abilities once per day: dancing lights, detect chaos, detect good, detect evil, detect law, entangle, and invisibil- Table A–41: The Rakshasa
-
-|  | Hit | Base Attack Fort Ref Will Skill |
-| --- | --- | --- |
-| Level | Dice | Bonus Save Save Save Points |
-| 1st | 1d8 | +1 +2 +2 +2 (8 + Int mod) |
-
-| 2nd | 1d8 | +1 | +2 | +2 | +2 | — |
-| --- | --- | --- | --- | --- | --- | --- |
-| 3rd | 2d8 | +2 | +3 | +3 | +3 | 8 + Int mod |
-| 4th | 2d8 | +2 | +3 | +3 | +3 | — |
-| 5th | 3d8 | +3 | +3 | +3 | +3 | 8 + Int mod |
-| 6th | 3d8 | +3 | +3 | +3 | +3 | — |
-| 7th | 4d8 | +4 | +4 | +4 | +4 | 8 + Int mod |
-| 8th | 4d8 | +4 | +4 | +4 | +4 | — |
-| 9th | 5d8 | +5 | +4 | +4 | +4 | 8 + Int mod |
-| 10th | 5d8 | +5 | +4 | +4 | +4 | — |
-| 11th | 6d8 | +6/+1 | +5 | +5 | +5 | 8 + Int mod |
-| 12th | 6d8 | +6/+1 | +5 | +5 | +5 | — |
-| 13th | 7d8 | +7/+2 | +5 | +5 | +5 | 8 + Int mod |
-| 14th | 7d8 | +7/+2 | +5 | +5 | +5 | — |
+Class Features
 
 CR Special × 4 1 Feat, lesser pixie powers 1/day
 
@@ -10952,9 +10938,45 @@ Craft Special Arrows: Upon reaching 4th level, a pixie can craft pixie sleep arr
 
 Greater Pixie Powers (Sp): At 5th level, a pixie can use confusion (by touch), permanent image (visual and auditory elements only), and polymorph self once per day. A pixie with a Charisma of at least 20 can also use Otto’s irresistible dance once per day.
 
-RAKSHASA Outsider (Evil, Lawful) Said to be the very embodiment of evil, rakshasas are malevolent and manipulative. They are the masterminds of evil plots, the leaders of horrible cults, capable of using magic but naturally resistant to it. Rakshasas are good choices for players who want to play leaders with some magical ability and the ability to ignore most of the spells of enemy casters.
+RAKSHASA
 
-While its ability score increases are significant, a rakshasa’s gifts stem from magic. Its sorcerer abilities progress about half as fast as those of a true sorcerer, but its superior base attack bonus, saving throws, and damage reduction make up for that. The class’s most significant ability is its
+|  | Outsider (Evil, Lawful) |
+| --- | --- |
+| Weapon and Armor Proficiency: Pixies are proficient all simple weapons, with the short sword, and with the longbow, but not with armor or shields. | evil plots, the leaders of horrible cults, capable of using magic but naturally resistant to it. Rakshasas are good choices for players who want to play leaders with some |
+| Feats: A pixie receives one feat at 1st level. It gains as a bonus feat at 2nd level. After 5th level it gains normally according to its character level, as shown on 2–5: Experience and Level-Dependent Benefits. | magical ability and the ability to ignore most of the spells of enemy casters. While its ability score increases are significant, a rak- shasa’s gifts stem from magic. Its sorcerer abilities progress |
+| Lesser Pixie Powers (Sp): A pixie can use the follow- spell-like abilities once per day: dancing lights, detect | about half as fast as those of a true sorcerer, but its superior base attack bonus, saving throws, and damage reduction |
+
+All of the following are class features of the class.
+
+with composite
+
+Dodge feats Table
+
+ing chaos, detect good, detect evil, detect law, entangle, Table A–41: The Rakshasa
+
+|  | Hit | Base Attack Fort Ref |
+| --- | --- | --- |
+| Level | Dice | Bonus Save Save Save |
+| 1st | 1d8 | +1 +2 +2 |
+
+| 2nd | 1d8 | +1 | +2 | +2 |
+| --- | --- | --- | --- | --- |
+| 3rd | 2d8 | +2 | +3 | +3 |
+| 4th | 2d8 | +2 | +3 | +3 |
+| 5th | 3d8 | +3 | +3 | +3 |
+| 6th | 3d8 | +3 | +3 | +3 |
+| 7th | 4d8 | +4 | +4 | +4 |
+| 8th | 4d8 | +4 | +4 | +4 |
+| 9th | 5d8 | +5 | +4 | +4 |
+| 10th | 5d8 | +5 | +4 | +4 |
+| 11th | 6d8 | +6/+1 | +5 | +5 |
+| 12th | 6d8 | +6/+1 | +5 | +5 |
+| 13th | 7d8 | +7/+2 | +5 | +5 |
+| 14th | 7d8 | +7/+2 | +5 | +5 |
+
+Said to be the very embodiment of evil, rakshasas are malevolent and manipulative. They are the masterminds of
+
+make up for that. The class’s most significant ability is its
 
 | CR | Special |
 | --- | --- |
@@ -10972,6 +10994,30 @@ While its ability score increases are significant, a rakshasa’s gifts stem fro
 | 8 | +2 Con, spell immunity (6th) |
 | 8 | +2 Cha, spell immunity (7th) |
 | 9 | DR 15/+3, spell immunity (8th) |
+
+pixie monster
+
+and invisibil-
+
+| Will | Skill |
+| --- | --- |
+|  | Points |
+| +2 | (8 + Int mod) |
+
+| +2 | — |
+| --- | --- |
+| +3 | 8 + Int mod |
+| +3 | — |
+| +3 | 8 + Int mod |
+| +3 | — |
+| +4 | 8 + Int mod |
+| +4 | — |
+| +4 | 8 + Int mod |
+| +4 | — |
+| +5 | 8 + Int mod |
+| +5 | — |
+| +5 | 8 + Int mod |
+| +5 | — |
 
 immunity to most spells, which starts out at very low power but climbs rapidly in the highest levels of the class.
 
@@ -11322,13 +11368,27 @@ Class Skills The succubus’s class skills (and the key ability for each skill) 
 
 Class Features All of the following are class features of the succubus monster class.
 
-Weapon and Armor Proficiency: Succubi are proficient with all simple and martial weapons but not with armor or shields.
+Weapon and Armor Proficiency: Succubi are proficient with all simple and martial weapons but not with able it as a free action. The effect can be dispelled, but the succubus can create it again on its next turn as a free action.
 
-Feats: A succubus receives one feat at 1st level and additional ones at 4th and 10th level. After 12th level it gains feats normally according to its character level, as shown on Table 2–5: Experience and Level-Dependent Benefits.
+Lesser Succubus Powers (Sp): At 2nd level, a succubus can use the following spell-like abilities once per day: clairaudience/clairvoyance, darkness, desecrate, detect good, detect thoughts, doom, and suggestion. At 4th level it can use them three times per day, and at 6th level and higher it can use them at will. A succubus’s caster level for all spell-like abilities is equal to its class level.
 
-Claws: A succubus has two claw attacks that are natural weapons dealing the indicated damage plus Strength bonus.
+Succubus Powers (Sp): Beginning at 8th level, a succubus can use unholy blight once per day. In addition, it can use charm monster, ethereal jaunt (self plus 50 pounds of objects only), and teleport without error (self plus 50 pounds of objects only) once per day at 8th level, three times per day at 10th level, and at will when the succubus attains 12th level. A succubus’s caster level for all spell-like abilities is equal to its class level.
 
-Telepathy (Su): At 2nd level, a succubus gains telepathy. It may communicate telepathically with any creature within 100 feet that has a language.
+TREANT
+
+|  | Plant |
+| --- | --- |
+| Feats: A succubus receives one feat at 1st level and addi- ones at 4th and 10th level. After 12th level it gains normally according to its character level, as shown on 2–5: Experience and Level-Dependent Benefits. | world are the treants, powerful and wise woodfolk that guard their homes against invaders and natural catastro- phes. Tall and strong like mighty oaks, treants have been known to lead normal trees away from fires and rearrange |
+| Claws: A succubus has two claw attacks that are natural dealing the indicated damage plus Strength bonus. | trees to confuse greedy woodcutters on forest paths. Treants are good choices for players who like nature-oriented char- |
+| Telepathy (Su): At 2nd level, a succubus gains telepathy. may communicate telepathically with any creature | acters but want something stranger and tougher than usual. Treants have great physical power, so their level adjust- |
+
+armor or shields.
+
+tional feats Table
+
+weapons
+
+It within 100 feet that has a language.
 
 Spell Resistance (Ex): A succubus has spell resistance equal to 6 + its HD from class levels.
 
@@ -11338,22 +11398,27 @@ Energy Drain (Su): The Fortitude save to remove the negative level has a DC of 1
 
 Tongues (Su): A succubus can speak with any creature that has a language. The succubus’s caster level for this effect is its Hit Dice from succubus class levels × 2. This ability is always active unless the succubus chooses to dis-
 
-Table A–47: The Treant able it as a free action. The effect can be dispelled, but the succubus can create it again on its next turn as a free action.
+Table A–47: The Treant
 
-|  | Hit | Base Attack Fort Ref Will Skill |
-| --- | --- | --- |
-| Level | Dice | Bonus Save Save Save Points |
-| 1st | 1d8 | +0 +2 +0 +0 (2 + Int mod) |
-
-| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int |
+|  | Hit | Base Attack | Fort | Ref | Will | Skill |
 | --- | --- | --- | --- | --- | --- | --- |
+| Level | Dice | Bonus | Save | Save | Save | Points |
+| 1st | 1d8 | +0 | +2 | +0 | +0 | (2 + Int mod) |
+| 2nd | 2d8 | +1 | +3 | +0 | +0 | 2 + Int mod |
 | 3rd | 2d8 | +1 | +3 | +0 | +0 | — |
+| 4th | 3d8 | +2 | +3 | +1 | +1 | 2 + Int mod |
+| 5th | 3d8 | +2 | +3 | +1 | +1 | — |
+| 6th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int mod |
+| 7th | 4d8 | +3 | +4 | +1 | +1 | — |
+| 8th | 5d8 | +3 | +4 | +1 | +1 | 2 + Int mod |
+| 9th | 5d8 | +3 | +4 | +1 | +1 | — |
+| 10th | 6d8 | +4 | +5 | +2 | +2 | 2 + Int mod |
+| 11th | 6d8 | +4 | +5 | +2 | +2 | — |
+| 12th | 7d8 | +5 | +5 | +2 | +2 | 2 + Int mod |
 
-Lesser Succubus Powers (Sp): At 2nd level, a succubus can use the following spell-like abilities once per day: clairaudience/clairvoyance, darkness, desecrate, detect good, detect thoughts, doom, and suggestion. At 4th level it can use them three times per day, and at 6th level and higher it can use them at will. A succubus’s caster level for all spell-like abilities is equal to its class level.
+Scattered among the ancient trees of the great forests of the
 
-Succubus Powers (Sp): Beginning at 8th level, a succubus can use unholy blight once per day. In addition, it can use charm monster, ethereal jaunt (self plus 50 pounds of objects only), and teleport without error (self plus 50 pounds of objects only) once per day at 8th level, three times per day at 10th level, and at will when the succubus attains 12th level. A succubus’s caster level for all spell-like abilities is equal to its class level.
-
-TREANT Plant Scattered among the ancient trees of the great forests of the world are the treants, powerful and wise woodfolk that guard their homes against invaders and natural catastrophes. Tall and strong like mighty oaks, treants have been known to lead normal trees away from fires and rearrange trees to confuse greedy woodcutters on forest paths. Treants are good choices for players who like nature-oriented characters but want something stranger and tougher than usual. Treants have great physical power, so their level adjustment is +5, for a total ECL of 12. This gives the class plenty of space to handle the treant’s two size increases and all of its ability score modifiers. Although young treants are flexible like saplings and have a Dexterity bonus, over time they grow so large and their bark becomes so thick and tough that they have a net Dexterity penalty. However, their great Strength and Constitution make up for this unusual progression.
+ment is +5, for a total ECL of 12. This gives the class plenty of space to handle the treant’s two size increases and all of its ability score modifiers. Although young treants are flexible like saplings and have a Dexterity bonus, over time they grow so large and their bark becomes so thick and tough that they have a net Dexterity penalty. However, their great Strength and Constitution make up for this unusual progression.
 
 Racial Traits
 
@@ -11361,56 +11426,52 @@ Racial Traits
 
 CR Special × 4 1 Feat, +4 natural armor
 
-| 1 | +2 Str, +2 Con |
-| --- | --- |
-| 2 | +2 Str, +2 Con |
-
-mod
-
-| 4th | 3d8 | +2 | +3 | +1 | +1 | 2 + Int |
-| --- | --- | --- | --- | --- | --- | --- |
-| 5th | 3d8 | +2 | +3 | +1 | +1 | — |
-
-| 2 | Feat, +6 natural armor, +2 Str, +2 Wis |
-| --- | --- |
-| 3 | +2 Str, +2 Con, +8 natural armor, feat |
-
-mod
-
-| 6th | 4d8 | +3 | +4 | +1 | +1 | 2 + Int |
-| --- | --- | --- | --- | --- | --- | --- |
-| 7th | 4d8 | +3 | +4 | +1 | +1 | — |
-
-| 3 | Large size (face 10 ft.), reach 10 ft.,<br>fire vulnerability, +2 Str, –2 Dex |
-| --- | --- |
-| 4 | Trample (Small), double damage against objects |
-| 5 | Animate trees (1), +2 Str, +2 Cha, DR 5/slashing |
-
-mod
-
-| 8th | 5d8 | +3 | +4 | +1 | +1 | 2 + Int |
-| --- | --- | --- | --- | --- | --- | --- |
-| 9th | 5d8 | +3 | +4 | +1 | +1 | — |
-
-mod
-
-| 10th | 6d8 | +4 | +5 | +2 | +2 | 2 + Int |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11th | 6d8 | +4 | +5 | +2 | +2 | — |
-
-5 +10 natural armor, +2 Str, +2 Wis
-
-| 6 | Feat, +2 Str, +2 Con |
-| --- | --- |
-| 7 | Animate trees (2), +2 Con, +13 natural armor |
-
-mod
-
-mod
-
-12th 7d8 +5 +5 +2 +2 2 + Int
-
-8 Huge size (face 15 ft.), reach 15 ft., +2 Str, –2 Dex, trample (Medium-size), DR 10/slashing
+<table>
+<tr>
+<td>1</td>
+<td>+2 Str, +2 Con</td>
+</tr>
+<tr>
+<td>2</td>
+<td>+2 Str, +2 Con</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Feat, +6 natural armor, +2 Str, +2 Wis</td>
+</tr>
+<tr>
+<td>3</td>
+<td>+2 Str, +2 Con, +8 natural armor, feat</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Large size (face 10 ft.), reach 10 ft.,<br>fire vulnerability, +2 Str, –2 Dex</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Trample (Small), double damage against objects</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Animate trees (1), +2 Str, +2 Cha, DR 5/slashing</td>
+</tr>
+<tr>
+<td>5</td>
+<td>+10 natural armor, +2 Str, +2 Wis</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Feat, +2 Str, +2 Con</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Animate trees (2), +2 Con, +13 natural armor</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Huge size (face 15 ft.), reach 15 ft., +2 Str,<br>–2 Dex, trample (Medium-size), DR 10/slashing</td>
+</tr>
+</table>
 
 - Plant: Treants are immune to mind-affecting effects, poison, sleep, paralysis, stunning, and polymorphing. They are not subject to critical hits.
 - Speed: Treant land speed is 30 feet.
@@ -13702,29 +13763,19 @@ Laika was the first dog to orbit the Earth, and her name meant “barker” in R
 
 We can just fill in the information we’ve already decided on in the appropriate spots in our stat block, modifying them for ability scores and other factors as needed. Where a new decision must be made, I’ll lay out the available options and then explain my selection.
 
-Medium-Size Humanoid As a humanoid with an Intelligence score of 8, the
+Medium-Size As a humanoid with an Intelligence score of 8, the
 
-Hit Dice: 1d8+1 (5 hp)
+|  | Humanoid |
+| --- | --- |
+| Hit Dice: 1d8+1 Humanoids want a laika to choose to trade the same benefits | (5 hp) use d8 Hit Dice, so that’s already settled. I have a single racial Hit Die, so that it can that in for a class level, thus gaining all that a character would get at 1st level. |
+| Initiative: +0 |  |
+| Speed: 30 ft. |  |
+| AC: 12 (+2 leather I assigned typical mined their AC leather armor penalty, and Silently checks. | armor, +0 Dexterity) equipment to laikas, then deter- from that and their Dexterity. I chose because it has no armor proficiency no hunter wants a penalty on Move |
+| Attacks: Bite composite longbow | +0 melee, or short sword +0 melee, or +0 ranged |
+| Damage: Bite longbow 1d8/x3 A humanoid gression as a cleric, The laika’s bite humanoid, and Face/Reach: 5 | 1d4, shortsword 1d6/19–20, composite has the same base attack bonus pro- so a 1-HD humanoid has a +0 BAB. damage is standard for a Medium-size its weapons are those of a hunter. ft. by 5 ft./5 ft. |
+| Special Qualities: As much as | Laika traits I would love to give laikas the scent special |
 
-Humanoids use d8 Hit Dice, so that’s already settled. I want a laika to have a single racial Hit Die, so that it can choose to trade that in for a class level, thus gaining all the same benefits that a character would get at 1st level.
-
-Initiative: +0
-
-Speed: 30 ft.
-
-AC: 12 (+2 leather armor, +0 Dexterity)
-
-I assigned typical equipment to laikas, then determined their AC from that and their Dexterity. I chose leather armor because it has no armor proficiency A laika is entitled to one feat, and I chose Alertness. I penalty, and no hunter wants a penalty on Move Silently checks. The rest of the stat block is meaningless for char-
-
-Attacks: Bite +0 melee, or short sword +0 melee, or composite longbow +0 ranged
-
-Damage: Bite 1d4, shortsword 1d6/19–20, composite longbow 1d8/x3
-
-A humanoid has the same base attack bonus progression as a cleric, so a 1-HD humanoid has a +0 BAB. The laika’s bite damage is standard for a Medium-size humanoid, and its weapons are those of a hunter. Face/Reach: 5 ft. by 5 ft./5 ft.
-
-Special Qualities: Laika traits
-
-As much as I would love to give laikas the scent special quality, doing so would mean that a 1st-level laika character could detect and possibly pinpoint invisible creatures. Such an advantage would certainly be worth a level adjustment. I could go back and change the race’s size to Small, but even a normal wolf is Medium-size, and a Small doglike humanoid seems sillier than I had in mind. See Laika Traits, below, for what I do want to give them.
+quality, doing so would mean that a 1st-level laika character could detect and possibly pinpoint invisible creatures. Such an advantage would certainly be worth a level adjustment. I could go back and change the race’s size to Small, but even a normal wolf is Medium-size, and a Small doglike humanoid seems sillier than I had in mind. See Laika Traits, below, for what I do want to give them.
 
 Saves: Fort +3, Ref +0, Will +0
 
@@ -13740,9 +13791,7 @@ laika is entitled to 4 skill points. First I chose the class skills that I figur
 
 Feats: Alertness, Track (B).
 
-also gave it Track as a bonus feat, since it’s a hunting race.
-
-acters, but I’ve included it here for the sake of completeness. To create this section, I copied the information from the wolf entry in the Monster Manual but improved the treasure to Standard (reasonable for a humanoid) and set the advancement to “By character class.”
+A laika is entitled to one feat, and I chose Alertness. I also gave it Track as a bonus feat, since it’s a hunting race. The rest of the stat block is meaningless for characters, but I’ve included it here for the sake of completeness. To create this section, I copied the information from the wolf entry in the Monster Manual but improved the treasure to Standard (reasonable for a humanoid) and set the advancement to “By character class.”
 
 Climate/Terrain: Any forest, hills, plains, and mountains
 
@@ -13927,5 +13976,3 @@ lific game designer, having worked on the Dungeons & Dragons game, the d20 MODER
 [^p17-2]: This template changes the base creature’s type to the type indicated.
 [^p32-1]: This feat description is given in the Monster Manual. It is noted
 [^p112-1]: Tall creatures are those that are taller than they are long or wide. Long creatures are as long or longer, or as wide or wider, than they are tall.
-[^p125-1]: Adjust the CR by an additional +1 for every head-based special attack of the base creature, such as a breath weapon or a gaze attack.
-[^p125-1-2]: Adjust the level adjustment by an additional +1 for every head-based special attack of the base creature, such as a breath weapon or a gaze attack.
