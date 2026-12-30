@@ -114,6 +114,28 @@ def test_edges_between_and_row_pitch():
     assert frames.first_edge_below(86.0, 80.0, 200.0) == pytest.approx(105.5, abs=0.6)
 
 
+def test_row_pitch_asks_only_the_region_inside_the_band():
+    """A table must be judged by its own box, not its neighbour's striping.
+
+    Two blocks share an x-range and rule at different periods. Asked without a
+    y-band, ``row_pitch`` answers with the page's widest region, so a table is
+    measured against a drawing that does not belong to it - the bug that made
+    *Cityscape*'s correct d% lists look like split rows.
+    """
+    near = [hline(70, 230, 100.0 + 20.8 * i) for i in range(9)]  # 188pt tall
+    far = [hline(70, 230, 400.0 + 10.4 * i) for i in range(19)]  # below it
+    frames = Frames.from_page(FakePage(lines=near + far))
+    assert len(frames.regions) == 2
+
+    # The lower table, asked with its own band: the lower period.
+    assert frames.row_pitch(70.0, 230.0, 400.0, 590.0) == pytest.approx(10.4, abs=0.4)
+    # The upper table, asked with its own band: the upper period.
+    assert frames.row_pitch(70.0, 230.0, 100.0, 270.0) == pytest.approx(20.8, abs=0.5)
+    # Asked with no band, the two grids must not be averaged into a third period
+    # belonging to neither: the page does not answer, and says so.
+    assert frames.row_pitch(70.0, 230.0) == 0.0
+
+
 def test_page_drawing_nothing_gives_no_frames():
     frames = Frames.from_page(FakePage())
     assert frames.regions == []
