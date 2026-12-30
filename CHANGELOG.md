@@ -47,10 +47,55 @@ Added
   extraction (`_extract_serial` is what bounds conversion memory).
   `Options.table_frames` consults it, off by default; `tools/scan_frames.py`
   measures, book by book, what it would offer.
+- `tools/audit_irregular.py` audits whether an emitted table is supported by the
+  page it came from, for the cases every current check passes: it runs the real
+  converter, captures the `TableBlock` each page's layout returned (so the audit
+  reads the reader's claims — cell bboxes, `rowspan`/`colspan`, fill ratio —
+  rather than re-deriving them from markdown), and reports `split_column`,
+  `glued_header`, `thin_fill`, `prose_header`, `subtitle_row`, `dead_column`,
+  `nested` and `fused_blocks`. Across the nine golden books it flags **110 of
+  1,033 tables (10.6%)**, almost all of them `split_column` (54) and `thin_fill`
+  (54): *Cityscape* p145 reads `| d% Encounter | Number CR | 3 |` at fill 1.00 where
+  the page prints five columns, the *Player's Handbook* p162 load table `Strength
+  Score Light Load` (five printed columns, three emitted), the *DMG* p105 hireling
+  table `Hireling | Per Day` twice across the page (four printed columns, two
+  emitted). All three pass every count-based check in this repository; each was
+  confirmed against the PDF's word positions, not against the tool. See
+  `tools/README.md`.
+
 - `tests/test_frames.py` pins the module against the geometry measured from
   *Dungeon Master's Guide* page 96 — three blocks 151pt wide, rules every 20.8pt,
   a caption 11pt outside the box it titles — and converts a fixture serially and
   in parallel, so the record has to survive pickling to reach layout at all.
+
+### Corrected
+
+- **A drawn region's period is not its row height.** The first frame notes read a
+  region ruled every 20.8pt over 10.4pt text as one holding two-line cells — the
+  wrapped-row class, written into the file. At DMG page 96 not one of twelve text
+  lines lands on a rule: the bars mark every *other* row, the way these books
+  shade long tables. A `split_rows` check built on that reading flagged
+  *Cityscape* page 8, whose `d%`/Alignment table is emitted correctly as ten
+  one-line rows; the check is removed and the numbers in `tools/README.md` are
+  restated as periodicity, not row height. Row structure has to come from the
+  rows; the drawing says where a block is and how wide it is.
+- *Cityscape* p80's `Base Attack Level` header, first cited here as two column
+  names merged into one cell, is not: the page sets `Base`/`Attack`/`Level` on
+  three lines over a single column. What that table really suffers is different —
+  it emits twice on the page, as a 3×6 and a 5×11, so its rows were split across
+  blocks. Checked against the ink, not against the heuristic.
+- `Frames.row_pitch` took the widest region on the page, so a table was judged
+  against a neighbouring block's striping; it now takes a y-band and answers with
+  the median of the regions inside it.
+- Regions were grouped by x-extent alone, so two tables stacked in one page
+  column merged into a single region whose edge list jumped from one grid to the
+  other and reported a period belonging to neither. `Frames.from_page` now splits
+  a region across a void wider than three of its own periods — while keeping the
+  one-period gap a real table leaves where a cell spans rows, which is what broke
+  the first attempt at this (DMG p96) — and `row_pitch` returns 0.0 when the
+  regions sharing an x-range disagree by more than 1.5×, rather than averaging
+  them into a fiction. `tests/test_frames.py` pins both.
+
 
 Measured, and not shipped as a fix
 
@@ -62,7 +107,8 @@ Measured, and not shipped as a fix
   is the defect, so coverage against any one block is 11% and no predicate on
   fused rows can see past the fusion. The scan says the information is worth
   having — 132 of 139 DMG captions lie outside every drawn region, and 187 of its
-  regions have rows two text lines tall — but it has to be consulted upstream of
+  regions are ruled at twice the line frequency (which, see below, is striping and
+  not row height) — but it has to be consulted upstream of
   row formation, as the column-group partition. See `tools/README.md`. The option
   stays, off, with this recorded.
 - Two defects in `frames.py` surfaced while measuring it. Regions were judged

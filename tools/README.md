@@ -127,33 +127,54 @@ page 8 is the opposite: 12 rows inside the band, and Table 1-1 torn in half.
 `scan_frames.py` asks a different question from every other tool here: not what
 the markdown says, but what the **PDF draws**. pdf2md decides columns, rows,
 headers and captions from word positions; these books also state some of it with
-vectors — rules under rows, filled bars one row tall, ruled blocks with an extent
-the words never declare. The scan samples pages and reports, per book:
+vectors — rules and bars marking rows, and ruled blocks with an extent the words
+never declare. The scan samples pages and reports, per book:
 
 | column | meaning |
 | --- | --- |
 | `framed` | pages drawing ≥3 horizontal edges in one x-range |
-| `pitch2x` | drawn regions whose row pitch is ~2× the text line pitch: one printed cell holding two lines |
+| `pitch2x` | drawn regions whose period is ~2× the text line pitch — **striping every other row, not two-line cells** (see the correction below) |
 | `tall-head` | regions whose first band is taller than its successors: the print marks a header band |
 | `captions out/in` | `Table N-N:` lines lying outside / inside every drawn region |
 
 Across all 41 books: **2,371 of 6,253 pages draw a ruled region** — 3,245
-regions, of which **1,296 have rows two text lines tall** and 379 open with a
-taller band. **607 table captions lie outside every drawn region, 137 inside:
+regions, of which **1,296 rule at twice the text line frequency** (striping, not
+row height — see the correction below) and 379 open with a taller first band. **607 table captions lie outside every drawn region, 137 inside:
 82% of them are titles the reader is being asked to treat as ink belonging to the
 table.** In the *Dungeon Master's Guide* alone (163 framed pages, 219 regions):
 
-- **187 of its regions have rows two text lines tall.** The wrapped-row problem is
-  visible in the file as a rule every 20.8pt over text set every 10.4pt.
+- **187 of its regions rule every 20.8pt over text set every 10.4pt** — which this
+  section first read as two-line cells. It is not; see the correction below.
 - **132 of 139 table captions fall outside every drawn region** — the captions are
   not in the boxes. Only 7 are inside, and those are the ones that really are
   header cells.
 
-The second number is why *Player's Handbook* Table 1–1 works and page 96 of the
+The caption number is why *Player's Handbook* Table 1–1 works and page 96 of the
 DMG still does not: the caption-vs-header question has a printed answer, and the
 reader never looks at it. `pdf2md/frames.py` now reads that structure (regions,
 pitch, edges, `title_above_box`), plumbed from the extraction worker so the
 converter stays free of live pdfplumber pages.
+
+### Correction: a region's period is not its row height
+
+The first reading of `pitch2x` — a region ruled every 20.8pt over 10.4pt text must
+hold two lines per cell, so the wrapped-prose rows are written into the file — was
+**wrong**, and it was load-bearing: it went into the CHANGELOG, the numbers above,
+and a check in an earlier version of the integrity audit.
+
+Two pages disprove it:
+
+- *Dungeon Master's Guide* page 96: rules at 84.7, 105.5, 126.3…; text lines at
+  89.9, 100.3, 110.7… **Not one of twelve text lines lands on a rule.** The
+  printed rows are 10.4pt and the rules fall between every *second* of them:
+  zebra striping at half frequency, the way these books shade long tables.
+- *Cityscape* page 8: a `d%`/Alignment table the converter emits **correctly** as
+  ten one-line rows (`01–20 | Lawful good` … `96–100 | Chaotic evil`, fill 1.00),
+  inside a region ruled every 20pt. The pitch-based check flagged it as split rows.
+
+So a drawn period says where a block is and how wide it is — which is what
+`fused_blocks` uses it for, and what the column-group partition should use it for.
+It does not say how tall a row is. Row height has to come from the rows themselves.
 
 **The first application of it failed, and the failure is the useful part.** Wired
 as a veto — drop a leading table row whose ink sits above a box that starts under
@@ -168,6 +189,86 @@ the row pitch inside each group — not as a post-hoc veto on the result. Two
 regularity bugs surfaced on the way and are fixed in `frames.py`: real tables omit
 rules (a strict spacing spread discarded two of page 96's three blocks), and a
 region must be under the ink rather than merely touching it.
+
+## The table integrity audit
+
+Every other check in this folder reads the markdown and counts. A table can pass
+all of them — right number of pipes in every row, a delimiter row, a header of the
+right length, no prose glued into data — and still be **not the table the page
+printed**: `| d% Encounter | Number CR |` is a well-formed GFM table whose header
+says nothing, because the page prints `d%`, `Encounter`, `Number`, `CR` as four
+columns and the reader made three.
+
+`audit_irregular.py` closes that gap by running the real converter and hooking
+`convert._layout_page`, so it captures the `TableBlock` itself — bbox, grid, each
+cell's own bbox and its `rowspan`/`colspan` — instead of re-deriving structure
+from the markdown. Each table is then tested against the page it came from.
+
+| check | what it means |
+| --- | --- |
+| `split_column` | an emitted column whose cells hold two values separated by the **same ≥10pt gap** in over half the rows: a printed column edge the reader never found |
+| `glued_header` | a header cell whose ink crosses a boundary the data rows respect, and stands where the next column's data sits: two column names in one cell |
+| `thin_fill` | the claimed grid is mostly holes — merged cells the markdown cannot represent |
+| `prose_header` | a header full of low-value words: a paragraph emitted as a table |
+| `subtitle_row` | a data row holding exactly one value in a multi-column table: a section label inside the grid |
+| `dead_column` | a column the grid claims and no row fills |
+| `nested` | a cell whose bbox swallows a sibling's: the grid is a lie |
+| `fused_blocks` | a gutter inside the table plus ≥2 drawn regions in its rect: the page drew several tables, the reader emitted one |
+
+The audit needs `workers=1`, because the hook lives in this process and the
+parallel path lays out pages inside workers; and it runs with `table_frames=True`
+so the page's drawn regions reach `_Page.frames` as numbers.
+
+### What it found in the nine golden books (1,033 tables)
+
+| book | tables | suspect | % |
+| --- | --- | --- | --- |
+| *Dungeon Master's Guide* | 289 | 31 | 10.7 |
+| *Epic Level Handbook* | 243 | 28 | 11.5 |
+| *Player's Handbook* | 167 | 13 | 7.8 |
+| *Monster Manual* | 71 | 9 | 12.7 |
+| *Complete Divine* | 93 | 9 | 9.7 |
+| *Rules Compendium* | 65 | 5 | 7.7 |
+| *Cityscape* | 40 | 5 | 12.5 |
+| *Spell Compendium* | 96 | 4 | 4.2 |
+| *3.5 Update Booklet* | 69 | 6 | 8.7 |
+| **total** | **1,033** | **110** | **10.6** |
+
+By reason: `split_column` 54, `thin_fill` 54, `prose_header` 8, `glued_header` 2.
+
+Three of the flagged tables, checked against the ink rather than against the tool:
+
+- *Cityscape* p145, 52×3, **fill 1.00** — `| d% Encounter | Number CR | 3 |`. The
+  page prints five columns; every count-based check passes it.
+- *Player's Handbook* p162, 32×3, **fill 1.00** — `Strength Score Light Load` in
+  one cell over rows like `10 lb. or less | 11–20 lb.`. The printed column starts
+  are at x 96, 129, 204, 276 and beyond; the reader found three.
+- *Dungeon Master's Guide* p105, 11×2, **fill 1.00** — Table 4-1 prints `Hireling |
+  Per Day | Hireling | Per Day` (ink at x 300, 387, 427, 522); it emits as two
+  columns, each cell holding a name and a price.
+
+`subtitle_row`, `dead_column`, `nested` and `fused_blocks` reported **nothing**
+across 1,033 tables. That is not evidence the corpus is clean of those defects —
+*Cityscape* p10's `Knowledge | Skill | Inf. DC` two-line header is a real subtitle
+case — it means those four thresholds are unvalidated on this corpus and are
+currently inert. Trust the four reasons that fired.
+
+### Two checks this round withdrew
+
+`split_rows` and `outside_columns` were written, measured, and deleted:
+
+- `split_rows` compared a drawn row period to emitted row heights and claimed
+  printed rows had been split in two. It fired 18 times on *Cityscape* — including
+  on p8's `d%`/Alignment table, which the converter emits **correctly**. The page
+  rules every *second* row (see the correction above), so period said nothing.
+- `outside_columns` looked for the table's rows continuing past its own edge. On
+  the *Player's Handbook* alone it flagged 150 tables: it was reading the adjacent
+  page column, which is where every two-column book's body text lives.
+
+Both are the same mistake twice — inferring a table's structure from something
+*periodic or neighbouring* rather than from its own ink. `split_column` survived
+because its evidence is inside the cells, and because its threshold moved from 5pt
+to 10pt once measurement showed intra-cell word spacing runs 3–6pt.
 
 ## Baseline for the shipped `md/` corpus
 
