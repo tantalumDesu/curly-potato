@@ -23964,8 +23964,10 @@ Any lawful good, chaotic good, lawful evil, or chaotic evil creature that hears 
 | HD | Effect |
 | --- | --- |
 | Equal to caster level | Nauseated |
-| Up to caster level –1 | Weakened,<br>nauseated |
-| Up to caster level –5 | Paralyzed,<br>weakened,<br>nauseated |
+| Up to caster level –1 | Weakened, |
+|  | nauseated |
+| Up to caster level –5 | Paralyzed,<br>weakened, |
+|  | nauseated |
 | Up to caster level –10 | Killed |
 
 Nauseated: The creature is limited to a single move action for 1 round WOUNDING but can defend itself normally.

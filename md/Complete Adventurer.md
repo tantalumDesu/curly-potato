@@ -1086,10 +1086,12 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 1st | +1 | +2 | +2 | +0 | Mark (1), swift tracker |
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +2 | +3 | +3 | +0 | Nonlethal force, ready<br>and waiting |
-| 3rd | +3 | +3 | +3 | +1 | Bring ’em back alive,<br>tenacious pursuit<br>(speed +10 ft.) |
+| 3rd | +3 | +3 | +3 | +1 | Bring ’em back alive, |
+|  |  |  |  |  | tenacious pursuit<br>(speed +10 ft.) |
 | 4th | +4 | +4 | +4 | +1 | Hunter’s dedication,<br>mark (2), move like the<br>wind |
 | 5th | +5 | +4 | +4 | +1 | Crippling strike, track<br>the trackless |
-| 6th | +6 | +5 | +5 | +2 | See invisibility,<br>shielded mind,<br>tenacious pursuit<br>(speed +20 ft.) |
+| 6th | +6 | +5 | +5 | +2 | See invisibility,<br>shielded mind, |
+|  |  |  |  |  | tenacious pursuit<br>(speed +20 ft.) |
 | 7th | +7 | +5 | +5 | +2 | Locate creature,<br>mark (3) |
 | 8th | +8 | +6 | +6 | +2 | Freedom of movement |
 | 9th | +9 | +6 | +6 | +3 | Scent, tenacious<br>pursuit (speed +30 ft.) |
@@ -1508,13 +1510,15 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +2 | +0 | +3 | +0 | Fearsome reputation |
 |  |  |  |  |  | +2 |
-| 3rd | +3 | +1 | +3 | +1 | Rally the crew +1 (1/<br>day) or sneak attack |
+| 3rd | +3 | +1 | +3 | +1 | Rally the crew +1 (1/ |
+|  |  |  |  |  | day) or sneak attack |
 |  |  |  |  |  | +1d6 |
 | 4th | +4 | +1 | +4 | +1 | Acrobatic charge,<br>steady stance |
 | 5th | +5 | +1 | +4 | +1 | Luck of the wind or<br>scourge of the seas |
 | 6th | +6 | +2 | +5 | +2 | Fearsome reputation |
 |  |  |  |  |  | +4 |
-| 7th | +7 | +2 | +5 | +2 | Rally the crew +2 (2/<br>day) or sneak attack |
+| 7th | +7 | +2 | +5 | +2 | Rally the crew +2 (2/ |
+|  |  |  |  |  | day) or sneak attack |
 |  |  |  |  |  | +2d6 |
 | 8th | +8 | +2 | +6 | +2 | Skill mastery |
 | 9th | +9 | +3 | +6 | +3 | Fight to the death or<br>motivate the scum |
@@ -1743,13 +1747,15 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 
 | 1st | +0 | +0 | +0 | +2 | Skill artistry, skill<br>mastery |
 | --- | --- | --- | --- | --- | --- |
-| 2nd | +1 | +0 | +0 | +3 | Lend talent (one-half<br>penalty) |
+| 2nd | +1 | +0 | +0 | +3 | Lend talent (one-half |
+|  |  |  |  |  | penalty) |
 | 3rd | +2 | +1 | +1 | +3 | Bonus feat |
 | 4th | +3 | +1 | +1 | +4 | Skill artistry,<br>sustaining presence |
 | 5th | +3 | +1 | +1 | +4 | Persuasive<br>performance |
 | 6th | +4 | +2 | +2 | +5 | Bonus feat |
 | 7th | +5 | +2 | +2 | +5 | Skill artistry |
-| 8th | +6 | +2 | +2 | +6 | Intellectual agility,<br>lend talent (equal to<br>penalty) |
+| 8th | +6 | +2 | +2 | +6 | Intellectual agility,<br>lend talent (equal to |
+|  |  |  |  |  | penalty) |
 | 9th | +6 | +3 | +3 | +6 | Bonus feat |
 | 10th | +7 | +3 | +3 | +7 | Perfect self, skill artistry |
 
@@ -2932,7 +2938,7 @@ Spells per Day/Spells Known
 
 | Level | Bonus | Save | Save | Save | Special |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred | stealth +4 | +1 level of existing divine spellcasting class |
+| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred stealth +4 |  | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +3 | +3 | Discover subterfuge | +2 | +1 level of existing divine spellcasting class |
 | 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |  | +1 level of existing divine spellcasting class |
 | 4th | +3 | +1 | +4 | +4 | Sacred defense |  | — |

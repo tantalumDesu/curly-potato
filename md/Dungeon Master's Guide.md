@@ -1803,7 +1803,7 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 
 ### Table 2–6: Experience Point Awards (Single Monster)
 
-| Character |  |  | —–————————————————————— |  | Challenge | Rating |  |  |  |  |
+| Character |  |  |  |  | Challenge | Rating |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Level | CR 1 | CR 2 | CR 3 | CR 4 | CR 5 | CR 6 | CR 7 | CR 8 | CR 9 | CR 10 |
 | 1st–3rd | 300 | 600 | 900 | 1,350 | 1,800 | 2,700 | 3,600 | 5,400 | 7,200 | 10,800 |
@@ -1825,13 +1825,11 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 | 19th | * | * | * | * | * | * | * | * | * | * |
 | 20th | * | * | * | * | * | * | * | * | * | * |
 
-—–———————––——————————————
-
 * * * *
 
 * * * *
 
-| Character |  |  | —–————————————————————— |  | Challenge | Rating |  |  |  |  |
+| Character |  |  |  |  | Challenge | Rating |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Level | CR 11 | CR 12 | CR 13 | CR 14 | CR 15 | CR 16 | CR 17 | CR 18 | CR 19 | CR 20 |
 | 1st–3rd | ** | ** | ** | ** | ** | ** | ** | ** | ** | ** |
@@ -1854,15 +1852,13 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 | 20th | * | * | 500 | 750 | 1,000 | 1,500 | 2,000 | 3,000 | 4,000 | 6,000 |
 | For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the desired | CR. Thus, a<br>provide.<br>than the character’s level, since an encounter with<br>the character’s level. If the party is taking on<br>carefully about the awards rather than just taking | CR 21 reward equals | double | the CR 19 |
 
-—–———————––——————————————
-
 Bold numbers indicate the amount of XP that a standard encounter for a party of that level should
 
 - The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards, page 39. ** The table doesn’t support awards for encounters eight or more Challenge Ratings higher than challenges that far above their level, something strange is going on, and the DM needs to think them off a table. See Assigning Ad Hoc XP Awards, page 39.
 
 base CR to its total class levels to get its overall CR. For example, a centaur is CR 1, so a centaur who’s also a 7th-level Creature ranger is CR 8. Dwarf warrior Since NPC classes (see Chapter 5: Campaigns) are weaker than Dwarf fighter PC classes, levels in an NPC class contribute less to a creature’s CR Orc warrior than levels in a PC class. For an NPC with an NPC class, determine Orc fighter her Challenge Rating as if she had a PC class with one less level. Drow warrior For a creature with monster levels in addition to NPC class levels, Drow fighter add the NPC levels –1 to the creature’s base CR (always adding at Ogre warrior 1 least 1). Ogre fighter 1 For example, when adding class levels to some sample charac- 1 The ogre with ters, the resulting CRs would be as given in the following table. retain their original Remember that warrior is an NPC class, and fighter is a PC class. monster levels.
 
-—————— Class Levels ——————
+Class Levels
 
 | 1 | 2 | 10 |
 | --- | --- | --- |
@@ -2630,7 +2626,7 @@ In general, you can treat a group of creatures as a single creature whose CR equ
 
 Some monsters’ CRs are fractions. For instance, a single orc (CR 1/2) is not a good challenge even for a 1st-level party. This means that you should either calculate XP as if the orc were CR 1, then divide by 2, or treat each pair of orcs encountered as a CR 1 monster. Encounters with more than a dozen creatures are difficult to judge. If you need thirteen or more creatures to provide enough XP for a standard encounter, then those individual monsters are probably so weak that they don’t make for a good encounter. That’s why Table 3–1 doesn’t have an entry larger than twelve for “Number of Creatures.”
 
-Table 3–1: Encounter Numbers Encounter —————— Number of Creatures —————— Mixed
+Table 3–1: Encounter Numbers Encounter Number of Creatures Mixed
 
 | Level | 1 | 2 | 3 | 4 | 5–6 | 7–9 | 10–12 | Pair |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4769,7 +4765,8 @@ Table 3–19: Random Traps CR 1–3
 | 93–95 | Pit trap | 3 |
 | 96–98 | Spiked pit trap | 3 |
 | 99–100 | Stone blocks from ceiling | 3 |
-| Table 3–20:<br>d% | Random Traps CR 4–6<br>Trap | CR |
+| Table 3–20: | Random Traps CR 4–6 |  |
+| d% | Trap | CR |
 | 01–02 | Bestow curse trap | 4 |
 | 03–05 | Camouflaged pit trap | 4 |
 | 06–07 | Collapsing column | 4 |
@@ -4812,7 +4809,8 @@ When you create an adventure, identify each encounter area with a number (and la
 | 92–94 | Whirling poison blades | 6 |
 | 95–97 | Wide-mouth pit trap | 6 |
 | 98–100 | Wyvern arrow trap | 6 |
-| Table 3–21:<br>d% | Random Traps CR 7–10<br>Trap | CR |
+| Table 3–21: | Random Traps CR 7–10 |  |
+| d% | Trap | CR |
 | 01–04 | Acid fog trap | 7 |
 | 05–07 | Blade barrier trap | 7 |
 | 08–10 | Burnt othur vapor trap | 7 |
@@ -6366,7 +6364,7 @@ Hit Die: d6.
 
 Class Skills The adept’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Handle Animal (Cha), Heal (Wis),
 
-——————— Spells per Day ——––———
+Spells per Day
 
 | 0 | 1st | 2nd | 3rd | 4th | 5th |
 | --- | --- | --- | --- | --- | --- |
@@ -7020,9 +7018,11 @@ Spells
 |  |  |  |  |  |  |  | 6/8/8/6/6/5/5/3 | +1 full plate, +1 heavy steel shield, amulet +1,<br>ring o+1, +1 melee, mundane ranged, gloves |
 |  |  |  |  |  |  |  |  | +2, periapt +4, 16,000 gp |
 |  |  |  |  |  |  |  | 6/8/8/7/6/6/5/3/2 | As 14th level, except 30,000 gp |
-|  |  |  |  |  |  |  | 6/8/8/7/6/6/5/4/3 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
+|  |  |  |  |  |  |  | 6/8/8/7/6/6/5/4/3 | +2 full plate, +2 heavy steel shield, amulet +1, |
+|  |  |  |  |  |  |  |  | ring +1, +1 melee, mundane ranged, gloves |
 |  |  |  |  |  |  |  |  | +2, periapt +4, 41,000 gp |
-|  |  |  |  |  |  |  | 6/8/8/8/7/6/6/5/3/2 | +2 full plate, +2 heavy steel shield, amulet +1,<br>ring +1, +1 melee, mundane ranged, gloves |
+|  |  |  |  |  |  |  | 6/8/8/8/7/6/6/5/3/2 | +2 full plate, +2 heavy steel shield, amulet +1, |
+|  |  |  |  |  |  |  |  | ring +1, +1 melee, mundane ranged, gloves |
 |  |  |  |  |  |  |  |  | +2, periapt +6, 44,000 gp |
 | 18th | 120 | 26 | +15/10/5 | +13/8/3 | +13/+6/+18 | 42/7 | 6/8/8/8/7/6/6/5/4/3 | As 17th level, except 74,000 gp |
 | 19th | 127 | 26 | +16/11/6 | +14/9/4 | +13/+6/+18 | 44/7 | 6/8/8/8/7/7/6/6/4/4 | As 17th level, except 114,000 gp |
@@ -10038,8 +10038,10 @@ Far from the spire, magic functions normally. At about 1,100 miles from the base
 | 700 mi. | 5th–9th | 7th–9th | Positive and negative energy<br>can’t be channeled |
 | 600 mi. | 4th–9th | 6th–9th | Supernatural abilities don’t<br>function |
 | 500 mi. | 3rd–9th | 5th–9th | Access to the Astral Plane<br>prohibited |
-| 400 mi. | 2nd–9th | 4th–9th | Divine powers of demigod<br>rank and lower annulled |
-| 300 mi. | All | 3rd–9th | Divine powers of lesser deity<br>rank and lower annulled |
+| 400 mi. | 2nd–9th | 4th–9th | Divine powers of demigod |
+|  |  |  | rank and lower annulled |
+| 300 mi. | All | 3rd–9th | Divine powers of lesser deity |
+|  |  |  | rank and lower annulled |
 | 200 mi. | All | 2nd–9th | Divine powers of<br>intermediate deity rank and<br>lower annulled |
 | 100 mi. | All | All | All divine powers annulled |
 | The limited<br>the center of the plane, making 9th-level spells and spell-like<br>effects unavailable. Closer to the center, more and more abilities<br>cannot be used, and finally even deity-level powers are affected. | magic trait | starts to | emerge at 900 miles away from |
@@ -10052,12 +10054,15 @@ Abyssal Encounters (EL 15)
 | --- | --- | --- |
 | 01–10 | 1 marilith (demon) | 17 |
 | 11–25 | 1 abyssal greater basilisk | 15 |
-| 26–50 | Demon troupe: 1 nalfeshnee, 1 hezrou,<br>and 1d3 vrocks | 15 |
-| 51–70 | Demon troupe: 1 glabrezu, 1 succubus,<br>and 1d3 vrocks | 14 |
+| 26–50 | Demon troupe: 1 nalfeshnee, 1 hezrou, | 15 |
+|  | and 1d3 vrocks |  |
+| 51–70 | Demon troupe: 1 glabrezu, 1 succubus, | 14 |
+|  | and 1d3 vrocks |  |
 | 71–90 | 1d3 hezrous (demon) | 13 |
 | 91–95 | 1 death slaad | 13 |
 | 96–100 | 2 gray slaadi | 12 |
-| Hellish<br>d% | Encounters (EL 15)<br>Encounter | Average EL |
+| Hellish | Encounters (EL 15) |  |
+| d% | Encounter | Average EL |
 | 01–20 | 1 horned devil | 16 |
 | 21–45 | Devil troupe: 1 ice devil, 1d3 bone devils,<br>and 2d4+3 bearded devils | 15 |
 | 46–70 | 1d3 ice devils | 15 |
@@ -10065,7 +10070,8 @@ Abyssal Encounters (EL 15)
 | 81–85 | 1d4+2 formian myrmarchs | 14 |
 | 86–95 | 1d4+2 bone devils | 13 |
 | 96–100 | 1 night hag and 1 cauchemar (nightmare) | 12 |
-| Heavenly<br>d% | Encounters (EL 15)<br>Encounter | Average EL |
+| Heavenly | Encounters (EL 15) |  |
+| d% | Encounter | Average EL |
 | 01–25 | 1d3 astral devas (angel) | 16 |
 | 26–45 | 1 planetar (angel) | 16 |
 | 46–60 | 1 hound archon hero | 16 |
@@ -10074,7 +10080,8 @@ Abyssal Encounters (EL 15)
 | 86–90 | 1d4+2 formian myrmarchs | 14 |
 | 91–95 | 1d3 leonals (guardinal) | 14 |
 | 96–100 | 1d4+2 avorals (guardinal) | 13 |
-| Beatific<br>d% | Encounters (EL 15)<br>Encounter | Average EL |
+| Beatific | Encounters (EL 15) |  |
+| d% | Encounter | Average EL |
 | 01–15 | 1d3 astral devas (angel) | 16 |
 | 16–30 | 1 planetar (angel) | 16 |
 | 31–55 | 1d3 ghaeles (eladrin) | 15 |
@@ -11741,10 +11748,12 @@ Base damage with a successful saving throw. The evasion ability can only be used
 | Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +0 | +2 | +0 | Hide in plain sight |
-| 2nd | +1 | +0 | +3 | +0 | Evasion, darkvision,<br>uncanny dodge |
+| 2nd | +1 | +0 | +3 | +0 | Evasion, darkvision, |
+|  |  |  |  |  | uncanny dodge |
 | 3rd | +2 | +1 | +3 | +1 | Shadow illusion, summon<br>shadow |
 | 4th | +3 | +1 | +4 | +1 | Shadow jump 20 ft. |
-| 5th | +3 | +1 | +4 | +1 | Defensive roll, improved<br>uncanny dodge |
+| 5th | +3 | +1 | +4 | +1 | Defensive roll, improved |
+|  |  |  |  |  | uncanny dodge |
 | 6th | +4 | +2 | +5 | +2 | Shadow jump 40 ft.,<br>summon shadow |
 | 7th | +5 | +2 | +5 | +2 | Slippery mind |
 | 8th | +6 | +2 | +6 | +2 | Shadow jump 80 ft. |
@@ -12305,21 +12314,26 @@ At 8th level, a paladin can use a dire lion or a griffon as a mount. See the tab
 | Celestial warhorse, heavy | 18 | No | 900 lb. |
 | Fiendish warhorse, light | 16 | No | 690 lb. |
 | Dire wolf | 25 | No | 2,400 lb. |
-| Hippogriff[^p205-1] | 18 | 100 ft.<br>(average) | 300 lb. |
+| Hippogriff[^p205-1] | 18 | 100 ft. | 300 lb. |
+|  |  | (average) |  |
 |  | 18 | No | 900 lb. |
 | Monstrous spider, Large | 15 | No | 600 lb. |
 | Shark, Large[^p205-2] | 17 | No | 520 lb. |
 | Unicorn[^p205-3] | 20 | No | 1,200 lb. |
 | Dire boar | 27 | No | 3,120 lb. |
 | Dire wolverine | 22 | No | 1,560 lb. |
-| Giant eagle | 18 | 80 ft.<br>(average) | 200 lb. |
-| Giant owl | 18 | 70 ft.<br>(average) | 200 lb. |
-| Pegasus[^p205-1] | 18 | 120 ft.<br>(average) | 300 lb. |
+| Giant eagle | 18 | 80 ft. | 200 lb. |
+|  |  | (average) |  |
+| Giant owl | 18 | 70 ft. | 200 lb. |
+|  |  | (average) |  |
+| Pegasus[^p205-1] | 18 | 120 ft. | 300 lb. |
+|  |  | (average) |  |
 |  | 18 | No | 900 lb. |
 | Rhinoceros | 26 | No | 2,760 lb. |
 | Sea cat[^p205-2] | 19 | No | 700 lb. |
 | Dire lion | 25 | No | 2,400 lb. |
-| Griffon | 18 | 80 ft.<br>(average) | 200 lb. |
+| Griffon | 18 | 80 ft. | 200 lb. |
+|  |  | (average) |  |
 
 The expressions in the left-hand column of the table refer to the current level of the paladin in relation to the level at which a particular kind of mount becomes available. For instance, the dire boar becomes available as a mount when a paladin reaches 7th level, so the information on the “Level to Level + 2” line applies to such a mount when the paladin is 7th, 8th, or 9th level. When he reaches 10th level, the information on the next line down applies.
 
@@ -14181,13 +14195,16 @@ Climbing: This ring is actually a magic leather cord that ties around a finger. 
 | — | 74–75 | 40–41 | Haste (potion) | 750 gp |
 | — | 76–78 | 42–44 | Heroism (potion) | 750 gp |
 | — | 79–80 | 45–46 | Keen edge (oil) | 750 gp |
-| — | 81 | 47 | Magic circle against (alignment)<br>(potion) | 750 gp |
+| — | 81 | 47 | Magic circle against (alignment) | 750 gp |
+|  |  |  | (potion) |  |
 | — | 82–83 | — | Magic vestment +1 (oil) | 750 gp |
 | — | 84–86 | 48–50 | Neutralize poison (potion) | 750 gp |
 | — | 87–88 | 51–52 | Nondetection (potion) | 750 gp |
-| — | 89–91 | 53–54 | Protection from energy (type)<br>(potion) | 750 gp |
+| — | 89–91 | 53–54 | Protection from energy (type) | 750 gp |
+|  |  |  | (potion) |  |
 | — | 92–93 | 55 | Rage (potion) | 750 gp |
-| — | 94 | 56 | Remove blindness/deafness<br>(potion) | 750 gp |
+| — | 94 | 56 | Remove blindness/deafness | 750 gp |
+|  |  |  | (potion) |  |
 | — | 95 | 57 | Remove curse (potion) | 750 gp |
 | — | 96 | 58 | Remove disease (potion) | 750 gp |
 | — | 97 | 59 | Tongues (potion) | 750 gp |
@@ -14993,9 +15010,9 @@ Several arcane spells are different in level for sorcerers and wizards than they
 | 87–93 | resistance | 12 gp 5 sp | 69–72 magic stone | 25 gp | 40 fire trap | 175 gp |
 | 94–100 | virtue | 12 gp 5 sp | 73–74 magic weapon | 25 gp | 41–42 flame blade | 150 gp |
 |  |  |  | 75–78 obscuring mist | 25 gp | 43–44 flaming sphere | 150 gp |
-| 1st-Level<br>d% | Divine Spells<br>Spell | Market Price |  |  |  |  |
+| 1st-Level | Divine Spells |  |  |  |  |  |
 |  |  |  | 79–80 pass without trace | 25 gp | 45–46 fog cloud | 150 gp |
-|  |  |  | 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
+| d% | Spell | Market Price | 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
 | 01 | alarm | 100 gp | 83–86 protection from chaos/<br>evil/good/law | 25 gp | 48 gust of wind<br>49 heat metal | 150 gp |
 | 02–03 | bane | 25 gp |  |  |  | 150 gp |
 | 04–06 | bless | 25 gp | 87–88 remove fear | 25 gp | 50–51 hold animal | 150 gp |
@@ -15040,8 +15057,8 @@ Several arcane spells are different in level for sorcerers and wizards than they
 | 05–06 blindness/deafness | 375 gp | 58–60 magic weapon, greater 700 gp | 17–20 | bull’s strength, mass | 1,650 gp |
 | 07–08 call lightning | 375 gp | 61–62 nondetection 750 gp | 21–24 | cat’s grace, mass | 1,650 gp |
 | 09–10 contagion | 375 gp | 63–64 planar ally, lesser 1,200 gp | 25 | create undead | 1,650 gp |
-| 11–12 continual flame | 425 gp | 65–67 poison 700 gp | 26–29 | cure moderate wounds,<br>mass | 1,650 gp |
-| 13–14 create food and water | 375 gp | 68–69 reincarnate 700 gp |  |  |  |
+| 11–12 continual flame | 425 gp | 65–67 poison 700 gp | 26–29 | cure moderate wounds, | 1,650 gp |
+| 13–14 create food and water | 375 gp | 68–69 reincarnate 700 gp |  | mass |  |
 | 15–18 cure serious wounds | 375 gp | 70–71 repel vermin 700 gp | 30–33 | dispel magic, greater | 1,650 gp |
 | 19 darkvision | 375 gp | 72–76 restoration 800 gp | 34–37 | eagle’s splendor, mass | 1,650 gp |
 | 20–21 daylight | 375 gp | 77–78 rusting grasp 700 gp | 38–40 | find the path | 1,650 gp |
@@ -15052,8 +15069,8 @@ Several arcane spells are different in level for sorcerers and wizards than they
 | 30–31 glyph of warding | 575 gp | 91–93 summon nature’s ally IV 700 gp | 47–49 | harm | 1,650 gp |
 | 32 heal mount | 375 gp | 94–98 tongues 700 gp | 50–52 | heal | 1,650 gp |
 | 33–34 helping hand | 375 gp | 99–100 tree stride 700 gp | 53–55 | heroes’ feast | 1,650 gp |
-| 35–36 inflict serious wounds | 375 gp |  | 56–58 | inflict moderate wounds,<br>mass | 1,650 gp |
-| 37–38 invisibility purge | 375 gp | 5th-Level Divine Spells |  |  |  |
+| 35–36 inflict serious wounds | 375 gp |  | 56–58 | inflict moderate wounds, | 1,650 gp |
+| 37–38 invisibility purge | 375 gp | 5th-Level Divine Spells |  | mass |  |
 | 39-40 locate object | 375 gp | d% Spell Market Price | 59–61 | ironwood | 1,650 gp |
 | 41–46 magic circle against chaos/<br>evil/good/law | 375 gp | 01–03 animal growth 1,125 gp<br>04–05 atonement 3,625 gp | 62 | liveoak | 1,650 gp |
 |  |  |  | 63–65 | move earth | 1,650 gp |
@@ -15462,14 +15479,16 @@ Special Qualities: Roll d%. An 01 result indicates the wondrous item is intellig
 | — | — | 51–52 | Dimensional anchor | 21,000 gp |
 | — | — | 53–55 | Fear | 21,000 gp |
 | — | — | 56–59 | Greater invisibility | 21,000 gp |
-| — | — | 60 | Hold person, heightened<br>(4th level) | 21,000 gp |
+| — | — | 60 | Hold person, heightened | 21,000 gp |
+|  |  |  | (4th level) |  |
 | — | — | 61–65 | Ice storm | 21,000 gp |
 | — | — | 66–68 | Inflict critical wounds | 21,000 gp |
 | — | — | 69–72 | Neutralize poison | 21,000 gp |
 | — | — | 73–74 | Poison | 21,000 gp |
 | — | — | 75–77 | Polymorph | 21,000 gp |
 | — | — | 78 | Ray of enfeeblement,<br>heightened (4th level) | 21,000 gp |
-| — | — | 79 | Suggestion, heightened<br>(4th level) | 21,000 gp |
+| — | — | 79 | Suggestion, heightened | 21,000 gp |
+|  |  |  | (4th level) |  |
 | — | — | 80–82 | Summon monster IV | 21,000 gp |
 | — | — | 83–86 | Wall of fire | 21,000 gp |
 | — | — | 87–90 | Wall of ice | 21,000 gp |
@@ -17129,8 +17148,10 @@ A dedicated power operates only when an intelligent item is in pursuit of its sp
 | 13–17 | Item can use phantasmal killer +50,000 gp |
 | 18–24 | Item can use crushing despair +50,000 gp |
 | 25–31 | Item can use dimension door on itself +50,000 gp<br>and wielder |
-| 32–36 | Item can use contagion (heightened to +56,000 gp<br>4th level) as touch attack |
-| 37–43 | Item can use poison (heightened to +56,000 gp<br>4th level) as touch attack |
+| 32–36 | Item can use contagion (heightened to +56,000 gp |
+|  | 4th level) as touch attack |
+| 37–43 | Item can use poison (heightened to +56,000 gp |
+|  | 4th level) as touch attack |
 | 44–50 | Item can use rusting grasp as touch attack +56,000 gp |
 | 51–56 | Item can cast 10d6 lightning bolt +60,000 gp |
 | 57–62 | Item can cast 10d6 fireball +60,000 gp |
@@ -17930,12 +17951,14 @@ Table 7–32: Summary of Magic Item Creation Costs
 |  | Arms and Armor |  |  | × 5 gp | on Table 7–2 | Table 7–2 |
 | Weapon | Craft Magic | Masterwork weapon | × 50 (usually none) | × 50 (usually none) | 1/2 the value | Value on |
 |  | Arms and Armor |  |  | × 5 gp | on Table 7–9 | Table 7–9 |
-| Potion | Brew Potion | — | Cost (usually none) | Cost (usually none) | 1/2 the value<br>on Table 7–2 | Value on<br>Table 7–2 |
+| Potion | Brew Potion | — | Cost (usually none) | Cost (usually none) | 1/2 the value | Value on |
+|  |  |  |  |  | on Table 7–2 | Table 7–2 |
 | Ring | Forge Ring | —- | × 50 | × 50 × 5 gp | Special, see | Special, see |
 |  |  |  |  |  | Table 7–33 | Table 7–33 |
 | Rod | Craft Rod | 1 | × 50 (often none) | × 50 (often none) | Special, see | Special, see |
 |  |  |  |  |  | Table 7–33 | Table 7–33 |
-| Scroll | Scribe Scroll | — | Cost (usually none) | Cost (usually none) | 1/2 the value<br>on Table 7–2 | Value on<br>Table 7–2 |
+| Scroll | Scribe Scroll | — | Cost (usually none) | Cost (usually none) | 1/2 the value | Value on |
+|  |  |  |  |  | on Table 7–2 | Table 7–2 |
 | Staff | Craft Staff | Masterwork<br>quarterstaff (300 gp) | × 50/(# of charges<br>used to activate spell) | × 50 × 5 gp/(# of<br>charges used to activate | See page 287<br>spell) | See page 287 |
 | Wand | Craft Wand | — | × 50 | × 50 × 5 gp | 1/2 × 375 ×<br>level of spell ×<br>level of caster | 375 ×<br>level of spell ×<br>level of caster |
 | Wondrous Item | Craft Wondrous | 5 | × 50 (usually none) | × 50 (usually none) | Special, see | Special, see |
@@ -19895,7 +19918,7 @@ As a rule, the most expensive items are available only in upper-class districts 
 
 Table 1–2: GP Limit By Social Class
 
-———————— GP Limit in ———————
+GP Limit in
 
 | Social Class | Small City | Large City | Metropolis |
 | --- | --- | --- | --- |

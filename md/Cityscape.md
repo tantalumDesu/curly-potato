@@ -1959,10 +1959,16 @@ Minimum
 | Energy drain | Restoration | Cleric 7,<br>paladin 14 | 380 gp |
 | Negative levels | Greater<br>restoration | Cleric 13 | 3,410 gp |
 | Ability damage<br>or drain | Restoration | Cleric 7,<br>paladin 14 | 380 gp |
-| Curse | Break<br>enchantment<br>(doesn’t always<br>work) | Bard 10,<br>cleric 9,<br>paladin 14,<br>sorcerer 10, | 450 gp<br>wizard 9 |
+| Curse | Break | Bard 10, | 450 gp |
+|  | enchantment | cleric 9, |  |
+|  | (doesn’t always | paladin 14, |  |
+|  | work) | sorcerer 10, | wizard 9 |
 |  | Remove curse | Bard 7, cleric 5,<br>paladin 11,<br>sorcerer 8, wizard | 280 gp<br>7 |
 | Disease | Remove disease | Cleric 5,<br>druid 5, ranger | 280 gp<br>11 |
-| Petrification | Break<br>enchantment<br>(doesn’t always<br>work) | Bard 10,<br>cleric 9,<br>paladin 14,<br>sorcerer 10, | 450 gp<br>wizard 9 |
+| Petrification | Break | Bard 10, | 450 gp |
+|  | enchantment | cleric 9, |  |
+|  | (doesn’t always | paladin 14, |  |
+|  | work) | sorcerer 10, | wizard 9 |
 |  | Stone to flesh | Sorcerer 12,<br>wizard 11 | 660 gp |
 
 To run a trip to the healer, first check the NPC Healer Prices table for the basic expense. Then choose options for the temple and the healer and, if you wish, select an extenuating circumstance to make the service less expensive for the PCs. You can generate a healer randomly if you wish by rolling d% and consulting the tables below, or you can just pick whatever options you like. A sample healer’s class and level are just suggestions; feel free to adapt them to your city.

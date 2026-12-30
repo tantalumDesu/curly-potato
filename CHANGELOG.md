@@ -6,9 +6,10 @@ tracks `pyproject.toml`.
 
 ## Unreleased
 
-Test infrastructure, not behaviour: no `pdf2md/` file changes, so the corpus in
-`md/` is byte-for-byte what 0.2.2 produces (verified for all 41 books, nine of
-them by re-conversion in `tests/test_golden_corpus.py`).
+The gate and audit tooling below changed no behaviour and no corpus; the *Fixed*
+section does, and `md/` was regenerated with it. The corpus in this tree is
+byte-for-byte what this code produces - verified for all 41 books, nine of them
+again by re-conversion in `tests/test_golden_corpus.py`.
 
 - **The shipped corpus is now a gate.** `tests/test_golden_corpus.py` asserts a
   set of budgets over `md/` (invalid GFM data rows and header-disagreeing
@@ -29,6 +30,55 @@ them by re-conversion in `tests/test_golden_corpus.py`).
   looking like a regression in the readers.
 
 Fixed
+
+- **A table the page gutter cut in two no longer loses its merged cells.**
+  *Player's Handbook* Table 1-1 (Ability Modifiers and Bonus Spells, page 8) prints
+  one cell — `Can't cast spells tied to this ability` — across the ten spell
+  columns. Twelve columns run the full text width, so the page is read as two
+  fragments and the seam cut that sentence after `Can't`. Three consequences, all
+  fixed, all measured against that page:
+  * the right fragment's remainder begins with lowercase `cast`, which
+    `_is_continuation` accepted as a wrapped label, folding five data rows into the
+    header band and producing the tall header cell (claimed `rowspan=1`, bbox
+    61pt deep) whose stolen ink left the emitted table 24 rows against one half's
+    19. A line whose text the block prints more than once is no longer a tail:
+    `Table 1-1` sets that sentence once per row it spans, so five identical lines
+    reach the predicate and each stays a row of its own.
+  * Geometry was tried for that rejection first, and it does not work. The seam's
+    remainder hangs 19.7pt left of the line above it; a continuation that must
+    fold hangs further. On page 31 the cleric table's spell header starts at x296
+    and its wrapped continuation `undead 3 1+1 ...` at x258, 37.5pt left of it,
+    and there the fold is right. A threshold on that hang (2pt, then 6pt, then
+    12pt) rejected both folds, and the stat table printed as one run-on paragraph -
+    45 rows of a class feature lost from the corpus. Repetition is the difference:
+    a wrapped tail is printed once, a merged cell's value once per row.
+  * a line *identical* to the one above it is a value repeated down the table, not
+    its tail; five rows printed the same sentence and were folded into one cell.
+  * `stitch_straddle_halves` rejoins the phrase — ink within `JOIN_GUTTER` (5pt;
+    a printed column gap in these books measures 10pt or more, a word space 2-6pt)
+    — and places it in the column its own leader rule stands in, leaving the
+    spanned columns empty, which is the nearest GFM gets to a `colspan`.
+- **Typographic rules are no longer cell content.** `pdf2md.text.is_ornament`
+  already hides sidebar border glyphs; it now also hides a run of six or more
+  identical dash-like characters, which is how these books draw a leader through a
+  merged cell and set a spanning header. The same score row's single `—` (no bonus
+  spells) is untouched, as are `2–3` and `–5`. Table 1-1 was emitting
+  `| 1 | –5 | | | ———————————— | Can't |` with the leader in a cell of its own;
+  corpus-wide the runs appear in 10 table rows and 32 other lines.
+- **`etc. . . .` below a grid is its own row again.** A truncated table's trailing
+  note begins lowercase, so it glued onto the last data row as
+  `| 44–45<br>etc. . . . |`.
+- The header band a straddling table carries back to its own column is rendered as
+  output, so it now skips hidden rules: `Bonus Spells (by Spell Level)` rather than
+  `Bonus Spells (by Spell Level) ————————————`.
+
+- A book made of nothing but typographic rules crashed conversion. Hiding rule
+  ink as cell content (above) is what exposed it: `layout._find_gutter` took the
+  minimum of a column the caller had already emptied, so *Magic Item Compendium*
+  raised `min() arg is an empty sequence` out of `regroup_full_bands`. Every call
+  site that filters `not w.hidden` before measuring was audited; it is the only one
+  that can receive no words. A page with no measurable gutter now returns `None`
+  and the band is left alone.
 
 - `tools/scan_gfm_tables.py` now flags a table whose delimiter row disagrees
   with its header (`gfm_bad_separator`). GFM parses no table in that case — the
@@ -63,6 +113,14 @@ Added
   confirmed against the PDF's word positions, not against the tool. See
   `tools/README.md`.
 
+- `tests/test_tables.py` pins the seam behaviour on Table 1-1's measured geometry:
+  the phrase the gutter cut rejoins into the column its leader rule stands in, two
+  numbers the gutter divides stay two cells, and the continuation guards hold in
+  both directions — a line the block prints twice is a row, a tail that hangs
+  37.5pt left of the line above it still folds. A future relaxation of
+  `JOIN_GUTTER`, the repetition rule or the rule-hiding predicate therefore fails
+  loudly rather than silently re-shredding that table. `tests/test_text.py` pins
+  which dash runs are ink and which are words.
 - `tests/test_frames.py` pins the module against the geometry measured from
   *Dungeon Master's Guide* page 96 — three blocks 151pt wide, rules every 20.8pt,
   a caption 11pt outside the box it titles — and converts a fixture serially and

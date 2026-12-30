@@ -5660,13 +5660,18 @@ Identify greater glyph of warding Identify symbol table. Time required and again
 | Full-round<br>action | No | 20 + spell<br>level |
 | 10 minutes | No | 20 |
 
-| — | No | 20 + spell<br>level |
+| — | No | 20 + spell |
 | --- | --- | --- |
+|  |  | level |
 | 1 minute | No | 25 |
-| — | No | 15 + spell<br>level |
-| — | No | 20 + spell<br>level |
-| 8 hours | No | 15 + spell<br>level |
-| — | No | 15 + spell<br>level |
+| — | No | 15 + spell |
+|  |  | level |
+| — | No | 20 + spell |
+|  |  | level |
+| 8 hours | No | 15 + spell |
+|  |  | level |
+| — | No | 15 + spell |
+|  |  | level |
 | Varies | No | 30 or<br>higher |
 
 | — | No | 15 + spell<br>level |

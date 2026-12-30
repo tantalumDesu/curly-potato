@@ -333,9 +333,11 @@ LEVEL 6
 | £ Heroes' Feast | Food for 1 creat/lvl cures & blesses |  |  |  |  |  |
 |  |  | Conj V,S,DF | 10 min | Close One living creature/lvl | 1 hr + 12 hr | - - 240 |
 | £ Otto's Irresistible Dance | Forces target to dance | Ench V | 1 a | Touch One living creature | 1d4+1 rnds | - Yes 259 |
-| £ Permanent Image | Creates static illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+10-ft<br>cube/lvl | Permanent (D) | Will dsblf - 260 |
+| £ Permanent Image | Creates static illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+10-ft | Permanent (D) | Will dsblf - 260 |
+|  |  |  |  | cube/lvl |  |  |
 | £ Programmed Image | Event triggered illusionary scene |  |  |  |  |  |
-|  |  | Illus V,S,F | 1 a | Long 20-ft cube+1 10-ft<br>cube/lvl | Till used | Will dsblf - 265 |
+|  |  | Illus V,S,F | 1 a | Long 20-ft cube+1 10-ft | Till used | Will dsblf - 265 |
+|  |  |  |  | cube/lvl |  |  |
 | £ Project Image | Illusory double can talk, cast spells |  |  |  |  |  |
 |  |  | Illus V,S,M | 1 a | Medium Shadow duplicate | 1 rnd/lvl (D) | Will dsblf - 265 |
 | £ Scrying, Greater | Spies on target from a distance | Div V,S,M/DF,F | 1 a | Special Magical sensor | 1 hr/lvl | Will negs Yes 275 |

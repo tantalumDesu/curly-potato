@@ -804,7 +804,8 @@ Celestial Bloodline Traits Character
 | Character |  |  |
 | Level | Intermediate | Major |
 | 1st | — | +2 on Sense Motive checks |
-| 2nd | +2 on Sense Motive<br>checks | Alertness |
+| 2nd | +2 on Sense Motive | Alertness |
+|  | checks |  |
 | 3rd | — | Wisdom +1 |
 | 4th | Alertness | Protection from evil 1/day (Sp) |
 | 5th | — | Celestial affinity +21 |
@@ -817,7 +818,8 @@ Celestial Bloodline Traits Character
 | 11th | — | Celestial affinity +41 |
 | 12th | Smite evil 1/day (Su)2 | Resistance to cold 5 (Ex) |
 | 13th | — | +2 on Listen checks |
-| 14th | +2 on Concentration<br>checks | Improved Initiative |
+| 14th | +2 on Concentration | Improved Initiative |
+|  | checks |  |
 | 15th | — | Constitution +1 |
 | 16th | Resistance to elec-<br>tricity 5 (Ex) | Resistance to acid 5 (Ex) |
 | 17th | — | Celestial affinity +61 |
@@ -2350,7 +2352,7 @@ Spells per Day
 
 | Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +2 | +0 | +2 | Illusion aptitude, | keen senses | — |
+| 1st | +0 | +2 | +0 | +2 | Illusion aptitude, keen senses |  | — |
 | 2nd | +1 | +3 | +0 | +3 | Mirror image |  | +1 level of bard |
 | 3rd<br>in the nature of their race and the love of new experience that<br>they seldom realize they champion and demonstrate the greatest<br>virtues of gnomekind. | +2 | +3 | +1 | +3 | Ability boost (Cha | +2) | +1 level of bard |
 |  |  |  |  |  |  | If a gnome paragon<br>no effect. | has no levels in bard, this class feature has |
@@ -3765,7 +3767,7 @@ Characters who use this option lose the ability to spontaneously cast cure, infl
 
 Table 2–2: Spells Known
 
-—————— Spells Known —–—————
+Spells Known
 
 | Level 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4445,7 +4447,7 @@ Multiclassing: A character can multiclass between arcane spellcaster and divine 
 
 Table 2–8: The Spellcaster
 
-———––—————— Spells per Day ————————
+Spells per Day
 
 |  | Base | Good | Poor |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4473,7 +4475,7 @@ Table 2–8: The Spellcaster
 
 Table 2–9: Spellcaster Spells Known
 
-—————— Spells Known ——————— Level 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
+Spells Known Level 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
 
 | 1st | 4 | 2 | — | — | — | — | — | — | — | — |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7902,7 +7904,8 @@ Sample Themed List: Petitioners of Yeenoghu A loose alliance of savage gnoll ade
 | Hyena | Fiendish | CE | 1 |
 | Summon monster III |  |  |  |
 | Demon, dretch | — | CE | 2 |
-| Elemental, Small<br>(earth or fire) | — | N | 1 |
+| Elemental, Small | — | N | 1 |
+| (earth or fire) |  |  |  |
 | Gnoll, 1st-level fighter | Fiendish | CE | 2 |
 | Hyena | Shadow[^p138-1] | CE | 2 |
 | Summon monster IV |  |  |  |
@@ -7911,19 +7914,23 @@ Sample Themed List: Petitioners of Yeenoghu A loose alliance of savage gnoll ade
 | Ghast (extraplanar) | — | CE | 3 |
 | Howler | — | CE | 3 |
 | Summon monster V |  |  |  |
-| Elemental, Medium<br>(earth or fire) | — | N | 3 |
+| Elemental, Medium | — | N | 3 |
+| (earth or fire) |  |  |  |
 | Gnoll, 4th-level barbarian | Fiendish | CE | 5 |
 | Marrash[^p138-2] | — | LE | 5 |
 | Summon monster VI |  |  |  |
-| Elemental, Large<br>(earth or fire) | — | NN | 5 |
+| Elemental, Large | — | NN | 5 |
+| (earth or fire) |  |  |  |
 | Chaos beast | — | CN | 7 |
 | Gnoll, 5th-level ranger | Fiendish | CE | 6 |
 | Summon monster VII |  |  |  |
-| Elemental, Huge<br>(earth or fire) | — | N | 7 |
+| Elemental, Huge | — | N | 7 |
+| (earth or fire) |  |  |  |
 | Demon, babau | — | CE | 5 |
 | Gnoll, 7th-level rogue | Shadow[^p138-1] | CE | 8 |
 | Summon monster VIII |  |  |  |
-| Elemental, greater<br>(earth or fire) | — | N | 9 |
+| Elemental, greater | — | N | 9 |
+| (earth or fire) |  |  |  |
 | Gnoll, 8th-level fighter | Fiendish | CE | 9 |
 | Demon, vrock | — | CE | 9 |
 
@@ -10852,13 +10859,15 @@ Honor Score Modifier
 | Family enmity with state religion | –2 |
 | Family open heretics (cumulative with above) | –2 |
 | Family part of state religion | +2 |
-| Family strongly committed to state religion<br>(cumulative with above) | +2 |
+| Family strongly committed to state religion |  |
+| (cumulative with above) | +2 |
 | Family reputation good | +1 |
 | Family reputation outstanding | +2 |
 | Family reputation mostly bad | –1 |
 | Family reputation bad | –2 |
 | Family is part of the government | +2 |
-| Family strongly supports government<br>(cumulative with above) | +2 |
+| Family strongly supports government |  |
+| (cumulative with above) | +2 |
 | Family loyal opposition to government | +0 |
 | Family dissidents | –2 |
 | Family radicals | –4 |
@@ -11297,9 +11306,7 @@ Forbidden Lore: The Knowledge (forbidden lore) skill presented in this variant r
 
 Table 6–5: Sanity Loss from Creatures
 
-—————————————
-
-Monster Size —————————————
+Monster Size
 
 | Monster Type | Up to Tiny | Small | Medium | Large | Huge | Gargantuan | Colossal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12379,154 +12386,154 @@ Chapter 1: Races
 
 | ✔ Page Variant Name | Notes |
 | --- | --- |
-| ____ 6 Aquatic Races | _________________________________________________________________________ |
-| ____ 8 Arctic Races | _________________________________________________________________________ |
-| ____ 11 Desert Races | _________________________________________________________________________ |
-| ____ 13 Jungle Races | _________________________________________________________________________ |
-| ____ 16 Races of Air | _________________________________________________________________________ |
-| ____ 16 Races of Earth | _________________________________________________________________________ |
-| ____ 17 Races of Fire | _________________________________________________________________________ |
-| ____ 17 Races of Water | _________________________________________________________________________ |
-| ____ 18 Reducing Level Adjustments | _________________________________________________________________________ |
-| ____ 19 Bloodlines | _________________________________________________________________________ |
-| ____ 32 Racial Paragon Classes | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ 6 Aquatic Races |  |
+| ____ 8 Arctic Races |  |
+| ____ 11 Desert Races |  |
+| ____ 13 Jungle Races |  |
+| ____ 16 Races of Air |  |
+| ____ 16 Races of Earth |  |
+| ____ 17 Races of Fire |  |
+| ____ 17 Races of Water |  |
+| ____ 18 Reducing Level Adjustments |  |
+| ____ 19 Bloodlines |  |
+| ____ 32 Racial Paragon Classes |  |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 | Chapter 2: Classes |  |
 | ✔ Page Variant Name | Notes |
-| ____ 48 Totem Barbarian | _________________________________________________________________________ |
-| ____ 49 Bardic Sage | _________________________________________________________________________ |
-| ____ 50 Divine Bard | _________________________________________________________________________ |
-| ____ 50 Savage Bard | _________________________________________________________________________ |
-| ____ 50 Cloistered Cleric | _________________________________________________________________________ |
-| ____ 51 Druidic Avenger | _________________________________________________________________________ |
-| ____ 51 Thug | _________________________________________________________________________ |
-| ____ 52 Monk Fighting Styles | _________________________________________________________________________ |
-| ____ 53 Paladin Variants | _________________________________________________________________________ |
-| ____ 55 Planar Ranger | _________________________________________________________________________ |
-| ____ 55 Urban Ranger | _________________________________________________________________________ |
-| ____ 56 Wilderness Rogue | _________________________________________________________________________ |
-| ____ 56 Battle Sorcerer | _________________________________________________________________________ |
-| ____ 57 Domain Wizard | _________________________________________________________________________ |
+| ____ 48 Totem Barbarian |  |
+| ____ 49 Bardic Sage |  |
+| ____ 50 Divine Bard |  |
+| ____ 50 Savage Bard |  |
+| ____ 50 Cloistered Cleric |  |
+| ____ 51 Druidic Avenger |  |
+| ____ 51 Thug |  |
+| ____ 52 Monk Fighting Styles |  |
+| ____ 53 Paladin Variants |  |
+| ____ 55 Planar Ranger |  |
+| ____ 55 Urban Ranger |  |
+| ____ 56 Wilderness Rogue |  |
+| ____ 56 Battle Sorcerer |  |
+| ____ 57 Domain Wizard |  |
 
-____ 59 Specialist Wizard Variants _________________________________________________________________________ ____ 64 Spontaneous Divine Casters _________________________________________________________________________
+____ 59 Specialist Wizard Variants ____ 64 Spontaneous Divine Casters
 
-| ____ 65 Favored Environment | _________________________________________________________________________ |
+| ____ 65 Favored Environment |  |
 | --- | --- |
-| ____ 66 Whirling Frenzy | _________________________________________________________________________ |
-| ____ 66 Level Check Turning | _________________________________________________________________________ |
-| ____ 67 Planar Banishment | _________________________________________________________________________ |
-| ____ 67 Aspect of Nature | _________________________________________________________________________ |
-| ____ 69 Prestige Bard | _________________________________________________________________________ |
-| ____ 70 Prestige Paladin | _________________________________________________________________________ |
-| ____ 71 Prestige Ranger | _________________________________________________________________________ |
-| ____ 72 Gestalt Characters | _________________________________________________________________________ |
-| ____ 76 Generic Classes | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ 66 Whirling Frenzy |  |
+| ____ 66 Level Check Turning |  |
+| ____ 67 Planar Banishment |  |
+| ____ 67 Aspect of Nature |  |
+| ____ 69 Prestige Bard |  |
+| ____ 70 Prestige Paladin |  |
+| ____ 71 Prestige Ranger |  |
+| ____ 72 Gestalt Characters |  |
+| ____ 76 Generic Classes |  |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 
 Chapter 3: Building Characters
 
 | ✔ Page Variant Name | Notes |
 | --- | --- |
-| ____ 79 Alternative Skill System | _________________________________________________________________________ |
-| ____ 81 Complex Skill Checks | _________________________________________________________________________ |
-| ____ 86 Character Traits | _________________________________________________________________________ |
-| ____ 91 Character Flaws | _________________________________________________________________________ |
-| ____ 92 Spelltouched Feats | _________________________________________________________________________ |
-| ____ 94 Weapon Group Feats | _________________________________________________________________________ |
-| ____ 97 Craft Points | _________________________________________________________________________ |
-| ____ 100 Character Background | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ 79 Alternative Skill System |  |
+| ____ 81 Complex Skill Checks |  |
+| ____ 86 Character Traits |  |
+| ____ 91 Character Flaws |  |
+| ____ 92 Spelltouched Feats |  |
+| ____ 94 Weapon Group Feats |  |
+| ____ 97 Craft Points |  |
+| ____ 100 Character Background |  |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 | Chapter 4: Adventuring |  |
 | ✔ Page Variant Name | Notes |
-| ____ 109 Defense Bonus | _________________________________________________________________________ |
-| ____ 111 Armor as Damage | _________________________________________________________________________ |
+| ____ 109 Defense Bonus |  |
+| ____ 111 Armor as Damage |  |
 
 Reduction
 
-____ 112 Armor Damage Conversion _________________________________________________________________________
+____ 112 Armor Damage Conversion
 
-| ____ 113 Injury System | _________________________________________________________________________ |
+| ____ 113 Injury System |  |
 | --- | --- |
-| ____ 115 Vitality and Wound Points | _________________________________________________________________________ |
-| ____ 119 Reserve Points | _________________________________________________________________________ |
-| ____ 119 Massive Damage | _________________________________________________________________________ |
-| ____ 121 Death and Dying | _________________________________________________________________________ |
-| ____ 122 Action Points | _________________________________________________________________________ |
-| ____ 124 Combat Facing | _________________________________________________________________________ |
-| ____ 128 Hex Grid | _________________________________________________________________________ |
-| ____ 129 Variable Modifiers | _________________________________________________________________________ |
-| ____ 132 Bell Curve Rolls | _________________________________________________________________________ |
-| ____ 133 Players Roll All the Dice | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ 115 Vitality and Wound Points |  |
+| ____ 119 Reserve Points |  |
+| ____ 119 Massive Damage |  |
+| ____ 121 Death and Dying |  |
+| ____ 122 Action Points |  |
+| ____ 124 Combat Facing |  |
+| ____ 128 Hex Grid |  |
+| ____ 129 Variable Modifiers |  |
+| ____ 132 Bell Curve Rolls |  |
+| ____ 133 Players Roll All the Dice |  |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 | Chapter 5: Magic |  |
 | ✔ Page Variant Name | Notes |
-| ____ 135 Magic Rating | _________________________________________________________________________ |
-| ____ 136 Summon Monster Variants | _________________________________________________________________________ |
-| ____ 139 Metamagic Components | _________________________________________________________________________ |
-| ____ 151 Spontaneous Metamagic | _________________________________________________________________________ |
-| ____ 153 Spell Points | _________________________________________________________________________ |
-| ____ 157 Recharge Magic | _________________________________________________________________________ |
-| ____ 162 Legendary Weapons | _________________________________________________________________________ |
-| ____ 170 Item Familiars | _________________________________________________________________________ |
-| ____ 174 Incantations | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ 135 Magic Rating |  |
+| ____ 136 Summon Monster Variants |  |
+| ____ 139 Metamagic Components |  |
+| ____ 151 Spontaneous Metamagic |  |
+| ____ 153 Spell Points |  |
+| ____ 157 Recharge Magic |  |
+| ____ 162 Legendary Weapons |  |
+| ____ 170 Item Familiars |  |
+| ____ 174 Incantations |  |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 
 Chapter 6: Campaigns
 
 | ✔ Page Variant Name | Notes |
 | --- | --- |
-| ____ 179 Contacts | _________________________________________________________________________ |
-| ____ 180 Reputation | _________________________________________________________________________ |
-| ____ 185 Honor | _________________________________________________________________________ |
-| ____ 189 Taint | _________________________________________________________________________ |
-| ____ 191 Tainted Prestige Classes | _________________________________________________________________________ |
-| ____ 194 Sanity | _________________________________________________________________________ |
-| ____ 210 Test-Based Prerequisites | _________________________________________________________________________ |
-| ____ 213 Level-Independent | _________________________________________________________________________ |
+| ____ 179 Contacts |  |
+| ____ 180 Reputation |  |
+| ____ 185 Honor |  |
+| ____ 189 Taint |  |
+| ____ 191 Tainted Prestige Classes |  |
+| ____ 194 Sanity |  |
+| ____ 210 Test-Based Prerequisites |  |
+| ____ 213 Level-Independent |  |
 | XP Awards |  |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
-| ____ ___ ____________________ | _________________________________________________________________________ |
+| ____ ___ |  |
+| ____ ___ |  |
+| ____ ___ |  |
 | Dungeon Master’s Guide Variants |  |
 | ✔ Page Variant Name | Notes |
-| ____ 22 Roll Initiative Each Round | _________________________________________________________________________ |
-| ____ 23 Sapient Mounts | _________________________________________________________________________ |
-| ____ 24 Striking the Cover | _________________________________________________________________________ |
-| ____ 25 Automatic Hits and Misses | _________________________________________________________________________ |
-| ____ 25 Defense Roll1 | _________________________________________________________________________ |
-| ____ 27 Clobbered | _________________________________________________________________________ |
-| ____ 27 Massive Damage Based<br>on Size1 | _________________________________________________________________________ |
-| ____ 27 Damage to Specific Areas | _________________________________________________________________________ |
-| ____ 27 Weapon Equivalencies | _________________________________________________________________________ |
-| ____ 28 Instant Kill | _________________________________________________________________________ |
-| ____ 28 Softer Critical Hits | _________________________________________________________________________ |
-| ____ 28 Critical Misses (Fumbles) | _________________________________________________________________________ |
-| ____ 33 Skills with Different Abilities | _________________________________________________________________________ |
-| ____ 34 Critical Success or Failure | _________________________________________________________________________ |
-| ____ 35 Saves with Different Abilities | _________________________________________________________________________ |
-| ____ 36 Spell Roll1 | _________________________________________________________________________ |
-| ____ 36 Power Components | _________________________________________________________________________ |
-| ____ 37 Summoning Individual | _________________________________________________________________________ |
+| ____ 22 Roll Initiative Each Round |  |
+| ____ 23 Sapient Mounts |  |
+| ____ 24 Striking the Cover |  |
+| ____ 25 Automatic Hits and Misses |  |
+| ____ 25 Defense Roll1 |  |
+| ____ 27 Clobbered |  |
+| ____ 27 Massive Damage Based<br>on Size1 |  |
+| ____ 27 Damage to Specific Areas |  |
+| ____ 27 Weapon Equivalencies |  |
+| ____ 28 Instant Kill |  |
+| ____ 28 Softer Critical Hits |  |
+| ____ 28 Critical Misses (Fumbles) |  |
+| ____ 33 Skills with Different Abilities |  |
+| ____ 34 Critical Success or Failure |  |
+| ____ 35 Saves with Different Abilities |  |
+| ____ 36 Spell Roll1 |  |
+| ____ 36 Power Components |  |
+| ____ 37 Summoning Individual |  |
 | Monsters1 |  |
-| ____ 39 Free-Form Experience | _________________________________________________________________________ |
-| ____ 40 Faster or Slower Experience | _________________________________________________________________________ |
-| ____ 70 What Disabling a Device | _________________________________________________________________________ |
+| ____ 39 Free-Form Experience |  |
+| ____ 40 Faster or Slower Experience |  |
+| ____ 70 What Disabling a Device |  |
 | Means |  |
-| ____ 130 Upkeep | _________________________________________________________________________ |
-| ____ 214 New Magic Items | _________________________________________________________________________ |
-| ____ 290 Separate Ability Loss | _________________________________________________________________________ |
-| ____ 297 Nonmagical Psionics | _________________________________________________________________________ |
-| ____ 303 Less Lethal Falls | _________________________________________________________________________ |
+| ____ 130 Upkeep |  |
+| ____ 214 New Magic Items |  |
+| ____ 290 Separate Ability Loss |  |
+| ____ 297 Nonmagical Psionics |  |
+| ____ 303 Less Lethal Falls |  |
 
 1 See related variants in this book.
 

@@ -735,8 +735,12 @@ Table 1–5: Effects of Sunlight Spells
 | Spell | Effect |
 | --- | --- |
 | Searing light | Deals 1d6/level damage to undead at range,<br>or 1d8/level damage to sunlight-vulnerable<br>undead at range |
-| Sunbeam | Deals 1d6/level damage to undead at range,<br>or destroys sunlight-vulnerable undead at<br>range |
-| Sunburst | Deals 1d6/level damage to undead at range,<br>or destroys sunlight-vulnerable undead at<br>range |
+| Sunbeam | Deals 1d6/level damage to undead at range, |
+|  | or destroys sunlight-vulnerable undead at |
+|  | range |
+| Sunburst | Deals 1d6/level damage to undead at range, |
+|  | or destroys sunlight-vulnerable undead at |
+|  | range |
 
 Reason for Vulnerability: Why are some undead rendered powerless by sunlight, while others are destroyed by it, and yet others can blithely ignore it? Many have suggested theories to answer that question. Some early scholars suggested that sunlight was a manifestation of positive energy. However, if that were the case, presumably all undead would have some vulnerability to it (or at least those without resistance to positive energy), and since that does not seem to be the case, this theory has been discredited.
 
@@ -921,9 +925,11 @@ Table 2–1: New Feats
 |  | Daunting Presence |  |
 | Contagious Paralysis | Paralysis extraordinary or supernatural ability | Paralysis spreads to those who touch target |
 | Corrupted Wild Shape | Undead type, wild shape class feature | Undead druids retain ability to wild shape |
-| Death Master | Cha 13, undead type, Daunting Presence,<br>base attack bonus +1 | On your critical hit, target is also shaken |
+| Death Master | Cha 13, undead type, Daunting Presence, | On your critical hit, target is also shaken |
+|  | base attack bonus +1 |  |
 | Eviscerator | Cha 13, undead type, Daunting Presence, | On your critical hit, foe and its allies are shaken |
-|  | Death Master, Improved Critical,<br>base attack bonus +1 |  |
+|  | Death Master, Improved Critical, |  |
+|  | base attack bonus +1 |  |
 | Empowered | Cha 11, undead type, incorporeal subtype, | Increase variable effects of ability damage |
 | Ability Damage | supernatural ability to drain<br>or damage an ability score | or ability drain |
 | Endure Sunlight | Sunlight powerlessness<br>or sunlight-related weakness | Resist dangerous effects of sunlight |
@@ -9630,20 +9636,24 @@ Demon (blood fiend)[^p138-1] 1d4 Con drain (bite) the mummy’s slam attack). Ta
 | Hullathoin[^p138-1] | 1d10 Str damage (bite or tentacle[^5]) |
 |  | 1d6 Cha damage (deform[^p138-2]) |
 |  | 1d6 Str damage (ring of pus) |
-| Jahi[^p138-3] | 1d4 Cha damage<br>(incorporeal touch) |
+| Jahi[^p138-3] | 1d4 Cha damage |
+|  | (incorporeal touch) |
 |  | 1d3 Cha drain (chosen one) |
 | Mummy | 1d6 Con and Cha damage<br>(mummy rot) |
 | Murk4 | 1d6 Wis damage<br>(Wisdom damage) |
 | Nightshade<br>(nightcrawler) | 2d6 Str damage (sting[^5]) |
-| Shadow | 1d6 Str damage<br>(incorporeal touch) |
-| Shadow, greater | 1d8 Str damage<br>(incorporeal touch) |
+| Shadow | 1d6 Str damage |
+|  | (incorporeal touch) |
+| Shadow, greater | 1d8 Str damage |
+|  | (incorporeal touch) |
 | Skin kite[^4] | 1d4 Cha damage (steal skin) |
 | Skulking cyst[^4] | 1d4 Con damage (blood drain) |
 | Spectral lyrist[^4] | 1d6 Cha drain (incorporeal touch) |
 | Swordwraith[^p138-1] | 1 Str damage (weapon) |
 | Ulgurstasa[^p138-1] | 3d6 Con drain (breath weapon) |
 |  | 1d8 Con drain (necromantic acid[^6]) |
-| Umbral creature[^4] | Str damage based on size<br>(incorporeal touch) |
+| Umbral creature[^4] | Str damage based on size |
+|  | (incorporeal touch) |
 | Vampire | 1d4 Con drain (blood drain[^p138-2]) |
 | Vampire spawn | 1d4 Con drain (blood drain[^p138-2]) |
 | Voidwraith[^4] | 1d2 Con drain (steal breath) |

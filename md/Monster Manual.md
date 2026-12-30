@@ -6510,18 +6510,30 @@ Black Dragon Abilities by Age
 
 | Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Wyrmling | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 | 15 (+2 size,+3 natural),<br>touch 12, flat-footed 15 | Immunity to acid, water breathing | — | — |
-| Very young | 60 ft., fly 100 ft. (average),<br>swim 60 ft. | +0 | 17 (+1 size,+6 natural)<br>touch 11, flat-footed 17 |  | — | — |
-| Young | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 19 (+9 natural),<br>touch 10, flat-footed 19 |  | — | — |
-| Juvenile | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 22 (+12 natural),<br>touch 10, flat-footed 22 | Darkness | — | — |
-| Young adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 24 (–1 size,+15 natural),<br>touch 9, flat-footed 24 | DR 5/magic | 1st | 17 |
-| Adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 27 (–1 size,+18 natural),<br>touch 9, flat-footed 27 | Corrupt water | 3rd | 18 |
-| Mature adult | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 29 (–2 size,+21 natural),<br>touch 8, flat-footed 29 | DR 10/magic | 5th | 21 |
-| Old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 32 (–2 size,+24 natural),<br>touch 8, flat-footed 32 | Plant growth | 7th | 22 |
-| Very old | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 35 (–2 size,+27 natural),<br>touch 8, flat-footed 35 | DR 15/magic | 9th | 23 |
-| Ancient | 60 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 38 (–2 size,+30 natural),<br>touch 8, flat-footed 38 | Insect plague | 11th | 25 |
-| Wyrm | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 39 (–4 size,+33 natural),<br>touch 6, flat-footed 39 | DR 20/magic | 13th | 26 |
-| Great wyrm<br>are thin, small, and glossy. As the dragon ages,<br>larger, thicker, and duller, helping it camouflage itself in<br>swamps and marshes. | 60 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–4 size,+36 natural),<br>touch 6, flat-footed 42<br>they become Combat | Charm reptiles | 15th | 28 |
+| Wyrmling | 60 ft., fly 100 ft. (average), | +0 | 15 (+2 size,+3 natural),<br>touch 12, flat-footed 15 | Immunity to acid, water breathing | — | — |
+|  | swim 60 ft. |  |  |  |  |  |
+| Very young | 60 ft., fly 100 ft. (average), | +0 | 17 (+1 size,+6 natural)<br>touch 11, flat-footed 17 |  | — | — |
+|  | swim 60 ft. |  |  |  |  |  |
+| Young | 60 ft., fly 150 ft. (poor), | +0 | 19 (+9 natural),<br>touch 10, flat-footed 19 |  | — | — |
+|  | swim 60 ft. |  |  |  |  |  |
+| Juvenile | 60 ft., fly 150 ft. (poor), | +0 | 22 (+12 natural),<br>touch 10, flat-footed 22 | Darkness | — | — |
+|  | swim 60 ft. |  |  |  |  |  |
+| Young adult | 60 ft., fly 150 ft. (poor), | +0 | 24 (–1 size,+15 natural),<br>touch 9, flat-footed 24 | DR 5/magic | 1st | 17 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Adult | 60 ft., fly 150 ft. (poor), | +0 | 27 (–1 size,+18 natural),<br>touch 9, flat-footed 27 | Corrupt water | 3rd | 18 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Mature adult | 60 ft., fly 150 ft. (poor), | +0 | 29 (–2 size,+21 natural),<br>touch 8, flat-footed 29 | DR 10/magic | 5th | 21 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Old | 60 ft., fly 150 ft. (poor), | +0 | 32 (–2 size,+24 natural),<br>touch 8, flat-footed 32 | Plant growth | 7th | 22 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Very old | 60 ft., fly 150 ft. (poor), | +0 | 35 (–2 size,+27 natural),<br>touch 8, flat-footed 35 | DR 15/magic | 9th | 23 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Ancient | 60 ft., fly 150 ft. (poor), | +0 | 38 (–2 size,+30 natural),<br>touch 8, flat-footed 38 | Insect plague | 11th | 25 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Wyrm | 60 ft., fly 200 ft. (clumsy), | +0 | 39 (–4 size,+33 natural),<br>touch 6, flat-footed 39 | DR 20/magic | 13th | 26 |
+|  | swim 60 ft. |  |  |  |  |  |
+| Great wyrm | 60 ft., fly 200 ft. (clumsy), | +0 | 42 (–4 size,+36 natural),<br>touch 6, flat-footed 42<br>they become Combat | Charm reptiles | 15th | 28 |
+| are thin, small, and glossy. As the dragon ages,<br>larger, thicker, and duller, helping it camouflage itself in<br>swamps and marshes. | swim 60 ft. |  |  |  |  |  |
 |  |  |  | Black dragons<br>roundings as cover. When fighting in heavily forested swamps<br>and marshes, they try to stay in the water or on the ground; trees<br>and leafy canopies limit their aerial maneuverability. When out-<br>matched, a black dragon attempts to fly out of sight, so as not to<br>leave tracks, and hide in a deep pond or bog.<br>hunt for red Breath<br>within the lair weapon, a | prefer to ambush their targets,<br>Weapon (Su): A black dragon has<br>line of acid. | using their<br>one type of | sur-<br>breath |
 |  |  |  | Water<br>dragons some- indefinitely<br>of gold, abilities | Breathing (Ex): A black dragon can<br>and can freely use its breath weapon,<br>while submerged. | breathe underwater<br>spells, and | other |
 |  |  |  | Corrupt<br>can stagnate 10 cubic feet of water, making it become still, foul,<br>and unable to support animal life. The ability spoils liq- | Water (Sp): Once per day an adult or<br>uids containing water. Magic<br>potions) and items in a<br>must succeed on a Will<br>that of the dragon’s<br>ence) or<br>ability<br>a | older black<br>items (such<br>creature’s possession<br>save (DC<br>frightful<br>become fouled.<br>is the equivalent<br>1st-level spell.<br>range is equal<br>that of the<br>on’s<br>presence. | dragon<br>as<br>equal to<br>pres-<br>This<br>of<br>Its<br>to<br>drag-<br>frightful |
@@ -7134,15 +7146,23 @@ Gold Dragon Abilities by Age
 | Age | Speed | Initiative | AC | Special Abilities | Caster Level | SR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Wyrmling | 60 ft., fly 200 ft. (poor),<br>swim 60 ft | +0 | 17 (+7 natural)<br>touch 10, | Alternate form, immunity to fire,<br>flat-footed 17 vulnerability to cold, water breathing | — | — |
-| Very young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 19 (–1 size,<br>touch 9, | +10 natural)<br>flat-footed 19 | — | — |
-| Young | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 22 (–1 size,<br>touch 9, | +13 natural)<br>flat-footed 22 | 1st | — |
-| Juvenile | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 25 (–1 size,<br>touch 9, | +16 natural) Bless<br>flat-footed 25 | 3rd | — |
-| Young adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 27 (–2 size,<br>touch 8, | +19 natural) DR 5/magic<br>flat-footed 27 | 5th | 21 |
-| Adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 30 (–2 size,<br>touch 8, | +22 natural Luck bonus<br>flat-footed 30 | 7th | 23 |
-| Mature adult | 60 ft., fly 200 ft. (poor),<br>swim 60 ft. | +0 | 33 (–2 size,<br>touch 8, | +25 natural) DR 10/magic<br>flat-footed 33 | 9th | 25 |
+| Very young | 60 ft., fly 200 ft. (poor), | +0 | 19 (–1 size, | +10 natural)<br>flat-footed 19 | — | — |
+|  | swim 60 ft. |  | touch 9, |  |  |  |
+| Young | 60 ft., fly 200 ft. (poor), | +0 | 22 (–1 size, | +13 natural)<br>flat-footed 22 | 1st | — |
+|  | swim 60 ft. |  | touch 9, |  |  |  |
+| Juvenile | 60 ft., fly 200 ft. (poor), | +0 | 25 (–1 size, | +16 natural) Bless<br>flat-footed 25 | 3rd | — |
+|  | swim 60 ft. |  | touch 9, |  |  |  |
+| Young adult | 60 ft., fly 200 ft. (poor), | +0 | 27 (–2 size, | +19 natural) DR 5/magic<br>flat-footed 27 | 5th | 21 |
+|  | swim 60 ft. |  | touch 8, |  |  |  |
+| Adult | 60 ft., fly 200 ft. (poor), | +0 | 30 (–2 size, | +22 natural Luck bonus<br>flat-footed 30 | 7th | 23 |
+|  | swim 60 ft. |  | touch 8, |  |  |  |
+| Mature adult | 60 ft., fly 200 ft. (poor), | +0 | 33 (–2 size, | +25 natural) DR 10/magic<br>flat-footed 33 | 9th | 25 |
+|  | swim 60 ft. |  | touch 8, |  |  |  |
 | Old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 34 (–4 size,<br>touch 6, | +28 natural) Geas/quest, detect gems<br>flat-footed 34 | 11th | 27 |
-| Very old | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 37 (–4 size,<br>touch 6, | +31 natural) DR 15/magic<br>flat-footed 37 | 13th | 28 |
-| Ancient | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 40 (–4 size,<br>touch 6, | +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
+| Very old | 60 ft., fly 250 ft. (clumsy), | +0 | 37 (–4 size, | +31 natural) DR 15/magic<br>flat-footed 37 | 13th | 28 |
+|  | swim 60 ft. |  | touch 6, |  |  |  |
+| Ancient | 60 ft., fly 250 ft. (clumsy), | +0 | 40 (–4 size, | +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
+|  | swim 60 ft. |  | touch 6, |  |  |  |
 | Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size,<br>touch 2, | +37 natural) DR 20/magic<br>flat-footed 39 | 17th | 31 |
 | Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, | +40 natural) Foresight<br>flat-footed 42<br>as arcane spells.<br>gem, it and every good creature in a 10-foot radius per age category<br>of the dragon receives a +1 luck bonus on all saving throws and<br>similar rolls, as for a stone of good luck (see the item description,<br>page 267 of the Dungeon Master’s Guide). If the dragon gives an<br>enspelled gem to another creature, only that bearer gets the<br>bonus. The effect lasts 1d3 hours plus 3 hours per age category of<br>the dragon but ends if the gem is destroyed. This ability is the<br>equivalent of a 2nd-level spell. | 19th | 33 |
 | *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains |  |  |  |
@@ -8283,7 +8303,7 @@ Skills: A water elemental has a +8 racial bonus on any Swim check to perform som
 
 Water Elemental Sizes
 
-––—––—— Vortex ——––––—
+Vortex
 
 | Elemental | Height | Weight | Save DC | Damage | Height |
 | --- | --- | --- | --- | --- | --- |

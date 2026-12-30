@@ -372,7 +372,7 @@ Religion: Some warmages favor Boccob (deity of magic), while others follow Wee J
 
 Table 1–2: The Warmage Base Attack Fort Ref Will death and magic). Many warmages revere no deity at all.
 
-——————— Spells per Day ———————
+Spells per Day
 
 | Level | Bonus | Save | Save | Save | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,7 +620,7 @@ Spellbooks: A wu jen must study her spellbooks each day to prepare her spells, m
 
 A wu jen begins play with a spellbook containing all 0- level wu jen spells plus three 1st-level spells of your choice. For each point of Intelligence bonus the wu jen has (see Table 1–1: Ability Modifiers and Bonus Spells, page 8 of the Player’s Handbook), the spellbook holds one additional 1st-level spell of your choice. At each new wu jen level, she gains two new spells of any spell level or levels that she can cast (based on her new wu jen level). For example, when Hide-yori
 
-——————— Spells per Day ———————
+Spells per Day
 
 <table>
 <tr>
@@ -748,10 +748,12 @@ Table 2–1: Prestige Classes by Type
 | Alienist | Full caster |
 | Argent savant | Full caster |
 | Blood magus | Unique capability |
-| Effigy master | Full caster,<br>unique capability |
+| Effigy master | Full caster, |
+|  | unique capability |
 | Elemental savant | Full caster,<br>transformational |
 | Enlightened fist | Noncaster |
-| Fatespinner | Full caster,<br>unique capability |
+| Fatespinner | Full caster, |
+|  | unique capability |
 | Geometer | Full caster |
 | Green Star adept | Transformational |
 | Initiate of the Sevenfold Veil | Full caster |
@@ -7287,9 +7289,12 @@ Color of
 
 | 1d6 | Beam | Effect |
 | --- | --- | --- |
-| 1 | Red | 20 points fire<br>damage (Reflex half) |
-| 2 | Orange | 40 points acid<br>damage (Reflex half) |
-| 3 | Yellow | 80 points electricity<br>damage (Reflex half) |
+| 1 | Red | 20 points fire |
+|  |  | damage (Reflex half) |
+| 2 | Orange | 40 points acid |
+|  |  | damage (Reflex half) |
+| 3 | Yellow | 80 points electricity |
+|  |  | damage (Reflex half) |
 | 4 | Green | Poison (Kills;<br>Fortitude partial,<br>take 1d6 Con<br>damage instead) |
 | 5 | Blue | Turned to stone<br>(Fortitude negates) |
 | 6 | Indigo | Insane, as insanity<br>spell (Will negates) |

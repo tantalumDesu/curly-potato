@@ -3444,10 +3444,12 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 2nd | +1 | +0 | +3 | +3 | Steal spell-like ability |
 | 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |
 | 4th | +3 | +1 | +4 | +4 | Stowaway |
-| 5th | +3 | +1 | +4 | +4 | Neutralize spell-like<br>ability |
+| 5th | +3 | +1 | +4 | +4 | Neutralize spell-like |
+|  |  |  |  |  | ability |
 | 6th | +4 | +2 | +5 | +5 | Sneak attack +2d6 |
 | 7th | +5 | +2 | +5 | +5 | Foil summoning |
-| 8th | +6 | +2 | +6 | +6 | Steal supernatural<br>ability |
+| 8th | +6 | +2 | +6 | +6 | Steal supernatural |
+|  |  |  |  |  | ability |
 | 9th | +6 | +3 | +6 | +6 | Sneak attack +3d6 |
 | 10th | +7 | +3 | +7 | +7 | Plane hop |
 
@@ -3731,14 +3733,16 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 1st | +1 | +0 | +0 | +2 | Holy fury, furious<br>strike +2/+1d6 |
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +2 | +0 | +0 | +3 | Divine succor<br>(10 points) |
-| 3rd | +3 | +1 | +1 | +3 | Divine resolve,<br>divine shield |
+| 3rd | +3 | +1 | +1 | +3 | Divine resolve, |
+|  |  |  |  |  | divine shield |
 | 4th | +4 | +1 | +1 | +4 | Furious strike |
 |  |  |  |  |  | +4/+2d6, mettle |
 | 5th | +5 | +1 | +1 | +4 | Divine succor<br>(20 points),<br>heroic sacrifice |
 | 6th | +6 | +2 | +2 | +5 | Call to judgment |
 | 7th | +7 | +2 | +2 | +5 | Furious strike +6/+3d6 |
 | 8th | +8 | +2 | +2 | +6 | Divine succor<br>(30 points) |
-| 9th | +9 | +3 | +3 | +6 | Improved divine<br>resolve, improved<br>divine shield |
+| 9th | +9 | +3 | +3 | +6 | Improved divine<br>resolve, improved |
+|  |  |  |  |  | divine shield |
 | 10th | +10 | +3 | +3 | +7 | Divine retribution,<br>furious strike +8/+4d6 |
 
 Class Skills (2 + Int modifier per level): Craft, Intimidate, Knowledge (religion), Knowledge (the planes), Listen, Sense Motive, Spot.

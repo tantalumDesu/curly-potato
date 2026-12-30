@@ -279,11 +279,16 @@ a fall is worth a page diff to confirm it is a fix and not a loss.
 | Scan | Reported | was in 0.2.1 |
 | --- | --- | --- |
 | `scan_bogus_headers.py md` | 3 (`Dungeon Master's Guide`, `Epic Level Handbook`, `Monster Manual`) | 4 |
-| `scan_gfm_tables.py md` | 0 invalid rows; 89 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
-| `scan_gfm_tables.py md` | 3085 GFM tables / 34107 data rows / 11876 columns; 236 HTML tables, 46 with `<th>`; 4,380 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
+| `scan_gfm_tables.py md` | 0 invalid rows; 92 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
+| `scan_gfm_tables.py md` | 3106 GFM tables / 34256 data rows / 11915 columns; 236 HTML tables, 46 with `<th>`; 4,318 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
 | `scan_junk.py md` | no leader-dot contents lines, index headings or running headers left; 25 bare-number lines remain in 6 books (ELH 3, Monster Manual 3, Monster Manual III 1, Player's Handbook 2, Player's Handbook II 9, Savage Species 7) - table value columns printed as prose lists, unchanged | 25 in the same 6 books |
 | `scan_gfm_tables.py md` | 0 tables whose delimiter row disagrees with the header (`gfm_bad_separator`: GFM renders no table then) | not counted |
 | `audit_word_loss.py build/new41 build/new43` | 0 pages of 6,253 flagged (0.2.1 -> 0.2.2 comparison: 63 pages, 352 tokens; none is a loss - the tokens are hyphen fragments (`effec-`, `tive`) now assembled into whole words, and old column-glue artifacts (`deniedge`, `creait`, `StartingTraitsAbility`) that no longer exist | - |
+
+The row and column gains since that baseline are one fix: a merged cell the
+page's column seam cut in two used to fold the rows below it into the header band,
+so the table printed holes. `md/` now carries 0 lines containing a run of six or
+more dashes (42 before), because those runs are leaders drawn in text, not values.
 
 ### The corpus is a test fixture now
 

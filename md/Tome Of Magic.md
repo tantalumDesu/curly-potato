@@ -981,8 +981,10 @@ Damage Reduction: You gain damage reduction 2/lawful. Eurynome’s Maul: As a sw
 | --- | --- |
 | 10th or lower | +1 warhammer |
 | 11th–14th | +1 anarchic warhammer |
-| 15th–18th | +1 anarchic adamantine<br>warhammer |
-| 19th or higher | +3 anarchic adamantine<br>warhammer |
+| 15th–18th | +1 anarchic adamantine |
+|  | warhammer |
+| 19th or higher | +3 anarchic adamantine |
+|  | warhammer |
 
 The warhammer disappears (until you summon it again) if it leaves your grasp for more than 1 round.
 
@@ -1954,8 +1956,10 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 
 | 1st | +1 | +2 | +0 | +0 | Aligned strike, patron<br>vestige, soul binding +1 |
 | --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +3 | +0 | +0 | Soul binding +2,<br>vestige’s protection |
-| 3rd | +3 | +3 | +1 | +1 | Soul binding +3,<br>vestige’s protection<br>aura |
+| 2nd | +2 | +3 | +0 | +0 | Soul binding +2, |
+|  |  |  |  |  | vestige’s protection |
+| 3rd | +3 | +3 | +1 | +1 | Soul binding +3, |
+|  |  |  |  |  | vestige’s protection<br>aura |
 | 4th | +4 | +4 | +1 | +1 | Soul binding +4,<br>vestige’s power |
 | 5th | +5 | +4 | +1 | +1 | Apotheosis, soul<br>binding +5, vestige’s<br>surge |
 
@@ -4504,7 +4508,7 @@ You can use each mystery you know a certain number of times per day depending on
 
 In order to cast a mystery, you must have an Intelligence score of at least 10 + the mystery’s level. The save DC for your mysteries equals 10 + mystery level + your Cha modifier. Even though as a shadowcaster you do not “cast spells” in the traditional sense, your levels in this class count for the purpose of determining your overall caster level.
 
-Table 2–2: Uses per Mystery per Day Class ——————— Mystery Level ——————— Level 1st 2nd 3rd 4th 5th 6th 7th 8th 9th new bonus feat for repeating a path you already know, and fundamentals do not apply for the purpose of bonus feats. You must meet the prerequisite (if any) in order to select a feat as a bonus feat. The list of feats you can select includes any metamagic feat (as described in the Player’s Handbook), Favored Mystery, Greater Path Focus, Nocturnal Caster, Path Focus, Shadow Vision, and any metashadow feat.
+Table 2–2: Uses per Mystery per Day Class Mystery Level Level 1st 2nd 3rd 4th 5th 6th 7th 8th 9th new bonus feat for repeating a path you already know, and fundamentals do not apply for the purpose of bonus feats. You must meet the prerequisite (if any) in order to select a feat as a bonus feat. The list of feats you can select includes any metamagic feat (as described in the Player’s Handbook), Favored Mystery, Greater Path Focus, Nocturnal Caster, Path Focus, Shadow Vision, and any metashadow feat.
 
 | 1st | 1 | – | – | – | – | – | – | – | – |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5300,14 +5304,17 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 1st | +0 | +2 | +0 | +0 | Unseen weapon<br>(unerring strike) |
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +1 | +3 | +0 | +0 | Shadow and stealth,<br>sudden strike +1d6 |
-| 3rd | +2 | +3 | +1 | +1 | Shadow vision,<br>unseen weapon<br>(unexpected strike) |
+| 3rd | +2 | +3 | +1 | +1 | Shadow vision, |
+|  |  |  |  |  | unseen weapon<br>(unexpected strike) |
 | 4th | +3 | +4 | +1 | +1 | Sudden strike +2d6 |
 | 5th | +3 | +4 | +1 | +1 | Unseen weapon<br>(ephemeral weapon) |
 | 6th | +4 | +5 | +2 | +2 | Sudden strike +3d6 |
-| 7th | +5 | +5 | +2 | +2 | See in darkness,<br>unseen weapon<br>(shadowy strike) |
+| 7th | +5 | +5 | +2 | +2 | See in darkness, |
+|  |  |  |  |  | unseen weapon<br>(shadowy strike) |
 | 8th | +6 | +6 | +2 | +2 | Sudden strike +4d6 |
 | 9th | +6 | +6 | +3 | +3 | Unseen weapon<br>(far shadow) |
-| 10th | +7 | +7 | +3 | +3 | Sudden strike +5d6,<br>unseen weapon<br>(free action) |
+| 10th | +7 | +7 | +3 | +3 | Sudden strike +5d6, |
+|  |  |  |  |  | unseen weapon<br>(free action) |
 
 Class Skills (2 + Int modifier per level): Bluff, Climb, Craft, Handle Animal, Hide, Intimidate, Jump, Move Silently, Profession, Ride, Swim.
 
@@ -5449,8 +5456,10 @@ Table 2–7: The Shadowsmith Hit Die: d8
 | 6th | +6 | +2 | +5 | +2 | Shadow craft<br>(enchanted) | 2 |
 | 7th | +7 | +2 | +5 | +2 | Armor of shadow +4 | 2 |
 | 8th | +8 | +2 | +6 | +2 | Shadow craft (armor) | 2 |
-| 9th | +9 | +3 | +6 | +3 | Shadow craft<br>(quickened) | 3 |
-| 10th | +10 | +3 | +7 | +3 | Shadow craft<br>(shadow striking),<br>armor of shadow<br>(quickened) | 3 |
+| 9th | +9 | +3 | +6 | +3 | Shadow craft | 3 |
+|  |  |  |  |  | (quickened) |  |
+| 10th | +10 | +3 | +7 | +3 | Shadow craft<br>(shadow striking),<br>armor of shadow | 3 |
+|  |  |  |  |  | (quickened) |  |
 
 Class Skills (6 + Int modifier per level): Climb, Concentration, Craft, Hide, Jump, Knowledge (arcana), Knowledge (the planes), Move Silently, Profession.
 

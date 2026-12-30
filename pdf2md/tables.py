@@ -34,6 +34,14 @@ GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two ce
 TIGHT_GUTTER_FACTOR = 0.45  # small-type tables: gap, in the line's own font size, between cells
 MAX_COLUMNS = 12
 MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
+
+# Ink this close across a seam is one phrase, not two values: a printed column
+# gap in these books measures 10pt or more, a word space 2-6pt.
+JOIN_GUTTER = 5.0
+
+# A row trailing a truncated table, printed below the grid: "etc. . . .".
+TRAILING_NOTE_RE = re.compile(r"^(?:etc|etc\.|continued|cont\.?)[\s.\u2026]*$", re.I)
+
 # A first column made only of bullets or list numbers means a list, not a table.
 # A numbered table note ("1 If the wearer...") starts with a capital letter; a cell
 # value such as "1 minute" does not. Notes end a table rather than join it.
@@ -706,9 +714,29 @@ def _opens_with_label(ln: Line) -> bool:
     return bool(run) and run[-1].endswith(":")
 
 
-def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
+def _is_continuation(
+    text: str, prev_text: str, indented: bool, repeated: bool = False
+) -> bool:
     """A line that continues the label above it: a wrapped phrase, not a new row."""
     if not text:
+        return False
+    # "etc. . . ." below a grid is the book's way of saying the table continues;
+    # it is not the tail of the value above it, and gluing it produced
+    # | 44-45<br>etc. . . . | on Player's Handbook Table 1-1.
+    if TRAILING_NOTE_RE.match(text.strip()):
+        return False
+    # A line whose text the block prints more than once is a value repeated down
+    # the rows, not the tail of the row above it. This is what the fold on
+    # Table 1-1 got wrong: the page's column seam cuts that table's merged cell
+    # "Can't cast spells tied to this ability" after "Can't", the right fragment
+    # opens with lowercase "cast", and the phrase - printed once for each of five
+    # ability scores - folded into the header line and turned five data rows into
+    # a second header band (the tall header cell, the empty columns, the 19-row
+    # half beside a 24-row one). Geometry cannot separate this from a legitimate
+    # wrap: a cleric stat table on page 31 has a tail hanging 37.5pt left of the
+    # header above it, and there the fold is right, so any threshold that rejects
+    # one rejects the other. Repetition can.
+    if repeated:
         return False
     if text[0].islower() or text[0] in ")(":
         return True
@@ -722,12 +750,15 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
     rows: list[list[int]] = []
     base = min(segs[i][0][0] for i in block if segs[i]) if block else 0.0
     texts = {i: render_line(lines[i]) for i in block}
+    # How many times the block prints each line's text, which is what tells a
+    # repeated cell value from the tail of a wrapped one (see _is_continuation).
+    repeats = Counter(t.strip() for t in texts.values() if t.strip())
     for i in block:
         text = texts[i]
         if rows:
             prev_text = texts[rows[-1][-1]]
             indented = bool(segs[i]) and segs[i][0][0] > base + 4
-            if _is_continuation(text, prev_text, indented):
+            if _is_continuation(text, prev_text, indented, repeats[text.strip()] > 1):
                 rows[-1].append(i)
                 continue
         rows.append([i])  # a new label starts a new row
@@ -1272,6 +1303,57 @@ def _merge_halves(ga, a, b, bands=()):
             if cell is not None:
                 place(cell, (rpos[r], lt.ncols + c), (rpos[cell.row], lt.ncols + cell.col))
 
+    # A merged cell that the page's column seam cut in two. The printed span runs
+    # across the seam, so its words sit one to a side with no more between them
+    # than a word space, and the print marks the cell's own left border with a
+    # leader rule. Rejoin the ink and place it in the first column that border
+    # stands in; the columns it spans stay empty, which is as near to a colspan as
+    # GFM gets. *Player's Handbook* Table 1-1's "Can't cast spells tied to this
+    # ability" spans the ten spell columns and was emitting as | Can't | cast
+    # spells tied to this ability |.
+    seam = lt.ncols
+    for r in range(len(grid)):
+        if seam >= len(grid[r]):
+            continue
+        cl, cr = grid[r][seam - 1], grid[r][seam]
+        if cl is None or cr is None or cl is cr or cl.empty or cr.empty:
+            continue
+        if cl.rowspan > 1 or cl.colspan > 1 or cr.rowspan > 1 or cr.colspan > 1:
+            continue
+        ends = max((w.x1 for ln in cl.lines for w in ln.words), default=0.0)
+        starts = min((w.x0 for ln in cr.lines for w in ln.words), default=math.inf)
+        if starts - ends > JOIN_GUTTER:
+            continue  # a real column gap: two cells, not one cut phrase
+        border = min(
+            (
+                w.x0
+                for c in range(seam)
+                if grid[r][c] is not None
+                for ln in grid[r][c].lines
+                for w in ln.words
+                if w.hidden
+            ),
+            default=None,
+        )
+        right_text = render_line(cr.lines[0], skip_hidden=True).strip() if cr.lines else ""
+        if border is None and not (right_text[:1].islower() or right_text[:1] in ")("):
+            continue  # nothing says the print joined them: leave two cells alone
+        words = [w for ln in cl.lines for w in ln.words]
+        words += [w for ln in cr.lines for w in ln.words]
+        target = cl
+        if border is not None:
+            for c in range(seam):
+                cell = grid[r][c]
+                if cell is None or cell is cl or cell.rowspan > 1 or cell.colspan > 1:
+                    continue
+                if cell.bbox[0] - 1.0 <= border <= cell.bbox[2] + 1.0:
+                    target = cell
+                    break
+        target.lines = layout_words(words)
+        if target is not cl:
+            cl.lines = []
+        cr.lines = []
+
     grid = _spread_overflow(grid, lt.ncols, len(grid))
     tb = TableBlock(
         # (left, top, right, bottom)
@@ -1286,7 +1368,9 @@ def _merge_halves(ga, a, b, bands=()):
         has_header=lt.has_header and rt.has_header,
     )
     caption = "\n\n".join(
-        render_line(ln).strip() for ln in sorted(bands, key=lambda ln: ln.top) if ln.words
+        render_line(ln, skip_hidden=True).strip()
+        for ln in sorted(bands, key=lambda ln: ln.top)
+        if ln.words
     )
     return AlignedResult(
         table=tb,

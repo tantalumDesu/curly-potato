@@ -284,6 +284,11 @@ def _mid_spanning_rows(words: list[Word]) -> set[int]:
 
 
 def _find_gutter(words: list[Word], min_gap: float, strict: bool) -> Optional[tuple[float, float]]:
+    # A gutter needs two sides. Callers filter ornament and rule words out
+    # before asking (`regroup_full_bands` does), and a band can hold nothing
+    # else - a page whose column is ruled but whose ink is all leader dashes.
+    if len(words) < 2:
+        return None
     x0 = min(w.x0 for w in words)
     x1 = max(w.x1 for w in words)
     width = x1 - x0

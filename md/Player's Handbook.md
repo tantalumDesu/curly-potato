@@ -267,17 +267,15 @@ The ability that governs bonus spells (see Chapter 3: Classes) depends on what t
 
 TABLE 1–1: ABILITY MODIFIERS AND BONUS SPELLS
 
-———————————————————
+Bonus Spells (by Spell Level)
 
-Bonus Spells (by Spell Level) ——————————————————
-
-| Score | Modifier | 0 | 1st | 2nd | 3rd | 4th<br>cast spells tied to this ability —————————————————— | 5th | 6th | 7th | 8th | 9th |
+| Score | Modifier | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | –5 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 2–3 | –4 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 4–5 | –3 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 6–7 | –2 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 8–9 | –1 |  |  | —————————————————— | Can’t |  |  |  |  |  |  |
+| 1 | –5 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 2–3 | –4 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 4–5 | –3 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 6–7 | –2 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 8–9 | –1 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
 | 10–11 | 0 | — | — | — | — | — | — | — | — | — | — |
 | 12–13 | +1 | — | 1 | — | — | — | — | — | — | — | — |
 | 14–15 | +2 | — | 1 | 1 | — | — | — | — | — | — | — |
@@ -295,7 +293,8 @@ Bonus Spells (by Spell Level) ————————————————�
 | 38–39 | +14 | — | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 2 |
 | 40–41 | +15 | — | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 |
 | 42–43 | +16 | — | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 |
-| 44–45<br>etc. . . . | +17 | — | 5 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
+| 44–45 | +17 | — | 5 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
+| etc. . . . |  |  |  |  |  |  |  |  |  |  |  |
 
 Intelligence score of 15, so she’s smart enough to get one bonus 1stlevel spell and one bonus 2nd-level spell. (She will not actually get the 2nd-level spell until she is 3rd level wizard, since that’s the minimum level a wizard must be to cast 2nd-level spells.)
 
@@ -1323,7 +1322,7 @@ Weapon and Armor Proficiency: A bard is proficient with all simple weapons, plus
 
 Because the somatic components required for bard spells are relatively simple, a bard can cast bard spells while wearing light armor without incurring the normal arcane spell failure chance. However, like any other arcane spellcaster, a bard wearing medium or heavy armor or using a shield incurs a chance of arcane spell failure if the spell in question has a somatic component (most do). A multiclass bard still incurs the normal arcane spell failure chance for arcane spells received from other classes. Table 3–5: Bard Spells Known
 
-———————— Spells Known ————————
+Spells Known
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,7 +1493,7 @@ Weapon and Armor Proficiency: Clerics are proficient with all simple weapons, wi
 
 Every deity has a favored weapon (see Deities, page 106), and his or her clerics consider it a point of pride to wield that weapon. A cleric who chooses the War domain receives the Weapon Focus feat related to that weapon as a bonus feat. He also receives the appropriate Martial Weapon Proficiency feat as a bonus feat, if the weapon falls into that category. See Chapter 5: Feats for details.
 
-———————— Spells per Day[^p31-1] ——–—————
+Spells per Day[^p31-1]
 
 | 0<br>undead 3 | 1st<br>1+1 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,7 +1689,7 @@ empathy
 
 nature sense, wild
 
-———————————— Spells per Day ——–—————————
+Spells per Day
 
 | 2nd | +1 | +3 | +0 | +3 | Woodland stride | 4 | 2 | — | — | — | — | — | — | — | — |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2788,7 +2787,7 @@ Familiars are magically linked to their masters. In some sense, the familiar and
 
 1 A raven familiar can speak one language of its master’s choice as a supernatural ability. 2 Tiny viper.
 
-——––————————— Spells per Day ———————————
+Spells per Day
 
 | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2883,7 +2882,7 @@ Skill Points at Each Additional Level: 2 + Int modifier.
 
 Table 3–17: Sorcerer Spells Known
 
-————————— Spells Known —–————————
+Spells Known
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2977,7 +2976,7 @@ Characteristics: The wizard’s strength is her spells. Everything else is secon
 
 Table 3–18: The Wizard learn to manipulate her spells so they go farther, work better, or are improved in some other way.
 
-——––————————— Spells per Day ———————————
+Spells per Day
 
 |  | Base | Fort | Ref | Will |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7562,7 +7561,8 @@ Tanglefoot Bag: This round leather bag is full of alchemical goo. When you throw
 | 10 gp | 20 lb. |  |  |  |
 | 5 sp | 1 lb. 1 | Artisan’s tools | 5 gp | 5 lb. |
 |  |  | Artisan’s tools, | 55 gp | 5 lb. |
-| 1 gp | 10 lb. | masterwork |  |  |
+| 1 gp | 10 lb. |  |  |  |
+|  |  | masterwork |  |  |
 | 10 gp | 5 lb. |  |  | 1 |
 | 1 sp | 1/2 lb. 1 | Climber’s kit | 80 gp | 5 lb.<br>1 |
 |  |  | Disguise kit | 50 gp | 8 lb. |
@@ -7583,7 +7583,8 @@ Tanglefoot Bag: This round leather bag is full of alchemical goo. When you throw
 | 1,000 gp | 1 lb. |  |  |  |
 | 10 gp | 20 lb. 1 | common |  | 1 |
 |  |  | Musical instrument, | 100 gp | 3 lb. |
-| 1 cp | 1 lb. | masterwork |  |  |
+| 1 cp | 1 lb. |  |  |  |
+|  |  | masterwork |  |  |
 | 1 gp | 1/10 lb. |  |  |  |
 | 1 gp | 4 lb. 1 | Scale, merchant’s | 2 gp | 1 lb. |
 |  |  | Spell component | 5 gp | 2 lb. |
@@ -9380,7 +9381,7 @@ There are three movement scales in the game, as follows.
 
 Table 9–3: Movement and Distance
 
-——————— Speed ——–————
+Speed
 
 15 feet 20 feet 30 feet 40 feet One Round (Tactical)[^p162-1]
 
@@ -14027,8 +14028,10 @@ Any nonevil creature within the area of a blasphemy spell suffers the following 
 | --- | --- |
 | Equal to caster level | Dazed |
 | Up to caster level –1 | Weakened, dazed |
-| Up to caster level –5 | Paralyzed,<br>weakened, dazed |
-| Up to caster level –10 | Killed, paralyzed,<br>weakened, dazed |
+| Up to caster level –5 | Paralyzed, |
+|  | weakened, dazed |
+| Up to caster level –10 | Killed, paralyzed, |
+|  | weakened, dazed |
 
 The effects are cumulative and concurrent. No saving throw is allowed against these effects.
 
@@ -15830,7 +15833,7 @@ an evil outsider with 12 HD has an overwhelming aura of evil. A good cleric who 
 
 Detect Evil
 
-———————— Aura Power ————————
+Aura Power
 
 | Creature/Object | Faint | Moderate | Strong | Overwhelming |
 | --- | --- | --- | --- | --- |
@@ -15938,13 +15941,13 @@ Original Strength Lingering Aura Faint 1d6 rounds Moderate 1d6 minutes Strong 1d
 
 Outsiders and elementals are not magical in themselves, but if they are summoned,
 
-|  | Power —————————<br>Faint | Moderate | Strong | Overwhelming |
+|  | Power<br>Faint | Moderate | Strong | Overwhelming |
 | --- | --- | --- | --- | --- |
 | Level: Brd 0, Clr 0, Drd 0, Sor/Wiz 0 | Faint | Moderate | Strong | Overwhelming |
 | Components: V, S | or lower | 4th–6th | 7th–9th | (deity-level) |
 | Casting Time: 1 standard action | or lower | 6th–11th 12th–20th |  | 21st+ (artifact) |
 
-Detect Magic Detect Magic Divination ————————— Aura
+Detect Magic Detect Magic Divination Aura
 
 5th
 

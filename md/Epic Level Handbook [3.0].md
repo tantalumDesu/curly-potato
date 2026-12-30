@@ -544,13 +544,15 @@ Rogue
 | --- | --- |
 | 21st | Sneak attack +11d6 |
 | 22nd | — |
-| 23rd | Sneak attack +12d6, uncanny dodge (+5 against<br>traps) |
+| 23rd | Sneak attack +12d6, uncanny dodge (+5 against |
+|  | traps) |
 | 24th | Bonus feat |
 | 25th | Sneak attack +13d6 |
 | 26th | Uncanny dodge (+6 against traps) |
 | 27th | Sneak attack +14d6 |
 | 28th | Bonus feat |
-| 29th | Sneak attack +15d6, uncanny dodge (+7 against<br>traps) |
+| 29th | Sneak attack +15d6, uncanny dodge (+7 against |
+|  | traps) |
 | 30th | — |
 
 For most rogues, it’s all about the Dexterity score. However, don’t neglect Intelligence and Wisdom, because many key rogue skills use, those abilities. Fast-talking rogues should improve Charisma as well.
@@ -1516,15 +1518,20 @@ Proselytizer
 | Level | Special | Spells per Day |
 | --- | --- | --- |
 | 1st | Proselytize 1/day |  |
-| 2nd | Heal 1/day | +1 level of divine<br>spellcasting class |
+| 2nd | Heal 1/day | +1 level of divine |
+|  |  | spellcasting class |
 | 3rd | Proselytize (deific touch) 1/day |  |
-| 4th | Bonus feat | +1 level of divine<br>spellcasting class |
+| 4th | Bonus feat | +1 level of divine |
+|  |  | spellcasting class |
 | 5th | Proselytize (deific word) 1/day |  |
-| 6th | Heal 2/day | +1 level of divine<br>spellcasting class |
+| 6th | Heal 2/day | +1 level of divine |
+|  |  | spellcasting class |
 | 7th | Proselytize (deific face) 1/day |  |
-| 8th | Bonus feat | +1 level of divine<br>spellcasting class |
+| 8th | Bonus feat | +1 level of divine |
+|  |  | spellcasting class |
 | 9th | Proselytize (deific aura) 1/day |  |
-| 10th | Heal 3/day | +1 level of divine<br>spellcasting class |
+| 10th | Heal 3/day | +1 level of divine |
+|  |  | spellcasting class |
 
 LEGENDARY DREADNOUGHT The legendary dreadnought is the ultimate foot soldier, an absolute force of destruction, a total warrior who excels at sheer combat prowess. While some rely on cunning and reflexes in a fight, and others uphold a code of honor or engage in combat from horseback, the legendary dreadnought simply wades into battle, completely bent on relentless, steady destruction. When the tide of combat flows against him, he stands like a rock. It is the legendary dreadnought who has the might to breach the seemingly unbreachable gates.
 
@@ -1745,9 +1752,9 @@ spell as a spell-like ability once per day,
 
 TABLE 1–33: EPIC LEADERSHIP
 
-Number of Followers by Level –––––––––––––––––––––––––––––––––––––
+Number of Followers by Level
 
-| Leadership | Cohort |  | –––––––––––––––––––––––––––––––––– |  |  |  |  |  |  |  |  |
+| Leadership | Cohort |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Score | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |
 | 25 | 17th | 135 | 13 | 7 | 4 | 2 | 2 | 1 | — | — | — |
@@ -1880,7 +1887,7 @@ You can create an item with multiple degrees of augmentation. For every addition
 
 Animal Empathy You can turn an animal into a fanatic follower. Refer to the accompanying table.
 
-| Initial ––––––––––––––––––<br>Attitude Hos | Unf | New Attitude<br>Indif | ––––––––––––––––––<br>Friend Help | Fanatic |
+| Initial<br>Attitude Hos | Unf | New Attitude<br>Indif | <br>Friend Help | Fanatic |
 | --- | --- | --- | --- | --- |
 | Hostile Less than 20 | 20 | 25 | 35 50 | 150 |
 | Unfriendly Less than 5 | 5 | 15 | 25 40 | 120 |
@@ -1985,7 +1992,7 @@ Decipher Script You can decipher magic scrolls.
 
 Diplomacy You can turn a person into a fanatic follower. Refer to the accompanying table.
 
-| Initial<br>Attitude | ––––––––––––––––––––– New Attitude<br>Hos Unf Indif | Friend | ––––––––––––––––––<br>Help | Fanatic |
+| Initial<br>Attitude | New Attitude<br>Hos Unf Indif | Friend | <br>Help | Fanatic |
 | --- | --- | --- | --- | --- |
 | Hostile | Less than 20 20 25 | 35 | 50 | 150 |
 | Unfriendly | Less than 5 5 15 | 25 | 40 | 120 |
@@ -2189,7 +2196,7 @@ Open Lock You can open locks more quickly than normal.
 
 Perform You can sway an audience's attitude with your performance.
 
-| Initial | –––––––––––––––––––New | Attitude ––––––––––––––––––– |
+| Initial | –––––––––––––––––––New | Attitude |
 | --- | --- | --- |
 | Attitude | Hos Unf | Indif Friend Help Fanatic |
 | Hostile | Less than 40 40 | 45 55 70 170 |
@@ -2483,23 +2490,33 @@ TABLE 1–36: EPIC FEATS
 | Additional Magic Item Space | — |
 | Armor Skin | — |
 | Augmented Alchemy | Int 21, Alchemy 24 ranks |
-| Automatic Quicken Spell | Quicken Spell, Spellcraft 30<br>ranks, ability to cast 9th-level<br>arcane or divine spells |
-| Automatic Silent Spell | Silent Spell, Spellcraft 24<br>ranks, ability to cast 9th-level<br>arcane or divine spells |
+| Automatic Quicken Spell | Quicken Spell, Spellcraft 30 |
+|  | ranks, ability to cast 9th-level |
+|  | arcane or divine spells |
+| Automatic Silent Spell | Silent Spell, Spellcraft 24 |
+|  | ranks, ability to cast 9th-level |
+|  | arcane or divine spells |
 | Automatic Still Spell | Still Spell, Spellcraft 27 ranks,<br>ability to cast 9th-level arcane<br>or divine spells |
 | Bane of Enemies | Wilderness Lore 24 ranks, five<br>or more favored enemies (as<br>the ranger class feature) |
 | Death of Enemies | Bane of Enemies, Wilderness |
 |  | Lore 30 ranks |
 | Beast Companion (W) | Beast Wild Shape, |
-|  | Knowledge (nature) 24 ranks,<br>wild shape 6/day |
-| Beast Wild Shape (W) | Knowledge (nature) 24 ranks,<br>wild shape 6/day |
+|  | Knowledge (nature) 24 ranks, |
+|  | wild shape 6/day |
+| Beast Wild Shape (W) | Knowledge (nature) 24 ranks, |
+|  | wild shape 6/day |
 | Dragon Wild Shape (W) | Wis 30, Beast Wild Shape, |
-|  | Knowledge (nature) 30 ranks,<br>wild shape 6/day |
+|  | Knowledge (nature) 30 ranks, |
+|  | wild shape 6/day |
 | Magical Beast | Wis 25, Beast Wild Shape, |
-| Wild Shape (W) | Knowledge (nature) 27 ranks,<br>wild shape 6/day |
+| Wild Shape (W) | Knowledge (nature) 27 ranks, |
+|  | wild shape 6/day |
 | Plant Wild Shape (W) | Beast Wild Shape, |
-|  | Knowledge (nature) 24 ranks,<br>wild shape 6/day |
+|  | Knowledge (nature) 24 ranks, |
+|  | wild shape 6/day |
 | Vermin Wild Shape (W) | Beast Wild Shape, |
-|  | Knowledge (nature) 24 ranks,<br>wild shape 6/day |
+|  | Knowledge (nature) 24 ranks, |
+|  | wild shape 6/day |
 | Blinding Speed | Dex 25 |
 | Bonus Domain | Wis 21, ability to cast 9th-level<br>divine spells |
 | Bulwark of Defense | Con 25, defensive stance |
@@ -2528,8 +2545,10 @@ Spellcraft 28 ranks
 | Damage Reduction | Con 21 |
 | Deafening Song | Perform 24 ranks, bardic<br>music class feature |
 | Hindering Song | Deafening Song, Perform 27<br>ranks, bardic music class feature |
-| Dexterous Fortitude | Dex 25, slippery mind class<br>feature |
-| Dexterous Will | Dex 25, slippery mind class<br>feature |
+| Dexterous Fortitude | Dex 25, slippery mind class |
+|  | feature |
+| Dexterous Will | Dex 25, slippery mind class |
+|  | feature |
 | Diminutive Wild Shape (W) | Ability to wild shape into a |
 |  | Huge animal |
 | Fine Wild Shape (W) | Ability to wild shape into a |
@@ -2619,8 +2638,10 @@ TABLE 1–36: EPIC FEATS
 | Casting | Evil, Good, or Law; alignment<br>must match domain chosen,<br>ability to cast 9th-level divine<br>spells |
 | Improved Arrow of Death | Dex 19, Wis 19, Point Blank |
 |  | Shot, Precise Shot, arrow of<br>death class feature |
-| Improved Aura of Courage | Cha 25, aura of courage class<br>feature |
-| Improved Aura of Despair | Cha 25, aura of despair class<br>feature |
+| Improved Aura of Courage | Cha 25, aura of courage class |
+|  | feature |
+| Improved Aura of Despair | Cha 25, aura of despair class |
+|  | feature |
 | Improved Combat Casting | Combat Casting, |
 |  | Concentration 25 ranks |
 | Improved Combat Reflexes | Dex 21, Combat Reflexes |
@@ -2661,18 +2682,22 @@ TABLE 1–36: EPIC FEATS
 | Infinite Deflection | Dex 25, Combat Reflexes, |
 |  | Deflect Arrows, Improved |
 |  | Unarmed Strike |
-| Inspire Excellence | Perform 30 ranks, bardic<br>music class feature |
+| Inspire Excellence | Perform 30 ranks, bardic |
+|  | music class feature |
 | Instant Reload | Quick Draw, Rapid Reload*, |
 |  | Weapon Focus (crossbow type<br>to be selected) |
 | Intensify Spell (M) | Empower Spell, Maximize |
 |  | Spell, Spellcraft 30 ranks,<br>ability to cast 9th-level arcane<br>or divine spells |
 | Keen Strike | Str 23, Wis 23, Improved |
-|  | Critical (unarmed strike), ki<br>strike +3 |
+|  | Critical (unarmed strike), ki |
+|  | strike +3 |
 | Vorpal Strike | Str 25, Wis 25, Improved |
 |  | Critical (unarmed strike), |
 |  | Improved Unarmed Strike, |
-|  | Keen Strike, Stunning Fist, ki<br>strike +3 |
-| Lasting Inspiration | Perform 25 ranks, bardic<br>music class feature |
+|  | Keen Strike, Stunning Fist, ki |
+|  | strike +3 |
+| Lasting Inspiration | Perform 25 ranks, bardic |
+|  | music class feature |
 | Legendary Climber | Dex 21, Balance 12 ranks, |
 |  | Climb 24 ranks |
 | Legendary Leaper | Jump 24 ranks |
@@ -2706,11 +2731,13 @@ Unarmed Strike, Escape Artist
 | Negative Energy Burst (D) | Cha 25, ability to rebuke or<br>command undead, ability to<br>cast inflict critical wounds, any<br>evil alignment |
 | Overwhelming Critical | Str 23, Cleave, Great Cleave, |
 |  | Improved Critical (weapon to<br>be chosen), Power Attack, |
-|  | Weapon Focus (weapon to be<br>chosen) |
+|  | Weapon Focus (weapon to be |
+|  | chosen) |
 | Devastating Critical | Str 25, Cleave, Great Cleave, |
 |  | Improved Critical (weapon to<br>be chosen), Overwhelming |
 |  | Critical (weapon to be<br>chosen), Power Attack, |
-|  | Weapon Focus (weapon to be<br>chosen) |
+|  | Weapon Focus (weapon to be |
+|  | chosen) |
 | Penetrate Damage Reduction | — |
 | Perfect Health | Con 25, Great Fortitude |
 | Perfect Multiweapon | Dex 25, three or more hands, |
@@ -2746,8 +2773,10 @@ TABLE 1–36: EPIC FEATS
 | Planar Turning | Wis 25, Cha 25, ability to turn<br>or rebuke undead |
 | Polyglot | Int 25, Speak Language (five<br>languages) |
 | Positive Energy Aura | Cha 25, ability to turn undead,<br>ability to cast dispel evil |
-| Ranged Inspiration | Perform 25 ranks, bardic<br>music class feature |
-| Rapid Inspiration | Perform 30 ranks, bardic<br>music class feature |
+| Ranged Inspiration | Perform 25 ranks, bardic |
+|  | music class feature |
+| Rapid Inspiration | Perform 30 ranks, bardic |
+|  | music class feature |
 | Reactive Countersong | Combat Reflexes, Perform 30<br>ranks, bardic music class<br>feature |
 | Reflect Arrows | Dex 25, Deflect Arrows, |
 |  | Improved Unarmed Strike |
@@ -2795,8 +2824,10 @@ TABLE 1–36: EPIC FEATS
 | Undead Mastery (D) | Cha 21, ability to rebuke or<br>command undead |
 | Zone of Animation (D) | Cha 25, Undead Mastery,<br>ability to rebuke or command<br>undead |
 | Unholy Strike | Smite good class feature, any<br>evil alignment |
-| Widen Aura of Courage | Cha 25, aura of courage class<br>feature |
-| Widen Aura of Despair<br>(D) = Divine feat.<br>(I) = Item creation feat.<br>(M) = Metamagic feat.<br>(W) = Wild feat. | Cha 25, aura of despair class<br>feature |
+| Widen Aura of Courage | Cha 25, aura of courage class |
+|  | feature |
+| Widen Aura of Despair | Cha 25, aura of despair class |
+| (D) = Divine feat.<br>(I) = Item creation feat.<br>(M) = Metamagic feat.<br>(W) = Wild feat. | feature |
 
 *New nonepic feat described below.
 
@@ -3452,7 +3483,7 @@ SPELL SLOTS ABOVE 9TH LEVEL The Improved Spell Capacity feat allows characters t
 
 TABLE 1–35: EXPANDED ABILITY MODIFIERS AND BONUS SPELLS
 
-–––––––––––––––––––––––––––––––––––––––––––– Spells per Day —–––––––––––––––––––––––––––––––––––––––––––––––––– Score Modifier 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th 21st 22nd 23rd 24th 25th 10–11 +0 — — — — — — — — — — — — — — — — 12–13 +1 — — — — — — — — — — — — — — — — 14–15 +2 — — — — — — — — — — — — — — — — 16–17 +3 — — — — — — — — — — — — — — — — 18–19 +4 — — — — — — — — — — — — — — — — 20–21 +5 — — — — — — — — — — — — — — — — 22–23 +6 — — — — — — — — — — — — — — — — 24–25 +7 — — — — — — — — — — — — — — — — 26–27 +8 — — — — — — — — — — — — — — — — 28–29 +9 — — — — — — — — — — — — — — — — 30–31 +10 1 — — — — — — — — — — — — — — — 32–33 +11 1 1 — — — — — — — — — — — — — — 34–35 +12 1 1 1 — — — — — — — — — — — — — 36–37 +13 1 1 1 1 — — — — — — — — — — — — 38–39 +14 2 1 1 1 1 — — — — — — — — — — — 40–41 +15 2 2 1 1 1 1 — — — — — — — — — — 42–43 +16 2 2 2 1 1 1 1 — — — — — — — — — 44–45 +17 2 2 2 2 1 1 1 1 — — — — — — — — 46–47 +18 3 2 2 2 2 1 1 1 1 — — — — — — — 48–49 +19 3 3 2 2 2 2 1 1 1 1 — — — — — — 50–51 +20 3 3 3 2 2 2 2 1 1 1 1 — — — — — 52–53 +21 3 3 3 3 2 2 2 2 1 1 1 1 — — — — 54–55 +22 4 3 3 3 3 2 2 2 2 1 1 1 1 — — — 56–57 +23 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — — 58–59 +24 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — 60–61 +25 4 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 etc. . .
+Spells per Day Score Modifier 10th 11th 12th 13th 14th 15th 16th 17th 18th 19th 20th 21st 22nd 23rd 24th 25th 10–11 +0 — — — — — — — — — — — — — — — — 12–13 +1 — — — — — — — — — — — — — — — — 14–15 +2 — — — — — — — — — — — — — — — — 16–17 +3 — — — — — — — — — — — — — — — — 18–19 +4 — — — — — — — — — — — — — — — — 20–21 +5 — — — — — — — — — — — — — — — — 22–23 +6 — — — — — — — — — — — — — — — — 24–25 +7 — — — — — — — — — — — — — — — — 26–27 +8 — — — — — — — — — — — — — — — — 28–29 +9 — — — — — — — — — — — — — — — — 30–31 +10 1 — — — — — — — — — — — — — — — 32–33 +11 1 1 — — — — — — — — — — — — — — 34–35 +12 1 1 1 — — — — — — — — — — — — — 36–37 +13 1 1 1 1 — — — — — — — — — — — — 38–39 +14 2 1 1 1 1 — — — — — — — — — — — 40–41 +15 2 2 1 1 1 1 — — — — — — — — — — 42–43 +16 2 2 2 1 1 1 1 — — — — — — — — — 44–45 +17 2 2 2 2 1 1 1 1 — — — — — — — — 46–47 +18 3 2 2 2 2 1 1 1 1 — — — — — — — 48–49 +19 3 3 2 2 2 2 1 1 1 1 — — — — — — 50–51 +20 3 3 3 2 2 2 2 1 1 1 1 — — — — — 52–53 +21 3 3 3 3 2 2 2 2 1 1 1 1 — — — — 54–55 +22 4 3 3 3 3 2 2 2 2 1 1 1 1 — — — 56–57 +23 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — — 58–59 +24 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 — 60–61 +25 4 4 4 4 3 3 3 3 2 2 2 2 1 1 1 1 etc. . .
 
 Benefit: When you select this feat, you gain one spell slot per day of any level up to one level higher than the highest-level spell you can already cast in a particular class. For example, if you select this feat as a list-level wizard, you would gain one wizard spell slot of any spell level up to 10th.
 
@@ -4021,11 +4052,13 @@ TABLE 1–37: NONEPIC FEATS
 | Eschew Materials (M) | Any other metamagic feat |
 | Greater Multiweapon | Dex 19, three or more hands, |
 | Fighting* | Improved Multiweapon Fighting, |
-|  | Multiweapon Fighting, Multi-<br>dexterity, base attack bonus +15 |
+|  | Multiweapon Fighting, Multi- |
+|  | dexterity, base attack bonus +15 |
 | Greater Spell Focus | Spell Focus in the school selected |
 | Greater Spell Penetration | Spell Penetration |
 | Greater Two-Weapon | Improved Two-Weapon Fighting, |
-| Fighting | Two-Weapon Fighting, Ambi-<br>dexterity, base attack bonus +15 |
+| Fighting | Two-Weapon Fighting, Ambi- |
+|  | dexterity, base attack bonus +15 |
 | Improved Counterspell | — |
 | Improved Multiattack | Three or more natural weapons, |
 |  | Multiattack |
@@ -7279,7 +7312,7 @@ Just as in lower-level play, the Encounter Level of an encounter is determined u
 
 TABLE 3–8: EPIC ENCOUNTER NUMBERS
 
-–––––––––––––––––––––––––––– Number Party
+Number Party
 
 | Level | One | Two | Three | Four |
 | --- | --- | --- | --- | --- |
@@ -7305,7 +7338,7 @@ As a last resort, you can also adjust the experience point reward for encounters
 
 DON’T PULL YOUR PUNCHES The best advice for any DM creating an epic adventure is this: Don’t pull your punches.
 
-Don’t be afraid to set up a series of encounters or obstacles that require multiple high-level spells, checks against tremendous DCs, or other grand accomplishments to bypass. If the characters have survived this long, they have resources available that should let them solve any problem you can imagine. The typical epic adventuring group has virtually any kind of mobility it needs, from flight to teleportation to planar travel. The PCs can learn any fact they need, whether through bardic knowledge, communing, or scrying. They can dispel any spell, resist any of Creatures ––––––––––––––––––––––––––––––––
+Don’t be afraid to set up a series of encounters or obstacles that require multiple high-level spells, checks against tremendous DCs, or other grand accomplishments to bypass. If the characters have survived this long, they have resources available that should let them solve any problem you can imagine. The typical epic adventuring group has virtually any kind of mobility it needs, from flight to teleportation to planar travel. The PCs can learn any fact they need, whether through bardic knowledge, communing, or scrying. They can dispel any spell, resist any of Creatures
 
 | Five<br>or Six | Seven<br>to Nine | Ten to<br>Twelve | Pair | Mixed<br>Pair |
 | --- | --- | --- | --- | --- |
@@ -7334,7 +7367,7 @@ hazard, and if worst comes to worst, they can use wish or miracle to get what th
 
 Make your characters use all the options available to them. If nothing else, it lets them feel good that they were prepared for the adventure. And then whack ‘em with the 25th-level vampiric minotaur fighter riding the half-fiendish great wyrm red dragon.
 
-TABLE 3–9: EPIC EXPERIENCE POINT AWARDS (SINGLE MONSTER) Party –––––––––––––––––––––––––––––––––––––––––––––––––– Challenge Rating –––––––––––––––––––––––––––––––––––––– Level CR 14 CR 15 CR 16 CR 17 CR 18 CR 19 CR 20 CR 21 CR 22 CR 23 CR 24 CR 25 CR 26 CR 27 21st 525 788 1,050 1,575 2,100 3,150 4,200 6,300 8,400 12,600 16,800 25,200 33,600 50,400 22nd * 550 825 1,100 1,650 2,200 3,300 4,400 6,600 8,800 13,200 17,600 26,400 35,200 23rd * * 575 863 1,150 1,725 2,300 3,450 4,600 6,900 9,200 13,800 18,400 27,600 24th * * * 600 900 1,200 1,800 2,400 3,600 4,800 7,200 9,600 14,400 19,200 25th * * * * 625 938 1,250 1,875 2,500 3,750 5,000 7,500 10,000 15,000 26th * * * * * 650 975 1,300 1,950 2,600 3,900 5,200 7,800 10,400 27th * * * * * * 675 1,013 1,350 2,025 2,700 4,050 5,400 8,100 28th * * * * * * * 700 1,050 1,400 2,100 2,800 4,200 5,600 29th * * * * * * * * 725 1,088 1,450 2,175 2,900 4,350 30th * * * * * * * * * 750 1,125 1,500 2,250 3,000 31st * * * * * * * * * * 775 1,163 1,550 2,325 32nd * * * * * * * * * * * 800 1,200 1,600 33rd * * * * * * * * * * * * 825 1,238 34th * * * * * * * * * * * * * 850 35th * * * * * * * * * * * * * * 36th * * * * * * * * * * * * * * 37th * * * * * * * * * * * * * * 38th * * * * * * * * * * * * * * 39th * * * * * * * * * * * * * * 40th * * * * * * * * * * * * * * Party –––––––––––––––––––––––––––––––––––––––––– Challenge Rating –––––––––––––––––––––––––––––––––––––––––––– Level CR 28 CR 29 CR 30 CR 31 CR 32 CR 33 CR 34 CR 35 CR 36 CR 37 CR 38 CR 39 CR 40 21st 67,200 ** ** ** ** ** ** ** ** ** ** ** ** 22nd 52,800 70,400 ** ** ** ** ** ** ** ** ** ** ** 23rd 36,800 55,200 73,600 ** ** ** ** ** ** ** ** ** ** 24th 28,800 38,400 57,600 76,800 ** ** ** ** ** ** ** ** ** 25th 20,000 30,000 40,000 60,000 80,000 ** ** ** ** ** ** ** ** 26th 15,600 20,800 31,200 41,600 62,400 83,200 ** ** ** ** ** ** ** 27th 10,800 16,200 21,600 32,400 43,200 64,800 86,400 ** ** ** ** ** ** 28th 8,400 11,200 16,800 22,400 33,600 44,800 67,200 89,600 ** ** ** ** ** 29th 5,800 8,700 11,600 17,400 23,200 34,800 46,400 69,600 92,800 ** ** ** ** 30th 4,500 6,000 9,000 12,000 18,000 24,000 36,000 48,000 72,000 96,000 ** ** ** 31st 3,100 4,650 6,200 9,300 12,400 18,600 24,800 37,200 49,600 74,400 99,200 ** ** 32nd 2,400 3,200 4,800 6,400 9,600 12,800 19,200 25,600 38,400 51,200 76,800 102,400 ** 33rd 1,650 2,475 3,300 4,950 6,600 9,900 13,200 19,800 26,400 39,600 52,800 79,200 105,600 34th 1,275 1,700 2,550 3,400 5,100 6,800 10,200 13,600 20,400 27,200 40,800 54,400 81,600 35th 875 1,313 1,750 2,625 3,500 5,250 7,000 10,500 14,000 21,000 28,000 42,000 56,000 36th * 900 1,350 1,800 2,700 3,600 5,400 7,200 10,800 14,400 21,600 28,800 43,200 37th * * 925 1,388 1,850 2,775 3,700 5,500 7,400 11,100 14,800 22,200 29,600 38th * * * 950 1,425 1,900 2,850 3,800 5,700 7,600 11,400 15,200 22,800 39th * * * * 975 1,463 1,950 2,925 3,900 5,850 7,800 11,700 15,600 40th * * * * * 1,000 1,500 2,000 3,000 4,000 6,000 8,000 12,000 *The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower than the party level, since an encounter with multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards in Chapter 7 of the DUNGEON MASTER’s Guide. **The table doesn’t support awards for encounters eight or more Challenge Ratings above the party’s level. If the party is taking on challenges that far above their level, something strange is going on, and the DM needs to think carefully about the awards rather than just taking them off a table. See Assigning Ad Hoc XP Awards in Chapter 7 of the DUNGEON MASTER’s Guide.
+TABLE 3–9: EPIC EXPERIENCE POINT AWARDS (SINGLE MONSTER) Party Challenge Rating Level CR 14 CR 15 CR 16 CR 17 CR 18 CR 19 CR 20 CR 21 CR 22 CR 23 CR 24 CR 25 CR 26 CR 27 21st 525 788 1,050 1,575 2,100 3,150 4,200 6,300 8,400 12,600 16,800 25,200 33,600 50,400 22nd * 550 825 1,100 1,650 2,200 3,300 4,400 6,600 8,800 13,200 17,600 26,400 35,200 23rd * * 575 863 1,150 1,725 2,300 3,450 4,600 6,900 9,200 13,800 18,400 27,600 24th * * * 600 900 1,200 1,800 2,400 3,600 4,800 7,200 9,600 14,400 19,200 25th * * * * 625 938 1,250 1,875 2,500 3,750 5,000 7,500 10,000 15,000 26th * * * * * 650 975 1,300 1,950 2,600 3,900 5,200 7,800 10,400 27th * * * * * * 675 1,013 1,350 2,025 2,700 4,050 5,400 8,100 28th * * * * * * * 700 1,050 1,400 2,100 2,800 4,200 5,600 29th * * * * * * * * 725 1,088 1,450 2,175 2,900 4,350 30th * * * * * * * * * 750 1,125 1,500 2,250 3,000 31st * * * * * * * * * * 775 1,163 1,550 2,325 32nd * * * * * * * * * * * 800 1,200 1,600 33rd * * * * * * * * * * * * 825 1,238 34th * * * * * * * * * * * * * 850 35th * * * * * * * * * * * * * * 36th * * * * * * * * * * * * * * 37th * * * * * * * * * * * * * * 38th * * * * * * * * * * * * * * 39th * * * * * * * * * * * * * * 40th * * * * * * * * * * * * * * Party Challenge Rating Level CR 28 CR 29 CR 30 CR 31 CR 32 CR 33 CR 34 CR 35 CR 36 CR 37 CR 38 CR 39 CR 40 21st 67,200 ** ** ** ** ** ** ** ** ** ** ** ** 22nd 52,800 70,400 ** ** ** ** ** ** ** ** ** ** ** 23rd 36,800 55,200 73,600 ** ** ** ** ** ** ** ** ** ** 24th 28,800 38,400 57,600 76,800 ** ** ** ** ** ** ** ** ** 25th 20,000 30,000 40,000 60,000 80,000 ** ** ** ** ** ** ** ** 26th 15,600 20,800 31,200 41,600 62,400 83,200 ** ** ** ** ** ** ** 27th 10,800 16,200 21,600 32,400 43,200 64,800 86,400 ** ** ** ** ** ** 28th 8,400 11,200 16,800 22,400 33,600 44,800 67,200 89,600 ** ** ** ** ** 29th 5,800 8,700 11,600 17,400 23,200 34,800 46,400 69,600 92,800 ** ** ** ** 30th 4,500 6,000 9,000 12,000 18,000 24,000 36,000 48,000 72,000 96,000 ** ** ** 31st 3,100 4,650 6,200 9,300 12,400 18,600 24,800 37,200 49,600 74,400 99,200 ** ** 32nd 2,400 3,200 4,800 6,400 9,600 12,800 19,200 25,600 38,400 51,200 76,800 102,400 ** 33rd 1,650 2,475 3,300 4,950 6,600 9,900 13,200 19,800 26,400 39,600 52,800 79,200 105,600 34th 1,275 1,700 2,550 3,400 5,100 6,800 10,200 13,600 20,400 27,200 40,800 54,400 81,600 35th 875 1,313 1,750 2,625 3,500 5,250 7,000 10,500 14,000 21,000 28,000 42,000 56,000 36th * 900 1,350 1,800 2,700 3,600 5,400 7,200 10,800 14,400 21,600 28,800 43,200 37th * * 925 1,388 1,850 2,775 3,700 5,500 7,400 11,100 14,800 22,200 29,600 38th * * * 950 1,425 1,900 2,850 3,800 5,700 7,600 11,400 15,200 22,800 39th * * * * 975 1,463 1,950 2,925 3,900 5,850 7,800 11,700 15,600 40th * * * * * 1,000 1,500 2,000 3,000 4,000 6,000 8,000 12,000 *The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower than the party level, since an encounter with multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards in Chapter 7 of the DUNGEON MASTER’s Guide. **The table doesn’t support awards for encounters eight or more Challenge Ratings above the party’s level. If the party is taking on challenges that far above their level, something strange is going on, and the DM needs to think carefully about the awards rather than just taking them off a table. See Assigning Ad Hoc XP Awards in Chapter 7 of the DUNGEON MASTER’s Guide.
 
 use the following formulas to determine the appropriate experience point award.
 
@@ -7473,13 +7506,15 @@ Ranged Weapons:
 
 | 01–05 | The weapon is intelligent. |
 | --- | --- |
-| 06–45 | Something (a design, inscription, or the like)<br>provides a clue to the weapon’s function. |
+| 06–45 | Something (a design, inscription, or the like) |
+|  | provides a clue to the weapon’s function. |
 | 46–100 | The weapon has no special qualities. |
 | Melee Weapons: |  |
 | 01–20 | The weapon sheds light. |
 | 21–25 | The weapon is intelligent. |
 | 26–35 | The weapon is both intelligent and sheds light |
-| 36–75 | Something (a design, inscription, or the like)<br>provides a clue to the weapon’s function. |
+| 36–75 | Something (a design, inscription, or the like) |
+|  | provides a clue to the weapon’s function. |
 | 76–100 | The weapon has no special qualities. |
 | 4. If the item<br>mine how many charges or uses it has (as described<br>in Charges, Doses, and Multiple Charges and Uses in | has charges or uses, roll randomly to deter- |
 
@@ -7970,13 +8005,17 @@ TABLE 4–14: RANGED WEAPONS
 | 40–41 | Javelin | +301 gp |
 | 42–46 | Shortbow | +330 gp |
 | 47–51 | Shortbow, composite | +375 gp |
-| 52–56 | Shortbow, mighty composite<br>(+1 Str bonus) | +450 gp |
-| 57–61 | Shortbow, mighty composite<br>(+2 Str bonus) | +525 gp |
+| 52–56 | Shortbow, mighty composite | +450 gp |
+|  | (+1 Str bonus) |  |
+| 57–61 | Shortbow, mighty composite | +525 gp |
+|  | (+2 Str bonus) |  |
 | 62–65 | Sling | +300 gp |
 | 66–75 | Longbow | +375 gp |
 | 76–80 | Longbow, composite | +400 gp |
-| 81–85 | Longbow, mighty composite<br>(+1 Str bonus) | +500 gp |
-| 86–90 | Longbow, mighty composite<br>(+2 Str bonus) | +600 gp |
+| 81–85 | Longbow, mighty composite | +500 gp |
+|  | (+1 Str bonus) |  |
+| 86–90 | Longbow, mighty composite | +600 gp |
+|  | (+2 Str bonus) |  |
 | 91–95 | Longbow, mighty composite<br>(+3 Str bonus) | +700 gp |
 | 96–100 | Longbow, mighty composite<br>(+4 Str bonus) | +800 gp |
 
@@ -8449,7 +8488,8 @@ TABLE 4–21: EPIC SCROLL SPELL LEVELS
 | 64–80 | 8th-level spell plus metamagic (2) |
 | 81–99 | 9th-level spell plus metamagic (1) |
 | 100 | DM’s choice |
-| 11th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
+| 11th-Level | Spell |
+| d% | Spell Level and Metamagic Level Adjustment |
 | 01–03 | 1st-level spell plus metamagic (10) |
 | 04–08 | 2nd-level spell plus metamagic (9) |
 | 09–15 | 3rd-level spell plus metamagic (8) |
@@ -8460,7 +8500,8 @@ TABLE 4–21: EPIC SCROLL SPELL LEVELS
 | 64–80 | 8th-level spell plus metamagic (3) |
 | 81–99 | 9th-level spell plus metamagic (2) |
 | 100 | DM’s choice |
-| 12th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
+| 12th-Level | Spell |
+| d% | Spell Level and Metamagic Level Adjustment |
 | 01–05 | 2nd-level spell plus metamagic (10) |
 | 06–12 | 3rd-level spell plus metamagic (9) |
 | 13–21 | 4th-level spell plus metamagic (8) |
@@ -8484,10 +8525,11 @@ Metamagic (2)
 | 45–60 | 7th-level spell plus metamagic (6) | 66–90 | Roll on Metamagic (1) and add Heighten Spell (+1 level) |
 | 61–78 | 8th-level spell plus metamagic (5) | 91–100 | Roll on Metamagic (1) and add Silent Spell |
 | 79–99 | 9th-level spell plus metamagic (4) |  |  |
-|  |  | Metamagic<br>d% | (3)<br>Metamagic Effects |
+|  |  | Metamagic | (3) |
 | 100 | DM’s choice |  |  |
-| 14th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
-|  |  | 01–25 | Heighten Spell (+3 levels) |
+| 14th-Level | Spell |  |  |
+|  |  | d% | Metamagic Effects |
+| d% | Spell Level and Metamagic Level Adjustment | 01–25 | Heighten Spell (+3 levels) |
 | 01–11 | 4th-level spell plus metamagic (10) | 26–50 | Maximize Spell |
 | 12–24 | 5th-level spell plus metamagic (9) | 51–65 | Roll on Metamagic (1) and add Empower Spell |
 | 25–39 | 6th-level spell plus metamagic (8) | 66–70 | Roll on Metamagic (2) and add Enlarge Spell |
@@ -8495,9 +8537,10 @@ Metamagic (2)
 | 57–75 | 8th-level spell plus metamagic (6) | 76–95 | Roll on Metamagic (2) and add Heighten Spell (+1 level) |
 | 76–99 | 9th-level spell plus metamagic (5) | 96–100 | Roll on Metamagic (2) and add Silent Spell |
 | 100 | DM’s choice |  |  |
-|  |  | Metamagic<br>d% | (4)<br>Metamagic Effects |
-| 15th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
-|  |  | 01–15 | Enhance Spell |
+|  |  | Metamagic | (4) |
+| 15th-Level | Spell |  |  |
+|  |  | d% | Metamagic Effects |
+| d% | Spell Level and Metamagic Level Adjustment | 01–15 | Enhance Spell |
 | 01–15 | 5th-level spell plus metamagic (10) | 16–40 | Heighten Spell (+4 levels) |
 | 16–33 | 6th-level spell plus metamagic (9) | 41–55 | Quicken Spell |
 | 34–53 | 7th-level spell plus metamagic (8) | 56–65 | Roll on Metamagic (1) and add Maximize Spell |
@@ -8505,13 +8548,15 @@ Metamagic (2)
 | 76–99 | 9th-level spell plus metamagic (6) | 76–80 | Roll on Metamagic (3) and add Enlarge Spell |
 | 00 | DM’s choice | 81–85 | Roll on Metamagic (3) and add Extend Spell |
 |  |  | 86–95 | Roll on Metamagic (3) and add Heighten Spell (+1 level) |
-| 16th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment | 96–100 | Roll on Metamagic (3) and add Silent Spell |
+| 16th-Level | Spell | 96–100 | Roll on Metamagic (3) and add Silent Spell |
+| d% | Spell Level and Metamagic Level Adjustment |  |  |
 | 01–18 | 6th-level spell plus metamagic (10) |  |  |
 | 19–41 | 7th-level spell plus metamagic (9) |  |  |
 | 42–68 | 8th-level spell plus metamagic (8) |  |  |
 | 69–99 | 9th-level spell plus metamagic (7) |  |  |
 | 100 | DM’s choice |  |  |
-| 17th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |  |  |
+| 17th-Level | Spell |  |  |
+| d% | Spell Level and Metamagic Level Adjustment |  |  |
 | 01–25 | 7th-level spell plus metamagic (10) |  |  |
 | 26–60 | 8th-level spell plus metamagic (9) |  |  |
 | 61–99 | 9th-level spell plus metamagic (8) |  |  |
@@ -8524,7 +8569,8 @@ Metamagic (2)
 | 01–41 | 8th-level spell plus metamagic (10) |
 | 42–59 | 9th-level spell plus metamagic (9) |
 | 100 | DM’s choice |
-| 19th-Level<br>d% | Spell<br>Spell Level and Metamagic Level Adjustment |
+| 19th-Level | Spell |
+| d% | Spell Level and Metamagic Level Adjustment |
 | 01–99 | 9th-level spell plus metamagic (10) |
 | 100 | DM’s choice |
 
@@ -8957,9 +9003,12 @@ TABLE 4–27: EPIC ITEM INTELLIGENCE, WISDOM, CHARISMA, AND CAPABILITIES
 | d% | Ability Scores | Capabilities |
 | --- | --- | --- |
 | 01–22 | Two 2d6+10,<br>one 3d6 | Three primary abilities, one<br>extraordinary power |
-| 23–40 | Two 2d6+11,<br>one 3d6 | Three primary abilities, two<br>extraordinary powers |
-| 41–54 | Two 2d6+12,<br>one 3d6 | Four primary abilities, two<br>extraordinary powers |
-| 55–64 | Two 2d6+14,<br>one 3d6 | Four primary abilities, three<br>extraordinary powers |
+| 23–40 | Two 2d6+11, | Three primary abilities, two |
+|  | one 3d6 | extraordinary powers |
+| 41–54 | Two 2d6+12, | Four primary abilities, two |
+|  | one 3d6 | extraordinary powers |
+| 55–64 | Two 2d6+14, | Four primary abilities, three |
+|  | one 3d6 | extraordinary powers |
 | 65–71 | Two 2d6+16,<br>one 3d6 | Four primary abilities, three<br>extraordinary powers, one<br>awesome power |
 | 72–73 | Two 2d6+18,<br>one 3d6 | Four primary abilities, three<br>extraordinary powers, two<br>awesome powers |
 | 74 | Roll again, but add | 1d6 to each ability score 1 |
@@ -9054,9 +9103,11 @@ TABLE 4–31: INTELLIGENT ITEM EXTRAORDINARY POWERS
 | 06–10 Clairaudience/clairvoyance<br>(100-ft. range, 1 minute per use) | 3/day |
 | 11–15 Magic missile (200-ft. range, 3 missiles) | 3/day |
 | 16–20 Shield on wielder | 3/day |
-| 21–25 Detect thoughts (100-ft. range, 1 minute<br>per use) | 3/day |
+| 21–25 Detect thoughts (100-ft. range, 1 minute | 3/day |
+| per use) |  |
 | 26–30 Levitation (wielder only, 10 minute duration) | 3/day |
-| 31–35 Invisibility (wielder only, up to 30 minutes<br>per use) | 3/day |
+| 31–35 Invisibility (wielder only, up to 30 minutes | 3/day |
+| per use) |  |
 | 36–40 Fly (30 minutes per use) | 2/day |
 | 41–45 Lightning bolt (8d6 points of damage,<br>200-ft. range, DC 13 ]) | 1/day |
 | 46–50 Summon monster III | 1/day |
@@ -9103,14 +9154,17 @@ TABLE 4–32: INTELLIGENT ITEM AWESOME POWERS
 | 29–32 Finger of death (heightened to 9th level;<br>DC 19 1) | 1/day |
 | 33–36 Foresight (wielder only) | 1/day |
 | 37–40 Gate | 1/day |
-| 41–44 Haste (wielder only; extended; 40-round<br>duration) | 3/day |
+| 41–44 Haste (wielder only; extended; 40-round | 3/day |
+| duration) |  |
 | 45–48 Improved invisibility (wielder only; extended;<br>40-minute duration) | 2/day |
 | 49–52 Mass heal | 1/day |
 | 53–56 Meteor swarm (DC 19 1) | 1/day |
 | 57–60 Phase door | 2/day |
 | 61–64 Prismatic sphere (DC 19 1) | 1/day |
-| 65–68 Stoneskin (wielder only; extended; 400-minute<br>duration) | 3/day |
-| 69–72 Summon monster IX 2 (extended; 40-round<br>duration) | 1/day |
+| 65–68 Stoneskin (wielder only; extended; 400-minute | 3/day |
+| duration) |  |
+| 69–72 Summon monster IX 2 (extended; 40-round | 1/day |
+| duration) |  |
 | 73–76 Sunburst (heightened to 9th level; DC 19 1) | 2/day |
 | 77–80 Teleport without error | 2/day |
 | 81–90 Roll twice again on this table | — |
@@ -10947,7 +11001,7 @@ Epic dragons fly even faster than common dragons, and can cover greater distance
 
 | EPIC DRAGON | O | VERLAND FLYING SPEEDS |  | Challenge | Rating: |  | Wyrmling | 13; very young | 19; | young |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | ——————— Flight Speed — | ————— | 21; juvenile | 25; | young | adult | 28; adult 31; | mature | adult |
+|  |  | Flight Speed — | ————— | 21; juvenile | 25; | young | adult | 28; adult 31; | mature | adult |
 |  | 250 | feet 300 feet | 350 feet | 35; old 37; | very | old | 39; | ancient 43; wyrm | 50; | great |
 | One Hour |  |  |  | wyrm 59 |  |  |  |  |  |  |
 | Hustle | 80 | miles 100 miles | 120 miles | Treasure: Double |  | standard |  |  |  |  |
@@ -14465,9 +14519,11 @@ Guards escort the accused to the Union Sentinel Headquarters in the Military Qua
 | Sentinel assault | 20% of assets seized, forced labor<br>for 2 months, followed by 6 months<br>of exile from the city |
 | Assault, general | 5% of assets seized, forced labor for |
 |  | 1 month |
-| Theft | 1% of assets seized, 6 months of<br>exile from the city |
+| Theft | 1% of assets seized, 6 months of |
+|  | exile from the city |
 | Forgery | 1% of assets seized |
-| Bribery, fraud | 1% of assets seized, 6 months of<br>exile from the city |
+| Bribery, fraud | 1% of assets seized, 6 months of |
+|  | exile from the city |
 | Vandalism | 2% of assets seized, forced labor<br>for 2 months |
 | Unlawful trade<br>(trade without writ) | 1% of assets seized |
 
@@ -16320,7 +16376,7 @@ stone, dark blue Ioun stone, horn of goodness/evil (22nd–30th); gloves of Dext
 
 SPELLS CAST/KNOWN
 
-| Class | ––––––––––––– Spell Level ––––––––––– |  |
+| Class | Spell Level |  |
 | --- | --- | --- |
 | Level | 0 1st 2nd 3rd 4th 5th | 6th |
 | 27th | 4/6 7/5 6/5 6/5 6/5 6/5 | 6/4 |
@@ -16522,8 +16578,10 @@ Class Bonus Feats: 22nd, Overwhelming Critical;
 | 24th 207 | 38 | +5 20 ft. +36/31/26/21 (+15) | +29/24/19/14 (+9) +22/+14/+14 +19 | + 18 | +19 |
 | 25th 212 | 40 | +5 20 ft. +37/32/27/22 (+15) | +30/25/20/15 (+9) +22/+14/+14 +19 | +18 | +21 |
 | 26th 221 | 40 | +5 20 ft. +37/32/27/22 (+15<br>+1d6 electricity) | +30/25/20/15 (+9) +23/+15/+15 +19 | +18 | +23 |
-| 27th 229 | 41 | +5 20 ft. +39/34/29/24 (+15<br>+2d6 electricity/cold) | +32/27/22/17 (+9) +23/+19/+15 +19 | +18 | +25 |
-| 28th 238 | 41 | +5 20 ft. +40/35/30/25 (+15<br>+2d6 electricity/cold) | +34/29/24/19 (+10) +24/+20/+1 6 +19 | +18 | +27 |
+| 27th 229 | 41 | +5 20 ft. +39/34/29/24 (+15 | +32/27/22/17 (+9) +23/+19/+15 +19 | +18 | +25 |
+|  |  | +2d6 electricity/cold) |  |  |  |
+| 28th 238 | 41 | +5 20 ft. +40/35/30/25 (+15 | +34/29/24/19 (+10) +24/+20/+1 6 +19 | +18 | +27 |
+|  |  | +2d6 electricity/cold) |  |  |  |
 | 29th 246 | 41 | +5 20 ft. +41/36/31/26<br>(+15 vorpal) | +35/30/25/20 (+10) +24/+20/+17 +19 | +18 | +29 |
 | 30th 275 | 41,<br>blinking | +5 20 ft. +42/37/32/27<br>(+15 vorpal) | +36/31/26/21 (+10) +25/+21/+18 + 19 | +18 | +31 |
 | TABLE A3–6: | NPC | MONK |  |  |  |

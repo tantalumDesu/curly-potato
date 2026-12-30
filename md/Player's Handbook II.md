@@ -3282,10 +3282,12 @@ Table 3–1: General Feats
 | Arcane Thesis | Knowledge (arcana) 9 ranks,<br>ability to cast arcane spells |
 | Arcane Toughness | Toughness, arcane caster level 3rd |
 | Arcane Consumption | Arcane Toughness, Toughness,<br>arcane caster level 6th |
-| Armor Specialization | Proficiency with selected armor type,<br>base attack bonus +12 |
+| Armor Specialization | Proficiency with selected armor type, |
+|  | base attack bonus +12 |
 | Battle Dancer | Base attack bonus +2, bardic music |
 | Bonded Familiar | Familiar |
-| Bounding Assault | Dex 13, Dodge, Mobility, Spring Attack,<br>base attack bonus +12 |
+| Bounding Assault | Dex 13, Dodge, Mobility, Spring Attack, |
+|  | base attack bonus +12 |
 | Rapid Blitz | Dex 13, Bounding Assault, Dodge, |
 |  | Mobility, Spring Attack,<br>base attack bonus +18 |
 | Brutal Strike | Str 13, Power Attack, base attack bonus |
@@ -3305,9 +3307,11 @@ Table 3–1: General Feats
 | Fiery Fist | Dex 13, Wis 13, Improved Unarmed Strike, |
 |  | Stunning Fist, base attack bonus +8 |
 | Fiery Ki Defense | Dex 13, Wis 13, Fiery Fist, Improved |
-|  | Unarmed Strike, Stunning Fist,<br>base attack bonus +8 |
+|  | Unarmed Strike, Stunning Fist, |
+|  | base attack bonus +8 |
 | Ki Blast | Dex 13, Wis 13, Fiery Fist, Improved |
-|  | Unarmed Strike, Stunning Fist,<br>base attack bonus +8 |
+|  | Unarmed Strike, Stunning Fist, |
+|  | base attack bonus +8 |
 | Flay | Str 13, Power Attack |
 | Grenadier | — |
 | Hindering Opportunist | Combat Reflexes, base attack bonus +3 |
@@ -3348,15 +3352,18 @@ Don’t double DC for standing jumps, +5 bonus on running jumps Extend reach of 
 | Crushing Strike | Proficiency with a bludgeoning weapon, | +1 on attacks per previous hit with bludgeon |
 |  | Weapon Focus with a bludgeoning weapon, |  |
 |  | Melee Weapon Mastery (bludgeoning), | Weapon |
-|  | Specialization with a bludgeoning weapon,<br>base attack bonus +14 |  |
+|  | Specialization with a bludgeoning weapon, |  |
+|  | base attack bonus +14 |  |
 | Driving Attack | Proficiency with selected weapon, | Bull rush with piercing weapon attack |
 |  | Weapon Focus with selected weapon, |  |
 |  | Melee Weapon Mastery (piercing), Weapon |  |
-|  | Specialization with selected weapon,<br>base attack bonus +14 |  |
+|  | Specialization with selected weapon, |  |
+|  | base attack bonus +14 |  |
 | Slashing Flurry | Proficiency with selected weapon, | Gain extra attack with slashing weapon |
 |  | Weapon Focus with selected weapon, |  |
 |  | Melee Weapon Mastery (slashing), Weapon |  |
-|  | Specialization with selected weapon,<br>base attack bonus +14 |  |
+|  | Specialization with selected weapon, |  |
+|  | base attack bonus +14 |  |
 | Weapon Supremacy | Proficiency with selected weapon, | Gain further abilities with chosen weapon |
 |  | Greater Weapon Focus with selected<br>weapon, Greater Weapon Specialization<br>with selected weapon, Weapon Focus<br>with selected weapon, Weapon |  |
 |  | Specialization with selected weapon, |  |
@@ -4350,8 +4357,10 @@ Table 3–4: Divine Feats
 
 | Feat | Prerequisites |
 | --- | --- |
-| Divine Armor | Divine caster level 5th,<br>ability to turn or rebuke undead |
-| Divine Fortune | Divine caster level 5th,<br>ability to turn or rebuke undead |
+| Divine Armor | Divine caster level 5th, |
+|  | ability to turn or rebuke undead |
+| Divine Fortune | Divine caster level 5th, |
+|  | ability to turn or rebuke undead |
 | Divine Justice | Ability to turn or rebuke undead |
 | Divine Ward | Ability to turn or rebuke undead |
 | Profane Aura | Divine caster level 9th,<br>ability to rebuke undead |
@@ -11744,10 +11753,12 @@ Cavalier
 | Weapon Focus (longsword) | Weapon Focus (greatsword) |
 | Shield Specialization* (heavy) | Flay* |
 | Combat Reflexes | Improved Sunder |
-| Weapon Specialization (longsword) | Weapon Specialization<br>(greatsword) |
+| Weapon Specialization (longsword) | Weapon Specialization |
+|  | (greatsword) |
 | Shield Ward* | Iron Will |
 | Combat Expertise | Improved Bull Rush |
-| Greater Weapon Focus (longsword) | Greater Weapon Focus<br>(greatsword) |
+| Greater Weapon Focus (longsword) | Greater Weapon Focus |
+|  | (greatsword) |
 
 Table A–3: Feat Progressions by Party Role
 
@@ -11939,9 +11950,11 @@ Warlock
 | 3rd | Weapon Focus (ranged spell) | Ability Focus2 (eldritch blast) | Spell Hand1 |
 | 6th | Point Blank Shot | Sudden Extend1 | Ranged Spell Specialization1 |
 | 9th | Spell Penetration | Precise Shot | Extra Invocation1 (least) |
-| 12th | Maximize Spell-Like Ability1<br>(eldritch blast) | Extra Invocation1 (lesser) | Extra Invocation1 (lesser) |
+| 12th | Maximize Spell-Like Ability1 | Extra Invocation1 (lesser) | Extra Invocation1 (lesser) |
+|  | (eldritch blast) |  |  |
 |  |  | Quicken Spell-Like Ability2<br>(eldritch blast) | Spell Penetration |
-| 15th | Quicken Spell-Like Ability2<br>(eldritch blast) |  |  |
+| 15th | Quicken Spell-Like Ability2 |  |  |
+|  | (eldritch blast) |  |  |
 | 18th | Ability Focus2 (eldritch blast) | Extra Invocation1 (greater) | Extra Invocation1 (greater) |
 
 Blaster

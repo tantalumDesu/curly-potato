@@ -1931,13 +1931,13 @@ Table 5–2: Damage for Smaller Weapons
 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 | 1 |
 | 1d12 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 |
 
-Table 5–3: Damage for Larger and Smaller Crossbows ————————————————————
+Table 5–3: Damage for Larger and Smaller Crossbows
 
 1d3 1d2 1
 
 1d4 1d3 1d2
 
-Weapon Size ————————————————————
+Weapon Size
 
 | Crossbow Type | Fine | Diminutive | Tiny | Small |  | Large | Huge | Gargantuan | Colossal |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

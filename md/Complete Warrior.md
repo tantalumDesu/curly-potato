@@ -274,12 +274,14 @@ Table 1–3: The Samurai
 | 8th +8/+3 | +6 | +2 | +2 Improved Initiative |
 | 9th +9/+4 | +6 | +3 | +3 — |
 | 10th +10/+5 | +7 | +3 | +3 Mass staredown |
-| 11th +11/+6/+1 | +7 | +3 | +3 Improved two<br>swords as one |
+| 11th +11/+6/+1 | +7 | +3 | +3 Improved two |
+|  |  |  | swords as one |
 | 12th +12/+7/+2 | +8 | +4 | +4 Kiai smite 3/day |
 | 13th +13/+8/+3 | +8 | +4 | +4 — |
 | 14th +14/+9/+4 | +9 | +4 | +4 Improved<br>staredown |
 | 15th +15/+10/+5 | +9 | +5 | +5 — |
-| 16th +16/+11/+6/+1 | +10 | +5 | +5 Greater two<br>swords as one |
+| 16th +16/+11/+6/+1 | +10 | +5 | +5 Greater two |
+|  |  |  | swords as one |
 | 17th +17/+12/+7/+2 | +10 | +5 | +5 Kiai smite 4/day |
 | 18th +18/+13/+8/+3 | +11 | +6 | +6 — |
 | 19th +19/+14/+9/+4 | +11 | +6 | +6 — |
@@ -1189,16 +1191,19 @@ Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
-| 1st | +0 | +2 | +2 | +0 | Drink like a demon,<br>improvised weapons |
+| 1st | +0 | +2 | +2 | +0 | Drink like a demon, |
 | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | improvised weapons |
 | 2nd | +1 | +3 | +3 | +0 | Stagger |
 | 3rd | +2 | +3 | +3 | +1 | Swaying waist |
-| 4th | +3 | +4 | +4 | +1 | AC bonus +1, improved<br>improvised weapons |
+| 4th | +3 | +4 | +4 | +1 | AC bonus +1, improved |
+|  |  |  |  |  | improvised weapons |
 | 5th | +3 | +4 | +4 | +1 | greater improvised<br>weapons |
 | 6th | +4 | +5 | +5 | +2 | Improved Feint |
 | 7th | +5 | +5 | +5 | +2 | Improved Grapple |
 | 8th | +6 | +6 | +6 | +2 | For medicinal purposes |
-| 9th | +6 | +6 | +6 | +3 | AC bonus +2, corkscrew<br>rush, superior<br>improvised weapons |
+| 9th | +6 | +6 | +6 | +3 | AC bonus +2, corkscrew<br>rush, superior |
+|  |  |  |  |  | improvised weapons |
 | 10th | +7 | +7 | +7 | +3 | Breath of flame |
 
 Class Features All of the following are class features of the drunken master prestige class.
@@ -1504,12 +1509,14 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 2nd | +2 | +3 | +0 | +0 | Supreme cleave |
 | 3rd | +3 | +3 | +1 | +1 | Frenzy 2/day |
 | 4th | +4 | +4 | +1 | +1 | Deathless frenzy |
-| 5th | +5 | +4 | +1 | +1 | Frenzy 3/day, improved<br>power attack |
+| 5th | +5 | +4 | +1 | +1 | Frenzy 3/day, improved |
+|  |  |  |  |  | power attack |
 | 6th | +6 | +5 | +2 | +2 | Inspire frenzy 1/day |
 | 7th | +7 | +5 | +2 | +2 | Frenzy 4/day |
 | 8th | +8 | +6 | +2 | +2 | Greater frenzy, inspire<br>frenzy 2/day |
 | 9th | +9 | +6 | +3 | +3 | Frenzy 5/day |
-| 10th | +10 | +7 | +3 | +3 | Inspire frenzy 3/day,<br>tireless frenzy, supreme<br>power attack |
+| 10th | +10 | +7 | +3 | +3 | Inspire frenzy 3/day,<br>tireless frenzy, supreme |
+|  |  |  |  |  | power attack |
 
 Class Features All of the following are class features of the frenzied berserker prestige class.
 
@@ -2723,12 +2730,14 @@ Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
-| 1st | +1 | +0 | +2 | +0 | Quick Draw, thrown<br>weapon trick |
+| 1st | +1 | +0 | +2 | +0 | Quick Draw, thrown |
 | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | weapon trick |
 | 2nd | +2 | +0 | +3 | +0 | Evasion |
 | 3rd | +3 | +1 | +3 | +1 | Thrown weapon trick |
 | 4th | +4 | +1 | +4 | +1 | Snatch Arrows |
-| 5th | +5 | +1 | +4 | +1 | Critical throw, thrown<br>weapon trick |
+| 5th | +5 | +1 | +4 | +1 | Critical throw, thrown |
+|  |  |  |  |  | weapon trick |
 
 Requirements To qualify to become a master thrower, a character must fulfill all the following criteria.
 
@@ -3010,9 +3019,11 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 
 | 1st | +1 | +2 | +0 | +0 | Nature’s armament,<br>wilding |
 | --- | --- | --- | --- | --- | --- |
-| 2nd | +2 | +3 | +0 | +0 | +1 level of existing divine<br>spellcasting class |
+| 2nd | +2 | +3 | +0 | +0 | +1 level of existing divine |
+|  |  |  |  |  | spellcasting class |
 | 3rd | +3 | +3 | +1 | +1 | Nature’s armament |
-| 4th | +4 | +4 | +1 | +1 | +1 level of existing divine<br>spellcasting class |
+| 4th | +4 | +4 | +1 | +1 | +1 level of existing divine |
+|  |  |  |  |  | spellcasting class |
 | 5th | +5 | +4 | +1 | +1 | Nature’s armament |
 
 Class Features All of the following are class features of the nature’s warrior prestige class.
@@ -3800,7 +3811,7 @@ Spells per Day
 
 | Level Attack | Base<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +2 | Ignore spell | failure 10% | +1 level of existing arcane spellcasting class |
+| 1st | +1 | +2 | +0 | +2 | Ignore spell failure 10% |  | +1 level of existing arcane spellcasting class |
 | 2nd | +2 | +3 | +0 | +3 | Bonus feat | failure 15% | —<br>+1 level of existing arcane spellcasting class |
 | 3rd | +3 | +3 | +1 | +3 | Ignore spell |  |  |
 | 4th | +4 | +4 | +1 | +4 | Channel spell | 3/day<br>failure 20% | —<br>+1 level of existing arcane spellcasting class |
@@ -4562,19 +4573,25 @@ Rage even when it isn’t your turn Cause single foe within 30 feet to become sh
 | Phalanx Fighting1 | Proficiency with a heavy shield,<br>base attack bonus +1 |
 | Pin Shield | Two-Weapon Fighting, base attack bonus +4 |
 | Power Critical1, 4 | Weapon Focus with weapon,<br>base attack bonus +4 |
-| Prone Attack1 | Dex 15, Lightning Reflexes,<br>base attack bonus +2 |
-| Ranged Disarm1, 2 | Dex 15, Point Blank Shot, Precise Shot,<br>base attack bonus +5 |
-| Ranged Pin1 | Dex 15, Point Blank Shot, Precise Shot,<br>base attack bonus +5 |
+| Prone Attack1 | Dex 15, Lightning Reflexes, |
+|  | base attack bonus +2 |
+| Ranged Disarm1, 2 | Dex 15, Point Blank Shot, Precise Shot, |
+|  | base attack bonus +5 |
+| Ranged Pin1 | Dex 15, Point Blank Shot, Precise Shot, |
+|  | base attack bonus +5 |
 | Ranged Sunder1 | Str 13, Point Blank Shot, Precise Shot, |
 |  | Ranged Pin, base attack bonus +5 |
-| Rapid Stunning1, 3 | Combat Reflexes, Stunning Fist,<br>base attack bonus +6 |
+| Rapid Stunning1, 3 | Combat Reflexes, Stunning Fist, |
+|  | base attack bonus +6 |
 | Roundabout Kick | Str 15, Improved Unarmed Strike, |
 |  | Power Attack |
 | Sharp-Shooting1 | Point Blank Shot, Precise Shot,<br>base attack bonus +3 |
 | Shield Charge1 | Improved Shield Bash, base attack bonus +3 |
-| Shield Slam1 | Improved Shield Bash, Shield Charge,<br>base attack bonus +6 |
+| Shield Slam1 | Improved Shield Bash, Shield Charge, |
+|  | base attack bonus +6 |
 | Swarmfighting | Small size, Dex 13, base attack bonus +1 |
-| Throw Anything | Dex 15, proficiency with weapon,<br>base attack bonus +2 |
+| Throw Anything | Dex 15, proficiency with weapon, |
+|  | base attack bonus +2 |
 | Weakening Touch1 | Wis 17, Improved Unarmed Strike, |
 |  | Stunning Fist, base attack bonus +2 |
 | Zen Archery | Wis 13, base attack bonus +1 |
@@ -4823,13 +4840,15 @@ Benefit: Declare that you are using this feat before you make your attack roll (
 | Strike, Power Attack. |  |  | take this feat more than once. This feat has | no effect on the |
 | Benefit: When fighting<br>action, you deal an extra 1d12<br>unarmed attack. | unarmed and using<br>points of damage | the charge<br>with your | type of weapon or damage that overcomes<br>reduction. If you have more than one form<br>tion, choose which to increase when you | your damage<br>of damage reduc-<br>take this feat. |
 | Hit Points Recovered per Character | Level per | Day |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+|  |  | With Faster | Healing | Normal |
+|  |  | and Long-Term | Care and | Long-Term Care |
 | With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 1 | 2 | 0 | 0 |
 | Light activity | 1.5 | 3 | 1 | 2 |
 | Complete bed rest | 2 | 4 | 1.5 | 3 |
 | Ability Score Points Recovered | per Day |  |  |  |
-|  |  | With Faster<br>and Long-Term | Healing<br>Care and | Normal<br>Long-Term Care |
+|  |  | With Faster | Healing | Normal |
+|  |  | and Long-Term | Care and | Long-Term Care |
 | With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 2 | 3 | 0 | 0 |
 | Light activity | 2 | 3 | 1 | 2 |
@@ -7118,7 +7137,8 @@ Table 4–5: The Warrior Pantheon
 | Deities by Race | Deities by Class |  |  |
 | Race | Deities Class |  |  |
 | Human | By class and alignment Barbarian |  |  |
-| Dwarf | Altua or by class and Bard<br>alignment |  |  |
+| Dwarf | Altua or by class and Bard |  |  |
+|  | alignment |  |  |
 | Elf | Valkar or by class and Cleric<br>alignment Druid |  |  |
 | Gnome | Halmyr, Syreth, or by class<br>and alignment Fighter |  |  |
 | Goblin | Nadirech or by class and Monk<br>alignment Paladin |  |  |
@@ -7126,7 +7146,8 @@ Table 4–5: The Warrior Pantheon
 | Halfling | Syreth, Valkar or by class and Sorcerer<br>alignment Wizard (any) |  |  |
 | Hobgoblin | Typhos or by class and Abjurer<br>alignment Diviner |  |  |
 | Kobold | Nadirech or by class and Enchanter<br>alignment Illusionist |  |  |
-| Orc or half-orc<br>ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | Konkresh or by class and Necromancer<br>alignment |  |  |
+| Orc or half-orc | Konkresh or by class and Necromancer |  |  |
+| ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | alignment |  |  |
 
 Wee Jas (LN), another deity who oversees magic, doesn’t attract many fighters to her worship. Those few who select her as a patron are often strict taskmasters, typically belonging to a disciplined, hierarchical organization (such as a military force). They are obedient to superiors and demand similar attitudes of those beneath them. They often have high Charisma scores. Consider adding discipline to the portfolio of Wee Jas and the Planning or Tyranny domains (see Chapter 3) to the list of domains she grants access to to make her more appropriate for a fighter-oriented campaign. Gruumsh Race-Specific Deities orcs and Corellon Larethian (CG) is the patron deity of most elf fighters and rangers, but typically is revered by only a small number of nonelves. However, in a more racially integrated campaign, Corellon could easily become a common choice of rangers and fighters of many races, particularly those who favor the sword or the bow. Fighters who worship Corellon tend to be self-reliant, and often have high Dexterity scores. Consider adding swordplay and archery to Corellon’s port-
 
