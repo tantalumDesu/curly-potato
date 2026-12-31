@@ -69,4 +69,14 @@ jobs:
       - name: Convert the pinned books and compare them with md/
         env:
           PDF2MD_GOLDEN: "1"
-        run: python -m pytest -q tests/test_golden_corpus.py
+        run: |
+          set -o pipefail
+          python -m pytest -q -rs tests/test_golden_corpus.py | tee /tmp/golden.txt
+          # A gate that compares nothing is decoration. The byte tests fail
+          # (rather than skip) when a pinned book is absent, so any skip left
+          # here means the corpus itself is missing and the job proves nothing.
+          if grep -q "SKIPPED" /tmp/golden.txt; then
+            echo "::error::the golden corpus job skipped tests instead of comparing md/"
+            cat /tmp/golden.txt
+            exit 1
+          fi
