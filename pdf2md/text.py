@@ -15,6 +15,12 @@ _CID_RE = re.compile(r"\(cid:\d+\)")
 # letters p, q, r and s, printing runs like "pqqqqrs" mid-page. They are
 # ornament, not words.
 _ORNAMENT_RE = re.compile(r"^[a-z]?p?q{2,}r?s?$", re.IGNORECASE)
+# A typographic rule set as text: a run of six or more dash-like or leader
+# characters. These are leaders under a spanning header ("Bonus Spells (by
+# Spell Level) ————————"), or the rule drawn through a merged cell ("———— Can't
+# cast spells tied to this ability ————"). They are ink, never a value: a score
+# row's "—" is one character and stays.
+_RULE_RE = re.compile(r"^[\u2014\u2013\u2012\u2011_\u00b7\u2022\u2026\-]{6,}$")
 
 
 def clean_extracted_text(text: str) -> str:
@@ -210,8 +216,18 @@ def joins_fragment(prev: str, nxt: str) -> bool:
 
 
 def is_ornament(text: str) -> bool:
-    """True for sidebar-border ornament runs ("pqqqqrs", "fpqqqrs", "pqqrs")."""
-    return bool(_ORNAMENT_RE.match(text))
+    """True for sidebar-border ornament runs and for typographic rules.
+
+    Covers the border glyphs ("pqqqqrs", "fpqqqrs", "pqqrs") and a run of six or
+    more dash-like characters: a leader or rule that a book sets as text. The run
+    need not repeat one character - stat blocks mix em- and en-dashes freely
+    ("Spells per Day —–—————") - but it must be all rule, so "2–3" and "–5" stay
+    words. Both kinds shape the page and neither is content, so both ride along as
+    hidden words and are dropped only when text is emitted.
+    """
+    if _ORNAMENT_RE.match(text):
+        return True
+    return bool(_RULE_RE.match(text))
 
 
 def render_line(

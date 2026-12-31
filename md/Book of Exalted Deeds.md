@@ -889,47 +889,32 @@ Table 2–3: Voluntary Poverty
 
 Character
 
-Level Benefit
-
-1st AC bonus +4
-
-2nd Bonus exalted feat
-
-3rd AC bonus +5, endure elements
-
-4th Exalted strike +1 (magic), bonus exalted feat
-
-5th Sustenance
-
-6th AC bonus +6, deflection +1, bonus exalted feat
-
-7th Resistance +1, ability score enhancement +2
-
-8th Natural armor +1, mind shielding, bonus exalted feat 9th AC bonus +7
-
-10th Exalted strike +2 (good), damage reduction 5/magic, bonus exalted feat
-
-11th Ability score enhancement +4/+2
-
-12th AC bonus +8, deflection +2, greater sustenance, bonus exalted feat
-
-13th Resistance +2, energy resistance 5
-
-14th Exalted strike +3, freedom of movement, bonus exalted feat
-
-15th AC bonus +9, ability score enhancement +6/+4/+2, damage reduction 5/evil
-
-16th Natural armor +2, bonus exalted feat
-
-17th Exalted strike +4, resistance +3, regeneration
-
-18th AC bonus +10, deflection +3, true seeing, bonus exalted feat
-
-19th Ability score enhancement +8/+6/+4/+2, damage reduction 10/evil
-
-20th Exalted strike +5, energy resistance 15, bonus exalted feat
-
-as extreme in works of charity as she is in self-denial. The majority of her share of party treasure (or the profits from the sale thereof) should be donated to the needy, either directly (equipping rescued captives with gear taken from their fallen captors) or indirectly (making a large donation to a temple noted for its work among the poor). While taking upon herself the burden of poverty voluntarily, an ascetic recognizes that many people do not have the freedom to choose poverty, but instead have it forced upon them, and seeks to better those unfortunates as much as possible.
+| Level | Benefit |
+| --- | --- |
+| 1st | AC bonus +4 |
+| 2nd | Bonus exalted feat |
+| 3rd | AC bonus +5, endure elements |
+| 4th | Exalted strike +1 (magic), bonus exalted feat |
+| 5th | Sustenance |
+| 6th | AC bonus +6, deflection +1, bonus exalted feat |
+| 7th | Resistance +1, ability score enhancement +2 |
+| 8th | Natural armor +1, mind shielding, bonus exalted feat |
+| 9th | AC bonus +7 |
+| 10th | Exalted strike +2 (good), damage reduction 5/magic, |
+|  | bonus exalted feat |
+| 11th | Ability score enhancement +4/+2 |
+| 12th | AC bonus +8, deflection +2, greater sustenance, |
+|  | bonus exalted feat |
+| 13th | Resistance +2, energy resistance 5 |
+| 14th | Exalted strike +3, freedom of movement, bonus |
+|  | exalted feat |
+| 15th | AC bonus +9, ability score enhancement +6/+4/+2,<br>damage reduction 5/evil |
+| 16th | Natural armor +2, bonus exalted feat |
+| 17th | Exalted strike +4, resistance +3, regeneration |
+| 18th | AC bonus +10, deflection +3, true seeing, bonus |
+|  | exalted feat |
+| 19th | Ability score enhancement +8/+6/+4/+2, damage<br>reduction 10/evil |
+| 20th<br>as extreme in works of charity as she is in self-denial. The major-<br>ity of her share of party treasure (or the profits from the sale<br>thereof) should be donated to the needy, either directly (equip-<br>ping rescued captives with gear taken from their fallen captors)<br>or indirectly (making a large donation to a temple noted for its<br>work among the poor). While taking upon herself the burden of<br>poverty voluntarily, an ascetic recognizes that many people do<br>not have the freedom to choose poverty, but instead have it<br>forced upon them, and seeks to better those unfortunates as<br>much as possible. | Exalted strike +5, energy resistance 15, bonus exalted<br>feat |
 
 # WAGING PEACE
 
@@ -1050,12 +1035,13 @@ Truncheon: A truncheon is essentially a heavier version of the sap—a one-hande
 
 Poison and disease are generally the tools of evil monsters and characters, implements of corruption and destruction. If snakes and vermin are associated with evil, as they are in many cultures, it is usually because of their venom that they are viewed in such a negative light despite their neutral alignment. Using poison that deals ability damage is an evil act because it causes undue suffering in the process of incapacitating or killing an opponent. Of the poisons described in the Dungeon Master’s Guide, only one is acceptable for good characters to use: oil of taggit, which deals no damage but causes unconsciousness. Ironically, the poison favored by the evil drow, which causes
 
-| (L) | Critical | Range Increment | Weight[^p34-3] | Type |
-| --- | --- | --- | --- | --- |
-| 2<br>(L) | ×2<br>Critical | —<br>Range Increment | 12 lb.<br>Weight[^p34-3] | Bludgeoning<br>Type |
-|  | ×2 | — | 5 lb. | Piercing |
-| 2 | ×2 | — | 8 lb. | Bludgeoning |
-|  | — | 10 ft. | 3 lb. | — |
+| (L) | Critical Range Increment | Weight[^p34-3] | Type |
+| --- | --- | --- | --- |
+| 2 | ×2 — | 12 lb. | Bludgeoning |
+| (L) | Critical Range Increment | Weight[^p34-3] | Type |
+|  | ×2 — | 5 lb. | Piercing |
+| 2 | ×2 — | 8 lb. | Bludgeoning |
+|  | — 10 ft. | 3 lb. | — |
 
 half as much, and a Large weapon weighs twice as much.
 
@@ -1301,10 +1287,12 @@ For example, a 4th-level paladin has a masterwork bastard sword she inherited fr
 | Exalted Feats | Prerequisite |
 | --- | --- |
 | Animal Friend | Cha 15, wild empathy class feature |
-| Celestial Familiar | Ability to acquire a new familiar,<br>minimum level requirement (see text) |
+| Celestial Familiar | Ability to acquire a new familiar, |
+|  | minimum level requirement (see text) |
 | Celestial Mount | Paladin level 4th |
 | Consecrate Spell Trigger | Craft Wand or Craft Staff, ability to turn undead |
-| Exalted Companion | Ability to acquire a new animal companion,<br>minimum level requirement (see text) |
+| Exalted Companion | Ability to acquire a new animal companion, |
+|  | minimum level requirement (see text) |
 | Exalted Smite | Smite evil class ability |
 | Exalted Spell Resistance | Cha 15, spell resistance |
 | Exalted Turning | Ability to turn undead |
@@ -3730,20 +3718,16 @@ Skill Points at Each Level: 4 + Int modifier. A
 
 All of the following are class features of the wonderworker prestige class.
 
-Table 5–23: The Wonderworker
+Table 5–23: The Wonderworker cannot take 1 of each. Once a wonderworker has chosen how to apply his bonus spells or power points, they cannot be shifted.
 
-|  | Base | Fort | Ref | Will |  |
-| --- | --- | --- | --- | --- | --- |
-| Level | Attack Bonus | Save | Save | Save | Special |
-| 1st | +0 | +0 | +0 | +2 | Bonus |
-| 2nd | +1 | +0 | +0 | +3 | Bonus |
-| 3rd | +1 | +1 | +1 | +3 | Bonus |
+Bonus Spells per Day
 
-cannot take 1 of each.
-
-Once a wonderworker has chosen how to apply his bonus spells or power points, they cannot be shifted.
-
-Bonus Spells per Day Arcane Divine exalted feat 1 2 exalted feat 2 3 exalted feat 1 2
+|  | Base | Fort | Ref | Will |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Level | Attack Bonus | Save | Save | Save | Special |  | Arcane | Divine |
+| 1st | +0 | +0 | +0 | +2 | Bonus exalted feat<br>exalted feat |  | 1<br>2 | 2<br>3 |
+| 2nd | +1 | +0 | +0 | +3 | Bonus |  |  |  |
+| 3rd | +1 | +1 | +1 | +3 | Bonus exalted feat |  | 1 | 2 |
 
 hite magic, holy power, celestial radiance: by any name, the magic of good is no less powerful, though often more subtle, than the dark force of evil.
 
@@ -7569,20 +7553,28 @@ Dismissible by caster (+2 DC), up to five additional targets (+50 DC). Mitigatin
 | Deflection<br>Bonus | Insight<br>Bonus | Damage<br>Reduction | SR | Special<br>Ability[^p122-1] |
 | --- | --- | --- | --- | --- |
 | +9 | +5 | 15/evil | 32 | Crown of brilliance[^p122-2] (Sp) |
-| +10 | +9 | 20/evil<br>and silver | 37 | Holy word (Sp) |
+| +10 | +9 | 20/evil | 37 | Holy word (Sp) |
+|  |  | and silver |  |  |
 | +12 | +9 | 15/evil | 35 | Finger of death (Sp) |
 | +9 | +10 | 15/evil | 33 | Moment of prescience (Sp) |
-| +6 | +10 | 20/evil and<br>cold iron | 43 | Scintillating pattern (Sp) |
-| +9 | +9 | 20/evil and<br>cold iron | 39 | +10 ft. land speed (Ex) |
-| +7 | +9 | 15/evil<br>and silver | 32 | Find the path (Sp) |
-| +9 | +9 | 10/evil<br>and silver | 30 | Suggestion (Sp) |
-| +10 | +12 | 25/evil and<br>cold iron | 45 | Time stop (Sp) |
+| +6 | +10 | 20/evil and | 43 | Scintillating pattern (Sp) |
+|  |  | cold iron |  |  |
+| +9 | +9 | 20/evil and | 39 | +10 ft. land speed (Ex) |
+|  |  | cold iron |  |  |
+| +7 | +9 | 15/evil | 32 | Find the path (Sp) |
+|  |  | and silver |  |  |
+| +9 | +9 | 10/evil | 30 | Suggestion (Sp) |
+|  |  | and silver |  |  |
+| +10 | +12 | 25/evil and | 45 | Time stop (Sp) |
+|  |  | cold iron |  |  |
 | +9 | +13 | 20/evil | 34 | Improved evasion (Ex) |
 | +6 | +9 | 20/evil | 41 | Last judgment[^p122-2] (Sp) |
 | +10 | +10 | 20/evil | 39 | Lightning bolt 3/day (Sp) |
 | +10 | +11 | 25/evil | 43 | Earthquake (Sp) |
-| +7 | +6 | 30/evil<br>and silver | 45 | Heal (Sp) |
-| +9 | +9 | 15/evil<br>and silver | 36 | Slow 3/day (Sp) |
+| +7 | +6 | 30/evil | 45 | Heal (Sp) |
+|  |  | and silver |  |  |
+| +9 | +9 | 15/evil | 36 | Slow 3/day (Sp) |
+|  |  | and silver |  |  |
 | +12<br>are usable once per day unless stated otherwise. Spell-like and | +10 | 30/evil | 45 | Discern location at will<br>(Sp) |
 
 ing a 9th-level spell slot (–17 DC), channeling rather than summoning (ad hoc –20 DC), major artifact required as focus (ad hoc –20 DC).
@@ -11798,13 +11790,13 @@ Swarm Traits: A swarm of sunflies is immune to weapon damage, critical hits, fla
 
 The swarm deals automatic damage to any creature whose space they occupy at the end of their move, with no attack roll needed. Swarm attacks are not subject to a miss chance for concealment or cover.
 
-EXPANDED SUMMONING TABLES Several of the monsters presented in this chapter can be added
+EXPANDED SUMMONING TABLES Several of the monsters presented in this chapter can be added to the list of creatures that can be summoned using the summon monster spells.
 
-| to the list<br>summon monster spells. | of creatures | that can be summoned using the |
-| --- | --- | --- |
-| Summon<br>musteval guardinal (NG) | monster III: | Bariaur (CG), coure eladrin (CG), |
+Summon monster III: Bariaur (CG), coure eladrin (CG), musteval guardinal (NG)
 
-Summon monster IV: Cervidal guardinal (NG), rhek (LG) Summon monster V: Leskylor (NG)
+Summon monster IV: Cervidal guardinal (NG), rhek (LG)
+
+Summon monster V: Leskylor (NG)
 
 Summon monster VI: Equinal (NG) Summon monster VII: Asura (CG), three-headed leskylor (NG) Summon monster VIII: Hollyphant (NG), lupinal guardinal (NG), warden archon (CG) Summon monster IX: Firre eladrin (CG), moon dog (NG), owl archon (LG), quesar (N), sword archon (LG), ursinal guardinal (NG)
 

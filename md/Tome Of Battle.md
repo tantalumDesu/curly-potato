@@ -7239,12 +7239,9 @@ SAMPLE ENCOUNTER A master of nine is likely to walk the world in search of new f
 
 ### Vaunred the Walker CR 10
 
-Male human swordsage 7/master of nine 3 NG Medium humanoid
+Male human swordsage 7/master of nine 3 NG Medium humanoid Init +9; Senses Spot +3, Listen +3 Languages Common AC 22, touch 16, flat-footed 19
 
-| Init | +9; Senses Spot +3, Listen +3 |
-| --- | --- |
-|  | Languages Common |
-| AC | 22, touch 16, flat-footed 19<br>(+3 Dex, +3 Wis, +5 armor, +1 deflection) |
+(+3 Dex, +3 Wis, +5 armor, +1 deflection)
 
 hp 58 (10 HD) Fort +4, Ref +9, Will +11 Speed 30 ft. (6 squares) Melee +2 greatsword +12/+7 melee (2d6+5/19–20) or Melee improved unarmed strike +9/+4 melee (1d6+2) Base Atk +7; Grp +9 Atk Options insightful strike (+3 on damage rolls with
 
@@ -7777,11 +7774,14 @@ Table 6–1: Desert Wind Faithful ———Personal Costs——— Wielder Attac
 | 13th | –2 | — | — | — |
 | 14th | — | — | 2 | Dance of flame<br>and wind +4 |
 | 15th | — | –3 | — | Fan the flames |
-| 16th | — | — | 2 | +2 flaming burst<br>scimitar |
+| 16th | — | — | 2 | +2 flaming burst |
+|  |  |  |  | scimitar |
 | 17th | — | — | — | Dance of flame<br>and wind +6 |
-| 18th | — | — | — | +3 flaming burst<br>scimitar |
+| 18th | — | — | — | +3 flaming burst |
+|  |  |  |  | scimitar |
 | 19th | — | — | — | Flames of the<br>desert 3/day |
-| 20th | — | –4 | 2 | +4 flaming burst<br>scimitar |
+| 20th | — | –4 | 2 | +4 flaming burst |
+|  |  |  |  | scimitar |
 
 Fan the Flames (Su): Beginning at 15th level, you can use the fan the flames maneuver (see page 53) at will, as if you knew it. If you already know fan the flames, you instead deal an extra 1 point of fire damage per die on your damage rolls with that maneuver. Caster level 10th.
 
@@ -7857,12 +7857,14 @@ Table 6–2: Faithful Avenger
 | 10th | — | — | 2 | Detect evil or<br>detect good |
 | 11th | — | — | — | Lesser restoration |
 | 12th | — | — | — |  |
-| 13th | –2 | — | — | +2 holy or unholy<br>cold iron falchion |
+| 13th | –2 | — | — | +2 holy or unholy |
+|  |  |  |  | cold iron falchion |
 | 14th | — | — | 2 | — |
 | 15th | — | –3 | — | Blessing of faith +4 |
 | 16th | — | — | 2 | Boundless<br>determination |
 | 17th | — | — | — | Restoration |
-| 18th | — | — | — | +3 holy or unholy<br>cold iron falchion |
+| 18th | — | — | — | +3 holy or unholy |
+|  |  |  |  | cold iron falchion |
 | 19th | — | — | — | Blessing of faith +6 |
 | 20th | — | –4 | 2 | Resiliency |
 
@@ -7992,9 +7994,11 @@ Table 6–4: Kamate
 | 13th | — | –2 | — | Lightning bolt |
 | 14th | — | — | — | +4 bastard sword |
 | 15th | — | — | 2 | Stance agility +4 |
-| 16th | — | –3 | — | +4 shocking burst<br>bastard sword |
+| 16th | — | –3 | — | +4 shocking burst |
+|  |  |  |  | bastard sword |
 | 17th | — | — | — | Chain lightning |
-| 18th | — | –4 | 2 | +5 shocking burst<br>bastard sword |
+| 18th | — | –4 | 2 | +5 shocking burst |
+|  |  |  |  | bastard sword |
 | 19th | — | — | 2 | — |
 | 20th | — | — | 2 | Perfect strike |
 
@@ -8096,19 +8100,24 @@ Table 6–5: Eventide’s Edge
 | --- | --- | --- | --- | --- |
 | 5th | — | — | — | Crux of balance |
 | 6th | –1 | — | — | — |
-| 7th | — | –1 | 2 | +1 defending<br>mithral short sword |
+| 7th | — | –1 | 2 | +1 defending |
+|  |  |  |  | mithral short sword |
 | 8th | — | — | 2 | Sting like a bee +1d6 |
 | 9th | — | –2 | — | — |
 | 10th | — | — | 2 | AC bonus |
 | 11th | — | — | — | Baffling defense |
 | 12th | — | — | — | — |
-| 13th | –2 | — | — | +2 defending<br>mithral short sword |
+| 13th | –2 | — | — | +2 defending |
+|  |  |  |  | mithral short sword |
 | 14th | — | — | 2 | Evasive defense |
 | 15th | — | –3 | — | — |
-| 16th | — | — | 2 | +3 defending<br>mithral short sword |
+| 16th | — | — | 2 | +3 defending |
+|  |  |  |  | mithral short sword |
 | 17th | — | — | — | Sting like a bee +2d6 |
-| 18th | — | — | — | +3 defending<br>mithral short sword |
-| 19th | — | — | — | +4 defending<br>mithral short sword |
+| 18th | — | — | — | +3 defending |
+|  |  |  |  | mithral short sword |
+| 19th | — | — | — | +4 defending |
+|  |  |  |  | mithral short sword |
 | 20th | — | –4 | 2 | Dance into the sun |
 |  |  |  | (SHADOW | UMBRAL AWN<br>HAND) |
 
@@ -8176,14 +8185,16 @@ Table 6–6: Umbral Awn
 | --- | --- | --- | --- | --- |
 | 5th | — | — | — | Shadowcloak |
 | 6th | –1 | — | — | — |
-| 7th | — | –1 | 2 | +1 ghost touch<br>dagger |
+| 7th | — | –1 | 2 | +1 ghost touch |
+|  |  |  |  | dagger |
 | 8th | — | — | 2 | Sneak attack +1d6 |
 | 9th | — | –2 | — | — |
 | 10th | — | — | 2 | Shadowhand |
 | 11th | — | — | — | Shadowstrike |
 | 12th | — | — | — | Sneak attack +2d6 |
 | 13th | –2 | — | — | — |
-| 14th | — | — | 2 | +2 ghost touch<br>dagger |
+| 14th | — | — | 2 | +2 ghost touch |
+|  |  |  |  | dagger |
 | 15th | — | –3 | — | — |
 | 16th | — | — | 2 | Invisibility |
 | 17th | — | — | — | Sneak attack +3d6 |

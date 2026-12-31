@@ -58,6 +58,20 @@ bulletins and academic papers.
   entry names are joined, and a right-aligned value column after the name
   (such as a market price) becomes a third column. Disable this reader with
   `Options(strip_tables=False)`.
+- **Tables printed across the column gutter**, opt-in with
+  `Options(table_seam=True)`: a table wider than one column overprints the gutter,
+  so its two halves arrive as two blocks of lines. The far edge of such a block is
+  read as the seam and the halves are merged into one grid, a label wrapped over the
+  seam no longer welds its two columns together, and a column that the page labels
+  once (`Special`, printed only for 1st level in the cleric's Table 3-6) is allowed
+  to stand. It recovers *Player's Handbook* page 31 as the 20-row, 16-column table it
+  prints. Off by default because the merge is not uniformly better: the *Dungeon
+  Master's Guide*'s Table 1-1 (page 317) prints 18 columns, and merging does bring
+  back the `District Type` names the half-tables lose, but its header row keeps only
+  the eight labels from the left half (`Pal`, `Rgr`, `War` … vanish) and the table's
+  three sections - `Low Population`, `Average Population`, `High Population` - weld
+  into one grid. The merge needs to keep both halves' header rows and a section
+  column before it is a default.
 - **Rotated text** (such as vertical sidebars) is dropped before word
   extraction, so it does not mix into tables or prose.
 - **Section-headed reference tables** (a bold heading that repeats the value

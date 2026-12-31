@@ -1205,12 +1205,18 @@ Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
-| 1st | +0 | +0 | +2 | +0 | Enchanting dance |
-| --- | --- | --- | --- | --- | --- |
-| 2nd | +1 | +0 | +3 | +0 | Surprise strike +1d6 |
-| 3rd | +2 | +1 | +3 | +1 | Enchanting dance (wearying |
-| 4th | +3 | +1 | +4 | +1 | Surprise strike +2d6 |
-| 5th | +3 | +1 | +4 | +1 | Enchanting dance (frightful |
+Spellcasting
+
+dance) —
+
++1 level of existing arcane spellcasting class
+
+| 1st | +0 | +0 | +2 | +0 | Enchanting dance |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +3 | +0 | Surprise strike +1d6 |  |  |
+| 3rd | +2 | +1 | +3 | +1 | Enchanting dance (wearying dance) |  | — |
+| 4th | +3 | +1 | +4 | +1 | Surprise strike +2d6 |  | +1 level of existing arcane spellcasting class |
+| 5th | +3 | +1 | +4 | +1 | Enchanting dance (frightful dance) |  | — |
 
 Spellcasting: At each even-numbered level, you gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had also gained a level in an arcane spellcasting class to which you belonged before adding the prestige class level . You do not, however, gain any other benefit a character of that class would have gained . If you had more than one arcane spellcasting class before becoming a cloaked dancer, you must decide to which class to add each level for the purpose of determining spells per day, caster level, and spells known .
 
@@ -1222,13 +1228,9 @@ The save DC for your enchanting dance effects is 10 + your cloaked dancer level 
 
 Wearying Dance: A 3rd-level cloaked dancer with 12 or more ranks in Perform (dance) can use her enchanting dance to tire her enemies . Whenever you start or maintain
 
-Spellcasting
-
 (beguiling
 
 Class Skills (6 + Int modifier per level): Appraise, Balance, Bluff, Artist, Gather Information, Jump, Perform, Profession, Sense Magic Device, Use Rope.
-
-dance) — +1 level of existing arcane spellcasting class dance) — +1 level of existing arcane spellcasting class dance) —
 
 Climb, Concentration, Craft, Diplomacy, Disguise, Escape Motive, Sleight of Hand, Speak Language, Swim, Tumble, Use
 

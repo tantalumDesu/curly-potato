@@ -651,13 +651,15 @@ Luck Domain
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 £ Entropic Shield | 20% miss chance on ranged attacks | Abjur V,S 1 a | Self | Caster | 1 min/lvl (D) - | - 227 |
 | 2 £ Aid | +1 att,+1 fear saves,1d8 +1/lvl hps | Ench V,S,DF 1 a | Touch | One living creature | 1 min/lvl - | Yes 196 |
-| 3 £ Protection from Energy | Absorbs 12 energy dmg/lvl (120) | Abjur V,S,DF 1 a | Touch | One creature | 10 min/lvl or till Fort negs<br>used | Yes 266 |
+| 3 £ Protection from Energy | Absorbs 12 energy dmg/lvl (120) | Abjur V,S,DF 1 a | Touch | One creature | 10 min/lvl or till Fort negs | Yes 266 |
+|  |  |  |  |  | used |  |
 | 4 £ Freedom of Movement | Target moves and attacks normally |  |  |  |  |  |
 |  |  | Abjur V,S,M,DF 1 a | Prsl,touch | One creature | 10 min/lvl Will negs | Yes 233 |
 | 5 £ Break Enchantment | Frees target from enchantments | Abjur V,S 1 min | Close | Creature/lvl in 30-ft | Instantaneous Special | - 207 |
 | 6 £ Mislead | Improved invisiblity and creates illusion | Illus S 1 a | Close | Caster / illusory<br>double | 1 rnd/lvl (D), Conc Will dsblf<br>+3 rnds | - 255 |
 | 7 £ Spell Turning | Reflects 1d4+6 spell levels back |  |  |  |  |  |
-|  |  | Abjur V,S,M/DF 1 a | Self | Caster | 10min/lvl or till -<br>used | - 282 |
+|  |  | Abjur V,S,M/DF 1 a | Self | Caster | 10min/lvl or till - | - 282 |
+|  |  |  |  |  | used |  |
 | 8 £ Moment of Prescience | Reroll or AC check with +lvl as bonus |  |  |  |  |  |
 |  |  | Div V,S 1 a | Self | Caster | 1 hr/lvl - | - 255 |
 | 9 £ Miracle | Requests miracle from diety | Evoc V,S,XP 1 a | Special | Special | Special Special | Yes 254 |
@@ -669,7 +671,8 @@ Luck Domain
 |  |  | Evoc V,S,DF 10 min | Touch | One creature | Till used Will negs | Yes 243 |
 |  |  | Abjur V,S,DF 1 a | Touch | One creature | 1 min/lvl Will negs | Yes 282 |
 |  |  | Abjur V,S,M/DF 1 a | 10-ft | 10-ft radius | 10 min/lvl (D) - | Sp 200 |
-|  |  | Abjur V,S,M/DF 1 a | Self | Caster | 10min/lvl or till -<br>used | - 282 |
+|  |  | Abjur V,S,M/DF 1 a | Self | Caster | 10min/lvl or till - | - 282 |
+|  |  |  |  |  | used |  |
 |  |  | Abjur V,S,M,F 1 a | Touch | One creature/4lvls | 10 min/lvl Will negs | Yes 266 |
 |  |  | Abjur V 1 a | Close | 40-ft radius | Instantaneous Will negs | - 255 |
 
@@ -704,7 +707,8 @@ Plant Domain
 |  |  | Schl Comp | Time | Range | Target, Effect, Area | Duration | Save | SR PHB |
 |  |  | Abjur V,S,DF | 1 a | Touch | One creature | 1 rnd/lvl | Will negs | - 274 |
 |  |  | Abjur V,S,F | 1 a | Close | One creature | 1 hr/lvl (D) | Will negs | Yes 278 |
-|  |  | Abjur V,S,DF | 1 a | Touch | One creature | 10 min/lvl or till<br>used | Fort negs | Yes 266 |
+|  |  | Abjur V,S,DF | 1 a | Touch | One creature | 10 min/lvl or till | Fort negs | Yes 266 |
+|  |  |  |  |  |  | used |  |  |
 |  |  | Abjur V,S,DF | 1 a | Touch | One creature | 10 min/lvl | Will negs | Yes 282 |
 |  |  | Abjur V,S,DF | 1 a | Touch | One creature | 1 min/lvl | Will negs | Yes 282 |
 |  |  | Abjur V,S,M/DF | 1 a | 10-ft | 10-ft radius | 10 min/lvl (D) | - | Sp 200 |
@@ -718,7 +722,8 @@ Plant Domain
 |  |  | Trans V,S,DF | 1 a | Touch | Armor/shield | 1 hr/lvl | Will negs | Yes 251 |
 |  |  | Abjur V,S,DF | 1 a | Touch | One creature | 10 min/lvl | Will negs | Yes 282 |
 |  |  | Trans V,S,DF | 1 a | Self | Caster | 1 rnd/lvl (D) | - | - 273 |
-|  |  | Abjur V,S,M | 1 a | Touch | One creature | 10 min/lvl or till<br>used | Will negs | Yes 284 |
+|  |  | Abjur V,S,M | 1 a | Touch | One creature | 10 min/lvl or till | Will negs | Yes 284 |
+|  |  |  |  |  |  | used |  |  |
 |  |  | Evoc V,S,F/DF | 1 a | Medium | Attack lvl+abi mod+9 | 1 rnd/lvl (D) | - | Yes 204 |
 |  |  | Evoc V,S,F/DF | 1 a | Medium | Att lvl+abi mod+10 | 1 rnd/lvl (D) | - | Yes 203 |
 |  |  | Evoc V,S,M,F/DF | 1 a | Medium | Att lvl+abi mod+15 | 1 rnd/lvl (D) | - | Yes 203 |

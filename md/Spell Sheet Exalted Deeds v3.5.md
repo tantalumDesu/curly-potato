@@ -150,11 +150,13 @@ Endurance Domain
 | 2 £ Bear's Endurance | +4 Con | Trans V,S, DF | 1 a | Touch | One creature | 1 min/lvl | Will negs | Yes | 203 |
 | 3 £ Refreshment | Removes all non-lethal damage | Conj V,S | 1 a | 20-ft | 20-ft radius | Instantaneous | Will neg | Yes | 105 |
 | 4 £ Sustain | Do not need food or drink | Trans V,S,M | Round | Touch | One living creat/2lvl | 6 hrs/lvl | - | Yes | 109 |
-| 5 £ Stoneskin | Damage reduction 10/adamantine | Abjur V,S,M | 1 a | Touch | One creature | 10 min/lvl or till<br>used | Will negs | Yes | 284 |
+| 5 £ Stoneskin | Damage reduction 10/adamantine | Abjur V,S,M | 1 a | Touch | One creature | 10 min/lvl or till | Will negs | Yes | 284 |
+|  |  |  |  |  |  | used |  |  |  |
 | 6 £ Bear's Endurance, Mass | +4 Con to 1 creature/lvl | Trans V,S, DF | 1 a | Close |  |  |  |  |  |
 |  |  |  |  |  | Creature/lvl in 30-ft | 1 min/lvl | Will negs | Yes | 203 |
 | 7 £ Globe of Invulnerability | Stops 1-4 level spell effects | Abjur V,S,M | 1 a | 10-ft | 10-ft radius sphere | 1 rnd/lvl (D) | - | - | 236 |
-| 8 £ Spell Turning | Reflects 1d4+6 spell levels back | Abjur V,S,M/DF | 1 a | Self | Caster | 10min/lvl or till<br>used | - | - | 282 |
+| 8 £ Spell Turning | Reflects 1d4+6 spell levels back | Abjur V,S,M/DF | 1 a | Self | Caster | 10min/lvl or till | - | - | 282 |
+|  |  |  |  |  |  | used |  |  |  |
 | 9 £ Iron Body | Body becomes iron, Dmg reduction 15 | Trans V,S,M/DF | 1 a | Self |  |  |  |  |  |
 |  |  |  |  |  | Caster | 1 min/lvl (D) | - | - | 245 |
 
@@ -227,10 +229,12 @@ Pleasure Domain
 | 4 £ Remove Fatigue | Gain the benefit of 8 hours sleep | Trans S | 10 min Touch | One living creat/2 lvls | Instantaneous | Fort neg | Yes 105 |
 | 5 £ Eagle's Splendor, Mass | +4 Cha to 1 creature/lvl | Trans V,S,M/DF | 1 a Close | Creature/lvl in 30-ft | 1 min/lvl | Will negs | Yes 225 |
 | 6 £ Celestial Blood | DR 10/evil, resist 10 acid, cold, elect | Abj V,S,M | Round Touch | Non-evil creature | 1 min/lvl | - | Yes 94 |
-| 7 £ Empyreal Ecstasy | Removes pain, immunity to mind<br>affecting, half dmg from melee/missiles | Abj V,S,DF | Round 30-ft | One creature/lvl | 1 min/lvl (D) | Will neg | Yes 98 |
+| 7 £ Empyreal Ecstasy | Removes pain, immunity to mind | Abj V,S,DF | Round 30-ft | One creature/lvl | 1 min/lvl (D) | Will neg | Yes 98 |
+|  | affecting, half dmg from melee/missiles |  |  |  |  |  |  |
 |  |  |  |  | 10-ft/lvl radius | 1 hr/lvl (D) | - | Yes 107 |
 | 8 £ Spread of Contentment | Hostile creatures become indifferent | Ench V,S,M | 1 hr Long |  |  |  |  |
-| 9 £ Sublime Revelry | Removes pain, immunity to mind<br>affecting, half dmg from melee/missiles | Abj V,S,DF | Round Close | One creature/lvl | 1 min/lvl (D) | Ref half | No 109 |
+| 9 £ Sublime Revelry | Removes pain, immunity to mind | Abj V,S,DF | Round Close | One creature/lvl | 1 min/lvl (D) | Ref half | No 109 |
+|  | affecting, half dmg from melee/missiles |  |  |  |  |  |  |
 
 Wrath Domain
 

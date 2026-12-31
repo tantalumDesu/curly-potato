@@ -32,8 +32,18 @@ logger = logging.getLogger(__name__)
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
 GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two cells
 TIGHT_GUTTER_FACTOR = 0.45  # small-type tables: gap, in the line's own font size, between cells
+MIN_TIGHT_GUTTER = 5.0  # ...but never so tight that a word space becomes a cell break
+STRADDLE_PULL = 2.5  # how far back from a repeated start a wrapped label's span ends
 MAX_COLUMNS = 12
 MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
+
+# Ink this close across a seam is one phrase, not two values: a printed column
+# gap in these books measures 10pt or more, a word space 2-6pt.
+JOIN_GUTTER = 5.0
+
+# A row trailing a truncated table, printed below the grid: "etc. . . .".
+TRAILING_NOTE_RE = re.compile(r"^(?:etc|etc\.|continued|cont\.?)[\s.\u2026]*$", re.I)
+
 # A first column made only of bullets or list numbers means a list, not a table.
 # A numbered table note ("1 If the wearer...") starts with a capital letter; a cell
 # value such as "1 minute" does not. Notes end a table rather than join it.
@@ -465,8 +475,17 @@ def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
     return out
 
 
-def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[AlignedResult]:
+def find_aligned_tables(
+    lines: list[Line], body: float, frames=None, band: Optional[tuple[float, float]] = None
+) -> list[AlignedResult]:
     """Borderless tables: blocks of lines whose segments line up in columns.
+
+    ``band`` is the page's elected vertical corridor, and is passed only when
+    ``Options.table_seam`` is on. A table printed wider than one column crosses it, so
+    its two halves arrive as two blocks of lines; when a block's cells reach into the
+    band, the far edge of that block is read as the seam and its columns are merged
+    with the ones the block ends with (see ``_merge_halves``). Without a band the
+    reader sees one column of the page and reads the grid on that column alone.
 
     A second pass uses a tighter gutter on the lines the first pass did not claim.
     Small-type tables (9pt cells with 5-6pt between a label and its value) merge
@@ -476,7 +495,7 @@ def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[Ali
     claimed: set[int] = set()
     segs = [_segments(ln, GUTTER_FACTOR * body) for ln in lines]
     for block in _split_at_new_tables(_blocks(lines, segs), segs):
-        res = _aligned_table(lines, segs, block, body, frames)
+        res = _aligned_table(lines, segs, block, body, frames, band)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -484,13 +503,15 @@ def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[Ali
     # Second pass: small type only, with the gutter measured in each line's own size.
     small = [ln.size <= body - 0.5 for ln in lines]
     segs2 = [
-        _segments(ln, TIGHT_GUTTER_FACTOR * ln.size) if small[i] else segs[i]
+        _segments(ln, max(TIGHT_GUTTER_FACTOR * ln.size, MIN_TIGHT_GUTTER))
+        if small[i]
+        else segs[i]
         for i, ln in enumerate(lines)
     ]
     for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
         if any(i in claimed or not small[i] for i in block):
             continue
-        res = _aligned_table(lines, segs2, block, body, frames)
+        res = _aligned_table(lines, segs2, block, body, frames, band)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -620,7 +641,33 @@ def _blocks(lines: list[Line], segs: list[list]) -> list[list[int]]:
 
 def _continues(ln: Line) -> bool:
     text = render_line(ln)
-    return bool(text) and (text[0].islower() or text[0] in ")(")
+    return bool(text) and (text[0].islower() or text[0] in ")( ")
+
+
+def _cell_shape(lines, members, c0: float, c1: float, body: float) -> bool:
+    """Whether an off-pattern row's ink in a column reads as a cell of it.
+
+    Only rows that are shaped like the table's own rows may vouch for a column
+    without further evidence; a row with a different segment count is usually
+    prose, a caption or a wrapped tail, and prose crosses every column it lies
+    above. A short, punctuated-as-a-value run inside the column's width is a
+    cell: `Turn or rebuke` on the cleric's 1st level row, `Special` in its
+    header. A clause is not: `this profession. But for the few who do, the`
+    beside it is a sidebar sentence, and taking it as a cell is how a 6-column
+    table was invented on page 325.
+    """
+    for i in members:
+        ln = lines[i]
+        if ln.virtual:
+            continue
+        inside = [w for w in ln.words if w.x0 <= c1 + 2 and w.x1 >= c0 - 2]
+        if not inside:
+            continue
+        text = " ".join(w.text for w in inside)
+        if len(inside) > 3 or "," in text or text.rstrip().endswith("."):
+            return False
+        return not _continues(Line(inside))
+    return False
 
 
 CAPTION_ROW_RE = re.compile(
@@ -706,9 +753,29 @@ def _opens_with_label(ln: Line) -> bool:
     return bool(run) and run[-1].endswith(":")
 
 
-def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
+def _is_continuation(
+    text: str, prev_text: str, indented: bool, repeated: bool = False
+) -> bool:
     """A line that continues the label above it: a wrapped phrase, not a new row."""
     if not text:
+        return False
+    # "etc. . . ." below a grid is the book's way of saying the table continues;
+    # it is not the tail of the value above it, and gluing it produced
+    # | 44-45<br>etc. . . . | on Player's Handbook Table 1-1.
+    if TRAILING_NOTE_RE.match(text.strip()):
+        return False
+    # A line whose text the block prints more than once is a value repeated down
+    # the rows, not the tail of the row above it. This is what the fold on
+    # Table 1-1 got wrong: the page's column seam cuts that table's merged cell
+    # "Can't cast spells tied to this ability" after "Can't", the right fragment
+    # opens with lowercase "cast", and the phrase - printed once for each of five
+    # ability scores - folded into the header line and turned five data rows into
+    # a second header band (the tall header cell, the empty columns, the 19-row
+    # half beside a 24-row one). Geometry cannot separate this from a legitimate
+    # wrap: a cleric stat table on page 31 has a tail hanging 37.5pt left of the
+    # header above it, and there the fold is right, so any threshold that rejects
+    # one rejects the other. Repetition can.
+    if repeated:
         return False
     if text[0].islower() or text[0] in ")(":
         return True
@@ -716,20 +783,103 @@ def _is_continuation(text: str, prev_text: str, indented: bool) -> bool:
     return indented and unbalanced
 
 
-def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedResult]:
+def _aligned_table(lines, segs, block, body, frames=None, band=None) -> Optional[AlignedResult]:
     # Group lines into rows. A row starts at a new label; continuation lines
     # (wrapped labels) join the row above them.
     rows: list[list[int]] = []
     base = min(segs[i][0][0] for i in block if segs[i]) if block else 0.0
     texts = {i: render_line(lines[i]) for i in block}
+    # How many times the block prints each line's text, which is what tells a
+    # repeated cell value from the tail of a wrapped one (see _is_continuation).
+    repeats = Counter(t.strip() for t in texts.values() if t.strip())
+    # How deep a row of this table is, measured before rows exist: the segment
+    # count most of the block's lines print. A wrapped tail is what is left over
+    # when one cell's text needs a second line, so it carries FEWER segments than
+    # the line above it ("unarmed strike" under the monk's 1st-level row is one).
+    # A line with a full row's worth of segments is a row whatever its first word
+    # looks like - and the line the PHB's p31 gutter cut opens with lowercase
+    # `undead 3 1+1 - -`, which the continuation rule folded into the spell-level
+    # header, costing 1st level its values and misaligning the two halves of the
+    # table by a row when they were stitched. Cells are short; a footnote is not,
+    # so a long run of words is prose and stays foldable.
+    # Which of these lines reach into the band the page's columns were split at.
+    # A block that does has ink the corridor cut, so it is half of something wider
+    # than a column, and the two rules below - splitting a wrapped header label at
+    # a repeated start, and promoting a line deeper than the rows - are what put
+    # that table back together. A block that does NOT is a table set inside one
+    # column, where both rules only ever invent columns: measured on the
+    # Player's Handbook, applying them there took the attitude table on p72 from 7
+    # columns to 11, the armour check-penalty table from 9 to 10, the ship table
+    # from 8 to 9, and turned the sidebar prose beside the half-orc monk's skill
+    # list on p325 into two more columns of its table.
+    # How many of the block's lines reach into the band. A table the corridor cut in
+    # two has its rows crossing, consistently, because every row of it was printed
+    # across the seam; a lone crossing line is just a wide line - a spanning header
+    # label, or a wrapped tail - and its column pattern belongs to this block alone.
+    crossings = sum(
+        1 for i in block if lines[i].x1 > band[0] + 1.0 and lines[i].x0 < band[1] - 1.0
+    ) if band is not None else 0
+    seam = crossings >= 2
+    # ...and the block has to be one side of that cut, not something that already
+    # saw the whole page. A block reaching from before the band to past it was never
+    # split by the corridor: it is two tables printed side by side, or a block on a
+    # page whose columns the reader failed to separate at all. Its neighbours' cells
+    # are not its columns, and treating them as such widens the grid - the attitude
+    # table on page 72 (6 columns) and the influencing-attitudes table beside it (3)
+    # came out as one 11-column table, and the half-orc monk's skill list on page 325
+    # gained its sidebar's prose as two of its columns.
+    if seam:
+        bx0 = min(lines[i].x0 for i in block)
+        bx1 = max(lines[i].x1 for i in block)
+        seam = not (bx0 < band[0] and bx1 > band[1])
+    deep_lines: set[int] = set()
+    shape = Counter(len(segs[i]) for i in block if len(segs[i]) >= 2)
+    fullest = max(shape, key=lambda n: (shape[n], -n)) if shape else 0
+    # The x positions the block's lines start cells at, however they are justified:
+    # what makes a deep line a row of THIS table rather than a prose line that
+    # happens to break into many segments (a footnote's leader gaps do that).
+    probe: list[list[float]] = []
+    # Sorted, or the grouping runs away: the first start of the next line down is
+    # further left than the last start of the line before it, and a chained test
+    # written against the previous element sees that as a match and puts every
+    # start on the page in one group.
+    for x0 in sorted(x for i in block for x, _ in segs[i]):
+        if probe and x0 - probe[-1][-1] <= 2.5:
+            probe[-1].append(x0)
+        else:
+            probe.append([x0])
+    common = {sum(b) / len(b) for b in probe if len(b) >= 3}
     for i in block:
         text = texts[i]
         if rows:
             prev_text = texts[rows[-1][-1]]
             indented = bool(segs[i]) and segs[i][0][0] > base + 4
-            if _is_continuation(text, prev_text, indented):
+            deep = seam and len(segs[i]) == fullest + 1 >= 3 and all(
+                sum(
+                    1
+                    for w in lines[i].words
+                    if not w.hidden and a - 0.5 <= w.x0 and w.x1 <= b + 0.5
+                )
+                <= 3
+                for a, b in segs[i]
+            )
+            aligned = sum(
+                1 for a, _ in segs[i] if any(abs(a - c) <= 2.5 for c in common)
+            )
+            # One cell deeper than the table's own rows, and every one of those
+            # cells but the overflow sits on a start the rows below repeat: that is
+            # a row of this grid whose label ran wide, not a prose line. Requiring
+            # exactly one extra let the p31 row through while a paragraph with two
+            # leader gaps in it (which is what churned p325's skill tables into
+            # three) does not.
+            deep = deep and aligned >= len(segs[i]) - 1
+            if not deep and _is_continuation(
+                text, prev_text, indented, repeats[text.strip()] > 1
+            ):
                 rows[-1].append(i)
                 continue
+            if deep:
+                deep_lines.add(i)
         rows.append([i])  # a new label starts a new row
 
     # Columns come from the data rows (those with the most segments). Headers
@@ -749,7 +899,47 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
     if len(data) < 2:
         data = list(range(len(rows)))
 
-    data_segs = sorted((x0, x1) for r in data for x0, x1 in segs[rows[r][0]])
+    # Column edges, from the rows shaped like the table's own rows.
+    row_segs = [(lines[rows[r][0]], seg) for r in data for seg in segs[rows[r][0]]]
+    data_segs = sorted((x0, x1) for _ln, (x0, x1) in row_segs)
+    # A header label that wraps is printed as one segment across two columns: the
+    # cleric's Table 3-6 puts `Level` at x35-52 and the wrapped `Attack Bonus` at
+    # x62-106, 10.1 points apart, which the body gutter (11.4pt) does not call a
+    # break. Left alone that wide segment also wins the clustering below - starts
+    # join when they fall within 2pt of the previous span's end - so it swallows
+    # the x62 the data rows repeat and emits `1st +0` as one cell: 15 columns
+    # where the page prints 16. Cut such a segment at a start the block repeats,
+    # but only where the words on its own line also break there. Dropping the
+    # straddling segment instead - the obvious move - deletes the column it covers
+    # and fragments the PHB's weapons table on p116 from 8 columns into 5 + 3,
+    # because there the wide segment really is a single cell.
+    starts = sorted(x0 for x0, _ in data_segs)
+    grouped: list[list[float]] = []
+    for x in starts:
+        if grouped and x - grouped[-1][-1] <= 2.5:
+            grouped[-1].append(x)
+        else:
+            grouped.append([x])
+    supported = (
+        [sum(b) / len(b) for b in grouped if len(b) >= 3] if seam else []
+    )
+    cut: list[tuple[float, float]] = []
+    for ln, (x0, x1) in row_segs:
+        edges = [
+            s
+            for s in supported
+            if x0 + 3.0 < s < x1 - 3.0 and any(abs(w.x0 - s) <= 2.5 for w in ln.words)
+        ]
+        if edges:
+            # End the span just short of the start the rows repeat, and leave the
+            # part beyond it out: that column is already defined by the rows that
+            # open on it, so all the wide span contributes is the weld. Pulling the
+            # end back (rather than recording a barrier to merge around) is what
+            # keeps the pieces from being re-joined by the very next start.
+            cut.append((x0, min(edges) - STRADDLE_PULL))
+        else:
+            cut.append((x0, x1))
+    data_segs = sorted((a, b) for a, b in cut if b - a > 0.4)
     cols: list[list[float]] = []  # [x0, x1]
     for x0, x1 in data_segs:
         if cols and x0 <= cols[-1][1] + 2.0:
@@ -759,12 +949,34 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
     if len(cols) < 2 or len(cols) > MAX_COLUMNS:
         return None
 
-    # Each column must be used by at least two data rows, else it is a coincidence.
+    # Each column must be used by at least two rows, else it is a coincidence.
+    # Rows outside ``data`` count, because a column the table labels and then
+    # leaves nearly blank has no full-shaped user at all: the cleric's Table 3-6
+    # prints `Special / Turn or rebuke undead` on the 1st level row and nothing
+    # for 2nd-20th, so `Special`'s only two users are the header and that one
+    # row - and the guard used to reject the entire left half of a page-width
+    # table over it, which also deprived the seam stitcher of the pair it needs.
+    # An off-pattern row may only vouch for a column with a cell-shaped segment:
+    # otherwise ordinary justified prose, which crosses anything, manufactures
+    # columns (measured: a 6-column table invented on page 325 out of sidebar
+    # sentences about the monk's path).
     if len(data) >= 2:
         for c0, c1 in cols:
-            users = {
-                r for r in data for x0, x1 in segs[rows[r][0]] if x0 <= c1 + 2 and x1 >= c0 - 2
-            }
+            if seam:
+                # See the note above: a column printed once is legitimate on the
+                # half of a page-width table (`Special`), and only there.
+                users = {
+                    r
+                    for r in range(len(rows))
+                    if any(x0 <= c1 + 2 and x1 >= c0 - 2 for x0, x1 in segs[rows[r][0]])
+                    and (r in data or _cell_shape(lines, rows[r], c0, c1, body))
+                }
+            else:
+                users = {
+                    r
+                    for r in data
+                    if any(x0 <= c1 + 2 and x1 >= c0 - 2 for x0, x1 in segs[rows[r][0]])
+                }
             if len(users) < 2:
                 return None
 
@@ -801,8 +1013,15 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
             else:
                 gaps = [(max(c0 - x1, x0 - c1, 0.0), k) for k, (c0, c1) in enumerate(cols)]
                 gap, k = min(gaps)
-                if gap > gutter:
+                if gap > gutter and members[0] not in deep_lines:
                     return None  # stray segment far from any column: not a table
+                # A row promoted above for carrying a full row's worth of aligned
+                # cells may also hold ink that overran its own column on the page:
+                # `Turn or rebuke undead` is wider than the `Special` column that
+                # prints it, so its last word is set past the column the table
+                # numbers start in. It belongs to the neighbour it came from, which
+                # the seam rule in _merge_halves then collects; rejecting the block
+                # over it is what lost the right half of Table 3-6 entirely.
             # A header segment that spans two columns must not stretch one of them
             # over the other: the column grows right only up to its neighbour,
             # and a full-width row segment attached to a later column must not
@@ -1193,27 +1412,79 @@ def stitch_straddle_halves(found, gutter, lines=(), body=9.0):
     for i, (ga, a) in enumerate(found):
         if i in taken:
             continue
-        pick, best = None, None
+        cands = []
         for j, (gb, b) in enumerate(found):
             if j == i or j in taken:
                 continue
             if gutter is None or not _straddles(ga, a.table, gb, b.table, *gutter):
                 continue
-            shared = _shared_baselines(a.table, b.table)
-            if best is None or shared > best:
-                pick, best = j, shared
-        if pick is None:
+            cands.append((-_shared_baselines(a.table, b.table), j))
+        merged = None
+        # Candidates in order of how many row baselines they share: the best match
+        # that is actually a half of this table wins, so a fragment that is merely
+        # tall enough to reach the band does not consume the real continuation.
+        if not cands:
             out.append((ga, a))
             continue
-        gb, b = found[pick]
-        left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
         mid = (gutter[0] + gutter[1]) / 2.0
-        bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
-        for ln in bands:
-            moved.add(id(ln))
-        taken.update({i, pick})
-        out.append((ga, _merge_halves(ga, left, right, bands)))
+        for _shared, j in sorted(cands):
+            gb, b = found[j]
+            left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
+            bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
+            merged = _merge_halves(ga, left, right, bands)
+            if merged is None:
+                continue
+            for ln in bands:
+                moved.add(id(ln))
+            taken.update({i, j})
+            break
+        if merged is None:
+            out.append((ga, a))
+            continue
+        out.append((ga, merged))
     return out, moved
+
+
+VALUEISH_RE = re.compile(r"^[\d\u2014\u2013+\-/.,]+$")
+
+
+def _seam_tail(cl, cr) -> tuple[list, list]:
+    """Split the right cell into the words that finish the cut phrase, and the rest.
+
+    ``(take, keep)``. A merged cell the seam cut usually reads as prose on both
+    sides - *Player's Handbook* Table 1-1's `Can't cast spells tied to this
+    ability`, where the whole right cell is the remainder, so `keep` is empty. But
+    when a cell's own text overran its column on the page, the right cell also
+    holds the rest of the printed row: p31's `Turn or rebuke undead` continues past
+    the seam as `undead`, and immediately after it come that row's spell counts
+    `3 1+1 - -`. Those values belong to their own columns. So stop at the first
+    token shaped like a value, and only treat the cell as one phrase when nothing
+    value-shaped follows the prose at all.
+    """
+    words = [w for ln in cr.lines for w in ln.words]
+    if not words:
+        return [], []
+    base = max((w.mid for ln in cl.lines for w in ln.words), default=None)
+    if base is None:
+        return words, []
+    line = min(
+        (ln for ln in cr.lines if ln.words),
+        key=lambda ln: min(abs(w.mid - base) for w in ln.words),
+        default=None,
+    )
+    if line is None:
+        return words, []
+    run: list = []
+    for w in line.words:
+        if w.hidden or VALUEISH_RE.match(w.text.strip() or "x"):
+            break
+        run.append(w)
+    if not run:
+        return [], words
+    if all(not VALUEISH_RE.match(w.text.strip() or "x") for w in words if not w.hidden):
+        return words, []  # the cell is nothing but the phrase: move all of it
+    rest = [w for w in words if w not in run]
+    return run, rest
 
 
 def _merge_halves(ga, a, b, bands=()):
@@ -1231,6 +1502,7 @@ def _merge_halves(ga, a, b, bands=()):
     """
     left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
     lt, rt = left.table, right.table
+
     lt_tops, rt_tops = _row_tops(lt), _row_tops(rt)
 
     # One printed row of the left half per row of the right half, nearest first.
@@ -1272,6 +1544,69 @@ def _merge_halves(ga, a, b, bands=()):
             if cell is not None:
                 place(cell, (rpos[r], lt.ncols + c), (rpos[cell.row], lt.ncols + cell.col))
 
+    # A merged cell that the page's column seam cut in two. The printed span runs
+    # across the seam, so its words sit one to a side with no more between them
+    # than a word space, and the print marks the cell's own left border with a
+    # leader rule. Rejoin the ink and place it in the first column that border
+    # stands in; the columns it spans stay empty, which is as near to a colspan as
+    # GFM gets. *Player's Handbook* Table 1-1's "Can't cast spells tied to this
+    # ability" spans the ten spell columns and was emitting as | Can't | cast
+    # spells tied to this ability |.
+    seam = lt.ncols
+    for r in range(len(grid)):
+        if seam >= len(grid[r]):
+            continue
+        cl, cr = grid[r][seam - 1], grid[r][seam]
+        if cl is None or cr is None or cl is cr or cl.empty or cr.empty:
+            continue
+        if cl.rowspan > 1 or cl.colspan > 1 or cr.rowspan > 1 or cr.colspan > 1:
+            continue
+        ends = max((w.x1 for ln in cl.lines for w in ln.words), default=0.0)
+        starts = min((w.x0 for ln in cr.lines for w in ln.words), default=math.inf)
+        if starts - ends > JOIN_GUTTER:
+            continue  # a real column gap: two cells, not one cut phrase
+        border = min(
+            (
+                w.x0
+                for c in range(seam)
+                if grid[r][c] is not None
+                for ln in grid[r][c].lines
+                for w in ln.words
+                if w.hidden
+            ),
+            default=None,
+        )
+        right_text = render_line(cr.lines[0], skip_hidden=True).strip() if cr.lines else ""
+        if border is None and not (right_text[:1].islower() or right_text[:1] in ")("):
+            continue  # nothing says the print joined them: leave two cells alone
+        # The seam cut a phrase in two; it did not cut the row in two. The right
+        # cell of a merged table usually holds the rest of the printed row as well
+        # as the remainder of the phrase, because the phrase overran its own column
+        # on the page: *Player's Handbook* p31 prints `Turn or rebuke undead` in the
+        # `Special` column, which is too narrow for it, so `undead` is set on the far
+        # side of the seam and the spell counts follow it on the same line. Move the
+        # leading lowercase words of the line that shares this cell's baseline, and
+        # stop at the first token that reads as a value - `undead` belongs to the
+        # phrase, `3` belongs to the spell-level column.
+        take, rest = _seam_tail(cl, cr)
+        words = [w for ln in cl.lines for w in ln.words] + take
+        target = cl
+        if border is not None:
+            for c in range(seam):
+                cell = grid[r][c]
+                if cell is None or cell is cl or cell.rowspan > 1 or cell.colspan > 1:
+                    continue
+                if cell.bbox[0] - 1.0 <= border <= cell.bbox[2] + 1.0:
+                    target = cell
+                    break
+        target.lines = layout_words(words)
+        if target is not cl:
+            cl.lines = []
+        if rest:
+            cr.lines = layout_words(rest)
+        else:
+            cr.lines = []
+
     grid = _spread_overflow(grid, lt.ncols, len(grid))
     tb = TableBlock(
         # (left, top, right, bottom)
@@ -1286,7 +1621,9 @@ def _merge_halves(ga, a, b, bands=()):
         has_header=lt.has_header and rt.has_header,
     )
     caption = "\n\n".join(
-        render_line(ln).strip() for ln in sorted(bands, key=lambda ln: ln.top) if ln.words
+        render_line(ln, skip_hidden=True).strip()
+        for ln in sorted(bands, key=lambda ln: ln.top)
+        if ln.words
     )
     return AlignedResult(
         table=tb,

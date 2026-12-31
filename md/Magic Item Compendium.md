@@ -23531,10 +23531,12 @@ Table 6–3: Item Levels by Price
 | 24th | 160,001–180,000 | staff of passage |
 | 25th | 180,001–200,000 | +5 vorpal weapon |
 | 26th | 200,001–220,000 | staff of power |
-| 27th | 220,001–240,000 | ring of elemental immunity<br>(ELH) |
+| 27th | 220,001–240,000 | ring of elemental immunity |
+|  |  | (ELH) |
 | 28th | 240,001–260,000 | boots of swiftness (ELH) |
 | 29th | 260,001–280,000 | staff of mighty force (ELH) |
-| 30th | 280,001–300,000 | mantle of epic spell resistance<br>(ELH) |
+| 30th | 280,001–300,000 | mantle of epic spell resistance |
+|  |  | (ELH) |
 
 ## SETTING AN ITEM’S LEVEL
 
@@ -27087,42 +27089,50 @@ D252 Circlet of blasting, minor M101 Gauntlet of infinite blades M108 Greater pi
 | --- | --- |
 | 01–62 | +2 enhancement |
 | 63–100 | +1 enhancement, +1 property |
-| +3 Bonus<br>d% | Enhancement Bonus/Property |
+| +3 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–44 | +3 enhancement |
 | 45–79 | +2 enhancement, +1 property |
 | 80–91 | +1 enhancement, +2 property |
 | 92–100 | +1 enhancement, two +1 properties |
-| +4 Bonus<br>d% | Enhancement Bonus/Property |
+| +4 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–44 | +4 enhancement |
 | 45–79 | +3 enhancement, +1 property |
 | 80–91 | +2 enhancement, +2 property |
 | 92–100 | +1 enhancement, +3 property |
-| +5 Bonus<br>d% | Enhancement Bonus/Property |
+| +5 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–40 | +5 enhancement |
 | 41–75 | +4 enhancement, +1 property |
 | 76–88 | +3 enhancement, +2 property |
 | 89–95 | +2 enhancement, +3 property |
 | 96–100 | +1 enhancement, +4 property |
-| +6 Bonus<br>d% | Enhancement Bonus/Property |
+| +6 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–43 | +5 enhancement, +1 property |
 | 44–77 | +4 enhancement, +2 property |
 | 78–89 | +3 enhancement, +3 property |
 | 90–95 | +2 enhancement, +4 property |
 | 96–100 | +1 enhancement, +5 property |
-| +7 Bonus<br>d% | Enhancement Bonus/Property |
+| +7 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–47 | +5 enhancement, +2 property |
 | 48–79 | +4 enhancement, +3 property |
 | 80–92 | +3 enhancement, +4 property |
 | 93–100 | +2 enhancement, +5 property |
-| +8 Bonus<br>d% | Enhancement Bonus/Property |
+| +8 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–52 | +5 enhancement, +3 property |
 | 53–85 | +4 enhancement, +4 property |
 | 86–100 | +3 enhancement, +5 property |
-| +9 Bonus<br>d% | Enhancement Bonus/Property |
+| +9 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–52 | +5 enhancement, +4 property |
 | 53–85 | +4 enhancement, +3 property, +2 property |
 | 86–100 | +4 enhancement, +5 property* |
-| +10 Bonus<br>d% | Enhancement Bonus/Property |
+| +10 Bonus |  |
+| d% | Enhancement Bonus/Property |
 | 01–50 | +5 enhancement, +3 property, +2 property |
 | 51–85 | +5 enhancement, +5 property |
 | 86–100 | +4 enhancement, two +3 properties |
@@ -27172,7 +27182,8 @@ Table A–5: Random Armor/Shield Properties +1 Property
 | 95–97 | — | M15 | Stamina, improvedS |
 | 98–100 | — | M13 | Quickness |
 | +2 Property |  |  |  |
-| Armor<br>d% | Shield<br>d% | Page | Item Name |
+| Armor | Shield |  |  |
+| d% | d% | Page | Item Name |
 | 01–03 | — | M11 | Gilled |
 | 04–08 | 01–08 | M12 | Linked |
 | — | 09–13 | M12 | Manifester |
@@ -27193,7 +27204,8 @@ Table A–5: Random Armor/Shield Properties +1 Property
 | 89–93 | — | M15 | Woodwalk |
 | 94–100 | — | M12 | Magic-eating |
 | +3 Property |  |  |  |
-| Armor<br>d% | Shield<br>d% | Page | Item Name |
+| Armor | Shield |  |  |
+| d% | d% | Page | Item Name |
 | 01 | — | M10 | Deepdweller |
 | 02–05 | — | M7 | Balance, improvedS |
 | 06–09 | — | M6 | Agility, greaterS |
@@ -27226,8 +27238,9 @@ Table A–5: Random Armor/Shield Properties +1 Property
 | 100 | 99–100 | — | +2 property, +1 property | 17–18 | — | M29 | Bloodfeeding |
 | +4 Property |  |  |  | 19 | — | M29 | Bloodstone |
 |  |  |  |  | 20 | — | M30 | Brash |
-| Armor<br>d% | Shield<br>d% | Page | Item Name |  |  |  |  |
+| Armor | Shield |  |  |  |  |  |  |
 |  |  |  |  | 21 | — | M30 | Brutal surge |
+| d% | d% | Page | Item Name |  |  |  |  |
 |  |  |  |  | 22 | — | M31 | Chargebreaker |
 | 01–07 | — | M13 | Radiant |  |  |  |  |
 |  |  |  |  | 23 | — | M31 | Charging |
@@ -27251,8 +27264,8 @@ Table A–5: Random Armor/Shield Properties +1 Property
 |  |  |  |  | 34 | 30–31 | M33 | Divine wrath |
 | +5 Property |  |  |  |  |  |  |  |
 |  |  |  |  | 35 | — | M33 | Dragondoom |
-| Armor<br>d% | Shield<br>d% | Page | Item Name | — | 32–33 | M33 | Dragonhunter |
-|  |  |  |  | 36–37 | — | M34 | Eager |
+| Armor | Shield |  |  | — | 32–33 | M33 | Dragonhunter |
+| d% | d% | Page | Item Name | 36–37 | — | M34 | Eager |
 | 01–04 | 01–04 | D219 | Fortification, heavy | 38–40 | 34–36 | D224 | Flaming |
 | 05–09 | — | M11 | Freedom | 41–43 | 37–39 | D224 | Frost |
 | — | 05–11 | D219 | Reflecting | 44–45 | — | D224 | Ghost touch |
@@ -27287,90 +27300,124 @@ Table A–5: Random Armor/Shield Properties +1 Property
 
 Table A–6: Random Weapon Properties
 
-| — | 80–81 | D225 | Seeking | 87–88 | 92 | M45 | Terran |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 79 | 82–83 | M43 | Shattermantle | 89–91 | 93–96 | M45 | Transmuting |
-| 80 | — | M43 | Shielding10 | 92–93 | 97–98 | D226 | Unholy |
-| 81–83 | 84–85 | D225 | Shock | 94–95 | — | M45 | Vampiric |
-| 84 | 86 | M43 | Soulbound | 96–98 | — | D226 | Wounding |
-| 85–87 | — | D225 | Spell storing | 99–100 | 99–100 | — | two +1 properties |
-| 88 | 87 | M44 | Spellstrike | +3 Bonus |  |  |  |
-| 89 | 88–89 | M44 | Stunning surge |  |  |  |  |
-|  |  |  |  | Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 90 | 90–91 | M44 | Stygian |  |  |  |  |
-| 91 | — | M44 | Sundering |  |  |  |  |
-|  |  |  |  | 01–09 | 01–12 | M40 | Prismatic burst |
-| 92 | — | M44 | Sweeping |  |  |  |  |
-|  |  |  |  | 10–17 | 13–23 | M30 | Bodyfeeder |
-| 93 | — | D226 | Throwing |  |  |  |  |
-|  |  |  |  | 18–25 | 24–32 | M31 | Cursespewing |
-| 94 | 92–94 | D225 | Thundering |  |  |  |  |
-|  |  |  |  | 26–32 | — | M34 | Ethereal reaver |
-| 95 | 95–96 | M45 | Venomous |  |  |  |  |
-|  |  |  |  | 33–39 | — | M36 | Holy surgeS |
-| 96–97 | — | D226 | Vicious |  |  |  |  |
-|  |  |  |  | 40–47 | 33–45 | M37 | Implacable |
-| 98 | 97–98 | M46 | Warning |  |  |  |  |
-|  |  |  |  | 48–54 | — | M39 | Necrotic focus |
-| 99 | 99–100 | M46 | Weakening |  |  |  |  |
-|  |  |  |  | 55–57 | 46–53 | M43 | Soulbound, greaterS |
-| 100 | — | M46 | Whirling |  |  |  |  |
-|  |  |  |  | 58–61 | 54–59 | M44 | SoulbreakerS |
-| +2 Bonus |  |  |  |  |  |  |  |
-|  |  |  |  | 62–66 | 60–64 | M44 | SouldrinkingS |
-| Melee<br>d% | Ranged<br>d% | Page | Item Name | 67–76 | 65–78 | D225 | Speed |
-|  |  |  |  | 77–84 | — | M45 | Unholy surgeS |
-| 01 | — | M45 | Vanishing | 85–92 | 79–89 | M37 | Illusion theftS |
-| 02 | 01 | M38 | Manifester | 93–100 | 90–100 | — | +2 property, +1 property |
-| 03–04 | 02–04 | M28 | Acidic burstS | +4 Bonus |  |  |  |
-| 05–06 | 05–06 | D223 | Anarchic |  |  |  |  |
-|  |  |  |  | Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 07 | 07 | M28 | Aquan |  |  |  |  |
-| 08 | 08 | M28 | Auran |  |  |  |  |
-|  |  |  |  | 01–19 | 01–31 | D224 | Brilliant energy |
-| 09–10 | 09–10 | D223 | Axiomatic |  |  |  |  |
-|  |  |  |  | 20–41 | — | D224 | Dancing |
-| 11–12 | 11–12 | M28 | Banishing |  |  |  |  |
-|  |  |  |  | 42–64 | 32–61 | — | +3 property, +1 property |
-| 13–14 | 13–15 | M29 | Blindsighted |  |  |  |  |
-|  |  |  |  | 65–83 | 62–82 | — | +2 property, +2 property |
-| 15–16 | — | M29 | Blurstrike |  |  |  |  |
-|  |  |  |  | 84–100 | 83–100 | — | +2 property, two +1 properties |
-| 17–18 | 16–17 | M31 | Collision |  |  |  |  |
-|  |  |  |  | +5 Bonus |  |  |  |
-| 19–20 | 18–19 | M31 | Consumptive |  |  |  |  |
-| 21–22 | 20–21 | M32 | Dessicating burstS | Melee<br>d% | Ranged<br>d% | Page | Item Name |
-| 23 | 22–23 | M32 | Disarming |  |  |  |  |
-| 24–25 | 24–26 | M33 | Dislocator, greatS | 01–20 | — | D226 | Vorpal11 |
-| 26–27 | 27–28 | M33 | Dispelling, greaterS | 21–40 | 01–38 | — | +4 property, +1 property |
-| 28–29 | — | D224 | Disruption5 | 41–60 | 39–71 | — | +3 property, +2 property |
-| 30–31 | 29–30 | M33 | Domineering | 61–80 | 72–91 | — | two +2 properties, +1 property |
-| 32–33 | 31–33 | M33 | Doom burst | 81–100 | 92–100 | — | +2 property, three +1 properties |
-| 34–35 | 34–36 | M34 | Energy aura | S Synergy<br>prerequisite properties. | items include | the | value of their synergy |
-| 36–37 | — | M34 | Energy surgeS,4 |  |  |  |  |
-| 38–39 | 37–38 | M34 | Enervating | 1 Spears, | shortspears, | or | longspears only. |
-| 40–41 | 39–40 | M35 | FiercebaneS | 2 Bows only | (not | crossbows). |  |
-| 42–44 | 41–45 | D224 | Flaming burst | 3 Two-handed | weapons | only. |  |
-| 45–46 | — | M35 | Fleshgrinding7 | 4 The DM | chooses | the type of | energy for this item. |
-| — | 46–48 | M35 | Force | 5 Bludgeoning | weapons | only. |  |
-| 47–48 | — | M35 | Ghost strikeS | 6 Piercing | weapons | only. |  |
-| 49–51 | 49–51 | D225 | Holy | 7 Piercing | or slashing | weapons | only. |
-| 52–54 | 52–56 | D225 | Icy burst | 8 Melee or | thrown | weapons | only. |
-| 55 | 57 | M36 | Ignan | 9 Crossbows | only |  |  |
-| 56–57 | 58–60 | M37 | Impedance | 10 Light | weapons | only. |  |
-| 58–59 | — | M38 | Incorporeal bindingS | 11 Slashing | weapons | only. |  |
-| 60–61 | 61–63 | M38 | Metalline |  |  |  |  |
-| 62–63 | 64–65 | M39 | Mindcrusher |  |  |  |  |
-| 64–65 | 66–67 | M39 | Paralytic burst |  |  |  |  |
-| 66–67 | 68–69 | M40 | Parrying |  |  |  |  |
-| 68–69 | 70–71 | M40 | Profane burstS |  |  |  |  |
-| 70–71 | 72–73 | M41 | Psibane |  |  |  |  |
-| 72–73 | 74–75 | M41 | Psychic |  |  |  |  |
-| 74–75 | 76–77 | M41 | Psychokinetic burstS |  |  |  |  |
-| 76–77 | 78–79 | M42 | Sacred burstS |  |  |  |  |
-| 78–79 | 80–82 | M42 | Screaming burstS |  |  |  |  |
-| 80–83 | 83–88 | D225 | Shocking burst |  |  |  |  |
-| 84–86 | 89–91 | M44 | StunningS |  |  |  |  |
+| — | 80–81 | D225 | Seeking |
+| --- | --- | --- | --- |
+| 79 | 82–83 | M43 | Shattermantle |
+| 80 | — | M43 | Shielding10 |
+| 81–83 | 84–85 | D225 | Shock |
+| 84 | 86 | M43 | Soulbound |
+| 85–87 | — | D225 | Spell storing |
+| 88 | 87 | M44 | Spellstrike |
+| 89 | 88–89 | M44 | Stunning surge |
+| 90 | 90–91 | M44 | Stygian |
+| 91 | — | M44 | Sundering |
+| 92 | — | M44 | Sweeping |
+| 93 | — | D226 | Throwing |
+| 94 | 92–94 | D225 | Thundering |
+| 95 | 95–96 | M45 | Venomous |
+| 96–97 | — | D226 | Vicious |
+| 98 | 97–98 | M46 | Warning |
+| 99 | 99–100 | M46 | Weakening |
+| 100 | — | M46 | Whirling |
+| +2 Bonus |  |  |  |
+| Melee<br>d% | Ranged<br>d% | Page | Item Name |
+| 01 | — | M45 | Vanishing |
+| 02 | 01 | M38 | Manifester |
+| 03–04 | 02–04 | M28 | Acidic burstS |
+| 05–06 | 05–06 | D223 | Anarchic |
+| 07 | 07 | M28 | Aquan |
+| 08 | 08 | M28 | Auran |
+| 09–10 | 09–10 | D223 | Axiomatic |
+| 11–12 | 11–12 | M28 | Banishing |
+| 13–14 | 13–15 | M29 | Blindsighted |
+| 15–16 | — | M29 | Blurstrike |
+| 17–18 | 16–17 | M31 | Collision |
+| 19–20 | 18–19 | M31 | Consumptive |
+| 21–22 | 20–21 | M32 | Dessicating burstS |
+| 23 | 22–23 | M32 | Disarming |
+| 24–25 | 24–26 | M33 | Dislocator, greatS |
+| 26–27 | 27–28 | M33 | Dispelling, greaterS |
+| 28–29 | — | D224 | Disruption5 |
+| 30–31 | 29–30 | M33 | Domineering |
+| 32–33 | 31–33 | M33 | Doom burst |
+| 34–35 | 34–36 | M34 | Energy aura |
+| 36–37 | — | M34 | Energy surgeS,4 |
+| 38–39 | 37–38 | M34 | Enervating |
+| 40–41 | 39–40 | M35 | FiercebaneS |
+| 42–44 | 41–45 | D224 | Flaming burst |
+| 45–46 | — | M35 | Fleshgrinding7 |
+| — | 46–48 | M35 | Force |
+| 47–48 | — | M35 | Ghost strikeS |
+| 49–51 | 49–51 | D225 | Holy |
+| 52–54 | 52–56 | D225 | Icy burst |
+| 55 | 57 | M36 | Ignan |
+| 56–57 | 58–60 | M37 | Impedance |
+| 58–59 | — | M38 | Incorporeal bindingS |
+| 60–61 | 61–63 | M38 | Metalline |
+| 62–63 | 64–65 | M39 | Mindcrusher |
+| 64–65 | 66–67 | M39 | Paralytic burst |
+| 66–67 | 68–69 | M40 | Parrying |
+| 68–69 | 70–71 | M40 | Profane burstS |
+| 70–71 | 72–73 | M41 | Psibane |
+| 72–73 | 74–75 | M41 | Psychic |
+| 74–75 | 76–77 | M41 | Psychokinetic burstS |
+| 76–77 | 78–79 | M42 | Sacred burstS |
+| 78–79 | 80–82 | M42 | Screaming burstS |
+| 80–83 | 83–88 | D225 | Shocking burst |
+| 84–86 | 89–91 | M44 | StunningS |
+
+| 87–88 | 92 | M45 | Terran |
+| --- | --- | --- | --- |
+| 89–91 | 93–96 | M45 | Transmuting |
+| 92–93 | 97–98 | D226 | Unholy |
+| 94–95 | — | M45 | Vampiric |
+| 96–98 | — | D226 | Wounding |
+| 99–100 | 99–100 | — | two +1 properties |
+| +3 Bonus |  |  |  |
+| Melee | Ranged |  |  |
+| d% | d% | Page | Item Name |
+| 01–09 | 01–12 | M40 | Prismatic burst |
+| 10–17 | 13–23 | M30 | Bodyfeeder |
+| 18–25 | 24–32 | M31 | Cursespewing |
+| 26–32 | — | M34 | Ethereal reaver |
+| 33–39 | — | M36 | Holy surgeS |
+| 40–47 | 33–45 | M37 | Implacable |
+| 48–54 | — | M39 | Necrotic focus |
+| 55–57 | 46–53 | M43 | Soulbound, greaterS |
+| 58–61 | 54–59 | M44 | SoulbreakerS |
+| 62–66 | 60–64 | M44 | SouldrinkingS |
+| 67–76 | 65–78 | D225 | Speed |
+| 77–84 | — | M45 | Unholy surgeS |
+| 85–92 | 79–89 | M37 | Illusion theftS |
+| 93–100 | 90–100 | — | +2 property, +1 property |
+| +4 Bonus |  |  |  |
+| Melee | Ranged |  |  |
+| d% | d% | Page | Item Name |
+| 01–19 | 01–31 | D224 | Brilliant energy |
+| 20–41 | — | D224 | Dancing |
+| 42–64 | 32–61 | — | +3 property, +1 property |
+| 65–83 | 62–82 | — | +2 property, +2 property |
+| 84–100 | 83–100 | — | +2 property, two +1 properties |
+| +5 Bonus |  |  |  |
+| Melee | Ranged |  |  |
+| d% | d% | Page | Item Name |
+| 01–20 | — | D226 | Vorpal11 |
+| 21–40 | 01–38 | — | +4 property, +1 property |
+| 41–60 | 39–71 | — | +3 property, +2 property |
+| 61–80 | 72–91 | — | two +2 properties, +1 property |
+| 81–100 | 92–100 | — | +2 property, three +1 properties |
+| S Synergy<br>prerequisite properties. | items include | the | value of their synergy |
+| 1 Spears, | shortspears, | or | longspears only. |
+| 2 Bows only | (not | crossbows). |  |
+| 3 Two-handed | weapons | only. |  |
+| 4 The DM | chooses | the type of | energy for this item. |
+| 5 Bludgeoning | weapons | only. |  |
+| 6 Piercing | weapons | only. |  |
+| 7 Piercing | or slashing | weapons | only. |
+| 8 Melee or | thrown | weapons | only. |
+| 9 Crossbows | only |  |  |
+| 10 Light | weapons | only. |  |
+| 11 Slashing | weapons | only. |  |
 
 # M
 
@@ -27399,8 +27446,6 @@ MAGIC ITEM REFERENCE
 F EET Boots, sandals, shoes, slippers.
 
 WEAPONS, SHIELDS, AND OTHER
-
-____________________________________ ____________________________________ ____________________________________ ____________________________________ ____________________________________ ____________________________________ ____________________________________
 
 ## AGIC ITEM RECORD SHEET
 
@@ -27433,14 +27478,14 @@ R INGS
 
 ITEMS
 
-| ________________________________ | ________________________________ |
+|  |  |
 | --- | --- |
-| ________________________________ | ________________________________ |
-| ________________________________ | ________________________________ |
-| ________________________________ | ________________________________ |
-| ________________________________ | ________________________________ |
-| ________________________________ | ________________________________ |
-| ________________________________ | ________________________________ |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ## Errata
 

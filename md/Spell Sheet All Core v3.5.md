@@ -256,9 +256,11 @@
 | £ Freedom of Movement | Target moves and attacks normally | Abjur V,S,M,DF | 1 a | Prsl,touch | One creature | 10 min/lvl | Will negs | Yes | 233 |
 | £ Gaseous Form | Become insubstantial, 10 dmg reduct | Trans S,M/DF | 1 a | Touch | Touch | 2 min/lvl (D) | - | - | 234 |
 | £ Gate | Connects two planes for travel | Conj V,S,XP | 1 a | Medium | Special | Instantaneous | - | - | 234 |
-| £ Geas, Lesser | Command up to 7HD creature | Ench V | 1 a | Close | One living creature | 1 day/lvl or till used<br>(D) | Will negs | Yes | 235 |
+| £ Geas, Lesser | Command up to 7HD creature | Ench V | 1 a | Close | One living creature | 1 day/lvl or till used | Will negs | Yes | 235 |
+|  |  |  |  |  |  | (D) |  |  |  |
 | £ Geas / Quest | Command any creature |  |  |  |  |  |  |  |  |
-|  |  | Ench V | 10 min | Close | One living creature | 1 day/lvl or till used<br>(D) | - | Yes | 234 |
+|  |  | Ench V | 10 min | Close | One living creature | 1 day/lvl or till used | - | Yes | 234 |
+|  |  |  |  |  |  | (D) |  |  |  |
 | £ Gentle Repose | Preserves one corpse |  |  |  |  |  |  |  |  |
 |  |  | Necro V,S,M/DF | 1 a | Touch | One dead creature | 1 day/lvl | Will negs | Yes | 235 |
 | £ Ghost Sound | Figment sounds | Illus V,S,M | 1 a | Close | Noise of 4humans/lvl | 1 rnd/lvl (D) | Will dsblf | - | 235 |
@@ -672,12 +674,14 @@
 | £ Purify Food and Drink | Purifies 1 cu ft/lvl of food or water | Trans | V,S | 1 a | 10-ft | 1 cu ft/lvl | Instantaneous | Will negs | Yes | 267 |
 | £ Pyrotechnics | Fire into blinding light or smoke | Trans | V,S,M | 1 a | Long | Up to 20-ft cube | 1d4+1 rnds | Special | Sp | 267 |
 | £ Quench | Extinguishes fire | Trans | V,S,DF | 1 a | Medium | Up to 20-ft cube/lvl | Instantaneous | Will negs | Yes | 267 |
-| £ Rage | +2 Str, Con, +1 Will, -2 AC | Ench | V,S | 1 a | Medium | One living<br>creature/3lvls | Conc +1 rnd/lvl (D) | - | Yes | 268 |
+| £ Rage | +2 Str, Con, +1 Will, -2 AC | Ench | V,S | 1 a | Medium | One living | Conc +1 rnd/lvl (D) | - | Yes | 268 |
+|  |  |  |  |  |  | creature/3lvls |  |  |  |  |
 | £ Rainbow Pattern | Prevent 24 HD creatures attacking |  |  |  |  |  |  |  |  |  |
 |  |  | Illus | V or S,M,F | 1 a | Medium | 20-ft radius | Conc +1 rnd/lvl (D) | Will negs | Yes | 268 |
 | £ Raise Dead | Restores life to target within 1 day/lvl | Conj | V,S,M,DF | 1 min | Touch | One dead creature | Instantaneous | - | Yes | 268 |
 | £ Rary's Mnemonic Enhancer | Store 1-3 1-3 lvl spells or retain cast | Trans | V,S,M,F | 10 min | Self | Caster | Instantaneous | - | - | 268 |
-| £ Rary's Telepathic Bond | Link lets allies communicate | Div | V,S,M | 1 a | Close | Caster + One<br>creature/3lvls | 10 min/lvl (D) | - | - | 268 |
+| £ Rary's Telepathic Bond | Link lets allies communicate | Div | V,S,M | 1 a | Close | Caster + One | 10 min/lvl (D) | - | - | 268 |
+|  |  |  |  |  |  | creature/3lvls |  |  |  |  |
 | £ Ray of Enfeeblement | Reduces Str by 1d6+1/2lvls (+5) |  |  |  |  |  |  |  |  |  |
 |  |  | Necro | V,S | 1 a | Close | Ray | 1 min/lvl | - | Yes | 269 |
 | £ Ray of Exhaustion | Target becomes exhausted | Necro | V,S,M | 1 a | Close | Ray | 1 min/lvl | Fort part | Yes | 269 |

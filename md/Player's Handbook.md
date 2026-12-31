@@ -267,17 +267,15 @@ The ability that governs bonus spells (see Chapter 3: Classes) depends on what t
 
 TABLE 1–1: ABILITY MODIFIERS AND BONUS SPELLS
 
-———————————————————
+Bonus Spells (by Spell Level)
 
-Bonus Spells (by Spell Level) ——————————————————
-
-| Score | Modifier | 0 | 1st | 2nd | 3rd | 4th<br>cast spells tied to this ability —————————————————— | 5th | 6th | 7th | 8th | 9th |
+| Score | Modifier | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | –5 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 2–3 | –4 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 4–5 | –3 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 6–7 | –2 |  |  | —————————————————— | Can’t | cast spells tied to this ability —————————————————— |  |  |  |  |  |
-| 8–9 | –1 |  |  | —————————————————— | Can’t |  |  |  |  |  |  |
+| 1 | –5 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 2–3 | –4 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 4–5 | –3 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 6–7 | –2 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
+| 8–9 | –1 | Can’t cast spells tied to this ability |  |  |  |  |  |  |  |  |  |
 | 10–11 | 0 | — | — | — | — | — | — | — | — | — | — |
 | 12–13 | +1 | — | 1 | — | — | — | — | — | — | — | — |
 | 14–15 | +2 | — | 1 | 1 | — | — | — | — | — | — | — |
@@ -295,7 +293,8 @@ Bonus Spells (by Spell Level) ————————————————�
 | 38–39 | +14 | — | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 | 2 |
 | 40–41 | +15 | — | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 2 |
 | 42–43 | +16 | — | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 |
-| 44–45<br>etc. . . . | +17 | — | 5 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
+| 44–45 | +17 | — | 5 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
+| etc. . . . |  |  |  |  |  |  |  |  |  |  |  |
 
 Intelligence score of 15, so she’s smart enough to get one bonus 1stlevel spell and one bonus 2nd-level spell. (She will not actually get the 2nd-level spell until she is 3rd level wizard, since that’s the minimum level a wizard must be to cast 2nd-level spells.)
 
@@ -909,14 +908,7 @@ Adventurers: Halflings often set out on their own to make their way in the world
 - Automatic Languages: Common and Halfling. Bonus Languages: Dwarven, Elven, Gnome, Goblin, and Orc. Smart halflings learn the languages of their friends and enemies.
 - Favored Class: Rogue. A multiclass halfling’s rogue class does not count when determining whether she take an experience point penalty for multiclassing (see XP for Multiclass Characters, page 60). Halflings have long had to rely on stealth, wit, and skill, and the vocation of rogue comes naturally to them.
 
-hitting a human, just as a human has an easy time hitting an ogre, and an ogre has an easy time hitting a giant.
-
-| A | Small | character’s carrying | capacity is three-quarters of | that | of | a |
-| --- | --- | --- | --- | --- | --- | --- |
-| Medium |  | character (see Bigger and | Small Creatures, page 162). |  |  |  |
-| A | Small | character generally | moves about two-thirds as | fast | as | a |
-
-Medium character. A Small character must use smaller weapons than a Medium character (see Weapon Size, page 113).
+hitting a human, just as a human has an easy time hitting an ogre, and an ogre has an easy time hitting a giant. A Small character’s carrying capacity is three-quarters of that of a Medium character (see Bigger and Small Creatures, page 162). A Small character generally moves about two-thirds as fast as a Medium character. A Small character must use smaller weapons than a Medium character (see Weapon Size, page 113).
 
 dventurers seek gold, glory, justice, fame, power, knowledge, or maybe some other goals—perhaps noble or perhaps base. Each chooses a different way to attain those goals, from brutal combat power, to mighty magic, to subtle skills. Some adventurers prevail and grow in experience, wealth, and power. Others die.
 
@@ -1025,9 +1017,9 @@ Table 3–2: Experience and Level-Dependent Benefits
 | 15th | 105,000 | 18 | 9 | 6th | — |
 | 16th | 120,000 | 19 | 9-1/2 | — | 4th |
 | 17th | 136,000 | 20 | 10 | — | — |
-| 18th | 153,000 |  | 10-1/2 | 7th | — |
-| 19th | 171,000 |  |  | — | — |
-| 20th | 190,000 |  | 11-1/2 | — | 5th |
+| 18th | 153,000 | 21 | 10-1/2 | 7th | — |
+| 19th | 171,000 | 22 | 11 | — | — |
+| 20th | 190,000 | 23 | 11-1/2 | — | 5th |
 
 For multiclass characters, feats and ability score increases are gained according to character level, not class level. Thus, a 3rd-level wizard/1st-level fighter is a 4th-level character overall and eligible for her first ability score boost.
 
@@ -1323,7 +1315,7 @@ Weapon and Armor Proficiency: A bard is proficient with all simple weapons, plus
 
 Because the somatic components required for bard spells are relatively simple, a bard can cast bard spells while wearing light armor without incurring the normal arcane spell failure chance. However, like any other arcane spellcaster, a bard wearing medium or heavy armor or using a shield incurs a chance of arcane spell failure if the spell in question has a somatic component (most do). A multiclass bard still incurs the normal arcane spell failure chance for arcane spells received from other classes. Table 3–5: Bard Spells Known
 
-———————— Spells Known ————————
+Spells Known
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,7 +1486,7 @@ Weapon and Armor Proficiency: Clerics are proficient with all simple weapons, wi
 
 Every deity has a favored weapon (see Deities, page 106), and his or her clerics consider it a point of pride to wield that weapon. A cleric who chooses the War domain receives the Weapon Focus feat related to that weapon as a bonus feat. He also receives the appropriate Martial Weapon Proficiency feat as a bonus feat, if the weapon falls into that category. See Chapter 5: Feats for details.
 
-———————— Spells per Day[^p31-1] ——–—————
+Spells per Day[^p31-1]
 
 | 0<br>undead 3 | 1st<br>1+1 | 2nd<br>— | 3rd<br>— | 4th<br>— | 5th<br>— | 6th<br>— | 7th<br>— | 8th<br>— | 9th<br>— |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,7 +1682,7 @@ empathy
 
 nature sense, wild
 
-———————————— Spells per Day ——–—————————
+Spells per Day
 
 | 2nd | +1 | +3 | +0 | +3 | Woodland stride | 4 | 2 | — | — | — | — | — | — | — | — |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2276,8 +2268,8 @@ Alhandra
 | 16th | +16/+11/+6/+1 | +10 | +5 | +5 |  | 2 | 2 | 1 | 1 |
 | 17th | +17/+12/+7/+2 | +10 | +5 | +5 |  | 2 | 2 | 2 | 1 |
 | 18th | +18/+13/+8/+3 | +11 | +6 | +6 | Remove disease 5/week | 3 | 2 | 2 | 1 |
-| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |  |  |  |  |  |
-| 20th | +20/+15/+10/+5 | +12 | +6 | +6 |  |  |  |  |  |
+| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |  | 3 | 3 | 3 | 2 |
+| 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Smite evil 5/day | 3 | 3 | 3 | 3 |
 
 Among the savage humanoids, paladins are all but unheard of.
 
@@ -2294,8 +2286,6 @@ Abilities: Charisma enhances a paladin’s healing, self-protective capabilities
 Alignment: Lawful good.
 
 Hit Die: d10.
-
-Smite evil 5/day
 
 Class Skills The paladin’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Profession (Wis), Ride (Dex), and Sense Motive (Wis). See Chapter 4: Skills for skill descriptions.
 
@@ -2463,7 +2453,7 @@ Table 3–13: The Ranger makes it easier for him to find and defeat such foes. e
 | 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight | 2 | 2 | 2 | 1 |
 | 18th | +18/+13/+8/+3 | +11 | +11 | +6 |  | 3 | 2 | 2 | 1 |
 | 19th | +19/+14/+9/+4 | +11 | +11 | +6 |  | 3 | 3 | 3 | 2 |
-| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |  |  |  |  |
+| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy | 3 | 3 | 3 | 3 |
 
 Rangers can be of any alignment. Most are good, and usually function as protectors of the wild areas. In this role, a ranger seeks out and destroys or Soveliss drives off evil creatures that threaten the wilderness. Good rangers also protect those who travel through the wilderness, serving sometimes as guides and sometimes as unseen guardians. Most rangers are also chaotic, preferring to follow the ebb and flow of nature or of their own hearts instead of rigid rules. Evil rangers, though rare, are much to be feared. They revel in nature’s thoughtless cruelty and seek to emulate her most fearsome predators. They gain divine spells just as good rangers do, for nature herself is indifferent to good and evil.
 
@@ -2788,7 +2778,7 @@ Familiars are magically linked to their masters. In some sense, the familiar and
 
 1 A raven familiar can speak one language of its master’s choice as a supernatural ability. 2 Tiny viper.
 
-——––————————— Spells per Day ———————————
+Spells per Day
 
 | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2883,7 +2873,7 @@ Skill Points at Each Additional Level: 2 + Int modifier.
 
 Table 3–17: Sorcerer Spells Known
 
-————————— Spells Known —–————————
+Spells Known
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2977,7 +2967,7 @@ Characteristics: The wizard’s strength is her spells. Everything else is secon
 
 Table 3–18: The Wizard learn to manipulate her spells so they go farther, work better, or are improved in some other way.
 
-——––————————— Spells per Day ———————————
+Spells per Day
 
 |  | Base | Fort | Ref | Will |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3002,8 +2992,8 @@ Table 3–18: The Wizard learn to manipulate her spells so they go farther, work
 | 16th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
 | 17th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
 | 18th | +9/+4 | +6 | +6 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
-| 19th | +9/+4 | +6 | +6 | +11 |  |  |  |  |  |  | 4 | 4 | 4 | 3 |  |
-| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |  |  |  |  |  | 4 | 4 | 4 | 4 |  |
+| 19th | +9/+4 | +6 | +6 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
+| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 Some wizards prefer to specialize in a certain type of magic. Specialization makes a wizard more powerful in her chosen field, but it denies her access to some of the spells that lie outside that field. (See School Specialization, page 57.)
 
@@ -4523,8 +4513,7 @@ Check: Typical riding actions don’t require checks. You can saddle, mount, rid
 | Stay in saddle | 5 | Spur mount | 15 |
 | Fight with warhorse | 10 | Control mount in battle | 20 |
 | Cover | 15 | Fast mount or dismount | 20[^p80-1] |
-
-Soft fall
+| Soft fall | 15 |  |  |
 
 Guide with Knees: You can react instantly to guide your mount with your knees so that you can use both hands in combat. Make your Ride check at the start of your turn. If you fail, you can use only one hand this round because you need to use the other to control your mount.
 
@@ -4856,7 +4845,7 @@ You make a Use Magic Device check each time you activate a device such as a wand
 
 You must consciously choose which requirement to emulate. That is, you must know what you are trying to emulate when you make a Use Magic Device check for that purpose. The DCs for various tasks involving Use Magic Device checks are summarized on the table Lidda below. magic
 
-Task Use Magic Device DC Activate blindly 25 Decipher a written spell 25 + spell level Use a scroll 20 + caster level Use a wand 20 Emulate a class feature 20 Emulate an ability score See text Emulate a race Emulate an alignment a +3 Activate Blindly: Some magic items are activated by special words, usual thoughts, or actions. You can activate such an item as if you were using the activation word, thought, or action, even when you’re not bonus and even if you don’t know it. You do have to perform some of equivalent activity in order to make the check. That is, you must speak, wave the item around, or otherwise attempt to get it to activate. You get a special +2 bonus on your Use Magic Device check if you’ve activated the item in question at least once before. If you fail by 9 or less, you can’t activate the device. If you fail by 10 or more, you suffer a mishap. A mishap means that magical energy gets released but it doesn’t do what you wanted it to do. The DM determines the result of a mishaps, as with scroll mishaps. The default mishaps are that the item affects the wrong target or that uncontrolled magical energy is released, dealing 2d6 points of damage to you. This mishap is in addition to the chance for a mishap that you normally run when you cast a spell from a scroll that you could not otherwise cast yourself (see the Dungeon Master’s Guide).
+Task Use Magic Device DC Activate blindly 25 Decipher a written spell 25 + spell level Use a scroll 20 + caster level Use a wand 20 Emulate a class feature 20 Emulate an ability score See text Emulate a race 25 Emulate an alignment 30 a +3 Activate Blindly: Some magic items are activated by special words, usual thoughts, or actions. You can activate such an item as if you were using the activation word, thought, or action, even when you’re not bonus and even if you don’t know it. You do have to perform some of equivalent activity in order to make the check. That is, you must speak, wave the item around, or otherwise attempt to get it to activate. You get a special +2 bonus on your Use Magic Device check if you’ve activated the item in question at least once before. If you fail by 9 or less, you can’t activate the device. If you fail by 10 or more, you suffer a mishap. A mishap means that magical energy gets released but it doesn’t do what you wanted it to do. The DM determines the result of a mishaps, as with scroll mishaps. The default mishaps are that the item affects the wrong target or that uncontrolled magical energy is released, dealing 2d6 points of damage to you. This mishap is in addition to the chance for a mishap that you normally run when you cast a spell from a scroll that you could not otherwise cast yourself (see the Dungeon Master’s Guide).
 
 Decipher a Written Spell: This usage works just like deciphering a written spell with the Spellcraft skill, except that the DC is 5 points higher. Deciphering a written spell requires 1 minute of concentration. Emulate an Ability Score: To cast a spell from a scroll, you need a high score in the appropriate ability (Intelligence for wizard spells, Wisdom for divine spells, or Charisma for sorcerer or bard spells). Your effective ability score (appropriate to the class you’re emulating when you try to cast the spell from the scroll) is your Use Magic finds that using a Device check result minus 15. If you already have a high device can be risky. enough score in the appropriate ability, you don’t need to make this check. Emulate an Alignment: Some magic items have positive or negative effects based on the user’s alignment. Use Magic Device lets you use these items as if you were of an alignment of your choice. For example, a book of vile darkness damages nonevil characters who touch it. With a successful Use Magic Device check, Lidda could emulate an evil alignment so that she could handle a book of vile darkness safely. You can emulate only one alignment at a time.
 
@@ -7562,7 +7551,8 @@ Tanglefoot Bag: This round leather bag is full of alchemical goo. When you throw
 | 10 gp | 20 lb. |  |  |  |
 | 5 sp | 1 lb. 1 | Artisan’s tools | 5 gp | 5 lb. |
 |  |  | Artisan’s tools, | 55 gp | 5 lb. |
-| 1 gp | 10 lb. | masterwork |  |  |
+| 1 gp | 10 lb. |  |  |  |
+|  |  | masterwork |  |  |
 | 10 gp | 5 lb. |  |  | 1 |
 | 1 sp | 1/2 lb. 1 | Climber’s kit | 80 gp | 5 lb.<br>1 |
 |  |  | Disguise kit | 50 gp | 8 lb. |
@@ -7583,7 +7573,8 @@ Tanglefoot Bag: This round leather bag is full of alchemical goo. When you throw
 | 1,000 gp | 1 lb. |  |  |  |
 | 10 gp | 20 lb. 1 | common |  | 1 |
 |  |  | Musical instrument, | 100 gp | 3 lb. |
-| 1 cp | 1 lb. | masterwork |  |  |
+| 1 cp | 1 lb. |  |  |  |
+|  |  | masterwork |  |  |
 | 1 gp | 1/10 lb. |  |  |  |
 | 1 gp | 4 lb. 1 | Scale, merchant’s | 2 gp | 1 lb. |
 |  |  | Spell component | 5 gp | 2 lb. |
@@ -9380,7 +9371,7 @@ There are three movement scales in the game, as follows.
 
 Table 9–3: Movement and Distance
 
-——————— Speed ——–————
+Speed
 
 15 feet 20 feet 30 feet 40 feet One Round (Tactical)[^p162-1]
 
@@ -14027,8 +14018,10 @@ Any nonevil creature within the area of a blasphemy spell suffers the following 
 | --- | --- |
 | Equal to caster level | Dazed |
 | Up to caster level –1 | Weakened, dazed |
-| Up to caster level –5 | Paralyzed,<br>weakened, dazed |
-| Up to caster level –10 | Killed, paralyzed,<br>weakened, dazed |
+| Up to caster level –5 | Paralyzed, |
+|  | weakened, dazed |
+| Up to caster level –10 | Killed, paralyzed, |
+|  | weakened, dazed |
 
 The effects are cumulative and concurrent. No saving throw is allowed against these effects.
 
@@ -15830,7 +15823,7 @@ an evil outsider with 12 HD has an overwhelming aura of evil. A good cleric who 
 
 Detect Evil
 
-———————— Aura Power ————————
+Aura Power
 
 | Creature/Object | Faint | Moderate | Strong | Overwhelming |
 | --- | --- | --- | --- | --- |
@@ -15938,13 +15931,13 @@ Original Strength Lingering Aura Faint 1d6 rounds Moderate 1d6 minutes Strong 1d
 
 Outsiders and elementals are not magical in themselves, but if they are summoned,
 
-|  | Power —————————<br>Faint | Moderate | Strong | Overwhelming |
+|  | Power<br>Faint | Moderate | Strong | Overwhelming |
 | --- | --- | --- | --- | --- |
 | Level: Brd 0, Clr 0, Drd 0, Sor/Wiz 0 | Faint | Moderate | Strong | Overwhelming |
 | Components: V, S | or lower | 4th–6th | 7th–9th | (deity-level) |
 | Casting Time: 1 standard action | or lower | 6th–11th 12th–20th |  | 21st+ (artifact) |
 
-Detect Magic Detect Magic Divination ————————— Aura
+Detect Magic Detect Magic Divination Aura
 
 5th
 

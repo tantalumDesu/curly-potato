@@ -36,7 +36,44 @@ python tools/scan_gfm_tables.py /tmp/new_m
 #    prose columns, so its damage shows up downstream as bogus table headers
 #    and glued rows; see the section on this tool below.
 python tools/audit_columns.py /path/to/pdfs --out /tmp/cols.tsv --workers 2
+
+# 8. Folio audit: which digits the page-number knockout strikes, split by
+#    whether the digit repeats a digit above/below it in the same slot (a table
+#    column) or stands alone (a real folio). Run it twice: FOLIO_GUARD=0 to see
+#    what the guard is buying, with it on to confirm nothing table-shaped is
+#    still being deleted.
+python tools/scan_folios.py books.txt --max-pages 120
+FOLIO_GUARD=0 python tools/scan_folios.py books.txt --max-pages 120
+
+# 9. Table inventory: how many tables each book emits and the shape of every
+#    one. This is the regression surface for any change to find_aligned_tables
+#    or group_columns - build it before and after, and diff. It says nothing
+#    about correctness; it says which pages to go look at.
+python tools/table_inventory.py build/old_m/*.md --json build/inv_old.json
+python tools/table_inventory.py build/new_m/*.md --json build/inv_new.json
+
+# 10. Pixel audit: render the page and ask it. ink_in_void says a cell the
+#     markdown prints empty has text on the page; unemitted_grid says the page
+#     prints rows that break into the same columns somewhere no emitted table
+#     covers. Flags are hints - open the page before believing one.
+python tools/audit_pixels.py "Player's Handbook.pdf" --pages 20-40
 ```
+
+### Reading the pixel audit
+
+`ink_in_void` finds phantom columns as well as lost values, and the two look
+identical in a flag line. *Player's Handbook* p39 (a monk class-skill table)
+reports a dozen; the crop shows `Climb 4 Str -6` printed in four columns while
+the markdown emits six, with `Climb` in column 0, an empty column 1, `4` in
+column 2 and `Str` in column 3. Nothing is lost - the grid is wrong. p22's two
+flags are the same story on a header row that wraps to two lines. So read a
+cluster of `ink_in_void` on *alternating* columns as "the detector invented a
+column", and one on a single column of a numeric table as a possible loss.
+`unemitted_grid` has no such ambiguity: *Player's Handbook* p31 reports 20 and
+22 rows breaking at x 148 and x 62 spanning top 389-698, beside one emitted
+table - the left half of Table 3-6, which the page prints as a grid and the
+converter drops. 89 flags over the first 40 pages of the PHB, 26 of them
+`unemitted_grid`.
 
 Build the OLD side from the previous commit in a worktree, so it is the same
 toolchain rather than whatever is installed:
@@ -279,11 +316,16 @@ a fall is worth a page diff to confirm it is a fix and not a loss.
 | Scan | Reported | was in 0.2.1 |
 | --- | --- | --- |
 | `scan_bogus_headers.py md` | 3 (`Dungeon Master's Guide`, `Epic Level Handbook`, `Monster Manual`) | 4 |
-| `scan_gfm_tables.py md` | 0 invalid rows; 89 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
-| `scan_gfm_tables.py md` | 3085 GFM tables / 34107 data rows / 11876 columns; 236 HTML tables, 46 with `<th>`; 4,380 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
+| `scan_gfm_tables.py md` | 0 invalid rows; 92 rows read as wrapped prose (82 before the stitch, which shows an interleaved pair in one row instead of two fragments) | 0; 118 |
+| `scan_gfm_tables.py md` | 3106 GFM tables / 34256 data rows / 11915 columns; 236 HTML tables, 46 with `<th>`; 4,318 rows of nine columns or more (1,916 before the stitch) | 3366 / 39115 / 11666; 232 |
 | `scan_junk.py md` | no leader-dot contents lines, index headings or running headers left; 25 bare-number lines remain in 6 books (ELH 3, Monster Manual 3, Monster Manual III 1, Player's Handbook 2, Player's Handbook II 9, Savage Species 7) - table value columns printed as prose lists, unchanged | 25 in the same 6 books |
 | `scan_gfm_tables.py md` | 0 tables whose delimiter row disagrees with the header (`gfm_bad_separator`: GFM renders no table then) | not counted |
 | `audit_word_loss.py build/new41 build/new43` | 0 pages of 6,253 flagged (0.2.1 -> 0.2.2 comparison: 63 pages, 352 tokens; none is a loss - the tokens are hyphen fragments (`effec-`, `tive`) now assembled into whole words, and old column-glue artifacts (`deniedge`, `creait`, `StartingTraitsAbility`) that no longer exist | - |
+
+The row and column gains since that baseline are one fix: a merged cell the
+page's column seam cut in two used to fold the rows below it into the header band,
+so the table printed holes. `md/` now carries 0 lines containing a run of six or
+more dashes (42 before), because those runs are leaders drawn in text, not values.
 
 ### The corpus is a test fixture now
 

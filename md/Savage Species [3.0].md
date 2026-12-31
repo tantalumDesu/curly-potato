@@ -1885,11 +1885,9 @@ Ghost Touch: This special ability allows incorporeal
 
 GHOST TOUCH EQUIPMENT Just as magic armor, shields, and weapons can be imbued with the ghost touch special ability, so can rings, rods, staffs, wands, wondrous items, and any permanent magic items. Once specially enchanted, these items can be picked up, moved, carried, or worn by incorporeal creatures at any time.
 
-However, this process does not grant these magic items the
+However, this process does not grant these magic items the ability to affect corporeal or incorporeal targets, other than whatever effect the item normally provides.
 
-| ability to<br>whatever effect the item normally provides. | affect | corporeal or incorporeal targets, other than |
-| --- | --- | --- |
-| Caster<br>feat for item type, plane shift; Market Price: Increase item cost<br>by 10%. | Level: | 9th; Prerequisites: Appropriate item creation |
+Caster Level: 9th; Prerequisites: Appropriate item creation feat for item type, plane shift; Market Price: Increase item cost by 10%.
 
 Table 5–1: Damage for Larger Weapons
 
@@ -1931,13 +1929,13 @@ Table 5–2: Damage for Smaller Weapons
 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 | 1 |
 | 1d12 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 |
 
-Table 5–3: Damage for Larger and Smaller Crossbows ————————————————————
+Table 5–3: Damage for Larger and Smaller Crossbows
 
 1d3 1d2 1
 
 1d4 1d3 1d2
 
-Weapon Size ————————————————————
+Weapon Size
 
 | Crossbow Type | Fine | Diminutive | Tiny | Small |  | Large | Huge | Gargantuan | Colossal |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

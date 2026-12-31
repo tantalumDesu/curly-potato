@@ -6,9 +6,10 @@ tracks `pyproject.toml`.
 
 ## Unreleased
 
-Test infrastructure, not behaviour: no `pdf2md/` file changes, so the corpus in
-`md/` is byte-for-byte what 0.2.2 produces (verified for all 41 books, nine of
-them by re-conversion in `tests/test_golden_corpus.py`).
+The gate and audit tooling below changed no behaviour and no corpus; the *Fixed*
+section does, and `md/` was regenerated with it. The corpus in this tree is
+byte-for-byte what this code produces - verified for all 41 books, nine of them
+again by re-conversion in `tests/test_golden_corpus.py`.
 
 - **The shipped corpus is now a gate.** `tests/test_golden_corpus.py` asserts a
   set of budgets over `md/` (invalid GFM data rows and header-disagreeing
@@ -29,6 +30,202 @@ them by re-conversion in `tests/test_golden_corpus.py`).
   looking like a regression in the readers.
 
 Fixed
+
+- **A table's own digits are no longer page numbers.** The folio knockout looked
+  for bare numbers in the bottom tenth of the page and deleted them. The PHB runs
+  Table 3-2 (Advancement, page 22) down to top 712.9 on a 792-point page, so its
+  last three "Class Skill Max Ranks" values lay in that band and were struck out:
+  the corpus shipped `| 18th | 153,000 |  | 10-1/2 | 7th | — |`, with the XP
+  column intact beside the hole. A digit that is one row of a printed column is
+  now kept — `_in_digit_column` finds another digit of the same type size,
+  horizontally overlapping, 3-22 points above or below, and content wins over the
+  band. Measured with `tools/scan_folios.py` over the first 120 pages of all 41
+  books: 1851 digits struck, none of them table digits; with the guard disabled,
+  the PHB's 21/22/23 return to the struck set. Rows 18th-20th now read
+  `| 18th | 153,000 | 21 | 10-1/2 | 7th | — |`.
+- **A word space is not a cell break.** The small-type table pass split a line
+  wherever two words were further apart than 0.45 of that line's own size. In
+  eight-point text that threshold is 3.6 points, which is exactly what the space
+  between two words measures, so any justified sentence in small type was six
+  segments and several stacked sentences were a grid. *Player's Handbook* page 20
+  emitted `3x7` out of three lines of prose about ship capacity. The tight gutter
+  is now floored at `MIN_TIGHT_GUTTER = 5.0` points — wider than a space in any
+  body face, narrower than the smallest real cell gutter, which measures 6.6
+  points on that same page's *actual* tables. The PHB loses one "table" (180 to
+  179) and the golden nine lose five; all six are one-row prose grids, verified
+  against the rendered page, and no real table was lost with them.
+- **Tests that read the page, not the row count.** `tests/test_page_truth.py`
+  asserts both fixes against the real books' extracted text — the digit stack on
+  page 22 in its own column, the invented `3x7` grid on page 20 — and each test
+  disables the guard it depends on and asserts the old, wrong behaviour is
+  reachable again. A test that cannot fail is decoration.
+
+- **`Player's Handbook` Table 3-6 (page 31) is one 16-column table again.** The
+  page prints the cleric's advancement grid full width, over both prose columns,
+  so the elected gutter (226-295) cut it in two and the seam stitcher never had a
+  pair to work with. Three separate guards were each, in turn, the only obstacle;
+  all three were fixed at the table layer, so no page's reading order changed:
+  * a column the table labels and then prints once now counts its users over the
+    whole block, not just the rows shaped like the majority - `Special` carries
+    `Turn or rebuke undead` on the 1st level row and nothing on 2nd-20th. The
+    vouching row must be cell-shaped (at most three words, no comma, not a
+    lowercase continuation), which is what keeps sidebar prose on page 325 from
+    manufacturing columns;
+  * a wrapped header label no longer welds two columns together. `Base Attack
+    Bonus` is printed as one segment starting 10.1pt after `Level`, inside the
+    body gutter, and that span used to swallow the x62 start the 20 rows below it
+    repeat. The span is now truncated just short of a start the block repeats -
+    dropping it outright was tried and fragments the p116 weapons table from 8
+    columns into 5 + 3, because there the wide span genuinely is one cell;
+  * a line one cell deeper than the table's rows, whose cells sit on the starts
+    those rows repeat, is a row and not a wrapped tail. This is the case the
+    seam creates: the cut leaves `undead 3 1+1 - -` opening with a lowercase
+    word, and folding it into the label row cost 1st level its spell values and
+    misaligned the two halves by a row.
+
+  `tools/audit_pixels.py --pages 31` found the defect (`unemitted_grid`: 20 rows
+  breaking at x148 beside one emitted table) and `tests/test_page_truth.py` pins
+  the result against the real book: 16 columns, 20 rows, `Turn or rebuke undead`
+  in the first `Special` cell, blank after, and 1st level's cantrip count back.
+
+  Read against their pages, three of the six collateral shapes named above were
+  real regressions, and the rules were scoped until only the intended one
+  remained. Each scope came from an image, not from a tally:
+
+  * *p72* prints two tables side by side: `Table 4-2: Changing Attitude`, six
+    columns (`Initial Attitude` plus the five under a spanning `--- New Attitude
+    (DC to achieve) ---`), and a separate three-column table beside it. The new
+    rules took the left table from 7 columns to 11, because one long spanning
+    header label reached into the corridor band and that was enough to call the
+    whole block a table the gutter had cut. A block now needs **two or more** of
+    its lines crossing the band: rows of a table printed across the seam cross it
+    consistently, while a single wide line is just a wide line.
+  * *p325* (the half-orc monk) has no elected gutter at all, so its skill table
+    and the sidebar column beside it form one block; the relaxed column-usage
+    guard let the sidebar's sentences (`this profession. But for the few who do,
+    the`, `HALF-ORC MONK`, `STARTING PACKAGE`) join the skill table as two of its
+    columns. That guard is now scoped to seam blocks as well.
+  * A block that reaches from before the band to past it was never split by the
+    corridor - it already saw the whole page - so it is excluded too.
+
+  With those three conditions the *Player's Handbook* inventory differs from the
+  shipped corpus in exactly one record: page 31's table, 10 columns to 16. Every
+  other grid in the book, and all 288 tests, are unchanged.
+
+  Run across the corpus, the same rules move five other books (3077 tables to 3076),
+  so the behaviour is opt-in as `Options(table_seam=True)` and the corpus is left as
+  it was - `Complete Divine` and the *Dungeon Master's Guide* re-convert byte-for-byte
+  identically with the flag off, which is the guarantee that matters while the rest of
+  those pages go unverified.
+
+  Reading the *Dungeon Master's Guide*'s Table 1-1 (page 317) against its page also
+  corrected a call made from the tally alone. That table prints **18 columns** -
+  `District Type, Pop., Bbn, Brd, Clr, Drd, Ftr, Mnk, Pal, Rgr, Rog, Sor, Wiz, Adp,
+  Ari, Com, Exp, War` - in three sections headed `Low Population`, `Average
+  Population` and `High Population`. The shipped corpus emitted only the right half:
+  10 columns with the correct labels and rows of bare numbers, no district names at
+  all. The merge recovers all 18 columns and every row, so it is closer to the page,
+  not further; what it gets wrong is the header (only the eight labels from the left
+  half survive, `Pal` through `War` vanish) and the section headings, which arrive as
+  data rows. That is the work the flag gates: keep both halves' header rows, and keep
+  a section heading a heading.
+
+  Every page the merge moves was then rendered and read, and the flag stays off
+  because the results split three ways.
+
+  *Closer to the page:* the two spell sheets. The cleric sheet (page 3) prints 11
+  columns beside its checkbox rule - `Spell, Description, Schl, Comp, Time, Range,
+  Target/Effect/Area, Duration, Save, SR, PHB` - and the corpus emits 9; the merge
+  makes it 10. The exalted deeds sheet prints the same 11 and goes 8 to 9.
+  Neither reaches the page, both are nearer.
+
+  *No table either way:* page 320 of the *Dungeon Master's Guide* is index text in
+  four columns. The corpus emits a 52-row, 3-column grid from it; the merge emits 57
+  rows. Index columns should not be tables at all, which is a separate defect.
+
+  *Not fit to be a default:* the rest. *Complete Divine* page 21's Table 2-2 prints
+  **7** columns (`Class Level, Base Attack Bonus, Fort, Ref, Will, Special, Spells per
+  Day`) and the merge emits 10. In the *Dungeon Master's Guide* the merge leaves
+  Table 1-1's left half as a 57-row grid whose `Pal`..`War` cells are blank on 39 of
+  those rows, because the page sets that table in three sections and the stitcher
+  pairs the whole left half with whichever right-hand fragment it reached first.
+
+  Two gates were tried against that last case, and the second was worse than the
+  defect. Gating on the halves' vertical extents (an overlap of 0.6 of the taller
+  half) rejected the situation the stitcher exists for: a half whose rows were
+  swallowed by a merged cell starts lower down the page, and
+  `test_stitch_pairs_rows_by_baseline_not_by_index` is that case. Gating instead on
+  row *coverage* - the continuation has to finish at least half the longer half's
+  rows - does silence page 317 (its grid narrows to the 8 columns it has ink in),
+  and measured across the books it also destroyed eleven merges that were right:
+  the *Dungeon Master's Guide* went from 287 tables to 298, splitting its NPC tables
+  back in two (`Level|hp|AC|Melee|Ranged|F/R/W|Feats|per Day|Gear` at 40 rows became
+  a 28-row 7-column table plus `per Day|Gear` fragments), the deity table on
+  *Complete Divine* page 48 (`Name|Portfolio|AL|Domains|Fav Weapon|Rank`, 48 rows)
+  into 24x2 and 40x4, and the monster-class table in *Savage Species* from 54x20 to
+  46x11. Coverage cannot tell a continuation from a fragment: both have the same
+  shape. Reverted.
+
+  What the merge actually needs, before it can be the default, is to split both
+  halves at their repeated header rows and pair section against section - page 317
+  prints three sections, each with its own right-hand half, and one left half is
+  being matched to one of them.
+
+Not fixed, measured
+
+- **Page 36** (druid companion lists) turns its `7th Level or Higher (Level -6)`
+  headings into single-cell rows and leaves the last entries' other cells blank.
+- **`Complete Divine` page 109** still emits the deity rowspan grid as three short
+  rows (Defect 1); the pixels say the cell text is one printed block.
+
+- **A table the page gutter cut in two no longer loses its merged cells.**
+  *Player's Handbook* Table 1-1 (Ability Modifiers and Bonus Spells, page 8) prints
+  one cell — `Can't cast spells tied to this ability` — across the ten spell
+  columns. Twelve columns run the full text width, so the page is read as two
+  fragments and the seam cut that sentence after `Can't`. Three consequences, all
+  fixed, all measured against that page:
+  * the right fragment's remainder begins with lowercase `cast`, which
+    `_is_continuation` accepted as a wrapped label, folding five data rows into the
+    header band and producing the tall header cell (claimed `rowspan=1`, bbox
+    61pt deep) whose stolen ink left the emitted table 24 rows against one half's
+    19. A line whose text the block prints more than once is no longer a tail:
+    `Table 1-1` sets that sentence once per row it spans, so five identical lines
+    reach the predicate and each stays a row of its own.
+  * Geometry was tried for that rejection first, and it does not work. The seam's
+    remainder hangs 19.7pt left of the line above it; a continuation that must
+    fold hangs further. On page 31 the cleric table's spell header starts at x296
+    and its wrapped continuation `undead 3 1+1 ...` at x258, 37.5pt left of it,
+    and there the fold is right. A threshold on that hang (2pt, then 6pt, then
+    12pt) rejected both folds, and the stat table printed as one run-on paragraph -
+    45 rows of a class feature lost from the corpus. Repetition is the difference:
+    a wrapped tail is printed once, a merged cell's value once per row.
+  * a line *identical* to the one above it is a value repeated down the table, not
+    its tail; five rows printed the same sentence and were folded into one cell.
+  * `stitch_straddle_halves` rejoins the phrase — ink within `JOIN_GUTTER` (5pt;
+    a printed column gap in these books measures 10pt or more, a word space 2-6pt)
+    — and places it in the column its own leader rule stands in, leaving the
+    spanned columns empty, which is the nearest GFM gets to a `colspan`.
+- **Typographic rules are no longer cell content.** `pdf2md.text.is_ornament`
+  already hides sidebar border glyphs; it now also hides a run of six or more
+  identical dash-like characters, which is how these books draw a leader through a
+  merged cell and set a spanning header. The same score row's single `—` (no bonus
+  spells) is untouched, as are `2–3` and `–5`. Table 1-1 was emitting
+  `| 1 | –5 | | | ———————————— | Can't |` with the leader in a cell of its own;
+  corpus-wide the runs appear in 10 table rows and 32 other lines.
+- **`etc. . . .` below a grid is its own row again.** A truncated table's trailing
+  note begins lowercase, so it glued onto the last data row as
+  `| 44–45<br>etc. . . . |`.
+- The header band a straddling table carries back to its own column is rendered as
+  output, so it now skips hidden rules: `Bonus Spells (by Spell Level)` rather than
+  `Bonus Spells (by Spell Level) ————————————`.
+
+- A book made of nothing but typographic rules crashed conversion. Hiding rule
+  ink as cell content (above) is what exposed it: `layout._find_gutter` took the
+  minimum of a column the caller had already emptied, so *Magic Item Compendium*
+  raised `min() arg is an empty sequence` out of `regroup_full_bands`. Every call
+  site that filters `not w.hidden` before measuring was audited; it is the only one
+  that can receive no words. A page with no measurable gutter now returns `None`
+  and the band is left alone.
 
 - `tools/scan_gfm_tables.py` now flags a table whose delimiter row disagrees
   with its header (`gfm_bad_separator`). GFM parses no table in that case — the
@@ -63,6 +260,14 @@ Added
   confirmed against the PDF's word positions, not against the tool. See
   `tools/README.md`.
 
+- `tests/test_tables.py` pins the seam behaviour on Table 1-1's measured geometry:
+  the phrase the gutter cut rejoins into the column its leader rule stands in, two
+  numbers the gutter divides stay two cells, and the continuation guards hold in
+  both directions — a line the block prints twice is a row, a tail that hangs
+  37.5pt left of the line above it still folds. A future relaxation of
+  `JOIN_GUTTER`, the repetition rule or the rule-hiding predicate therefore fails
+  loudly rather than silently re-shredding that table. `tests/test_text.py` pins
+  which dash runs are ink and which are words.
 - `tests/test_frames.py` pins the module against the geometry measured from
   *Dungeon Master's Guide* page 96 — three blocks 151pt wide, rules every 20.8pt,
   a caption 11pt outside the box it titles — and converts a fixture serially and

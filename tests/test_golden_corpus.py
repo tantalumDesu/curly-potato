@@ -93,15 +93,19 @@ BUDGETS = {
     # Measured 3 (DMG, Epic Level Handbook, Monster Manual), all caption or
     # stat-label rows absorbed as headers. 0.2.0 had 9; 0.2.1 had 4.
     "bogus_headers": (3, "ceiling: rows printed as a table's header that are really data"),
-    # Measured 89. It rose from 82 when table halves merged, because two
-    # uncounted fragments become one visible wrapped row: a ceiling with slack,
-    # not a target. 0.2.1 measured 118.
+    # Measured 89, unchanged by this round. A seam-cut merged cell that used to
+    # fold five rows into a header band is five visible rows now, and the fold the
+    # repetition rule refuses adds back what it takes off. 0.2.1 measured 118: a
+    # ceiling with slack, not a target.
     "gfm_prose_rows": (110, "ceiling: table rows that read as wrapped prose"),
-    "gfm_tables": (3000, "floor: measured 3,085; a detector that stops firing loses tables"),
-    "gfm_data_rows": (33000, "floor: measured 34,107"),
+    "gfm_tables": (3050, "floor: measured 3,077; ten invented prose grids removed"),
+    "gfm_data_rows": (34000, "floor: measured 34,438"),
     # Columns went UP as fragments merged into whole grids: 11,666 (0.2.1) to
-    # 11,876. A fall means wide tables are being cut again.
-    "gfm_columns": (11500, "floor: measured 11,876; recovered wide columns"),
+    # 11,876, then 11,882 once a seam-cut merged cell stopped stealing the rows
+    # under it, then down to 11,854 when the tight-gutter floor stopped reading a
+    # word space as a cell break: the columns lost were ten one-row grids made of
+    # ordinary sentences. A fall from here means wide tables are being cut again.
+    "gfm_columns": (11700, "floor: measured 11,854; recovered wide columns"),
     # A borderless table that defeats the grid detector falls back to HTML.
     "html_tables": (300, "ceiling: measured 236; more means tables lost their GFM grid"),
     # 0.2.0 emitted HTML tables with no header at all; 46 with <th> is the

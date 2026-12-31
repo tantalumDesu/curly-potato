@@ -9,6 +9,7 @@ from pdf2md.tables import (
     Cell,
     TableBlock,
     _build,
+    _is_continuation,
     _segments,
     find_aligned_tables,
     find_ruled_tables,
@@ -340,3 +341,95 @@ def test_html_cells_keep_apostrophes():
     tb.grid[0][0].lines = [Line([_w("Bear's", 0, 40, 0), _w("Endurance", 44, 90, 0)], side=0)]
     md = render_table(tb, lambda marker: None)
     assert "Bear's Endurance" in md and "&#x27;" not in md
+
+
+# ------------------------------------------- merged cells cut by the page seam
+#
+# Geometry measured from Player's Handbook page 8, Table 1-1: Ability Modifiers
+# and Bonus Spells. Twelve columns run the full text width, so the page is read as
+# two fragments; the print puts one merged cell - "Can't cast spells tied to this
+# ability" - across the ten spell columns, with a leader rule drawn through it.
+
+def _rule(x0, x1, top, char="\u2014", count=20):
+    """A typographic leader rule: ink that shapes the cell and prints nothing."""
+    return Word(text=char * count, x0=x0, x1=x1, top=top, bottom=top + 9.0,
+                size=9.0, hidden=True)
+
+
+def _said(tb, r, c):
+    """Rendered text of one merged-grid cell, rules skipped as output would be."""
+    cell = tb.grid[r][c]
+    if cell is None:
+        return None
+    return " ".join(w.text for ln in cell.lines for w in ln.words if not w.hidden)
+
+
+def test_stitch_rejoins_a_phrase_the_seam_cut_in_two():
+    """One printed merged cell, cut by the page column, comes back as one cell."""
+    def row(top, score, mod, can, cast):
+        def cell(col, x0, x1, *ws):
+            return Cell(bbox=(x0, top, x1, top + 10), row=0, col=col,
+                        lines=[Line(list(ws))] if ws else [])
+        left = [
+            cell(0, 75, 106, _w(score, 75, 79, top)),
+            cell(1, 106, 161, _w(mod, 131, 139, top)),
+            cell(2, 161, 198),                     # inside the merged span: no ink
+            cell(3, 198, 240),
+            # the leader rule is the merged cell's left border: it starts at x170
+            cell(4, 240, 305, _rule(170, 315, top)),
+            cell(5, 305, 319, _w(can, 317, 334, top)),
+        ]
+        right = [
+            cell(0, 354, 383, _w("cast", 336, 350, top), _w("spells", 352, 371, top)),
+            cell(1, 383, 425, _rule(433, 578, top)),
+        ]
+        return left, right
+
+    lrows, rrows = [], []
+    for k, top in enumerate((84.0, 94.0, 104.0)):
+        lf, rf = row(top, str(k + 1), "\u20135", "Can\u2019t", "cast")
+        for c in lf + rf:
+            c.row = k
+        lrows.append(lf)
+        rrows.append(rf)
+    lt = TableBlock(bbox=(75, 84.0, 319, 114.0), detector="text", grid=lrows)
+    rt = TableBlock(bbox=(354, 84.0, 425, 114.0), detector="text", grid=rrows)
+    found = [((0, 0), AlignedResult(lt, {1})), ((0, 1), AlignedResult(rt, {2}))]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    assert len(out) == 1
+    tb = out[0][1].table
+    assert (tb.nrows, tb.ncols) == (3, 8)
+    for r in range(3):
+        # one phrase in one cell, at the column the leader rule stands in - the
+        # print's merged cell starts at x170, inside the "0" column.
+        assert _said(tb, r, 2) == "Can\u2019t cast spells"
+        assert _said(tb, r, 5) == ""   # the seam's left fragment: emptied
+        assert _said(tb, r, 6) == ""   # the seam's right fragment: emptied
+
+
+def test_stitch_keeps_two_values_the_seam_divides():
+    """A number either side of the gutter is two cells, not a cut phrase."""
+    lt = _tb([[(str(k), 70, 90), (str(k + 1), 300, 336)] for k in range(3)])
+    rt = _tb([[("7", 320, 330), ("8", 380, 390)] for _ in range(3)])
+    out, _moved = stitch_straddle_halves([((0, 0), AlignedResult(lt, {1})),
+                                          ((0, 1), AlignedResult(rt, {2}))], GUTTER)
+    tb = out[0][1].table
+    assert [(_said(tb, 0, c) or "") for c in range(4)] == ["0", "1", "7", "8"]
+
+
+def test_continuation_uses_repetition_to_spread_a_merged_value():
+    prev = "Score Modifier 0 1st 2nd 3rd"
+    # Table 1-1 prints its merged cell's text once for every row it spans, so
+    # `repeated` is what reaches this predicate: each copy is a row of its own.
+    assert not _is_continuation("cast spells tied to this ability", prev, True, True)
+    # A tail the block prints once folds even when it hangs left of the line above
+    # it: the cleric table on Player's Handbook p31 hangs 37.5pt and loses its rows
+    # if the fold is refused, so the predicate must not consult x0 at all.
+    assert _is_continuation("undead 3 1+1", prev, True, False)
+    # A paragraph's hanging indent inside a cell: Unearthed Arcana p6 sets "The
+    # following cultural" at x126 and its wrap "attributes are common" at x117.
+    assert _is_continuation("attributes are common", "The following cultural", True)
+    # A stat block's wrapped value: indented to the right of the line above.
+    assert _is_continuation("dex 13, con 14", "Abilities: Str 12,", True)
+    # "etc. . . ." under a grid is the book saying the table continues.
+    assert not _is_continuation("etc. . . .", "44–45 +17", True)

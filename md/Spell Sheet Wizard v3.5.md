@@ -475,10 +475,12 @@ LEVEL 6
 
 | £ Owl's Wisdom, Mass | +4 Wis to 1 creature/lvl | Trans V,S,M/DF | 1 a | Close Creature/lvl in 30-ft | 1 min/lvl | Will negs Yes 259 |
 | --- | --- | --- | --- | --- | --- | --- |
-| £ Permanent Image | Creates static illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+10-ft<br>cube/lvl | Permanent (D) | Will dsblf - 260 |
+| £ Permanent Image | Creates static illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+10-ft | Permanent (D) | Will dsblf - 260 |
+|  |  |  |  | cube/lvl |  |  |
 | £ Planar Binding | Traps outsider for task (12 HD) |  |  |  |  |  |
 |  |  | Conj V,S | 10 min | Close 1-3 creatures | Instantaneous | Will negs Yes 261 |
-| £ Programmed Image | Event triggered illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+1 10-ft<br>cube/lvl | Till used | Will dsblf - 265 |
+| £ Programmed Image | Event triggered illusionary scene | Illus V,S,F | 1 a | Long 20-ft cube+1 10-ft | Till used | Will dsblf - 265 |
+|  |  |  |  | cube/lvl |  |  |
 | £ Repulsion | Creatures cannot approach you |  |  |  |  |  |
 |  |  | Abjur V,S,F/DF | 1 a | 10-ft/lvl 10-ft radius/lvl | 1 rnd/lvl (D) | Will negs Yes 271 |
 | £ Shadow Walk | Step into shadow to travel rapidly | Illus V,S | 1 a | Touch One creature/level | 1 hr/lvl (D) | Will negs Yes 277 |

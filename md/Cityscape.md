@@ -1959,10 +1959,16 @@ Minimum
 | Energy drain | Restoration | Cleric 7,<br>paladin 14 | 380 gp |
 | Negative levels | Greater<br>restoration | Cleric 13 | 3,410 gp |
 | Ability damage<br>or drain | Restoration | Cleric 7,<br>paladin 14 | 380 gp |
-| Curse | Break<br>enchantment<br>(doesn’t always<br>work) | Bard 10,<br>cleric 9,<br>paladin 14,<br>sorcerer 10, | 450 gp<br>wizard 9 |
+| Curse | Break | Bard 10, | 450 gp |
+|  | enchantment | cleric 9, |  |
+|  | (doesn’t always | paladin 14, |  |
+|  | work) | sorcerer 10, | wizard 9 |
 |  | Remove curse | Bard 7, cleric 5,<br>paladin 11,<br>sorcerer 8, wizard | 280 gp<br>7 |
 | Disease | Remove disease | Cleric 5,<br>druid 5, ranger | 280 gp<br>11 |
-| Petrification | Break<br>enchantment<br>(doesn’t always<br>work) | Bard 10,<br>cleric 9,<br>paladin 14,<br>sorcerer 10, | 450 gp<br>wizard 9 |
+| Petrification | Break | Bard 10, | 450 gp |
+|  | enchantment | cleric 9, |  |
+|  | (doesn’t always | paladin 14, |  |
+|  | work) | sorcerer 10, | wizard 9 |
 |  | Stone to flesh | Sorcerer 12,<br>wizard 11 | 660 gp |
 
 To run a trip to the healer, first check the NPC Healer Prices table for the basic expense. Then choose options for the temple and the healer and, if you wish, select an extenuating circumstance to make the service less expensive for the PCs. You can generate a healer randomly if you wish by rolling d% and consulting the tables below, or you can just pick whatever options you like. A sample healer’s class and level are just suggestions; feel free to adapt them to your city.
@@ -3657,13 +3663,7 @@ Freilya Stormwind CR 11 Female half-elf bard 5/urban savant 6 LN Medium humanoid
 
 0 (3/day)—daze (DC 13), detect magic, know direction, light, mage hand, read magic Abilities Str 10, Dex 14, Con 10, Int 14, Wis 12, Cha 16 SQ able to notice secret or concealed doors Feats Dodge, Favored*, Great Fortitude, Weapon Finesse
 
-*New feat described on page 61 Skills Balance +5, Bluff +7, Climb +4, Decipher Script +6,
-
-| Diplomacy | +11 (+13 in organization), Disable | Device |
-| --- | --- | --- |
-| +6, Escape<br>organization), | Artist +5, Gather Information +11<br>Hide +7, Jump +4, Knowledge | (+13 in<br>(arcana) |
-
-+7, Knowledge (dungeoneering) +14, Knowledge (local) +10, Knowledge (nature) +8, Listen +8, Move Silently +7, Open Lock +6, Perform +11 (oratory), Profession (scribe) +8, Search +6, Sense Motive +5, Spellcraft +6, Spot +12, Tumble +10 Possessions +2 studded leather armor, +1 short sword, light crossbow with 20 bolts, gauntlets of ogre power, ring of protection +2, rope of climbing
+*New feat described on page 61 Skills Balance +5, Bluff +7, Climb +4, Decipher Script +6, Diplomacy +11 (+13 in organization), Disable Device +6, Escape Artist +5, Gather Information +11 (+13 in organization), Hide +7, Jump +4, Knowledge (arcana) +7, Knowledge (dungeoneering) +14, Knowledge (local) +10, Knowledge (nature) +8, Listen +8, Move Silently +7, Open Lock +6, Perform +11 (oratory), Profession (scribe) +8, Search +6, Sense Motive +5, Spellcraft +6, Spot +12, Tumble +10 Possessions +2 studded leather armor, +1 short sword, light crossbow with 20 bolts, gauntlets of ogre power, ring of protection +2, rope of climbing
 
 # Churches
 

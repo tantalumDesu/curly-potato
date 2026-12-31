@@ -2,7 +2,7 @@
 
 import random
 
-from pdf2md.text import Line, Word, group_lines, vote_size
+from pdf2md.text import Line, Word, group_lines, is_ornament, vote_size
 
 
 def _reference_group_lines(words):
@@ -90,3 +90,21 @@ def test_oversized_decorative_word_joins_the_body_line():
     lines = group_lines([*body, ornament])
     assert len(lines) == 1
     assert [w.text for w in lines[0].words] == ["This", "is the", "game", "CHARACTERS"]
+
+
+def test_typographic_rules_are_hidden_ink_not_words():
+    """A run of dashes is a leader drawn in text; a dash is a value.
+
+    Player's Handbook Table 1-1 draws its merged cells with 20-em-dash leaders
+    through them, and those runs were printing as cell content.
+    """
+    assert is_ornament("\u2014" * 20)      # the leader through a merged cell
+    assert is_ornament("_" * 12)
+    assert is_ornament("\u00b7" * 8)         # dot leaders
+    assert is_ornament("------")
+    assert not is_ornament("\u2014")          # a score row's "no bonus spells"
+    assert not is_ornament("\u20135")         # a negative modifier
+    assert not is_ornament("2\u20133")        # a score range
+    assert is_ornament("\u2014\u2013\u2014\u2013\u2014\u2013")  # mixed glyphs are still a rule
+    assert not is_ornament("\u2014 \u2014 \u2014")   # spaced dashes are separate words
+    assert not is_ornament("a-b-c-d-e-f")  # letters make it a word

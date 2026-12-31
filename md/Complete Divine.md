@@ -90,7 +90,7 @@ A favored soul
 
 Table 1–1: The Favored Soul by human favored souls in civilized lands is Pelor, god of the sun. Among nonhuman races, favored souls most commonly worship the chief deity of their racial pantheon. Unlike clerics, favored souls are not able to devote themselves to a cause or a source of divine power instead of a deity.
 
-—————— Spells per Day ——————
+Spells per Day
 
 | Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +303,7 @@ Level: 4 + Int modifier.
 
 shugenja
 
-—————— Spells per Day ——————
+Spells per Day
 
 sense elements 5 3 — — — — — — — — 6 4 — — — — — — — — 6 5 — — — — — — — — 6 6 3 — — — — — — — 6 6 4 — — — — — — — 6 6 5 3 — — — — — — 6 6 6 4 — — — — — — 6 6 6 5 3 — — — — — 6 6 6 6 4 — — — — — 6 6 6 6 5 3 — — — — 6 6 6 6 6 4 — — — — 6 6 6 6 6 5 3 — — — 6 6 6 6 6 6 4 — — — 6 6 6 6 6 6 5 3 3 — 6 6 6 6 6 6 6 4 4 — 6 6 6 6 6 6 6 5 5 3 6 6 6 6 6 6 6 6 6 4 6 6 6 6 6 6 6 6 6 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
 
@@ -471,7 +471,7 @@ A spirit shaman
 
 Table 1–5: The Spirit Shaman
 
-—————— Spells per Day ——————
+Spells per Day
 
 | Class Base<br>Level Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,7 +944,7 @@ Deforestation enables a blighter to cast her daily allotment of spells. This abi
 
 Blightfire (Su): Starting at 2nd level, as a standard action, a blighter can unleash a scorching blast of fire. This effect deals 5d6 points of fire damage to all creatures within 10 feet (Reflex half; save DC is 10 + blighter’s class level + blighter’s Wis modifier) and ignites flammable objects it
 
-—————— Spells per Day ——————
+Spells per Day
 
 | 4 | 2 | — | — | — | — | — | — | — | — |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2177,7 +2177,7 @@ Spells per Day
 
 | Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on | hands | — |
+| 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on hands |  | — |
 | 2nd | +2 | +3 | +0 | +0 | — |  | +1 level of existing divine class |
 | 3rd | +3 | +3 | +1 | +1 | Remove disease | 1/week | +1 level of existing divine class |
 | 4th | +4 | +4 | +1 | +1 | — |  | +1 level of existing divine class |
@@ -2688,16 +2688,24 @@ Hit Die: d8.
 
 | AC<br>Bonus | Unarmored<br>Speed Bonus | Spells per Day |
 | --- | --- | --- |
-| +1 | +0 ft. | +1 level of existing divine<br>spellcasting class |
-| +1 | +0 ft. | +1 level of existing divine<br>spellcasting class |
-| +1 | +10 ft. | +1 level of existing divine<br>spellcasting class |
+| +1 | +0 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
+| +1 | +0 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
+| +1 | +10 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
 | +1 | +10 ft. | — |
-| +2 | +10 ft. | +1 level of existing divine<br>spellcasting class |
-| +2 | +20 ft. | +1 level of existing divine<br>spellcasting class |
-| +2 | +20 ft. | +1 level of existing divine<br>spellcasting class |
+| +2 | +10 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
+| +2 | +20 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
+| +2 | +20 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
 | +2 | +30 ft. | — |
-| +2 | +30 ft. | +1 level of existing divine<br>spellcasting class |
-| +3 | +30 ft. | +1 level of existing divine<br>spellcasting class |
+| +2 | +30 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
+| +3 | +30 ft. | +1 level of existing divine |
+|  |  | spellcasting class |
 
 ## REQUIREMENTS
 
@@ -3379,7 +3387,7 @@ Spells per Day: An ur-priest gains the ability to cast a number of divine spells
 
 The ur-priest spell list is identical to the cleric spell list. An ur-priest has access to any spell on the list and prepares those spells as a cleric, except that he does not pray for spells, he just takes them. An ur-priest casts spells as a cleric does, except that unlike a cleric, he does not have the ability to spontaneously cast cure or inflict spells, nor does he have domain spells or associated domain granted powers. He does not have restrictions on spells with alignments. To determine the caster level of an ur-priest, add the character’s ur-priest levels to one-half of his levels in other spellcasting classes. (Any levels gained in the cleric class by an ex-cleric don’t count.)
 
-—————— Spells per Day ——————
+Spells per Day
 
 0 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
 
@@ -4469,9 +4477,13 @@ centered on the caster. The cloud’s effects depend on the kind of gem dust bur
 
 | Gem type | Value | Effect |
 | --- | --- | --- |
-| Diamond dust | 250 gp | Solid fog (as the spell, except<br>that only living creatures are<br>slowed) |
+| Diamond dust | 250 gp | Solid fog (as the spell, except |
+|  |  | that only living creatures are |
+|  |  | slowed) |
 | Emerald dust | 500 gp | Cloudkill (as the spell, except<br>that it hovers near caster; Fort<br>partial DC 17) |
-| Sapphire dust | 1,000 gp | Acid fog (as the spell, except<br>that only living creatures are<br>slowed) |
+| Sapphire dust | 1,000 gp | Acid fog (as the spell, except |
+|  |  | that only living creatures are |
+|  |  | slowed) |
 | Ruby dust | 2,000 gp | Incendiary cloud (as the spell,<br>except that it hovers near caster; |
 
 Reflex half DC 22)
@@ -9300,13 +9312,16 @@ When you cast dragon breath, you choose one true dragon whose breath you’re em
 |  | 1d8/2 caster levels (maximum 10d8) |  |
 | White | 15-ft. cone of cold, | Reflex half |
 |  | 1d8/2 caster levels (maximum 10d8) |  |
-| Brass | 15-ft. cone of sleep;<br>lasts 1d6 rounds | Will negates |
+| Brass | 15-ft. cone of sleep; | Will negates |
+|  | lasts 1d6 rounds |  |
 | Bronze | 30-ft. line of electricity; | Reflex half |
 |  | 1d8/2 caster levels (maximum 10d8) |  |
-| Copper | 15-ft. cone of slow;<br>lasts 1d6 rounds | Will negates |
+| Copper | 15-ft. cone of slow; | Will negates |
+|  | lasts 1d6 rounds |  |
 | Gold | 15-ft. cone of fire, | Reflex half |
 |  | 1d8/2 caster levels (maximum 10d8) |  |
-| Silver | 15-ft. cone of paralysis;<br>lasts 1d6 rounds | Fort negates |
+| Silver | 15-ft. cone of paralysis; | Fort negates |
+|  | lasts 1d6 rounds |  |
 
 ## DREAM SIGHT
 

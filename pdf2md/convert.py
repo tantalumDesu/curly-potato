@@ -85,6 +85,12 @@ class Options:
     # Consult the rules and bars a page draws when it draws them: a line above
     # the box the printer started below it is a title, not a header row.
     table_frames: bool = False
+    # Rebuild a table that the page's inner margin cut in two. Reads the far edge of
+    # a block as the seam, joins the halves into one grid, and lets a cell that spans
+    # the seam stand for the whole grid width. Off by default: it recovers wide
+    # two-column tables such as the class tables in the *Player's Handbook*, and the
+    # merge is not yet sound where the two halves do not share their row geometry.
+    table_seam: bool = False
     workers: Optional[int] = None  # extraction processes; None = auto, 1 = serial
 
     def __post_init__(self) -> None:
@@ -589,7 +595,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         note_refs: set = set()
         for grp in groups.values():
             for a in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames
+                [ln for ln in grp if id(ln) not in fused],
+                body,
+                p.frames,
+                pr.gutter if opts.table_seam else None,
             ):
                 near.append(a.table.bbox)
                 for cell in a.table.origins():
@@ -787,7 +796,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             # Fused two-stream lines cannot form a real table: their cells
             # mix both streams (see the virtual-gutter probe above).
             for res in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames
+                [ln for ln in grp if id(ln) not in fused],
+                body,
+                p.frames,
+                pr.gutter if opts.table_seam else None,
             ):
                 aligned.append((g, res))
     # A table wider than one column is found as two fragments, one per column;
@@ -1327,6 +1339,34 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
+def _in_digit_column(w, rows: dict, reach: Optional[float] = None) -> bool:
+    """True when ``w`` is one row of a printed column of numbers.
+
+    A page number stands alone in the footer band; nothing is printed directly
+    above or below it. A bare digit that repeats another bare digit of the same
+    type size at line pitch, in the same horizontal slot, is a table cell: books
+    run tables down close to the footer, and a cell number sits in exactly the
+    band a folio occupies. The PHB's Table 3-2 lost the last three "Class Skill
+    Max Ranks" values that way - 21, 22 and 23 were struck out as page numbers.
+    """
+    if not re.fullmatch(r"\d{1,4}", w.text.strip()):
+        return False
+    limit = reach if reach is not None else 2.2 * w.size + 4.0
+    mid = (w.top + w.bottom) / 2.0
+    span = int(limit / 2.0) + 1
+    for k in range(round(w.top / 2.0) - span, round(w.top / 2.0) + span + 1):
+        for o in rows.get(k, ()):
+            if o is w or abs(o.size - w.size) > 1.0:
+                continue
+            if not re.fullmatch(r"\d{1,4}", o.text.strip()):
+                continue
+            if min(w.x1, o.x1) - max(w.x0, o.x0) < 0.5:
+                continue
+            if 3.0 <= abs((o.top + o.bottom) / 2.0 - mid) <= limit:
+                return True
+    return False
+
+
 def _margin_number_sets(words: list, height: float) -> tuple[set, set]:
     """ids of bare page numbers in the top or bottom margin, in two tiers.
 
@@ -1354,6 +1394,10 @@ def _margin_number_sets(words: list, height: float) -> tuple[set, set]:
         if not re.fullmatch(r"\d{1,4}", w.text.strip()):
             continue
         if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
+            continue
+        # Content first, decoration second: a digit that repeats a digit above or
+        # below it is a cell, whatever the band says (see _in_digit_column).
+        if _in_digit_column(w, rows):
             continue
         bucket = round(w.top / 2.0)
         peers = (
