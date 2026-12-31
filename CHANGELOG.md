@@ -36,6 +36,18 @@ again by re-conversion in `tests/test_golden_corpus.py`.
   `test_a_missing_golden_book_fails_instead_of_skipping` asserts the absent case
   raises while the present case returns its path. The `golden-corpus` CI job
   also fails if any skip is reported at all (`-rs` plus a grep on the summary).
+- **The page review is a gate now (`tools/pagecheck.py`).** The acceptance bar
+  - every changed table compared with the rendered page - was a manual pass
+  whose bookkeeping could be skipped. `--diff` converts a candidate build and
+  reports, page by page, every table whose shape moved (with its old and new
+  shape, and any table added or removed); `--evidence` renders the page and
+  prints the candidate markdown beside the shipped page and a unified diff;
+  `--status` reads a verdict sheet and exits 1 while any moved table has no
+  recorded verdict. It compares against a page-marked baseline rebuilt from the
+  shipped code, not against `md/`'s bytes, and it warns when `table_seam` is
+  set, because a page that never elected a gutter is invisible to a diff.
+  `tests/test_pagecheck.py` drives the reader, the pairing and the exit status
+  (including a stale verdict that must not count), so the gate itself can fail.
 - **`PINNED_PDFPLUMBER`** records which pdfplumber release produced `md/`, so a
   dependency bump surfaces as "regenerate the corpus and read it" instead of
   looking like a regression in the readers.
