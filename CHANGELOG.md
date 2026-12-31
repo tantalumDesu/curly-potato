@@ -36,6 +36,20 @@ again by re-conversion in `tests/test_golden_corpus.py`.
   `test_a_missing_golden_book_fails_instead_of_skipping` asserts the absent case
   raises while the present case returns its path. The `golden-corpus` CI job
   also fails if any skip is reported at all (`-rs` plus a grep on the summary).
+- **A build is scored against the pages whose printed shape was read
+  (`tests/shape_expectations.json`, `tests/shape_oracle.py`,
+  `tools/shape_score.py`).** A corpus diff says that tables moved, not whether
+  they got better; the oracle scores nine pages whose shape was read off the
+  rendered page and gives a number that can go up and down. Measured with the
+  file as written: the default build scores **1/9** and `table_seam` scores
+  **2/9** - PHB p31 (16 columns, header labels recovered) joins Savage Species
+  p12; DMG p317 reaches 18 columns but still misses on the lost right-half
+  header labels. Running it also corrected two things: the handoff's `DMG 320`
+  is the printed folio of PDF page 314 (list of numbered tables), not a PDF
+  index, and PHB p325 is not `ok` merely because the seam flag leaves it
+  alone - the page prints two 4-column skill tables that both builds read as
+  prose. The scorer is tested cheaply in every matrix leg and exercises both
+  real builds under `PDF2MD_GOLDEN=1`.
 - **The page review is a gate now (`tools/pagecheck.py`).** The acceptance bar
   - every changed table compared with the rendered page - was a manual pass
   whose bookkeeping could be skipped. `--diff` converts a candidate build and

@@ -1,0 +1,158 @@
+{
+  "_doc": [
+    "Ground truth for the nine pages the handoff's table was read off a rendered",
+    "page, in the form a test can score. Shape is recorded, not rows: the handoff's",
+    "own bar is that a row count is not evidence, and a wrapped cell makes the",
+    "printed row count ambiguous.",
+    "",
+    "'page' is the PDF page index - the number the converter's page marker emits,",
+    "1-based. It is NOT always the printed folio, and the handoff table mixes the",
+    "two: 'DMG 320' is the printed folio of PDF page 314 (its 'List of Numbered",
+    "Tables' page), while the other rows are PDF indices. Both numbers are recorded",
+    "where they differ. Running the oracle is what found this: scoring the pages at",
+    "the folio numbers reported the wrong content.",
+    "",
+    "'printed_cols' is checked against the widest data table on the page, together",
+    "with 'header_tokens' - lower-cased fragments that must appear across that",
+    "table's header row and its first data row, because a two-line printed header",
+    "is emitted with one line in the GFM header and the other in row 1. Where a",
+    "page prints more than one table, 'printed_tables' lists their column counts",
+    "in reading order; 'printed_tables: []' means the page prints no table at all.",
+    "",
+    "One-row HTML tables are header stubs, not grids, and do not count as data",
+    "tables (the spell sheets print the 11 labels of the grid as 11 <tr> rows).",
+    "",
+    "'as_of' records what each option set produced when this file was written",
+    "(pdfplumber 0.11.11), so a move in either build shows in this file's diff.",
+    "",
+    "Measured when written: the default build scores 1/9 (Savage Species p12 only)",
+    "and table_seam scores 2/9 (that page plus PHB p31). The seam build's DMG p317",
+    "has the right 18 columns but still misses on the lost right-half header",
+    "labels - the blocker the handoff describes. Reading the pages also turned up",
+    "two facts the handoff table does not carry: PHB p325's two 4-column skill",
+    "tables are emitted as prose in both builds (the handoff recorded the page as",
+    "'ok' because the seam flag leaves it alone), and DMG p314's index text is",
+    "emitted as 3- and 2-column tables it is not."
+  ],
+  "expected": [
+    {
+      "book": "Player's Handbook",
+      "page": 31,
+      "folio": 31,
+      "what": "Table 3-6: The Cleric",
+      "printed_cols": 16,
+      "header_tokens": ["level", "attack bonus", "special"],
+      "as_of": {
+        "default": {"tables": [[10, 20]], "note": "folded header, 10 columns"},
+        "table_seam": {
+          "tables": [[16, 22]],
+          "note": "16 columns; the two-line header arrives as ['', 'Base', 'Fort', 'Ref', 'Will', ''] over row 1, and rows 21-22 swallow the printed footnote below the grid"
+        }
+      }
+    },
+    {
+      "book": "Player's Handbook",
+      "page": 72,
+      "folio": 72,
+      "what": "Disable Device table, then the Influencing NPC Attitudes tables",
+      "printed_tables": [4, 6, 3],
+      "note": "printed: 4 cols (Device/Time/Disable Device DC/Example), then the 6-col New Attitude grid, then the separate 3-col Attitude/Means/Possible Actions table",
+      "as_of": {
+        "default": {"tables": [[4, 4], [7, 7]], "note": "the 6-col and 3-col tables weld into one 7-col grid"},
+        "table_seam": {"tables": [[4, 4], [7, 7]], "note": "the flag does not touch this page"}
+      }
+    },
+    {
+      "book": "Player's Handbook",
+      "page": 325,
+      "folio": 6,
+      "what": "two 4-column skill tables (half-elf and half-orc starting packages)",
+      "printed_tables": [4, 4],
+      "note": "the handoff recorded this page 'ok' meaning the seam flag leaves it alone; the page does print two Skill/Ranks/Ability/Armor Check Penalty tables and both builds read them as prose",
+      "as_of": {
+        "default": {"tables": [], "note": "skill rows read as prose: 'Diplomacy (cc) 2 Cha - ...'"},
+        "table_seam": {"tables": [], "note": "no gutter elected, so the flag cannot fire"}
+      }
+    },
+    {
+      "book": "Dungeon Master's Guide",
+      "page": 317,
+      "folio": 2,
+      "what": "Table 1-1: District Types - 18 columns in four sections",
+      "printed_cols": 18,
+      "header_tokens": [
+        "district type", "pop.", "bbn", "brd", "clr", "drd", "ftr", "mnk",
+        "pal", "rgr", "rog", "sor", "wiz", "adp", "ari", "com", "exp", "war"
+      ],
+      "printed_sections": ["Low Population", "Average Population", "High Population", "Special"],
+      "note": "the handoff says three sections and 57 rows; the printed page has four sections (Low/Average/High/Special) with 13, 11, 17 and 6 data rows",
+      "as_of": {
+        "default": {"tables": [[10, 13], [10, 11], [10, 17], [10, 6]], "note": "right half only; district names lost"},
+        "table_seam": {
+          "tables": [[18, 56], [10, 13], [10, 11], [10, 6]],
+          "note": "18 cols but the header keeps only the left 8 labels (Pal..War lost), the four sections weld into one grid, and the right halves are still emitted separately"
+        }
+      }
+    },
+    {
+      "book": "Dungeon Master's Guide",
+      "page": 314,
+      "folio": 320,
+      "what": "index text and the List of Numbered Tables - not a table",
+      "printed_tables": [],
+      "note": "the handoff's 'DMG 320' is this page's printed folio; the PDF index is 314",
+      "as_of": {
+        "default": {"tables": [[3, 51], [2, 2]], "note": "index text emitted as tables"},
+        "table_seam": {"tables": [[3, 56], [2, 2]], "note": "same, one row longer"}
+      }
+    },
+    {
+      "book": "Complete Divine",
+      "page": 21,
+      "folio": 21,
+      "what": "Table 2-2: The Black Flame Zealot",
+      "printed_cols": 7,
+      "header_tokens": ["class level", "base attack bonus", "special", "spells per day"],
+      "as_of": {
+        "default": {"tables": [[6, 10]], "note": "Spells per Day column lost"},
+        "table_seam": {"tables": [[6, 10]], "note": "the flag does not touch this page"}
+      }
+    },
+    {
+      "book": "Savage Species [3.0]",
+      "page": 12,
+      "folio": 12,
+      "what": "Table 2-2: Introductory Monster Races",
+      "printed_cols": 6,
+      "header_tokens": ["monster", "type", "dice", "level", "adjustment", "starting", "ecl"],
+      "as_of": {
+        "default": {"tables": [[6, 32]], "note": "columns right; rows run longer than the printed 29"},
+        "table_seam": {"tables": [[6, 32]], "note": "unchanged on this page"}
+      }
+    },
+    {
+      "book": "Spell Sheet Cleric v3.5",
+      "page": 3,
+      "folio": 3,
+      "what": "spell sheet - one 11-column table per level",
+      "printed_cols": 11,
+      "header_tokens": ["spell", "description", "schl", "comp", "time"],
+      "as_of": {
+        "default": {"tables": [[8, 6], [9, 26], [9, 30], [11, 1], [11, 1]]},
+        "table_seam": {"tables": [[8, 6], [10, 26], [10, 30], [11, 1], [11, 1]]}
+      }
+    },
+    {
+      "book": "Spell Sheet Exalted Deeds v3.5",
+      "page": 1,
+      "folio": 1,
+      "what": "spell sheet - 11 columns",
+      "printed_cols": 11,
+      "header_tokens": ["spell", "description", "schl", "comp", "time"],
+      "as_of": {
+        "default": {"tables": [[9, 4], [9, 5], [9, 7], [8, 7], [8, 9], [7, 7], [2, 1]]},
+        "table_seam": {"tables": [[9, 4], [9, 5], [9, 7], [8, 7], [8, 9], [7, 7], [2, 1]]}
+      }
+    }
+  ]
+}
