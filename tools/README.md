@@ -57,6 +57,12 @@ python tools/table_inventory.py build/new_m/*.md --json build/inv_new.json
 #     prints rows that break into the same columns somewhere no emitted table
 #     covers. Flags are hints - open the page before believing one.
 python tools/audit_pixels.py "Player's Handbook.pdf" --pages 20-40
+
+# 11. Page-review gate: which tables a candidate build moved, page by page, and
+#     a verdict sheet that keeps the review from being skipped. See "The
+#     page-review gate" below.
+python tools/pagecheck.py --diff books.txt --options page_markers=1,table_seam=1
+python tools/pagecheck.py --status build/pagecheck/verdicts.json
 ```
 
 ### Reading the pixel audit
@@ -226,6 +232,52 @@ the row pitch inside each group — not as a post-hoc veto on the result. Two
 regularity bugs surfaced on the way and are fixed in `frames.py`: real tables omit
 rules (a strict spacing spread discarded two of page 96's three blocks), and a
 region must be under the ink rather than merely touching it.
+
+## The page-review gate
+
+`pagecheck.py` automates the mechanical half of the acceptance bar: *nothing
+ships until every changed table has been compared with the rendered page*. The
+comparison itself is still yours; what the tool removes is the bookkeeping that
+made it easy to skip, and it refuses to call a build reviewed while a moved
+table has no recorded verdict.
+
+```bash
+# 1. Convert a candidate build with the options under test and diff every table
+#    against md/ (page-indexed, so the report names pages, not offsets).
+python tools/pagecheck.py --diff books.txt --options page_markers=1,table_seam=1
+# -> build/pagecheck/report.json: per book, every moved table with its old and
+#    new shape plus the page it sits on, plus any table added or removed.
+
+# 2. For each page named in the report: render it, print the candidate markdown,
+#    then the shipped markdown, then a unified diff of that page.
+python tools/pagecheck.py --evidence "Dungeon Master's Guide.pdf" 317 \
+    --options page_markers=1,table_seam=1
+
+# 3. Record what you saw. Free text belongs in CHANGELOG.md; the sheet only
+#    records that the page was looked at.
+python tools/pagecheck.py --verdict build/pagecheck/verdicts.json   # shows what to add
+
+# 4. The gate: exits 1 while any moved table has no verdict, 0 once all have.
+python tools/pagecheck.py --status build/pagecheck/verdicts.json
+```
+
+Verdicts are a JSON object keyed by the report's table key (``"BOOK p317 1"``)
+with ``ok``, ``fixed`` or ``bad``. A verdict for a table that is no longer in
+the report does not count for one that is.
+
+Two things this tool cannot do, stated because both have already misled a
+review:
+
+* It compares against a **page-marked baseline rebuilt from the shipped code**,
+  not against ``md/``'s bytes, because a marker comment can change blank-line
+  output. A candidate that moves no table shape therefore reports nothing even
+  when it has changed whitespace or prose -- that is a byte-level question for
+  `tests/test_golden_corpus.py`, not this one.
+* It diffs **emitted markdown**. ``table_seam`` only fires on pages that elect a
+  gutter, so a book can be byte-identical under it while a page it should have
+  helped is untouched: the tool prints a warning when the candidate sets
+  ``table_seam``. The way to see those pages is `tools/scan_straddles.py`, or
+  the shape expectations of the seam work in `HANDOFF.md`.
 
 ## The table integrity audit
 

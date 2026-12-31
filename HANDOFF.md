@@ -44,6 +44,12 @@ fragment it reached first.
 
 ## Acceptance bar (set by the user, still in force)
 
+The mechanical half of the first bullet is now a tool: `tools/pagecheck.py`
+(`--diff` lists every moved table by page, `--evidence` renders the page beside
+both outputs, `--status` exits 1 until every moved table has a verdict in the
+sheet, see `tools/README.md`). Reading the page is still yours; the sheet is
+what stops the pass being skipped.
+
 * Nothing ships until every changed table has been **compared with the rendered page**.
   A changed shape that has not been read against its image is not shippable. Row counts
   are not evidence; "the gate passes" is not evidence.
