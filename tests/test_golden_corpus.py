@@ -246,6 +246,62 @@ _NEEDS_GOLDEN = pytest.mark.skipif(
 )
 
 
+def _require_golden_pdf(stem):
+    """The pinned book's path, failing rather than skipping when it is absent.
+
+    The books are tracked in this repository, so running the golden gate without
+    one means the checkout is broken (a sparse clone, a deleted file) rather than
+    that the test does not apply. Skipping is how the whole gate goes green
+    having compared nothing, so a missing book is a failure.
+    """
+    pdf_path = ROOT / f"{stem}.pdf"
+    if not pdf_path.is_file():
+        pytest.fail(
+            f"{pdf_path.name!r} is not present in the repository root, so the pinned "
+            "corpus cannot be verified. The books are tracked: restore it with "
+            f"`git checkout -- '{pdf_path.name}'`, or drop it from GOLDEN_BOOKS "
+            "in this module and say why."
+        )
+    return pdf_path
+
+
+def test_golden_books_are_all_present():
+    """Every pinned book is in the tree, checked without the golden env.
+
+    The byte comparison only runs under ``PDF2MD_GOLDEN=1``, and it fails (see
+    ``_require_golden_pdf``) when a book is missing rather than skipping. This
+    is the cheap half of the same guard: it runs in every matrix leg, so a
+    book deleted from the tree fails the ordinary test job too.
+    """
+    listing = subprocess.run(
+        ["git", "ls-files", "*.pdf"], cwd=ROOT, capture_output=True, text=True, check=False
+    )
+    tracked = (
+        {Path(name).stem for name in listing.stdout.splitlines() if name.strip()}
+        if listing.returncode == 0 and listing.stdout.strip()
+        else None
+    )
+    if tracked is None and not any(ROOT.glob("*.pdf")):
+        pytest.skip("no sample PDFs in this checkout (a tarball without the books)")
+    missing = [stem for stem in GOLDEN_BOOKS if not (ROOT / f"{stem}.pdf").is_file()]
+    assert not missing, f"pinned golden books are missing from the repository root: {missing}"
+    if tracked is not None:
+        untracked = [stem for stem in GOLDEN_BOOKS if stem not in tracked]
+        assert not untracked, (
+            f"golden books present but not tracked in git: {untracked} — the CI "
+            "checkout would not have them"
+        )
+
+
+def test_a_missing_golden_book_fails_instead_of_skipping():
+    """The guard can fail: an absent book raises, and says how to restore it."""
+    with pytest.raises(pytest.fail.Exception) as excinfo:
+        _require_golden_pdf("This Book Does Not Exist")
+    assert "git checkout --" in str(excinfo.value)
+    # And a book that is there returns its path, so the guard is not vacuous.
+    assert _require_golden_pdf(GOLDEN_BOOKS[0]).name == f"{GOLDEN_BOOKS[0]}.pdf"
+
+
 @_NEEDS_GOLDEN
 @pytest.mark.parametrize("stem", GOLDEN_BOOKS)
 def test_golden_book_matches_shipped_markdown(stem, pdfplumber_version):
@@ -255,9 +311,7 @@ def test_golden_book_matches_shipped_markdown(stem, pdfplumber_version):
     not regenerated (so md/ no longer describes this code), or it was
     regenerated and this book moved -- in which case read the diff.
     """
-    pdf_path = ROOT / f"{stem}.pdf"
-    if not pdf_path.is_file():
-        pytest.skip(f"{pdf_path.name} is not present in the repository root")
+    pdf_path = _require_golden_pdf(stem)
     shipped_path = MD_DIR / f"{stem}.md"
     if not shipped_path.is_file():
         pytest.fail(f"md/{shipped_path.name} is missing: the pinned corpus has no baseline for it")

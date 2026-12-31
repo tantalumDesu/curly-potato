@@ -25,6 +25,17 @@ again by re-conversion in `tests/test_golden_corpus.py`.
   covering every remaining flagged table rather than for size — and fails on any
   difference from `md/`, with the first differing lines in the message. CI runs
   it as a separate `golden-corpus` job, about five minutes.
+- **A missing pinned book fails the byte comparison instead of skipping it.**
+  The nine books are tracked in the repository, so a checkout without one is
+  broken rather than a checkout the test does not apply to. `pytest.skip` in
+  `test_golden_book_matches_shipped_markdown` would have let the whole
+  golden job go green having compared nothing; the absence is now a
+  `pytest.fail` naming the file and the `git checkout --` that restores it
+  (`_require_golden_pdf`). The guard can fail: `test_golden_books_are_all_present`
+  checks the nine are present and tracked in every matrix leg, and
+  `test_a_missing_golden_book_fails_instead_of_skipping` asserts the absent case
+  raises while the present case returns its path. The `golden-corpus` CI job
+  also fails if any skip is reported at all (`-rs` plus a grep on the summary).
 - **`PINNED_PDFPLUMBER`** records which pdfplumber release produced `md/`, so a
   dependency bump surfaces as "regenerate the corpus and read it" instead of
   looking like a regression in the readers.
