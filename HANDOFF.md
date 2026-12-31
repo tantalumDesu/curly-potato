@@ -97,6 +97,11 @@ python3 -m venv .venv
 .venv/bin/ruff check -q . && PDF2MD_GOLDEN=1 .venv/bin/python -m pytest -q tests/   # 301 pass
 ```
 
+* **The clone is shallow** (`.git/shallow` exists), so local graph arithmetic lies:
+  `git log origin/main..HEAD` listed all 53 branch commits as unmerged even though
+  `4f09e04`'s second parent *is* `e4acf40`. Check containment with the API
+  (`gh api "repos/{owner}/{repo}/commits?sha=main&per_page=3"`), and remember that
+  `HEAD` in `compare/main...HEAD` means the default branch, not your checkout.
 * One book takes ~50–90 s. Page-marked conversions need `workers=1` (the straddle
   stitcher is order-dependent). `convert_pdf` has no page-range option.
 * Scripts placed under `build/` need a `sys.path` insert to `import pdf2md`.
