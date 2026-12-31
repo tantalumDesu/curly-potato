@@ -36,7 +36,44 @@ python tools/scan_gfm_tables.py /tmp/new_m
 #    prose columns, so its damage shows up downstream as bogus table headers
 #    and glued rows; see the section on this tool below.
 python tools/audit_columns.py /path/to/pdfs --out /tmp/cols.tsv --workers 2
+
+# 8. Folio audit: which digits the page-number knockout strikes, split by
+#    whether the digit repeats a digit above/below it in the same slot (a table
+#    column) or stands alone (a real folio). Run it twice: FOLIO_GUARD=0 to see
+#    what the guard is buying, with it on to confirm nothing table-shaped is
+#    still being deleted.
+python tools/scan_folios.py books.txt --max-pages 120
+FOLIO_GUARD=0 python tools/scan_folios.py books.txt --max-pages 120
+
+# 9. Table inventory: how many tables each book emits and the shape of every
+#    one. This is the regression surface for any change to find_aligned_tables
+#    or group_columns - build it before and after, and diff. It says nothing
+#    about correctness; it says which pages to go look at.
+python tools/table_inventory.py build/old_m/*.md --json build/inv_old.json
+python tools/table_inventory.py build/new_m/*.md --json build/inv_new.json
+
+# 10. Pixel audit: render the page and ask it. ink_in_void says a cell the
+#     markdown prints empty has text on the page; unemitted_grid says the page
+#     prints rows that break into the same columns somewhere no emitted table
+#     covers. Flags are hints - open the page before believing one.
+python tools/audit_pixels.py "Player's Handbook.pdf" --pages 20-40
 ```
+
+### Reading the pixel audit
+
+`ink_in_void` finds phantom columns as well as lost values, and the two look
+identical in a flag line. *Player's Handbook* p39 (a monk class-skill table)
+reports a dozen; the crop shows `Climb 4 Str -6` printed in four columns while
+the markdown emits six, with `Climb` in column 0, an empty column 1, `4` in
+column 2 and `Str` in column 3. Nothing is lost - the grid is wrong. p22's two
+flags are the same story on a header row that wraps to two lines. So read a
+cluster of `ink_in_void` on *alternating* columns as "the detector invented a
+column", and one on a single column of a numeric table as a possible loss.
+`unemitted_grid` has no such ambiguity: *Player's Handbook* p31 reports 20 and
+22 rows breaking at x 148 and x 62 spanning top 389-698, beside one emitted
+table - the left half of Table 3-6, which the page prints as a grid and the
+converter drops. 89 flags over the first 40 pages of the PHB, 26 of them
+`unemitted_grid`.
 
 Build the OLD side from the previous commit in a worktree, so it is the same
 toolchain rather than whatever is installed:
