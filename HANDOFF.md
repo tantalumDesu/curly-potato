@@ -59,6 +59,26 @@ what stops the pass being skipped.
 
 ## Ground truth already read (do not re-derive)
 
+**Three corrections to this table, found by scoring it with
+`tests/shape_expectations.json` (see `tools/shape_score.py`):**
+
+* `DMG 320` is a **printed folio**; the PDF page index is **314** (the *List of
+  Numbered Tables* page). Its index text is emitted as a 3-column table of 51
+  rows plus a 2-column one — not the "52×3 pseudo-table" this table said.
+  Every other row here is a PDF index.
+* `PHB 325` is **not `ok`**. The flag leaves the page alone, but the page prints
+  two 4-column skill tables (half-elf and half-orc starting packages) and both
+  builds read them as prose. "Unchanged by this flag" was recorded as "fine".
+* `DMG 317` prints **four** sections — `Low Population` (13 rows), `Average
+  Population` (11), `High Population` (17), `Special` (6) — not three, and the
+  table is 18 columns wide across them. The seam build's 57-row grid is close to
+  right in row count (56 data + header) but the header keeps only the left 8
+  labels (`Pal` … `War` lost) and the sections weld together.
+
+Measured scores with the tables and options as they stand (pdfplumber 0.11.11):
+**default 1/9** (Savage Species p12 only), **`table_seam` 2/9** (adds PHB p31).
+DMG 317 is the page the section-pairing work has to flip.
+
 | Page | Printed | Shipped `md/` | With `table_seam=True` |
 |---|---|---|---|
 | PHB 31 | 16 cols × 20 rows, `Special` = `Turn or rebuke undead` once then blank | folded header, 10 cols | **exact** |

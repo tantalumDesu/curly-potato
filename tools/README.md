@@ -233,6 +233,45 @@ regularity bugs surfaced on the way and are fixed in `frames.py`: real tables om
 rules (a strict spacing spread discarded two of page 96's three blocks), and a
 region must be under the ink rather than merely touching it.
 
+## The shape oracle
+
+`shape_score.py` answers the question the corpus diff cannot: *is this build
+better?* Every heuristic trades pages against each other (the seam merge gains
+PHB page 31 and folds DMG page 317's right-half header), so "the diff moved 14
+tables" says nothing about direction.
+
+`tests/shape_expectations.json` holds the nine pages whose printed shape was
+read off a rendered page. The oracle scores a build against them: printed
+column count, the header labels, the number of tables a page prints. The score
+is a number that can rise and fall.
+
+```bash
+python tools/shape_score.py --pages                    # the default build
+python tools/shape_score.py --options table_seam=1 --pages
+python tools/shape_score.py --md build/candidate        # a pre-built marked corpus
+```
+
+Measured when the file was written (pdfplumber 0.11.11): the default build
+scores **1/9** and `table_seam` **2/9**. The seam build gets PHB p31's 16
+columns and header labels and DMG p317's 18 columns, but DMG p317 still misses
+because its right-half header labels (`Pal` … `War`) are lost - the blocker
+the handoff describes. When the section-pairing work lands, DMG p317 flips and
+`tests/test_shape_oracle.py` will fail until its two expected scores are
+tightened: that is the deliberate step, not a nuisance.
+
+Two things the oracle established that the handoff table does not carry:
+
+* **Its page numbers mix two systems.** `DMG 320` is the printed folio of PDF
+  page 314; the other rows are PDF page indices. Both are recorded in the
+  expectations file.
+* **A page a flag does not touch is not automatically correct.** The handoff
+  marks PHB 325 `ok` because `table_seam` leaves it alone, but the printed page
+  carries two 4-column skill tables and both builds read them as prose.
+
+A score is not proof: a cell can be in the wrong column while the shape is
+right. It says which pages to open with `tools/pagecheck.py`, not that the
+others are fine.
+
 ## The page-review gate
 
 `pagecheck.py` automates the mechanical half of the acceptance bar: *nothing
