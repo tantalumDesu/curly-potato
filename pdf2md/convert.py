@@ -1327,6 +1327,34 @@ def _heading_level(ratio: float) -> int:
     return 0
 
 
+def _in_digit_column(w, rows: dict, reach: Optional[float] = None) -> bool:
+    """True when ``w`` is one row of a printed column of numbers.
+
+    A page number stands alone in the footer band; nothing is printed directly
+    above or below it. A bare digit that repeats another bare digit of the same
+    type size at line pitch, in the same horizontal slot, is a table cell: books
+    run tables down close to the footer, and a cell number sits in exactly the
+    band a folio occupies. The PHB's Table 3-2 lost the last three "Class Skill
+    Max Ranks" values that way - 21, 22 and 23 were struck out as page numbers.
+    """
+    if not re.fullmatch(r"\d{1,4}", w.text.strip()):
+        return False
+    limit = reach if reach is not None else 2.2 * w.size + 4.0
+    mid = (w.top + w.bottom) / 2.0
+    span = int(limit / 2.0) + 1
+    for k in range(round(w.top / 2.0) - span, round(w.top / 2.0) + span + 1):
+        for o in rows.get(k, ()):
+            if o is w or abs(o.size - w.size) > 1.0:
+                continue
+            if not re.fullmatch(r"\d{1,4}", o.text.strip()):
+                continue
+            if min(w.x1, o.x1) - max(w.x0, o.x0) < 0.5:
+                continue
+            if 3.0 <= abs((o.top + o.bottom) / 2.0 - mid) <= limit:
+                return True
+    return False
+
+
 def _margin_number_sets(words: list, height: float) -> tuple[set, set]:
     """ids of bare page numbers in the top or bottom margin, in two tiers.
 
@@ -1354,6 +1382,10 @@ def _margin_number_sets(words: list, height: float) -> tuple[set, set]:
         if not re.fullmatch(r"\d{1,4}", w.text.strip()):
             continue
         if not (w.top > 0.85 * height or w.bottom < 0.06 * height):
+            continue
+        # Content first, decoration second: a digit that repeats a digit above or
+        # below it is a cell, whatever the band says (see _in_digit_column).
+        if _in_digit_column(w, rows):
             continue
         bucket = round(w.top / 2.0)
         peers = (

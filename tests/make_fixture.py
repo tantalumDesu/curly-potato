@@ -1499,3 +1499,38 @@ def build_class_grid_fixture(path) -> None:
     text(72, tail + 12, "the page, which must stay out of the table above it entirely.")
     c.showPage()
     c.save()
+
+
+def build_footer_table_fixture(path):
+    """A borderless table whose last rows run into the folio band (PHB p22).
+
+    The printed numbers 21/22/23 sit alone in their column, 30pt from the text
+    beside them, in the bottom tenth of the page: exactly what the page-number
+    knockout looks for. A real folio shares the page, in the outer margin.
+    """
+    _, height = A4
+    c = canvas.Canvas(str(path), pagesize=A4)
+    H = height
+
+    def text(x, top, s, size=9.5, font="Helvetica"):
+        c.setFont(font, size)
+        c.drawString(x, H - top, s)
+
+    text(72, 660, "Advancing in level grants the benefits summarised below.", 9.5)
+    rows = [
+        ("15th", "105,000", "18"),
+        ("16th", "120,000", "19"),
+        ("17th", "136,000", "20"),
+        ("18th", "153,000", "21"),
+        ("19th", "171,000", "22"),
+        ("20th", "190,000", "23"),
+    ]
+    for i, (lvl, xp, ranks) in enumerate(rows):
+        top = 730 + i * 10.2
+        text(72, top, lvl, 8)
+        text(150, top, xp, 8)
+        text(320, top, ranks, 8)
+    text(36, 812, "30", 8)  # the folio: alone, in the outer margin
+    c.showPage()
+    c.save()
+

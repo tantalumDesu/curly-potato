@@ -31,6 +31,64 @@ again by re-conversion in `tests/test_golden_corpus.py`.
 
 Fixed
 
+- **A table's own digits are no longer page numbers.** The folio knockout looked
+  for bare numbers in the bottom tenth of the page and deleted them. The PHB runs
+  Table 3-2 (Advancement, page 22) down to top 712.9 on a 792-point page, so its
+  last three "Class Skill Max Ranks" values lay in that band and were struck out:
+  the corpus shipped `| 18th | 153,000 |  | 10-1/2 | 7th | — |`, with the XP
+  column intact beside the hole. A digit that is one row of a printed column is
+  now kept — `_in_digit_column` finds another digit of the same type size,
+  horizontally overlapping, 3-22 points above or below, and content wins over the
+  band. Measured with `tools/scan_folios.py` over the first 120 pages of all 41
+  books: 1851 digits struck, none of them table digits; with the guard disabled,
+  the PHB's 21/22/23 return to the struck set. Rows 18th-20th now read
+  `| 18th | 153,000 | 21 | 10-1/2 | 7th | — |`.
+- **A word space is not a cell break.** The small-type table pass split a line
+  wherever two words were further apart than 0.45 of that line's own size. In
+  eight-point text that threshold is 3.6 points, which is exactly what the space
+  between two words measures, so any justified sentence in small type was six
+  segments and several stacked sentences were a grid. *Player's Handbook* page 20
+  emitted `3x7` out of three lines of prose about ship capacity. The tight gutter
+  is now floored at `MIN_TIGHT_GUTTER = 5.0` points — wider than a space in any
+  body face, narrower than the smallest real cell gutter, which measures 6.6
+  points on that same page's *actual* tables. The PHB loses one "table" (180 to
+  179) and the golden nine lose five; all six are one-row prose grids, verified
+  against the rendered page, and no real table was lost with them.
+- **Tests that read the page, not the row count.** `tests/test_page_truth.py`
+  asserts both fixes against the real books' extracted text — the digit stack on
+  page 22 in its own column, the invented `3x7` grid on page 20 — and each test
+  disables the guard it depends on and asserts the old, wrong behaviour is
+  reachable again. A test that cannot fail is decoration.
+
+Not fixed, measured
+
+- **`Player's Handbook` Table 3-6 (page 31) is still two tables.** The cleric's
+  advancement table prints 16 columns across the full page width, over the top of
+  both prose columns, so the elected gutter (226-295) cuts it in two: the left
+  half is 6 columns, the right half 10. Three changes were tried and measured
+  against the rendered page and the whole-book table inventory, and each one fails
+  somewhere else:
+  * the left half already dies inside `_aligned_table` on the guard that rejects a
+    column only one row uses, because `Special` is printed exactly once (`Turn or
+    rebuke undead`, 1st level, blank for 2nd-20th). Relaxing that guard merges the
+    page into one 15-column table and recovers the rows, but invents a 6-column
+    table on page 325 out of sidebar prose.
+  * clustering columns from segments that do not straddle a repeated start gives
+    the correct 16 columns for page 31 and fragments page 116's weapons table
+    (8 columns into 5 + 3) and page 25's barbarian table (6 into 2).
+  * `MAX_COLUMNS` is 12, so a 16-column grid is rejected outright; raising it was
+    not tested on its own.
+  * `layout.group_columns` can rejoin the two halves of a row the seam cut, but a
+    partial rejoin is worse than none: only the one row whose ink crosses the band
+    (1st level) becomes full-width, the two halves then disagree about which rows
+    are data, and the header and first row fall out of the table as prose.
+  What is left is a row-band rejoin gated on cell-run density, together with a
+  column ceiling of 16+, verified page by page rather than by inventory delta.
+- **Page 36** (druid companion lists) turns its `7th Level or Higher (Level -6)`
+  headings into single-cell rows and leaves the last entries' other cells blank.
+- **`Complete Divine` page 109** still emits the deity rowspan grid as three short
+  rows (Defect 1); the pixels say the cell text is one printed block.
+
 - **A table the page gutter cut in two no longer loses its merged cells.**
   *Player's Handbook* Table 1-1 (Ability Modifiers and Bonus Spells, page 8) prints
   one cell — `Can't cast spells tied to this ability` — across the ten spell

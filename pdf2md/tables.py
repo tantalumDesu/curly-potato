@@ -32,6 +32,7 @@ logger = logging.getLogger(__name__)
 LINES_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
 GUTTER_FACTOR = 1.2  # horizontal gap, in body font sizes, that separates two cells
 TIGHT_GUTTER_FACTOR = 0.45  # small-type tables: gap, in the line's own font size, between cells
+MIN_TIGHT_GUTTER = 5.0  # ...but never so tight that a word space becomes a cell break
 MAX_COLUMNS = 12
 MAX_CELL_WORDS = 6  # average words per non-empty cell allowed in a borderless table
 
@@ -492,7 +493,9 @@ def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[Ali
     # Second pass: small type only, with the gutter measured in each line's own size.
     small = [ln.size <= body - 0.5 for ln in lines]
     segs2 = [
-        _segments(ln, TIGHT_GUTTER_FACTOR * ln.size) if small[i] else segs[i]
+        _segments(ln, max(TIGHT_GUTTER_FACTOR * ln.size, MIN_TIGHT_GUTTER))
+        if small[i]
+        else segs[i]
         for i, ln in enumerate(lines)
     ]
     for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
