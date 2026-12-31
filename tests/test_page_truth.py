@@ -23,6 +23,7 @@ problem, which is decoration.
 """
 
 import os
+import re
 from pathlib import Path
 
 import pytest
@@ -225,15 +226,40 @@ def test_footer_table_fixture_fails_without_the_guard(tmp_path, monkeypatch):
 
 # The page-truth defects this round found but did not fix, recorded so a future
 # change can be checked against them rather than rediscovered from scratch.
-OPEN_DEFECTS = """
-p31 Table 3-6  the page gutter cuts the cleric's class table down the middle,
-               so the halves are two tables (6 and 10 columns) and the left
-               half dies outright to the "column used by one row" guard,
-               because `Special` is printed once. Needs the seam rejoin plus a
-               column count above MAX_COLUMNS; measured that both together
-               reach 16 columns but fragment p116's weapon tables instead.
-p36 druid      companion-list headings become rows (| 7th Level or Higher |  |)
-               and the last entries gain blank cells.
-CD p109        the deity table's rowspan grid emits as three short rows
-               (Defect 1) - cells split across the vertical centre of a row.
-"""
+@needs_phb
+def test_real_page_31_table_3_6_is_one_sixteen_column_table():
+    """The cleric's Table 3-6 prints 20 rows x 16 columns across the gutter.
+
+    The page's elected gutter (226-295) is right for its prose and wrong for
+    this table, which is printed full width over both columns. The halves are
+    reunited by the existing seam stitcher, which needed three things from this
+    round, each of which was the whole obstacle in turn:
+
+    * the left half survived the column-usage guard (`Special` is labelled and
+      then printed exactly once), so there were two halves to stitch at all;
+    * the wrapped header label `Base Attack Bonus`, printed as one segment
+      10.1pt wide past `Level`, no longer welds those two columns together;
+    * the row the seam cut in two, which begins with the lowercase word
+      `undead`, is read as a row instead of a wrapped tail of the label line.
+    """
+    md = convert_pdf(str(PHB), Options(page_markers=True, workers=1))
+    seg = re.search(r"<!-- page 31 -->\n(.*?)<!-- page 32 -->", md, re.S).group(1)
+    rows = [
+        [c.strip() for c in line.strip().strip("|").split("|")]
+        for line in seg.splitlines()
+        if line.startswith("|") and set(line) - set("|-: ")
+    ]
+    header = next(r for r in rows if "Level" in r)
+    assert len(header) == 16, f"{len(header)} columns, page prints 16: {header}"
+    assert header[:6] == ["Level", "Attack Bonus", "Save", "Save", "Save", "Special"]
+    assert header[6:] == ["0", "1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th"]
+    data = [r for r in rows[rows.index(header) + 1 :] if r[0].endswith(("st", "nd", "rd", "th"))]
+    expected = [f"{n}{s}" for n, s in [(1, "st"), (2, "nd"), (3, "rd")]]
+    expected += [f"{n}th" for n in range(4, 21)]
+    assert [r[0] for r in data][:20] == expected
+    assert len(data) == 20, f"{len(data)} rows, page prints 20"
+    special = [r[5] for r in data]
+    assert special[0] == "Turn or rebuke undead", special[0]
+    assert special[1:] == [""] * 19, f"Special printed on more rows than the 1st: {special}"
+    # 1st level's spell values, which the fold into the header used to delete.
+    assert data[0][6:9] == ["3", "1+1", "\u2014"], data[0][6:9]

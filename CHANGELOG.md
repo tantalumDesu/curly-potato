@@ -60,30 +60,43 @@ Fixed
   disables the guard it depends on and asserts the old, wrong behaviour is
   reachable again. A test that cannot fail is decoration.
 
+- **`Player's Handbook` Table 3-6 (page 31) is one 16-column table again.** The
+  page prints the cleric's advancement grid full width, over both prose columns,
+  so the elected gutter (226-295) cut it in two and the seam stitcher never had a
+  pair to work with. Three separate guards were each, in turn, the only obstacle;
+  all three were fixed at the table layer, so no page's reading order changed:
+  * a column the table labels and then prints once now counts its users over the
+    whole block, not just the rows shaped like the majority - `Special` carries
+    `Turn or rebuke undead` on the 1st level row and nothing on 2nd-20th. The
+    vouching row must be cell-shaped (at most three words, no comma, not a
+    lowercase continuation), which is what keeps sidebar prose on page 325 from
+    manufacturing columns;
+  * a wrapped header label no longer welds two columns together. `Base Attack
+    Bonus` is printed as one segment starting 10.1pt after `Level`, inside the
+    body gutter, and that span used to swallow the x62 start the 20 rows below it
+    repeat. The span is now truncated just short of a start the block repeats -
+    dropping it outright was tried and fragments the p116 weapons table from 8
+    columns into 5 + 3, because there the wide span genuinely is one cell;
+  * a line one cell deeper than the table's rows, whose cells sit on the starts
+    those rows repeat, is a row and not a wrapped tail. This is the case the
+    seam creates: the cut leaves `undead 3 1+1 - -` opening with a lowercase
+    word, and folding it into the label row cost 1st level its spell values and
+    misaligned the two halves by a row.
+
+  `tools/audit_pixels.py --pages 31` found the defect (`unemitted_grid`: 20 rows
+  breaking at x148 beside one emitted table) and `tests/test_page_truth.py` pins
+  the result against the real book: 16 columns, 20 rows, `Turn or rebuke undead`
+  in the first `Special` cell, blank after, and 1st level's cantrip count back.
+
+  *Not yet shipped to `md/`*: the same inventory reports six other *Player's
+  Handbook* grids that changed shape with this rule (p25, p72, p116, p123, p162,
+  p166, p325 - mostly one or two columns wider, and page 325's skill table split
+  in two). Those pages have to be read against their renders before the corpus
+  is rebuilt, so `md/` is deliberately left at the previous state and the golden
+  byte gate fails until that verification is done.
+
 Not fixed, measured
 
-- **`Player's Handbook` Table 3-6 (page 31) is still two tables.** The cleric's
-  advancement table prints 16 columns across the full page width, over the top of
-  both prose columns, so the elected gutter (226-295) cuts it in two: the left
-  half is 6 columns, the right half 10. Three changes were tried and measured
-  against the rendered page and the whole-book table inventory, and each one fails
-  somewhere else:
-  * the left half already dies inside `_aligned_table` on the guard that rejects a
-    column only one row uses, because `Special` is printed exactly once (`Turn or
-    rebuke undead`, 1st level, blank for 2nd-20th). Relaxing that guard merges the
-    page into one 15-column table and recovers the rows, but invents a 6-column
-    table on page 325 out of sidebar prose.
-  * clustering columns from segments that do not straddle a repeated start gives
-    the correct 16 columns for page 31 and fragments page 116's weapons table
-    (8 columns into 5 + 3) and page 25's barbarian table (6 into 2).
-  * `MAX_COLUMNS` is 12, so a 16-column grid is rejected outright; raising it was
-    not tested on its own.
-  * `layout.group_columns` can rejoin the two halves of a row the seam cut, but a
-    partial rejoin is worse than none: only the one row whose ink crosses the band
-    (1st level) becomes full-width, the two halves then disagree about which rows
-    are data, and the header and first row fall out of the table as prose.
-  What is left is a row-band rejoin gated on cell-run density, together with a
-  column ceiling of 16+, verified page by page rather than by inventory delta.
 - **Page 36** (druid companion lists) turns its `7th Level or Higher (Level -6)`
   headings into single-cell rows and leaves the last entries' other cells blank.
 - **`Complete Divine` page 109** still emits the deity rowspan grid as three short
