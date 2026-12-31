@@ -589,7 +589,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         note_refs: set = set()
         for grp in groups.values():
             for a in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames
+                [ln for ln in grp if id(ln) not in fused], body, p.frames, pr.gutter
             ):
                 near.append(a.table.bbox)
                 for cell in a.table.origins():
@@ -787,7 +787,7 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             # Fused two-stream lines cannot form a real table: their cells
             # mix both streams (see the virtual-gutter probe above).
             for res in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames
+                [ln for ln in grp if id(ln) not in fused], body, p.frames, pr.gutter
             ):
                 aligned.append((g, res))
     # A table wider than one column is found as two fragments, one per column;

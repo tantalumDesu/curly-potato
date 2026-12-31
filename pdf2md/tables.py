@@ -475,7 +475,9 @@ def _split_at_new_tables(blocks: list[list[int]], segs) -> list[list[int]]:
     return out
 
 
-def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[AlignedResult]:
+def find_aligned_tables(
+    lines: list[Line], body: float, frames=None, band: Optional[tuple[float, float]] = None
+) -> list[AlignedResult]:
     """Borderless tables: blocks of lines whose segments line up in columns.
 
     A second pass uses a tighter gutter on the lines the first pass did not claim.
@@ -486,7 +488,7 @@ def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[Ali
     claimed: set[int] = set()
     segs = [_segments(ln, GUTTER_FACTOR * body) for ln in lines]
     for block in _split_at_new_tables(_blocks(lines, segs), segs):
-        res = _aligned_table(lines, segs, block, body, frames)
+        res = _aligned_table(lines, segs, block, body, frames, band)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -502,7 +504,7 @@ def find_aligned_tables(lines: list[Line], body: float, frames=None) -> list[Ali
     for block in _split_at_new_tables(_blocks(lines, segs2), segs2):
         if any(i in claimed or not small[i] for i in block):
             continue
-        res = _aligned_table(lines, segs2, block, body, frames)
+        res = _aligned_table(lines, segs2, block, body, frames, band)
         if res is not None:
             results.append(res)
             claimed.update(i for i, ln in enumerate(lines) if id(ln) in res.line_ids)
@@ -774,7 +776,7 @@ def _is_continuation(
     return indented and unbalanced
 
 
-def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedResult]:
+def _aligned_table(lines, segs, block, body, frames=None, band=None) -> Optional[AlignedResult]:
     # Group lines into rows. A row starts at a new label; continuation lines
     # (wrapped labels) join the row above them.
     rows: list[list[int]] = []
@@ -793,6 +795,36 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
     # header, costing 1st level its values and misaligning the two halves of the
     # table by a row when they were stitched. Cells are short; a footnote is not,
     # so a long run of words is prose and stays foldable.
+    # Which of these lines reach into the band the page's columns were split at.
+    # A block that does has ink the corridor cut, so it is half of something wider
+    # than a column, and the two rules below - splitting a wrapped header label at
+    # a repeated start, and promoting a line deeper than the rows - are what put
+    # that table back together. A block that does NOT is a table set inside one
+    # column, where both rules only ever invent columns: measured on the
+    # Player's Handbook, applying them there took the attitude table on p72 from 7
+    # columns to 11, the armour check-penalty table from 9 to 10, the ship table
+    # from 8 to 9, and turned the sidebar prose beside the half-orc monk's skill
+    # list on p325 into two more columns of its table.
+    # How many of the block's lines reach into the band. A table the corridor cut in
+    # two has its rows crossing, consistently, because every row of it was printed
+    # across the seam; a lone crossing line is just a wide line - a spanning header
+    # label, or a wrapped tail - and its column pattern belongs to this block alone.
+    crossings = sum(
+        1 for i in block if lines[i].x1 > band[0] + 1.0 and lines[i].x0 < band[1] - 1.0
+    ) if band is not None else 0
+    seam = crossings >= 2
+    # ...and the block has to be one side of that cut, not something that already
+    # saw the whole page. A block reaching from before the band to past it was never
+    # split by the corridor: it is two tables printed side by side, or a block on a
+    # page whose columns the reader failed to separate at all. Its neighbours' cells
+    # are not its columns, and treating them as such widens the grid - the attitude
+    # table on page 72 (6 columns) and the influencing-attitudes table beside it (3)
+    # came out as one 11-column table, and the half-orc monk's skill list on page 325
+    # gained its sidebar's prose as two of its columns.
+    if seam:
+        bx0 = min(lines[i].x0 for i in block)
+        bx1 = max(lines[i].x1 for i in block)
+        seam = not (bx0 < band[0] and bx1 > band[1])
     deep_lines: set[int] = set()
     shape = Counter(len(segs[i]) for i in block if len(segs[i]) >= 2)
     fullest = max(shape, key=lambda n: (shape[n], -n)) if shape else 0
@@ -815,7 +847,7 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
         if rows:
             prev_text = texts[rows[-1][-1]]
             indented = bool(segs[i]) and segs[i][0][0] > base + 4
-            deep = len(segs[i]) == fullest + 1 >= 3 and all(
+            deep = seam and len(segs[i]) == fullest + 1 >= 3 and all(
                 sum(
                     1
                     for w in lines[i].words
@@ -881,7 +913,9 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
             grouped[-1].append(x)
         else:
             grouped.append([x])
-    supported = [sum(b) / len(b) for b in grouped if len(b) >= min(6, max(3, len(block) // 3))]
+    supported = (
+        [sum(b) / len(b) for b in grouped if len(b) >= 3] if seam else []
+    )
     cut: list[tuple[float, float]] = []
     for ln, (x0, x1) in row_segs:
         edges = [
@@ -921,12 +955,21 @@ def _aligned_table(lines, segs, block, body, frames=None) -> Optional[AlignedRes
     # sentences about the monk's path).
     if len(data) >= 2:
         for c0, c1 in cols:
-            users = {
-                r
-                for r in range(len(rows))
-                if any(x0 <= c1 + 2 and x1 >= c0 - 2 for x0, x1 in segs[rows[r][0]])
-                and (r in data or _cell_shape(lines, rows[r], c0, c1, body))
-            }
+            if seam:
+                # See the note above: a column printed once is legitimate on the
+                # half of a page-width table (`Special`), and only there.
+                users = {
+                    r
+                    for r in range(len(rows))
+                    if any(x0 <= c1 + 2 and x1 >= c0 - 2 for x0, x1 in segs[rows[r][0]])
+                    and (r in data or _cell_shape(lines, rows[r], c0, c1, body))
+                }
+            else:
+                users = {
+                    r
+                    for r in data
+                    if any(x0 <= c1 + 2 and x1 >= c0 - 2 for x0, x1 in segs[rows[r][0]])
+                }
             if len(users) < 2:
                 return None
 

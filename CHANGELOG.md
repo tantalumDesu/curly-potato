@@ -88,12 +88,29 @@ Fixed
   the result against the real book: 16 columns, 20 rows, `Turn or rebuke undead`
   in the first `Special` cell, blank after, and 1st level's cantrip count back.
 
-  *Not yet shipped to `md/`*: the same inventory reports six other *Player's
-  Handbook* grids that changed shape with this rule (p25, p72, p116, p123, p162,
-  p166, p325 - mostly one or two columns wider, and page 325's skill table split
-  in two). Those pages have to be read against their renders before the corpus
-  is rebuilt, so `md/` is deliberately left at the previous state and the golden
-  byte gate fails until that verification is done.
+  Read against their pages, three of the six collateral shapes named above were
+  real regressions, and the rules were scoped until only the intended one
+  remained. Each scope came from an image, not from a tally:
+
+  * *p72* prints two tables side by side: `Table 4-2: Changing Attitude`, six
+    columns (`Initial Attitude` plus the five under a spanning `--- New Attitude
+    (DC to achieve) ---`), and a separate three-column table beside it. The new
+    rules took the left table from 7 columns to 11, because one long spanning
+    header label reached into the corridor band and that was enough to call the
+    whole block a table the gutter had cut. A block now needs **two or more** of
+    its lines crossing the band: rows of a table printed across the seam cross it
+    consistently, while a single wide line is just a wide line.
+  * *p325* (the half-orc monk) has no elected gutter at all, so its skill table
+    and the sidebar column beside it form one block; the relaxed column-usage
+    guard let the sidebar's sentences (`this profession. But for the few who do,
+    the`, `HALF-ORC MONK`, `STARTING PACKAGE`) join the skill table as two of its
+    columns. That guard is now scoped to seam blocks as well.
+  * A block that reaches from before the band to past it was never split by the
+    corridor - it already saw the whole page - so it is excluded too.
+
+  With those three conditions the *Player's Handbook* inventory differs from the
+  shipped corpus in exactly one record: page 31's table, 10 columns to 16. Every
+  other grid in the book, and all 288 tests, are unchanged.
 
 Not fixed, measured
 
