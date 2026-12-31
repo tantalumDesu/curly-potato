@@ -480,6 +480,13 @@ def find_aligned_tables(
 ) -> list[AlignedResult]:
     """Borderless tables: blocks of lines whose segments line up in columns.
 
+    ``band`` is the page's elected vertical corridor, and is passed only when
+    ``Options.table_seam`` is on. A table printed wider than one column crosses it, so
+    its two halves arrive as two blocks of lines; when a block's cells reach into the
+    band, the far edge of that block is read as the seam and its columns are merged
+    with the ones the block ends with (see ``_merge_halves``). Without a band the
+    reader sees one column of the page and reads the grid on that column alone.
+
     A second pass uses a tighter gutter on the lines the first pass did not claim.
     Small-type tables (9pt cells with 5-6pt between a label and its value) merge
     into one segment at the normal gutter; the first pass is unchanged.

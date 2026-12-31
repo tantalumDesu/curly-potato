@@ -112,6 +112,24 @@ Fixed
   shipped corpus in exactly one record: page 31's table, 10 columns to 16. Every
   other grid in the book, and all 288 tests, are unchanged.
 
+  Run across the corpus, the same rules move five other books (3077 tables to 3076),
+  so the behaviour is opt-in as `Options(table_seam=True)` and the corpus is left as
+  it was - `Complete Divine` and the *Dungeon Master's Guide* re-convert byte-for-byte
+  identically with the flag off, which is the guarantee that matters while the rest of
+  those pages go unverified.
+
+  Reading the *Dungeon Master's Guide*'s Table 1-1 (page 317) against its page also
+  corrected a call made from the tally alone. That table prints **18 columns** -
+  `District Type, Pop., Bbn, Brd, Clr, Drd, Ftr, Mnk, Pal, Rgr, Rog, Sor, Wiz, Adp,
+  Ari, Com, Exp, War` - in three sections headed `Low Population`, `Average
+  Population` and `High Population`. The shipped corpus emitted only the right half:
+  10 columns with the correct labels and rows of bare numbers, no district names at
+  all. The merge recovers all 18 columns and every row, so it is closer to the page,
+  not further; what it gets wrong is the header (only the eight labels from the left
+  half survive, `Pal` through `War` vanish) and the section headings, which arrive as
+  data rows. That is the work the flag gates: keep both halves' header rows, and keep
+  a section heading a heading.
+
 Not fixed, measured
 
 - **Page 36** (druid companion lists) turns its `7th Level or Higher (Level -6)`

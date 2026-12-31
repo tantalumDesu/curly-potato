@@ -85,6 +85,12 @@ class Options:
     # Consult the rules and bars a page draws when it draws them: a line above
     # the box the printer started below it is a title, not a header row.
     table_frames: bool = False
+    # Rebuild a table that the page's inner margin cut in two. Reads the far edge of
+    # a block as the seam, joins the halves into one grid, and lets a cell that spans
+    # the seam stand for the whole grid width. Off by default: it recovers wide
+    # two-column tables such as the class tables in the *Player's Handbook*, and the
+    # merge is not yet sound where the two halves do not share their row geometry.
+    table_seam: bool = False
     workers: Optional[int] = None  # extraction processes; None = auto, 1 = serial
 
     def __post_init__(self) -> None:
@@ -589,7 +595,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
         note_refs: set = set()
         for grp in groups.values():
             for a in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames, pr.gutter
+                [ln for ln in grp if id(ln) not in fused],
+                body,
+                p.frames,
+                pr.gutter if opts.table_seam else None,
             ):
                 near.append(a.table.bbox)
                 for cell in a.table.origins():
@@ -787,7 +796,10 @@ def _layout_page(pr: _Prep, opts: Options, extra, matrix_blocks=(), strip_blocks
             # Fused two-stream lines cannot form a real table: their cells
             # mix both streams (see the virtual-gutter probe above).
             for res in find_aligned_tables(
-                [ln for ln in grp if id(ln) not in fused], body, p.frames, pr.gutter
+                [ln for ln in grp if id(ln) not in fused],
+                body,
+                p.frames,
+                pr.gutter if opts.table_seam else None,
             ):
                 aligned.append((g, res))
     # A table wider than one column is found as two fragments, one per column;

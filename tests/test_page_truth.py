@@ -242,7 +242,7 @@ def test_real_page_31_table_3_6_is_one_sixteen_column_table():
     * the row the seam cut in two, which begins with the lowercase word
       `undead`, is read as a row instead of a wrapped tail of the label line.
     """
-    md = convert_pdf(str(PHB), Options(page_markers=True, workers=1))
+    md = convert_pdf(str(PHB), Options(page_markers=True, workers=1, table_seam=True))
     seg = re.search(r"<!-- page 31 -->\n(.*?)<!-- page 32 -->", md, re.S).group(1)
     rows = [
         [c.strip() for c in line.strip().strip("|").split("|")]
@@ -263,3 +263,37 @@ def test_real_page_31_table_3_6_is_one_sixteen_column_table():
     assert special[1:] == [""] * 19, f"Special printed on more rows than the 1st: {special}"
     # 1st level's spell values, which the fold into the header used to delete.
     assert data[0][6:9] == ["3", "1+1", "\u2014"], data[0][6:9]
+
+
+
+@needs_phb
+def test_real_page_31_widening_is_opt_in():
+    """With ``table_seam`` off - the default - page 31 is still the broken grid.
+
+    This test exists to be deleted. It pins the behaviour the shipped corpus was
+    built on, so that turning the merge into a default is a deliberate act with a
+    failing test to prove someone thought about it, not a side effect.
+
+    The merge is off because it is not uniformly better. Table 1-1 in the *Dungeon
+    Master's Guide* (page 317) prints full width, 18 columns by 57 rows across three
+    sections, and merging does recover the `District Type` names that the half-tables
+    throw away - but its header row keeps only the eight labels from the left half, so
+    `Pal`, `Rgr`, `Sor`, `War` and the rest vanish, and the `Low / Average / High
+    Population` sections weld into one grid with nowhere to say which is which. A
+    better output on that page and a worse header on every table like it: the merge has
+    to keep both halves' header rows before it can be a default. Until then this page
+    keeps folding its header (`Level`, `Attack Bonus`, the spell levels) into a
+    fragment, which is what is asserted here.
+    """
+    md = convert_pdf(str(PHB), Options(page_markers=True, workers=1))
+    seg = re.search(r"<!-- page 31 -->\n(.*?)<!-- page 32 -->", md, re.S).group(1)
+    rows = [
+        [c.strip() for c in line.strip().strip("|").split("|")]
+        for line in seg.splitlines()
+        if line.startswith("|") and set(line) - set("|-: ")
+    ]
+    assert rows, "page 31 still emits grids"
+    widest = max(len(r) for r in rows)
+    assert not any("Level" in r for r in rows), "the header row is back; make the merge default"
+    assert widest == 10, f"{widest} columns, not the half-grid the corpus was built on"
+    assert rows[0][0].startswith("0<br>"), f"folded header fragment expected, got {rows[0][:3]}"
