@@ -201,15 +201,14 @@ def test_the_default_build_scores_what_was_measured(conversions):
 
 
 @needs_books
-def test_the_seam_build_scores_no_better_than_the_default(conversions):
-    """The oracle's job on the blocked flag: the score, not a byte diff.
+def test_the_seam_build_scores_better_than_the_default(conversions):
+    """The oracle's job on the flagged build: the score, not a byte diff.
 
-    Measured: `table_seam` brings PHB 31's 16 columns and its header labels
-    (a match) but leaves DMG 317's 18-column grid with the left half's header
-    only, so that page still misses. The overall score is therefore the same as
-    the default build's. The moment the section-pairing work lands, DMG 317
-    should start matching and this number should rise - and this test should
-    be tightened to the new score, deliberately.
+    `table_seam` brings PHB 31 its 16 columns and header labels and, once the
+    stitcher splits a block at its repeated header rows and pairs each section
+    with its own right half, recovers DMG 317's four sections as well. The
+    score is 3/9 against the default build's 1/9. This test pins both numbers
+    so a regression in the seam path shows up as a lost ground-truth page.
     """
     default_hits, total = so.tally(so.score_build(conversions["default"]))
     seam_res = so.score_build(conversions["table_seam"])
@@ -224,15 +223,14 @@ def test_the_seam_build_scores_no_better_than_the_default(conversions):
     # work regressed the page it exists for.
     phb31 = next(r for r in seam_res if r["book"] == "Player's Handbook" and r["page"] == 31)
     assert phb31["ok"], f"table_seam no longer recovers PHB 31: {phb31['why']}"
-    # And DMG 317 must still miss: the grid has 18 columns but lost the right
-    # half's header labels. When the section-pairing work lands this flips, and
-    # the score rises to 3 - tighten these numbers deliberately at that point.
+    # DMG 317's four sections pair with their own right halves now: 18 columns,
+    # all 18 header labels, 13/11/17/6 data rows. The score rises from 2 to 3.
     dmg = next(r for r in seam_res
                if r["book"] == "Dungeon Master's Guide" and r["page"] == 317)
-    assert not dmg["ok"] and "header labels missing" in dmg["why"], dmg
-    assert (default_hits, seam_hits) == (1, 2), (
+    assert dmg["ok"], f"table_seam no longer recovers DMG 317: {dmg['why']}"
+    assert (default_hits, seam_hits) == (1, 3), (
         f"table_seam scores {seam_hits}/{total} against the default's "
-        f"{default_hits}/{total}; measured 2 against 1. If this changed, the "
-        f"section-pairing work landed (or something regressed): read the report "
-        f"and tighten this assertion deliberately.\n{report}"
+        f"{default_hits}/{total}; measured 3 against 1. If this changed, read the "
+        f"report and update shape_expectations.json (as_of) from the new "
+        f"measurements.\n{report}"
     )

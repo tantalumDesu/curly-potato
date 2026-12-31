@@ -71,20 +71,22 @@ what stops the pass being skipped.
   builds read them as prose. "Unchanged by this flag" was recorded as "fine".
 * `DMG 317` prints **four** sections — `Low Population` (13 rows), `Average
   Population` (11), `High Population` (17), `Special` (6) — not three, and the
-  table is 18 columns wide across them. The seam build's 57-row grid is close to
-  right in row count (56 data + header) but the header keeps only the left 8
-  labels (`Pal` … `War` lost) and the sections weld together.
+  table is 18 columns wide across them. The seam build now reads it as four
+  sections of 18 columns each, with the right-half labels (`Pal` … `War`) and
+  the `Total` printed over `Pop.` kept.
 
 Measured scores with the tables and options as they stand (pdfplumber 0.11.11):
-**default 1/9** (Savage Species p12 only), **`table_seam` 2/9** (adds PHB p31).
-DMG 317 is the page the section-pairing work has to flip.
+**default 1/9** (Savage Species p12 only), **`table_seam` 3/9** (adds PHB p31
+and DMG 317). The stitcher splits a block at its repeated header rows and pairs
+each section with its own right half, so DMG 317's four sections come out as
+four 18-column tables with their captions and `Total<br>Pop.`.
 
 | Page | Printed | Shipped `md/` | With `table_seam=True` |
 |---|---|---|---|
 | PHB 31 | 16 cols × 20 rows, `Special` = `Turn or rebuke undead` once then blank | folded header, 10 cols | **exact** |
 | PHB 72 | two tables: 6 cols (spanning `— New Attitude (DC to achieve) —`) + a separate 3-col table | 7 cols | 11 cols (welds both) |
 | PHB 325 | skill table beside a sidebar column; page elects **no** gutter | ok | sidebar prose becomes 2 columns |
-| DMG 317 | 18 cols in 3 sections; right half only in `md/`, no district names at all | 10-col right half | 57×18, 39 rows of blanks |
+| DMG 317 | 18 cols in 4 sections; right half only in `md/`, no district names at all | 10-col right half | four 18-col tables (13/11/17/6 rows), captions + all 18 header labels, **exact** |
 | DMG 320 | index text in 4 columns — not a table | 52×3 pseudo-table | 57×3 pseudo-table |
 | Complete Divine 21 | Table 2-2: **7** cols × 10 rows | 6 cols (loses `Spells per Day`) | 10 cols |
 | Savage Species 12 | Table 2-2: 6 cols × 27 rows | ok on that page | changes land on the monster-class tables (54×20 → 46×11) |

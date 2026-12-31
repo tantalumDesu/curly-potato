@@ -1315,6 +1315,228 @@ def render_table(tb: TableBlock, resolve: Callable[[str], Optional[str]]) -> str
 STITCH_MIN_ROWS = 3  # fewest rows for two fragments to be halves of one table
 STITCH_ROW_TOL = 2.0  # how far a half's row baseline may sit from its twin's
 STITCH_BAND_EPS = 1.0  # points by which a half's ink must intrude on the gutter
+TOTAL_LABEL_RE = re.compile(r"^total\b", re.I)  # the `Total` set over `Pop.`
+
+
+def _section_starts(tb: TableBlock) -> list[tuple[int, int, str]]:
+    """Rows where a table starts over, as ``(start, header_row, title)`` triples.
+
+    The DMG's Table 1-1 prints one grid in four sections, each headed by the
+    section's name and the column labels again, with the total row under the
+    population column. The reader gets one 57-row grid for the left half and
+    one 10-column grid per section for the right half, so the stitcher has to
+    pair four sections, not one table.
+
+    A section starts where the first row's cells repeat. The single-label rows
+    printed between two sections (the section's name, and the `Total` set over
+    the population column) belong to the section below them, not to the one
+    that ended, so they are taken as that section's title rows and never left
+    as orphan rows of the grid above.
+
+    The label rows and the `Total` row have the same shape - one filled cell -
+    so a section's own last row must not look like a label to fold.
+    """
+    texts = [tuple(_plain(c).strip() if c is not None else "" for c in row) for row in tb.grid]
+    if not texts or not any(texts[0]):
+        return [(0, 0, "")]
+    header = texts[0]
+    # A row only counts as a repeated header if it could be one: a run of short
+    # labels filling most of the columns. A data row that happens to repeat
+    # (two identical entries in the same table) has long cells or empty ones and
+    # must not cut the table in two - measured on the Rules Compendium and the
+    # 3.5 Update Booklet, where splitting on a repeated data row emitted one
+    # row twice and invented a one-row HTML table.
+    def is_header_like(row) -> bool:
+        filled = [t for t in row if t]
+        if len(filled) < max(2, len(row) // 2):
+            return False
+        return all(len(t.split()) <= 2 for t in filled)
+
+    if not is_header_like(header):
+        return [(0, 0, "")]
+    repeats = [r for r in range(len(texts)) if texts[r] == header]
+    # A section must hold at least one row of its own; two adjacent repeats are
+    # one header printed twice, not two sections.
+    repeats = [
+        r for i, r in enumerate(repeats) if i == 0 or r - repeats[i - 1] > 1
+    ]
+    if len(repeats) < 2:
+        return [(0, 0, "")]
+    out: list[tuple[int, int, str]] = []
+    prev_end = 0
+    for k, hdr in enumerate(repeats):
+        start = hdr
+        title = ""
+        if k > 0:
+            while start > prev_end:
+                filled = [t for t in texts[start - 1] if t]
+                if len(filled) == 1:
+                    start -= 1
+                else:
+                    break
+            title = " ".join(
+                t
+                for r in range(start, hdr)
+                for t in texts[r]
+                if t and not TOTAL_LABEL_RE.match(t)
+            ).strip()
+        out.append((start, hdr, title))
+        prev_end = start + 1
+    return out
+
+
+def _fold_over_header(
+    tb: TableBlock, over: list[tuple[tuple, list]]
+) -> tuple[TableBlock, set[int]]:
+    """Fold the labels printed above a header row into the columns they name.
+
+    The DMG sets `Total` over `Pop.`, so that column's label is "Total Pop.".
+    A label is folded into the header cell it sits inside, its printed lines
+    kept whole so `Total<br>Pop.` renders as the two lines the page shows.
+
+    A label over the row-label column is the section's title, not a column
+    name: a table's first column is headed by its own name, and the section
+    title is the caption above the grid. Those labels are left alone and their
+    lines returned so the caller can use them as the caption.
+
+    ``over`` holds ``(bbox, lines)`` for each label: the grid's label rows, or a
+    stray line above the block that the detector never claimed.
+    """
+    if not over or not tb.grid:
+        return tb, set()
+    head = tb.grid[0]
+    left = set()
+    for bbox, lines in over:
+        text = " ".join(w.text for ln in lines for w in ln.words).strip()
+        if not text or len(text.split()) > 2:
+            continue
+        for c, hcell in enumerate(head):
+            if hcell is None or hcell.empty:
+                continue
+            if not (bbox[0] >= hcell.bbox[0] - 2 and bbox[2] <= hcell.bbox[2] + 2):
+                continue
+            if c == 0:
+                # Over the row-label column: the section's title, which is the
+                # caption above the grid rather than a column name.
+                left.update(id(ln) for ln in lines)
+            else:
+                hcell.lines = [*lines, *[ln for ln in hcell.lines if ln.words]]
+            break
+    return tb, left
+
+
+def _stray_labels(lines, tb: TableBlock, body: float) -> list[tuple[tuple, list]]:
+    """One- or two-word lines left above a block: its caption and super-header.
+
+    The DMG prints the first section's name and `Total` above its grid, and the
+    block detector - which keeps only runs of two-segment rows - leaves them
+    out. They are the section's caption and the label over the population
+    column, so they are read back from the page rather than emitted as stray
+    paragraphs above the table.
+    """
+    if not lines:
+        return []
+    top = tb.bbox[1]
+    out = []
+    for ln in lines:
+        if not ln.words or ln.top >= top:
+            continue
+        if top - ln.bottom > 2.6 * body:
+            continue
+        if ln.x0 < tb.bbox[0] - 4.0 or ln.x1 > tb.bbox[2] + 4.0:
+            continue
+        if len(ln.words) > 2:
+            continue  # the table's numbered caption, a heading of its own
+        if BAND_PUNCT_RE.search(" ".join(w.text for w in ln.words)):
+            continue
+        out.append(((ln.x0, ln.top, ln.x1, ln.bottom), [ln]))
+    out.sort(key=lambda item: item[0][1])
+    return out
+
+
+def _section_block(
+    tb: TableBlock, start: int, header: int, extra: list[tuple[tuple, list]] = ()
+) -> tuple[TableBlock, str, set[int]]:
+    """A section of ``tb`` as a table of its own, with the header on top.
+
+    The section's label rows (its name, and the `Total` over the population
+    column) sit above the repeated header in the grid. They are not rows of the
+    grid: a table's first row is its header, and leaving a label there would
+    make the section's first line a one-cell row where the header belongs.
+
+    Returns the section, the title found among its labels (if any), and the
+    ids of the stray lines the section took in.
+    """
+    hi = header - start
+    over = [
+        (c.bbox, c.lines)
+        for row in tb.grid[start:header]
+        for c in row
+        if c is not None and not c.empty
+    ]
+    over = [*list(extra), *over]
+    rows = tb.grid[start + hi :]
+    grid = [
+        [replace(c, row=i) if c is not None else None for c in row]
+        for i, row in enumerate(rows)
+    ]
+    cells = [c for row in grid for c in row if c is not None]
+    bbox = tb.bbox
+    if cells:
+        bbox = (
+            tb.bbox[0],
+            min(c.bbox[1] for c in cells),
+            tb.bbox[2],
+            max(c.bbox[3] for c in cells),
+        )
+    section = TableBlock(
+        bbox=bbox, detector=tb.detector, grid=grid, has_header=tb.has_header
+    )
+    folded, left = _fold_over_header(section, over)
+    title = " ".join(
+        " ".join(w.text for w in ln.words)
+        for _bbox, lines in over
+        for ln in lines
+        if id(ln) in left
+    ).strip()
+    taken = {
+        id(ln)
+        for _bbox, lines in extra
+        for ln in lines
+    }
+    return folded, title, taken
+
+
+def _split_sections(
+    tb: TableBlock, lines=(), body: float = 9.0
+) -> list[tuple[str, TableBlock, set[int]]]:
+    """``tb`` split at its repeated header rows, each piece with its own title.
+
+    The first section's name and super-header are printed above the block, so
+    they arrive as lines the detector never claimed; they are taken in here and
+    the title is returned for the caller to use as the section's caption. The
+    third element of each entry is the ids of those stray lines, so the caller
+    can mark them consumed instead of emitting them again.
+    """
+    starts = _section_starts(tb)
+    if len(starts) < 2:
+        return [("", tb, set())]
+    stray = _stray_labels(lines, tb, body)
+    out: list[tuple[str, TableBlock, set[int]]] = []
+    for k, (start, header, title) in enumerate(starts):
+        end = starts[k + 1][0] if k + 1 < len(starts) else len(tb.grid)
+        piece = tb
+        if end < len(tb.grid):
+            piece = TableBlock(
+                bbox=tb.bbox,
+                detector=tb.detector,
+                grid=tb.grid[:end],
+                has_header=tb.has_header,
+            )
+        extra = stray if k == 0 else []
+        section, found, taken = _section_block(piece, start, header, extra)
+        out.append((title or found, section, taken))
+    return out
 
 
 def _row_tops(tb: TableBlock) -> list[float]:
@@ -1412,37 +1634,103 @@ def stitch_straddle_halves(found, gutter, lines=(), body=9.0):
     for i, (ga, a) in enumerate(found):
         if i in taken:
             continue
-        cands = []
-        for j, (gb, b) in enumerate(found):
-            if j == i or j in taken:
-                continue
-            if gutter is None or not _straddles(ga, a.table, gb, b.table, *gutter):
-                continue
-            cands.append((-_shared_baselines(a.table, b.table), j))
-        merged = None
-        # Candidates in order of how many row baselines they share: the best match
-        # that is actually a half of this table wins, so a fragment that is merely
-        # tall enough to reach the band does not consume the real continuation.
-        if not cands:
-            out.append((ga, a))
+        # A table printed in sections (the DMG's Table 1-1: one grid per
+        # district population band, each headed again) arrives as a left block
+        # holding every section and one right block per section. Split before
+        # pairing: without the split only the tallest right fragment pairs, and
+        # the others are emitted a second time beside the merged grid.
+        #
+        # Only a block that has a right half to pair with is split. A table that
+        # repeats its header down a page and has no twin beside it - the DMG's
+        # trap and scroll tables, the playing-card grid - is one table, and
+        # splitting it would emit a caption per page-quire of rows for nothing.
+        sections = _split_sections(a.table, lines, body)
+        if len(sections) > 1 and _sections_pair_distinctly(
+            ga, sections, found, gutter, taken, skip=i
+        ):
+            pieces = []
+            for title, piece, taken_ids in sections:
+                ids = a.line_ids | taken_ids
+                res = _stitch_one(ga, AlignedResult(piece, ids), found, gutter,
+                                  lines, body, taken, moved, skip=i)
+                if res is None:
+                    # No right half pairs with this section: keep the section on
+                    # its own rather than dropping it from the page.
+                    res = AlignedResult(piece, ids)
+                if title:
+                    res = AlignedResult(res.table, res.line_ids,
+                                        caption=_join_caption(title, res.caption))
+                pieces.append((ga, res))
+            out.extend(pieces)
             continue
-        mid = (gutter[0] + gutter[1]) / 2.0
-        for _shared, j in sorted(cands):
-            gb, b = found[j]
-            left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
-            bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
-            merged = _merge_halves(ga, left, right, bands)
-            if merged is None:
-                continue
-            for ln in bands:
-                moved.add(id(ln))
-            taken.update({i, j})
-            break
+        merged = _stitch_one(ga, a, found, gutter, lines, body, taken, moved, skip=i)
         if merged is None:
             out.append((ga, a))
             continue
         out.append((ga, merged))
     return out, moved
+
+
+def _join_caption(title: str, caption: str) -> str:
+    """The section's title above any header band the halves already carried."""
+    return "\n\n".join(t for t in (title, caption) if t)
+
+
+def _sections_pair_distinctly(ga, sections, found, gutter, taken, skip=None) -> bool:
+    """Does each section pair with a right half of its own?
+
+    A table printed in sections across the gutter (DMG Table 1-1) has one right
+    fragment per section, and each section shares baselines with its own. A
+    table that merely repeats its header on a continued page has at most one
+    right neighbour, and every section competes for it - the DMG's scroll tables
+    on page 239, where splitting sent two sections after the same fragment.
+    Split only when the sections map one-to-one onto right halves.
+    """
+    if gutter is None:
+        return False
+    owners: list[int] = []
+    for _title, piece, _ids in sections:
+        best = None
+        for j, (gb, b) in enumerate(found):
+            if j == skip or j in taken:
+                continue
+            if not _straddles(ga, piece, gb, b.table, *gutter):
+                continue
+            shared = _shared_baselines(piece, b.table)
+            if best is None or shared > best[0]:
+                best = (shared, j)
+        if best is not None:
+            owners.append(best[1])
+    return len(owners) >= 2 and len(set(owners)) == len(owners)
+
+
+def _stitch_one(ga, a, found, gutter, lines, body, taken, moved, skip=None):
+    """Pair one left fragment (or section) with its right half, or None."""
+    cands = []
+    for j, (gb, b) in enumerate(found):
+        if j == skip or j in taken:
+            continue
+        if gutter is None or not _straddles(ga, a.table, gb, b.table, *gutter):
+            continue
+        cands.append((-_shared_baselines(a.table, b.table), j))
+    # Candidates in order of how many row baselines they share: the best match
+    # that is actually a half of this table wins, so a fragment that is merely
+    # tall enough to reach the band does not consume the real continuation.
+    if not cands:
+        return None
+    mid = (gutter[0] + gutter[1]) / 2.0
+    for _shared, j in sorted(cands):
+        gb, b = found[j]
+        left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
+        bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
+        merged = _merge_halves(ga, left, right, bands)
+        if merged is None:
+            continue
+        for ln in bands:
+            moved.add(id(ln))
+        taken.update({skip, j})
+        return merged
+    return None
 
 
 VALUEISH_RE = re.compile(r"^[\d\u2014\u2013+\-/.,]+$")
