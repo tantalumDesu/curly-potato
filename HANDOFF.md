@@ -1,7 +1,12 @@
 # Handoff — table fidelity work
 
-Branch `arena/f520c4c4-curly-potato`, head `e4acf40`. **PR #25 is merged** into `main`
-(`4f09e04`), so this branch has no open PR; new work needs a new one.
+Branch `arena/f520c4c4-curly-potato`, head `199c93c`. **PR #25 is merged** into `main`
+(`4f09e04`), so this branch has no open PR; new work needs a new one. The only commit on
+the branch that `main` lacks is this handoff note — everything below describes code that
+is already in `main`.
+
+Arena's branch banner may still read `pr_open` for this session; `gh pr view 25` says
+`MERGED`. Trust GitHub.
 
 ## State, in one paragraph
 
