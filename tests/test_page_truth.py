@@ -297,3 +297,58 @@ def test_real_page_31_widening_is_opt_in():
     assert not any("Level" in r for r in rows), "the header row is back; make the merge default"
     assert widest == 10, f"{widest} columns, not the half-grid the corpus was built on"
     assert rows[0][0].startswith("0<br>"), f"folded header fragment expected, got {rows[0][:3]}"
+
+
+# Slice 5: a table printed in sections across the page's gutter. The DMG's
+# Table 1-1 prints one grid in four population sections, each with its own
+# title, its own header row and its own `Total` over `Pop.`. The left half
+# arrives as one 57-row grid and each right half arrives on its own, so the
+# stitcher has to split the left half at the repeated header rows and pair each
+# section with its own right half - not pair the whole block with whichever
+# right fragment shares the most baselines.
+DMG = ROOT / "Dungeon Master's Guide.pdf"
+
+needs_dmg = pytest.mark.skipif(
+    not DMG.exists() or not os.environ.get("PDF2MD_GOLDEN"),
+    reason="needs the real book; run with PDF2MD_GOLDEN=1 pytest",
+)
+
+
+@needs_dmg
+def test_real_page_317_district_types_are_four_stacked_eighteen_column_tables():
+    """Every section of Table 1-1 keeps its own caption, header and right half."""
+    md = convert_pdf(str(DMG), Options(page_markers=True, workers=1, table_seam=True))
+    seg = re.search(r"<!-- page 317 -->\n(.*?)<!-- page 318 -->", md, re.S).group(1)
+    blocks, cur = [], []
+    for line in seg.splitlines():
+        if line.startswith("|"):
+            cur.append(line)
+        elif cur:
+            blocks.append(cur)
+            cur = []
+    if cur:
+        blocks.append(cur)
+
+    grids = []
+    for block in blocks:
+        rows = [[c.strip() for c in line.strip().strip("|").split("|")] for line in block]
+        if rows and set(rows[1][0]) <= set("-: "):
+            data = [r for r in rows[2:] if any(r)]
+            grids.append((rows[0], data))
+
+    assert len(grids) == 4, f"page prints four sections, got {len(grids)}"
+    assert [len(h) for h, _ in grids] == [18, 18, 18, 18]
+    assert [len(d) for _, d in grids] == [13, 11, 17, 6], (
+        "row counts must match the printed sections: Low 13, Average 11, "
+        "High 17, Special 6"
+    )
+    for header, _ in grids:
+        assert header[0] == "District Type"
+        assert header[1] == "Total<br>Pop."
+        assert header[-10:] == ["Pal", "Rgr", "Rog", "Sor", "Wiz",
+                                "Adp", "Ari", "Com", "Exp", "War"]
+    # The four captions are above the tables, each naming its own section.
+    for title in ("Low Population", "Average Population", "High Population", "Special"):
+        assert title in seg, f"section caption {title!r} lost"
+    # The printed district names are kept (the default build loses them).
+    assert "Civic district" in seg and "Civic district, ruined" in seg

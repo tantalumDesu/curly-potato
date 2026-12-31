@@ -251,13 +251,14 @@ python tools/shape_score.py --options table_seam=1 --pages
 python tools/shape_score.py --md build/candidate        # a pre-built marked corpus
 ```
 
-Measured when the file was written (pdfplumber 0.11.11): the default build
-scores **1/9** and `table_seam` **2/9**. The seam build gets PHB p31's 16
-columns and header labels and DMG p317's 18 columns, but DMG p317 still misses
-because its right-half header labels (`Pal` … `War`) are lost - the blocker
-the handoff describes. When the section-pairing work lands, DMG p317 flips and
-`tests/test_shape_oracle.py` will fail until its two expected scores are
-tightened: that is the deliberate step, not a nuisance.
+Measured (pdfplumber 0.11.11): the default build scores **1/9** and `table_seam`
+**3/9**. The seam build gets PHB p31's 16 columns and header labels and DMG
+p317's four sections as four 18-column tables (13/11/17/6 data rows, all 18
+header labels, a caption per section). That last page flipped when the stitcher
+learned to split a block at its repeated header rows and pair each section with
+its own right half, as the oracle anticipated: `tests/test_shape_oracle.py`
+failed until its two expected scores were tightened, which is the deliberate
+step, not a nuisance.
 
 Two things the oracle established that the handoff table does not carry:
 

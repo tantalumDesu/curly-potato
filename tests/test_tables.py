@@ -433,3 +433,134 @@ def test_continuation_uses_repetition_to_spread_a_merged_value():
     assert _is_continuation("dex 13, con 14", "Abilities: Str 12,", True)
     # "etc. . . ." under a grid is the book saying the table continues.
     assert not _is_continuation("etc. . . .", "44–45 +17", True)
+
+
+# ------------------------------------------------- sectioned table halves
+
+def _sectioned_fixture():
+    """The DMG's Table 1-1 shape: one left half, four right halves.
+
+    Each section is headed again: its title, the `Total` set over the
+    population column, then the column labels. The left half arrives as one
+    grid with all four sections in it; each right half arrives on its own. The
+    two halves of a section share their printed row baselines.
+    """
+    cols_left = [75, 200, 236, 251, 270, 289, 308, 328]
+    cols_right = [352, 371, 391, 412, 431, 454, 475, 493, 516, 537]
+    titles = ["Low Population", "Average Population", "High Population", "Special"]
+    rows_per = [13, 11, 17, 6]
+
+    def cells(texts, xs):
+        return [(t, x, x + 10.0) for t, x in zip(texts, xs)]
+
+    left_rows = []
+    for k, (title, n) in enumerate(zip(titles, rows_per)):
+        if k:
+            left_rows.append([(title, 75, 180)] + [("", x, x) for x in cols_left[1:]])
+            left_rows.append([("", 75, 200), ("Total", 200, 236)]
+                             + [("", x, x) for x in cols_left[2:]])
+        left_rows.append(cells(
+            ["District Type", "Pop.", "Bbn", "Brd", "Clr", "Drd", "Ftr", "Mnk"], cols_left))
+        for i in range(n):
+            left_rows.append(cells(
+                [f"kind {k}-{i}", "350", "—", "2", "3", "—", "8", "—"], cols_left))
+
+    left = _tb(left_rows, top0=80.0, step=10.0)
+    left = TableBlock(bbox=(75, 80, 344, 80 + 57 * 10), detector="text", grid=left.grid)
+
+    # The header row of each section, in the left grid, sets the right half's
+    # printed top: the two halves of a section sit on the same baselines.
+    header_rows = [0, 16, 30, 50]
+    rights = []
+    for n, hdr in zip(rows_per, header_rows):
+        rrows = [cells(["Pal", "Rgr", "Rog", "Sor", "Wiz", "Adp", "Ari", "Com", "Exp", "War"],
+                       cols_right)]
+        for _i in range(n):
+            rrows.append(cells(["1", "—", "8", "2", "3", "2", "10", "232", "30", "48"],
+                               cols_right))
+        rights.append(_tb(rrows, top0=80.0 + hdr * 10.0, step=10.0))
+    return left, rights
+
+
+def test_sections_are_split_and_paired_with_their_own_halves():
+    """A table printed in sections pairs each section with its own right half."""
+    left, rights = _sectioned_fixture()
+    assert (left.ncols, left.nrows) == (8, 57)
+    assert [r.nrows for r in rights] == [14, 12, 18, 7]
+
+    found = [((0, 0), AlignedResult(left, {1}))]
+    found += [((0, 1), AlignedResult(r, {10 + i})) for i, r in enumerate(rights)]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+
+    assert len(out) == 4, f"expected four stitched sections, got {len(out)}"
+    shapes = [(r.table.ncols, r.table.nrows) for _, r in out]
+    assert shapes == [(18, 14), (18, 12), (18, 18), (18, 7)]
+    # Every section keeps its own caption and its own header row, and the
+    # right-hand labels are no longer lost.
+    assert [r.caption for _, r in out] == [
+        "", "Average Population", "High Population", "Special"]
+    for _g, r in out:
+        header = _cell_texts(r.table)[:18]
+        assert header[0] == "District Type"
+        assert header[-10:] == ["Pal", "Rgr", "Rog", "Sor", "Wiz",
+                                "Adp", "Ari", "Com", "Exp", "War"]
+
+
+def test_section_halves_are_not_emitted_twice():
+    """The right halves are consumed by the stitch, not emitted beside it."""
+    left, rights = _sectioned_fixture()
+    found = [((0, 0), AlignedResult(left, {1}))]
+    found += [((0, 1), AlignedResult(r, {10 + i})) for i, r in enumerate(rights)]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    assert all(r.table.ncols == 18 for _, r in out)
+    assert not any(r.table.ncols == 10 for _, r in out)
+
+
+def test_a_table_without_repeated_headers_is_not_split():
+    """A plain stitched table still pairs as one, not as sections."""
+    left = _tb([[("Score", 70, 90), ("Mod", 120, 150)],
+                [("1", 70, 78), ("–5", 120, 138)],
+                [("2–3", 70, 88), ("–4", 120, 138)],
+                [("4–5", 70, 88), ("–3", 120, 138)]])
+    left = TableBlock(bbox=(70, 80, 350, 120), detector="text", grid=left.grid)
+    right = _tb([[("4th", 340, 360), ("5th", 400, 420)],
+                 [("", 340, 360), ("—", 400, 420)],
+                 [("—", 340, 360), ("—", 400, 420)],
+                 [("—", 340, 360), ("—", 400, 420)]])
+    right = TableBlock(bbox=(340, 80, 420, 120), detector="text", grid=right.grid)
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, _moved = stitch_straddle_halves(found, GUTTER)
+    assert len(out) == 1
+    assert (out[0][1].table.nrows, out[0][1].table.ncols) == (4, 4)
+
+
+def test_a_repeated_header_with_one_right_half_is_not_split():
+    """A table that repeats its header on a continued page is one table.
+
+    Page 239 of the DMG prints two scroll tables side by side; the left one
+    repeats its header in the second half of the page. It has a right
+    neighbour, but only one, and both of its halves would compete for it. The
+    split is for a table printed in sections across the gutter, where each
+    section has a right half of its own.
+    """
+    left_rows = [
+        [("d%", 44, 60), ("Spell", 70, 120), ("Market Price", 130, 188)],
+    ]
+    for i in range(15):
+        left_rows.append([(f"{i:02d}", 44, 60), (f"spell {i}", 70, 120), ("25 gp", 130, 188)])
+    left_rows.append([("d%", 44, 60), ("Spell", 70, 120), ("Market Price", 130, 188)])
+    for i in range(15, 31):
+        left_rows.append([(f"{i:02d}", 44, 60), (f"spell {i}", 70, 120), ("25 gp", 130, 188)])
+    left = _tb(left_rows, top0=400.0, step=10.0)
+
+    right_rows = [[("d%", 210, 226), ("Spell", 240, 300), ("Market Price", 310, 380)]]
+    for i in range(32):
+        right_rows.append([(f"{i:02d}", 210, 226), (f"other {i}", 240, 300), ("25 gp", 310, 380)])
+    right = _tb(right_rows, top0=379.0, step=10.0)
+
+    found = [((0, 0), AlignedResult(left, {1})), ((0, 1), AlignedResult(right, {2}))]
+    out, _moved = stitch_straddle_halves(found, (187.0, 212.0))
+
+    # One stitched table - not two sections chasing the same right half.
+    assert len(out) == 1, f"expected one table, got {len(out)}"
+    assert out[0][1].table.ncols == 6

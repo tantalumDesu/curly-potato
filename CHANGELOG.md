@@ -362,6 +362,50 @@ Measured, and not shipped as a fix
 - `tools/scan_frames.py` opened each book once and was killed by pdfplumber's
   per-page object retention on the full corpus; it works in page batches now, the
   way `_extract_serial` does.
+- **The dead ends are tests now (`tests/test_dead_ends.py`).** `HANDOFF.md`
+  records seven measured rejections — the vertical-extent overlap ≥0.6 pairing
+  gate, the row-coverage ≥0.5 gate, promoting rows by segment count or
+  `>= fullest`, gating only the `deep` row promotion, grouping column starts in
+  line order, cutting a straddling span into touching pieces, and detecting
+  leader rules via `w.hidden` — but prose is not a safeguard: a refactor that
+  revives one of them fails nothing. Each is now an executable claim about the
+  converter's own functions: what the shipped code does with the input the
+  heuristic was tried on, plus, where the rejected rule can be revived with a
+  `monkeypatch` (`STRADDLE_PULL`), the wrong output it produced
+  (`["Level Base", "Fort", "Special"]` at pull 0, three columns for a four-column
+  table). Each test was shown to fail when its rule is mutated back in: making
+  the deep promotion `>= fullest` breaks the footnote test; making the column-use
+  guard unconditional breaks the band test; unsorting the start grouping breaks
+  the line-order test; re-adding the overlap or coverage gate to the stitcher
+  breaks both stitcher tests. A completeness test maps every `## Dead ends`
+  bullet in `HANDOFF.md` to its `test_dead_end_*` function by name, so a dead end
+  cannot be dropped from the handoff or left without a test. No converter
+  behaviour and no corpus changed.
+- **A table printed in sections is paired section by section
+  (`pdf2md/tables.py`).** The DMG's Table 1-1 (p317) prints one grid in four
+  population sections, each with its own title, its own header row and the
+  `Total` set over the `Pop.` column. The left half arrived as one 57-row grid
+  and each right half on its own, so the stitcher paired the whole block with
+  whichever right fragment shared the most baselines: only the High section
+  paired, the other three right halves were emitted a second time beside the
+  merged grid, and the header kept only the left eight labels. The stitcher now
+  splits a block at its repeated header rows, pairs each section with its own
+  right half, keeps each section's caption and folds the `Total` over `Pop.`
+  into the header cell as `Total<br>Pop.`. Measured on the page: four 18-column
+  tables of 13/11/17/6 data rows, all 18 header labels, the four captions
+  intact. The oracle scores `table_seam` **3/9** now (it was 2/9).
+  * The split is deliberately narrow: it fires only when the repeated rows look
+    like column labels, a section has at least one row of its own, and the
+    sections map one-to-one onto distinct right halves. A table that merely
+    repeats its header down a page and has no right neighbour - the DMG's trap
+    and scroll tables, the playing-card grid - is still one table; the first
+    version of the rule emitted a caption per page-quire of rows for nothing.
+    Both false positives it produced (Rules Compendium, 3.5 Update Booklet) and
+    a third on DMG p239 were caught by the golden corpus and are pinned by
+    `test_a_repeated_header_with_one_right_half_is_not_split`.
+  * The default (shipped) build is byte-identical: `md/` is untouched and
+    `tests/test_golden_corpus.py` passes all 16 checks. `table_seam` stays off
+    by default, as before.
 
 ## 0.2.2 - 2026-12-29
 

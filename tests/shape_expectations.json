@@ -26,9 +26,12 @@
     "(pdfplumber 0.11.11), so a move in either build shows in this file's diff.",
     "",
     "Measured when written: the default build scores 1/9 (Savage Species p12 only)",
-    "and table_seam scores 2/9 (that page plus PHB p31). The seam build's DMG p317",
-    "has the right 18 columns but still misses on the lost right-half header",
-    "labels - the blocker the handoff describes. Reading the pages also turned up",
+    "and table_seam scores 3/9 (that page, PHB p31 and DMG p317). The seam build's",
+    "DMG p317 was the blocker the handoff describes - 18 columns but the right-hand",
+    "header labels lost and the four sections welded into one grid. It is scored",
+    "now because the stitcher splits a block at its repeated header rows and pairs",
+    "each section with its own right half, which also recovers the per-section",
+    "captions and the `Total` printed over `Pop.`. Reading the pages also turned up",
     "two facts the handoff table does not carry: PHB p325's two 4-column skill",
     "tables are emitted as prose in both builds (the handoff recorded the page as",
     "'ok' because the seam flag leaves it alone), and DMG p314's index text is",
@@ -89,8 +92,8 @@
       "as_of": {
         "default": {"tables": [[10, 13], [10, 11], [10, 17], [10, 6]], "note": "right half only; district names lost"},
         "table_seam": {
-          "tables": [[18, 56], [10, 13], [10, 11], [10, 6]],
-          "note": "18 cols but the header keeps only the left 8 labels (Pal..War lost), the four sections weld into one grid, and the right halves are still emitted separately"
+          "tables": [[18, 13], [18, 11], [18, 17], [18, 6]],
+          "note": "four sections paired with their own right halves: 13/11/17/6 data rows, all 18 header labels (Total<br>Pop. on the population column), a caption per section"
         }
       }
     },
