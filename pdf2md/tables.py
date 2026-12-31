@@ -1412,26 +1412,36 @@ def stitch_straddle_halves(found, gutter, lines=(), body=9.0):
     for i, (ga, a) in enumerate(found):
         if i in taken:
             continue
-        pick, best = None, None
+        cands = []
         for j, (gb, b) in enumerate(found):
             if j == i or j in taken:
                 continue
             if gutter is None or not _straddles(ga, a.table, gb, b.table, *gutter):
                 continue
-            shared = _shared_baselines(a.table, b.table)
-            if best is None or shared > best:
-                pick, best = j, shared
-        if pick is None:
+            cands.append((-_shared_baselines(a.table, b.table), j))
+        merged = None
+        # Candidates in order of how many row baselines they share: the best match
+        # that is actually a half of this table wins, so a fragment that is merely
+        # tall enough to reach the band does not consume the real continuation.
+        if not cands:
             out.append((ga, a))
             continue
-        gb, b = found[pick]
-        left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
         mid = (gutter[0] + gutter[1]) / 2.0
-        bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
-        for ln in bands:
-            moved.add(id(ln))
-        taken.update({i, pick})
-        out.append((ga, _merge_halves(ga, left, right, bands)))
+        for _shared, j in sorted(cands):
+            gb, b = found[j]
+            left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
+            bands = _header_bands(lines, right.table.bbox[1], RIGHT_SIDE, mid, body)
+            merged = _merge_halves(ga, left, right, bands)
+            if merged is None:
+                continue
+            for ln in bands:
+                moved.add(id(ln))
+            taken.update({i, j})
+            break
+        if merged is None:
+            out.append((ga, a))
+            continue
+        out.append((ga, merged))
     return out, moved
 
 
@@ -1492,6 +1502,7 @@ def _merge_halves(ga, a, b, bands=()):
     """
     left, right = (a, b) if b.table.bbox[0] >= a.table.bbox[0] else (b, a)
     lt, rt = left.table, right.table
+
     lt_tops, rt_tops = _row_tops(lt), _row_tops(rt)
 
     # One printed row of the left half per row of the right half, nearest first.

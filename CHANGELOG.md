@@ -130,6 +130,47 @@ Fixed
   data rows. That is the work the flag gates: keep both halves' header rows, and keep
   a section heading a heading.
 
+  Every page the merge moves was then rendered and read, and the flag stays off
+  because the results split three ways.
+
+  *Closer to the page:* the two spell sheets. The cleric sheet (page 3) prints 11
+  columns beside its checkbox rule - `Spell, Description, Schl, Comp, Time, Range,
+  Target/Effect/Area, Duration, Save, SR, PHB` - and the corpus emits 9; the merge
+  makes it 10. The exalted deeds sheet prints the same 11 and goes 8 to 9.
+  Neither reaches the page, both are nearer.
+
+  *No table either way:* page 320 of the *Dungeon Master's Guide* is index text in
+  four columns. The corpus emits a 52-row, 3-column grid from it; the merge emits 57
+  rows. Index columns should not be tables at all, which is a separate defect.
+
+  *Not fit to be a default:* the rest. *Complete Divine* page 21's Table 2-2 prints
+  **7** columns (`Class Level, Base Attack Bonus, Fort, Ref, Will, Special, Spells per
+  Day`) and the merge emits 10. In the *Dungeon Master's Guide* the merge leaves
+  Table 1-1's left half as a 57-row grid whose `Pal`..`War` cells are blank on 39 of
+  those rows, because the page sets that table in three sections and the stitcher
+  pairs the whole left half with whichever right-hand fragment it reached first.
+
+  Two gates were tried against that last case, and the second was worse than the
+  defect. Gating on the halves' vertical extents (an overlap of 0.6 of the taller
+  half) rejected the situation the stitcher exists for: a half whose rows were
+  swallowed by a merged cell starts lower down the page, and
+  `test_stitch_pairs_rows_by_baseline_not_by_index` is that case. Gating instead on
+  row *coverage* - the continuation has to finish at least half the longer half's
+  rows - does silence page 317 (its grid narrows to the 8 columns it has ink in),
+  and measured across the books it also destroyed eleven merges that were right:
+  the *Dungeon Master's Guide* went from 287 tables to 298, splitting its NPC tables
+  back in two (`Level|hp|AC|Melee|Ranged|F/R/W|Feats|per Day|Gear` at 40 rows became
+  a 28-row 7-column table plus `per Day|Gear` fragments), the deity table on
+  *Complete Divine* page 48 (`Name|Portfolio|AL|Domains|Fav Weapon|Rank`, 48 rows)
+  into 24x2 and 40x4, and the monster-class table in *Savage Species* from 54x20 to
+  46x11. Coverage cannot tell a continuation from a fragment: both have the same
+  shape. Reverted.
+
+  What the merge actually needs, before it can be the default, is to split both
+  halves at their repeated header rows and pair section against section - page 317
+  prints three sections, each with its own right-hand half, and one left half is
+  being matched to one of them.
+
 Not fixed, measured
 
 - **Page 36** (druid companion lists) turns its `7th Level or Higher (Level -6)`
