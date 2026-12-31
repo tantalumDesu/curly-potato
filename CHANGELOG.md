@@ -362,6 +362,25 @@ Measured, and not shipped as a fix
 - `tools/scan_frames.py` opened each book once and was killed by pdfplumber's
   per-page object retention on the full corpus; it works in page batches now, the
   way `_extract_serial` does.
+- **The dead ends are tests now (`tests/test_dead_ends.py`).** `HANDOFF.md`
+  records seven measured rejections — the vertical-extent overlap ≥0.6 pairing
+  gate, the row-coverage ≥0.5 gate, promoting rows by segment count or
+  `>= fullest`, gating only the `deep` row promotion, grouping column starts in
+  line order, cutting a straddling span into touching pieces, and detecting
+  leader rules via `w.hidden` — but prose is not a safeguard: a refactor that
+  revives one of them fails nothing. Each is now an executable claim about the
+  converter's own functions: what the shipped code does with the input the
+  heuristic was tried on, plus, where the rejected rule can be revived with a
+  `monkeypatch` (`STRADDLE_PULL`), the wrong output it produced
+  (`["Level Base", "Fort", "Special"]` at pull 0, three columns for a four-column
+  table). Each test was shown to fail when its rule is mutated back in: making
+  the deep promotion `>= fullest` breaks the footnote test; making the column-use
+  guard unconditional breaks the band test; unsorting the start grouping breaks
+  the line-order test; re-adding the overlap or coverage gate to the stitcher
+  breaks both stitcher tests. A completeness test maps every `## Dead ends`
+  bullet in `HANDOFF.md` to its `test_dead_end_*` function by name, so a dead end
+  cannot be dropped from the handoff or left without a test. No converter
+  behaviour and no corpus changed.
 
 ## 0.2.2 - 2026-12-29
 
