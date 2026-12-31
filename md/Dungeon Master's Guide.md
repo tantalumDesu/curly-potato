@@ -5933,9 +5933,9 @@ Modifier
 
 –6
 
-| Cumulative +2 per previous miss | (maximum +10) |
-| --- | --- |
-| Cumulative +1 per previous miss | (maximum +5) |
+Cumulative +2 per previous miss (maximum +10)
+
+Cumulative +1 per previous miss (maximum +5)
 
 Rooftops: Getting to a roof usually requires climbing a wall (see the Walls section, page 59), unless the character can reach a roof by jumping down from a higher window, balcony, or bridge. Flat roofs, common only in warm climates (accumulated snow can cause a flat roof to collapse), are easy to run across. Moving along the peak of a roof requires a DC 20 Balance check. Moving on an angled roof surface without changing altitude (moving parallel to the peak, in other words) requires a DC 15 Balance check. Moving up and down across the peak of a roof requires a DC 10 Balance check.
 
@@ -6384,6 +6384,9 @@ Spells per Day
 | 3 | 3 | 3 | 3 | 2 | — |
 | 3 | 3 | 3 | 3 | 2 | 0 |
 | 3 | 3 | 3 | 3 | 2 | 1 |
+| 3 | 3 | 3 | 3 | 2 | 1 |
+| 3 | 3 | 3 | 3 | 3 | 2 |
+| 3 | 3 | 3 | 3 | 3 | 2 |
 
 Knowledge (all skills taken individually) (Int), Profession (Wis), Spellcraft (Int), and Survival (Wis). See Chapter 4: Skills in the Player’s Handbook for skill descriptions.
 
@@ -6729,7 +6732,7 @@ Increased Ability Scores: Some of the NPC’s ability scores increase at higher 
 | — | — | — | — | — | — | — | — | — | — | Gnome, svirfneblin | –1 |
 | — | — | 98 | — | 98 | — | — | 98 | 98 | 98 | Doppelganger | –3 |
 | 99 | 99 | 99 | 99 | 99 | — | 99 | 99 | 99 | 99 | Wereboar (lycanthrope)1 | –1 |
-|  |  |  |  |  | — |  |  |  |  | Weretiger (lycanthrope)1 | –1 |
+| 100 | 100 | 100 | 100 | 100 | — | 100 | 100 | 100 | 100 | Weretiger (lycanthrope)1 | –1 |
 | 1 Reroll to | determine | the NPC’s | base race or | kind. (On | the reroll, | ignore rolls | marked | with a 1.) |  |  |  |
 | 2 If the | creature is | exceptionally | powerful, reduce | its | class level to | balance. If | its class | level is 0 or | lower, reroll. |  |  |
 
@@ -7695,9 +7698,9 @@ Skill Pts./ magical trap has a DC of at least 20, higher if it is well hidden. F
 | 15th | 70 | 22 | +14/9/4 | +17/12/7 | +6/+14/+5 | 180/6 |
 | 16th | 74 | 22 | +15/10/5 | +18/13/8 | +6/+15/+5 | 190/6 |
 | 17th | 79 | 24 | +15/10/5 | +20/15/10 | +6/+16/+5 | 200/6 |
-| 18th | 83 |  | +16/11/6 | +21/16/11 | +7/+17/+6 | 210/7 |
-| 19th | 88 |  | +18/13/8 | +23/18/13 | +7/+18/+6 | 220/7 |
-| 20th | 92 |  | +19/14/9 | +26/21/16 | +7/+20/+6 | 230/7 |
+| 18th | 83 | 24 | +16/11/6 | +21/16/11 | +7/+17/+6 | 210/7 |
+| 19th | 88 | 25 | +18/13/8 | +23/18/13 | +7/+18/+6 | 220/7 |
+| 20th | 92 | 26 | +19/14/9 | +26/21/16 | +7/+20/+6 | 230/7 |
 
 Uncanny Dodge (Ex): This rogue can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to AC even when caught flat-footed.
 
@@ -9259,12 +9262,9 @@ Table 5–7: Random Planar Destinations
 | 92–93 | Elemental Plane of Earth |
 | 94–95 | Elemental Plane of Air |
 | 96–97 | Elemental Plane of Water |
-
-Positive Energy Plane
-
-Negative Energy Plane
-
-Demiplane of your choice
+| 98 | Positive Energy Plane |
+| 99 | Negative Energy Plane |
+| 100 | Demiplane of your choice |
 
 The table assumes that the character’s plane of origin is either the Material Plane, the Astral Plane, the Ethereal Plane, or the Plane of Shadow. If the character’s plane of origin is instead one of the planes mentioned on Table 5–7, then substitute the Material Plane for the plane of origin’s line on the table. For example, breaking a staff of power (page 245) on the Elemental Plane of Fire sends the wielder to the Material Plane if a 91 is rolled.
 
@@ -9347,9 +9347,9 @@ Plane of Shadow Encounters (EL 11)
 | 01–10 | 1 nightwing (nightshade) | 14 |
 | 11–20 | 1 lich, 11th-level human wizard | 13 |
 | 21–40 | 1d4+2 spectres | 11 |
-| 41–60 | 1 dread wraith |  |
-| 61–80 | 1d3 greater shadows |  |
-| 81–100 | 1d6+3 shadow mastiffs |  |
+| 41–60 | 1 dread wraith | 11 |
+| 61–80 | 1d3 greater shadows | 10 |
+| 81–100 | 1d6+3 shadow mastiffs | 10 |
 
 # TopTop ViewView
 
@@ -9460,9 +9460,9 @@ Elemental Plane of Earth Encounters (EL 10)
 | --- | --- | --- |
 | 01–25 | 1 elder earth elemental | 11 |
 | 26–50 | 1d4+2 average xorns | 10 |
-| 51–75 | 1d3 elder xorns |  |
-| 76–90 | 1 greater earth elemental |  |
-| 91–100 | 1 Huge earth elemental |  |
+| 51–75 | 1d3 elder xorns | 10 |
+| 76–90 | 1 greater earth elemental | 9 |
+| 91–100 | 1 Huge earth elemental | 7 |
 
 A map of the Great Dismal Delve looks like any dungeon, only it stretches far beyond what’s available on the Material Plane. The Great Dismal Delve is a mix of natural caverns and finely worked passageways. Doors, corridors, and rooms are as likely to be trapped as they are in the deadliest dungeon, and almost any monster can be found either lurking in its lair or stalking the PCs through the hallways.
 
@@ -9505,8 +9505,8 @@ Elemental Plane of Fire Encounters (EL 10)
 | 16–40 | 1 elder fire elemental | 11 |
 | 41–60 | 1d4+2 average salamanders | 10 |
 | 61–75 | 1 noble salamander | 10 |
-| 76–90 | 1 greater fire elemental |  |
-| 91–100 | 1 Huge fire elemental |  |
+| 76–90 | 1 greater fire elemental | 9 |
+| 91–100 | 1 Huge fire elemental | 7 |
 
 ## ELEMENTAL PLANE OF WATER
 
@@ -10870,11 +10870,13 @@ poison
 
 poison,
 
-hide in plain sight
+hide in plain sight 3 3 3 1 3 3 3 2
 
 poison
 
 10th +7 +3 +7 +3 +5 save against
+
+3 3 3 3
 
 rounds of study are required before he can attempt another death attack.
 
@@ -11071,9 +11073,9 @@ Table 6–7: The Dragon Disciple
 | 5th | +3 | +4 | +1 | +4 | Blindsense 30 ft. | 1 |
 | 6th | +4 | +5 | +2 | +5 | Ability boost (Con +2) | 1 |
 | 7th | +5 | +5 | +2 | +5 | Breath weapon (4d8), natural armor increase (+3) | 0 |
-| 8th | +6 | +6 | +2 | +6 |  |  |
-| 9th | +6 | +6 | +3 | +6 |  |  |
-| 10th | +7 | +7 | +3 | +7 |  |  |
+| 8th | +6 | +6 | +2 | +6 | Ability boost (Int +2) | 1 |
+| 9th | +6 | +6 | +3 | +6 | Wings | 1 |
+| 10th | +7 | +7 | +3 | +7 | Blindsense 60 ft., dragon apotheosis | 0 |
 
 Bonus Spells: Dragon disciples gain bonus spells as they gain levels in this prestige class, as if from having a high ability score, as given on Table 6–7. A bonus spell can be added to any level of spells the disciple already has the ability to cast.
 
@@ -11095,8 +11097,6 @@ have them. Use the values above or the disciple’s base claw and bite damage va
 Multiattack feat (see page 304 of the Monster Manual) reduces this penalty to only –2.
 
 Ability Boost (Ex): As a dragon disciple gains levels in this prestige class, his ability scores increase as noted on Table 6–7. These increases stack and are gained as if through level advancement.
-
-Ability boost (Int +2) Wings Blindsense 60 ft., dragon apotheosis
 
 Breath Weapon (Su): At 3rd level, a dragon disciple gains a minor breath weapon, derived from his draconic ancestor. The type and shape depend on the dragon variety whose heritage he enjoys (see below). Regardless of the ancestor, the breath weapon deals 2d8 points of damage of the appropriate energy type.
 
@@ -11926,8 +11926,7 @@ Instead of rolling for hit points when she gains a level, a player may (if you u
 | --- | --- | --- | --- | --- | --- |
 | Hit Die | d4 | d6 | d8 | d10 | d12 |
 | Hit points at even<br>level (2nd, 4th, etc.) | 2 | 3 | 4 | 5 | 6 |
-
-Hit points at odd level (3rd, 5th, etc.)
+| Hit points at odd<br>level (3rd, 5th, etc.) | 3 | 4 | 5 | 6 | 7 |
 
 # CREATING PCS ABOVE 1ST LEVEL
 
@@ -12449,7 +12448,7 @@ Table 6–19: Epic Experience and Level-Dependent Benefits
 | 27th | 351,000 | 30 | 15 | 10th | — |
 | 28th | 378,000 | 31 | 15-1/2 | — | 7th |
 | 29th | 406,000 | 32 | 16 | — | — |
-| 30th | 435,000 |  | 16-1/2 | 11th | — |
+| 30th | 435,000 | 33 | 16-1/2 | 11th | — |
 | +1 | +1,000 XP | +1 | +1/2 | +1 per 3 | +1 per 4 |
 
 × current level
@@ -17319,8 +17318,7 @@ Dependent: The item only functions in certain situations. To determine what the 
 | 91–95 | In the hands of a creature of a particular alignment |
 | 96 | In the hands of a creature of particular gender |
 | 97–99 | On nonholy days or during particular astrological events |
-
-More than 100 miles from a particular site
+| 100 | More than 100 miles from a particular site |
 
 Uncontrolled: An uncontrolled item occasionally activates at random times. Roll d% every day. On a result of 01–05 (or whatever range the DM decides is appropriate), the item activates at some random point during that day. Results range from the humorous, such as when the wearer of a cursed ring of invisibility suddenly disappears right in the middle of bargaining in the market, to the disastrous, such as when the wielder’s wand of fireball discharges in the midst of her friends—er, former friends.
 

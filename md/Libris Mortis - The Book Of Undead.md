@@ -8331,9 +8331,9 @@ Advancement: 10–16 HD (Huge); 17–27 HD (Gargantuan)
 
 Level Adjustment: —
 
-A faint whirring
+A faint whirring sound and the stench of death
 
-| sound<br>stench of death<br>precedes<br>shape<br>through the air. | and the<br>a great<br>scudding |
+| precedes<br>shape<br>through the air. | a great<br>scudding |
 | --- | --- |
 | The | creature |
 

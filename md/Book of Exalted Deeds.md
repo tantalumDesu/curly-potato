@@ -11790,13 +11790,13 @@ Swarm Traits: A swarm of sunflies is immune to weapon damage, critical hits, fla
 
 The swarm deals automatic damage to any creature whose space they occupy at the end of their move, with no attack roll needed. Swarm attacks are not subject to a miss chance for concealment or cover.
 
-EXPANDED SUMMONING TABLES Several of the monsters presented in this chapter can be added
+EXPANDED SUMMONING TABLES Several of the monsters presented in this chapter can be added to the list of creatures that can be summoned using the summon monster spells.
 
-| to the list<br>summon monster spells. | of creatures | that can be summoned using the |
-| --- | --- | --- |
-| Summon<br>musteval guardinal (NG) | monster III: | Bariaur (CG), coure eladrin (CG), |
+Summon monster III: Bariaur (CG), coure eladrin (CG), musteval guardinal (NG)
 
-Summon monster IV: Cervidal guardinal (NG), rhek (LG) Summon monster V: Leskylor (NG)
+Summon monster IV: Cervidal guardinal (NG), rhek (LG)
+
+Summon monster V: Leskylor (NG)
 
 Summon monster VI: Equinal (NG) Summon monster VII: Asura (CG), three-headed leskylor (NG) Summon monster VIII: Hollyphant (NG), lupinal guardinal (NG), warden archon (CG) Summon monster IX: Firre eladrin (CG), moon dog (NG), owl archon (LG), quesar (N), sword archon (LG), ursinal guardinal (NG)
 

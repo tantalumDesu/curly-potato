@@ -85,8 +85,8 @@ Role: Though a capable melee combatant, the hexblade relies on opportunistic use
 | 16th | +16/+11/+6/+1 | +5 | +5 | +10 | Aura of unluck 2/day | 2 | 2 | 1 | 1 |
 | 17th | +17/+12/+7/+2 | +5 | +5 | +10 | Hexblade’s curse 5/day | 2 | 2 | 2 | 1 |
 | 18th | +18/+13/+8/+3 | +6 | +6 | +11 | — | 3 | 2 | 2 | 1 |
-| 19th | +19/+14/+9/+4 | +6 | +6 | +11 | Dire hexblade’s curse |  |  |  |  |
-| 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Aura of unluck 3/day, bonus feat |  |  |  |  |
+| 19th | +19/+14/+9/+4 | +6 | +6 | +11 | Dire hexblade’s curse | 3 | 3 | 3 | 2 |
+| 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Aura of unluck 3/day, bonus feat | 3 | 3 | 3 | 3 |
 
 Alignment: Any nongood.
 
@@ -330,8 +330,8 @@ Armor Check
 | Intimidate | 4 | Cha | — |
 | Knowledge (history) | 4 | Int | — |
 | Knowledge (nobility and royalty) | 4 | Int | — |
-| Ride |  | Dex | — |
-| Sense Motive |  | Wis | — |
+| Ride | 4 | Dex | — |
+| Sense Motive | 4 | Wis | — |
 
 Feat: Weapon Focus (bastard sword).
 
@@ -2533,14 +2533,20 @@ Estrella Montenegro: Elf ranger 5/cleric 4/knight of the Chalice 6; CR 15; Mediu
 
 heaven
 
-| 8th | +8 | +6 | +2 | +2 | Courage of |
-| --- | --- | --- | --- | --- | --- |
-| 9th | +9 | +6 | +3 | +3 | Fiendslaying |
-| 10th | +10 | +7 | +3 | +3 | Holy aura 1/day |
++2/+2d6 1 0 — —
 
-| (radius) | 2 | 1 | 1 | 1 |
-| --- | --- | --- | --- | --- |
-| +4/+4d6 | 2 | 2 | 1 | 1 |
+casting 1 1 — —
+
+(enchantment) 1 1 0 —
+
++3/+3d6 1 1 1 —
+
+2 1 1 0
+
+| 8th | +8 | +6 | +2 | +2 | Courage of | (radius) | 2 | 1 | 1 | 1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 9th | +9 | +6 | +3 | +3 | Fiendslaying | +4/+4d6 | 2 | 2 | 1 | 1 |
+| 10th | +10 | +7 | +3 | +3 | Holy aura 1/day |  | 2 | 2 | 2 | 1 |
 
 heaven
 
@@ -4852,8 +4858,7 @@ Benefit: Declare that you are using this feat before you make your attack roll (
 | With Faster | Healing | from a Successful | Heal Check Normal from a Successful | Heal Check |
 | Strenuous activity | 2 | 3 | 0 | 0 |
 | Light activity | 2 | 3 | 1 | 2 |
-
-Complete bed rest
+| Complete bed rest | 2 | 3 | 2 | 4 |
 
 You can paralyze a humanoid opponent with an unarmed attack.
 

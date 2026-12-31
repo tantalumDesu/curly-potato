@@ -3572,7 +3572,7 @@ Base of armor or can attempt to smite someone whom he has personally witnessed c
 | 7th | +5 | +2 | +5 | +5 | Streetwise +4 | 3 | 3 | 20 |  |
 | 8th | +6 | +2 | +6 | +6 | Dimensional anchor | 3 | 3 | 31 |  |
 | 9th | +6 | +3 | +6 | +6 | Mettle | 3 | 3 | 32 |  |
-| 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day |  |  | 33 |  |
+| 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day | 3 | 3 | 33 |  |
 
 The smite attack must occur within three days of the crime; otherwise, the benefits of this ability no longer apply. A vigilante can use this ability multiple times against the same miscreant and in response to the same incident, so long as all such uses occur within the time limit. Should a vigilante mistakenly try to punish someone who is not guilty of the crime witnessed, the benefits do not apply, but the attempt still counts against the number allowed per day.
 

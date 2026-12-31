@@ -938,13 +938,17 @@ Granted Power (Su): You gain the ability to see perfectly in darkness of any kin
 
 Baator Domain Spells
 
-| 1 | Bane: Enemies take –1 on attack rolls and saves against fear. |
-| --- | --- |
-|  | Disguise Self: Changes your appearance. |
-| 2 | Darkness: 20-ft. radius of supernatural shadow. |
-|  | Fox’s Cunning: Subject gains +4 to Intelligence for 1 minute/<br>level. |
-| 3 | Detect Thoughts: Allows “listening” to surface thoughts. |
-|  | Summon Monster III: Calls extraplanar creature to fight<br>for you.* |
+1 Bane: Enemies take –1 on attack rolls and saves against fear.
+
+Disguise Self: Changes your appearance.
+
+2 Darkness: 20-ft. radius of supernatural shadow.
+
+Fox’s Cunning: Subject gains +4 to Intelligence for 1 minute/ level.
+
+3 Detect Thoughts: Allows “listening” to surface thoughts.
+
+Summon Monster III: Calls extraplanar creature to fight for you.*
 
 <table>
 <tr>

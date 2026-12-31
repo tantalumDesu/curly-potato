@@ -16452,9 +16452,10 @@ Level
 | 28th | (spell levels 0–14th) | 6/9/8/8/8/8/6/6/6/6/1*/1/1/1/1 |
 | 29th | (spell levels 0–15th) | 6/9/8/8/8/8/6/6/6/6/1*/1/1/1/1/1 |
 | 30th | (spell levels 0–16th) | 6/9/8/8/8/8/6/6/6/6/1*/1/1/1/ |
-|  |  | 1/1/1 |
-| *10th<br>magic spells. They can also be used to hold lower-level spells. | and higher level | spell-slots are used for 0–9th level meta- |
-| Note:<br>appropriate domains. | You must choose | one spell per spell level from the |
+
+1/1/1 *10th and higher level spell-slots are used for 0–9th level metamagic spells. They can also be used to hold lower-level spells.
+
+Note: You must choose one spell per spell level from the appropriate domains.
 
 ### TABLE A3–4: NPC DRUID
 

@@ -6618,7 +6618,7 @@ Breath Frightful Base Attack/ Fort Ref Will Weapon Presence Age Size Hit Dice (h
 
 ### Blue Dragon Abilities by Age
 
-Age Speed Initiative AC Special Abilities Caster Level SR Wyrmling 40 ft., burrow 20 ft., +0 16 (+1 size, +5 natural), Immunity to electricity, — — fly 100 ft. (average) touch 11, flat-footed 16 create/destroy water Very young 40 ft., burrow 20 ft., +0 18 (+8 natural), — — fly 150 ft. (poor) touch 10, flat-footed 18 Young 40 ft., burrow 20 ft., +0 21 (+11 natural), — — fly 150 ft. (poor) touch 10, flat-footed 21 Juvenile 40 ft., burrow 20 ft., +0 23 (–1 size, +14 natural), Sound imitation 1st — fly 150 ft. (poor) touch 9, flat-footed 23 Young adult 40 ft., burrow 20 ft., +0 26 (–1 size, +17 natural), DR 5/magic 3rd 19 fly 150 ft. (poor) touch 9, flat-footed 26 Adult 40 ft., burrow 20 ft., +0 28 (–2 size, +20 natural), Ventriloquism 5th 21 fly 150 ft. (poor) touch 8, flat-footed 28 Mature adult 40 ft., burrow 20 ft., +0 31 (–2 size, +23 natural), DR 10/magic 7th 22 fly 150 ft. (poor) touch 8, flat-footed 31 Old 40 ft., burrow 20 ft., +0 34 (–2 size, +26 natural), Hallucinatory terrain 9th 24 fly 150 ft. (poor) touch 8, flat-footed 34 Very old 40 ft., burrow 20 ft., +0 37 (–2 size, +29 natural), DR 15/magic 11th 25 fly 150 ft. (poor) touch 8, flat-footed 37 Ancient 40 ft., burrow 20 ft., +0 38 (–4 size, +32 natural), Veil 13th 27 fly 200 ft. (clumsy) touch 6, flat-footed 38 Wyrm 40 ft., burrow 20 ft., +0 41 (–4 size, +35 natural), DR 20/magic 15th 29 fly 200 ft. (clumsy) touch 6, flat-footed 41 Great wyrm 40 ft., burrow 20 ft., +0 44 (–4 size, +38 natural), Mirage arcana 17th fly 200 ft. (clumsy) touch 6, flat-footed 44 *Can also cast cleric spells and those from the Air, Evil, and Law domains as arcane spells.
+Age Speed Initiative AC Special Abilities Caster Level SR Wyrmling 40 ft., burrow 20 ft., +0 16 (+1 size, +5 natural), Immunity to electricity, — — fly 100 ft. (average) touch 11, flat-footed 16 create/destroy water Very young 40 ft., burrow 20 ft., +0 18 (+8 natural), — — fly 150 ft. (poor) touch 10, flat-footed 18 Young 40 ft., burrow 20 ft., +0 21 (+11 natural), — — fly 150 ft. (poor) touch 10, flat-footed 21 Juvenile 40 ft., burrow 20 ft., +0 23 (–1 size, +14 natural), Sound imitation 1st — fly 150 ft. (poor) touch 9, flat-footed 23 Young adult 40 ft., burrow 20 ft., +0 26 (–1 size, +17 natural), DR 5/magic 3rd 19 fly 150 ft. (poor) touch 9, flat-footed 26 Adult 40 ft., burrow 20 ft., +0 28 (–2 size, +20 natural), Ventriloquism 5th 21 fly 150 ft. (poor) touch 8, flat-footed 28 Mature adult 40 ft., burrow 20 ft., +0 31 (–2 size, +23 natural), DR 10/magic 7th 22 fly 150 ft. (poor) touch 8, flat-footed 31 Old 40 ft., burrow 20 ft., +0 34 (–2 size, +26 natural), Hallucinatory terrain 9th 24 fly 150 ft. (poor) touch 8, flat-footed 34 Very old 40 ft., burrow 20 ft., +0 37 (–2 size, +29 natural), DR 15/magic 11th 25 fly 150 ft. (poor) touch 8, flat-footed 37 Ancient 40 ft., burrow 20 ft., +0 38 (–4 size, +32 natural), Veil 13th 27 fly 200 ft. (clumsy) touch 6, flat-footed 38 Wyrm 40 ft., burrow 20 ft., +0 41 (–4 size, +35 natural), DR 20/magic 15th 29 fly 200 ft. (clumsy) touch 6, flat-footed 41 Great wyrm 40 ft., burrow 20 ft., +0 44 (–4 size, +38 natural), Mirage arcana 17th 31 fly 200 ft. (clumsy) touch 6, flat-footed 44 *Can also cast cleric spells and those from the Air, Evil, and Law domains as arcane spells.
 
 +32, Hide +11, Intimidate +30, Knowledge (arcana) +14, Knowledge (nature) +13, Listen +30, Search +28, Sense Motive +28, Spellcraft +30, Spot +30; Ability Focus (frightful presence), Alertness, Combat Expertise, Eschew Materials, Flyby Attack, Hover, Improved Initiative, Multiattack, Power Attack.
 
@@ -6644,7 +6644,7 @@ Base Attack/ Fort Ref Will Weapon Presence Age Size Hit Dice (hp) Str Dex Con In
 
 ### Green Dragon Abilities by Age
 
-Age Speed Initiative AC Special Abilities Caster Level SR Wyrmling 40 ft., fly 100 ft. (average), +0 15 (+1 size, +4 natural) Immunity to acid, water breathing — — swim 40 ft. touch 11, flat-footed 15 Very young 40 ft., fly 150 ft. (poor), +0 17 (+7 natural) — — swim 40 ft. touch 10, flat-footed 17 Young 40 ft., fly 150 ft. (poor), +0 20 (+10 natural) — — swim 40 ft. touch 10, flat-footed 20 Juvenile 40 ft., fly 150 ft. (poor), +0 22 (–1 size, +13 natural) 1st — swim 40 ft. touch 9, flat-footed 22 Young adult 40 ft., fly 150 ft. (poor), +0 25 (–1 size, +16 natural), DR 5/magic 3rd 19 swim 40 ft. touch 9, flat-footed 25 Adult 40 ft., fly 150 ft. (poor), +0 27 (–2 size, +19 natural), Suggestion 5th 21 swim 40 ft. touch 8, flat-footed 27 Mature adult 40 ft., fly 150 ft. (poor), +0 30 (–2 size, +22 natural), DR 10/magic 7th 22 swim 40 ft. touch 8, flat-footed 30 Old 40 ft., fly 150 ft. (poor), +0 33 (–2 size, +25 natural), Plant growth 9th 24 swim 40 ft. touch 8, flat-footed 33 Very old 40 ft., fly 150 ft. (poor), +0 36 (–2 size, +28 natural), DR 15/magic 11th 25 swim 40 ft. touch 8, flat-footed 36 Ancient 40 ft., fly 200 ft. (clumsy), +0 37 (–4 size, +31 natural), Dominate person 13th 27 swim 40 ft. touch 6, flat-footed 37 Wyrm 40 ft., fly 200 ft. (clumsy), +0 40 (–4 size, +34 natural), DR 20/magic 15th 28 swim 40 ft. touch 6, flat-footed 40 Great wyrm 40 ft., fly 200 ft. (clumsy), +0 43 (–4 size, +37 natural), Command plants 17th swim 40 ft. touch 6, flat-footed 43
+Age Speed Initiative AC Special Abilities Caster Level SR Wyrmling 40 ft., fly 100 ft. (average), +0 15 (+1 size, +4 natural) Immunity to acid, water breathing — — swim 40 ft. touch 11, flat-footed 15 Very young 40 ft., fly 150 ft. (poor), +0 17 (+7 natural) — — swim 40 ft. touch 10, flat-footed 17 Young 40 ft., fly 150 ft. (poor), +0 20 (+10 natural) — — swim 40 ft. touch 10, flat-footed 20 Juvenile 40 ft., fly 150 ft. (poor), +0 22 (–1 size, +13 natural) 1st — swim 40 ft. touch 9, flat-footed 22 Young adult 40 ft., fly 150 ft. (poor), +0 25 (–1 size, +16 natural), DR 5/magic 3rd 19 swim 40 ft. touch 9, flat-footed 25 Adult 40 ft., fly 150 ft. (poor), +0 27 (–2 size, +19 natural), Suggestion 5th 21 swim 40 ft. touch 8, flat-footed 27 Mature adult 40 ft., fly 150 ft. (poor), +0 30 (–2 size, +22 natural), DR 10/magic 7th 22 swim 40 ft. touch 8, flat-footed 30 Old 40 ft., fly 150 ft. (poor), +0 33 (–2 size, +25 natural), Plant growth 9th 24 swim 40 ft. touch 8, flat-footed 33 Very old 40 ft., fly 150 ft. (poor), +0 36 (–2 size, +28 natural), DR 15/magic 11th 25 swim 40 ft. touch 8, flat-footed 36 Ancient 40 ft., fly 200 ft. (clumsy), +0 37 (–4 size, +31 natural), Dominate person 13th 27 swim 40 ft. touch 6, flat-footed 37 Wyrm 40 ft., fly 200 ft. (clumsy), +0 40 (–4 size, +34 natural), DR 20/magic 15th 28 swim 40 ft. touch 6, flat-footed 40 Great wyrm 40 ft., fly 200 ft. (clumsy), +0 43 (–4 size, +37 natural), Command plants 17th 30 swim 40 ft. touch 6, flat-footed 43
 
 Combat Green dragons initiate fights with little or no provocation, picking on creatures of any size. If the target is intriguing or seems formidable, the dragon stalks the creature to determine the best time to strike and the most appropriate tactics to use. If the target appears weak, the dragon makes its presence known quickly—it enjoys evoking terror. Sometimes the dragon elects to control a humanoid creature through intimidation and suggestion. Green dragons especially like to question adventurers to learn more about their society and abilities, what is going on in the countryside, and if there is treasure nearby.
 
@@ -6850,7 +6850,7 @@ White Dragon Abilities by Age
 | Very old | 60 ft., burrow 30 ft.,<br>fly 200 ft. (poor), swim 60 | +0<br>ft. | 34 (–2 size, +26 natural),<br>touch 8, flat-footed 34 | DR 15/magic | 7th | 23 |
 | Ancient | 60 ft., burrow 30 ft.<br>fly 200 ft. (poor), swim 60 | +0<br>ft. | 37 (–2 size, +29 natural),<br>touch 8, flat-footed 37 | Wall of ice | 9th | 24 |
 | Wyrm | 60 ft., burrow 30 ft.,<br>fly 250 ft. (clumsy), swim 60 | +0<br>ft. | 38 (–4 size, +32 natural),<br>touch 6, flat-footed 38 | DR 20/magic | 11th | 25 |
-| Great wyrm | 60 ft., burrow 30 ft.,<br>fly 250 ft. (clumsy), swim 60 | +0<br>ft. | 41 (–4 size, +35 natural),<br>touch 6, flat-footed 41 | Control weather | 13th |  |
+| Great wyrm | 60 ft., burrow 30 ft.,<br>fly 250 ft. (clumsy), swim 60 | +0<br>ft. | 41 (–4 size, +35 natural),<br>touch 6, flat-footed 41 | Control weather | 13th | 27 |
 
 ity three times per day. It is similar to a solid fog spell but also causes a rime of slippery ice to form on any surface the fog touches, creating the effect of a grease spell. The dragon is immune to the grease effect because of its icewalking ability. This ability is the equivalent of a 5th-level spell.
 
@@ -6968,7 +6968,7 @@ Breath Frightful Base Attack/ Fort Ref Will Weapon Presence Age Size Hit Dice (h
 | Very old | 40 ft., fly 150 ft. (poor),<br>swim 60 ft. | +0 | 37 (–2 size, +29 natural),<br>touch 8, flat-footed 37 | DR 15/magic | 13th | 26 |
 | Ancient | 40 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 38 (–4 size, +32 natural),<br>touch 6, flat-footed 38 | Control water | 15th | 28 |
 | Wyrm | 40 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 41 (–4 size, +35 natural),<br>touch 6, flat-footed 41 | DR 20/magic | 17th | 29 |
-| Great wyrm | 40 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 44 (–4 size, +38 natural),<br>touch 6, flat-footed 44 | Control weather | 19th |  |
+| Great wyrm | 40 ft., fly 200 ft. (clumsy),<br>swim 60 ft. | +0 | 44 (–4 size, +38 natural),<br>touch 6, flat-footed 44 | Control weather | 19th | 31 |
 
 *Can also cast cleric spells and those from the Animal, Law, and Water domains as arcane spells.
 
@@ -7073,7 +7073,7 @@ Copper Dragons by Age climb ability and maneuver them into colliding with the wa
 | Very old | 40 ft., | fly 150 ft. (poor) | +0 36 (–2 size, +28<br>touch 8, flat-footed | natural), DR<br>36 | 15/magic |  |  |  | 13th | 26 |
 | Ancient | 40 ft., | fly 150 ft. (poor) | +0 39 (–2 size, +31<br>touch 8, flat-footed | natural), Wall<br>39 | of stone |  |  |  | 15th | 28 |
 | Wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 40 (–4 size, +34<br>touch 6, flat-footed | natural), DR<br>40 | 20/magic |  |  |  | 17th | 29 |
-| Great wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 43 (–4 size, +37<br>touch 6, flat-footed | natural), Move<br>43 | earth |  |  |  | 19th |  |
+| Great wyrm | 40 ft., | fly 200 ft. (clumsy) | +0 43 (–4 size, +37<br>touch 6, flat-footed | natural), Move<br>43 | earth |  |  |  | 19th | 31 |
 
 Breath Weapon (Su): A copper dragon has two types of breath weapon, a line of acid and a cone of slow gas. Creatures within the cone must succeed on a Fortitude save or be slowed for 1d6 rounds plus 1 round per age category of the dragon.
 
@@ -8875,15 +8875,12 @@ Level Adjustment: Same as the base creature +2.
 
 Resistance to
 
-Hit Dice Cold and Fire Damage Reduction
-
-1–3 5 —
-
-4–7 5/magic
-
-8–11 5/magic
-
-12 or more 10/magic
+| Hit Dice | Cold and Fire | Damage Reduction |
+| --- | --- | --- |
+| 1–3 | 5 | — |
+| 4–7 | 5 | 5/magic |
+| 8–11 | 10 | 5/magic |
+| 12 or more | 10 | 10/magic |
 
 # FORMIAN
 
@@ -16221,9 +16218,7 @@ Advancement: 15–21 HD (Medium); 22–28 HD (Large)
 
 Level Adjustment: —
 
-| This<br>corpse, its rib cage filled with horrid, writhing viscera. | creature looks like | a | gaunt, nearly skeletal |
-| --- | --- | --- | --- |
-| The<br>feature—long, cartilaginous, and clawed. | creature’s tongue | is | its most noteworthy |
+This creature looks like a gaunt, nearly skeletal corpse, its rib cage filled with horrid, writhing viscera. The creature’s tongue is its most noteworthy feature—long, cartilaginous, and clawed.
 
 Mohrgs are the animated corpses of mass murderers or similar villains who died without atoning for their crimes. Tortured by an allconsuming hatred of living things, they long to live again.
 
@@ -16885,11 +16880,7 @@ Advancement: 22–31 HD
 
 Level Adjustment: —
 
-The creature looks like a human-
-
-| oid giant, taller than<br>and composed of pure darkness. | a house |
-| --- | --- |
-| It wears no clothing<br>smooth, hairless skin<br>genderless body. | and has<br>and a |
+The creature looks like a humanoid giant, taller than a house and composed of pure darkness. It wears no clothing and has smooth, hairless skin and a genderless body.
 
 Nightwalkers are human-shaped horrors that haunt the darkness.
 
@@ -22579,9 +22570,7 @@ Advancement: 2–3 HD (Small)
 
 Level Adjustment: —
 
-| This creature<br>human head suspended from leathery wings. | looks like | a hideous, distorted |
-| --- | --- | --- |
-| In place of<br>writhing tendrils, and its eyes burn with<br>a menacing green flame. | hair, it is | crowned with |
+This creature looks like a hideous, distorted human head suspended from leathery wings. In place of hair, it is crowned with writhing tendrils, and its eyes burn with a menacing green flame.
 
 These revolting creatures come into the world from the deepest pits of the plane of Carceri. They haunt graveyards, ruins, and other places of death and decay.
 
@@ -27520,9 +27509,9 @@ Table 5–1: Creature Size, Ability Scores, and Damage
 | Small | – | 4–11 | 10–21 | 6–17 | 1/2 | — | 1d3 | 1d4 | 1d3 | 1d4 |
 | Medium | – | 8–19 | 8–19 | 8–19 | 1 | — | 1d4 | 1d6 | 1d4 | 1d6 |
 | Large | 2 | 18–27 | 6–17 | 10–23 | 2 | — | 1d6 | 1d8 | 1d6 | 1d8 |
-| Huge |  | 24–33 | 4–15 | 12–27 |  | — | 1d8 | 2d6 | 1d8 | 2d6 |
-| Gargantuan |  | 30–41 | 4–13 | 14–31 |  | — | 2d6 | 2d8 | 2d6 | 2d8 |
-| Colossal |  | 36–49 | 2–11 | 18–39 |  | — | 2d8 | 4d6 | 2d8 | 4d6 |
+| Huge | 4 | 24–33 | 4–15 | 12–27 | 4 | — | 1d8 | 2d6 | 1d8 | 2d6 |
+| Gargantuan | 6 | 30–41 | 4–13 | 14–31 | 12 | — | 2d6 | 2d8 | 2d6 | 2d8 |
+| Colossal | 10 | 36–49 | 2–11 | 18–39 | 24 | — | 2d8 | 4d6 | 2d8 | 4d6 |
 
 As you proceed through the steps of creating your monster, use your target CR to guide your decisions about what value to assign. Your final monster design may or may not match the target CR, but you will be much less likely to create a monster that never misses or can’t be hit.
 
@@ -29203,8 +29192,10 @@ Gargantuan . . . . . . . . . . . . 7 Black pudding (ooze) . . . . . . . 7 Bulett
 | Adult | 10 | 11 | 12 |
 | Mature adult | 12 | 14 | 15 |
 | Old | 15 | 16 | 17 |
-
-Very old Ancient Wyrm Great wyrm 21
+| Very old | 17 | 18 | 19 |
+| Ancient | 18 | 19 | 20 |
+| Wyrm | 19 | 20 | 21 |
+| Great wyrm | 21 | 22 | 23 |
 
 Tyrannosaurus (dinosaur). . . . 8 Xorn, elder . . . . . . . . . . . . . . . 8
 
@@ -29228,6 +29219,10 @@ Barbed devil (hamatula) . . . . 11 Cauchemar (nightmare) . . . . 11 Devourer . .
 | 15 | 15 | 15 | 16 |
 | 17 | 18 | 18 | 19 |
 | 19 | 20 | 20 | 21 |
+| 20 | 21 | 21 | 22 |
+| 22 | 23 | 23 | 24 |
+| 23 | 24 | 24 | 25 |
+| 25 | 26 | 26 | 27 |
 
 Half-dragon celestial Giant, hill . . . . . . . . . . . . . . . . 7 lammasu . . . . . . . . . . . . . 11 Golem, flesh . . . . . . . . . . . . . . 7 Harpy archer . . . . . . . . . . . . . 11 Hellcat (devil) . . . . . . . . . . . . . 7 Hill giant dire wereboar Hydra, eight-headed . . . . . . . . 7
 
@@ -29237,11 +29232,7 @@ Colossal . . . . . . . . . . . . . . 12 Arrowhawk, elder . . . . . . . . . . 8 P
 
 Mnk 9/Shd 4. . . . . . . . . . . 15 Skeleton, young adult Archon, hound hero . . . . . . . 16 red dragon . . . . . . . . . . . . . . 8 Horned devil (cornugon) . . . 16 Shadow, greater . . . . . . . . . . . 8 Golem, greater stone . . . . . . 16 Slaad, blue . . . . . . . . . . . . . . . 8 Nightwalker (nightshade) . . . 16 Treant . . . . . . . . . . . . . . . . . . . 8 Planetar (angel) . . . . . . . . . . 16
 
-Aboleth mage . . . . . . . . . . . . 17 Green Blue Copper Formian, queen. . . . . . . . . . . 17 3 3 3 Giant, frost jarl . . . . . . . . . . . 17 4 4 5 Marilith (demon) . . . . . . . . . 17 5 6 7 Mind flayer sorcerer . . . . . . . 17 8 8 9 11 11 11 Nightcrawler (nightshade) . . 18 13 14 14 Balor (demon) . . . . . . . . . . . 20 16 16 16 Pit fiend (devil) . . . . . . . . . . . 20 18 18 19 Tarrasque . . . . . . . . . . . . . . . 20
-
-Titan . . . . . . . . . . . . . . . . . . . 21
-
-Solar (angel) . . . . . . . . . . . . . 23
+Aboleth mage . . . . . . . . . . . . 17 Green Blue Copper Formian, queen. . . . . . . . . . . 17 3 3 3 Giant, frost jarl . . . . . . . . . . . 17 4 4 5 Marilith (demon) . . . . . . . . . 17 5 6 7 Mind flayer sorcerer . . . . . . . 17 8 8 9 11 11 11 Nightcrawler (nightshade) . . 18 13 14 14 Balor (demon) . . . . . . . . . . . 20 16 16 16 Pit fiend (devil) . . . . . . . . . . . 20 18 18 19 Tarrasque . . . . . . . . . . . . . . . 20 19 19 20 Titan . . . . . . . . . . . . . . . . . . . 21 21 21 22 22 23 23 Solar (angel) . . . . . . . . . . . . . 23 24 25 25
 
 # HOBGOBLIN OUTPOST
 

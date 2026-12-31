@@ -7239,12 +7239,9 @@ SAMPLE ENCOUNTER A master of nine is likely to walk the world in search of new f
 
 ### Vaunred the Walker CR 10
 
-Male human swordsage 7/master of nine 3 NG Medium humanoid
+Male human swordsage 7/master of nine 3 NG Medium humanoid Init +9; Senses Spot +3, Listen +3 Languages Common AC 22, touch 16, flat-footed 19
 
-| Init | +9; Senses Spot +3, Listen +3 |
-| --- | --- |
-|  | Languages Common |
-| AC | 22, touch 16, flat-footed 19<br>(+3 Dex, +3 Wis, +5 armor, +1 deflection) |
+(+3 Dex, +3 Wis, +5 armor, +1 deflection)
 
 hp 58 (10 HD) Fort +4, Ref +9, Will +11 Speed 30 ft. (6 squares) Melee +2 greatsword +12/+7 melee (2d6+5/19–20) or Melee improved unarmed strike +9/+4 melee (1d6+2) Base Atk +7; Grp +9 Atk Options insightful strike (+3 on damage rolls with
 

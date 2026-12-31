@@ -908,14 +908,7 @@ Adventurers: Halflings often set out on their own to make their way in the world
 - Automatic Languages: Common and Halfling. Bonus Languages: Dwarven, Elven, Gnome, Goblin, and Orc. Smart halflings learn the languages of their friends and enemies.
 - Favored Class: Rogue. A multiclass halfling’s rogue class does not count when determining whether she take an experience point penalty for multiclassing (see XP for Multiclass Characters, page 60). Halflings have long had to rely on stealth, wit, and skill, and the vocation of rogue comes naturally to them.
 
-hitting a human, just as a human has an easy time hitting an ogre, and an ogre has an easy time hitting a giant.
-
-| A | Small | character’s carrying | capacity is three-quarters of | that | of | a |
-| --- | --- | --- | --- | --- | --- | --- |
-| Medium |  | character (see Bigger and | Small Creatures, page 162). |  |  |  |
-| A | Small | character generally | moves about two-thirds as | fast | as | a |
-
-Medium character. A Small character must use smaller weapons than a Medium character (see Weapon Size, page 113).
+hitting a human, just as a human has an easy time hitting an ogre, and an ogre has an easy time hitting a giant. A Small character’s carrying capacity is three-quarters of that of a Medium character (see Bigger and Small Creatures, page 162). A Small character generally moves about two-thirds as fast as a Medium character. A Small character must use smaller weapons than a Medium character (see Weapon Size, page 113).
 
 dventurers seek gold, glory, justice, fame, power, knowledge, or maybe some other goals—perhaps noble or perhaps base. Each chooses a different way to attain those goals, from brutal combat power, to mighty magic, to subtle skills. Some adventurers prevail and grow in experience, wealth, and power. Others die.
 
@@ -1024,9 +1017,9 @@ Table 3–2: Experience and Level-Dependent Benefits
 | 15th | 105,000 | 18 | 9 | 6th | — |
 | 16th | 120,000 | 19 | 9-1/2 | — | 4th |
 | 17th | 136,000 | 20 | 10 | — | — |
-| 18th | 153,000 |  | 10-1/2 | 7th | — |
-| 19th | 171,000 |  |  | — | — |
-| 20th | 190,000 |  | 11-1/2 | — | 5th |
+| 18th | 153,000 | 21 | 10-1/2 | 7th | — |
+| 19th | 171,000 | 22 | 11 | — | — |
+| 20th | 190,000 | 23 | 11-1/2 | — | 5th |
 
 For multiclass characters, feats and ability score increases are gained according to character level, not class level. Thus, a 3rd-level wizard/1st-level fighter is a 4th-level character overall and eligible for her first ability score boost.
 
@@ -2275,8 +2268,8 @@ Alhandra
 | 16th | +16/+11/+6/+1 | +10 | +5 | +5 |  | 2 | 2 | 1 | 1 |
 | 17th | +17/+12/+7/+2 | +10 | +5 | +5 |  | 2 | 2 | 2 | 1 |
 | 18th | +18/+13/+8/+3 | +11 | +6 | +6 | Remove disease 5/week | 3 | 2 | 2 | 1 |
-| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |  |  |  |  |  |
-| 20th | +20/+15/+10/+5 | +12 | +6 | +6 |  |  |  |  |  |
+| 19th | +19/+14/+9/+4 | +11 | +6 | +6 |  | 3 | 3 | 3 | 2 |
+| 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Smite evil 5/day | 3 | 3 | 3 | 3 |
 
 Among the savage humanoids, paladins are all but unheard of.
 
@@ -2293,8 +2286,6 @@ Abilities: Charisma enhances a paladin’s healing, self-protective capabilities
 Alignment: Lawful good.
 
 Hit Die: d10.
-
-Smite evil 5/day
 
 Class Skills The paladin’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Profession (Wis), Ride (Dex), and Sense Motive (Wis). See Chapter 4: Skills for skill descriptions.
 
@@ -2462,7 +2453,7 @@ Table 3–13: The Ranger makes it easier for him to find and defeat such foes. e
 | 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight | 2 | 2 | 2 | 1 |
 | 18th | +18/+13/+8/+3 | +11 | +11 | +6 |  | 3 | 2 | 2 | 1 |
 | 19th | +19/+14/+9/+4 | +11 | +11 | +6 |  | 3 | 3 | 3 | 2 |
-| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |  |  |  |  |
+| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy | 3 | 3 | 3 | 3 |
 
 Rangers can be of any alignment. Most are good, and usually function as protectors of the wild areas. In this role, a ranger seeks out and destroys or Soveliss drives off evil creatures that threaten the wilderness. Good rangers also protect those who travel through the wilderness, serving sometimes as guides and sometimes as unseen guardians. Most rangers are also chaotic, preferring to follow the ebb and flow of nature or of their own hearts instead of rigid rules. Evil rangers, though rare, are much to be feared. They revel in nature’s thoughtless cruelty and seek to emulate her most fearsome predators. They gain divine spells just as good rangers do, for nature herself is indifferent to good and evil.
 
@@ -3001,8 +2992,8 @@ Spells per Day
 | 16th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
 | 17th | +8/+3 | +5 | +5 | +10 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
 | 18th | +9/+4 | +6 | +6 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
-| 19th | +9/+4 | +6 | +6 | +11 |  |  |  |  |  |  | 4 | 4 | 4 | 3 |  |
-| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |  |  |  |  |  | 4 | 4 | 4 | 4 |  |
+| 19th | +9/+4 | +6 | +6 | +11 |  | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
+| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 Some wizards prefer to specialize in a certain type of magic. Specialization makes a wizard more powerful in her chosen field, but it denies her access to some of the spells that lie outside that field. (See School Specialization, page 57.)
 
@@ -4522,8 +4513,7 @@ Check: Typical riding actions don’t require checks. You can saddle, mount, rid
 | Stay in saddle | 5 | Spur mount | 15 |
 | Fight with warhorse | 10 | Control mount in battle | 20 |
 | Cover | 15 | Fast mount or dismount | 20[^p80-1] |
-
-Soft fall
+| Soft fall | 15 |  |  |
 
 Guide with Knees: You can react instantly to guide your mount with your knees so that you can use both hands in combat. Make your Ride check at the start of your turn. If you fail, you can use only one hand this round because you need to use the other to control your mount.
 
@@ -4855,7 +4845,7 @@ You make a Use Magic Device check each time you activate a device such as a wand
 
 You must consciously choose which requirement to emulate. That is, you must know what you are trying to emulate when you make a Use Magic Device check for that purpose. The DCs for various tasks involving Use Magic Device checks are summarized on the table Lidda below. magic
 
-Task Use Magic Device DC Activate blindly 25 Decipher a written spell 25 + spell level Use a scroll 20 + caster level Use a wand 20 Emulate a class feature 20 Emulate an ability score See text Emulate a race Emulate an alignment a +3 Activate Blindly: Some magic items are activated by special words, usual thoughts, or actions. You can activate such an item as if you were using the activation word, thought, or action, even when you’re not bonus and even if you don’t know it. You do have to perform some of equivalent activity in order to make the check. That is, you must speak, wave the item around, or otherwise attempt to get it to activate. You get a special +2 bonus on your Use Magic Device check if you’ve activated the item in question at least once before. If you fail by 9 or less, you can’t activate the device. If you fail by 10 or more, you suffer a mishap. A mishap means that magical energy gets released but it doesn’t do what you wanted it to do. The DM determines the result of a mishaps, as with scroll mishaps. The default mishaps are that the item affects the wrong target or that uncontrolled magical energy is released, dealing 2d6 points of damage to you. This mishap is in addition to the chance for a mishap that you normally run when you cast a spell from a scroll that you could not otherwise cast yourself (see the Dungeon Master’s Guide).
+Task Use Magic Device DC Activate blindly 25 Decipher a written spell 25 + spell level Use a scroll 20 + caster level Use a wand 20 Emulate a class feature 20 Emulate an ability score See text Emulate a race 25 Emulate an alignment 30 a +3 Activate Blindly: Some magic items are activated by special words, usual thoughts, or actions. You can activate such an item as if you were using the activation word, thought, or action, even when you’re not bonus and even if you don’t know it. You do have to perform some of equivalent activity in order to make the check. That is, you must speak, wave the item around, or otherwise attempt to get it to activate. You get a special +2 bonus on your Use Magic Device check if you’ve activated the item in question at least once before. If you fail by 9 or less, you can’t activate the device. If you fail by 10 or more, you suffer a mishap. A mishap means that magical energy gets released but it doesn’t do what you wanted it to do. The DM determines the result of a mishaps, as with scroll mishaps. The default mishaps are that the item affects the wrong target or that uncontrolled magical energy is released, dealing 2d6 points of damage to you. This mishap is in addition to the chance for a mishap that you normally run when you cast a spell from a scroll that you could not otherwise cast yourself (see the Dungeon Master’s Guide).
 
 Decipher a Written Spell: This usage works just like deciphering a written spell with the Spellcraft skill, except that the DC is 5 points higher. Deciphering a written spell requires 1 minute of concentration. Emulate an Ability Score: To cast a spell from a scroll, you need a high score in the appropriate ability (Intelligence for wizard spells, Wisdom for divine spells, or Charisma for sorcerer or bard spells). Your effective ability score (appropriate to the class you’re emulating when you try to cast the spell from the scroll) is your Use Magic finds that using a Device check result minus 15. If you already have a high device can be risky. enough score in the appropriate ability, you don’t need to make this check. Emulate an Alignment: Some magic items have positive or negative effects based on the user’s alignment. Use Magic Device lets you use these items as if you were of an alignment of your choice. For example, a book of vile darkness damages nonevil characters who touch it. With a successful Use Magic Device check, Lidda could emulate an evil alignment so that she could handle a book of vile darkness safely. You can emulate only one alignment at a time.
 

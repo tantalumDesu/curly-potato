@@ -3663,13 +3663,7 @@ Freilya Stormwind CR 11 Female half-elf bard 5/urban savant 6 LN Medium humanoid
 
 0 (3/day)—daze (DC 13), detect magic, know direction, light, mage hand, read magic Abilities Str 10, Dex 14, Con 10, Int 14, Wis 12, Cha 16 SQ able to notice secret or concealed doors Feats Dodge, Favored*, Great Fortitude, Weapon Finesse
 
-*New feat described on page 61 Skills Balance +5, Bluff +7, Climb +4, Decipher Script +6,
-
-| Diplomacy | +11 (+13 in organization), Disable | Device |
-| --- | --- | --- |
-| +6, Escape<br>organization), | Artist +5, Gather Information +11<br>Hide +7, Jump +4, Knowledge | (+13 in<br>(arcana) |
-
-+7, Knowledge (dungeoneering) +14, Knowledge (local) +10, Knowledge (nature) +8, Listen +8, Move Silently +7, Open Lock +6, Perform +11 (oratory), Profession (scribe) +8, Search +6, Sense Motive +5, Spellcraft +6, Spot +12, Tumble +10 Possessions +2 studded leather armor, +1 short sword, light crossbow with 20 bolts, gauntlets of ogre power, ring of protection +2, rope of climbing
+*New feat described on page 61 Skills Balance +5, Bluff +7, Climb +4, Decipher Script +6, Diplomacy +11 (+13 in organization), Disable Device +6, Escape Artist +5, Gather Information +11 (+13 in organization), Hide +7, Jump +4, Knowledge (arcana) +7, Knowledge (dungeoneering) +14, Knowledge (local) +10, Knowledge (nature) +8, Listen +8, Move Silently +7, Open Lock +6, Perform +11 (oratory), Profession (scribe) +8, Search +6, Sense Motive +5, Spellcraft +6, Spot +12, Tumble +10 Possessions +2 studded leather armor, +1 short sword, light crossbow with 20 bolts, gauntlets of ogre power, ring of protection +2, rope of climbing
 
 # Churches
 
