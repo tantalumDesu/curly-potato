@@ -2491,7 +2491,7 @@ Level: Sorcerer/wizard 4
 
 You expel your breath weapon, which crackles with eye-splitting intensity.
 
-The blessed aim spell grants
+The blessed aim spell grants all of a blackguard’s nearby allies a better chance to hit with ranged attacks
 
 This spell functions like breath flare (page 38), except that targets that fail their saving throws against your breath weapon are permanently blinded, rather than dazzled.
 
@@ -2518,8 +2518,6 @@ Spell Resistance: Yes
 Whipping your head forward with the last word of the spell, you spit a globule of dark liquid at your foe.
 
 You spit caustic saliva into your target’s eyes with a successful ranged touch attack. A –4 penalty applies to the attack roll. The subject is blinded until it can wash its eyes with water or some other rinsing fluid, which requires a standard action.
-
-all of a blackguard’s nearby allies a better chance to hit with ranged attacks
 
 This spell has no effect on creatures without eyes or creatures that don’t depend on eyes for vision.
 
@@ -4473,7 +4471,7 @@ Spell Resistance: Yes
 
 Sweeping your arm about and clutching it to your chest, you draw the last breaths of fallen foes from their choking mouths and inhale them to fuel your own power.
 
-Greater consumptive field
+Greater consumptive field snuffs out the lives of the weak and grants tremendous power to evil clerics
 
 All creatures in the area with fewer than 0 hit points that fail their saving throws die, and you gain 1d8 temporary hit points and a +2 bonus to Strength for each death caused by this spell and until the spell’s duration expires.
 
@@ -4490,8 +4488,6 @@ No creature can be affected by this spell more than once per casting, regardless
 Necromancy [Death, Evil]
 
 Level: Cleric 7
-
-snuffs out the lives of the weak and grants tremendous power to evil clerics
 
 This spell functions like consumptive field, except that the field affects all creatures in the area with 9 hit points or fewer. Such creatures that fail their saving throws die, and creatures that fall to 9 hit points or lower in the area after the spell is cast are likewise subject to its effect.
 
@@ -7483,15 +7479,13 @@ The field absorbs only magic that is actually used within its area. Ongoing magi
 
 An energy transformation field has a single spell linked to it. When the field has absorbed spell levels equal to the spell level of its linked spell, it automatically casts that spell at a point within the field designated by you at the time of the casting of the field. This expends those absorbed spell levels (although unused levels remain until they are used or expire). The cast spell functions as if cast by you in terms of duration and all level-based spell effects. Absorbed spell levels fade at a rate of one per day if not used. The field automatically triggers its linked spell if it has enough stored spell levels and the dura-
 
-This tion of its previous casting has expired. If a linked spell requires concentration to maintain, the field expends one spell Material Component: Three drops of level for every hour of concentration (the field’s concentration is interrupted only by its complete destruction). Spells that require a target will target XP Cost: 250 XP. the living creature nearest to the
+This gnome druid chose to cast a cold version of energy vortex tion of its previous casting has expired. If a linked spell requires concentration to maintain, the field expends one spell Material Component: Three drops of level for every hour of concentration (the field’s concentration is interrupted only by its complete destruction). Spells that require a target will target XP Cost: 250 XP. the living creature nearest to the
 
 ## field. ENERGY VORTEX
 
 Typical spells linked to an energy transformation field are blindness/deafness, fireball, suggestion, summon monster, or wall of force. Spells that have a costly material component or an XP cost cannot be linked to a field, but those with a costly focus can if the focus object is present within the field (typically sealed into a wall or in a secret compartment).
 
 Only Mordenkainen’s disjunction, limited wish, wish, or similar spells can destroy the energy transformation field. Spells of lower level, such as dispel magic and greater dispel magic, are absorbed by it, and an antimagic field prevents it from absorbing magical energy within the field but does not otherwise hamper this spell. If two or more field spells share an overlapping area, each field
-
-gnome druid chose to cast a cold version of energy vortex
 
 has an equal chance of absorbing a spell effect in that area.
 
@@ -9688,9 +9682,7 @@ in water as easily as you do in air. You cannot fall or take falling damage. You
 
 heard with Listen checks if you don’t wish to be while in ghostform. You have no Strength score while incorporeal, so your Dexterity modifier applies to both your melee attacks and ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to you. You have an innate sense of direction and can move at full speed even when you cannot see.
 
-appearance
-
-Already shaken by the
+Already shaken by the appearance of the ghostly bard, the azers flee upon hearing the spirit’s haunting tune
 
 ## GHOSTHARP
 
@@ -9714,11 +9706,7 @@ Spell Resistance: No
 
 You place the coin on the table, touch it, and whisper the words of the spell. Softly the coin begins to replay the music of the previous night’s performance.
 
-You prepare an object that records and replays a song previously played or sung in its vicinity. When cast, the spell searches a radius of 50 feet for the lingering notes of a tune played there within the last day. It records these notes and reverberations. At your verbal command, “Play,” the ghostharp replays the music. The tune repeats until you command it to stop, or until its duration comes to an end. The ghostharp does not record conversations. Its imperfect replay can’t reproduce bardic music or
-
-of the ghostly bard, the azers flee upon hearing the spirit’s haunting tune
-
-other magical effects, nor can it cast spells.
+You prepare an object that records and replays a song previously played or sung in its vicinity. When cast, the spell searches a radius of 50 feet for the lingering notes of a tune played there within the last day. It records these notes and reverberations. At your verbal command, “Play,” the ghostharp replays the music. The tune repeats until you command it to stop, or until its duration comes to an end. The ghostharp does not record conversations. Its imperfect replay can’t reproduce bardic music or other magical effects, nor can it cast spells.
 
 ## GHOUL GAUNTLET
 
@@ -10574,7 +10562,7 @@ Saving Throw: Fortitude negates
 
 Spell Resistance: Yes
 
-The assassin didn’t even
+The assassin didn’t even bother to speak to the guards before he killed them with a heart ripper spell
 
 With a sweep of your hand, invisible magic slams into your target. With a bloody pop and squelch, the heart of your target bursts out its back, dropping the creature like a discarded rag doll.
 
@@ -10594,7 +10582,7 @@ Range: Close (25 ft. + 5 ft./2 levels)
 
 Area: Living creatures within a 5-ft.- radius burst
 
-Duration: 1 round/level bother to speak to the guards before he killed them with a heart ripper spell
+Duration: 1 round/level
 
 | Saving Throw: Fortitude partial | by normal means; doing so ends the |
 | --- | --- |
@@ -12065,7 +12053,7 @@ Saving Throw: Will negates creature’s skeleton changes to iron. (harmless) The
 
 Spell Resistance: Yes (harmless) bonus to AC.
 
-With few words
+With few words and a gesture, a necromancer gives his skeletal allies bones of iron
 
 You watch as your target’s skin lightens and takes on a translucent look.
 
@@ -12074,8 +12062,6 @@ The subject of lesser ironguard becomes immune to nonmagical metal. Metal items 
 Because you pass through metal, you can ignore armor bonuses from nonmagic metal armor on opponents you attack with unarmed attacks.
 
 Material Component: A tiny shield of wood, glass, or crystal.
-
-and a gesture, a necromancer gives his skeletal allies bones of iron
 
 IRONGUTS Material Component: A vial contain- Abjuration
 
@@ -12163,7 +12149,7 @@ Effect: One or more created worgs
 
 Duration: 1 round/level (D)
 
-The junglerazer spell turns forest to ash ruins plant creatures
+The junglerazer spell turns forest to ash and ruins plant creatures
 
 | Saving Throw: None | Duration: Concentration; see text |
 | --- | --- |
@@ -12183,8 +12169,6 @@ Focus: One carving of a worg for each JUNGLERAZER that you create (25 gp each).
 | Casting Time: 1 standard action | Duration: Instantaneous |
 | Range: 10 ft. | Saving Throw: Reflex half |
 | Area: 10-ft.-radius emanation<br>centered on you | Spell Resistance: Yes |
-
-and
 
 Spell Resistance: No
 
@@ -14384,7 +14368,7 @@ You cast the spell, and the surrounding shadows shift at your command, flying to
 
 This spell gives the subjects concealment, but the shifting magic shadows also inhibit the subjects’ ability to ascer-
 
-The tain their surroundings. The subjects can see only 5 feet through the shadows that coat them, and foes within that range have concealment from the NIGHT’S CARESS subjects. Darkvision does not penetrate a net of shadows.
+The nauseating breath spell can effectively incapacitate foes tain their surroundings. The subjects can see only 5 feet through the shadows that coat them, and foes within that range have concealment from the NIGHT’S CARESS subjects. Darkvision does not penetrate a net of shadows.
 
 ## NIGHTMARE LULLABY
 
@@ -14411,8 +14395,6 @@ Spell Resistance: Yes
 Your music calms your foe, sending it to sleep while it remains upright. As you perform, it starts to twitch and moan, as if tormented by unseen fears.
 
 This spell can put a target into a surreal, sleepwalking state. The target must The spell has a special effect on an make a Will saving throw or become
-
-nauseating breath spell can effectively incapacitate foes
 
 confused, thinking it has entered a nightmare.
 
@@ -14956,7 +14938,7 @@ Thinking sweet thoughts of home and hearth, you conjure an invisible bastion of 
 
 You conjure up a grand pavilion-sized tent that has a single entrance on the plane from which the spell was cast. The entry point looks like a faint shimmering in the air that is 10 feet wide by 15 feet high. Only those you
 
-A pavilion of grandeur designate can enter the pavilion, and the entrance is shut and made invisible behind you when you enter. You Reflex negates; see text can open it again from your own side at will. Once observers have passed beyond the entrance, they are in a spacious tent decorated in the colors of your faith. The lighting can vary between darkness and daylight, and the temperature between 40 and 90 degrees Fahrenheit, at your discretion when casting the spell.
+A pavilion of grandeur spell provides adventurers with a spectacular resting place between battles designate can enter the pavilion, and the entrance is shut and made invisible behind you when you enter. You Reflex negates; see text can open it again from your own side at will. Once observers have passed beyond the entrance, they are in a spacious tent decorated in the colors of your faith. The lighting can vary between darkness and daylight, and the temperature between 40 and 90 degrees Fahrenheit, at your discretion when casting the spell.
 
 The pavilion is sumptuously furnished, including a full meal for a dozen creatures per caster level. Anyone who spends 1 hour dining here gains benefits identical to those of a heroes’ feast spell (PH 240). While in the pavilion, creatures heal naturally at double the normal rate (not including fast healing or regeneration).
 
@@ -14971,8 +14953,6 @@ Components: V, S, DF
 Casting Time: 1 standard action
 
 Range: Close (25 ft. + 5 ft./2 levels)
-
-spell provides adventurers with a spectacular resting place between battles
 
 Duration: 1 round/level; see text
 
@@ -15184,7 +15164,7 @@ Mobility, Multiattack, Weapon
 
 Focus (bite) Skills Listen +20, Spot +20 Fearsome Roar (Su) 120-ft. radius, once every 1d4 rounds, Will DC 26 negates. Creatures within 30 feet become panicked, others within the area become frightened for 3d6 rounds if they fail their saves.
 
-The phantom stag
+The phantom stag spell provides a druid with a powerful mount to ride into battle
 
 PHANTOM FOE First, the subject believes it is being flanked by the phantom foe and the Illusion (Phantasm) [Mind-Affecting] real creature the foe duplicates. Thus,
 
@@ -15209,8 +15189,6 @@ Spell Resistance: No the subject attempts to attack the creature duplicated by t
 Creatures other than the subject creature currently threatens it that it cannot see the phantom foe, although deems most dangerous. The form of they can attempt to guess its location this phantom foe changes as appropriby how the target acts. If the subject is ate whenever the target perceives a not threatened by any creature at the different threatening creature more start of its turn, the spell ends. dangerous than the last. This illusory
 
 Focus: A tiny pewter figure of a wardouble provides two effects. rior that is worth 10 gp.
-
-spell provides a druid with a powerful mount to ride into battle
 
 ## PHANTOM STAG
 
@@ -16061,7 +16039,9 @@ Spell Resistance: Yes
 
 You fire a ray of swirling, multihued light drawn from radiant energies. The light’s hues wind together but remain independent.
 
-You must succeed on a ranged touch attack with the ray to strike a target. If you hit, the subject is dazzled for 1 minute. The spell also deals 1d12 points of damage per three caster levels (maximum 5d12). A rainbow beam deals a random type of damage as determined by the following table. If two types of energy are indicated, rainbow beam deals half its damage from each type of energy indicated. Creatures apply energy resistance separately to each type of damage.
+You must succeed on a ranged touch attack with the ray to strike a target. If you hit, the subject is dazzled for 1 minute. The spell also deals 1d12 points of damage per three caster levels (maximum 5d12). A rainbow beam deals a random type of damage as determined by the following table. If two types of energy are indicated, rainbow beam deals half its damage from each type
+
+A rainbow blast spell strikes foes with every type of energy of energy indicated. Creatures apply energy resistance separately to each type of damage.
 
 | 1d8 | Color Damage Type of damage. Creatures apply resistance |
 | --- | --- |
@@ -16091,10 +16071,6 @@ You must succeed on a ranged touch attack with the ray to strike a target. If yo
 | This spell is a wide-spectrum blast of<br>radiant energy composed of all five | than an inch. |
 
 energy types. Rainbow blast deals 1d6 points of damage from each of the five energy types (acid, cold, electricity, fire, and sonic), for a total of 5d6 points
-
-rainbow
-
-A blast spell strikes foes with every type of energy
 
 The subject of this spell gains magical buoyancy and floats on the surface of the water for the duration of the spell, despite its weight or normal buoyancy. It cannot swim below the surface of the water. Creatures that must breathe water can still do so. If the subject is underwater at the time this spell is cast, it rises toward the surface at a speed of 150 feet. The magic of the spell prevents the subject from taking damage from the speed of the ascent. This spell is particularly effective at raising sunken ships from the deep. If you know the exact details of the shipwreck (its appearance, its name, the date of its creation, its history, and the circumstances of its sinking), the vertical distance between you and the subject is not a factor. When cast to raise a shipwreck, the spell brings up all surviving fragments of the ship, along with any loose objects that are in contact with the ship or enclosed inside it. The ship and its fragments remain on the surface of the ocean until the spell’s duration ends, at which point the ship sinks again if it has not been repaired. (Multiple consecutive castings of the spell might be needed to keep the ship afloat long enough to be fully repaired.)
 
@@ -16429,13 +16405,11 @@ You speak the words of this spell and your claws shine with lustrous yellow radi
 
 Choose one of your natural weapons that deals slashing or piercing damage (such as a bite or a single claw). That natural weapon’s threat range doubles (in most cases, becoming 19–20). The effect of this spell does not stack with any other effects that increase a weapon’s threat range.
 
-Reality maelstrom creates a and objects nearby lift into the air as everything is drawn inexorably toward the rip in reality.
+Reality maelstrom creates a hole in the cosmology of the planes and objects nearby lift into the air as everything is drawn inexorably toward the rip in reality.
 
 You tear a temporary hole in reality itself that sucks all loose material and living creatures into it, sending them to a random plane (see sidebar). Everything sucked into the reality maelstrom goes to the same plane.
 
 Reality maelstrom has a primary area and a secondary area. The primary area is the hole itself: a sphere with a 20-foot radius centered on the spell’s point of origin. Within that area, all unattended objects weighing 100 pounds or less are sucked into the maelstrom, as are all individuals who fail a Will saving throw.
-
-hole in the cosmology of the planes
 
 The rip also creates a windstorm of air that affects objects and creatures in the secondary area of the spell. The secondary area is all the space farther than 20 feet from the spell’s point of origin but not farther than 40 feet away. All unattended objects within the secondary area that weigh 50 pounds or less are drawn into the primary area of the maelstrom. Individuals within the secondary area must make a Reflex saving throw. Those who fail are sucked into the primary area and must then make a Will saving throw to avoid being drawn into the maelstrom.
 
@@ -16535,11 +16509,11 @@ Elemental
 
 96–97
 
-| 98 | Positive |
+| 98 | Positive Energy Plane |
 | --- | --- |
-| 99 | Negative |
+| 99 | Negative Energy Plane |
 
-Plane of Water Energy Plane Energy Plane
+Plane of Water
 
 Demiplane
 
@@ -17278,7 +17252,7 @@ Saving Throw: None
 
 Spell Resistance: No
 
-Even fallen angels can be brought to life
+Even fallen angels can be brought to life and light again with the revive outsider spell
 
 Touching the corpse of the creature, you whisper to its departed spirit, calling it back—but not to life.
 
@@ -17288,9 +17262,7 @@ Revive undead restores hit points to the subject up to a total of 1 hit point pe
 
 An undead that has been destroyed by a turning effect can’t be revived by this spell.
 
-The subject of the spell loses one level or Hit Die (if it doesn’t have a character class level, it loses a HD) when and light again with the revive outsider spell
-
-it is revived. This level loss cannot be repaired by any spell. If the subject is 1st level, it loses 2 points of Charisma instead. An undead that was destroyed with spells prepared has a 50% chance of losing any given spell upon being revived, in addition to losing spells for losing a level. A spellcasting undead creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level. Material Component: A black pearl Material Component: Diamonds worth worth at least 5,000 gp.
+The subject of the spell loses one level or Hit Die (if it doesn’t have a character class level, it loses a HD) when it is revived. This level loss cannot be repaired by any spell. If the subject is 1st level, it loses 2 points of Charisma instead. An undead that was destroyed with spells prepared has a 50% chance of losing any given spell upon being revived, in addition to losing spells for losing a level. A spellcasting undead creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level. Material Component: A black pearl Material Component: Diamonds worth worth at least 5,000 gp.
 
 ## REVIVIFY RHINO’S RUSH
 
@@ -18085,7 +18057,7 @@ As the links of chain in your hand dissipate to feed the arcane energies of your
 
 Creatures in the area that fail a Will save are entangled and unable to move.
 
-Shadow binding only
+Shadow binding only entraps the weak-willed
 
 ## SHADOW CACHE
 
@@ -18113,7 +18085,7 @@ You can temporarily stash small items on the Plane of Shadow (DMG 152) or perman
 
 You can reach into the Plane of Shadow through the portal created by shadow cache, but only small, nonliving objects can pass entirely through the hole. The cache can hold up to 30 cubic feet of material, or 250 pounds.
 
-You can recover objects placed in the portal throughout the duration of the spell, or by casting another shadow cache entraps the weak-willed later. A shadow cache remains stationary SHADOW HAND at the point where you create it. Items placed in a shadow cache can possibly be picked up by natives of the Plane of Shadow, and in any event are slowly moved by the morphic trait of the plane. For every 24 hours that passes, there is a 10% chance each day that objects placed on the Plane of Shadow with shadow cache are gone (either moved or taken).
+You can recover objects placed in the portal throughout the duration of the spell, or by casting another shadow cache later. A shadow cache remains stationary SHADOW HAND at the point where you create it. Items placed in a shadow cache can possibly be picked up by natives of the Plane of Shadow, and in any event are slowly moved by the morphic trait of the plane. For every 24 hours that passes, there is a 10% chance each day that objects placed on the Plane of Shadow with shadow cache are gone (either moved or taken).
 
 The spell cannot be cast on the Plane of Shadow itself, but only on planes coexistent with the Plane of Shadow.
 
@@ -18169,9 +18141,7 @@ The hand has an AC of 18 (+6 natural, +2 deflection) and has half as many hit po
 
 is a standard action, and it can move anywhere in range. If not given any
 
-landscape
-
-The shadow
+The shadow landscape spell brings a bit of the Plane of Shadow to the Material Plane
 
 commands, the hand follows you at your speed, maintaining the same distance from you. The spell ends if the hand moves out of the spell’s range. If carrying items and commanded to do something else, the hand drops whatever it is holding to complete its task (you can order the hand to rid itself of items gently as a standard action). Unlike Tenser’s floating disk, it does not have to follow you at a fixed distance—you direct where the hand goes.
 
@@ -18194,8 +18164,6 @@ Duration: 24 hours/level (D)
 Saving Throw: Reflex partial; see text
 
 Spell Resistance: Yes
-
-spell brings a bit of the Plane of Shadow to the Material Plane
 
 By infusing the nearby landscape with Hill: Even gentle hills become more power stolen from the Plane of Shadow, you make the surrounding terrain a more savage, dangerous place.
 
@@ -18968,7 +18936,7 @@ Range: Close (25 ft. + 5 ft./2 levels)
 
 Target: One creature
 
-Green slime from a slime wave
+Green slime from a slime wave spell devours everything but stone
 
 as he is lifted slightly off the ground. He slips five feet across the ground, into position to flank his opponent.
 
@@ -18984,9 +18952,7 @@ Level: Sorcerer/wizard 2
 
 Range: Medium (100 ft. + 10 ft./level)
 
-This spell functions like slide, except as described above, and you can slide the spell devours everything but stone
-
-subject creature 20 feet in a straight line. This movement likewise does not provoke attacks of opportunity.
+This spell functions like slide, except as described above, and you can slide the subject creature 20 feet in a straight line. This movement likewise does not provoke attacks of opportunity.
 
 ## SLIME WAVE
 
@@ -19197,7 +19163,7 @@ Components: V, S, M
 
 Casting Time: 1 standard action
 
-The snowshoes
+The snowshoes spell gives a druid the upper hand when fighting foes in the snow
 
 Range: Medium (100 ft. + 10 ft./level)
 
@@ -19231,8 +19197,6 @@ Material Component: A piece of ice or SNOWSHOES, MASS a small white rock chip.
 | radiance that fades but lingers. The creature | Level: Sorcerer/wizard 7 |
 | rises slightly out of the snow, as if it weighed | Components: V |
 | much less. | Casting Time: 1 standard action |
-
-spell gives a druid the upper hand when fighting foes in the snow
 
 The affected creature can walk lightly over ice and snow without having its speed reduced. The affected creature gains a 10-foot enhancement bonus to speed and is not required to make a Balance check or Reflex save to walk on ice and snow without slipping and falling, to avoid cracking ice it walks over, or to avoid falling through cracked ice. In addition, the affected creature does not leave a more readily discernible trail through ice and snow than it does on solid ground, denying trackers potential bonuses to follow the affected creature’s path. (See Weather, DMG 93–95, and Cold Dangers, DMG 302, for more details on the effects of weather and ice.)
 
@@ -20371,7 +20335,7 @@ You must succeed on a ranged touch attack with the ray to strike a target. When 
 
 In addition, if the victim attempts to cast a spell, it must succeed on a Concentration check with a DC equal to the sting ray’s DC + the level of the spell the subject is attempting to cast. For example, if a 6th-level sorcerer with a Charisma score of 16 casts sting ray on a wizard casting a fireball, the
 
-Sticky saddle gives a
+Sticky saddle gives a caster the ability to stay in the saddle, no matter how her mount moves
 
 Concentration check DC is 19 (16 [sting ray DC] + 3 [fireball spell level]).
 
@@ -20400,8 +20364,6 @@ Saving Throw: None
 Spell Resistance: Yes
 
 With a clenched fist, you make a tugging motion toward your target. A transparent, barely perceptible hand appears to plunge You gain damage reduction 10/adainto your target’s mouth.
-
-caster the ability to stay in the saddle, no matter how her mount moves
 
 With this spell, you steal all the air from the subject’s lungs, causing it to suffer a momentary respiratory crisis. It can take shallow breaths and act normally but is considered sickened for 1 minute. At any time during this minute, the subject can take a full-round action to get its wind back, ending the condition.
 
@@ -22136,7 +22098,7 @@ This spell creates a towering tsunami and sends it forth in a powerful wave to s
 
 Any creature that comes in contact with a tsunami as a result of movement during its turn is considered to have been struck by the tsunami ’s movement. A creature can attempt to extract another creature caught by a tsunami, providing the rescuer resists being swept up or knocked down by the tsunami and can reach the victim
 
-The tsunami
+The tsunami spell can wash the natural world clean of unbalancing force
 
 Extracting a victim in this manner requires a DC 20 Strength check.
 
@@ -22165,8 +22127,6 @@ Saving Throw: Reflex partial; see text on you
 Spell Resistance: No
 
 You unleash the power of this spell, and the walls of the tunnel begin to roil and shift on all sides, clenching in rapid succession as they fling your opponents down the hallway.
-
-spell can wash the natural world clean of unbalancing force
 
 You cause a section of tunnel to flex with peristaltic convulsions, crushing its contents and moving them along its length in the direction you designate. Each creature and object in the affected tunnel section is crushed for 1d6 points of damage per level (maximum 15d6) and is moved from its former position to a point just outside the affected tunnel section. A creature that makes a successful Reflex saving throw takes only half damage and is moved halfway from its former position in the tunnel toward the designated end of the tunnel section. When the spell duration expires, the tunnel returns to its former shape and size, with no harm done to its structure.
 
@@ -22321,7 +22281,7 @@ You invoke the mighty powers of the earth and it rises about you, limning you fr
 
 You take up the mantle of the earth, gaining power over it as long as you stand upon or beneath its surface. While energized with the awesome power of this spell, you can choose a spell from those listed below
 
-The undead torch spell lends once per round and use it as a spelllike ability. Using a spell in this way requires a standard action, even if the spell would normally have a longer casting time (such as move earth). UNHOLY STORM The spells granted by undermaster are earth lock, earthquake, excavate, flesh to stone, meld into stone, move earth, reverse gravity, soften earth and stone, statue, stone shape, stone tell, stone to flesh, transmute mud to rock, transmute rock to mud, tunnel swallow, wall of stone, and xorn movement.
+The undead torch spell lends an undead greater power to harm the living once per round and use it as a spelllike ability. Using a spell in this way requires a standard action, even if the spell would normally have a longer casting time (such as move earth). UNHOLY STORM The spells granted by undermaster are earth lock, earthquake, excavate, flesh to stone, meld into stone, move earth, reverse gravity, soften earth and stone, statue, stone shape, stone tell, stone to flesh, transmute mud to rock, transmute rock to mud, tunnel swallow, wall of stone, and xorn movement.
 
 Material Component: A deep blue spinel worth 500 gp.
 
@@ -22346,8 +22306,6 @@ When you cast this spell, a familiar and soothing song wells up in your mind.
 This spell brings to your mind a song that helps you retain your concentration. The song does not distract The rain damages good creatures, you from any task at hand—on the contrary, by humming along to the tune, you can focus your Material Component: A flask of unholy mind with ease. As long as
 
 ## this UNLUCK
-
-an undead greater power to harm the living
 
 spell is in effect, you can make a Perform check in place of a Concentration check.
 
@@ -23511,7 +23469,7 @@ Level: Balance 9
 
 Components: V
 
-A
+A whirling blade makes attacks against many foes
 
 Casting Time: 1 standard action
 
@@ -23542,8 +23500,6 @@ Level: Bard 2, sorcerer/wizard 2
 Components: V, S, F
 
 Casting Time: 1 standard action
-
-whirling blade makes attacks against many foes
 
 Range: 60 ft.
 
@@ -25888,7 +25844,7 @@ Second Wind: Dispel fatigue, grant bonus on
 
 Constitution checks.
 
-Spiritual chariot allows a mount to
+Spiritual chariot allows a mount to run unencumbered by the rider
 
 Sense Heretic: Glow reveals when evil creature is near.
 
@@ -25925,8 +25881,6 @@ Energized Shield: Shield provides user resistance 10, shield bash deals +2d6 dam
 Fell the Greatest Foe: Deal extra damage to creatures larger than you.
 
 Flame of Faith: Gives weapon the flaming burst special ability.
-
-run unencumbered by the rider
 
 Hand of Divinity: Gives +2 sacred or profane saving throw bonus to worshiper of your deity.
 

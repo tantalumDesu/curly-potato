@@ -882,6 +882,8 @@ Once this right is invoked, the Pact Primeval requires that the soul be granted 
 
 The soul is entitled to representation by the advocate of its choice. If the desired advocate is not already in Baator, the presiding devil must contact the individual to make the request, though it is under no obligation to provide transport to Baator. A harvester devil or erinyes is appointed the soul’s counsel if it lacks available representation. On the other side is a devil’s advocate, who speaks for the condemnation of the soul.
 
+Damned souls wishing to dispute the terms of their Faustian contracts must appear before the unforgiving baatezu justice Ashkult
+
 Only the following two defenses against condemnation are considered valid:
 
 The mortal was coerced or magically compelled into signing a Faustian pact.
@@ -897,10 +899,6 @@ It is also possible for a defendant to win her case on merit, only to suffer con
 Devil worshipers are easily the most despicable of mortals. Such individuals willingly exchange their souls for temporal power and the promise of greater stations in Baator. Most who join cults do so because they are disaffected with society and view an alliance with Baator as an act of supreme rebellion. Others embrace evil in this way because they are dissatisfied with their lives and frustrated with religion or society. A few dabble in the forbidden simply because they are bored or morbidly curious, not realizing the dangers such activities might invoke.
 
 A cult is a small religious cell dedicated to a single archdevil, or sometimes to another greater devil. Cults meet in secret places, such as basements or abandoned buildings, to
-
-contracts
-
-Damned souls wishing to dispute the terms of their Faustian must appear before the unforgiving baatezu justice Ashkult
 
 perform foul rites in honor of their infernal masters. During the day, cultists might lead ordinary lives, working shoulderto-shoulder with their fellow citizens, with no one the wiser about their nocturnal ventures.
 
@@ -3597,10 +3595,10 @@ Base
 | --- | --- | --- | --- | --- | --- |
 | Level | Bonus | Save | Save | Save | Special |
 | 1st | +0 | +0 | +0 | +2 | Hellfire blast +2d6 |
-| 2nd | +1 | +0 | +0 | +3 | Hellfire blast +4d6,<br>resistance to fire |
+| 2nd | +1 | +0 | +0 | +3 | Hellfire blast +4d6,<br>resistance to fire 10 |
 | 3rd | +2 | +1 | +1 | +3 | Hellfire blast +6d6, |
 
-Class Skills (2 + Int modifier per level): Concentration, Disguise, Knowledge (religion), Spellcraft, Use Magic Device.
+Class Skills (2 + Int modifier per level): Concentration, Disguise, Intimidate, Knowledge (arcana), Knowledge (the planes), Knowledge (religion), Spellcraft, Use Magic Device.
 
 ## CLASS FEATURES
 
@@ -3620,9 +3618,9 @@ Hellfire Shield (Sp): Starting at 3rd level, you can call up hellfire to surroun
 
 Invoking
 
-+1 level of existing invoking class hellfire infusion, +1 level of existing invoking class 10 hellfire shield +1 level of existing invoking class
++1 level of existing invoking class hellfire infusion, +1 level of existing invoking class
 
-Intimidate, Knowledge (arcana), Knowledge (the planes),
+hellfire shield +1 level of existing invoking class
 
 blast automatically strikes the target, which can attempt a Reflex saving throw for half damage (DC 10 + 1/2 your character level + your Cha modifier).
 
@@ -3969,9 +3967,9 @@ to charm +1 level of existing divine spellcasting class +1 level of existing div
 
 compulsion
 
-Class Skills (4 + Int modifier per level): Concentration, Decipher Knowledge (religion), Knowledge (the planes), Sense Motive, +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
+Class Skills (4 + Int modifier per level): Concentration, Decipher Script, Diplomacy, Gather Information, Intimidate, Knowledge (religion), Knowledge (the planes), Sense Motive, Spellcraft.
 
-Script, Diplomacy, Gather Information, Intimidate, Spellcraft.
++1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
 and firms your resolve to battle devils wherever you find them. Though your life is committed to freeing the wrongly held, you sometimes deal with fiends to get the information you need. Devils are treacherous, readily selling out their peers in the hopes of securing a better place among the baatezu hierarchy.
 
@@ -4792,7 +4790,7 @@ Components: V, S, M
 
 Casting Time: 1 standard action
 
-Investiture of the pit fiend produces
+Investiture of the pit fiend produces an unsubtle transformation
 
 Range: Close (25 ft. + 5 ft./2 levels)
 
@@ -4811,8 +4809,6 @@ You infuse a creature with the terrifying power of a pit fiend. The spell causes
 The power granted to the subject by investiture of the pit fiend can manifest in one of three ways. At the beginning of each round, the invested creature chooses which aspect of the spell will be in place.
 
 Aspect of Tyranny: The invested creature’s hands lengthen to horrific claws, and the creature gains powerful melee attacks. While the aspect of tyranny is in effect, the invested creature can attack with both its claws and wings. Each attack deals base damage of 2d6 points. The claws are treated as primary melee attacks with a natural weapon, and the wing attacks are treated as secondary attacks with a natural weapon. When making attacks with these claws and wings, the invested creature has a base attack bonus equal to its character level (or Hit Dice, if the invested creature has a level adjustment).
-
-an unsubtle transformation
 
 When taking a full attack action and using only the natural weapons granted by the aspect of tyranny, the secondary attacks are made with only a –2 penalty rather than the normal –5. Because these are natural attacks, the invested creature cannot make multiple attacks because of a high base attack bonus.
 
@@ -5632,7 +5628,7 @@ Size Modifiers acid) As statistics block
 
 –2 on attacks, AC, +8 grapple, –8 Hide
 
-–3 on attacks, AC, +12 grapple, –12 Hide hp for each individual beyond the minimum. For points.
+–3 on attacks, AC, +12 grapple, –12 Hide
 
 muttering and grumbling between shaking sobs. To comfort each other, they seek out others of their kind and pile on top of each other, forming heaps of quivering flesh not unlike massive tumors.
 
@@ -8205,5 +8201,5 @@ Robert Wiese entered the gaming hobby through the Boy Scouts and progressed from
 
 [^p26-star]: Lawful evil creatures only.
 [^p86-star]: New feat described above.
-[^p121-star]: Number given is for the smallest colony of that size category. Add 6 more instance, a Large colony containing twenty kalabons has 120 hit
+[^p121-star]: Number given is for the smallest colony of that size category. Add 6 more hp for each individual beyond the minimum. For instance, a Large colony containing twenty kalabons has 120 hit points.
 [^p164-star]: Spells are from Spell Compendium

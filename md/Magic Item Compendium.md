@@ -5734,7 +5734,7 @@ Cost to Create: 4,500 gp (plus 320 gp for masterwork rapier), 360 XP, 9 days.
 
 Rapier of unerring direction
 
-Raptor
+Raptor arrow
 
 Prerequisites: Craft Magic Arms and Armor, Sanctify Relic, true seeing.
 
@@ -5772,7 +5772,7 @@ Activation: See text
 
 Weight: 5 lb.
 
-As long as a quarterstaff, this rod is carved from a single length of arrow-straight ash, and its ends are shod in gold and silver bands. arrow
+As long as a quarterstaff, this rod is carved from a single length of arrow-straight ash, and its ends are shod in gold and silver bands.
 
 Designed to battle the denizens of the Lower Planes, a rod of celestial might functions as a +1/+1 quarterstaff. Its abili- ROD OF CATS ties can be activated only by a non-evil character. A rod of celestial might has two
 
@@ -5898,7 +5898,7 @@ This +1 silver heavy mace has three special abilities.
 
 As long as the rod of freedom is in your hand, you gain a +4 morale bonus on saving throws against charm or compulsion effects. This is a continuous effect and requires no activation.
 
-In addition, you can activate a rod of freedom as a free (mental) action at will to deal nonlethal damage without penalty it as a Armor, Craft Rod, Sanctify Relic, poison. special Cost to Create: 4,500 gp (plus 305 gp for attempt masterwork light mace), 360 XP, 9 days. level five
+In addition, you can activate a rod of freedom as a free (mental) action at will to deal nonlethal damage without penalty it as a Armor, Craft Rod, Sanctify Relic, poison. special Cost to Create: 4,500 gp (plus 305 gp for attempt masterwork light mace), 360 XP, 9 days. level
 
 Rod of surprises
 
@@ -5906,7 +5906,7 @@ Rod of enervating Rod of strike freedom
 
 Rod of cats
 
-that is under a charm or effect with the rod, you can activate swift (command) action to make a caster level check (1d20+9) and to dispel the effect (DC 11 + caster of the effect). This ability functions times per day.
+that is under a charm or effect with the rod, you can activate swift (command) action to make a caster level check (1d20+9) and to dispel the effect (DC 11 + caster of the effect). This ability functions five times per day.
 
 Arms and Armor, Craft Rod, break enchantment.
 
@@ -6134,7 +6134,7 @@ Prerequisites: Craft Magic Arms and Armor, Melf’s acid arrow, web.
 
 Cost to Create: 2,500 gp (plus 302 gp for masterwork dagger), 200 XP, 5 days.
 
-Staff of the unyielding
+Staff of the unyielding oak
 
 ## STAFF OF THE UNYIELDING OAK
 
@@ -6181,8 +6181,6 @@ Activation: —
 Weight: 12 lb.
 
 Half of the head of this greataxe is a curved blade, while the other side tapers to a chisel-
-
-oak
 
 point pick on the other. The haft looks as thought it’s made from cracked granite.
 
@@ -7940,7 +7938,7 @@ Prerequisites: Craft Wondrous Item, cat’s grace.
 
 Cost to Create: 300 gp, 24 XP, 1 day.
 
-Regdar tests out sandals of
+Regdar tests out boots of stomping, boots of the battle charger, boots of big stepping, sandals of springing, sandals of sprinting, and boots of dragonstriding
 
 Boots of Boots of Boots of Cost to Create: 1,000 gp, 80 XP, leaping swift passage sidestepping 2 days.
 
@@ -7963,8 +7961,6 @@ These heavy leather boots bear thick copper bands just above the ankle.
 When activated, boots of the battle charger allow you to make a charge attack as a standard action (rather than a full-round action), though the charge only includes movement up to your speed (rather than double your speed). You must make the charge attack in the round you activate the boots, or the effect is lost.
 
 If you also wear a magic item that grants an enhancement bonus to your Dexterity In addition, when you speak the comscore, you can move across
-
-boots of stomping, boots of the battle charger, boots of big stepping, springing, sandals of sprinting, and boots of dragonstriding
 
 difficult terrain and through squares occupied by allies when making a charge after activating the boots.
 
@@ -8019,6 +8015,8 @@ This ability functions three times per day.
 Prerequisites: Craft Wondrous Item, expeditious retreat.
 
 Cost to Create: 1,400 gp, 112 XP, 3 days.
+
+Tordek shops for new boots, trying out rock boots, boots of the mountain king, steadfast boots, boots of tremorsense, and boots of landing
 
 These comfortable, black leather boots have unusually springy soles.
 
@@ -8081,10 +8079,6 @@ Aura: Faint; (DC 16) transmutation
 Activation: — and swift (command)
 
 Weight: 2 lb.
-
-mountain
-
-Tordek shops for new boots, trying out rock boots, boots of the steadfast boots, boots of tremorsense, and boots of landing king,
 
 These light blue leather boots have very thick soles. Walking in them is like dancing in clouds.
 
@@ -9784,7 +9778,7 @@ Bracers of the blast barrier
 
 Goodberry bracelet
 
-Boots
+Boots of temporal
 
 ## DEATHGUARDIAN BRACERS
 
@@ -9834,7 +9828,7 @@ Prerequisites: Craft Wondrous Item, keen edge.
 
 Cost to Create: 2,500 gp, 200 XP, 5 days.
 
-of temporal acceleration
+acceleration
 
 Dimension stride boots
 
@@ -10285,7 +10279,7 @@ One executioner’s hood was worn by a ruler named Xeric IV, who publicly
 
 Fanged mask
 
-Lore
+Lore gem
 
 executed every member of his own extended family two centuries ago. Since then, the three hoods have been scattered across the globe by tides of war and conquest (Knowledge [religion] DC 20).
 
@@ -10309,9 +10303,7 @@ Weight: —
 
 These two ovals of murky glass are rimmed with brass and linked by a brass arch. When resting on the bridge of a wearer’s nose, the glass magically clears.
 
-These lenses expand your field of vision. Flanking opponents gain only a +1 bonus when attacking you instead of +2 (attack benefits that are conditional on flanking, such as a rogue’s sneak attack damage, still apply because you remain flanked). You gain a +2 competence bonus on Spot checks but take a –2 penalty on saves gem
-
-against gaze attacks. These are continuous effects and require no activation.
+These lenses expand your field of vision. Flanking opponents gain only a +1 bonus when attacking you instead of +2 (attack benefits that are conditional on flanking, such as a rogue’s sneak attack damage, still apply because you remain flanked). You gain a +2 competence bonus on Spot checks but take a –2 penalty on saves against gaze attacks. These are continuous effects and require no activation.
 
 Prerequisites: Craft Wondrous Item, true Eyes of power leech have no effect on nonseeing or ubiquitous vision (EPH 139).
 
@@ -17688,7 +17680,7 @@ Activation: Standard (manipulation)
 
 Weight: 5 lb.
 
-Artifi
+Artificer items: Cannith goggles, infinite scrollcase, spare hand
 
 This 3-foot-diameter, 4-inch-thick wooden hoop has four equally spaced handholds where the wood flattens slightly. A piece of thin twine crosses the middle of the ring.
 
@@ -17709,8 +17701,6 @@ Aura: Faint; (DC 16) conjuration, enchantment
 Activation: — and standard (command)
 
 Weight: 3 lb.
-
-cer items: Cannith goggles, infinite scrollcase, spare hand
 
 This pear-shaped cithern is crafted of rosewood and decorated with mother-of-pearl inlays in an abstract, scalloped pattern.
 
@@ -21444,9 +21434,7 @@ Prerequisites: Craft Wondrous Item, remove fear, possession of a piece of the se
 
 Cost to Create: 700 gp, 56 XP, 2 days.
 
-Fleet Warrior’s Array Pieces and Body
-
-Abilities
+Fleet Warrior’s Array Pieces and Abilities Body
 
 | Piece | Slot | Price (Level) | Ability |
 | --- | --- | --- | --- |
@@ -21455,7 +21443,7 @@ Abilities
 |  |  |  | 1/day water walk |
 | Vest of free movement | Torso |  |  |
 |  |  | 12,000 gp (13th) | 3/day freedom of movement for 3 rounds |
-| Fleet Warrior’s Array | Collection | Benefits<br>attacks of opportunity |  |
+| Fleet Warrior’s Array | Collection Benefits |  |  |
 | Pieces Worn | Benefit |  |  |
 | 2 pieces | +2 AC against |  |  |
 | 3 pieces | Dimension door |  |  |
@@ -21474,7 +21462,7 @@ Characters who have ranks in Knowledge (arcana), or who have the bardic knowledg
 
 DC 15: The fleet warrior’s array was created by an elf kingdom for a legion of warriors chosen for their speed and endurance. Called the Green Runners, these warriors received special training that built upon their talents. They were noted for tirelessly running long distances and for acting as expert scouts and commandos. The Green Runners were the kingdom’s elite fighting force, and bands of Green Runners were occasionally sent to aid the kingdom’s allies.
 
-1/day
+attacks of opportunity 1/day
 
 warrior’s array as an indication of rank. The highest-ranking members owned all three and were elevated out of the ranks of the legion to serve as an elite cadre of Green Runner guards for the royal family. Each of the elves in this group effectively held the rank of general and acted as an advisor to the king and queen, a position to which every Green Runner could aspire.
 
@@ -21594,7 +21582,7 @@ Garb of the Hunting Cat Pieces and Abilities Body
 | --- | --- | --- | --- |
 | Mask of the tiger | Face | 4,000 gp (8th) | Gain |
 | Claw gloves | Hands | 5,604 gp (10th) | +1 |
-| Mantle of the predator | Shoulders | 8,000 gp (11th) | +5<br>to |
+| Mantle of the predator | Shoulders | 8,000 gp (11th) | +5<br>to AC |
 
 Garb of the Hunting Cat Collection Benefits and direct the PCs toward some location or story you would like them to explore.
 
@@ -21631,7 +21619,7 @@ These gloves are made from tiger skin and fitted with sharp steel claws on the e
 
 Claw gloves are treated as a pair of +1 punching daggers for the purpose of fighting with them when both are worn. However, wearing claw gloves does not inhibit your ability to wield other weapons or otherwise use your hands. hunting cat In addition, if you charge or use Spring Attack while you are wearing claw gloves
 
-Ability Track (or +5 Survival); low-light vision punching daggers; two claw attacks on charge or Spring Attack on Hide and Move Silently; +1d6 against foes denied Dex bonus AC
+Ability Track (or +5 Survival); low-light vision punching daggers; two claw attacks on charge or Spring Attack on Hide and Move Silently; +1d6 against foes denied Dex bonus
 
 and both your hands are empty, you can make an off-hand claw glove attack in addition to the normal claw glove attack granted (though both attacks take normal penalties for fighting with two weapons). You can’t combine this extra attack with an attack with any other weapon, nor is it cumulative with any other effect that grants you extra attacks when charging or using Spring Attack.
 
@@ -21809,7 +21797,7 @@ Characters who have ranks in Knowledge (arcana), or who have the bardic knowledg
 
 DC 15: The instruments of the blood gift were created by a sorcerer named Palamandius, who used the principle behind their manufacture to free himself and other sorcerers from the tyranny of a mysterious group called the Wizards of the Pure.
 
-Instruments of
+Instruments of the blood gift
 
 DC 20: A cabal known as the Wizards of the Pure sought to eliminate all inborn magical talent in the world. The cabal despised all those who came by their magic from birth without study or With the insight gained while in capsacrifice—they equated such gifts with devilish pacts and demonic corruption. The Pure spoke of the dangers of uncontrolled magical ability and “untrained talent.” DC 25: A scattering of surviving mem- In truth, the Wizards of the Pure did more than seek—they sent out agents to secretly round up a sampling of sorcerers and other spontaneous spellcasters. Across many lands, sorcerers of power large and small went missing.
 
@@ -21818,8 +21806,6 @@ The captives found themselves bound within the confines of a dead zone where DC 
 Fortunately for the captives, one among them, a spellscale (see Races of the Dragon) named Palamandius, possessed particular talent. In his dreams, he could almost taste again the magic that once ran in his blood. In those dreams, he found salvation. Using the power of his own blood to wake and catalyze his suppressed sorcery—even
 
 ## BANDS OF BLOOD RAGE
-
-the blood gift
 
 within the dead magic zone—he blasted himself and his companions free. Unprepared for the escape, the Pure saw its power base destroyed.
 
@@ -21853,27 +21839,18 @@ Each time you don bands of blood rage, they deal 1 point of damage to you. This 
 
 When you activate bands of blood rage, you and any willing ally within 30 feet can enter a blood rage that lasts for 5 rounds.
 
-Pieces
+Instruments of the Blood Gift Pieces and Abilities Body
 
-Instruments of the Blood Gift Body and Abilities
-
-| Piece | Slot |
-| --- | --- |
-| Bands of blood rage | Arms |
-| Barb of retribution | Hands |
-| Blood claw choker | Throat |
-
-| Price (Level) | Ability |
-| --- | --- |
-| 2,600 gp (7th) | 3/day grant blood rage |
-| 4,500 gp (9th) | 1/day force enemy to reroll save with penalty |
-| 12,000 gp (13th) | +2 Con; 2/day regain sorcerer spell slot |
-
-Collection
-
-Instruments of the Blood Gift Pieces Worn Benefit 2 pieces Automatically 3 pieces 3/day expend
-
-This blood rage can’t be ended prematurely except by unconsciousness or any effect that would end a rage (such as a calm emotions spell). Unlike a barbarian’s rage, the blood rage doesn’t limit your actions in any way.
+| Piece | Slot | Price (Level) | Ability |
+| --- | --- | --- | --- |
+| Bands of blood rage | Arms | 2,600 gp (7th) | 3/day grant blood rage |
+| Barb of retribution | Hands | 4,500 gp (9th) | 1/day force enemy to reroll save with penalty |
+| Blood claw choker | Throat | 12,000 gp (13th) | +2 Con; 2/day regain sorcerer spell slot |
+| Instruments of the | Blood Gift Collection Benefits |  |  |
+| Pieces Worn | Benefit |  |  |
+| 2 pieces | Automatically |  |  |
+| 3 pieces | 3/day expend |  |  |
+| This blood rage can’t be<br>turely except by unconsciousness or any<br>effect that would end a rage (such as a calm<br>emotions spell). Unlike a barbarian’s rage,<br>the blood rage doesn’t limit your actions<br>in any way. | ended prema- |  |  |
 
 While in a blood rage, a character gains a +5 morale bonus on melee weapon damage rolls. However, each affected creature also takes 5 points of damage each round at the end of its turn as its own body suffers under the strain. If you are a sorcerer or you have the dragonblood subtype (see Races of the Dragon or Dragon Magic), you also gain a +5 morale bonus on damage with your arcane spells while in a blood rage created by bands you wear.
 
@@ -21902,8 +21879,6 @@ These barbed chains are forged of reddish metal.
 Each time you don barbs of retribution, they deal 1 point of damage to you. This damage can’t be healed as long as you wear these barbed hand wrappings.
 
 When you activate barbs of retribution and sacrifice a sorcerer spell slot of 2nd level or higher, you can force an enemy within 30 feet to reroll a saving throw that just succeeded, with a penalty equal to half the level of the spell sacrificed. This effect manifests as a stream of arcane energy flowing from your hands toward the target.
-
-Benefits
 
 stabilize at –1 to –9 hp sorcerer spell slot to heal damage
 
@@ -21949,9 +21924,7 @@ DC 15: A charismatic druid named Alain made his home in the village of Ra’anan
 
 Once constructed, the raiment of the four aided Alain in his exploits, which eventually expanded beyond the small village in which he was born. With the raiment he could travel safely through deadly areas of the world, and survive once there. Alain
 
-Abilities
-
-Raiment of the Four Pieces and Body
+Raiment of the Four Pieces and Abilities Body
 
 | Piece | Slot | Price |
 | --- | --- | --- |
@@ -21959,13 +21932,11 @@ Raiment of the Four Pieces and Body
 | Goggles of the golden sun | Face | 4,000 gp (8th) |
 | Periapt of the sullen sea | Throat | 6,000 gp (10th) |
 | Belt of the wide earth | Waist | 8,000 gp (11th) |
-| Raiment of the Four | Collection |  |
+| Raiment of the Four | Collection | Benefits |
 | Pieces Worn Benefit |  |  |
 | 2 pieces Resistance | to cold 5 |  |
 
 (Level) Ability Emit light; 3/day spontaneously cast magic missile Immune to blindness, dazzling; 3/day spontaneously cast fireball Hold breath 12 hours; 2/day spontaneously cast freedom of movement Carrying capacity doubled; 2/day spontaneously cast teleport
-
-Benefits
 
 electricity
 
@@ -22121,7 +22092,7 @@ All the collection benefits of the raiment function normally for and can be acti
 
 from electricity. If such an attack allows a save for half damage, you instead take no damage on a successful save.
 
-Raiment of the Stormwalker Pieces Body and Abilities
+Raiment of the Stormwalker Pieces and Abilities Body
 
 | Piece | Slot | Price (Level) |
 | --- | --- | --- |
@@ -22132,18 +22103,11 @@ Ability 5/day faerie fire deals 1d6 damage/round for 5 rounds
 
 (13th)
 
-| Robe of thunder | Body | 38,000 |
-| --- | --- | --- |
-| Cloudwalker anklets | Feet | 50,000 |
-
-Attacks deal +1d6 electricity damage (17th) Take half or no damage from sonic attacks; deal 2d6 sonic damage to attackers (18th) Continuous air walk
-
-Collection
-
-Raiment of the Stormwalker
-
-| Pieces Worn | Benefit |
+| Robe of thunder | Body 38,000 |
 | --- | --- |
+| Cloudwalker anklets | Feet 50,000 |
+| Raiment of the | Stormwalker Collection Benefits |
+| Pieces Worn | Benefit |
 | 2 pieces | 3/day obscuring mist |
 | 3 pieces | 1/day call lightning |
 | 4 pieces | Half or no damage from |
@@ -22184,7 +22148,7 @@ Activation: — Weight: —
 
 Designed to go around the wearer’s ankles, each of these bands consists of two halfcircles of carved quartz joined by a silver hinge and clasp.
 
-Benefits
+Attacks deal +1d6 electricity damage (17th) Take half or no damage from sonic attacks; deal 2d6 sonic damage to attackers (18th) Continuous air walk
 
 electricity
 
@@ -22264,13 +22228,32 @@ DC 20: Bards fondly recall in song and prose the Coalition of the Bulwark, whose
 
 Reynard served as an elite scout for the army, but his best talents lay elsewhere. His songs were electrifying, his words calmed fears, and his very presence in combat seemed to steady the hands of his allies on their weapons.
 
-During the war, Reynard conducted a raid into the heart of the orcs’ offense. The raid successfully discovered the orc’s plans and codes, but before the raiders DC 25: The Coalition of the Bulwark could retreat, the creatures mounted a fierce counterattack. Reynard fought in the rear guard as they retreated, his encouraging shouts and skill with his blade allowing his fellow soldiers to escape. Reynard, however, failed to return through the breach. While holding off the enemy, he was slain by the throng of orcs.
+During the war, Reynard conducted a raid into the heart of the orcs’ offense. The raid successfully discovered the orc’s
+
+Regalia of the Hero Pieces and Abilities Body
+
+| Piece | Slot | Price |
+| --- | --- | --- |
+| Badge of valor | Throat | 1,200 gp |
+| Helm of tactics | Head | 2,000 gp |
+| Horn of resilience | — (held) | 5,000 gp |
+
+Regalia of the Hero Collection Benefits plans and codes, but before the raiders DC 25: The Coalition of the Bulwark could retreat, the creatures mounted a fierce counterattack. Reynard fought in the rear guard as they retreated, his encouraging shouts and skill with his blade allowing his fellow soldiers to escape. Reynard, however, failed to return through the breach. While holding off the enemy, he was slain by the throng of orcs.
+
+| Pieces Worn | Benefit |
+| --- | --- |
+| 2 pieces | 1/day grant nearby ally +5 |
+| 3 pieces | 1/day grant nearby ally |
 
 The pilfered plans and codes allowed the Coalition of the Bulwark to finally thwart the invasion. In the aftermath, some of Reynard’s items were recovered, including his helm, horn, and badge. The DC 30: A check result of 30 or higher intensity of Coalition members’ thankfulness and remorse over Reynard’s loss is said to have directly transfigured the items, creating the item set now called the regalia of the hero.
 
 ## COLLECTION BENEFITS
 
 Badge of valor
+
+(Level) Ability (5th) 3/day allies gain +2 on saves against charm/fear, or increase inspire courage bonus by 1 (6th) 3/day allies deal +2 damage against flanked foes, or increase effect of minor aura by 1 (9th) 2/day allies gain DR 5/—, or increase effect of major aura by 1, or grant 50 temporary hp
+
+on attack, save, or skill check bonus move action
 
 persists yet, always vigilant to the possibility of another great orc invasion into civilized lands. The Coalition seeks accomplished spies and adventurers to supplement their own patrols. They occasionally send such groups into orc-infested wilderness to monitor the orcs and gauge the probability of a new leader arising who could pull their disparate tribes together. Anyone applying at the Fortress of the Bulwark could be assigned such a mission, as well as given aid and assistance in the fulfillment of that mission.
 
@@ -22281,27 +22264,6 @@ Wearing multiple parts of the regalia of the hero awakens your ability to inspir
 2 Pieces: You can grant a single ally within 30 feet (other than yourself) a +5 insight bonus on a single attack, save, or skill check as an immediate (command) action. This ability functions once per day.
 
 3 Pieces: You use a standard (command) action to grant a single ally within 30 feet (other than you) an extra move action, taken immediately. (If you have the marshal’s grant move action class feature, this benefit instead affects all allies within 30 feet of you.) This ability functions once per day.
-
-Abilities
-
-Regalia of the Hero Pieces and Body
-
-| Piece | Slot | Price |
-| --- | --- | --- |
-| Badge of valor | Throat | 1,200 gp |
-| Helm of tactics | Head | 2,000 gp |
-| Horn of resilience | — (held) | 5,000 gp |
-
-(Level) Ability (5th) 3/day allies gain +2 on saves against charm/fear, or increase inspire courage bonus by 1 (6th) 3/day allies deal +2 damage against flanked foes, or increase effect of minor aura by 1 (9th) 2/day allies gain DR 5/—, or increase effect of major aura by 1, or grant 50 temporary hp
-
-Benefits
-
-Regalia of the Hero Collection on attack, save, or skill check bonus move action
-
-| Pieces Worn | Benefit |
-| --- | --- |
-| 2 pieces | 1/day grant nearby ally +5 |
-| 3 pieces | 1/day grant nearby ally |
 
 Horn of
 
@@ -23623,7 +23585,7 @@ Use the table below to assign an item level for less than fully charged wands.
 | 4th-level spell (10) | 8th |
 | 4th-level spell (20)<br> | 11th |
 
-Magic item creation requires much knowledge and
+Magic item creation requires much knowledge and many ingredients, some of them quite unsavory
 
 ## EQUIPPING A PC
 
@@ -23635,8 +23597,6 @@ You can also allow the PC to take a lower-level item in place of a higher-level 
 
 - To trade down, use the left-hand column to find the item you’re giving up, then read across to see what two items you get in return.
 - To trade up, use the right-hand column to find the pair of items you’re giving up, then read across to see the single item you get in return.
-
-many ingredients, some of them quite unsavory
 
 Table 6–4: Item Level Equivalencies
 
@@ -23921,17 +23881,15 @@ doesn’t do much good to say that a new item is worth about the same as a magni
 
 (or particularly, with previously published versions of the same items in other books), you might be shocked at the price differences. Many of the items reproduced in this book have had their prices shaved or even slashed dramatically. Sometimes, that’s because we also reduced the overall effect of the item (so that it is available to a broader range of characters), but often the item is just as good as it always was but now costs 10%, 25%, or 50% less than it did before. That’s all just part of the same process of comparing new items to older, more popular items. In a way, it’s simple supply and demand—if characters weren’t buying sandals of sprinting, that likely means that they were just too expensive for their effect.
 
-### Table 6–11: Adding/Improving Common Item
+### Table 6–11: Adding/Improving Common Item Effects
 
 Effect AC, +1 deflection bonus AC, +1 to +2 deflection bonus AC, +2 to +3 deflection bonus AC, +3 to +4 deflection bonus AC, +4 to +5 deflection bonus AC, +1 armor bonus2 AC, +1 to +2 armor bonus2 AC, +2 to +3 armor bonus2 AC, +3 to +4 armor bonus2 AC, +4 to +5 armor bonus2 AC, +5 to +6 armor bonus2 AC, +6 to +7 armor bonus2 AC, +7 to +8 armor bonus2 AC, +1 enhancement bonus to natural armor AC, +1 to +2 enhancement bonus to natural armor AC, +2 to +3 enhancement bonus to natural armor AC, +3 to +4 enhancement bonus to natural armor AC, +4 to +5 enhancement bonus to natural armor Charisma, +2 enhancement bonus Charisma, +2 to +4 enhancement bonus Charisma, +4 to +6 enhancement bonus Constitution, +2 enhancement bonus Constitution, +2 to +4 enhancement bonus Constitution, +4 to +6 enhancement bonus Dexterity, +2 enhancement bonus Dexterity, +2 to +4 enhancement bonus Dexterity, +4 to +6 enhancement bonus Intelligence, +2 enhancement bonus Intelligence, +2 to +4 enhancement bonus Intelligence, +4 to +6 enhancement bonus Strength, +2 enhancement bonus Strength, +2 to +4 enhancement bonus Strength, +4 to +6 enhancement bonus Wisdom, +2 enhancement bonus Wisdom, +2 to +4 enhancement bonus Wisdom, +4 to +6 enhancement bonus Resistance to energy, 5 Resistance to energy, 5 to 10 Resistance to energy, 10 to 20 Resistance to energy, 20 to 30 Saving throws, +1 resistance bonus Saving throws, +1 to +2 resistance bonus Saving throws, +2 to +3 resistance bonus Saving throws, +3 to +4 resistance bonus Saving throws, +4 to +5 resistance bonus
 
-- A = Arms; B = Body; Fa = Face; Ft = Feet; Ha = Hands; 1 The character performing the crafting must also have added. 2 Cannot be added to any item that already provides
+- A = Arms; B = Body; Fa = Face; Ft = Feet; Ha = Hands; Hd = Head; R = Ring; S = Shoulders; Th = Throat; To = Torso; W = Waist. 1 The character performing the crafting must also have the item creation feat appropriate for the item to which the effect is added. 2 Cannot be added to any item that already provides a (nonmagical) armor or shield bonus to AC.
 
 Table 6–11: Adding/Improving Common Item Effects a list of common item effects, from ability score bonuses to energy resistance, and the price to add that an item.
 
-The table also indicates the appropriate body slot (or each effect. For example, you can add an enhancement Charisma only to an item that occupies the head or shoulders slot (such as a headband or cloak). A DM can choose from this guideline, but should avoid nonsensical (such as gloves that provide a bonus to Wisdom). Adding one of these effects to an existing item works like creating an item from scratch. The crafting character meet the given prerequisites, must expend gold equal to
-
-### Effects
+The table also indicates the appropriate body slot (or each effect. For example, you can add an enhancement Charisma only to an item that occupies the head or shoulders slot (such as a headband or cloak). A DM can choose from this guideline, but should avoid nonsensical (such as gloves that provide a bonus to Wisdom). Adding one of these effects to an existing item works like creating an item from scratch. The crafting character meet the given prerequisites, must expend gold equal to presents enhancement effect to Example: Lidda has a pair of boots of striding and springing, and
 
 | Body Slot* | Prerequisites1 | Price |
 | --- | --- | --- |
@@ -23980,7 +23938,14 @@ The table also indicates the appropriate body slot (or each effect. For example,
 | S, To | resistance, CL 3 × bonus | 5,000 gp |
 | S, To | resistance, CL 3 × bonus | 7,000 gp |
 | S, To | resistance, CL 3 × bonus | 9,000 gp |
-| Hd = Head; R = Ring;<br>the item creation feat appropriate for the item to which the effect is<br>a (nonmagical) armor or shield bonus to AC.<br>presents the price<br>enhancement per 1,000<br>effect to Example:<br>she wants to add a Dexterity bonus (rather than buying gloves of<br>slots) for Dexterity).<br>bonus to a stranger<br>body days later<br>to deviate Dexterity.<br>combinations manages to<br>knows the cat’s gracespell) into performing the work. After spending<br>much eight 8-hour<br>must (likely<br>one-half ing the +2 | S = Shoulders; Th = Throat; To = Torso;<br>and XP equal to 1/25 the price, and must<br>gp of the price.<br>Lidda has a pair of boots of striding and<br>Her friend Mialee isn’t around, so Lidda must<br>to do the work. She pays the wizard 4,000<br>her boots now also grant her a +2 enhancement<br>When Lidda later decides to improve the bonus<br>talk Mialee (who has the Craft Wondrous<br>days of work and expending 6,000 gp of<br>supplied by Lidda) and 480 XP, Mialee succeeds<br>enhancement bonus to Dexterity to +4. | W = Waist.<br>spend 1 day<br>springing, and<br>track down<br>gp, and four<br>bonus to<br>to +4, she<br>Item feat and<br>components<br>in increas- |
+
+slots) for bonus to body to deviate combinations
+
+much must one-half
+
+the price and XP equal to 1/25 the price, and must spend 1 day per 1,000 gp of the price.
+
+she wants to add a Dexterity bonus (rather than buying gloves of Dexterity). Her friend Mialee isn’t around, so Lidda must track down a stranger to do the work. She pays the wizard 4,000 gp, and four days later her boots now also grant her a +2 enhancement bonus to Dexterity. When Lidda later decides to improve the bonus to +4, she manages to talk Mialee (who has the Craft Wondrous Item feat and knows the cat’s gracespell) into performing the work. After spending eight 8-hour days of work and expending 6,000 gp of components (likely supplied by Lidda) and 480 XP, Mialee succeeds in increasing the +2 enhancement bonus to Dexterity to +4.
 
 # Appendix 1: Magic Items by Price
 
@@ -25222,9 +25187,9 @@ creature and force it to serve you for 1 hour 170,000 to 9th level as though aff
 
 transportation
 
-1 Price of scroll does not include cost of expensive material components listed price of the scroll, when necessary.
+1 Price of scroll does not include cost of expensive material components required for the given spell. Such a cost must be added to the listed price of the scroll, when necessary.
 
-effects 170,500 spell effects, use as a transport portal 175,000 imprisons up to fifteen creatures who look at it 200,000 required for the given spell. Such a cost must be added to the
+effects 170,500 spell effects, use as a transport portal 175,000 imprisons up to fifteen creatures who look at it 200,000
 
 # Appendix
 
@@ -27445,7 +27410,7 @@ MAGIC ITEM REFERENCE
 
 F EET Boots, sandals, shoes, slippers.
 
-WEAPONS, SHIELDS, AND OTHER
+WEAPONS, SHIELDS, AND OTHER ITEMS
 
 ## AGIC ITEM RECORD SHEET
 
@@ -27476,8 +27441,6 @@ A RMS Armbands, bracelets, bracers.
 
 R INGS
 
-ITEMS
-
 |  |  |
 | --- | --- |
 |  |  |
@@ -27487,11 +27450,7 @@ ITEMS
 |  |  |
 |  |  |
 
-## Errata
-
-## Compendium
-
-## Magic Item
+## Magic Item Compendium Errata
 
 When the text within a product contradicts itself, our general policy is that the primary source (actual rules text) is correct and any secondary reference (such as a table or character's statistics block) is incorrect. Exceptions to the rule will be called out specifically.
 
@@ -27769,7 +27728,7 @@ The turquoise veil Body Slot entry is incorrect it should read:
 
 Delete the last sentence of the first paragraph. There are a number of runestaffs with spells lower than 3rd level.
 
-## Auras
+## Auras Errata
 
 A number of the magic items presented in the Magic Item Compendium do not follow the rule presented for determining the aura of the magic item. The following is a list of items and the corrected auras.
 
@@ -27846,8 +27805,6 @@ Aura: Transmutation
 Page 43 – Soulbound, Greater [Substitution]
 
 Aura: Transmutation
-
-## Errata
 
 Page 48 – Bow of Songs [Substitution]
 

@@ -72,7 +72,7 @@ Few loremasters have read even parts of the Black Scrolls of Ahm, and fewer stil
 
 If any of the demon princes know the true answer to this question—and at least one must, for Ahm’s power grew as he worked, and no mere pit fiend
 
-Some believe demons formed or marilith general could have overseen his demise—they refuse to speak it, even under dire compulsions. Again, some see this as Ahm’s handiwork, but none know for sure.
+Some believe demons formed out of the Abyssal ooze or marilith general could have overseen his demise—they refuse to speak it, even under dire compulsions. Again, some see this as Ahm’s handiwork, but none know for sure.
 
 As is true of many works of magical writing, transcribing all but the smallest and most innocuous parts of the Black Scrolls of Ahm remains impossible. Still, the authors of this text have reproduced carefully selected excerpts in the hopes of passing on Ahm’s knowledge of fiends. But be warned. Should you come upon one of Ahm’s original scrolls in your thirst for knowledge, peruse it carefully, lest something out of the darkness come to devour you.
 
@@ -81,8 +81,6 @@ As is true of many works of magical writing, transcribing all but the smallest a
 The boundless Abyss and its countless layers spawn innumerable hordes of fiends, which shriek their hatred of all things until the tumult becomes unbearable. To describe a single demon cannot sum up the diversity of the species—if “species” is even the correct term. Chaos evokes variety, so demons cannot be easily described collectively.
 
 If Ahm is correct, demons manifest as extensions of the chaos and evil left in the Abyss after the deities, devils, and other powers had “ascended” to other planes and begun forging their own domains, or occupying places created out of the chaos. Spawned directly from and by the forces of chaos, there are incalculable kinds of demons in the universe, and even Ahm categorized the attributes of only a small percentage of them. In fact, the more this ancient scholar learned of individual demons, the more he despaired of ever quantifying their physiology. However, this escalation of data did allow him to recognize and establish a few of their commonalities.
-
-out of the Abyssal ooze
 
 But why would there be commonalities at all? Aren’t demons spawned from chaos? Ahm had a very logical explanation for why even the Abyss would abide by some vague sense of order. Demons derive from the very essence of their home plane, and the Abyss hungers for chaos and evil, using its creatures to bring more of the universe back to its ultimate starting point. For this purpose, Ahm believed that the Abyss spawns even its most diverse demonic creations with the qualities most useful in spreading chaos and evil, as well as a burning desire to do so, thus creating a repetition of certain commonly found fiendish traits.
 
@@ -206,7 +204,7 @@ Few demons have the ability to plane shift away from the Abyss, and those that d
 
 Unfortunately for the rest of us, the Abyss does hunger to corrupt other planes and grow beyond its planar borders. Many fiends without the power to move themselves onto
 
-Evil begets evil, and a new other planes will heed the call of creatures seeking demonic aid in their unholy endeavors.
+Evil begets evil, and a new portal opens to the Abyss other planes will heed the call of creatures seeking demonic aid in their unholy endeavors.
 
 ## GETTING THERE (OR HERE)
 
@@ -215,8 +213,6 @@ Even for those demons unable to transport themselves out of the Abyss, opportuni
 The Call Some spells and rituals can call demons to the Material Plane. A powerful spellcaster can use the gate spell to wrench a demon out of the Abyss and onto the Material Plane, leaving it no chance to resist. A gate spell often helps the caster control a demon while it remains outside the Abyss, but fiends practice deception and betrayal as a part of life. An unwary or overly ambitious spellcaster could find a gated demon outside his control too quickly for him to respond, which could result in a demon on the loose.
 
 Lesser spellcasters (often demonic cultists) rely on complex rituals, fiendish artifacts, and living, sapient sacrifices to call demons to their service. Seldom do these casters possess the necessary strength to control the demons they call forth, but most fiends play along with those that allow them access to the Material Plane. As long as these erstwhile fools ask a demon to do things it wants to do anyway (such as kill, maim, destroy, or corrupt), it serves. Once the creature grows bored, however, it begins to find ways to act independently and betray its master.
-
-portal opens to the Abyss
 
 Calling versus Summoning: Note the difference between calling and summoning a fiend. A summon monster spell can temporarily draw a fiend out of the Abyss and force it into service, but it takes a calling effect, such as the gate spell, to give a demon a permanent presence on another plane. When a summon monster or similar spell elapses, the creature returns to the Abyss unharmed, despite any efforts or action taken by it or the spellcaster. A dispel magic spell, or a similar effect, can also send the creature back prematurely. A spell or ritual calling a demon forth transplants the creature onto the plane indefinitely. Only a more powerful spell, such as banishment can send a fiend back to the Abyss.
 
@@ -536,15 +532,13 @@ Example (Hezrou Overlord): At this point, you hope your enemies are fighting sev
 
 Round 3—Chaos Takes Over: You have been patient long enough; it’s probably time to take a more active hand. If your opponents are winning, wade in and even the odds. If your troops are ascendant, join the slaughter. But don’t forget: You are a general first, a warrior second. Find an opponent that seems to be giving your troops difficulty, or one out on the edge of combat, and engage. If possible, direct your minions into positions where they can shield you from the rest of your enemies. You enjoy gloating and intimidating your opponents, so use the shock value of your appearance to best effect. Alternatively, you can always
 
-Demonic roles (left to right): the immediately eviscerate an opponent to announce your presence. It’s all a matter of preference.
+Demonic roles (left to right): the Brute, the Corruptor, the Assassin immediately eviscerate an opponent to announce your presence. It’s all a matter of preference.
 
 Example (Hezrou Overlord): As a hezrou Overlord, you live for this round of combat. After successfully commanding your troops and separating one or more of your opponents from the pack, you have the opportunity for a particularly devastating attack. Open up this round with blasphemy on one foe at the edge of the fight, then move in between that opponent and his nearest ally, ideally close enough to hit both of them with your stench. With luck, you find yourself in single combat with a sickened opponent and an equally sickened enemy nearby. Your minions should either break off their nearby fights and maneuver to protect you from any counterattacks, or they should do what they can to keep faraway enemies busy.
 
 Round 4—Killing Stroke: Use your favorable position to eliminate an enemy you have already cut off from aid, positioning your minions to block or absorb rescue attempts by remaining foes. In this round, you function much like a Brute, although you are employing this tactic not only for maximum cruelty, but also to set up victory for yourself and your minions. If you can kill or capture an opponent at this point, you might consider withdrawing, even if you currently have the advantage. Either way, continue having your minions swarm your remaining foes to keep them busy.
 
 Example (Hezrou Overlord): A full attack on your sickened opponent might not finish it off (though you can use Power Attack to boost your damage), but it might. Use Improved Grapple to your double advantage. Your AC doesn’t go down when you grab an opponent, and ranged attacks now have a chance of hitting your grappled enemy. If there are any rogues or assassins among your foes, you need to watch out for sneak attacks, though your minions should be guarding your back.
-
-Brute, the Corruptor, the Assassin
 
 Round 5 and Beyond—Assess and Act: Overlord battles often run to 5 or more rounds, simply because you fight more deliberately than most other kinds of demons (plus, you never fight alone). If you have killed or captured a foe, you might use later rounds to escape, using your demonic abilities to take prisoners or even corpses along with you. You definitely know the benefit of escaping while the opportunity presents itself.
 
@@ -586,15 +580,15 @@ Afiendwiththepossessionabilitycanmovebetweenitsbody’s plane and the Ethereal P
 
 To use its possession ability, a fiend must be adjacent to its desired target and in incorporeal form. A protection from evil spell (or similar effect) makes any creature immune to possession attempts.Anunprotectedtarget must succeed on a Will saving throw (DC 10 + 1/2 fiend’s HD + fiend’s Cha
 
-An ill-fated victim of modifier) to avoid possession. An evil target takes a –2 circumstance penalty on this saving throw, and a target that is actually committing an evil act at the time of the attempt takes a –4 circumstance penalty. The DM can roll the saving throw secretly to prevent a player from knowing whether or not his character has become possessed. Once a creature makes a successful save against possession, that fiend cannot attempt to possess that creature again for 24 hours. On a failed save, the victim is possessed.
+An ill-fated victim of possession . . .
+
+modifier) to avoid possession. An evil target takes a –2 circumstance penalty on this saving throw, and a target that is actually committing an evil act at the time of the attempt takes a –4 circumstance penalty. The DM can roll the saving throw secretly to prevent a player from knowing whether or not his character has become possessed. Once a creature makes a successful save against possession, that fiend cannot attempt to possess that creature again for 24 hours. On a failed save, the victim is possessed.
 
 A fiend in possession of a body becomes part of the victim. It is aware of what is going on around the creature whose body it possesses and can see and hear as well as its victim can. A possessing fiend can, at any time, speak mentally to the creature it possesses in a language that creature can understand, although if the victim isn’t very intelligent, its comprehension might be limited.
 
 A creature possessed by a fiend doesn’t always know that it is possessed. Furthermore, a fiend can attempt to hide its presence within the possessed creature, so that it can pass through a magic circle against evil, enter a forbiddance-warded church, or escape detection by a detect spell or effect. To hide its presence, the fiend must succeed on a special “mental” Hide check using its Intelligence modifier rather than its Dexterity modifier. The DC for this check is 10 + level of the spell from which it wishes to hide + spellcaster’s relevant ability modifier (just like the saving throw DC of a spell). The fiend gains a +4 circumstance bonus on its Hide check if it is not currently controlling the victim.
 
 A possessing fiend has immediate access to all of its victim’s current thoughts, as though using the detect
-
-possession . . .
 
 thoughts spell, except that it automatically reads surface thoughts. If desired, a possessing fiend can probe the possessed creature’s memories as well, but the victim is allowed a Will save (DC 10 + 1/2 fiend’s HD + fiend’s Cha modifier) against this effect. If the save is successful, the victim keeps the fiend out of his thoughts for 24 hours. Whether the save succeeds or fails, probing memories automatically reveals the fiend’s presence to the victim.
 
@@ -3232,7 +3226,7 @@ Other heritor feats corresponding to planes other than the Abyss might certainly
 
 Vile feats, introduced in Book of Vile Darkness, are available only to intelligent characters of evil alignment. Vile feats
 
-Abyss-bound souls (left to right): A succubus devoted to a babau of Kostchtchie, a palrethee of Pale
+Abyss-bound souls (left to right): A succubus devoted to Pazuzu, a bar-lgura of Demogorgon, a nabassu of Orcus, a babau of Kostchtchie, a palrethee of Pale Night, and an arrow demon of Zuggtmoy
 
 are granted to characters at the behest of a powerful evil agent—in this case, a demon lord. As such, the benefits granted by these feats are supernatural rather than extraordinary abilities. Some DMs might also want to require any character wishing to take a vile feat to perform a special ritual or make an actual bargain with a demon lord. The demon lord could even (at the DM’s discretion) have the ability to revoke the feat should the character displease his new patron.
 
@@ -3250,11 +3244,7 @@ Baphomet: You deal double damage with weapons when you charge.
 
 Dagon: You can breathe water as well as you can breathe air.
 
-Demogorgon: Once per day, you can automatically summon a tanar’ri with a CR equal to or less than one-half your character level. The summoned demon follows your commands and
-
-Pazuzu, a bar-lgura of Demogorgon, a nabassu of Orcus, Night, and an arrow demon of Zuggtmoy
-
-remains at your side for up to 1 hour. This ability is the equivalent of a spell cast at a level equal to your character level.
+Demogorgon: Once per day, you can automatically summon a tanar’ri with a CR equal to or less than one-half your character level. The summoned demon follows your commands and remains at your side for up to 1 hour. This ability is the equivalent of a spell cast at a level equal to your character level.
 
 Fraz-Urb’luu: You cast illusion spells at +1 caster level.
 
@@ -4340,9 +4330,19 @@ Spell Resistance: Yes Material Component: A piece of parch-
 
 You draw forth a scrap of parchment and speak the name written on it in blood.
 
+“Knowledge is neither good nor evil, but it offers the power of choice. Tulket nor Ahm recognized this fact, and we now continue his JOINING THE struggle against ignorance and fear. Madness might possess us, evil might devour us, and at the end, either demons or paladins might destroy us, but we shall persevere.”
+
+—Erket the Reader, Devotee of Ahm
+
+Built on the lore of the Black Scrolls of Ahm (see page 100), this organization is devoted to recovering all the writings of Tulket nor Ahm that remain in the universe and to expanding its own holdings of demonic lore. Though Entry Requirements the Black Cult of Ahm is first and foremost a scholarly Base Saving Throw: organization, its leaders recognize that adventurers of Skills: Decipher Script
+
 ## VISION OF ENTROPY
 
 You can use a soul link to monitor the subject’s condition and location, as though it were affected by a status spell. You and the subject can also communicate telepathically as long as you are both on the same plane. By concentrating, you can also use scrying upon the subject, which is permitted no saving throw to resist. In addition, the subject takes a –4 penalty on any saving throw made to resist a mind-affecting spell or ability
+
+Regardless of their backgrounds or special skills, initiates of the Black Cult must value knowledge above all else. Secondary considerations matter little, so long as the candidate shows a strong desire to learn more about demons and the Abyss. The cult’s leaders seldom care how members use the knowledge they attain, as long as each one enters some new lore into the organization’s archives.
+
+Will +1 1 rank, Knowledge (history) 2 ranks,
 
 The parchment turns to dust as you touch the targeted creature with you other hand, Illusion (Phantasm) [Fear, Mindcreating a potent link between the two
 
@@ -4366,25 +4366,9 @@ Spell Resistance: Yes
 
 With a whisper and wave of your hand, you invite the targeted creature to behold the seething chaos of the infinite void surrounding the Abyss. you use against it. Each round, the subject must make choose to take a –2 penalty to one of a successful Will save or be overyour ability scores in order to grant whelmed with madness and awe at the the subject a +2 enhancement bonus to sight of the images of the Abyss formthat same ability score. If you use this ing in its mind. The subject becomes option, the subject chooses the ability shaken on the first failure, frightened score affected for both of you and takes on the second, panicked on the third, a –4 penalty on its saving throw to and unconscious on the fourth. A resist the effects of this spell. creature that faints from the effect of this spell remains unconscious for 1 effect at a time. If you cast this spell hour or until revived. Any successful a second time, the soul link already saving throw merely spares the subject active ends immediately, regardless of the effect of the next failure for that the outcome of the second casting. round; any already existing condition persists until the next failure changes ment with the target’s name (or detailed it or until the spell ends. physical description) written upon it in your own blood.
 
-# BLACK
-
-# THE
-
-“Knowledge is neither good nor evil, but it offers the power of choice. Tulket nor Ahm recognized this fact, and we now continue his JOINING THE struggle against ignorance and fear. Madness might possess us, evil might devour us, and at the end, either demons or paladins might destroy us, but we shall persevere.”
-
-—Erket the Reader, Devotee of Ahm
-
-Built on the lore of the Black Scrolls of Ahm (see page 100), this organization is devoted to recovering all the writings of Tulket nor Ahm that remain in the universe and to expanding its own holdings of demonic lore. Though Entry Requirements the Black Cult of Ahm is first and foremost a scholarly Base Saving Throw: organization, its leaders recognize that adventurers of Skills: Decipher Script
-
-# CULT OF AHM
+# THE BLACK CULT OF AHM
 
 ## BLACK CULT OF AHM
-
-Regardless of their backgrounds or special skills, initiates of the Black Cult must value knowledge above all else. Secondary considerations matter little, so long as the candidate shows a strong desire to learn more about demons and the Abyss. The cult’s leaders seldom care how members use the knowledge they attain, as long as each one enters some new lore into the organization’s archives.
-
-Will +1
-
-1 rank, Knowledge (history) 2 ranks,
 
 planes)
 
@@ -5038,7 +5022,7 @@ The Triple Realm of Azzagrat consists of three distinct layers woven together by
 
 Azzagrat’s markets boast a staggering variety of products, services, and exotic slaves surpassing anything available in the Abyss. Graz’zt himself profits greatly from this business, and by the Dark Prince’s personal decree any merchant bearing his six-fingered sign is to be considered safe from harassment from the inhabitants of the layer. Thievery is bad for business and is not tolerated under any circumstances (although a good deal of it goes on without the knowledge of the authorities).
 
-The Viper Forest
+The Viper Forest of Azzagrat
 
 The theme of Azzagrat is one of hidden danger beneath a cosmopolitan surface. The layer’s cities are all like mazes, and its forests are intractable and full of shadows and lurking killers. If Azzagrat at first appears safe, it does so only to draw you in.
 
@@ -5053,8 +5037,6 @@ A wan cerulean sun feebly illuminates the dark sky of the 47th layer, where cold
 Notable denizens of Azzagrat include the following individuals.
 
 Graz’zt: Those who refer to the handsome Dark Prince of the Triple-Realm as the “most human” of the demon lords vastly underestimate the capacity for evil in his scheming heart, which constantly strives to accumulate more power. He delights in ostentatious finery and pageantry, sating his decadent desires upon unfortunate subjects who must submit to his capricious whims or risk death by torture in the depths of the Argent Palace of Zelatar.
-
-of Azzagrat
 
 Graz’zt’s existence is a constant battle with his insatiable passions, a penchant that accounts for his seemingly endless progeny in Azzagrat and throughout the Abyss and the Great Wheel. The Dark Prince enjoys the squabbling of his children, and their efforts to depose him and make Azzagrat their own fill him with fatherly pride. He has no intention of giving up his throne, however, and his kin suffer the same fate as all traitors, no matter how much affection the Dark Prince might feel for them.
 
@@ -5182,7 +5164,7 @@ Lolth often appears as a lithe, imperious drow regent when dealing with associat
 
 Eclavdra: Lolth’s chief diplomat and the supreme mortal ruler of her organization and multiworld religion is Eclavdra (CE female drow cleric 23; Epic Level Handbook 306), a ravishing priestess known for cruelty and complex scheming. Utterly without compassion and always thinking three moves ahead, Eclavdra ruthlessly eliminates rivals before they become threats, and her willingness to manipulate and discard her subordinates impresses even Lolth. In most cases she wears a sardonic sneer, but when in the presence of great planar
 
-Death reigns in personages she softens and shows the diplomatically appropriate deference.
+Death reigns in the Demonweb personages she softens and shows the diplomatically appropriate deference.
 
 Eclavdra fell out of favor with Lolth in recent decades, after her alliance with the Elder Elemental God jeopardized Lolth’s attempt to bring the world of Oerth into her Demonweb. Thereafter, Eclavdra appeared to abandon Lolth by serving as an ambassador of the demon prince Graz’zt, perhaps at the urging of the demon lord Verin. Eclavdra ultimately seduced and betrayed Graz’zt, thus regaining her status as Lolth’s most favored mortal and earthly high priestess. The Queen of the Demonweb Pits admires ambition above loyalty and counts Eclavdra as one of the most ambitious denizens of the Abyss.
 
@@ -5191,8 +5173,6 @@ Gethshuq: When Lolth makes war upon a Material Plane world, she first sends her 
 Since most bebiliths immediately attempt to destroy other demons, Lolth enjoys sending the obsequious Gethshuq on diplomatic missions to the courts of the demon princes, for she knows his presence alone is enough to unsettle them and give her the upper hand. The many-legged envoy relishes these opportunities, constantly deferring to the demons’ status and power while at the same time reminding them of Lolth’s divinity and influence in the mortal realm of the Material Plane.
 
 Laveth: This daughter of Lolth and a handsome male drow wizard is far from the only progeny of the Spider Queen resident in the Demonweb. Unlike many of her half-brothers and sisters, who constantly plot against
-
-the Demonweb
 
 each other, Laveth (CE female drow sorcerer 7/arachnemancer 10; Underdark 28) is wasting no time. She instead wishes to betray Lolth herself and claim the Demonweb as her own. She has a few lower-echelon drow leaders on her side and recently managed to acquire the aid of a band of slaadi mercenaries, who now stand poised to provide a distraction that will give Laveth an opportunity to perform a ritual called the Harrowing designed to grant her control over the layer. Characters who aren’t put off by Laveth’s ruthless ambition and who are willing to brave her lair deep in the darkness of the Demonweb Pits might find a useful ally against Lolth, since Laveth has agents within even the yochlols, and remains ready to strike.
 
@@ -5446,9 +5426,7 @@ They begin the encounter with an indifferent attitude, inviting the PCs to their
 
 Twelvetrees site. 71–80 The charismatic Androth (CE male half-fiend human sorcerer 9) leads a cult of seven rutterkin (see page 51) to conduct an obscene ritual upon the Twelvetrees platform. 81–90 A nearby vrock (MM 48) awakens from its religious reverie to attack the PCs. 91–100 A seductive marilith (MM 44) appears before the PCs and implores them to murder a praying rival. If they refuse, she vanishes back to her lair, swearing later retribution against them.
 
-platform
-
-A cleric performs a ritual on the
+A cleric performs a ritual on the platform in the center of Twelvetrees
 
 their demonic hosts, but they will delay or lie to them if it serves their purposes.
 
@@ -5464,11 +5442,7 @@ Ruler: Kostchtchie (see page 68)
 
 Traits: Infinite
 
-The frigid Iron Wastes are home to the dullard lord Kostchtchie, the malformed demon-giant who claims all frost giants as his protected kin. A place of unrelenting blizzards and icy rifts, the inhospitable layer might have been avoided by most Abyssal inhabitants if not for the presence of one of the most coveted gates in the Abyss, a rime-encrusted stone monolith arch leading to Jotunheim on Ysgard, near the frost giant town of Utgardt. More importantly, the gate opens near the roots of the Great Wheel-spanning Yggdrasil Tree, a major transplanar thoroughfare leading to locales throughout the Upper Planes. Demons from all corners of the Abyss therefore congregate in the Iron Wastes in hopes of moving through this gate, but Kostchtchie’s fierce
-
-in the center of Twelvetrees
-
-protection of his home realm results in de facto protection of the Yggdrasil, making the Prince of Wrath one of the most hated demons in the Abyss, despised by good and evil alike.
+The frigid Iron Wastes are home to the dullard lord Kostchtchie, the malformed demon-giant who claims all frost giants as his protected kin. A place of unrelenting blizzards and icy rifts, the inhospitable layer might have been avoided by most Abyssal inhabitants if not for the presence of one of the most coveted gates in the Abyss, a rime-encrusted stone monolith arch leading to Jotunheim on Ysgard, near the frost giant town of Utgardt. More importantly, the gate opens near the roots of the Great Wheel-spanning Yggdrasil Tree, a major transplanar thoroughfare leading to locales throughout the Upper Planes. Demons from all corners of the Abyss therefore congregate in the Iron Wastes in hopes of moving through this gate, but Kostchtchie’s fierce protection of his home realm results in de facto protection of the Yggdrasil, making the Prince of Wrath one of the most hated demons in the Abyss, despised by good and evil alike.
 
 The Prince of Wrath nonetheless enjoys strong support from his chosen people, tribes of frost giants from the Material Plane who have sworn themselves to Kostchtchie in return for eternal life in the Iron Wastes. Such is the demon lord’s control over his Abyssal layer that he can prevent the aging and natural death of mortals who dwell upon it. While intended as a reward for the demon’s chosen folk, several canny mortals benefit from the effect as long as they can avoid detection.
 
@@ -5522,15 +5496,13 @@ The message orders Areex to venture “Beyond the Stars” to pay the price of t
 
 Cabiri: The many-eyed tyrant imprisoned here is one of the oldest obyriths in existence. Abyssal lore claims that he stood up to
 
-A ritual at the the Queen of Chaos and refused her call to war against the Wind Dukes of Aaqa, earning his banishment to the Wells of Darkness. The Queen destroyed numerous lesser demons for such an affront, suggesting that she was unwilling—or unable—to do so in Cabiri’s case even at the height of her power. Cabiri’s few modern visitors uniformly wish to enlist him in some cataclysmic plot designed to shake the foundations of the Abyss.
+A ritual at the Wells of Darkness the Queen of Chaos and refused her call to war against the Wind Dukes of Aaqa, earning his banishment to the Wells of Darkness. The Queen destroyed numerous lesser demons for such an affront, suggesting that she was unwilling—or unable—to do so in Cabiri’s case even at the height of her power. Cabiri’s few modern visitors uniformly wish to enlist him in some cataclysmic plot designed to shake the foundations of the Abyss.
 
 Ebulon: The potent demon lord Ebulon rose to power fighting as a general in Graz’zt’s army before the Dark Prince dominated Azzagrat. Ebulon fell in a decisive battle against Demogorgon, who dumped his near-death corpse into an inky pool with the intention of using it as a potential weapon against his hated twelve-fingered foe. The Prince of Demons soon forgot about Ebulon, stationing a surly maelephant (Fiend Folio 120) as the pool’s sole guardian.
 
 Graz’zt longs to rescue his former compatriot out of a sense best described as loyalty, although the very thought of such a weakness disgusts him. The fact that Graz’zt even allows the failed general to live would be considered a major weakness if it were properly exploited. A redeemed and rescued Ebulon would resent his former ally’s inaction, particularly given Graz’zt’s enhanced standing over the last few millennia. Ebulon’s secrets from the Dark Prince’s past might enable one of Graz’zt’s enemies exploit a previously unknown weakness.
 
 Lazbral’thull: This pool confines a demon lord of torture and bloodletting who gained wide renown when his murderous schemes moved from the Material Plane to the Abyss. The deranged killer took out three rival princes, including the demon tree Malgarius, before being humbled and bound to this infernal prison, where his raging screams
-
-Wells of Darkness
 
 emerge from the black liquid like the distant echo of waves in a seashell.
 
@@ -5592,7 +5564,7 @@ Table 5–12: Gaping Maw Land Encounters d% Encounter 01–10 Three bar-lguras (
 
 Table 5–13: Gaping Maw Sea Encounters d% Encounter 01–10 A flight of four fiendish wyverns (MM 107, 259) spots the PCs and attempts to snatch them from the surface. 11–20 The PCs attract the attention of a fiendish megalodon (MM 107, Monster Manual II 147). 21–30 The long-necked head of a fiendish cryptoclidus dinosaur (MM 107, Monster Manual II 70) attempts to snatch and swallow a PC. 31–50 The tropical skies cloud over and quickly take the form of a hurricane (DMG 94). 51–70 A pod of seven ixitxachitls (Monster Manual II 128) led by a 2nd-level ixitxachitl cleric of Demogorgon discovers the PCs and attempts to destroy them. 71–80 A wastrilith (Fiend Folio 54) confronts the PCs and claims that its master, Dagon, predicted their arrival. The wastrilith believes the characters are carrying a particular item that its master desires and demands that the PCs relinquish it, or else. 81–90 A school of four skulvyns (Fiend Folio 54) approaches the PCs on the behalf of a powerful myrmyxicus from the Abyssian Ocean who seeks to support them in an effort to humble Demogorgon. 91–100 Glusktubtum, the mighty fiendish dragon turtle (MM 88), surfaces from the endless depths, swearing vengeance against mortals and attempting to swallow as many of PCs as he can.
 
-The Drooling Jungle
+The Drooling Jungle of Hollow’s Heart
 
 # HOLLOW’S HEART
 
@@ -5607,8 +5579,6 @@ Fraz-Urb’luu, Prince of Deception, was among the first tanar’ri lords to dom
 Instead of assailing him in the impregnable fortress of Hollow’s Heart, Fraz-Urb’luu’s rivals indirectly aided one of the demon’s enemies, the archmage Zagig Yragerne. Using a demon-provided artifact called the Ichor Lance, Zagig bested the Prince of Deception in battle on the Material Plane, binding him to a bas-relief in the dungeons of Castle Greyhawk for more than 200 years.
 
 On the Abyss, Fraz-Urb’luu’s demonic rivals squabbled over his layer, managing only to destabilize and ruin it. Upon returning after his eventual escape, the Prince of Deception found his beloved layer barren and lifeless, an endless expanse of fine white powder under a starless black sky. Here and there squatter demons had managed
-
-of Hollow’s Heart
 
 to craft islands in their own image, but most of them couldn’t stand up to his brutal attacks and abandoned the layer shortly after his return. Elsewhere in the plane, however, powerful beings like Demogorgon and Graz’zt remember their former “audiences” with the prince and have begun to make retributive forays into his ill-protected reclaimed holdings.
 
@@ -5660,17 +5630,13 @@ Descriptions of some of Shedaklah’s most prominent locales follow.
 
 The Forest of Poisoned Dreams: This vast forest of treesized toadstools and boulder-shaped fungal growths is the feeding ground for most of the layer’s fiendish inhabitants, who constantly range about the poisoned stalks and spongy ground for the rare edible morsel. The most common source of provender comes from extraplanar explorers, who flock to the Forest of Poisoned Dreams because its fungal blooms boast some of the most phantasmagoric psychotropic plants known to the Great Wheel.
 
-mound
-
-Regdar takes on a shambling
+Regdar takes on a shambling mound in the swamps of Shedaklah
 
 Shedaklah attracts the addict and the enlightenment-seeker alike, and both come looking for the same thing—escape from the terrestrial world on the calming waves of a surrealistic poison-fueled spirit journey. Characters who spend a week meditating and ingesting the local fauna can attempt a DC 25 Profession (herbalist) check. Success indicates a breakthrough, resulting in a +2 inherent bonus to Wisdom (creatures can benefit from this effect only once in their lives). Characters who fail the check must succeed on a DC 20 Fortitude save or immediately die, and gain no benefit from the spiritual journey.
 
 The Ichordeep Entity: This slowly expanding stain of colonial algae appeared about the same time Zuggtmoy was bound in the Temple of Elemental Evil, growing to dominate hundreds of miles of territory by the time she returned to the Abyss. The syrupy expanse of purple and black plant matter occasionally generates giant pseudopods capable of grasping prey from the air above, betraying at least rudimentary sentience. Zuggtmoy has not spoken of the entity since her return, leading some of her followers to speculate that she has no control over it.
 
-The Slime Pits of Juiblex: At the edge of Zuggtmoy’s control, across the far bank of the River Styx, five bubbling slime-filled chasms erupt onto the surface of Shedaklah like pus from a broken scab. Ranging in color from olive, mustard, green, ochre, and gray, the pools lead deeper into the heart of the layer, where the Faceless One Juiblex holds sway. Legions of oozes and formless jellies serve Juiblex within the pits, moving at his orders and devouring what he tells them to devour. The most powerful of these servants, a hezrou-possessed black pudding of exceptional size known as Darkness Given Hunger (Book of Vile Darkness 136), serves in the swamps of Shedaklah
-
-as Juiblex’s most favored servant, occasionally venturing to the surface or into the Material Plane on the hunt for a particularly delicious morsel.
+The Slime Pits of Juiblex: At the edge of Zuggtmoy’s control, across the far bank of the River Styx, five bubbling slime-filled chasms erupt onto the surface of Shedaklah like pus from a broken scab. Ranging in color from olive, mustard, green, ochre, and gray, the pools lead deeper into the heart of the layer, where the Faceless One Juiblex holds sway. Legions of oozes and formless jellies serve Juiblex within the pits, moving at his orders and devouring what he tells them to devour. The most powerful of these servants, a hezrou-possessed black pudding of exceptional size known as Darkness Given Hunger (Book of Vile Darkness 136), serves as Juiblex’s most favored servant, occasionally venturing to the surface or into the Material Plane on the hunt for a particularly delicious morsel.
 
 Xhubhullosk: The only notable mortal settlement on the layer, this rag-tag assortment of flimsy lean-tos and rotting stalk-structures is home to perhaps 400 hopeless folk who became stranded on the layer for one reason or another. Insane rough-skinned myconids, their caps a jumble of tumors and parasitic growths, consider themselves honored servants of Zuggtmoy, spreading her infernal gospel while helping the unlucky mortals to separate poisonous from edible food (with the latter being in extremely short supply). The humans and half-orcs who dwell within the town’s rickety walls attack the morose petitioners of Shedaklah on sight. They are initially hostile to strangers, seeing them as potentially deadly competition for important resources.
 
@@ -5682,7 +5648,7 @@ daughter, depending upon the text. The slovenly, spattering creature serves as a
 
 Table 5–15: Shedaklah Encounters d% Encounter 01–20 A swarm of more than 500 bloodbloaters (Fiend Folio 16) harries a vulnerable PC, drawn to her warm blood. 21–30 A morose vine horror (Fiend Folio 185) emerges from behind a giant toadstool, beckoning the PCs to an audience with its master, the Ichordeep Entity. 31–50 An energetic gang of six Abyssal maws (Monster Manual II 56) crowds around the rotting corpse of a slain tendriculos. 51–60 Distant flocks of disturbed winged demonlings and stirges mark the approach of a Gargantuan flesh jelly (Monster Manual II 104). 61–70 A sheltering mound of vegetable matter is in fact a hungry red sundew (Monster Manual II 179). 71–80 The PCs must deal with the reality warping effects of proximity to a teratomorph (Monster Manual II 194) before the enormous creature bursts from a bog to attack. 81–100 A school of seven wystes (Monster Manual II 200) attacks from beneath the surface of a particularly wet region.
 
-Gnolls offer up their captives
+Gnolls offer up their captives in tribute to Yeenoghu
 
 # YEENOGHU’S REALM
 
@@ -5699,8 +5665,6 @@ Roughly every year, the palace makes a great widdershins circuit of the realm’
 A catalogue of locales upon Yeenoghu’s route, and a few some distance beyond, follows.
 
 Azael’s Waste: Long ago, before the coming of Yeenoghu, this layer of the Abyss was a sprawling desert of shifting dunes and toppled cities. The barren landscape reflected the dour nature of Azael the ensnared, a potent fallen angel hero of the Upheaval. The demon ruled the layer—then called the Savage Searing—from the crumbling foundations of an enormous plaza to which he had been chained in ancient days. Despite his bondage, Azael ruled a cult that extended deep into the Material Plane, but it was not enough to save him when the bestial god-killer Ma Yuan
-
-in tribute to Yeenoghu
 
 paid a disastrous visit. Only an oily black stain remains of the once mighty demon prince, a seeping wound in the living Abyss. Despite Azael’s absence, his influence lingers still. The layer north of the Screaming Peaks refuses to give way to Yeenoghu’s will, retaining its original desert features as a stinging reminder to the Prince of Gnolls that he has a great distance to go before achieving the status of Demogorgon or Graz’zt.
 
@@ -5772,13 +5736,11 @@ The Fen of Ill Odor: This steaming, overripe swamp is the unquestioned domain of
 
 Golmendicoria: The capital city of the forces
 
-A group of eladrins and a foo lion prepare arrayed against the trapped eladrin children, this darkened town of crooked towers and cracked-cobble streets is populated by all manner of vile creatures seeking the favor of the Mother of Demons. Some few profess to be her progeny, but whether these claims stir any affection in her is not knowable, for to look directly into the face of Pale Night is to forfeit your life.
+A group of eladrins and a foo lion prepare to assault evil on the layer of Androlynne arrayed against the trapped eladrin children, this darkened town of crooked towers and cracked-cobble streets is populated by all manner of vile creatures seeking the favor of the Mother of Demons. Some few profess to be her progeny, but whether these claims stir any affection in her is not knowable, for to look directly into the face of Pale Night is to forfeit your life.
 
 A squat structure on a low hill overlooking the town square houses the Golmendicorian War College, where many of the important battles of extermination are planned. The eladrins’ protectors (and even a few brave eladrin themselves) have broken into this place and stolen the war plans on numerous occasions, but the stubborn demons never think to move to a more easily defended location. As a result, there are few better ways to gain the respect of the eladrin children or their protectors than to sneak in and out again with the plans without the enemy knowing that it happened. The last to accomplish this feat, 350 years ago, was the elf prince Archosian Brightflame of Celene, formerly a hero on the Material Plane and currently the general of an army defending Melantonberg.
 
 Melantonberg: The pastoral town of Melantonberg has been the rallying point of the children’s defenders for generations. The place has no government; the protectors follow the (occasionally immature) dictates of the eladrins, viewing them as the hosts and themselves as the honored guests. In times of relative peace, the eladrin children lead great expeditions across the countryside in search of flowers to add to Melantonberg’s magnificent gardens, which explode with a huge variety of diffuse watercolors. Some 40 or so eladrin
-
-to assault evil on the layer of Androlynne
 
 children dwell here, with the others spread throughout the other towns and the rest of the layer.
 
@@ -5842,7 +5804,7 @@ For all the demons and shrieking horrors of the maze, the layer supports a large
 
 Baphomet’s wrathful rivalries with other demon lords, particularly Yeenoghu and Graz’zt, fuel most of the armed conflict in the Endless Maze, with vast hordes of demons and mortal warriors flooding the tunnels in an attempt to destroy the Prince of Beasts in his lair. Few invaders manage to negotiate the labyrinth well enough to pose a serious
 
-The Endless Maze
+The Endless Maze of Baphomet
 
 threat to the demon lord, but those who do must first defeat Baphomet’s creations before they can get a chance at the master himself. In the case of Yeenoghu, the mutual enmity has gone on for so long that neither demon remembers its original cause.
 
@@ -5850,9 +5812,7 @@ Most corridors in the Endless Maze appear as smoothwalled worked passages some 1
 
 A summary of key locations within the Endless Maze follows.
 
-The Bone Castle of Pale Night: The obyrith Pale Night, the Mother of Demons, dwelled upon the 600th layer of the Abyss long before the coming of Baphomet, who is himself of Baphomet
-
-quite ancient relative to most of the other tanar’ri. When the feral horned Prince of Beasts reached the obyrith’s fading realm, Pale Night somehow managed to suppress his rage enough to propose a pact that has lasted to the current day.
+The Bone Castle of Pale Night: The obyrith Pale Night, the Mother of Demons, dwelled upon the 600th layer of the Abyss long before the coming of Baphomet, who is himself quite ancient relative to most of the other tanar’ri. When the feral horned Prince of Beasts reached the obyrith’s fading realm, Pale Night somehow managed to suppress his rage enough to propose a pact that has lasted to the current day.
 
 While Baphomet’s Endless Maze dominates most of the infinite layer, a sizable portion remains under the control of Pale Night, who dwells in a morbid castle at the center of a wide circular plain of bones. The Bone Castle looks extremely aged and delicate, as if the brittle hand and finger bones that make up its haunting surface might crackle into dust at any moment. Despite appearances, the castle remains extremely sturdy and has not been conquered during the course of recorded Abyssal history. In huge niches stationed around vast galleries inside the castle, Pale Night displays the fractured shadows of her slain victims.
 

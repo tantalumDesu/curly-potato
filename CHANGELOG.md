@@ -91,6 +91,51 @@ Fixed
   points on that same page's *actual* tables. The PHB loses one "table" (180 to
   179) and the golden nine lose five; all six are one-row prose grids, verified
   against the rendered page, and no real table was lost with them.
+- **A full-width line the gutter search cut in two is one line again.**
+  `group_columns` groups words by side of the elected band, so a footnote or
+  caption printed across the page width loses its tail whenever the band lands
+  inside one of its word spaces: the head stays in the left column group and
+  the tail is read as the right column's line. The tail leaked into body prose
+  and the note stopped mid-sentence - *Dungeon Master's Guide* p94 shipped
+  `Precipitation (normal for season) Hot, windy ... Downpour aquatic. regions
+  are slightly warmer in winter.` - and the same tear truncated notes in
+  *Complete Warrior* p132, *Rules Compendium* p157, *Player's Handbook* p31,
+  *Dungeon Master's Guide* p95/p112/p122 and the *Epic Level Handbook* p37.
+  Two fragments are rejoined when they share a baseline and type size, the gap
+  between them is a word space rather than a gutter (0.6 of the type size,
+  floored at nothing - a column edge measures four or five times that), and
+  each half is internally as tight as prose: no gap inside an 8-9pt footnote or
+  caption line is wider than 0.8 of its size, while a mis-elected box column on
+  *Dungeon Master's Guide* p39 has 12.4pt spaces. The marker's own indent is
+  exempt (a note's `1` or `*` is set off by a wider space than its text) but
+  only at the head of a left-hand fragment, because a right half that happens
+  to begin with a number is the middle of a sentence, not a note's start -
+  without that, p39 welded `... 25 to` to `50 granting them based on specific
+  accomplishments.` The rejoined line keeps the left fragment's column, so it
+  stays in the same column group as the table it explains and the note
+  collectors still see it.
+  Measured with a join census (`pdf2md.layout._rejoin_cut_lines` hooked, every
+  rebuilt line printed) over the eight books the tear was found in: 253 joins,
+  down from 487 before the type-size and tightness guards, and all of the
+  false-positive pairs on *Dungeon Master's Guide* p39 and p128 and *Epic Level
+  Handbook* p24 are gone. `tests/test_layout.py` has four tests that fail with
+  their guard disabled: a note split at a word space rejoins in the left column
+  group, a note opening with a marker still rejoins, two real columns do not
+  rejoin (p39's mis-elected band), and a right fragment starting with a bare
+  number does not rejoin (p39's `50 granting`). `tests/test_page_truth.py`
+  pins *Dungeon Master's Guide* p94 against the real book: both notes complete,
+  and their tails no longer in the weather-table row.
+- **The seam build keeps the row it used to get for free.** With `table_seam`
+  on, a half-page table is recognised by how many of its lines cross the band
+  (`crossings >= 2`). *Player's Handbook* page 31's right half cleared that bar
+  partly by accident: the page's two footnote lines also crossed the band, and
+  once the rejoin reads them as notes the count is 1, the seam flag goes off and
+  the `undead 3 1+1 ...` row is folded into the spell-level header. A single
+  crossing line that is one cell deeper than the rest of the block, with every
+  cell sitting on a start the block repeats, is a row rather than a spanning
+  label or a wrapped tail (both carry fewer segments) and now sets the seam flag
+  on its own. `tests/test_tables.py` pins the row; the test fails without the
+  rule, and the shape oracle stays at 3/9 with `table_seam` on.
 - **Tests that read the page, not the row count.** `tests/test_page_truth.py`
   asserts both fixes against the real books' extracted text — the digit stack on
   page 22 in its own column, the invented `3x7` grid on page 20 — and each test

@@ -13261,7 +13261,7 @@ Table A1–1: The Fiend of Blasphemy
 | Class | Base | Fort | Ref | Will |  |
 | --- | --- | --- | --- | --- | --- |
 | Level | Attack Bonus | Save | Save | Save | Special |
-| 1st | +0 | +2 | +2 | +2 | Blood oath,<br>undetectable |
+| 1st | +0 | +2 | +2 | +2 | Blood oath,<br>undetectable alignment |
 | 2nd | +1 | +3 | +3 | +3 | Transfer |
 | 3rd | +2 | +3 | +3 | +3 | Sponsor |
 | 4th | +3 | +4 | +4 | +4 | Scry on |
@@ -13286,7 +13286,9 @@ Blood Oath (Su): A fiend of blasphemy has the ability to perform a ritual of ini
 
 ——— Spells per Day ———
 
-1st 2nd 3rd 4th 5th locate cultist, 0+1 — — — — alignment spell-like ability 1+1 0+1 — — — worshiper 1+1 1+1 0+1 — — cultist, torture cultist 1+1 1+1 1+1 0+1 —
+1st 2nd 3rd 4th 5th locate cultist, 0+1 — — — —
+
+spell-like ability 1+1 0+1 — — — worshiper 1+1 1+1 0+1 — — cultist, torture cultist 1+1 1+1 1+1 0+1 —
 
 | 2+1 | 1+1 | 1+1 | 1+1 | 0+1 |
 | --- | --- | --- | --- | --- |
@@ -13457,23 +13459,33 @@ Table A1–3: The Fiend of Possession
 | 4th | +2 | +4 | +4 | +4 |
 | 5th | +2 | +4 | +4 | +4 |
 | 6th | +3 | +5 | +5 | +5 |
-| Hide<br>or creature can attempt to hide its presence by<br>special Hide check. This “mental” Hide check<br>fiend’s Intelligence modifier instead of its Dexterity | Presence (Ex): A | fiend in | possession | of |
+| Hide<br>or creature can attempt to hide its presence by<br>special Hide check. This “mental” Hide check<br>fiend’s Intelligence modifier instead of its Dexterity<br>fier. A successful check allows a fiend of possession<br>avoid virtually anything that would betray<br>its presence in the possessed creature<br>or object: it can pass through a magic<br>circle against evil, enter a temple<br>warded by forbiddance, or escape<br>detection via detect evil. The DC for<br>this Hide check is the same as the<br>saving throw DC for the spell the<br>fiend is trying to avoid. The<br>fiend gains a +4 circum-<br>stance bonus on this<br>check if it is not con-<br>trolling the possessed<br>creature or object at<br>the time of the check. | Presence (Ex): A | fiend in | possession | of |
 
-Special Ethereal form, hide presence, possess object Curse, magic item Control object Animate object, possess creature Ally or enemy, possess noncontinuous object Control creature
+When possessing a creature, a fiend of possession can make this Hide check to protect the possessed creature from the full effects of alignmentbased spells such as holy smite. If the fiend makes a successful Hide check (against the save DC of the spell), the possessed creature takes damage appropriate to its actual alignment, but if the fiend fails the Hide check, the creature is affected as if it were the fiend.
 
-an object A fiend of possession becomes part of the object it posmaking a uses the modi-
-
-sesses, so it is no longer ethereal. The fiend is aware of what is going on around the object: It can see and hear up to 60 feet away as if using its normal senses (it does not
-
-possession
-
-fier. A successful check allows a fiend of avoid virtually anything that would betray its presence in the possessed creature or object: it can pass through a magic circle against evil, enter a temple warded by forbiddance, or escape detection via detect evil. The DC for this Hide check is the same as the saving throw DC for the spell the fiend is trying to avoid. The fiend gains a +4 circumstance bonus on this check if it is not controlling the possessed creature or object at the time of the check. When possessing a creature, a fiend of possession can make this Hide check to protect the possessed creature from the full effects of alignmentbased spells such as holy smite. If the fiend makes a successful Hide check (against the save DC of the spell), the possessed creature takes damage appropriate to its actual alignment, but if the fiend fails the Hide check, the creature is affected as if it were the fiend. Making this check is not an action; the fiend in response to another creature’s action (such as casting detect evil).
+Making this check is not an action; the fiend in response to another creature’s action (such as casting detect evil).
 
 Possess Object (Su): A fiend of possession in ethereal form can possess an object on the Material Plane. The object must be at least Tiny and no larger than Huge. Magic items and attended items receive Will saving throws. Unattended nonmagical items are automatically possessed.
 
-to gain blindsight). In any round in which it takes no other action (such as using a spell-like ability), it Fiend of possession extends its senses to twice its normal range (120 feet).
+Special Ethereal form, hide presence, possess object Curse, magic item Control object Animate object, possess creature Ally or enemy, possess noncontinuous object Control creature
 
-The fiend is vulnerable to spells that specifically affect outsiders or creatures of the fiend’s alignment (such as holy word and holy smite, as well as chaos hammer or order’s wrath) and mindaffecting spells or effects, but it is unaffected by physical attacks or standard magical effects (such as fireball). Harming the object does not harm the fiend, although if the object is destroyed, the fiend is forced back into its ethereal form. While possessing an object, a fiend of possession can use any ability it has that requires no physical action, such as using a spelllike ability or telepathy. It cannot cast spells (since it can neither speak nor move), attack physically, or perform any other possessed physical action, until it reaches a high enough level to make the possessed object perform these tasks for it. can do it Curse (Su): At 2nd level, a fiend of possession gains the ability to make a possessed item radiate a corrupt and befouling nature. Anyone touching the object must make a Will save or fall under the effect of a bestow curse spell. The affected creature does not know that the curse came from the item, and in fact might not know right away that he or she is affected by the curse. Nothing about the object’s appearance suggests that it is possessed. The
+an object A fiend of possession becomes part of the object it posmaking a uses the modito gain blindsight). In any round in which
+
+Fiend of possession extends its senses to twice its
+
+possessed
+
+can do it Curse (Su): At 2nd level, a fiend of possession gains
+
+sesses, so it is no longer ethereal. The fiend is aware of what is going on around the object: It can see and hear up to 60 feet away as if using its normal senses (it does not
+
+it takes no other action (such as using a spell-like ability), it
+
+normal range (120 feet).
+
+The fiend is vulnerable to spells that specifically affect outsiders or creatures of the fiend’s alignment (such as holy word and holy smite, as well as chaos hammer or order’s wrath) and mindaffecting spells or effects, but it is unaffected by physical attacks or standard magical effects (such as fireball). Harming the object does not harm the fiend, although if the object is destroyed, the fiend is forced back into its ethereal form. While possessing an object, a fiend of possession can use any ability it has that requires no physical action, such as using a spelllike ability or telepathy. It cannot cast spells (since it can neither speak nor move), attack physically, or perform any other physical action, until it reaches a high enough level to make the possessed object perform these tasks for it.
+
+the ability to make a possessed item radiate a corrupt and befouling nature. Anyone touching the object must make a Will save or fall under the effect of a bestow curse spell. The affected creature does not know that the curse came from the item, and in fact might not know right away that he or she is affected by the curse. Nothing about the object’s appearance suggests that it is possessed. The
 
 curse lasts until it is removed, even if the fiend vacates the object it possessed.
 
@@ -14337,11 +14349,7 @@ Undead Traits: A ghostly visage is immune to mindaffecting effects, poison, slee
 
 Skills: A ghostly visage has a +4 racial bonus on Bluff and Intimidate checks.
 
-# MONSTERS
-
-# APPENDIX 3:
-
-RANKED BY
+# APPENDIX 3: MONSTERS RANKED BY
 
 CHALLENGE RATING
 

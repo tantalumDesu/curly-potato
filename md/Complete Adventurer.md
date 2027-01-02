@@ -665,27 +665,17 @@ Good Guys/Bad Guys: Members of these groups define themselves by their alignment
 
 Melee: A character belonging to one of these prestige classes is skilled at fighting in close quarters. In keeping with the skilled and stealthy themes of this book, the melee prestige classes described here typically depend on the sneak attack ability to deal the kind of damage found in high-level play. Many balance a good-sized Hit Die with armor selection or a high base attack bonus progression,
 
-Table 2–1: Adventurer Prestige Class Groupings shadowbane stalker, vigilante pirate, ghost-faced killer, nightsong enforcer, shadowbane plains outrider Fochlucan lyrist, highland stalker, master of many forms,
+Table 2–1: Adventurer Prestige Class Groupings
 
 | Group | Prestige Classes |
 | --- | --- |
 | Bad guys | Dread pirate, ghost-faced killer |
 | Good guys | Dread pirate, shadowbane inquisitor, |
-| Melee | Animal lord, daggerspell shaper, dread<br>inquisitor, streetfighter, tempest, wild |
+| Melee | Animal lord, daggerspell shaper, dread<br>inquisitor, streetfighter, tempest, wild plains outrider |
 | Nature | Animal lord, beastmaster, bloodhound,<br>wild plains outrider |
 | Special ability | Animal lord, beastmaster, bloodhound, |
 | Spellcasting/psionics | Daggerspell mage, daggerspell shaper,<br>shadowmind, vigilante |
-| Stealth | Daggerspell mage, dungeon delver, |
-
-exemplar, master of many forms, ollam, virtuoso Fochlucan lyrist, maester, shadowbane stalker,
-
-ghost-faced killer, highland stalker, nightsong enforcer,
-
-stalker,
-
-nightsong infiltrator, shadowbane
-
-making their use in play involve much more than simply swinging away against the toughest foe present.
+| Stealth<br>making their use in play involve much more than simply<br>swinging away against the toughest foe present. | Daggerspell mage, dungeon delver,<br>nightsong infiltrator, shadowbane stalker, shadowmind, spymaster, thief-acrobat |
 
 Nature: These characters are in their element when out in the wild. They generally have a good selection of wilderness-oriented class skills and can fend for themselves quite well.
 
@@ -699,9 +689,13 @@ Stealth: The most roguelike of the prestige classes in this book, stealthy prest
 
 For an animal lord, a humanoid form is simply an accident of birth. In spirit, he belongs with the wild pack of wolves, the running herd of horses, or the dancing school of fish. His nearly hairless, two-legged form is a hindrance to being one with his true kind, but it is a hindrance he can overcome.
 
-Each animal lord forms a bond with one group of animals. Apelords, bearlords, birdlords, catlords, horselords, sharklords, snakelords, and wolflords all exist. Animals
+Each animal lord forms a bond with one group of animals. Apelords, bearlords, birdlords, catlords, horselords, sharklords, snakelords, and wolflords all exist. Animals shadowbane stalker, vigilante pirate, ghost-faced killer, nightsong enforcer, shadowbane
 
-shadowmind, spymaster, thief-acrobat
+Fochlucan lyrist, highland stalker, master of many forms,
+
+exemplar, master of many forms, ollam, virtuoso Fochlucan lyrist, maester, shadowbane stalker,
+
+ghost-faced killer, highland stalker, nightsong enforcer,
 
 in his selected group accept an animal lord as a kindred soul and a leader. They offer him their support, and he watches over them in turn.
 
@@ -1041,7 +1035,7 @@ Nonlethal Force
 
 (Ex): Starting at 2nd level, a bloodhound can use a melee weapon that deals lethal damage to deal nonlethal damage instead without taking the usual –4 penalty on his attack roll.
 
-Ulfur, a
+Ulfur, a bloodhound
 
 Ready and Waiting (Ex): Beginning at 2nd level, a bloodhound is ready for trickery at all times. He can ready an action against his mark, even outside of the initiative sequence. If the mark triggers the bloodhound’s readied action at any point within the next 10 minutes, the bloodhound can carry out his readied action as if the two were engaged in combat (as long as the bloodhound is capable of carrying out that action). If the bloodhound is incapable of carrying out the action—for instance, if he is too far away to strike the mark with a readied melee attack—the readied action is lost.
 
@@ -1054,8 +1048,6 @@ Hunter’s Dedication (Ex): Beginning at 4th level, a bloodhound adds his Consti
 Move Like the Wind
 
 (Ex): Starting at 4th level, a bloodhound can move stealthily even at a quick pace. He no longer takes a –5 penalty
-
-bloodhound
 
 on Hide and Move Silently checks when moving at any speed up to his normal speed, and he takes only a –10 penalty (instead of a –20 penalty) on Hide and Move Silently checks when running. (He takes the normal –20 penalty when attacking or charging.)
 
@@ -1867,7 +1859,7 @@ efits: Tyrea and Fanger enjoy the link and share spells special qualities.
 
 Link (Ex): Tyrea can handle Fanger as a free action. She also gains a +4 circumstance bonus on all wild empathy checks and
 
-Tyrea
+Tyrea Neylia, a Fochlucan lyrist
 
 Handle Animal checks made regarding her dire weasel.
 
@@ -1887,8 +1879,6 @@ Inspire Courage (Su): Use music or poetics to bolster her allies against fear an
 
 is exposed to any effect that
 
-Neylia, a Fochlucan lyrist
-
 THE FOCHLUCAN COLLEGE Perhaps the most famous of the bardic colleges, the Fochlucan College serves as a beacon of learning and diplomacy in a dark and restless land. Many have accused the Fochlucan masters of fomenting intrigues among the nearby kingdoms and using their famed neutrality to conceal the real extent of their meddling and manipulation. By advising mighty rulers and undertaking the tutoring of royal heirs, the Fochlucan bards turn the fate of kingdoms with nothing more than quiet words and whispered secrets.
 
 The Fochlucan College itself is located on the shores of the misty Loch Firrnen, a few miles from the town of Oakenway. The College is a rambling old stone building that resembles something between a minor lord’s manor house and a decrepit old monastery. Green ivy covers its walls, and old lanterns hanging from its eaves warm its chill, misty nights with golden light.
@@ -1901,21 +1891,14 @@ The College is governed by the Yew Circle, a small council composed of the five 
 
 The Fochlucans are affiliated with several other bardic colleges in neighboring lands, including the College of Mac-Fuirmidh, the Doss School, and the High College of Anstruth, oldest and most knowledgeable of the colleges.
 
-Table 2–10: The Fochlucan Lyrist Base
+Table 2–10: The Fochlucan Lyrist
 
-| Attack | Fort Ref Will |  |
-| --- | --- | --- |
-| Level Bonus | Save Save Save | Special |
-| 1st +1 | +0 +2 +2 | Bardic knowledge, |
+Base
 
-Spells per Day/Spells Known +1 level of existing arcane spellcasting class
-
-unbound
-
-bardic music,
-
-| 2nd | +2 | +0 | +3 | +3 | — |
+| Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
+| 1st | +1 | +0 | +2 | +2 | Bardic knowledge,<br>bardic music, unbound |
+| 2nd | +2 | +0 | +3 | +3 | — |
 | 3rd | +3 | +1 | +3 | +3 | — |
 | 4th | +4 | +1 | +4 | +4 | — |
 | 5th | +5 | +1 | +4 | +4 | — |
@@ -1937,7 +1920,9 @@ Woodland Stride (Ex): Tyrea can move through natural thorns, briars, overgrown a
 
 Bard Spells Known (3/4/3 per day; caster level 6th): 0—dancing lights, daze (DC 13), ghost sound (DC 13), lullaby (DC 13), mage hand, summon instrument; 1st—alarm, charm person (DC 14), disguise self, undetectable alignment; 2nd—detect thoughts (DC 15), invisibility, mirror image. Druid Spells Prepared (caster level 6th): 0—create water, cure minor wounds, detect magic, know direction, purify food and drink; 1st—entangle (DC 16), longstrider, pass without
 
-and +1 level of existing divine spellcasting class
+Spells per Day/Spells Known
+
++1 level of existing arcane spellcasting class and +1 level of existing divine spellcasting class
 
 +1 level of existing arcane spellcasting class and +1 level of existing divine spellcasting class
 
@@ -2516,7 +2501,7 @@ Special: The character must undergo intensive training and tests with the Nights
 
 The nightsong infiltrator’s class skills (and the key ability for each skill) are Appraise (Int), Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Gather Information (Cha), Hide (Dex), Jump (Str), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Profession (Wis), Ride (Dex), Search (Int), Sleight of Hand (Dex), Spot (Wis), Swim (Str), Tumble (Dex), Use
 
-Karsta Magic Device (Cha), and a
+Karsta Longfist, Magic Device (Cha), and a
 
 ### CLASS FEATURES
 
@@ -2529,8 +2514,6 @@ Teamwork Trap Sense (Ex): A nightsong infiltrator has an intuitive sense that al
 These bonuses increase to +2 at 4th level, to +3 at 7th level, and to +4 at 10th level.
 
 Trapfinding (Ex): A nightsong infiltrator can find, disarm, or bypass traps with a DC of 20 or higher. She can use the Search skill to find, and the Disable Device skill to disarm, magic traps (DC 25 + the level of the spell used to create it). If her Disable Device result exceeds the trap’s DC by 10 or more, she discovers how to bypass the trap without triggering or disarming it.
-
-Longfist,
 
 nightsong
 
@@ -2938,7 +2921,7 @@ Spells per Day/Spells Known
 
 | Level | Bonus | Save | Save | Save | Special |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred stealth +4 |  | +1 level of existing divine spellcasting class |
+| 1st | +0 | +0 | +2 | +2 | Detect evil, sacred stealth | +4 | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +3 | +3 | Discover subterfuge | +2 | +1 level of existing divine spellcasting class |
 | 3rd | +2 | +1 | +3 | +3 | Sneak attack +1d6 |  | +1 level of existing divine spellcasting class |
 | 4th | +3 | +1 | +4 | +4 | Sacred defense |  | — |
@@ -3368,7 +3351,7 @@ Spring Attack (Ex): When a 5th-level tempest makes a spring attack, she can atta
 
 Dwotia Keenaxe: Female dwarf fighter 6/tempest 3; CR 9; Medium humanoid;
 
-Dwotia Keenaxe, HD 9d10+27; hp 76; Init +3; Spd 20 ft.; AC 21, touch 16, flat-footed 18; Base Atk +9; Grp +12; Atk +14 melee (1d10+6/19–20/×3, +1 dwarven waraxe) or +12 ranged (1d8+3/×3, composite longbow); Full Atk +14/+9 melee (1d10+6/19–20/×3, +1 dwarven waraxe) and +13 melee (1d6+4/19–20/×3, +1 handaxe), or +12/+7 ranged (1d8+3/×3, composite longbow); SA ambidexterity, twoweapon versatility; SQ darkvision 60 ft., dwarf traits, tempest defense +2; AL CG; SV Fort +11* (+13* against poison), Ref +6*, Will +4*; Str 16, Dex 16, Con 16, Int 8, Wis 12, Cha 8.
+Dwotia Keenaxe, a tempest HD 9d10+27; hp 76; Init +3; Spd 20 ft.; AC 21, touch 16, flat-footed 18; Base Atk +9; Grp +12; Atk +14 melee (1d10+6/19–20/×3, +1 dwarven waraxe) or +12 ranged (1d8+3/×3, composite longbow); Full Atk +14/+9 melee (1d10+6/19–20/×3, +1 dwarven waraxe) and +13 melee (1d6+4/19–20/×3, +1 handaxe), or +12/+7 ranged (1d8+3/×3, composite longbow); SA ambidexterity, twoweapon versatility; SQ darkvision 60 ft., dwarf traits, tempest defense +2; AL CG; SV Fort +11* (+13* against poison), Ref +6*, Will +4*; Str 16, Dex 16, Con 16, Int 8, Wis 12, Cha 8.
 
 Skills and Feats: Climb +6, Jump +7, Tumble +7; DodgeB, Improved Critical (dwarven waraxe), Improved Two-Weapon FightingB, MobilityB, Spring AttackB, Two- Weapon Fighting, Weapon Focus (dwarven waraxe), Weapon Specialization (dwarven waraxe).
 
@@ -3378,7 +3361,7 @@ Ambidexterity (Ex): Dwotia’s attack penalties for fighting with two weapons ar
 
 Two-Weapon Versatility (Ex): When Dwotia fights with two weapons, her Improved Critical (dwarven waraxe), Weapon Focus (dwarven waraxe), and Weapon Specialization (dwarven waraxe) feats apply to her second weapon as well as to her dwarven waraxe.
 
-Dwarf Traits: Dwarves have stonecunning, which grants them a +2 racial bonus on Search checks to notice unusual stonework. A dwarf who merely comes within 10 feet of it can make a Search check as if actively searching. When standing on the ground, dwarves are exceptionally stable and have a +4 bonus on ability checks made to resist being bull rushed or tripped. They have a tempest a +1 racial bonus on attack rolls against orcs and goblinoids. Dwarves have a +4 racial bonus to Armor Class against giants. Their race also gives them a +2 bonus on Appraise or Craft checks that are related to stone or metal items.
+Dwarf Traits: Dwarves have stonecunning, which grants them a +2 racial bonus on Search checks to notice unusual stonework. A dwarf who merely comes within 10 feet of it can make a Search check as if actively searching. When standing on the ground, dwarves are exceptionally stable and have a +4 bonus on ability checks made to resist being bull rushed or tripped. They have a +1 racial bonus on attack rolls against orcs and goblinoids. Dwarves have a +4 racial bonus to Armor Class against giants. Their race also gives them a +2 bonus on Appraise or Craft checks that are related to stone or metal items.
 
 *Dwarves have a +2 racial bonus on saving throws against spells and spell-like effects.
 
@@ -3514,11 +3497,7 @@ Alignment: Any nonevil.
 
 Base Attack Bonus: +4.
 
-A vigilante’s selection of spells is extremely limited. A vigilante begins play knowing two 1st-level spells of his
-
-Intimidate
-
-Skills: Gather Information 8 ranks, Knowledge (local) 8 ranks, Search 4 ranks, 8 ranks.
+Skills: Gather Information 8 ranks, Intimidate Knowledge (local) 8 ranks, Search 4 ranks, 8 ranks.
 
 Feats: Alertness.
 
@@ -3526,29 +3505,13 @@ Feats: Alertness.
 
 The vigilante’s class skills (and the key ability for each skill) are Balance (Dex), Climb (Str), Craft (Int), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Gather Information (Cha), Hide (Dex), Intimidate (Cha), Jump (Str), Knowledge (local) (Int), Move Silently (Dex), Open Lock (Dex), Perform (Cha), Search (Int), Sense Motive (Wis), Tumble (Dex), and Use Rope (Dex).
 
-4 ranks, choice. At most new vigilante levels, he gains one or more Sense Motive new spells known as indicated on Table 2–25: Vigilante Spells Known. (Unlike spells per day, the number of spells a vigilante knows is not affected by his Charisma score.) Upon reaching 6th level, and at every even-numbered level after that, a vigilante can choose to learn a new spell in place of one he already knows. This works identically to the bard’s ability to learn new spells in the place of old ones (see page 28 of the Player’s Handbook).
-
-A vigilante’s spell list includes all spells from the bard spell list that belong to the following schools: abjuration, divination, illusion, necromancy, and transmutation. The spell list below includes all spells from the Player’s Handbook and this book that qualify. (Treat 0-level bard
-
-modifier.
-
-Skill Points at Each Level: 6 + Int
+Skill Points at Each Level: 6 + Int modifier.
 
 ### CLASS FEATURES
 
 All of the following are class features of the prestige class.
 
-spells as 1st-level vigilante spells.)
-
-Streetwise (Ex): A vigilante knows how to survive in vigilante dangerous urban areas. He gains a +2 competence bonus on Gather Information and Knowledge (local) checks. are At 7th level, this bonus improves to +4.
-
-Vigilantes
-
-Weapon and Armor Proficiency: plus the Smite the Guilty (Su): Starting at 2nd level, a vigilante
-
-weapons,
-
-proficient with all simple and martial net. They are not proficient with any type shields.
+Weapon and Armor Proficiency: Vigilantes proficient with all simple and martial weapons, net. They are not proficient with any type shields.
 
 Detect Evil (Sp): A vigilante can use detect See the spell, page 218 of the Player’s Handbook.
 
@@ -3556,7 +3519,7 @@ Spells per Day: A vigilante has the ability to cast a small number of arcane spe
 
 Table 2–25: The Vigilante
 
-Base of armor or can attempt to smite someone whom he has personally witnessed committing a crime in his home city. He can evil at will. use this ability once per day. He adds his Charisma bonus (if any) to his melee attack roll and deals an extra 1 point of damage per vigilante level.
+Base
 
 ——— Spells per Day ———
 
@@ -3573,6 +3536,22 @@ Base of armor or can attempt to smite someone whom he has personally witnessed c
 | 8th | +6 | +2 | +6 | +6 | Dimensional anchor | 3 | 3 | 31 |  |
 | 9th | +6 | +3 | +6 | +6 | Mettle | 3 | 3 | 32 |  |
 | 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day | 3 | 3 | 33 |  |
+
+4 ranks, Sense Motive
+
+vigilante
+
+are At 7th level, this bonus improves to +4. plus the Smite the Guilty (Su): Starting at 2nd level, a vigilante of armor or
+
+evil at will.
+
+A vigilante’s selection of spells is extremely limited. A vigilante begins play knowing two 1st-level spells of his choice. At most new vigilante levels, he gains one or more new spells known as indicated on Table 2–25: Vigilante Spells Known. (Unlike spells per day, the number of spells a vigilante knows is not affected by his Charisma score.) Upon reaching 6th level, and at every even-numbered level after that, a vigilante can choose to learn a new spell in place of one he already knows. This works identically to the bard’s ability to learn new spells in the place of old ones (see page 28 of the Player’s Handbook).
+
+A vigilante’s spell list includes all spells from the bard spell list that belong to the following schools: abjuration, divination, illusion, necromancy, and transmutation. The spell list below includes all spells from the Player’s Handbook and this book that qualify. (Treat 0-level bard spells as 1st-level vigilante spells.)
+
+Streetwise (Ex): A vigilante knows how to survive in dangerous urban areas. He gains a +2 competence bonus on Gather Information and Knowledge (local) checks.
+
+can attempt to smite someone whom he has personally witnessed committing a crime in his home city. He can use this ability once per day. He adds his Charisma bonus (if any) to his melee attack roll and deals an extra 1 point of damage per vigilante level.
 
 The smite attack must occur within three days of the crime; otherwise, the benefits of this ability no longer apply. A vigilante can use this ability multiple times against the same miscreant and in response to the same incident, so long as all such uses occur within the time limit. Should a vigilante mistakenly try to punish someone who is not guilty of the crime witnessed, the benefits do not apply, but the attempt still counts against the number allowed per day.
 
@@ -3704,21 +3683,19 @@ Table 2–27: The Virtuoso Base
 
 Attack Fort Ref Will Level Bonus Save Save Save Special
 
+| 1st | +0 | +0 | +0 | +2 | Bardic music (<br>virtuoso performance<br>(persuasive song) |
+| --- | --- | --- | --- | --- | --- |
+| 2nd | +1 | +0 | +0 | +3 | — |
+
 Spells per Day/Spells Known
 
 fascinate
 
-1st +0 +0 +0 +2 Bardic music (
-
-), —
-
-performance
-
-virtuoso (persuasive song) 2nd +1 +0 +0 +3 —
-
 | 3rd | +1 | +1 | +1 | +3 | Virtuoso<br>(sustaining song) |
 | --- | --- | --- | --- | --- | --- |
 | 4th | +2 | +1 | +1 | +4 | — |
+
+), —
 
 +1 level of existing arcane spellcasting class
 
@@ -3744,19 +3721,17 @@ performance
 
 performance
 
+| 9th | +4 | +3 | +3 | +6 | Virtuoso<br>(mindbending melody) |
+| --- | --- | --- | --- | --- | --- |
+| 10th | +5 | +3 | +3 | +7 | Virtuoso |
+
 +1 level of existing arcane spellcasting class
 
 +1 level of existing arcane spellcasting class
 
 performance
 
-9th +4 +3 +3 +6 Virtuoso
-
 +1 level of existing arcane spellcasting class
-
-melody)
-
-(mindbending 10th +5 +3 +3 +7 Virtuoso
 
 performance
 
@@ -4323,20 +4298,9 @@ Table 3–2: Feats (cont.)
 | Hawk’s Vision | Wild shape, Spot 4 ranks |
 | Savage Grapple | Wild shape, sneak attack |
 | Scent | Wild shape |
+| B: A fighter may select<br>use the Appraise skill to identify the item’s properties. | this feat as one of his fighter bonus feats. |
 
-Benefit Bardic music keeps allies conscious at negative hit points
-
-Use bardic music to gain DR 5/—
-
-Spend bardic music uses to cast extra spells
-
-Benefit Spend wild shape use to gain blindsense 30 ft. Spend wild shape use to gain climb movement mode Spend wild shape use to gain low-light vision Spend wild shape use to gain +8 to Spot checks and cut range increment penalties in half Deal sneak attack damage when grappling in wild shape Spend wild shape use to gain scent
-
-feats.
-
-B: A fighter may select this feat as one of his fighter bonus
-
-use the Appraise skill to identify the item’s properties. This use of the Appraise skill requires 8 hours of uninterrupted work and consumes 25 gp worth of special materials. The DC of the Appraise check is 10 + the caster level of the item.
+This use of the Appraise skill requires 8 hours of uninterrupted work and consumes 25 gp worth of special materials. The DC of the Appraise check is 10 + the caster level of the item.
 
 ### ASCETIC HUNTER
 
@@ -4352,7 +4316,17 @@ In addition, you can multiclass freely between the monk and ranger classes. You 
 
 ### ASCETIC KNIGHT
 
-You belong to a special order of religious monks that teaches its adherents that self-enlightenment and honorable service grow from the same well of purity. As a student of this philosophy, you have blended your training as a paladin and as a monk into one seamless whole.
+You belong to a special order of religious monks that teaches its adherents that self-enlightenment and honorable service grow from the same well of purity. As a student of this philosophy, you have blended your
+
+Benefit Bardic music keeps allies conscious at negative hit points
+
+Use bardic music to gain DR 5/—
+
+Spend bardic music uses to cast extra spells
+
+Benefit Spend wild shape use to gain blindsense 30 ft. Spend wild shape use to gain climb movement mode Spend wild shape use to gain low-light vision Spend wild shape use to gain +8 to Spot checks and cut range increment penalties in half Deal sneak attack damage when grappling in wild shape Spend wild shape use to gain scent
+
+training as a paladin and as a monk into one seamless whole.
 
 Prerequisite: Improved Unarmed Strike, ability to smite evil.
 
@@ -5656,7 +5630,7 @@ Sandals of Harmonious Balance: These plainlooking wood and leather sandals make 
 
 If the wearer has 10 or more ranks in Balance, she can balance on liquids, semisolid surfaces such as mud or snow, or similar surfaces that
 
-Medal of normally couldn’t support her weight. For each consecutive round that she begins balanced on a particular surface of this sort, the DC of her Balance check increases by 5. As with all uses of the Balance skill, the wearer moves at half speed unless she decides to use the accelerated movement option (thereby increasing the DC of the Balance check by 5). For more information on the Balance skill, see page 67 of the Player’s Handbook.
+Medal of gallantry normally couldn’t support her weight. For each consecutive round that she begins balanced on a particular surface of this sort, the DC of her Balance check increases by 5. As with all uses of the Balance skill, the wearer moves at half speed unless she decides to use the accelerated movement option (thereby increasing the DC of the Balance check by 5). For more information on the Balance skill, see page 67 of the Player’s Handbook.
 
 Moderate transmutation; CL 8th; Craft Wondrous Item, balancing lorecall†; Price 14,000 gp.
 
@@ -5676,7 +5650,7 @@ Spectacles occupy the same space on the body as a pair of eye lenses or goggles.
 
 Faint divination; CL 3rd; Craft Wondrous Item, read magic; Price 2,500 gp.
 
-Spool of Endless Rope: Some adventurers never seem to have enough rope. A spool of endless rope contains an unlimited amount of the finest silk rope, yet the whole spool weighs only a single pound. The spool comes with a belt loop so that it can be hung conveniently at gallantry an adventurer’s side.
+Spool of Endless Rope: Some adventurers never seem to have enough rope. A spool of endless rope contains an unlimited amount of the finest silk rope, yet the whole spool weighs only a single pound. The spool comes with a belt loop so that it can be hung conveniently at an adventurer’s side.
 
 To use a spool of endless rope, the owner feeds out as little or as much rope as desired, up to a maximum of 500 feet at any one time. When finished with the rope, the owner can simply wind it back onto the spool. (Feeding out or rewinding requires 1 round per 50 feet of rope.)
 
@@ -7710,7 +7684,7 @@ This bardic college, one of the largest in existence, focuses on the acquisition
 
 History and magical lore are the bread and butter of this college. Many of the world’s greatest historians are at least adjunct members, and several powerful wizards have joined the college to gain access to its magic texts. The study of history here
 
-College has an archeological bent, and members focus Concrescent on understanding the languages, architecture, symbol rituals, and leaders of lost civilizations.
+College of has an archeological bent, and members focus Concrescent Lore tend to be widely scattered, it can take months for the on understanding the languages, architecture, symbol rituals, and leaders of lost civilizations.
 
 All significant member findings, from new discoveries to the results of long-term studies, are circulated to colleagues with relevant specialties. Thus, a member who specializes in Kreidikan history might receive field notes from an expedition to a newly discovered Kreidikan ruin, a translation of a poem that mentions a Kreidikan sorcerer-king, and a fragment of the fountain of blood spell that Kreidikan mages favor, all in the same month. Exactly who receives the results of particularly important research is currently the subject of bitter debate—some researchers are livid because they did not receive copies of studies they thought were vital to their own research. The college also has a strict policy that prohibits sharing research results with anyone outside the college. Centuries ago, this “no eyes but the learned” policy caused a split in the organization that led to the formation of the Talespinners League (see page 182).
 
@@ -7720,7 +7694,9 @@ The College of Concrescent Lore maintains a friendly rivalry with a similar grou
 
 Joining the College of Concrescent
 
-Lore: Candidates for membership must pass a series of examinations to gain admission. Each test is unique, composed of questions posed by collegians with specialties similar to the one the candidate has requested. Because those who contribute to the test of Lore tend to be widely scattered, it can take months for the college to prepare an exam and even longer for the contributors to grade it. Those who contributed test questions have the sole authority to admit the candidate, and particularly petty collegians have been known to create unthinkably difficult questions just to keep new blood out of their favorite disciplines.
+Lore: Candidates for membership must pass a series of examinations to gain admission. Each test is unique, composed of questions posed by collegians with specialties similar to the one the candidate has requested. Because those who contribute to the test
+
+college to prepare an exam and even longer for the contributors to grade it. Those who contributed test questions have the sole authority to admit the candidate, and particularly petty collegians have been known to create unthinkably difficult questions just to keep new blood out of their favorite disciplines.
 
 Passing a typical examination requires the following successful skill checks: DC 25 Knowledge (arcana), DC
 
@@ -7870,9 +7846,9 @@ Prestige Classes: The highest-level members of the Dragonblade Ninja Clan often 
 
 Dragonblade
 
-to be worthy allies and loyal companions. These rare Ninja symbol instances of acceptance into the clan often involve a wandering dragonblade warrior who adventures with trusted companions and, after his comrades have proven their worth time and time again, invites them into the clan. Membership in the Dragonblade Ninja Clan is a
+to be worthy allies and loyal companions. These rare Ninja Clan honor (although they still carefully maintain their symbol instances of acceptance into the clan often involve a wandering dragonblade warrior who adventures with trusted companions and, after his comrades have proven their worth time and time again, invites them into the clan. Membership in the Dragonblade Ninja Clan is a
 
-Clan honor (although they still carefully maintain their oaths of secrecy) and prefer lives of adventure to lives of intrigue.
+oaths of secrecy) and prefer lives of adventure to lives of intrigue.
 
 Lore of the Guild: The founding of the Dragonblade Ninja Clan is the stuff of legend, but many recent deeds attributed to the clan are worthy of discussion. In fact,
 
@@ -8101,7 +8077,7 @@ Languages: Common, Halfling.
 
 Sneak Attack (Ex): Alyson deals an extra 1d6 points of damage on any successful attack against flat-footed or flanked targets, or against a target that has been denied its Dexterity bonus for any reason. This damage also applies to ranged attacks against targets up to 30 feet away. Creatures with concealment, creatures without discernible anatomies, and creatures
 
-Order immune to extra damage from critical hits are
+Order of immune to extra damage from critical hits are
 
 Possessions: Mithral shirt, masterwork rapier, masterwork heavy crossbow with 20 bolts, 2 potions of cure light wounds, 30 gp.
 
@@ -8113,7 +8089,7 @@ The organization has two main branches, each dedicated to fulfilling one of the 
 
 Although many of its members adventure with their comrades (especially in partnerships between a stalker and an inquisitor) and with independent adventuring groups, the Order of Illumination is not an adventuringoriented organization. The order is far more concerned with finding and combating the evils that hide within civilized communities than it is with finding lost tombs or raiding the lairs of dragons. The comrades are quick to praise such activity when it clearly serves the cause of good, but members are encouraged to look for evil closer to home whenever possible.
 
-Joining the Order of Illumination: Becoming a member of the Order of Illumination is no of easy task. A prospective member must prove his or
+Joining the Order of Illumination: Becoming a member of the Order of Illumination is no easy task. A prospective member must prove his or
 
 Illumination
 
@@ -8315,11 +8291,7 @@ Table 6–4: Membership by Community Size
 | Large town | 2,001–5,000 | 6–10 | 11–25 | 26–60 | 1,500 gp |
 | Small city | 5,001–12,000 | 11–25 | 26–60 | 61–125 | 7,500 gp |
 | Large city | 12,001–25,000 | 26–60 | 61–125 | 126–250 | 20,000 gp |
-| Metropolis | 25,001+ | 61–125 | 126–250<br>exist in a given community; they need not represent the total<br>it for major organizations. | 251+ | 50,000 gp |
-
-1 These numbers can be used to represent how many members number of members in the organization.
-
-2 Halve the indicated value for minor organizations, and double
+| Metropolis | 25,001+ | 61–125 | 126–250 | 251+ | 50,000 gp |
 
 Chaotic Good: An organization of this alignment works tirelessly to protect people from tyranny. Chaotic good organizations are always trying to do the right thing, but a lack of communication and forethought often causes plans to fail or members of the group to work at cross-purposes. Such a group might serve any function from peaceful protesters to freedom fighters.
 
@@ -8343,8 +8315,8 @@ Table 6–3: Organization Size
 
 | d% | Organization Size |
 | --- | --- |
-| 01–40 | Minor[^p186-1] |
-| 41–90 | Medium[^p186-2] |
+| 01–40 | Minor[^p186-1-2] |
+| 41–90 | Medium[^p186-2-2] |
 | 91–100 | Major |
 
 ### STEP 4: POPULATION AND RESOURCES
@@ -9103,8 +9075,10 @@ Skip Williams keeps busy with freelance projects for several different game comp
 [^p19-1]: Provided that the spellthief has sufficient Charisma to have a bonus spell of this level.
 [^p185-star]: See Alignment, below, and Table 6–2 for more details and options.
 [^p185-star-2]: If the community’s primary power center is neutral, roll again.
-[^p186-1]: Minor organizations don’t exist in thorps or hamlets.
-[^p186-2]: Medium organizations don’t exist in thorps.
+[^p186-1]: These numbers can be used to represent how many members exist in a given community; they need not represent the total number of members in the organization.
+[^p186-2]: Halve the indicated value for minor organizations, and double it for major organizations.
+[^p186-1-2]: Minor organizations don’t exist in thorps or hamlets.
+[^p186-2-2]: Medium organizations don’t exist in thorps.
 [^3]: Use the racial mix one step toward integrated. If the community already uses the integrated racial mix, treat as integrated.
 [^p189-1]: See the Racial Mix of Communities table, page 139 of the Dungeon Master’s Guide.
 [^p189-2]: Use the racial mix one step toward isolated. If the community already uses the isolated racial mix, treat as isolated.

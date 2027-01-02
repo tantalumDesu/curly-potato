@@ -1773,20 +1773,12 @@ Number of Followers by Level
 | 38 | 24th | 820 | 82 | 41 | 21 | 11 | 6 | 3 | 2 | 1 | — |
 | 39 | 24th | 910 | 91 | 46 | 23 | 12 | 6 | 3 | 2 | 1 | — |
 | 40<br>per +1 | 25th<br>+1/2* | 1,000<br>+100** | 100<br>† | 50<br>† | 25<br>† | 13 | 7 | 4 | 2 | 1 | — |
-|  |  |  |  |  |  | †<br>plus any Charisma modifier. Outside factors can affect a charac- | † | † | † | † | † |
-| Leadership<br>ter's Leadership score, as detailed in Table 2–26: Leadership Modifiers in the | score: A | character’s Leadership |  | score equals | his level |  |  |  |  |  |  |
+|  |  |  |  |  |  | † | † | † | † | † | † |
+| Leadership<br>ter's Leadership score, as detailed in Table 2–26: Leadership Modifiers in the | score: A | character’s Leadership |  | score equals | his level plus any Charisma modifier. Outside factors can affect a charac- |  |  |  |  |  |  |
 
-Cohort Level: The character can attract a cohort of up to this level. a cohort of his level or higher. Number of Followers by Level: The character can lead up to the ter with a Leadership score of 31 can lead up to 350 1st-level followers, 35 *Your maximum cohort level increases by 1 for every 2 points of Leadership **Your number of 1st-level followers increases by 100 for every point of †You can command one-tenth as many 2nd-level followers as followers as 2nd-level followers, one-half as many 4th-level followers
+Cohort Level: The character can attract a cohort of up to this level. Regardless of the character's Leadership score, he can't recruit a cohort of his level or higher.
 
-DUNGEON MASTER's Guide.
-
-Regardless of the character's Leadership score, he can't recruit
-
-indicated number of characters of each level. For example, a charac- 2nd-level followers, and so on. above 40. Leadership above 40. 1st-level followers. You can command one-half as many 3rd-level as 3rd-level followers, and so on (round fractions up, except any
-
-higher
-
-fraction less than 1 rounds to 0). You can't have a follower of 20th; see Exceptional Followers section above).
+Number of Followers by Level: The character can lead up to the indicated number of characters of each level. For example, a character with a Leadership score of 31 can lead up to 350 1st-level followers, 35 2nd-level followers, and so on. *Your maximum cohort level increases by 1 for every 2 points of Leadership above 40. **Your number of 1st-level followers increases by 100 for every point of Leadership above 40. †You can command one-tenth as many 2nd-level followers as 1st-level followers. You can command one-half as many 3rd-level followers as 2nd-level followers, one-half as many 4th-level followers as 3rd-level followers, and so on (round fractions up, except any fraction less than 1 rounds to 0). You can't have a follower of higher than 20th level (or whose effective follower level is greater than 20th; see Exceptional Followers section above).
 
 TABLE 1–34: EXAMPLE SPECIAL EPIC COHORTS
 
@@ -1813,7 +1805,7 @@ TABLE 1–34: EXAMPLE SPECIAL EPIC COHORTS
 
 ### Though followers are normally warriors, experts, or commoners, your DM might allow you to have characters of other classes as followers. If you use this optional rule, adept or aristocrat followers count as followers of two levels higher than their actual character level. A follower with any levels in a PC class counts as a follower three levels higher than his character level. A follower with any levels in a prestige class counts as a follower five levels higher than his character level. This reflects the fact that such characters are rarely followers
 
-than 20th level (or whose effective follower level is greater than
+DUNGEON MASTER's Guide.
 
 ### and are much more likely to be unique characters in their own right. For example, a 6th-level commoner, warrior, or expert counts as a 6th-level follower. A 6th-level adept or aristocrat would count as an 8th-level follower. A 6th-level fighter or 3rd-level aristocrat/3rd-level wizard would count as an 9th-level follower. A 5thlevel rogue/1st-level assassin would count as an 11thlevel follower.
 
@@ -7312,7 +7304,7 @@ Just as in lower-level play, the Encounter Level of an encounter is determined u
 
 TABLE 3–8: EPIC ENCOUNTER NUMBERS
 
-Number Party
+Number of Creatures Party
 
 | Level | One | Two | Three | Four |
 | --- | --- | --- | --- | --- |
@@ -7338,7 +7330,7 @@ As a last resort, you can also adjust the experience point reward for encounters
 
 DON’T PULL YOUR PUNCHES The best advice for any DM creating an epic adventure is this: Don’t pull your punches.
 
-Don’t be afraid to set up a series of encounters or obstacles that require multiple high-level spells, checks against tremendous DCs, or other grand accomplishments to bypass. If the characters have survived this long, they have resources available that should let them solve any problem you can imagine. The typical epic adventuring group has virtually any kind of mobility it needs, from flight to teleportation to planar travel. The PCs can learn any fact they need, whether through bardic knowledge, communing, or scrying. They can dispel any spell, resist any of Creatures
+Don’t be afraid to set up a series of encounters or obstacles that require multiple high-level spells, checks against tremendous DCs, or other grand accomplishments to bypass. If the characters have survived this long, they have resources available that should let them solve any problem you can imagine. The typical epic adventuring group has virtually any kind of mobility it needs, from flight to teleportation to planar travel. The PCs can learn any fact they need, whether through bardic knowledge, communing, or scrying. They can dispel any spell, resist any
 
 | Five<br>or Six | Seven<br>to Nine | Ten to<br>Twelve | Pair | Mixed<br>Pair |
 | --- | --- | --- | --- | --- |
@@ -11213,7 +11205,7 @@ wyrm are very small and fine, making its skin appear as smooth as a snake’s, t
 
 Prismatic dragons make their lairs wherever they please. While some prefer remote fastnesses far from any sign of civilization, others choose to live in sea caves just outside a port city, in the ruins overlooking a bustling trading town, or in the forest just beyond a hamlet’s pasture land. They seem to eat a small amount relative to their size, and are generally careful to hunt over a wide range of territory to avoid depleting resources or angering local cattle herders. They eat any kind of meat, and may in fact derive sustenance from light.
 
-Combat A prismatic dragon fights only if it is
+Combat A prismatic dragon fights only if it is to engage unwitting intruders in conversation its experience of the quirks and foibles
 
 | AC | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will Breath<br>Save Weapon DC | Fear<br>DC | SR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11249,11 +11241,7 @@ Breath Weapon (Su): A prismatic dragon has one type of breath weapon, a prismati
 
 Deflecting Force (Su): A prismatic dragon is protected by a shield of shimmering light similar to a cloak of chaos that provides a deflection bonus to its AC. The deflection bonus is equal to the dragon’s Charisma bonus.
 
-Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation [Light] spells, searing lighl, and the various prismatic (sphere, spray, wall) spells. In addition, they are immune to any spell or effect that causes blindness. attacked, preferring Spell-Like Abilities: At will—hypnotic pattern, rainbow to expand pattern; 3/day—prismatic sphere, prismatic wall, sunbeam,
-
-conversation
-
-to engage unwitting intruders in its experience of the quirks and foibles of other creatures. sunburst.
+Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation [Light] spells, searing lighl, and the various prismatic (sphere, spray, wall) spells. In addition, they are immune to any spell or effect that causes blindness. attacked, preferring Spell-Like Abilities: At will—hypnotic pattern, rainbow to expand pattern; 3/day—prismatic sphere, prismatic wall, sunbeam, of other creatures. sunburst.
 
 Sample Prismatic Dragon, Old Colossal Dragon
 
@@ -16738,30 +16726,9 @@ Base Primary hand
 | 28th 210 | 34 +12 60 ft. +34* |
 | 29th 217 | 34 +12 60 ft. +34* |
 | 30th 225 | 34 +12 60 ft. +34* |
+| Note: As a<br>at the highest attack value, once at a –5 penalty, and the last at a –10 penalty from the highest attack value. (There’s still a –2 penalty on all attacks.) | full attack action, you can use longsword and short sword in combat. Doing so allows three extra attacks with the short sword, once |
 
-Longsword (1d8) +28/23/18/13 (+8) +29/24/19/14 (+9) +30/25/20/15 (+9) +31/26/21/16 (+10) +32/27/22/17 (+10) +32/27/22/17 (+10) +33/28/23/18 (+10) +33/28/23/18 (+10) +35/30/25/20 (+10) +35/30/25/20 (+10)
-
-| Offhand | Composite |  |
-| --- | --- | --- |
-| Shortsword (1d6) | Longbow (1d8) | F/R/W |
-| +25/+20/+15 (+5) | +35/30/25/20 (+10) | +15/+14/+9 |
-| +26/+21/+16 (+6) | +35/30/25/20 (+10) | +16/+15/+10 |
-| +27/+22/+17 (+6) | +36/31/26/21 (+10) | +16/+15/+10 |
-| +29/+24/+19 (+8) | +36/31/26/21 (+10) | +17/+16/+11 |
-| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +17/+16/+11 |
-| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +18/+17/+12 |
-| +33/+28/+23 (+10) | +42/37/32/27 (+14) | +18/+17/+12 |
-| +33/+2S/+23 (+10) | +43/38/33/28 (+14) | +19/+19/+13 |
-| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +19/+19/+13 |
-| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +20/+20/+14 |
-
-longsword
-
-Note: As a full attack action, you can use at the highest attack value, once at a –5 penalty, and and short sword in combat. Doing so allows three extra attacks with the short sword, once the last at a –10 penalty from the highest attack value. (There’s still a –2 penalty on all attacks.)
-
-longsword,
-
-*If making a full attack action with only the penalty from the previous attack value.
+*If making a full attack action with only the longsword, the ranger gains the base attack and 4 additional attacks, each succeeding attack at a –5 penalty from the previous attack value.
 
 RANGER SKILL MODIFIERS
 
@@ -16785,7 +16752,9 @@ Other Magic Gear: Eyes of the Elvenkind, Heward’s handy haversack, bracers of 
 
 ## TABLE A3–9: NPC ROGUE
 
-Level hp AC Init Spd Rapier (1d6) 21st 115 29 +16 30 ft. +28/23/18 (+5) 22nd 121 29 +16 30 ft. +29/24/19 (+6) 23rd 126 31 +16 30 ft. +30/25/20 (+6) 24th 132 33 +16 30 ft. +30/25/20 (+6) 25th 137 34 +16 30 ft. +31/26/21 (+8) 26th 143 35 +16 30 ft. +31/26/21 (+8) 27th 148 35 +16 30 ft. +32/27/22 (+8) 28th 154 36 +17 30 ft. +33/28/23 (+8) 29th 159 36 +17 30 ft. +34/29/24 (+8) 30th 165 36* +17 30 ft. +34/29/24 (+8) the ranger gains the
+Level hp AC Init Spd Rapier (1d6) 21st 115 29 +16 30 ft. +28/23/18 (+5) 22nd 121 29 +16 30 ft. +29/24/19 (+6) 23rd 126 31 +16 30 ft. +30/25/20 (+6) 24th 132 33 +16 30 ft. +30/25/20 (+6) 25th 137 34 +16 30 ft. +31/26/21 (+8) 26th 143 35 +16 30 ft. +31/26/21 (+8) 27th 148 35 +16 30 ft. +32/27/22 (+8) 28th 154 36 +17 30 ft. +33/28/23 (+8) 29th 159 36 +17 30 ft. +34/29/24 (+8) 30th 165 36* +17 30 ft. +34/29/24 (+8)
+
+Longsword (1d8) +28/23/18/13 (+8) +29/24/19/14 (+9) +30/25/20/15 (+9) +31/26/21/16 (+10) +32/27/22/17 (+10) +32/27/22/17 (+10) +33/28/23/18 (+10) +33/28/23/18 (+10) +35/30/25/20 (+10) +35/30/25/20 (+10)
 
 ## NPC
 
@@ -16804,9 +16773,21 @@ wounds. eagle, cloak of
 | +34/29/24 (+9) | +13d6 |
 | +35/30/25 (+9) | +14d6 |
 
-+38/33/28 (+13) +14d6 +39/34/29 (+13) +15d6 +39/34/29 (+13) +15d6 one-quarter concealment),
++38/33/28 (+13) +14d6 +39/34/29 (+13) +15d6 +39/34/29 (+13) +15d6
 
-base attack and 4 additional attacks, each succeeding attack at a –5
+| Offhand | Composite |  |
+| --- | --- | --- |
+| Shortsword (1d6) | Longbow (1d8) | F/R/W |
+| +25/+20/+15 (+5) | +35/30/25/20 (+10) | +15/+14/+9 |
+| +26/+21/+16 (+6) | +35/30/25/20 (+10) | +16/+15/+10 |
+| +27/+22/+17 (+6) | +36/31/26/21 (+10) | +16/+15/+10 |
+| +29/+24/+19 (+8) | +36/31/26/21 (+10) | +17/+16/+11 |
+| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +17/+16/+11 |
+| +32/+27/+22 (+10) | +41/36/31/26 (+14) | +18/+17/+12 |
+| +33/+28/+23 (+10) | +42/37/32/27 (+14) | +18/+17/+12 |
+| +33/+2S/+23 (+10) | +43/38/33/28 (+14) | +19/+19/+13 |
+| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +19/+19/+13 |
+| +35/+30/+25 (+10) | +45/40/35/30 (+14) | +20/+20/+14 |
 
 ## ROGUE
 
@@ -16841,7 +16822,7 @@ Arrows: 25 +1 (21st); 25 +3 (22nd–23rd); 25 +5 (24th– 27th); 50 +5 (28th–3
 | +15/+29/+13 | +38 | +40 | +32 | +32 | +34 | +29 |
 | +16/+31/+14 | +40 | +42 | +33 | +33 | +36 | +30 |
 | +16/+31/+14 | +41 | +43 | +34 | +34 | +37 | +31 |
-| +17/+32/+15<br>except when denied Dexterity bonus to AC. | +42 | +44 | +35 | +35 | +38 | +32 |
+| +17/+32/+15 | +42 | +44 | +35 | +35 | +38 | +32 |
 
 ### TABLE A3–10: NPC SORCERER
 
@@ -16980,5 +16961,5 @@ divine hand (divine emissary) 28 experience point cost (of magic item)
 [^p149-1-2]: This power affects the opponent of the item’s wielder on a successful hit unless the opponent makes a Will save at the listed DC.
 [^p149-2]: Choose an ability score of the item (usually the highest) at the time the item is created or randomly generated. Add that ability’s bonus to the listed DC.
 [^p149-1-3]: If uses per day are doubled, Ego points are doubled as well.
-[^p315-star]: Attacks have a 10% miss chance (the equivalent of
+[^p315-star]: Attacks have a 10% miss chance (the equivalent of one-quarter concealment), except when denied Dexterity bonus to AC.
 [^p317-star]: Spell slots of 10th level and higher are used for 0–9th level metamagic spells. They can also be used to hold lower-level spells.

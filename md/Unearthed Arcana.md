@@ -4101,14 +4101,8 @@ Table 2–6: The Prestige Ranger
 |  | Base Attack | Fort | Ref | Will |  |
 | --- | --- | --- | --- | --- | --- |
 | Level | Bonus | Save | Save | Save | Special |
-| 1st | +1 | +2 | +2 | +0 | 1st favored |
-
-Spells per Day enemy, —
-
-companion,
-
+| 1st | +1 | +2 | +2 | +0 | 1st favored<br>animal companion,<br>wild empathy |
 | 2nd | +2 | +3 | +3 | +0 | Bonus feat, |
-| --- | --- | --- | --- | --- | --- |
 | 3rd | +3 | +3 | +3 | +1 | Swift tracker |
 | 4th | +4 | +4 | +4 | +1 | — |
 | 5th | +5 | +4 | +4 | +1 | 2nd favored |
@@ -4144,7 +4138,11 @@ At 1st level, a prestige ranger gains an ability has an animal companion from an
 
 same has the wild empathy ability from another those animal empathy checks. prestige ranger gains either Manyshot have the Rapid Shot feat to select Manyshot as a bonus feat, and she must have Two-Weapon Fighting to select Improved Two-Weapon Fighting as a bonus feat. However, the ranger need not have any of the other normal prerequisites for the bonus feat selected.
 
-At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon woodland stride +1 level of existing divine spellcasting class
+At 7th level, a prestige ranger gains either Improved Precise Shot or Greater Two-Weapon Fighting as a bonus feat. She must have the Manyshot and Rapid Shot feats to select Improved Precise Shot as a bonus feat, and she must have Two-Weapon Fighting and Improved Two-Weapon Fighting to select Greater Two-Weapon
+
+Spells per Day enemy, —
+
+woodland stride +1 level of existing divine spellcasting class
 
 —
 
@@ -4187,8 +4185,6 @@ Hit Dice: Choose the larger Hit Die. A monk/sorcerer would use d8 as her Hit Die
 Base Attack Bonus: Choose the better progression from the two classes.
 
 Base Saving Throw Bonuses: For each save bonus, choose the better progression from the two classes. For example, a 1st-level gestalt fighter/wizard would have base saving throw bonuses of Fortitude +2, Reflex +0, Will +2—taking the good Fortitude save from the fighter class and the good Will save from the wizard class.
-
-animal wild empathy
 
 ciency: As the standard ranger in
 
@@ -6104,19 +6100,7 @@ Prof (sailor)
 
 91–100 Chaplain Cleric Any metamagic
 
-Diplomacy, Swim,
-
-Prof (sailor), Climb, Jump Prof (sailor), Decipher Script, Know (geography), Spellcraft, Swim Spellcraft, Concentration, Know (geography), Swim, Prof (sailor) Heal, Swim, Prof (sailor)
-
-Scrolls Skill +0 Rank, DC 24
-
-Item that affects Information +0 Rank, DC 24 weather or wind
-
-Item that Information +0 Rank, DC 24 heals or cures
-
-Knowledge.
-
-Prof = Profession; Sp Focus = Spell Focus; Know =
+Prof = Profession; Sp Focus = Spell Focus; Know = Knowledge.
 
 there’s no character class attached to each activity—select whatever class you picked at the previous level, or choose a class if this is your first background selection. Your time with another culture affects your feat and skill choices, and any contacts you gain during cross-cultural background activities are probably members of that culture.
 
@@ -6134,7 +6118,13 @@ Each activity in this background is associated with a particular skill—the one
 
 ## MARITIME BACKGROUND
 
-Characters with maritime backgrounds indulge in the same sions as everyone else—war, trade, and larceny—but they with a ship’s deck beneath their feet (unless they’ve been shipwrecked, which is one possible activity in this background).
+Characters with maritime backgrounds indulge in the same sions as everyone else—war, trade, and larceny—but they
+
+Diplomacy, Swim,
+
+Prof (sailor), Climb, Jump Prof (sailor), Decipher Script, Know (geography), Spellcraft, Swim Spellcraft, Concentration, Know (geography), Swim, Prof (sailor) Heal, Swim, Prof (sailor)
+
+with a ship’s deck beneath their feet (unless they’ve been shipwrecked, which is one possible activity in this background).
 
 A character’s time spent on the high seas provides a bonus on recognition checks; each time the maritime background is selected for this character, the bonus increases by 1.
 
@@ -6145,6 +6135,12 @@ Maritime Ranks (Lowest to Highest): Ordinary hand, able hand, leading hand, pett
 ## MERCANTILE BACKGROUND
 
 Characters with a mercantile background work in the organized business of making money, buying low and selling high. While this characterization describes most jobs in the modern world, in feudal and semifeudal societies the average person has much less connection to commerce. The typical peasant turns over his crops to the local feudal lord, keeping enough to feed his family, and other family members make most of the finished goods (clothes, furniture, and other necessities) they require themselves. Accordingly, characters with the mercantile background are much more common in cities and in societies where money is the most common medium of exchange (rather than communal hunter-gatherer living or a feudal relationship). pas- The only recognition available in this background category do it is among caravan guards and guild officials, both of whom can
+
+Scrolls Skill +0 Rank, DC 24
+
+Item that affects Information +0 Rank, DC 24 weather or wind
+
+Item that Information +0 Rank, DC 24 heals or cures
 
 Mercantile Background Activities
 
@@ -7105,7 +7101,7 @@ This can mean one of two things. If the situation I’m trying to resolve is a s
 
 I restrict the use of the Lucky feat in a few ways. First, if a character fails a luck check, I don’t let him try another one until the next game session. This keeps people from bugging me with constant requests for luck checks—they like to save them for when they really need them. Second, I only allow one character to make a luck check for any single circumstance. Third, the Lucky feat’s application is so dependent on the discretion of the DM that I seldom have more than one or two players in the party select it. The luck check is a hard rule to adjudicate and requires extra planning. It can be fun. Players of lucky characters seem to enjoy that small extra advantage they get in unusual situations, and those who don’t choose the feat don’t seem to mind too much. —Ed Stark
 
-# Creature Facing by
+# Creature Facing by Size
 
 Front
 
@@ -7140,8 +7136,6 @@ Rear Flank
 Rear
 
 ### Gargantuan-Diagonal
-
-# Size
 
 Front
 
@@ -11137,7 +11131,7 @@ Table 6–3: The Tainted Sorcerer
 
 | Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
-| 1st | +0 | +2 | +0 | +0 | Blood component,<br>tainted metamagic, |
+| 1st | +0 | +2 | +0 | +0 | Blood component,<br>tainted metamagic, tainted spellcasting |
 | 2nd | +1 | +3 | +0 | +0 | — |
 | 3rd | +2 | +3 | +1 | +1 | — |
 | 4th | +3 | +4 | +1 | +1 | — |
@@ -11168,7 +11162,7 @@ NPC tainted warriors are found near regions of taint, often serving as commander
 
 Hit Die: d12.
 
-Spells per Day/Spells Known taint suppression, +1 level of existing spellcasting class tainted spellcasting
+Spells per Day/Spells Known taint suppression, +1 level of existing spellcasting class
 
 +1 level of existing spellcasting class
 
@@ -11313,12 +11307,10 @@ Monster Size
 | Aberration, dragon, ooze, outsider, undead | 1/1d4 | 1/1d4 | 1/1d6 | 1/1d10 | 1d4/1d10 | 1d6/1d10 | 1d6/2d10 |
 | Elemental, fey, plant, vermin | 0/1d4 | 1/1d4 | 1/1d6 | 1/1d8 | 1/1d10 | 1d4/1d10 | 1d4/2d6 |
 | Construct, giant, magical beast,<br>monstrous humanoid | 0/1 | 0/1d4 | 0/1d6 | 1/1d6 | 2/2d6 | 2/2d6 | 3/3d6 |
-|  |  |  | 0/1[^p196-1] | 0/1d4[^p196-1] | 0/1d4 | 0/1d4 | 0/1d6 |
+|  |  |  | 0/1[^p196-1]<br>spellcaster is rarely penalized for casting a spell, especially if<br>the DM also chooses to give characters Sanity resistance (see<br>the sidebar) in such cases. In a campaign featuring moderate | 0/1d4[^p196-1] | 0/1d4 | 0/1d4 | 0/1d6 |
 | Animal, humanoid | 0/0[^p196-1] | 0/1[^p196-1] |  |  |  |  |  |
 
-appearance
-
-1 Only animals or humanoids of truly bizarre or ferocious
+1 Only animals or humanoids of truly bizarre or ferocious appearance force such a check.
 
 sometimes, especially when in the hands of a player, monsters need Sanity scores just as other characters do.
 
@@ -11347,9 +11339,7 @@ Casting Spells Magic relies on the physics of the true universe. By casting spel
 
 In this variant, casting a spell drains a certain amount of Sanity. This rule represents the fact that spellcasting forces the mind into strange patterns and thought processes with which it is poorly equipped to deal. The DM can choose from the three options presented in the table below, deducting a low, moderate, or extreme number of Sanity points from a character who casts a spell. In a campaign featuring low Sanity loss, a
 
-force such a check.
-
-spellcaster is rarely penalized for casting a spell, especially if the DM also chooses to give characters Sanity resistance (see the sidebar) in such cases. In a campaign featuring moderate Sanity loss, spellcasters face a slightly higher risk of insanity than members of other classes, even if they have Sanity resistance. When using this option, players should, for the most part, choose spellcasting levels only as multiclass options. In a campaign featuring extreme Sanity loss, spellcasters have a difficult time participating in adventures regularly because they find it hard to use their classes’ primary abilities without soon going insane.
+Sanity loss, spellcasters face a slightly higher risk of insanity than members of other classes, even if they have Sanity resistance. When using this option, players should, for the most part, choose spellcasting levels only as multiclass options. In a campaign featuring extreme Sanity loss, spellcasters have a difficult time participating in adventures regularly because they find it hard to use their classes’ primary abilities without soon going insane.
 
 Table 6–6: Sanity Loss from Spellcasting
 

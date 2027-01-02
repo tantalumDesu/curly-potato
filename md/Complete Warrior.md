@@ -536,7 +536,7 @@ Table 2–1: Prestige Class Groupings of which can be modified to suit your own 
 | Bad guys | cavalier, eye of Gruumsh[^p15-1], justiciar, kensai, |
 | Good guys | cavalier, darkwood stalker[^p15-1], hunter of the |
 |  | Purple Dragon knight |
-| Melee | bear warrior, bladesinger[^p15-1], cavalier, dervish,<br>invisible blade, knight protector, nature’s<br>warshaper |
+| Melee | bear warrior, bladesinger[^p15-1], cavalier, dervish,<br>invisible blade, knight protector, nature’s warrior, ravager, reaping mauler, ronin, tattooed monk,<br>warshaper |
 | Mounted | cavalier, halfling outrider[^p15-1] |
 | Nemesis | dark hunter, darkwood stalker[^p15-1], gnome |
 
@@ -550,7 +550,7 @@ When you review the class features for each prestige class, note that they all u
 
 ravager, Thayan knight[^p15-1] dead, justiciar, kensai, knight of the Chalice, knight protector,
 
-drunken master, frenzied berserker, gnome giant-slayer[^p15-1], warrior, ravager, reaping mauler, ronin, tattooed monk,
+drunken master, frenzied berserker, gnome giant-slayer[^p15-1],
 
 1, hunter of the dead, knight of the Chalice, occult
 
@@ -562,9 +562,9 @@ slayer the unseen hand, Order of the Bow initiate rage mage, spellsword, stonelo
 | --- | --- |
 | Spellcaster | bladesinger[^p15-1], knight of the Chalice, mindspy,<br>chanter |
 | Terrain | dark hunter, stonelord[^p15-1] |
-| Weapon specialist | bladesinger[^p15-1], cavalier, dervish, drunken<br>kensai, master thrower, Order of the Bow |
+| Weapon specialist | bladesinger[^p15-1], cavalier, dervish, drunken<br>kensai, master thrower, Order of the Bow initiate, reaping mauler |
 
-master, exotic weapon master, hulking hurler[^p15-2], eye of Gruumsh[^p15-1], initiate, reaping mauler
+master, exotic weapon master, hulking hurler[^p15-2], eye of Gruumsh[^p15-1],
 
 Every aspect of each prestige class is meant to balance with every other. You should not only be able to find a few prestige classes that appeal to you (as a player or as a DM), but combinations that work extraordinarily well together or in conjunction with the character classes from the Player’s Handbook or Chapter 1 of this book. The combination of classes that qualifies you for a prestige class at the lowest possible character level is not always the most effective one, though it is a place to start.
 
@@ -791,7 +791,7 @@ Class Features All of the following are class features of the cavalier prestige 
 
 Vilya may quicken a spell adjustment to the spell’s
 
-Table 2–4: The Cavalier mounted weapon bonus (lance) +1, Ride bonus +2,
+Table 2–4: The Cavalier
 
 | Level* | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
@@ -806,15 +806,7 @@ Table 2–4: The Cavalier mounted weapon bonus (lance) +1, Ride bonus +2,
 | 9th | +9 | +6 | +3 | +6 | Mounted weapon |
 | 10th | +10 | +7 | +3 | +7 | Unstoppable |
 
-1/day. mounted weapon bonus (sword) +1
-
-2/day, Ride bonus +4 bonus (lance) +2 3/day, full mounted attack, mounted weapon bonus (sword) +2
-
-4/day bonus (lance) +3, Ride bonus +8 charge 5/day, mounted weapon bonus (sword) +3
-
-determining
-
-*Special: Cavalier class levels stack with paladin levels for
+*Special: Cavalier class levels stack with paladin levels for determining the characteristics of a paladin’s mount.
 
 Weapon and Armor Proficiency: Cavaliers are proficient with all simple and martial weapons, all types of armor, and shields.
 
@@ -844,7 +836,13 @@ Attack (Ex): At 6th level and higher, a mounted can make a full attack when his 
 
 Charge (Ex): When making a deadly charge, a 10th-level deals quadruple damage with a melee weapon (or quintuple damage with a lance).
 
-the characteristics of a paladin’s mount.
+mounted weapon bonus (lance) +1, Ride bonus +2,
+
+1/day. mounted weapon bonus (sword) +1
+
+2/day, Ride bonus +4 bonus (lance) +2 3/day, full mounted attack, mounted weapon bonus (sword) +2
+
+4/day bonus (lance) +3, Ride bonus +8 charge 5/day, mounted weapon bonus (sword) +3
 
 Multiclass Note: A paladin who becomes a cavalier may continue advancing as a paladin.
 
@@ -3066,7 +3064,7 @@ Sample Nature’s Warrior
 
 Beshya: Female human druid 6/nature’s warrior 4; CR 10; Medium humanoid; HD 6d8+12 plus 4d10+8; hp 69; Init +3; Spd 30 ft.; AC 20, touch 13, flat-footed 18; Base Atk +8; Grp +9; Atk +10 melee (1d6+2/18–20, +1 scimitar) or +12 ranged (1d4, masterwork sling); Full Atk +10/+5 melee (1d6+2/18–20, +1 scimitar) or +12/+7 ranged (1d4, masterwork sling); SA spells; SQ animal companion, armor of the crocodile, claws of the grizzly, nature sense, resist nature’s lure, spontaneous casting, trackless step, wild empathy, wild shape 4/day, wilding, woodland stride; AL NG; SV Fort +11, Ref +6, Will +9; Str 12, Dex 16, Con 14, Int 10, Wis 16, Cha 8.
 
-A nature’s warrior panics
+A nature’s warrior panics a couple of gnolls.
 
 Skills and Feats: Concentration +11, Handle Animal +8, Knowledge (nature) +10, Knowledge (the planes) +2, Listen +9, Spot +12, Survival +14; Augment Summoning, Combat Casting, Spell Focus (conjuration), Track, Weapon Focus (scimitar).
 
@@ -3083,8 +3081,6 @@ Nature Sense (Ex): Beshya gains a +2 bonus on Knowledge (nature) and Survival ch
 Resist Nature’s lure (Ex): Beshya gains a +4 bonus on saving throws against the spell-like abilities of fey.
 
 Spontaneous Casting: Beshya can lose a prepared spell in order to cast any summon nature’s ally spell of the same level or lower.
-
-a couple of gnolls.
 
 Trackless Step (Ex): Beshya leaves no trail in natural surroundings and cannot be tracked.
 
@@ -3755,13 +3751,15 @@ Urashima Tanoki: Human samurai 6/ronin 10; CR 16; Medium humanoid; HD 6d10+12 pl
 
 possessed as a samurai, and can use it just as any samurai
 
-feature (staredown, mass staredown, improved staredown) he before he became an ex-samurai. gains a ronin level for each level of samurai he trades in. For can immediately become a 10th-level ronin with all abilities if level of the character does not change. However, with the loss class features granted by the samurai class. Thus, an ex-samurai samurai, but would lose the improved two swords as one, kiai
+feature (staredown, mass staredown, improved staredown) he
+
+gains a ronin level for each level of samurai he trades in. For
 
 A ronin
 
 Regained Abilities The ronin regains any kiai smite class feature he once can.
 
-once possessed as a samurai, using it just as he did As above, plus an ex-samurai of this stature immediately example, a character who has thirteen levels of samurai he chooses to lose ten levels of samurai. The character of samurai levels, the character might lose some of the of 14th level could become a 4th-level ronin/10th-level smite 3/day, and improved staredown class features.
+once possessed as a samurai, using it just as he did before he became an ex-samurai. As above, plus an ex-samurai of this stature immediately example, a character who has thirteen levels of samurai can immediately become a 10th-level ronin with all abilities if he chooses to lose ten levels of samurai. The character level of the character does not change. However, with the loss of samurai levels, the character might lose some of the class features granted by the samurai class. Thus, an ex-samurai of 14th level could become a 4th-level ronin/10th-level samurai, but would lose the improved two swords as one, kiai smite 3/day, and improved staredown class features.
 
 (katana), Improved Critical (wakizashi), Mounted CombatB, Power Attack, Ride-By AttackB, Weapon Focus (katana), Weapon Focus (wakizashi).
 
@@ -4656,7 +4654,7 @@ Benefit: When you activate this feat (a free action that does not provoke an att
 
 For example, Yarren the bladesinger has a base attack bonus of +11 and the ability to cast 4th-level arcane spells. On his turn, he chooses to sacrifice one of his 4th-level spells for the day, marking it off as if he had cast it. Until his next turn, Yarren gains an extra +4 bonus on his attack rolls and an extra 4d4 points of damage with a single melee weapon of his choice (his rapier).
 
-An elf uses the Arcane Strike feat
+An elf uses the Arcane Strike feat to deal extra damage to an otyugh.
 
 ## ARTERIAL STRIKE [GENERAL]
 
@@ -4673,8 +4671,6 @@ You can turn your fist into an instrument of law.
 Prerequisites: Ki strike (lawful), Stunning Fist.
 
 Benefit: Against a chaotic opponent, you can make an unarmed attack that does an extra 2d6 points of damage. You must declare that you are using this feat before you make your attack roll (thus, a failed attack ruins the attempt). Each attempt counts as one of your uses of the Stunning Fist feat for the day. Creatures immune to stunning can be affected by this extra damage.
-
-to deal extra damage to an otyugh.
 
 ## CLEVER WRESTLING [GENERAL]
 
@@ -4951,7 +4947,7 @@ Improved Evasion (Ex): If a familiar is exposed to any effect that normally allo
 
 Prerequisites: Favored enemy ability, base attack bonus +5.
 
-Benefit: You deal an extra 3 points of damage to your favored enemies. This benefit stacks with any existing favored enemy bonus gained from another class. This gnome’s worg alongside its master
+Benefit: You deal an extra 3 points of damage to your favored enemies. This benefit stacks with any existing favored enemy bonus gained from another class. This gnome’s worg alongside its master in combat.
 
 ## IMPROVED MOUNTED ARCHERY
 
@@ -4987,9 +4983,7 @@ Special: A fighter may select Improved Toughness as one of his fighter bonus fea
 
 DEFENSE [GENERAL]
 
-You gain a significant defensive advantage while fighting with two weapons. familiar will fight Prerequisites: Dex 17, Twoin combat.
-
-Weapon Defense, Two-Weapon Fighting, base attack bonus +6.
+You gain a significant defensive advantage while fighting with two weapons. familiar will fight Prerequisites: Dex 17, Two- Weapon Defense, Two-Weapon Fighting, base attack bonus +6.
 
 Benefit: When wielding two weapons (not including natural weapons or unarmed strikes), you gain a +2 shield bonus to your Armor Class.
 
@@ -6160,9 +6154,15 @@ Initiative: +0
 
 Speed: 20 ft.
 
-Armor Class: 19 (+1 size, +1 Dex, +7 natural), touch 12, flatfooted 18
+Armor Class:
 
-Base Attack/Grapple: +3/+4*
+19 (+1 size, +1
+
+Dex, +7 natural), touch 12, flatfooted 18
+
+Base Attack/Grapple:
+
++3/+4*
 
 Attack: Slam +9* melee (1d6+5)
 
@@ -6174,11 +6174,7 @@ Special Attacks: —
 
 Special Qualities: Construct traits, damage reduction 5/–, darkvision 60 ft., fast
 
-Construction A gauntlet guardian is built from brass, stone, and steel. The materials cost 3,000 gp. The guardian’s master may assemble the body or hire someone else to do the
-
-guardian
-
-A gauntlet healing 1, find master, low-light vision, spell storing
+A gauntlet guardian healing 1, find master, low-light vision, spell storing
 
 Saves: Fort +1, Ref +2, Will +1
 
@@ -6210,7 +6206,9 @@ Find Master (Su): No matter the distance, as long as it is on the same plane, a 
 
 Spell Storing (Sp): A gauntlet guardian can store one spell of 2nd level or lower that is cast into it by another creature. It uses this spell when commanded or when a predetermined situation arises. Once this spell is used, it can store another spell (or the same spell).
 
-job. Creating the body requires a DC 16 Profession (engineering) check. After the body is sculpted, the gauntlet guardian is animated through an extended magical ritual that requires a specially prepared laboratory or workroom, similar to an alchemist’s laboratory and costing 500 gp to establish. If the creator is personally constructing the creature’s body, the building and the ritual can be performed together.
+Construction
+
+A gauntlet guardian is built from brass, stone, and steel. The materials cost 3,000 gp. The guardian’s master may assemble the body or hire someone else to do the job. Creating the body requires a DC 16 Profession (engineering) check. After the body is sculpted, the gauntlet guardian is animated through an extended magical ritual that requires a specially prepared laboratory or workroom, similar to an alchemist’s laboratory and costing 500 gp to establish. If the creator is personally constructing the creature’s body, the building and the ritual can be performed together.
 
 A gauntlet guardian with more than 4 Hit Dice can be created, but each additional Hit Die adds 2,000 gp to the market price, and the price increases by 10,000 gp if the creature’s size increases to Medium, modifying the cost to create accordingly.
 
@@ -6552,7 +6550,7 @@ The most obvious variation on the traditional joust is simply to use real lances
 
 Because they’re most likely to have a steed and ranks in Ride—not to mention the diplomatic skills to put the victor’s bonus on NPC attitudes to good use—paladin PCs are most likely to be drawn into a joust. Fighters have the skills and feats to make good jousters, as do barbarians and rangers, though the latter two classes have a hard time riding and fighting in heavy armor. Other classes lack the horsemanship or proficiency with the lance to make effective jousters, but they can help a combatant in other ways. Clerics can cast beneficial spells on steed and rider, for example, while a bard can use music to inspire a knight. Given enough imagination, any PC can be effective in a joust. The sight of a wizard mounted on a phantom steed with a glowing Mordenkainen’s sword floating at her side gives pause to even a confident knight.
 
-The area is littered with victims, but the spectators—and
+The area is littered with victims, but the spectators—and the triumphant winner—are having a good time.
 
 To award experience for jousts, calculate the Challenge Rating of the rival knight normally, but award only half the usual XP award because a joust is both less lethal and less likely to force the character to expend significant resources. Only the actual combatant receives the experience points, unless another character in the party helped in a significant way or cast important spells on the knight’s behalf.
 
@@ -6561,8 +6559,6 @@ To award experience for jousts, calculate the Challenge Rating of the rival knig
 Some cultures have built massive arenas where thousands gather to watch armed gladiators fight in bloody battle, while other societies gather around pits, rings, and other informal structures to watch (and usually wager on) fights. Because organizers of gladiator matches want to provide entertainment, they frequently introduce rules to make the fight last longer than a few rounds. Unless they’re used as a means of public execution, gladiatorial fights don’t usually result in the death of the loser.
 
 The most common gladiatorial match is a one-on-one fight between two lightly armed foes. Armor is rarely issued to the combatants, because the spectators want to be able to see each wound. Magic items are likewise prohibited, because they tend to make matches end quickly. If spellcasting is allowed, it’s typically restricted to flashy evocations and conjurations.
-
-the triumphant winner—are having a good time.
 
 Gladiators and the Crowd A gladiatorial fight follows the normal rules for combat in the D&D game, with one exception: The presence of the crowd can inspire or demoralize a gladiator.
 
@@ -6621,7 +6617,7 @@ Attitude toward you improves, attitude toward opponent worsens
 
 Attitude toward you improves
 
-Attitude toward gladiator worsens by two steps unfriendly) unless otherwise noted. description in the Player’s Handbook. attitude toward you worsens. worsens.
+Attitude toward gladiator worsens by two steps
 
 away. The outermost section of the target is Tiny (AC 7), the next section in is Diminutive (AC 9), and the inner bullseye is Fine (AC 13). Each archer gets five arrows, earning 4 points for every hit in the bullseye, 2 points for every hit in the outer circle, and 1 point for every arrow that hits the edge of the target. Compare the attack roll against each of the three Armor Classes in turn, from the bullseye outward. If two or more archers are tied with the most points once everyone has had a turn, the targets are moved to 250 feet away and the tied archers each shoot five arrows again. If they’re still tied, they each shoot five arrows at a target 350 feet away. If they’re still tied after that, contest organizers typically declare a tie or settle the matter with arrows fired at moving targets.
 
@@ -6731,7 +6727,7 @@ Moderate transmutation; CL 7th; Craft Magic Arms and Armor, freedom of movement;
 
 The following weapons supplement those found in Chapter 7
 
-Bracers of of the Dungeon Master’s Guide.
+Bracers of dawn of the Dungeon Master’s Guide.
 
 Burrowing Arrow: This +1 arrow sticks into its target on a successful hit and embeds itself in the wound. A burrowing arrow must be pulled out before natural healing can occur, and this removal deals a further 1d8 points of damage. If the target receives magical healing, the burrowing arrow immediately deals 1d8 points of damage as the magic forces it out of the wound.
 
@@ -6751,7 +6747,7 @@ Moderate transmutation and abjuration; CL 10th; Craft Magic Arms and Armor, nond
 
 The following wondrous items supplement those found in Chapter 7 of the Dungeon Master’s Guide.
 
-Bracers of Dawn: These bejeweled bracers have a miniscule lens-and-dial contraption mounted on the exterior of one bracer of the pair. When the dial is turned to the left, the bracers appear normal. When the wearer turns the dial to the middle position (a move action), a beam of light emerges from the lens, illuminating the surroundings as a bullseye lantern. Four times per day, the wearer can turn the dial to the right position as a standard action and aim the lens at a target, unleashing a beam of searing light that deals 3d8 points of damage to most creatures, 6d6 points of damage to undead, and 6d8 points of damage to creatures with light sensitivity. The dial returns to the middle position after each searing light. Even though only one of the pair dawn contains the lens-anddial apparatus, both bracers must be worn for the magic to be effective.
+Bracers of Dawn: These bejeweled bracers have a miniscule lens-and-dial contraption mounted on the exterior of one bracer of the pair. When the dial is turned to the left, the bracers appear normal. When the wearer turns the dial to the middle position (a move action), a beam of light emerges from the lens, illuminating the surroundings as a bullseye lantern. Four times per day, the wearer can turn the dial to the right position as a standard action and aim the lens at a target, unleashing a beam of searing light that deals 3d8 points of damage to most creatures, 6d6 points of damage to undead, and 6d8 points of damage to creatures with light sensitivity. The dial returns to the middle position after each searing light. Even though only one of the pair contains the lens-anddial apparatus, both bracers must be worn for the magic to be effective.
 
 Moderate evocation, CL 6th; Craft Wondrous Item, searing light; Price 26,000 gp; Weight 1 lb.
 
@@ -6875,7 +6871,7 @@ Rest: When all else fails, take time off from fighting. Every day of rest is ano
 
 The six organizations presented here are appropriate for just about any DUNGEONS & DRAGONS campaign. Each one is tied to a specific prestige class presented in Chapter 2 of this book, allowing you to give those classes a rich background in your world.
 
-The Ise Zumi
+The Ise Zumi Monastery
 
 ## ISE ZUMI MONASTERY
 
@@ -6890,8 +6886,6 @@ In addition to the obvious benefits of becoming a tattooed monk, the Ise Zumi Mo
 Sample Member Mesehti Taharqa received his training at the Ise Zumi Monastery but soon found that he could not stomach the ascetic lifestyle of his mentors. Instead, he struck out to explore the world, reasoning that the more he knew of its temptations, the better prepared he would be to resist them.
 
 He still visits the monastery from time to time, and could easily encounter a PC undergoing training there.
-
-Monastery
 
 Mesehti is quick to advise such characters that the ascetic life practiced in the monastery is ill-equipped to handle the temptations of the outside world, and urges any tattooed monk PC to widen her horizons. He enjoys the company of other dedicated souls, but feels threatened when he isn’t the center of attention. An incautious PC could easily find Mesehti’s attitude shifting from that of friendly advisor to jealous rival.
 
@@ -7154,7 +7148,7 @@ Table 4–5: The Warrior Pantheon
 | Orc or half-orc | Konkresh or by class and Necromancer |  |  |
 | ing anyone with their plots and schemes. Consider adding<br>domination to Vecna’s portfolio and the Planning or Tyranny<br>domains (or both; see Chapter 3) to the list of domains he<br>grants access to to make him more appropriate for warrior-<br>oriented campaigns. | alignment |  |  |
 
-Wee Jas (LN), another deity who oversees magic, doesn’t attract many fighters to her worship. Those few who select her as a patron are often strict taskmasters, typically belonging to a disciplined, hierarchical organization (such as a military force). They are obedient to superiors and demand similar attitudes of those beneath them. They often have high Charisma scores. Consider adding discipline to the portfolio of Wee Jas and the Planning or Tyranny domains (see Chapter 3) to the list of domains she grants access to to make her more appropriate for a fighter-oriented campaign. Gruumsh Race-Specific Deities orcs and Corellon Larethian (CG) is the patron deity of most elf fighters and rangers, but typically is revered by only a small number of nonelves. However, in a more racially integrated campaign, Corellon could easily become a common choice of rangers and fighters of many races, particularly those who favor the sword or the bow. Fighters who worship Corellon tend to be self-reliant, and often have high Dexterity scores. Consider adding swordplay and archery to Corellon’s port-
+Wee Jas (LN), another deity who oversees magic, doesn’t attract many fighters to her worship. Those few who select her as a patron are often strict taskmasters, typically belonging to a disciplined, hierarchical organization (such as a military force). They are obedient to superiors and demand similar attitudes of those beneath them. They often have high Charisma scores. Consider adding discipline to the portfolio of Wee Jas and the Planning or Tyranny domains (see Chapter 3) to the list of domains she grants access to to make her more appropriate for a fighter-oriented campaign. Gruumsh (CE) draws most of his worshipers from among Race-Specific Deities orcs and Corellon Larethian (CG) is the patron deity of most elf fighters and rangers, but typically is revered by only a small number of nonelves. However, in a more racially integrated campaign, Corellon could easily become a common choice of rangers and fighters of many races, particularly those who favor the sword or the bow. Fighters who worship Corellon tend to be self-reliant, and often have high Dexterity scores. Consider adding swordplay and archery to Corellon’s port-
 
 Deities (Alignment)
 
@@ -7198,7 +7192,7 @@ folio to make him more appropriate for racially integrated warrior-oriented camp
 
 Among gnomes, there are few who follow the path of combat to exclusion, and thus Garl Glittergold (NG) doesn’t count many fighters among his worshipers. Much more common are fighters or rangers who also have levels of rogue or bard, and who tend to appreciate Garl’s love of wit. In a racially integrated campaign, nongnomes who share similar likes might well find Garl an appropriate patron. Fighters who worship Garl Glittergold appreciate a good joke and may also be accomplished craftsmen, but they never forget the lessons of vigilance taught by their patron deity. They frequently have high Intelligence scores. Consider adding vigilance to Garl’s portfolio to make him more appropriate for a racially integrated warrior-oriented campaign.
 
-(CE) draws most of his worshipers from among half-orcs, but any fighter who believes that might makes right can find much to appreciate in the one-eyed deity’s teachings. Fighters who worship Gruumsh have no mercy for the weak, believing that only those able to defend their lands and possessions have any right to them. They may have high Charisma scores, the better to intimidate their enemies and lead followers. Gruumsh’s portfolio includes war, and is thus perfectly suited to a martial campaign.
+half-orcs, but any fighter who believes that might makes right can find much to appreciate in the one-eyed deity’s teachings. Fighters who worship Gruumsh have no mercy for the weak, believing that only those able to defend their lands and possessions have any right to them. They may have high Charisma scores, the better to intimidate their enemies and lead followers. Gruumsh’s portfolio includes war, and is thus perfectly suited to a martial campaign.
 
 Moradin (LG), like Gruumsh, is both a deity of his people and of war, and he fits well into a warrior-oriented campaign. In a racially integrated setting, many nondwarves would likely be drawn to the banner of the Soul Forger. Fighters who worship Moradin are stoic and tenacious, and tend to have good Constitution scores.
 
@@ -7410,11 +7404,7 @@ A low-Dexterity character may need the extra bonus to Armor Class provided by he
 
 Look at Your Feats: Many feats lend themselves to being used with certain types of weapons. For instance, Power Attack is much more potent with a two-handed weapon than with a one-handed weapon, and is useless with a light weapon. A character with Two-Weapon Fighting should
 
-## to reduce pen- EXOTIC WEAPONS
-
-hands
-
-wield the same light weapon in both alties and maximize bonuses from other feats. If you have Combat Reflexes, carry a reach weapon to widen your range of threatened squares (and thus make more attacks of opportunity). Spring Attack is much more useful to a character wielding a single big weapon (such as a bastard sword or a greataxe) than a character wielding two light weapons, since you only get to make one attack during any round that you use Spring Attack. Quick Draw lets you change between weapons easily, allowing you a wider range of options in any given fight.
+wield the same light weapon in both hands alties and maximize bonuses from other feats. If you have Combat Reflexes, carry a reach weapon to widen your range of threatened squares (and thus make more attacks of opportunity). Spring Attack is much more useful to a character wielding a single big weapon (such as a bastard sword or a greataxe) than a character wielding two light weapons, since you only get to make one attack during any round that you use Spring Attack. Quick Draw lets you change between weapons easily, allowing you a wider range of options in any given fight.
 
 Go with Your Heart: Some fighters with a bigger threat range (such as a longsword or, better yet, a scimitar) is preferable to a weapon with a bigger critical multiplier (such as a battleaxe or a heavy pick) because it’s “more reliable.” On the other hand, a tripledamage critical hit by a raging barbarian with a greataxe may end the fight before it begins. In the end, the choice of wide threat range versus big multiplier depends a lot on whether you prefer to slog along steadily, dealing out double-damage critical hits on a regular basis, or swing the fight wildly on the rare occasion of a triple-damage critical hit. Both are fine choices, but you should pick the one that suits your temperament.
 
@@ -7449,17 +7439,14 @@ Table 4–6: New Exotic Weapons
 | Boomerang | 10 gp | 1d3[^p154-3] | 1d4[^p154-3] | ×2 | 20 ft. | 2 lb. | Bludgeoning |
 | Greatbow | 150 gp | 1d8 | 1d10 | ×3 | 120 ft. | 6 lb. | Piercing |
 | Greatbow, composite | 200 gp | 1d8 | 1d10 | ×3 | 130 ft. | 6 lb. | Piercing |
-|  |  | A Small<br>or slashing damage (player’s choice at time of attack). | weapon weighs | half as much, | and a Large weapon | weighs | twice as much. |
+
+## to reduce pen- EXOTIC WEAPONS
 
 As stated above, a fighter’s choice of weapon says a great deal about his tactics and combat style. Those who use exotic weapons—whether a whip, dire flail, or one of the weapons described below—consciously differentiate themselves from the rank-and-file sword- and axe-swingers. The fighter swinging a spiked chain or lajatang says to his opponents, “I am different from others you have fought, and your previous experience did not prepare you for what I am capable of doing to you.” Sometimes, that’s all the edge you need.
 
 insist that a weapon Weapon Familiarity Some races are associated with specific exotic weapons, such as dwarves and the dwarven waraxe. The Player’s Handbook grants weapon familiarity to these races, allowing them to treat certain exotic weapons as martial weapons. With the limited number of race-specific exotic weapons in the Player’s Handbook, this doesn’t give any one race an unfair advantage. However, if you introduce more race-specific exotic weapons, such as the ones included in this book, the advantage increases in significance.
 
 To compensate, consider limiting the number of exotic weapons that a given character of that race can treat as familiar to no more than the number of weapons associated with the race in the Player’s Handbook (or in the Monster Manual for orcs). Thus, a given dwarf fighter might be able to treat
-
-rather
-
-than lethal damage.
 
 Greater blowgun
 
@@ -7589,9 +7576,7 @@ Disarm: Any object with a lot of protrusions (such as a chair or a broken wagon 
 
 Entangle: Any sheetlike flexible object (such as a carpet or tapestry) can entangle an opponent with a successful ranged touch attack. An entangled creature takes a –2 penalty on attack rolls and a –4 penalty to Dexterity, can move at only half speed, cannot run or charge, and may have difficulty casting
 
-standing?
-
-How do you get to be the last one
+How do you get to be the last one standing? Practice, practice, practice. . . .
 
 spells (see the Concentration skill description, page 69 of the Player’s Handbook). Escaping from such an object requires a standard action and a DC 10 Escape Artist check. These objects are treated as two-handed weapons.
 
@@ -7601,9 +7586,7 @@ Trip: An object with protrusions at the end (such as a hat rack or a barstool) o
 
 Improvised Weapon Damage Most improvised weapons deal between 1d3 and 1d6 points of damage (usually bludgeoning, but possibly piercing or slashing). For more guidance on how much damage an improvised weapon deals, see Table 4–7: Improvised Weapon Damage. For every additional 200 pounds of an object’s weight beyond 400 pounds, it deals an additional 1d6 points of damage if used as an improvised weapon.
 
-If an object weighs up to 2 pounds, a Medium character can treat it as a light weapon. Objects weighing between 2 and 10 pounds are one-handed weapons for Medium charac- Practice, practice, practice. . . .
-
-ters, and objects weighing 11 to 50 pounds are two-handed weapons. Halve these numbers for every size category below Medium, and double them for every size category above Medium.
+If an object weighs up to 2 pounds, a Medium character can treat it as a light weapon. Objects weighing between 2 and 10 pounds are one-handed weapons for Medium characters, and objects weighing 11 to 50 pounds are two-handed weapons. Halve these numbers for every size category below Medium, and double them for every size category above Medium.
 
 Table 4–7: Improvised Weapon Damage
 
@@ -7618,9 +7601,7 @@ Table 4–7: Improvised Weapon Damage
 | 101 lb.–200 lb. | 4d6 | Cart |
 | 201 lb.–400 lb. | 5d6 | Wagon |
 
-# Warrior
-
-# Complete
+# Complete Warrior
 
 When the text within a product contradicts itself, our general policy is that the primary source (actual rules text) is correct and any secondary reference (such as a table or character's statistics block) is incorrect. Exceptions to the rule will be called out specifically.
 
@@ -7660,6 +7641,8 @@ The supreme power attack class feature should read as follows:
 
 Complete Warrior Errata
 
+©2005 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
 # Errata
 
 Supreme Power Attack: A 10th-level frenzied berserker deals +100% the normal damage from her use of the Power Attack feat. In other words, when using the Power Attack feat, a frenzied berserker wielding a two-handed weapon gains a +4 bonus on damage rolls (instead of a +2 bonus) for each –1 penalty she applies to her attack rolls.
@@ -7695,10 +7678,6 @@ The Ability Score Points Recovered per Day table is incorrect. Here are the corr
 This feat subsumes the effects of the Monkey Grip feat. The feats’ effects do not stack.
 
 08/01/2005
-
-subsidiary
-
-©2005 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 # THE ORDER OF ORDER OF THE CHALICE THE CHALICE EXPANSION
 
@@ -7996,13 +7975,13 @@ Darrin Drader was born in Pullman, Washington in 1973, and he attended Washingto
 [^p15-1]: Race requirement.
 [^p15-2]: Size requirement.
 [^p110-1]: A fighter may select this feat as one of his fighter bonus feats.
-[^p132-1]: All attitude changes are one step (for example, indifferent to
-[^p132-2]: Special modifiers apply to this check. See the appropriate skill
-[^p132-3]: If you are tripped or disarmed yourself in a failed attempt, the
-[^p132-4]: If you fall prone during a failed attempt, the attitude toward you
-[^p154-1]: Weight figures are for Medium weapons.
-[^p154-2]: The weapon deals either piercing damage
-[^p154-3]: The weapon deals nonlethal damage
+[^p132-1]: All attitude changes are one step (for example, indifferent to unfriendly) unless otherwise noted.
+[^p132-2]: Special modifiers apply to this check. See the appropriate skill description in the Player’s Handbook.
+[^p132-3]: If you are tripped or disarmed yourself in a failed attempt, the attitude toward you worsens.
+[^p132-4]: If you fall prone during a failed attempt, the attitude toward you worsens.
+[^p154-1]: Weight figures are for Medium weapons. A Small weapon weighs half as much, and a Large weapon weighs twice as much.
+[^p154-2]: The weapon deals either piercing damage or slashing damage (player’s choice at time of attack).
+[^p154-3]: The weapon deals nonlethal damage rather than lethal damage.
 [^p154-4]: Reach weapon.
 [^5]: Double weapon.
 [^p159-1]: A sharp object deals damage as an object of twice its weight. For instance, a broken bottle (1 lb.) deals 1d4 points of damage, not 1d3. Conversely, a soft or malleable object, such as a gourd, deals damage as an object of half its weight, and the damage is nonlethal.

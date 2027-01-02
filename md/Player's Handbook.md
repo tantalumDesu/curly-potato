@@ -1509,7 +1509,6 @@ Spells per Day[^p31-1]
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 |
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 |
 | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 4+1 | 4+1 |
-| 9th-level spells,<br>spells are in addition to any bonus spells the cleric may receive for having a | a cleric | gets a | domain | spell for | each spell | level, | starting | at 1st. |  |
 
 Table 3–7: Deities Deity Alignment Domains Typical Worshipers Heironeous, god of valor Lawful good Good, Law, War Paladins, fighters, monks Moradin, god of the dwarves Lawful good Earth, Good, Law, Protection Dwarves Yondalla, goddess of the halflings Lawful good Good, Law, Protection Halflings Ehlonna, goddess of the woodlands Neutral good Animal, Good, Plant, Sun Elves, gnomes, half-elves, halflings,
 
@@ -1669,23 +1668,14 @@ Like other spellcasters, a druid can cast only a certain number of spells of eac
 
 Table 3–8: The Druid
 
-| Base | Fort | Ref | Will |
-| --- | --- | --- | --- |
-| Level Attack Bonus | Save | Save | Save Special |
-| 1st +0 | +2 | +0 | +2 Animal companion, |
-
-| 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 | 1 | — | — | — | — | — | — | — | — |
-
-empathy
-
-nature sense, wild
-
 Spells per Day
 
-| 2nd | +1 | +3 | +0 | +3 | Woodland stride | 4 | 2 | — | — | — | — | — | — | — | — |
+| Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| 1st | +0 | +2 | +0 | +2 | Animal companion,<br>nature sense, wild empathy | 3 | 1 | — | — | — | — | — | — | — | — |
+|  |  |  |  |  |  | 4 | 2 | — | — | — | — | — | — | — | — |
+| 2nd | +1 | +3 | +0 | +3 | Woodland stride |  |  |  |  |  |  |  |  |  |  |
 | 3rd | +2 | +3 | +1 | +3 | Trackless step | 4 | 2 | 1 | — | — | — | — | — | — | — |
 | 4th | +3 | +4 | +1 | +4 | Resist nature’s lure | 5 | 3 | 2 | — | — | — | — | — | — | — |
 | 5th | +3 | +4 | +1 | +4 | Wild shape (1/day) | 5 | 3 | 2 | 1 | — | — | — | — | — | — |
@@ -5222,7 +5212,7 @@ Ignore less than total cover/concealment on ranged attack
 
 Greater Weapon Specialization1, 2 Proficiency with weapon, Greater Weapon Focus with weapon, Weapon Focus with weapon,
 
-Weapon Specialization with weapon, fighter level
+Weapon Specialization with weapon, fighter level 12th
 
 | Item Creation Feats | Prerequisites |
 | --- | --- |
@@ -5247,7 +5237,7 @@ Weapon Specialization with weapon, fighter level
 
 1 A fighter may select this feat as one of his fighter bonus feats.
 
-2 You can gain this feat multiple times. Its effects do not stack. Each time you take the selection of spells.
+2 You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new weapon, skill, school of magic, or selection of spells.
 
 3 You can gain this feat multiple times. Its effects stack.
 
@@ -5261,13 +5251,9 @@ Use Dex modifier instead of Str modifier on attack rolls with light melee weapon
 
 +4 bonus on damage rolls with selected weapon
 
-12th
-
 Benefit Create magic potions Create magic weapons, armor, and shields Create magic rods Create magic staffs Create magic wands Create magic wondrous items Create magic rings Create magic scrolls
 
 Benefit Increase spell’s variable, numeric effects by 50% Double spell’s range Double spell’s duration Cast spells as higher level Maximize spell’s variable, numeric effects Cast spells as free action Cast spells without verbal components Cast spells without somatic components Double spell’s area
-
-feat, it applies to a new weapon, skill, school of magic, or
 
 CLEAVE [GENERAL] You can follow through with powerful blows.
 
@@ -6835,11 +6821,9 @@ However, you can shoot, but not load, a light crossbow with one hand at a –2 p
 
 Crossbow, Repeating: The repeating crossbow or light) holds 5 crossbow bolts. As long as it holds reload it by pulling the reloading lever (a free action). case of 5 bolts is a full-round action that provokes opportunity.
 
-You can fire a repeating crossbow with one hand or
+You can fire a repeating crossbow with one hand or fire a repeat-
 
 Table 7–5: Weapons ing crossbow in each hand in the same manner as you would a normal crossbow of the same size. However, you must fire the weapon with two hands in order to use the reloading lever, and you must use two hands to load a new case of bolts. the penalty for bonus on Sleight of Hand checks made to conceal a dagger on your (whether heavy body (see the Sleight of Hand skill, page 81). bolts, you can Loading a new punch behind it, making it capable of deadly strikes. attacks of Essentially, it is a small javelin.
-
-fire a repeat-
 
 | Simple Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range Increment | Weight1 | Type2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7278,13 +7262,9 @@ Weight: This column gives the weight of the armor sized for a Medium wearer. Arm
 |  |  |  |  | — | — | — | — | +10 lb. |
 | Armor spikes | +50 gp | — | — |  |  |  |  |  |
 | Gauntlet, locked | 8 gp | — | — | Special | 4 | — | — | +5 lb. |
-| Shield spikes | +10 gp | — | — | —<br>for Small characters weighs half as much, and armor fitted for Large | — | — | — | +5 lb. |
+| Shield spikes | +10 gp | — | — | — | — | — | — | +5 lb. |
 
-1 Weight figures are for armor sized to fit Medium characters. Armor fitted characters weighs twice as much.
-
-quadruple.
-
-2 When running in heavy armor, you move only triple your speed, not 3 A tower shield can instead grant you cover. See the description. 4 Hand not free to cast spells.
+1 Weight figures are for armor sized to fit Medium characters. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much. 2 When running in heavy armor, you move only triple your speed, not quadruple. 3 A tower shield can instead grant you cover. See the description. 4 Hand not free to cast spells.
 
 ## GETTING INTO AND OUT OF ARMOR
 
@@ -7599,45 +7579,42 @@ Thunderstone: You can throw this stone as a ranged attack with a range increment
 |  |  |  |  | 2 sp | 6 lb. | Longship | 10,000 gp | — |
 | Tool, masterwork | 50 gp | 1 lb. | Fine (bottle) | 10 gp | 1-1/2 lb. | Rowboat | 50 gp | 100 lb. |
 | Water clock | 1,000 gp | 200 lb. |  |  |  | Oar | 2 gp | 10 lb. |
-
-|  |  |  |  | Gear |  | Sailing ship | 10,000 gp — |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Clothing |  |  | Item |  |  |  |  |
-|  |  |  |  | Cost | Weight | Sled | 20 gp 300 lb. |
-| Item | Cost | Weight | Barding |  |  | Wagon | 35 gp 400 lb. |
-|  |  |  |  | ×2 | ×1 | Warship | 25,000 gp — |
-| Artisan’s outfit | 1 gp | 4 lb.1 | Medium creature |  |  |  |  |
-| Cleric’s vestments | 5 gp | 6 lb. 1 | Large creature | ×4 | ×2 |  |  |
-|  |  |  |  | 2 gp | 1 lb. | Spellcasting and | Services |
-| Cold weather outfit | 8 gp | 7 lb. 1 | Bit and bridle |  |  |  |  |
-| Courtier’s outfit | 30 gp | 6 lb. 1 | Dog, guard | 25 gp | — | Service | Cost |
-| Entertainer’s outfit | 3 gp | 4 lb. 1 | Dog, riding | 150 gp | — | Coach cab | 3 cp per mile |
-| Explorer’s outfit | 10 gp | 8 lb. 1 | Donkey or mule | 8 gp | — | Hireling, trained | 3 sp per day |
-| Monk’s outfit | 5 gp | 2 lb. 1 | Feed (per day) | 5 cp | 10 lb. | Hireling, untrained | 1 sp per day |
-| Noble’s outfit | 75 gp | 10 lb. 1 | Horse |  |  | Messenger | 2 cp per mile |
-| Peasant’s outfit | 1 sp | 2 lb. 1 | Horse, heavy | 200 gp | — | Road or gate toll | 1 cp |
-| Royal outfit | 200 gp | 15 lb. 1 | Horse, light | 75 gp | — | Ship’s passage | 1 sp per mile |
-| Scholar’s outfit | 5 gp | 6 lb. 1 | Pony | 30 gp | — | Spell, 0-level | Caster level × 5 gp2 |
-| Traveler’s outfit | 1 gp | 5 lb. 1 | Warhorse, heavy | 400 gp | — | Spell, 1st-level | Caster level × 10 gp2 |
-|  |  |  | Warhorse, light | 150 gp | — | Spell, 2nd-level | Caster level × 20 gp2 |
-| Food, Drink, and | Lodging |  | Warpony | 100 gp | — | Spell, 3rd-level | Caster level × 30 gp2 |
-| Item | Cost | Weight | Saddle |  |  | Spell, 4th-level | Caster level × 40 gp2 |
-| Ale |  |  | Military | 20 gp | 30 lb. | Spell, 5th-level | Caster level × 50 gp2 |
-| Gallon | 2 sp | 8 lb. | Pack | 5 gp | 15 lb. | Spell, 6th-level | Caster level × 60 gp2 |
-| Mug | 4 cp | 1 lb. | Riding | 10 gp | 25 lb. | Spell, 7th-level | Caster level × 70 gp2 |
-| Banquet (per person) | 10 gp | — | Saddle, Exotic |  |  | Spell, 8th-level | Caster level × 80 gp2 |
-| Bread, per loaf | 2 cp | 1/2 lb. | Military | 60 gp | 40 lb. | Spell, 9th-level | Caster level × 90 gp2 |
-| Cheese, hunk of | 1 sp | 1/2 lb. | Pack | 15 gp | 20 lb. |  |  |
-| Inn stay (per day) |  |  | Riding | 30 gp | 30 lb. | — No weight, or no weight | worth noting. |
-| Good | 2 gp | — | Saddlebags | 4 gp | 8 lb. | 1 These items weigh | one-quarter this amount |
-| Common | 5 sp | — | Stabling (per day) | 5 sp | — | when made for Small<br>for Small characters<br>normal amount. | characters. Containers<br>also carry one-quarter the |
-| Poor | 2 sp | — |  |  |  |  |  |
-| Meals (per day) |  |  | Transport |  |  |  |  |
-|  |  |  |  | Cost | Weight | 2 See spell description | for additional costs. If |
-| Good | 5 sp | — | Item |  |  |  |  |
-| Common | 3 sp | — | Carriage | 100 gp | 600 lb. | the additional costs put | the spell’s total cost |
-| Poor | 1 sp | — | Cart | 15 gp | 200 lb. | above 3,000 gp, that | spell is not generally |
-| Meat, chunk of | 3 sp | 1/2 lb. | Galley | 30,000 gp | — | available, except by the | DM’s permission. |
+|  |  |  | Mounts and Related | Gear |  | Sailing ship | 10,000 gp | — |
+| Clothing |  |  | Item | Cost | Weight | Sled | 20 gp | 300 lb. |
+| Item | Cost | Weight | Barding |  |  | Wagon | 35 gp | 400 lb. |
+|  |  |  |  | ×2 | ×1 | Warship | 25,000 gp | — |
+| Artisan’s outfit | 1 gp | 4 lb.1 | Medium creature |  |  |  |  |  |
+| Cleric’s vestments | 5 gp | 6 lb. 1 | Large creature | ×4 | ×2 |  |  |  |
+|  |  |  |  | 2 gp | 1 lb. | Spellcasting and | Services |  |
+| Cold weather outfit | 8 gp | 7 lb. 1 | Bit and bridle |  |  |  |  |  |
+| Courtier’s outfit | 30 gp | 6 lb. 1 | Dog, guard | 25 gp | — | Service | Cost |  |
+| Entertainer’s outfit | 3 gp | 4 lb. 1 | Dog, riding | 150 gp | — | Coach cab | 3 cp per mile |  |
+| Explorer’s outfit | 10 gp | 8 lb. 1 | Donkey or mule | 8 gp | — | Hireling, trained | 3 sp per day |  |
+| Monk’s outfit | 5 gp | 2 lb. 1 | Feed (per day) | 5 cp | 10 lb. | Hireling, untrained | 1 sp per day |  |
+| Noble’s outfit | 75 gp | 10 lb. 1 | Horse |  |  | Messenger | 2 cp per mile |  |
+| Peasant’s outfit | 1 sp | 2 lb. 1 | Horse, heavy | 200 gp | — | Road or gate toll | 1 cp |  |
+| Royal outfit | 200 gp | 15 lb. 1 | Horse, light | 75 gp | — | Ship’s passage | 1 sp per mile |  |
+| Scholar’s outfit | 5 gp | 6 lb. 1 | Pony | 30 gp | — | Spell, 0-level | Caster level × 5 | gp2 |
+| Traveler’s outfit | 1 gp | 5 lb. 1 | Warhorse, heavy | 400 gp | — | Spell, 1st-level | Caster level × | 10 gp2 |
+|  |  |  | Warhorse, light | 150 gp | — | Spell, 2nd-level | Caster level × | 20 gp2 |
+| Food, Drink, and | Lodging |  | Warpony | 100 gp | — | Spell, 3rd-level | Caster level × | 30 gp2 |
+| Item | Cost | Weight | Saddle |  |  | Spell, 4th-level | Caster level × | 40 gp2 |
+| Ale |  |  | Military | 20 gp | 30 lb. | Spell, 5th-level | Caster level × | 50 gp2 |
+| Gallon | 2 sp | 8 lb. | Pack | 5 gp | 15 lb. | Spell, 6th-level | Caster level × | 60 gp2 |
+| Mug | 4 cp | 1 lb. | Riding | 10 gp | 25 lb. | Spell, 7th-level | Caster level × | 70 gp2 |
+| Banquet (per person) | 10 gp | — | Saddle, Exotic |  |  | Spell, 8th-level | Caster level × | 80 gp2 |
+| Bread, per loaf | 2 cp | 1/2 lb. | Military | 60 gp | 40 lb. | Spell, 9th-level | Caster level × | 90 gp2 |
+| Cheese, hunk of | 1 sp | 1/2 lb. | Pack | 15 gp | 20 lb. |  |  |  |
+| Inn stay (per day) |  |  | Riding | 30 gp | 30 lb. | — No weight, or no weight | worth noting. |  |
+| Good | 2 gp | — | Saddlebags | 4 gp | 8 lb. | 1 These items weigh | one-quarter this | amount |
+| Common | 5 sp | — | Stabling (per day) | 5 sp | — | when made for Small<br>for Small characters<br>normal amount. | characters.<br>also carry one-quarter | Containers<br>the |
+| Poor | 2 sp | — |  |  |  |  |  |  |
+| Meals (per day) |  |  | Transport |  |  |  |  |  |
+|  |  |  |  | Cost | Weight | 2 See spell description | for additional | costs. If |
+| Good | 5 sp | — | Item |  |  |  |  |  |
+| Common | 3 sp | — | Carriage | 100 gp | 600 lb. | the additional costs put | the spell’s | total cost |
+| Poor | 1 sp | — | Cart | 15 gp | 200 lb. | above 3,000 gp, that | spell is not generally |  |
+| Meat, chunk of | 3 sp | 1/2 lb. | Galley | 30,000 gp | — | available, except by the | DM’s permission. |  |
 
 Since you don’t need to hit a specific target, you can simply aim at a particular 5-foot square. Treat the target square as AC 5; if you miss, see Throw Splash Weapon, page 158, to determine where the thunderstone lands.
 
@@ -7652,10 +7629,6 @@ Alchemist’s Lab: This set of equipment includes beakers, bottles, mixing and m
 Artisan’s Tools: These special tools include the items needed to pursue any craft. Without them, you have to use improvised tools (– 2 penalty on Craft checks), if you can do the job at all.
 
 Artisan’s Tools, Masterwork: These tools serve the same purpose as artisan’s tools (above), but masterwork artisan’s tools are the
-
-Related
-
-Mounts and
 
 perfect tools for the job, so you get a +2 circumstance bonus on Craft checks made with them.
 
@@ -14947,11 +14920,11 @@ Avoid Int/Cha
 | Outer Plane, lesser deity | DC 12/3 weeks |
 | Outer Plane, intermediate deity | DC 14/4 weeks |
 | Outer Plane, greater deity | DC 16/5 weeks |
-| Avoid Int/Cha Decrease: You must<br>decrease in Intelligence and Charisma. If the check<br>fall to 8 for the stated duration, and you become<br>and Charisma, the effect strikes as soon as the first<br>(The entries in parentheses are for questions that | succeed on an |
+| Avoid Int/Cha Decrease: You must<br>decrease in Intelligence and Charisma. If the check<br>fall to 8 for the stated duration, and you become<br>and Charisma, the effect strikes as soon as the first question is asked, and no answer is received.<br>(The entries in parentheses are for questions that | succeed on an |
 
-Results of a Successful Contact: d% is rolled for True Answer: You get a true, one-word answer. answered randomly.
+Results of a Successful Contact: d% is rolled for the result shown on the table: True Answer: You get a true, one-word answer. Questions that cannot be answered in this way are answered randomly.
 
-Don’t Know: The entity tells you that it doesn’t Lie: The entity intentionally lies to you.
+Don’t Know: The entity tells you that it doesn’t know. Lie: The entity intentionally lies to you.
 
 Random Answer: The entity tries to lie but doesn’t
 
@@ -15001,11 +14974,11 @@ See the Dungeon Master’s Guide for descriptions of each disease, as well as fo
 | 01–60 | 61–75 | 76–95 | 96–100 |
 | 01–73 | 74–81 | 82–98 | 99–100 |
 | 01–88 | 89–90 | 91–99 | 100 |
-| Intelligence<br>fails, your Intelligence and Charisma scores each<br>unable to cast arcane spells. If you lose Intelligence | check against | this DC | to avoid a |
+| Intelligence<br>fails, your Intelligence and Charisma scores each | check against | this DC | to avoid a |
 
-question is asked, and no answer is received. pertain to the appropriate Elemental Plane.) Continual the result shown on the table: Questions that cannot be answered in this way are
+unable to cast arcane spells. If you lose Intelligence
 
-know.
+pertain to the appropriate Elemental Plane.) Continual
 
 know the answer, so it makes one up.
 
@@ -27183,7 +27156,7 @@ Wisdom (Wis): The ability that describes a character’s willpower, common sense
 
 wizard (Wiz): A class made up of characters who are schooled in the arcane arts.
 
-# Player's
+# Player's Handbook v.3.5 Errata
 
 ### Errata Rule: Primary Sources
 
@@ -27214,8 +27187,6 @@ Player’s Handbook, page 203 Supplement the text of this spell with the followi
 With those exceptions, the target’s normal game statistics are replaced by those of the new form. The target loses all the special abilities it has in its normal form, including its class features.
 
 All items worn or carried by the subject fall to the ground at its feet, even if they could be worn or carried by the new form. If the new form would prove fatal to the creature (for example, if you polymorphed a landbound target into a fish, or an airborne target into a toad), the subject gets a +4 bonus on the save.
-
-# Handbook v.3.5 Errata
 
 If the subject remains in the new form for 24 consecutive hours, it must attempt a Will save. If this save fails, it loses its ability to understand language, as well as all other memories of its previous form, and its Hit Dice and hit points change to match an average creature of its new form. These abilities and statistics return to normal if the effect is later ended.
 
@@ -27791,7 +27762,7 @@ Penny Williams joined the roleplaying game industry as game questions expert for
 
 [^p12-1]: A half-orc’s starting Intelligence score is always at least 3. If this adjustment would lower the character’s score to 1 or 2, his score is nevertheless 3.
 [^p28-1]: Provided the bard has a high enough Charisma score to have a bonus spell of this level.
-[^p31-1]: In addition to the stated number of spells per day for 1st- through The “+1” in the entries on this table represents that spell. Domain high Wisdom score.
+[^p31-1]: In addition to the stated number of spells per day for 1st- through 9th-level spells, a cleric gets a domain spell for each spell level, starting at 1st. The “+1” in the entries on this table represents that spell. Domain spells are in addition to any bonus spells the cleric may receive for having a high Wisdom score.
 [^p40-1]: The value shown is for Medium monks. See Table 3–11: Small or Large Monk Unarmed Damage for Small or Large monks.
 [^p62-1]: Humans add +4 to this total at 1st level.
 [^p62-2]: Humans add +1 each level.

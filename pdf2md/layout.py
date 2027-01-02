@@ -8,6 +8,7 @@ never runs from one column into the next.
 
 from __future__ import annotations
 
+import re
 from bisect import bisect_right
 from typing import Optional
 
@@ -374,6 +375,96 @@ def _word_side(w: Word, lo: float, hi: float) -> int:
     return FULL  # spans both columns
 
 
+_NOTE_MARK_RE = re.compile(r"^(?:\d{1,3}[.)]?|[*\u2020\u2021\u00a7\u00b6]{1,3})$")
+
+
+def _word_gap_max(ln: Line) -> float:
+    """Widest gap between neighbouring words in one line, or 0.0 for a single word.
+
+    A footnote's marker is set off from its text by a wider space than a word
+    space (the note indent), so the first gap is not counted when a line opens
+    with a note marker: the rest of the line is ordinary prose spacing. Only a
+    left-hand fragment can open with one - a right-hand fragment that happens
+    to begin with a number is the middle of a sentence, not a note's start.
+    """
+    pairs = list(zip(ln.words, ln.words[1:]))
+    if pairs and ln.side == LEFT and _NOTE_MARK_RE.match(pairs[0][0].text):
+        pairs = pairs[1:]
+    return max((b.x0 - a.x1 for a, b in pairs), default=0.0)
+
+
+def _rejoin_cut_lines(lines: list[Line]) -> list[Line]:
+    """Rejoin a full-width line that the gutter search happened to cut in two.
+
+    A line running across the gutter stays whole when one of its words spans the
+    band. When the band falls inside an ordinary word space instead, the words
+    are grouped by side: the left ones form a left line, the right ones a right
+    line, and the page reads a sentence's head in one column and its tail in the
+    other. A footnote loses its ending and its tail leaks into the body prose;
+    a caption loses its number.
+
+    The rejoined line keeps the left fragment's column, so it stays in the same
+    column group as the table it explains and the note collectors still see it.
+
+    Two fragments are one line again when they share a baseline and the gap
+    between them is no wider than a word space. The test is the fragments' own
+    spacing, not the gutter's: two real columns are separated by far more than
+    a word space, while a cut line's halves meet at the very space the
+    typesetter used. Each half must also be internally contiguous, which a
+    table row's cells and a fused sidebar line are not.
+    """
+    taken: set[int] = set()
+    out: list[Line] = []
+    for i, a in enumerate(lines):
+        if a.side != LEFT:
+            continue  # folded back in below, in their original order
+        if i in taken or not a.words:
+            out.append(a)
+            continue
+        chain = [i]
+        for _ in range(3):  # a full-width word inside the band splits the line in three
+            tail = lines[chain[-1]]
+            best: Optional[int] = None
+            for j, b in enumerate(lines):
+                if j == i or j in taken or j in chain or not b.words:
+                    continue
+                if b.side == LEFT:
+                    continue
+                if abs(b.top - tail.top) > 1.5:
+                    continue
+                gap = b.x0 - tail.x1
+                # Same type size and a word-space gap on both sides: a cut line's
+                # halves are one sentence, so they share a face and the gap is a
+                # space. A display heading beside a column's text is neither.
+                if abs(b.size - tail.size) > 0.5:
+                    continue
+                # Two halves of one line meet at a word space, about 0.3 of the
+                # type size; a column's edge is a gutter, several times wider.
+                if gap < -0.5 * tail.size or gap > 0.6 * tail.size:
+                    continue
+                # A cut line's own word spaces measure about 0.3 of its type size
+                # (justified prose at 9pt has 2-3pt spaces); a gap of a gutter's
+                # width - a table cell, a second column under a mis-elected band
+                # - is four or five times that, so the halves must be internally
+                # tight as well as meeting tightly.
+                if _word_gap_max(tail) > 0.8 * tail.size or _word_gap_max(b) > 0.8 * b.size:
+                    continue
+                if best is None or gap < lines[best].x0 - tail.x1:
+                    best = j
+            if best is None:
+                break
+            taken.add(best)
+            chain.append(best)
+        if len(chain) == 1:
+            out.append(a)
+            continue
+        words = [w for idx in chain for w in lines[idx].words]
+        words.sort(key=lambda w: w.x0)
+        out.append(Line(words, side=a.side))
+    out.extend(lines[j] for j in range(len(lines)) if j not in taken and lines[j].side != LEFT)
+    return out
+
+
 def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> list[Line]:
     """Form lines column by column so that words from neighbouring columns never share a line.
 
@@ -393,7 +484,7 @@ def group_columns(words: list[Word], gutter: Optional[tuple[float, float]]) -> l
         for ln in group_lines(bucket):
             ln.side = side
             out.append(ln)
-    return out
+    return _rejoin_cut_lines(out)
 
 
 def regroup_full_bands(

@@ -1205,7 +1205,7 @@ Benefit: You deal more damage with your unarmed as shown on the table below.
 
 ## TIGER BLOODED
 
-The Tiger Claw discipline teaches students to mimic rampant, feral qualities of a wild animal. When you an animal form, or at least descend into a wild, bestial you strike with superior strength and accuracy.
+The Tiger Claw discipline teaches students to mimic the rampant, feral qualities of a wild animal. When you assume an animal form, or at least descend into a wild, bestial state, you strike with superior strength and accuracy.
 
 Prerequisite: Ability to rage, shift (such as the shifter ability from the EBERRON campaign setting or the bloodclaw master prestige class feature; see page 96), or wild shape; one Tiger Claw maneuver.
 
@@ -1231,7 +1231,7 @@ Benefit: When you recover one or more expended maneuvers, you heal 3 points of d
 
 ## WHITE RAVEN DEFENSE
 
-The White Raven discipline has taught you to shine as a the gleaming beacon of hope and endurance amid the chaos assume of battle. Not only do you aid your allies, but you also draw state, strength and support from them.
+The White Raven discipline has taught you to shine as a gleaming beacon of hope and endurance amid the chaos of battle. Not only do you aid your allies, but you also draw strength and support from them.
 
 Prerequisite: One White Raven stance.
 
@@ -1737,11 +1737,7 @@ SPECIAL ABILITIES Some creatures are naturally gifted in the Sublime Way and can
 
 Initiating a maneuver through an innate ability, or by using a magic item, works just like initiating a maneuver normally does. You do not provoke attacks of opportunity, and your maneuvers are not subject to spell resistance.
 
-A wizened Reshar leaves the temple and entrusts its masters
-
-embodying
-
-with nine swords, each one a martial discipline
+A wizened Reshar leaves the temple and entrusts its masters with nine swords, each one embodying a martial discipline
 
 ou know by now that the Desert Wind masters study secrets of air and fire. From the steel of their scimitars they bring forth flame to blind or kill their enemies. Yet the fire does not reside in the steel, my student; it resides in the master, and the steel is simply a conduit through which the fire is guided to the master’s purpose. To call forth the flame, the Desert Wind master creates in his soul a barren and blasted place, a desert wasteland with a sun of killing strength close at hand. In his mind he recalls the focusing chants or words taught to him, hearing them in his own ears even if he does not speak them aloud; in his body he executes a precise physical movement, a quick pass of the sword in just the right arc and at just the right speed. For an instant, the link between mind, body, and spirit is perfect—and the fires of the desert sun surge forth at his command. So it is for each of the Nine Disciplines, young one. Now, where shall we begin?”
 
@@ -2415,7 +2411,7 @@ ground. It cannot fly, and it pays the standard movement penalties for difficult
 
 ability.
 
-A swordsage uses the fl
+A swordsage uses the flashing sun maneuver to strike the second wererat sneaking up behind him
 
 FLASHING SUN Desert Wind (Strike)
 
@@ -2439,7 +2435,7 @@ Level: Swordsage 2
 
 Prerequisite: One Desert Wind maneuver
 
-Initiation Action: 1 standard action ashing sun maneuver to strike the second wererat sneaking up behind him
+Initiation Action: 1 standard action
 
 Range: 30 ft.
 
@@ -3099,7 +3095,7 @@ Devoted Spirit (Strike)
 
 Level: Crusader 9
 
-A crusader of Kord relies
+A crusader of Kord relies on her thicket of blades stance to guard against a pack of shadow demons
 
 Prerequisite: Three Devoted Spirit maneuvers Initiation Action: 1 standard action
 
@@ -3111,7 +3107,7 @@ As your enemy reels from your mighty blow, an ally nearby is simultaneously heal
 
 When you make this strike, you or one ally within 10 feet of you gains the benefit of a heal spell cast as a cleric of your character level. To gain the benefit of this maneuver, you must strike an enemy creature whose alignment has at least one component different from yours. This foe must pose a threat to you or your allies in some direct, immediate way.
 
-THICKET OF BLADES Devoted Spirit (Stance) on her thicket of blades stance to guard against a pack of shadow demons
+THICKET OF BLADES Devoted Spirit (Stance)
 
 | Level: Crusader 3 | TIDE OF CHAOS |
 | --- | --- |
@@ -3250,7 +3246,7 @@ With a combination of brute force, keen timing, and exacting aim, you force your
 
 As part of this maneuver, you make a melee attack. If this attack hits, your target takes normal melee damage and must make a Will save (DC 15 + your Str modifier) or be unable to take any actions for 1 round. The target does not suffer any other drawbacks or penalties. He can still make attacks of opportunity but is unable to take immediate actions until his next turn.
 
-A warblade
+A warblade senses the presence of invisible enemies by hearing the air
 
 | EMERALD RAZOR | HEARING THE AIR |
 | --- | --- |
@@ -3266,8 +3262,6 @@ You stare at your enemy, studying his every move. You mentally probe his defense
 Your understanding of combat, your keenly honed mind, and your capability to read your opponents make you a deadly combatant. When you focus your mind, even the most elusive opponent becomes an easy target.
 
 As part of this maneuver, make a While you are in this stance, you single melee attack against an opponent. This is a touch attack rather than a standard melee attack. If you hit, you deal normal melee damage. INSIGHTFUL STRIKE
-
-senses the presence of invisible enemies by hearing the air
 
 Duration: Stance
 
@@ -4215,6 +4209,8 @@ Setting Sun maneuvers Initiation
 
 Action: 1 immediate action
 
+A dwarf swordsage easily avoids a frost giant’s blows using shifting defense
+
 Range: Personal
 
 Target: You
@@ -4246,10 +4242,6 @@ Setting Sun (Strike)
 Level: Swordsage 4
 
 Prerequisite: Two Setting Sun
-
-swordsage
-
-A dwarf easily avoids a frost giant’s blows using shifting defense
 
 Initiation Action: 1 standard action
 
@@ -4665,23 +4657,21 @@ opponent takes 5d6 points of damage. In addition, it must make a successful Fort
 
 This maneuver is a supernatural must have line of sight to your destination. use this maneuver occupied space, you the maneuver is no effect.
 
+| ability. | SHADOW |
+| --- | --- |
+|  | Shadow Hand (Strike) |
+| SHADOW JAUNT | Level: Swordsage |
+| Shadow Hand [Teleportation] | Initiation Action: |
+| Level: Swordsage 2 | Range: 60 ft. |
+| Initiation Action: 1 standard action | Target: One fl |
+
 in a cloud of 50 feet away. You and line of effect
 
 As part of this maneuver, you form a If you attempt to noose of shadow that wraps around to move into an your target and strangles him. This do not move, and maneuver works only against a flatexpended but has footed target. As part of this maneuver, you make a ranged touch attack against
 
 NOOSE
 
-ability. SHADOW a flat-footed creature within range. If
-
-(Strike)
-
-Shadow Hand it hits, your opponent takes 8d6 points 6 of damage. In addition, he must make 1 standard action a successful Fortitude save (DC 16 + your Wis modifier) or be stunned for
-
-| SHADOW JAUNT | Level: Swordsage |
-| --- | --- |
-| Shadow Hand [Teleportation] | Initiation Action: |
-| Level: Swordsage 2 | Range: 60 ft. |
-| Initiation Action: 1 standard action | Target: One fl |
+a flat-footed creature within range. If it hits, your opponent takes 8d6 points 6 of damage. In addition, he must make 1 standard action a successful Fortitude save (DC 16 + your Wis modifier) or be stunned for
 
 at-footed
 
@@ -4754,7 +4744,7 @@ You slide through the dark like a bird of prey, emerging only to strike down you
 
 As part of this maneuver, you move up to your speed and make a single melee attack at any point during your movement. If you were hidden before initiating this maneuver, you can keep the results of your previous Hide and Move Silently checks even
 
-A drow swordsage though you move and attack. As long as you end your turn in a spot that allows you to hide, your foes must make Spot and Listen checks as normal to discern your presence. Your movement and this maneuver’s attack have no effect on your Hide and Move Silently results. STRENGTH DRAINING STEP OF THE DANCING STRIKE MOTH Shadow Hand (Stance)
+A drow swordsage makes a successful strength draining strike against an elf ranger though you move and attack. As long as you end your turn in a spot that allows you to hide, your foes must make Spot and Listen checks as normal to discern your presence. Your movement and this maneuver’s attack have no effect on your Hide and Move Silently results. STRENGTH DRAINING STEP OF THE DANCING STRIKE MOTH Shadow Hand (Stance)
 
 Level: Swordsage 5
 
@@ -4771,8 +4761,6 @@ Duration: Stance
 You focus your inner reserve of ki energy to generate flowing shadows that lift you off the ground. You walk across the roughest ground, even water, with ease.
 
 While you are in this stance, you can walk up to 5 feet above the ground. Your speed becomes 20 feet while you are in this stance, and you cannot run. You ignore any terrain feature
-
-makes a successful strength draining strike against an elf ranger
 
 that fails to project more than 5 feet above the ground, such as difficult terrain, burning lava, water, and so forth. In addition, you ignore the standard penalties on Hide and Move Silently checks for moving quickly.
 
@@ -5841,7 +5829,7 @@ When you make an attack, your allies take heart in your example and fight with r
 
 a single melee attack. If your attack is successful, your allies gain a +4 morale bonus on attack rolls for 1 round against the creature you hit.
 
-A dwarven crusader
+A dwarven crusader initiates a flanking maneuver and confounds a feral minotaur
 
 LEADING THE CHARGE White Raven (Stance)
 
@@ -5860,8 +5848,6 @@ You fire the confidence and martial spirit of your allies, giving them the energ
 The White Raven discipline teaches that tactics,leadership,andplanningcanovercome an opponent’s superior individual abilities. This stance embodies that teaching, allowing you to spur your allies on to greater feats of martial skill.
 
 While you are in this stance, all allies who hear you and make a charge attack in the area gain a bonus on damage rolls equal to your initiator level.
-
-initiates a flanking maneuver and confounds a feral minotaur
 
 | LION’S ROAR | allies within range gain a +5 morale |
 | --- | --- |
@@ -6158,7 +6144,7 @@ Base
 | 4th | +3 | +4 | +4 | +1 | 0 | 0 |
 | 5th | +3 | +4 | +4 | +1 | 1 | 0 |
 
-Class Skills (2 + Int modifier per level): Balance, Climb, Handle Lore*, Move Silently, Spot, Survival. *New skill described on page 28.
+Class Skills (2 + Int modifier per level): Balance, Climb, Handle Animal, Hide, Jump, Knowledge (nature), Listen, Martial Lore*, Move Silently, Spot, Survival. *New skill described on page 28.
 
 or selecting the Martial Study feat enough times to meet the entry requirements. A few rogues also consider this class, because sneak attacks made with two weapons are especially deadly.
 
@@ -6192,7 +6178,7 @@ Superior two-weapon fighting, tiger claw synergy (stance) Pouncing strike, low-l
 
 Tiger claw synergy (strike)
 
-Rending claws, scent, shifting 3/day Animal, Hide, Jump, Knowledge (nature), Listen, Martial
+Rending claws, scent, shifting 3/day
 
 claw as a light off-hand weapon while wielding a weapon in your primary hand, but doing so incurs the normal penalties for fighting with two weapons.
 
@@ -6577,7 +6563,7 @@ Base
 | 4th | +3 | +4 | +1 | +1 | 0 | 0 |
 | 5th | +3 | +4 | +1 | +1 | 1 | 0 |
 
-Class Skills (2 + Int modifier per level): Balance, Concentration, Lore*, Spot. *New skill described on page 28.
+Class Skills (2 + Int modifier per level): Balance, Concentration, Craft, Intimidate, Knowledge (dungeoneering), Listen, Martial Lore*, Spot. *New skill described on page 28.
 
 checks as described above. However, if on their turn they attempt to leave the area of difficult terrain, they are affected by mountain fortress stance as normal, and squares that are no longer adjacent to you return to their natural state. If you move more than 5 feet in a round while using mountain fortress stance, the effect ends, and the ground immediately returns to normal.
 
@@ -6605,7 +6591,7 @@ Indomitable redoubt
 
 Stone curse, dragon’s tooth
 
-Awaken the stone dragon Craft, Intimidate, Knowledge (dungeoneering), Listen, Martial
+Awaken the stone dragon
 
 Dragon’s Tooth (Su): From 4th level on, as a standard action, you can cause a pillar of stone to erupt from the earth within 60 feet of you. The pillar occupies one square and is 5 or 10 feet tall (your choice). You can call forth a stone pillar only from natural, unworked earth or stone. A creature standing in the square must succeed on a Reflex save (DC 10 + 1/2 your character level + your Str modifier) or be knocked prone. You can dismiss a pillar you created as a standard action, but otherwise the pillar remains where you called it forth.
 
@@ -6748,7 +6734,7 @@ Table 5–4: The Eternal Blade Hit Die: d10
 | 9th | +9 | +6 | +3 | +3 | 1 | 1 |
 | 10th | +10 | +7 | +3 | +3 | 0 | 0 |
 
-Class Skills (2 + Int modifier per level): Climb, Concentration, Ride, Sense Motive, Tumble. *New skill described on page 28.
+Class Skills (2 + Int modifier per level): Climb, Concentration, Diplomacy, Handle Animal, Intimidate, Jump, Martial Lore*, Ride, Sense Motive, Tumble. *New skill described on page 28.
 
 mortal life. Each night when you enter trance, your blade guide enters your mind. In your dreams, the two of you spar and practice across a hundred different battlefields. You fight ogres, trolls, and other monsters that your guide creates from the ether of dreams. You practice maneuvers beyond your normal capacity. With each night that passes, you become more and more skilled in the fighting arts.
 
@@ -6779,8 +6765,6 @@ Stances Known Special
 | 0 | Tactical insight |
 | 0 | Eternal training 5/day |
 | 0 | Island in time |
-
-Diplomacy, Handle Animal, Intimidate, Jump, Martial Lore*,
 
 dodge. If you lose access to your blade guide, you lose this ability until your guide returns. You can use uncanny dodge or improved uncanny dodge even if you wear medium or heavy armor.
 
@@ -6960,7 +6944,7 @@ Attack Fort Ref Will Man. Man. Stances Level Bonus Save Save Save Known Readied 
 | 9th | +9 | +6 | +3 | +3 | 1 | 1 | 0 |
 | 10th | +10 | +7 | +3 | +3 | 0 | 0 | 0 |
 
-Class Skills (2 + Int modifier per level): Climb, Concentration, Ride, Sense Motive, Tumble. *New skill described on page 28.
+Class Skills (2 + Int modifier per level): Climb, Concentration, Diplomacy, Handle Animal, Intimidate, Jump, Martial Lore*, Ride, Sense Motive, Tumble. *New skill described on page 28.
 
 remember places you visited, people you knew, and things you did in lifetimes long past. You gain a +2 bonus on Knowledge checks, and you can attempt a Knowledge check even if you are untrained in the appropriate Knowledge skill. You also gain a +2 bonus on saving throws against death effects and fear effects.
 
@@ -6987,7 +6971,7 @@ Firebird stance, Jade — Phoenix master
 | Quickening strike | +1 level arcane spellcasting class |
 | — | +1 level arcane spellcasting class |
 
-Emerald immolation +1 level arcane spellcasting class Diplomacy, Handle Animal, Intimidate, Jump, Martial Lore*,
+Emerald immolation +1 level arcane spellcasting class
 
 While this ability is active, you gain resistance to fire 10, and your caster level when you cast any fire spell increases by 3. In addition, you can choose to expend an arcane spell slot when you activate the ability. If you do, you gain an aura that deals 1d6 points of damage per spell level to any creature within 10 feet (Reflex half, DC 14 + key spellcasting ability modifier). Half the damage dealt by the aura is fire, and the other half is raw arcane energy (untyped damage). The aura deals damage each round at the beginning of your turn. Once you activate this ability, the fiery aura lasts for 1 minute, after which time the effect ends and the normal effect of your stance resumes.
 
@@ -7166,20 +7150,9 @@ Table 5–6: The Master of Nine Hit Die: d8
 | 3rd | +2 | +1 | +1 | +3 | 2 | 1 |
 | 4th | +3 | +1 | +1 | +4 | 1 | 1 |
 | 5th | +3 | +1 | +1 | +4 | 2 | 1 |
+| Class Skills<br>(history), Knowledge (local), Martial Lore*, Sense Motive, Swim, Tumble. | (6 + Int |  | modifier | per level): | Balance, Climb, | Concentration, Craft, Diplomacy, Hide, Intimidate, Jump, Knowledge |
 
-Stances
-
-| Known | Special |
-| --- | --- |
-| 0 | — |
-| 1 | Dual stance |
-| 0 | Perfect form |
-| 1 | Counter stance |
-| 0 | Mastery of nine |
-
-Concentration,
-
-Class Skills (6 + Int modifier per level): Balance, Climb, (history), Knowledge (local), Martial Lore*, Sense Motive, Swim, *New skill described on page 28.
+*New skill described on page 28.
 
 Ninefold Way. You tend to show some small amount of pity for those who don’t see the whole picture and focus only on their one style, but you aren’t arrogant; you once stood in their place. You simply can’t wait for their vision to broaden. Perhaps you can help them.
 
@@ -7193,7 +7166,15 @@ Now, you are one of them. The insights that came with your training were unlike 
 
 From this point, you must maintain your edge. Keep advancing in the key skills of the nine disciplines as much
 
-Craft, Diplomacy, Hide, Intimidate, Jump, Knowledge Tumble.
+Stances
+
+| Known | Special |
+| --- | --- |
+| 0 | — |
+| 1 | Dual stance |
+| 0 | Perfect form |
+| 1 | Counter stance |
+| 0 | Mastery of nine |
 
 as possible. Your feat choices should reflect your amazing mastery of the Nine Ways. Many of the feats in this book might help you, and feats such as Martial Study allow you to further expand your maneuver selection.
 
@@ -7331,12 +7312,9 @@ Attack Fort Ref Will Man. Man. Stances Level Bonus Save Save Save Known Readied 
 | 8th | +8 | +2 | +2 | +6 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
 | 9th | +9 | +3 | +3 | +6 | 0 | 1 | 0 | Divine fury | +1 level divine spellcasting class |
 | 10th | +10 | +3 | +3 | +7 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
+| Class Skills<br>(history), Knowledge (local), Knowledge (religion), Martial Lore*, Profession, Ride, Sense Motive, Spellcraft. | (4 + | Int | modifier | per level): | Balance | , | Concentration, Craft, Diplomacy, Heal, Hide, Intimidate, Jump, Knowledge |  |  |
 
-Class Skills (4 + Int modifier per level): Balance, Concentration, Craft, Diplomacy, Heal, Hide, Intimidate, Jump, Knowledge
-
-Lore*,
-
-(history), Knowledge (local), Knowledge (religion), Martial *New skill described on page 28.
+*New skill described on page 28.
 
 level, you no longer take an armor check penalty on Hide checks. Your armor check penalty still applies to any other skills affected by armor check penalties.
 
@@ -7350,11 +7328,7 @@ Multiclass Note: A paladin who becomes a Ruby Knight vindicator can continue adv
 
 You are a dark knight who swoops in to help his church in its time of need. You have served within the hierarchy of Wee Jas’s faith, and you have won the right and privilege of determining for yourself how best to advance the Ruby Sorceress’s cause. You are, for the most part, an adventurer who is periodically asked to complete a specific mission that requires your brand of ruthlessness and stealth. You are the living symbol of the Ruby Sorceress’s wrath, and this role within the church gives you a somewhat sinister mystique. You have enough clout and prestige to decline a mission for any reason, but your zealous devotion almost always compels you to complete a task in whatever manner you deem most effective. You are a weapon of the church, to be wielded only in dire circumstances. Your conviction enables you to do the terrible deeds that other members of the church abhor or lack the skills to accomplish.
 
-Once the church determines that it needs your help, a high-ranking cleric uses a sending spell or similar device to secretly contact you and invite you to the temple or some
-
-Profession, Ride, Sense Motive, Spellcraft.
-
-secret location for a “situation briefing.” The mission in question usually requires a combination of subterfuge and martial prowess—two areas in which you excel. Sample missions include capturing a thief who has stolen relics from the church, spying on the activities of a troublesome cult, or assassinating a hard-to-reach adversary who has persistently antagonized the church or its members. If you have friends or associates with skills that might help you complete your quest, you can use them as the situation warrants—leaders of the Jasite faith trust you to use your best discretion regarding methods and tactics. Once you complete your mission, you are free to return to your regular life until you’re called upon again.
+Once the church determines that it needs your help, a high-ranking cleric uses a sending spell or similar device to secretly contact you and invite you to the temple or some secret location for a “situation briefing.” The mission in question usually requires a combination of subterfuge and martial prowess—two areas in which you excel. Sample missions include capturing a thief who has stolen relics from the church, spying on the activities of a troublesome cult, or assassinating a hard-to-reach adversary who has persistently antagonized the church or its members. If you have friends or associates with skills that might help you complete your quest, you can use them as the situation warrants—leaders of the Jasite faith trust you to use your best discretion regarding methods and tactics. Once you complete your mission, you are free to return to your regular life until you’re called upon again.
 
 When you commit to a mission, nothing stands between you and its completion. You are highly focused and disciplined, and no distraction except an assault on your church will deter you.
 
@@ -7498,7 +7472,9 @@ In the round after you use this ability, you can touch a creature as a standard 
 
 You cannot use both aspects of this ability on the same round, nor can you use the negative energy touch again in a round after you have already successfully used it. After you channel negative energy into a creature, you convert that energy into a positive energy charge that prevents you from using the negative energy aspect of this ability until the positive energy has been discharged.
 
-Table 5–8: The Shadow Sun Ninja Hit Die: d8 Base
+Table 5–8: The Shadow Sun Ninja Hit Die: d8
+
+Base
 
 | Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Maneuvers<br>Known | Maneuvers<br>Readied |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7513,17 +7489,7 @@ Table 5–8: The Shadow Sun Ninja Hit Die: d8 Base
 | 9th | +6 | +6 | +6 | +6 | 1 | 0 |
 | 10th | +7 | +7 | +7 | +7 | 0 | 1 |
 
-Stances Known 0 0 0 0 1 0 0 0 0 0
-
-Special Monk abilities, touch of the Shadow Sun Flame of the Shadow Sun — Light within darkness Darkness within light — Void of the Shadow Sun Child of shadow and light — Balance of light and dark
-
-Concentration,
-
-Class Skills (4 + Int modifier per level): Balance, Climb, Craft, Diplomacy, Escape Artist, Hide, Jump,
-
-(religion),
-
-Knowledge (arcana), Knowledge (the planes), Knowledge Sense Motive, Spot, Swim, and Tumble. *New skill described on page 28.
+Class Skills (4 + Int modifier per level): Balance, Climb, Concentration, Craft, Diplomacy, Escape Artist, Hide, Jump, Knowledge (arcana), Knowledge (the planes), Knowledge (religion), Listen, Martial Lore*, Move Silently, Perform, Profession, Sense Motive, Spot, Swim, and Tumble. *New skill described on page 28.
 
 Flame of the Shadow Sun (Su): Beginning at 2nd level, you can create a protective cloak of negative energy by using your ki. This cloak absorbs cold damage. You can then gather this energy, transform it, and unleash it as a searing attack.
 
@@ -7537,7 +7503,19 @@ Darkness within Light (Su): You know that while light cannot exist without darkn
 
 Starting at 5th level, you can close your eyes and willfully ignore any other senses that confer the ability to pinpoint the location of a creature (such as blindsense, blindsight, and scent). You become effectively blinded, but you gain a special benefit on attacks made against targets that are also blinded or effectively blinded. Against such foes, you ignore the drawbacks for fighting while blinded. Instead, you gain a +4 bonus on melee attack rolls and a +4 bonus on melee damage rolls against such enemies. In addition, if you have the Stunning Fist feat, blinded opponents take a –2 penalty on their saves to resist your stunning attacks.
 
-Listen, Martial Lore*, Move Silently, Perform, Profession,
+Stances Known Special
+
+| 0 | Monk abilities, touch of the Shadow Sun |
+| --- | --- |
+| 0 | Flame of the Shadow Sun |
+| 0 | — |
+| 0 | Light within darkness |
+| 1 | Darkness within light |
+| 0 | — |
+| 0 | Void of the Shadow Sun |
+| 0 | Child of shadow and light |
+| 0 | — |
+| 0 | Balance of light and dark |
 
 You suffer the penalties for being blinded and deafened until the start of your next turn. The blindness cannot be negated through any means, magical or mundane, until that time. You gain the benefit of this ability if you willingly turn off your sense of sight or if some effect, such as a blindness spell, robs you of your sight.
 

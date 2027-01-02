@@ -564,3 +564,37 @@ def test_a_repeated_header_with_one_right_half_is_not_split():
     # One stitched table - not two sections chasing the same right half.
     assert len(out) == 1, f"expected one table, got {len(out)}"
     assert out[0][1].table.ncols == 6
+
+
+def test_a_half_table_keeps_its_overrunning_row_with_one_crossing_line():
+    """PHB p31: the seam's lone crossing row is a row, not a spanning label.
+
+    The cleric's Table 3-6 is printed across the page gutter, so its right half
+    arrives as a block whose first data row is `undead 3 1+1 - - ...`: the tail
+    of `Turn or rebuke undead`, set past the column edge and one cell deeper
+    than every other row. The block used to reach the seam rule by accident -
+    the page's two footnote lines, which the rejoin now reads as notes, also
+    crossed the band, so the crossing count was 3. With the footnotes gone the
+    count is 1, and without the lone-crossing rule the `undead` row is folded
+    into the spell-level header and lost.
+    """
+    band = (226.0, 295.0)
+    body = 8.0
+    cols = [(295.6 + 20.0 * i, 302.6 + 20.0 * i) for i in range(10)]
+    lines = [_row_line([(t, *cols[i]) for i, t in enumerate(
+        ("0", "1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th"))], 499.6)]
+    over = [_w("undead", 258.1, 282.0, 509.9, body)]
+    over += [_w(t, *cols[i], 509.9, body) for i, t in enumerate(
+        ("3", "1+1", "\u2014", "\u2014", "\u2014", "\u2014", "\u2014",
+         "\u2014", "\u2014", "\u2014"))]
+    lines.append(Line(over))
+    for k, top in enumerate((519.7, 529.7, 539.7, 549.7), start=1):
+        lines.append(_row_line([(t, *cols[i]) for i, t in enumerate(
+            (str(k + 4), "2+1", "\u2014", "\u2014", "\u2014", "\u2014",
+             "\u2014", "\u2014", "\u2014", "\u2014"))], top))
+    res = find_aligned_tables(lines, body=body, band=band)
+    assert res, "the half-table must still be detected"
+    tb = res[0].table
+    assert tb.nrows == 6, f"{tb.nrows} rows: the overrunning row was folded into the header"
+    md = render_table(tb, lambda marker: None)
+    assert "undead 3" in md.splitlines()[2], f"the overrunning label must open its own row:\n{md}"

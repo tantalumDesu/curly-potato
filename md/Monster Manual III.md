@@ -48,7 +48,7 @@ A creature can use one of its secondary natural weapons (see the Glossary) when 
 
 The damage that each attack deals is noted parenthetically. Damage from an attack is always at least 1 point, even if a subtraction from a die roll reduces the result to 0 or lower.
 
-Who’s
+Who’s next?
 
 Full Attack This line shows all the physical attacks the creature makes when it uses a full-round action to make a full attack. It gives the number of attacks along with the weapon, attack bonus, and form of attack (melee or ranged). The first entry is for the creature’s primary weapon, with an attack bonus including modifications for size and Strength (for melee attacks) or Dexterity (for ranged attacks). A creature with the Weapon Finesse feat can use its Dexterity modifier on melee attacks.
 
@@ -58,9 +58,7 @@ The damage that each attack deals is noted parenthetically. Damage from an attac
 
 Unless otherwise noted, creatures using natural weapons deal double damage on critical hits.
 
-Manufactured Weapons: Creatures that use swords, bows, spears, and the like follow the same rules as characters do. The bonus for attacks with two-handed weapons is 1-1/2 times the creature’s Strength modifier (if it is a bonus), and next?
-
-is given first. Off-hand weapons add only 1/2 the Strength bonus and are given second in the parentheses.
+Manufactured Weapons: Creatures that use swords, bows, spears, and the like follow the same rules as characters do. The bonus for attacks with two-handed weapons is 1-1/2 times the creature’s Strength modifier (if it is a bonus), and is given first. Off-hand weapons add only 1/2 the Strength bonus and are given second in the parentheses.
 
 Space/Reach This line describes how much space the creature takes up on the battle grid and thereby needs to fight effectively, as well as how close it has to be to threaten an opponent. The number before the slash is the creature’s space, or how many feet one side of the creature occupies (see the Size entry in the Glossary for specifics). For example, a creature with a space of 15 feet occupies a 3-square-by-3-square space on the battle grid. The number after the slash is the creature’s natural reach. If the creature has exceptional reach due to a weapon, tentacle, or the like, the extended reach and its source are noted in parentheses at the end of the line.
 
@@ -3002,7 +3000,7 @@ Space/Reach: 10 ft./0 ft.
 
 Special Attacks: Distraction, Strength damage
 
-Special Qualities: Darkvision 60 ft., half damage slashing and piercing, incorporeal traits, swarm undead traits
+Special Qualities: Darkvision 60 ft., half damage slashing and piercing, incorporeal traits, swarm traits, undead traits
 
 Saves: Fort +4, Ref +8, Will +8
 
@@ -3032,7 +3030,7 @@ Ephemeral swarm
 
 Ephemeral swarms are the ghostly collections of many little creatures that suffered a common death. Just as when a spirit of a particular creature lingers on as a ghost, when many small creatures die a violent death, they may linger on as a vengeful ephemeral swarm. The undead 20, swarm is composed of the psychic agony and anguish of the newly departed.
 
-The physical appearance of the creatures in the swarm corresponds to what was killed. Thus, in an area where a plague killed all the cats, the ephemeral swarm will look like a pack of cats and kittens. If a fireball spell took out a rats’ nest, the ephemeral swarm would seem to be a ghostly from rat swarm. traits,
+The physical appearance of the creatures in the swarm corresponds to what was killed. Thus, in an area where a plague killed all the cats, the ephemeral swarm will look like a pack of cats and kittens. If a fireball spell took out a rats’ nest, the ephemeral swarm would seem to be a ghostly from rat swarm.
 
 ## COMBAT
 
@@ -4382,7 +4380,7 @@ A mud golem stands about 10 feet tall and weighs 600 pounds. Mud golems cannot s
 
 Combat A mud golem fights best from the bank of a river, lake, pool, or cistern, where it buries itself into the muck. Once an opponent comes by, it leaps out and tries to engulf the creature.
 
-Breath Weapon (Su): Spray of slippery mud; 15-foot cone, once every 1d3 rounds. This spray does no damage, but everyone in the area must make a DC 17 Reflex save or be blinded for 1d3 rounds. In addition, breath weapon leaves a very slippery mud residue, equivalent to a grease spell (Reflex DC 17). The mud remains slippery for 1 hour before it dries out. The save DCs are Constitution-based.
+Breath Weapon (Su): Spray of slippery mud; 15-foot cone, once every 1d3 rounds. This spray does no damage, but everyone in the area must make a DC 17 Reflex save or be blinded for 1d3 rounds. In addition, the breath weapon leaves a very slippery mud residue, equivalent to a grease spell (Reflex DC 17). The mud remains slippery for 1 hour before it dries out. The save DCs are Constitution-based.
 
 Engulf (Ex): A mud golem can try to wrap a Medium or 8, smaller creature in its body as a standard action. The mud golem attempts a grapple that does not provoke attacks of opportunity. If it wins the grapple check, it establishes a hold and slams the engulfed victim with a +4 bonus on the attack roll.
 
@@ -4404,7 +4402,7 @@ A mud golem’s body is made from special mud found in magically charged areas o
 
 The golem cost includes 1,000 gp for the construction of the body. Creating the body is a complex task that requires a DC 15 Craft (pottery) or a DC 15 Craft (sculpting) check.
 
-CL 14th; Craft Construct (see page 206), geas/ quest, limited wish, transmute Mud golem rock to mud, caster must be at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP. the
+CL 14th; Craft Construct (see page 206), geas/ quest, limited wish, transmute Mud golem rock to mud, caster must be at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP.
 
 ## PRISMATIC GOLEM
 
@@ -5843,6 +5841,8 @@ A 15-foot-tall obelisklike pillar of utter blackness creeps toward you. Its dark
 
 A living blasphemy remains as evidence of dark deeds done in the name of evil. Once simply a blasphemy spell cast by an evil cleric, the living blasphemy now has a terrible life of its own. It has no purpose in life and seeks only the destruction of other creatures it encounters.
 
+Living blasphemy
+
 Combat A living blasphemy attacks by slamming into prey with its body or engulfing foes.
 
 Blasphemy (Su): A nonevil creature hit by a living blasphemy’s slam attack or engulfed by the ooze suffers certain effects depending on how many Hit Dice it has, as shown in the table below.
@@ -5870,10 +5870,6 @@ Living Dictum
 A smooth, gray cube of ooze glides directly toward you. Fifteen feet wide on each side, its perfect angles belie its jellylike form.
 
 Alivingdictumhasthesamestatistics and abilities as a living blasphemy, but it has the lawful descriptor instead of the evil descriptor, and its spell effect ability affects nonlawful creatures.
-
-blasphemy
-
-Living
 
 | Target’s HD | Effect |
 | --- | --- |
@@ -10493,7 +10489,7 @@ Skills: A greater ssvaklor has a +8 racial bonus on any Swim check to perform so
 
 ## SSVAKLORS IN EBERRON
 
-As the Inspired tightened their grip on Sarlona, yuan-ti natives of that continent fled from their
+As the Inspired tightened their grip on Sarlona, the yuan-ti natives of that continent fled from their cities in
 
 Riedra, plying the Dragonreach in skiffs and taking refuge on Argonnessen. The yuan-ti migration did not sit well with many of Argonnessen’s dragons, but a handful of wyrms saw the immigrants as signs of an unfolding prophecy and offered them sanctuary. The yuan-ti forged good relations with these dragons, and that unlikely union gave rise to the first ssvaklors. However, the yuan-ti were unable to settle Argonnessen in large numbers. The dragons banished many of them to Xen’drik, where they became corrupt and hateful.
 
@@ -10503,7 +10499,7 @@ Greater ssvaklors continue to thrive on Argonnessen, guarding dragon observatori
 
 ## SSVAKLORS IN FAERÛN
 
-Ssvaklors are found wherever yuan-ti dwell, particularly in the serpent Ssvaklor kingdom of Najara. Dmetrio Extaminos, a pureblood yuan-ti who stands to rule the city of Hlondeth after his mother’s passing, secretly leads the Hlondethan cell of the Cult of the Dragon. Using his contacts within the Cult, Dmetrio has acquired several black dragon eggs and now seeks the means to transform them into ssvaklors. Rivals in the Cult of Tiamat have learned of Dmetrio’s plans and are plotting to recover the eggs. the cities in
+Ssvaklors are found wherever yuan-ti dwell, particularly in the serpent Ssvaklor kingdom of Najara. Dmetrio Extaminos, a pureblood yuan-ti who stands to rule the city of Hlondeth after his mother’s passing, secretly leads the Hlondethan cell of the Cult of the Dragon. Using his contacts within the Cult, Dmetrio has acquired several black dragon eggs and now seeks the means to transform them into ssvaklors. Rivals in the Cult of Tiamat have learned of Dmetrio’s plans and are plotting to recover the eggs.
 
 PSIONIC SSVAKLORS If you are using the Expanded Psionics Handbook and running a psionic campaign, ssvaklors gain the psionic subtype, have power resistance 18 instead of spell resistance, and gain psilike abilities.
 
@@ -14132,10 +14128,10 @@ Creature Sizes
 | Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
 | Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 | – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
 | Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+) | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 | Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
-- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
+- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular animal. A creature made of stone will weigh considerably more. A gaseous creature will weigh much less.
 
 page 175 of the Player’s Handbook). The range of the spread is measured from the creature using the sonic attack. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect. Stopping one’s ears ahead of time allows opponents to avoid having to make saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage). Stopping one’s ears is a full-round action and requires wax or other soundproof material to stuff into the ears.
 
@@ -14308,11 +14304,7 @@ Traits: A yugoloth possesses the following traits (unless otherwise noted in a c
 
 —Telepathy.
 
-# RANKED
-
-# MONSTERS
-
-BY CHALLENGE RATINGS
+# MONSTERS RANKED BY CHALLENGE RATINGS
 
 | Changeling .......................... 1/2 | Glitterfire (living spell)...........6 | Astral stalker | .........................12 |  |  | Omnimental |  | .........................15 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14428,9 +14420,7 @@ Witchknife captain..................7 Armand....................................
 | Elemental, storm, Large.........6 | Skindancer ...........................11 |
 | Glaistig ....................................6 | Woodling druid .....................11 |
 
-# Manual
-
-# Monster
+# Monster Manual III Errata
 
 When the text within a product contradicts itself, our general policy is that the primary source (actual rules text) is correct and any secondary reference (such as in a monster’s statistics block) is incorrect. Exceptions to the rule will be called out specifically. Updates are called out via shaded text like this.
 
@@ -14498,9 +14488,7 @@ Full Attack: 2 tentacles +6 melee (1d8+2) and 2 claws +1 melee (1d6+1)
 
 Monster Manual III Errata
 
-©2006 Wizards of the Coast, Inc., a
-
-# III Errata
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 ### Page 22: Cadaver Collector
 
@@ -14560,7 +14548,7 @@ Changes to the stat block for the dracotaur:
 
 Feats: Iron Will, Power Attack
 
-07/12/2006 subsidiary of Hasbro, Inc. All rights reserved.
+07/12/2006
 
 Under Dracotaurs as Characters, the dracotaur’s bonus to Constitution should be +6, not +4.
 
@@ -14628,7 +14616,9 @@ Alignment: Usually neutral evil The eldritch giant confessor has the following t
 
 Monster Manual III Errata
 
-©2006 Wizards of the Coast, Inc., a detect magic spells with detect poison spells. The inflict wounds spells have a +41 melee touch attack bonus, not +32 as indicated. The mass inflict light wounds spell does not require a melee touch attack.
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
+detect magic spells with detect poison spells. The inflict wounds spells have a +41 melee touch attack bonus, not +32 as indicated. The mass inflict light wounds spell does not require a melee touch attack.
 
 ### Pages 58–59: Giant, Sand
 
@@ -14682,7 +14672,7 @@ Full Attack: 2 slams +21 melee (2d8+6 plus 2d6 acid)
 
 Remove polymorph any object from the list of spells required to create the golem.
 
-07/12/2006 subsidiary of Hasbro, Inc. All rights reserved.
+07/12/2006
 
 ### Page 69: Golem, Hangman
 
@@ -14752,6 +14742,8 @@ The harssaf’s sand pulse ability has a DC of 16, not 15 as indicated in the ab
 
 Monster Manual III Errata
 
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
 In the second paragraph of the creature’s sickening aura ability, the first sentence should read as follows: Undead and constructs are immune to this aura.
 
 ### Page 85: Justicator
@@ -14801,10 +14793,6 @@ Special Attacks: Spells, spell-like abilities, turn undead 8/day (+1, 2d6+7, 6th
 Saves: Fort +15, Ref +4, Will +13 The lumi crusader has the following typical cleric spells prepared: 5/6/5/4. The save DC is 15 + spell level, not 13 + spell level. Give the crusader a second divine favor spell.
 
 07/12/2006
-
-subsidiary
-
-©2006 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 ### Page 101: Mastadon
 
@@ -14864,6 +14852,8 @@ Initiative: +1
 
 Monster Manual III Errata
 
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
 Attack: Bastard sword +18 melee (2d8+9/17–20) or shield bash +17 melee (1d8+4) or lance +17 melee (2d6+13/x3) or rock +10 ranged (2d6+9)
 
 Full Attack: Bastard sword +14/+9 melee (2d8+9/17– 20) and shield bash +13 melee (1d8+4) or lance +17/+12 melee (2d6+13/x3) or rock +10 ranged (2d6+9)
@@ -14915,10 +14905,6 @@ Full Attack: +1 greatclub +15/+10/+5 melee (2d8+17/19–20) and bite +9 melee (1
 - +10 Strength, +12 Constitution, –4 Intelligence, +4 Wisdom.
 
 07/12/2006
-
-subsidiary
-
-©2006 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 - Racial Skills: A quaraphon’s aberration levels give it skill points equal to 12 x (2 + Int modifier, minimum 1). Its class skills are Intimidate, Listen, Spot, and Survival.
 - Natural Weapons: Bite (1d6) and 2 hooves (1d6).
@@ -14976,6 +14962,8 @@ Full Attack: Bite +8 melee (2d6+7) or vile spew +5 ranged touch (see text)
 Changes to the stat block for the salt mummy:
 
 Monster Manual III Errata
+
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 Hit Dice: 12d12 plus 36 (114 hp)
 
@@ -15037,10 +15025,6 @@ Attack: +2 adamantine blade +21 melee (2d8+11/18– 20/x3)
 
 07/12/2006
 
-subsidiary
-
-©2006 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
-
 Full Attack: 4 +2 adamantine blades +21 melee (2d8+11/18–20/x3)
 
 ### Page 165: Splinterwaif
@@ -15101,6 +15085,8 @@ Changes to the stat block for the war troll:
 
 Monster Manual III Errata
 
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
 Hit Dice: 12d8+108 (162 hp)
 
 Base Attack/Grapple: +12/+26
@@ -15156,10 +15142,6 @@ Feats: Ability Focus (command), Great Fortitude, Improved Initiative, Iron Will,
 Additions to the stat block for the woodling monitor lizard:
 
 07/12/2006
-
-subsidiary
-
-©2006 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 Treasure: None
 
@@ -15217,13 +15199,11 @@ Make the following changes.
 
 Monster Manual III Errata
 
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
+
 Delete sentence 2. Add the following text to the body of the ability description: A true seeing spell or ability reveals the creature’s natural form. A creature using change shape reverts to its natural form when killed, but separated body parts retain their shape. A creature cannot use change shape to take the form of a creature with a template. Replace Line 2 of the changes with the following text: —The creature loses the natural weapons and movement modes of its original form, as well as any extraordinary special attacks of its original form not derived from class levels (such as the barbarian’s rage class feature). Replace Line 6 of the changes with the following text: —The creature retains its HD, hit points, base attack bonus, and base save bonuses. Add the following text to the end of the entry. —Any gear worn or carried by the creature that can’t be worn or carried in its new form instead falls to the ground in its space. If the creature changes size, any gear it wears or carries that can be worn or carried in its new form changes size to match the new size. (Nonhumanoid-shaped creatures can’t wear armor designed for humanoid-shaped creatures, and viceversa.) Gear returns to normal size if dropped.
 
 07/12/2006
-
-subsidiary
-
-©2006 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 ---
 

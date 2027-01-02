@@ -410,7 +410,9 @@ Possessions: +1 studded leather, +1 rapier, 4 daggers, masterwork thieves’ too
 
 ### THE REDEEMED VILLAIN
 
-The redeemed villain, as the phrase suggests, was once evil or at least a self-interested neutral. Somehow—through the direct action of an exalted character working for her conversion, or as a result of circumstances and events—she turned from her old ways and adopted a good alignment. Perhaps she started off doing good deeds for selfish reasons. Even done for the wrong reasons, good deeds improve the person doing them, and eventually she began doing them for their own sake, finally becoming among the most virtuous of heroes. More than any other heroic type, the redeemed villain is sympathetic to those who still live in their evil ways, and willing to work toward their redemption as well as her own continuing improvement. She might still carry a load of guilt for her past misdeeds and actively seek forgiveness, or she might quickly grow angry with anyone who would dare hold her past against her. She is often more rough around the edges than char- More than lains, foiling their vile schemes and hoping to guide them to change their ways.
+The redeemed villain, as the phrase suggests, was once evil or at least a self-interested neutral. Somehow—through the direct action of an exalted character working for her conversion, or as a result of circumstances and events—she turned from her old ways and adopted a good alignment. Perhaps she started off doing good deeds for selfish reasons. Even done for the wrong reasons, good deeds improve the person doing them, and eventually she began doing them for their own sake, finally becoming among the most virtuous of heroes. More than any other heroic type, the redeemed villain is sympathetic to those who still live in their evil ways, and willing to work toward their redemption as well as her own continuing improvement. She might still carry a load of guilt for her past misdeeds and actively seek forgiveness, or she might quickly grow angry with anyone who would dare hold her past against her. She is often more rough around the edges than char- More than villain understands that no acters who were good all their lives, but is no less soul is beyond dedicated to exalted deeds now.
+
+On adventures, the redeemed villain shows the most interest in spreading the good news she has experienced, offering redemption to other villains but fighting fiercely when her attempts are met with violence. Some are much like righteous crusaders, smiting evil monsters wherever they are found, while others focus their attention primarily on humanoid villains, foiling their vile schemes and hoping to guide them to change their ways.
 
 Sample Redeemed Villain Thaqualm is an extraordinary redeemed villain: a mind flayer who has joined the cause of good. Living deep underground on the outskirts of a mind flayer city, Thaqualm was a victim of a small-scale slave rebellion: Her duergar thralls broke free of her mental control and forced her into three years of wretched servitude, her mental powers suppressed and her body at the verge of starvation. Finally, she was liberated—by an adventuring party from the surface who killed her duergar masters but spared the pathetic illithid, showing her kindness unlike anything she had ever experienced before. Eventually, she joined the adventurers and traveled with them for two years. She joined a monastic order, and has now retired to a life of contemplation. She has sworn a vow of nonviolence and works hard to redeem any evil humanoids she may encounter, hoping to set them on the same course that has proven so rewarding for her.
 
@@ -418,15 +420,7 @@ Thaqualm: Female mind flayer monk 8; CR 16; Medium aberration; HD 8d8+16 plus 8d
 
 *New feat described in Chapter 4 of this book.
 
-Extract (Ex): If Thaqualm begins her turn with all four tentacles attached and wins a grapple check, she autoanyone, a redeemed matically extracts the opponent’s brain, instantly
-
-understands
-
-villain acters who were good all their lives, but is no less soul is beyond dedicated to exalted deeds now.
-
-On adventures, the redeemed villain shows the most interest in spreading the good news she has experienced, offering redemption to other villains but fighting fiercely when her attempts are met with violence. Some are much like righteous crusaders, smiting evil monsters wherever they are found, while others focus their attention primarily on humanoid vil-
-
-that no salvation. killing that creature. This power is useless against constructs, elementals, oozes, plants, and undead. Extraction is not instantly fatal to foes with multiple heads, such as ettins and hydras.
+Extract (Ex): If Thaqualm begins her turn with all four tentacles attached and wins a grapple check, she autoanyone, a redeemed matically extracts the opponent’s brain, instantly salvation. killing that creature. This power is useless against constructs, elementals, oozes, plants, and undead. Extraction is not instantly fatal to foes with multiple heads, such as ettins and hydras.
 
 Improved Grab (Ex): To use this ability, Thaqualm must hit a Small, Medium, or Large creature with her tentacle attack. She can then attempt to start a grapple as a free action without provoking an attack of opportunity. If she wins the grapple check, she establishes a hold and attaches the tentacle to the oppo-
 
@@ -1043,8 +1037,6 @@ Poison and disease are generally the tools of evil monsters and characters, impl
 | 2 | ×2 — | 8 lb. | Bludgeoning |
 |  | — 10 ft. | 3 lb. | — |
 
-half as much, and a Large weapon weighs twice as much.
-
 Table 3–2: Ravages
 
 1d4 Str 500 gp
@@ -1401,8 +1393,6 @@ Benefit: You receive a +4 exalted bonus on wild empathy checks to sway the attit
 
 Adds good descriptor to spell; neutral creatures take half damage, good creatures take no damage
 
-time you take the feat, it applies to a new favored enemy.
-
 ### CELESTIAL FAMILIAR [EXALTED]
 
 As long as you are able to acquire a new familiar, you may receive a celestial as a familiar.
@@ -1541,6 +1531,8 @@ Benefit: The saving throw DC of your Stunning Fist increases by 2 when you use i
 
 Special: A fighter may select Fist of the Heavens as one of his fighter bonus feats.
 
+A cleric immolates vampires with Exalted Turning.
+
 ### GIFT OF FAITH [EXALTED]
 
 You have an unusual capacity to trust in divine providence working all things for the good.
@@ -1562,10 +1554,6 @@ This shared divine grace lasts for one day or until you revoke it (as a free act
 ### HANDS OF A HEALER [EXALTED]
 
 You can heal more damage than normal by laying on hands.
-
-vampires
-
-A cleric immolates with Exalted Turning.
 
 Prerequisites: Cha 13, lay on hands class ability.
 
@@ -2197,11 +2185,7 @@ Valarian’s beloved choose their spells from the following list: 1st level: cal
 
 longstrider, pass without trace, speak with animals, summon ally I.
 
-2nd level: barkskin, cure moderate wounds, eagle’s splendor, pain*, hold animal, lesser restoration, owl’s wisdom, remove nature’s and rogues rarely have the interest or discipline to follow the demanding contemplative path of the celestial mystic. ease Celestial mystics are often loners, poring over cryptic manu- *, scripts and practicing their meditative techniques. However,
-
-addiction
-
-shield other, summon nature’s ally II, zone of truth. 3rd level: cure serious wounds, darkvision, discern lies, ease*, neutralize poison, remove disease, summon nature’s water walk.
+2nd level: barkskin, cure moderate wounds, eagle’s splendor, pain*, hold animal, lesser restoration, owl’s wisdom, remove addiction shield other, summon nature’s ally II, zone of truth. 3rd level: cure serious wounds, darkvision, discern lies, ease*, neutralize poison, remove disease, summon nature’s water walk.
 
 4th level: blinding beauty*, commune with nature, cure critical wounds, dispel evil, freedom of movement, nondetection, restoration, spear of Valarian*, summon nature’s ally IV.
 
@@ -2211,7 +2195,7 @@ shield other, summon nature’s ally II, zone of truth. 3rd level: cure serious 
 
 The mysteries of the seventh mounting heaven, the celestial layer of Chronias, are unplumbed even by the archons who inhabit Celestia’s lower layers. Tales say that those who enter have their inherent goodness magnified until their essence joins with Celestia itself. From their homes and studies on the Material Plane, celestial mystics strive to attain this ultimate unity with the perfect good. By contemplating the mystery of the Illuminated Heaven, they believe that they become more pure, more good, and more perfect. As they improve themselves, they become suited—after long effort and much meditation—to ascend to the seventh heaven and find what they describe as simultaneously a perfect extinction and a perfect immortality, a oneness with the highest good in all the planes.
 
-The path of the celestial mystic is esoteric and mysterious, and appeals most commonly to wizards and other characters with an academic interest in the planes, particularly the upper planes, their denizens, and the fabric of reality itself. A Clerics, sorcerers, and monks are often drawn to the class as well. Barbarians, druids, fighters, rangers, Table 5–4: The Celestial Mystic they have a strong ethic of involvement in the world even as heart’s they seek to transform it, and strive to live out their increasing ally III, goodness by helping the weak and helpless. Thus, they are often found as part of adventuring groups (made up of similarly high-minded individuals) or otherwise actively involved in fighting evil or promoting good.
+The path of the celestial mystic is esoteric and mysterious, and appeals most commonly to wizards and other characters with an academic interest in the planes, particularly the upper planes, their denizens, and the fabric of reality itself. A Clerics, sorcerers, and monks are often drawn to the class as well. Barbarians, druids, fighters, rangers, Table 5–4: The Celestial Mystic nature’s
 
 |  | Base | Fort | Ref | Will |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2226,6 +2210,16 @@ The path of the celestial mystic is esoteric and mysterious, and appeals most co
 | 8th | +4 | +2 | +2 | +6 | Blessing of the Platinum Heaven | +1 level of existing class |
 | 9th | +4 | +3 | +3 | +6 | Blessing of the Glittering Heaven | +1 level of existing class |
 | 10th | +5 | +3 | +3 | +7 | Blessing of the Illuminated Heaven | +1 level of existing class |
+
+ease Celestial mystics are often loners, poring over cryptic manu- *,
+
+heart’s ally III,
+
+celestial mystic weapon or armor.
+
+and rogues rarely have the interest or discipline to follow the demanding contemplative path of the celestial mystic.
+
+scripts and practicing their meditative techniques. However, they have a strong ethic of involvement in the world even as they seek to transform it, and strive to live out their increasing goodness by helping the weak and helpless. Thus, they are often found as part of adventuring groups (made up of similarly high-minded individuals) or otherwise actively involved in fighting evil or promoting good.
 
 Hit Die: d4.
 
@@ -2251,7 +2245,7 @@ Each Level: 4 + Int modifier.
 
 All of the following are class features of the celestial mystic prestige class.
 
-Weapon and Armor Proficiency: Celestial mystics gain no proficiency with any celestial mystic weapon or armor.
+Weapon and Armor Proficiency: Celestial mystics gain no proficiency with any
 
 Blessing of the Silver Heaven (Su): A 1st-level celestial mystic gains electricity resistance 10 and a +2 sacred bonus on
 
@@ -2405,6 +2399,16 @@ Shield of Faith (Sp): A defender of Sealtiel can use shield of faith, as the spe
 
 Magic Circle (Su): A defender of Sealtiel who is 2nd level or higher is constantly surrounded by an effect that duplicates the magic circle against evil spell as cast by a cleric of his defender level.
 
+An emissary of Barachiel
+
+Shield Other (Sp): A 2nd-level defender of Sealtiel can use shield other, as the spell, once per day. His effective caster level is his defender level.
+
+Blood of the Martyr (Sp): A 4th-level defender of Sealtiel can use blood of the martyr*, as the spell, once per day. His effective caster level is his defender level.
+
+Protective Aura (Sp): A 6th-level defender of Sealtiel can use protective aura, as the spell, once per day. The effect overlaps (does not stack with) his constant magic circle against evil. His effective caster level is his defender level.
+
+At 10th level, a defender can use this ability three times per day.
+
 Glory of the Martyr (Sp): An 8th-level defender of Sealtiel can use glory of the martyr*, as the spell, once per day. His effective caster level is his defender level.
 
 *New spell described in Chapter 6 of this book.
@@ -2431,21 +2435,7 @@ Feats: Servant of the Heavens, Words of Creation.
 
 ### CLASS SKILLS
 
-The emissary of Barachiel’s class skills (and the
-
-emissary
-
-An
-
-Shield Other (Sp): A 2nd-level defender of Sealtiel can use shield other, as the spell, once per day. His effective caster level is his defender level.
-
-Blood of the Martyr (Sp): A 4th-level defender of Sealtiel can use blood of the martyr*, as the spell, once per day. His effective caster level is his defender level.
-
-Protective Aura (Sp): A 6th-level defender of Sealtiel can use protective aura, as the spell, once per day. The effect overlaps (does not stack with) his constant magic circle against evil. His effective caster level is his defender level.
-
-At 10th level, a defender can use this ability three times per day.
-
-of Barachiel key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Gather Information (Cha), Knowledge (all skills, taken individually) (Int), Listen (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Speak Language, Spellcraft (Int), and Use Magic Device (Cha). See Chapter 4 of the Player’s Handbook for skill descriptions.
+The emissary of Barachiel’s class skills (and the key ability for each skill) are Concentration (Con), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Gather Information (Cha), Knowledge (all skills, taken individually) (Int), Listen (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Speak Language, Spellcraft (Int), and Use Magic Device (Cha). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
 Skill Points at Each Level: 4 + Int modifier.
 
@@ -2545,7 +2535,7 @@ Emissaries of Barachiel choose their spells from the following list:
 
 3rd Level: charm monster, clairaudience/clairvoyance, cure serious wounds, daylight, deep slumber, dispel magic, good hope, haste, lesser geas, refreshment*, remove curse, scrying, see invisibility.
 
-4th Level: atonement, break enchantment, cure critical wounds, dream, heaven’s trumpet*, heroic valor*, An hold monster, sending.
+4th Level: atonement, break enchantment, cure critical wounds, dream, heaven’s trumpet*, heroic valor*, An exalted arcanist hold monster, sending.
 
 *New spell described in Chapter 6 of this book.
 
@@ -2581,7 +2571,7 @@ Skill Points at Each Level: 4 + Int modifier.
 
 ### CLASS FEATURES
 
-All of the following are class features of the exalted arcanist prestige exalted arcanist class.
+All of the following are class features of the exalted arcanist prestige class.
 
 Weapon and Armor Proficiency: Exalted arcanists gain no proficiency with any weapon or armor.
 
@@ -2756,19 +2746,13 @@ Uncanny Dodge (Ex): At 3rd level, an initiate of Pistis Sophia can react to dang
 
 Electricity Resistance (Ex): As she advances in her celestial disciplines, an initiate of Pistis Sophia grows to share the natural immunity to electricity possessed by the archons. She gains electricity resistance 5 at 4th level, and electricity resistance 10 at 7th level.
 
-Sacred Vow: At 4th level, and again at 7th level and level, an initiate of Pistis Sophia gains a bonus feat selected the following list: ability Improved Uncanny Dodge (Ex): At 6th level, an initiate of Pistis Sophia cannot be flanked except by a rogue at least 4 levels higher than her character level.
+Sacred Vow: At 4th level, and again at 7th level and level, an initiate of Pistis Sophia gains a bonus feat selected the following list:
 
-Improved Evasion (Ex): At 9th level, an initiate of Pistis Sophia takes no damage on a successful saving throw against attacks that allow a Reflex save for half damage, and she only takes half damage on a failed save.
-
-Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, a 9th level initiate of Pistis Sophia takes no damage if she makes a successful saving throw and half damage if the saving throw 10th fails. from Celestial Transformation (Ex): When she reaches 10th level, an initiate of Pistis Sophia transcends her mortal origins and becomes a creature of the heavens. Her type changes to out-
-
-Nonviolence,
-
-Vow of Abstinence, Vow of Chastity, Vow of Vow of Obedience, Vow of Poverty, or Vow of Purity.
+Vow of Abstinence, Vow of Chastity, Vow of Nonviolence, Vow of Obedience, Vow of Poverty, or Vow of Purity.
 
 A lion of Talisid
 
-Table 5–12: The Lion of Talisid sider (native), and she gains damage reduction 10/unholy.
+Table 5–12: The Lion of Talisid ability Improved Uncanny Dodge (Ex): At 6th level, an initiate of Pistis Sophia cannot be flanked except by a rogue at least 4 levels higher than her character level.
 
 |  | Base | Fort | Ref | Will |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,6 +2767,10 @@ Table 5–12: The Lion of Talisid sider (native), and she gains damage reduction
 | 8th | +6 | +6 | +2 | +6 | Wild shape (4/day) | +1 level of existing class |
 | 9th | +6 | +6 | +3 | +6 | Wild shape (Tiny) | +1 level of existing class |
 | 10th | +7 | +7 | +3 | +7 | Leonal’s roar | +1 level of existing class |
+
+Improved Evasion (Ex): At 9th level, an initiate of Pistis Sophia takes no damage on a successful saving throw against attacks that allow a Reflex save for half damage, and she only takes half damage on a failed save.
+
+Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, a 9th level initiate of Pistis Sophia takes no damage if she makes a successful saving throw and half damage if the saving throw 10th fails. from Celestial Transformation (Ex): When she reaches 10th level, an initiate of Pistis Sophia transcends her mortal origins and becomes a creature of the heavens. Her type changes to outsider (native), and she gains damage reduction 10/unholy.
 
 # LION OF TALISID
 
@@ -7005,7 +6993,7 @@ A single creature can have no more tures do not completely ignore other than fiv
 
 Material Components: One 500-gp gem grant the mount a fly speed of 60 feet, Saving Throw: Will negates
 
-| for each warding gem created. | with good<br>is slowed as normal |
+| for each warding gem created. | with good<br>is slowed as normal for weight carried, |
 | --- | --- |
 | Winged Mount | barding worn, and |
 | Transmutation | tors. |
@@ -7015,7 +7003,9 @@ Material Components: One 500-gp gem grant the mount a fly speed of 60 feet, Savi
 
 maneuverability.
 
-The mount for weight carried, environmental fac-
+The mount
+
+environmental fac-
 
 Spell Resistance: No
 
@@ -7140,7 +7130,7 @@ Exalted heroes and defenders of the Upper Planes alike need great weapons to tri
 
 Bow of the Solars: This Large +2 composite longbow (+4 Str bonus) turns any arrow it fires into a slaying arrow targeting any creature type the wielder chooses.
 
-Celestial
+Celestial blade
 
 Nightblade of Arvandor
 
@@ -7161,8 +7151,6 @@ Strong transmutation; CL 14th; Craft Magic Arms and Armor, disrupting weapon; Pr
 Dart of the Phoenix: This red and gold +1 returning dart has a tail made of phoenix feathers. Throwing the dart requires a sacrifice of 1d4 points of temporary Strength damage. However, any creature struck by the dart, regardless of whether it takes damage, must succeed on a DC 20 Fortitude save or be instantly slain and reduced to a small pile of ashes. If the save succeeds, the creature takes 13d6 points of fire damage instead. If a creature makes its saving throw but is slain by the damage, it is reduced to a pile of ashes as well.
 
 Any creature reduced to ashes by the dart reforms after 2d6 rounds, appearing in the exact spot where it died and in whatever state it was before being incinerated. Although damage
-
-blade
 
 Heavenly burst longbow
 
@@ -7501,9 +7489,7 @@ As the PCs advance in levels, they might find themselves entangled in the plots 
 
 In a high-level or epic-level campaign, a player character can effectively become a celestial paragon. Channel celestial paragon is an epic spell, available to epic-level spellcasters (as detailed in the Epic Level Handbook). Epic-level characters might research and use this spell if they need to
 
-Qualities
-
-Table 7–1: Channel Celestial Paragon Conferred
+Table 7–1: Channel Celestial Paragon Conferred Qualities
 
 | Channeled<br>Paragon | Str | ––Conferred<br>Dex | Con | Ability<br>Int | Scores––<br>Wis | Cha | Natural<br>AC Bonus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7575,7 +7561,7 @@ Dismissible by caster (+2 DC), up to five additional targets (+50 DC). Mitigatin
 |  |  | and silver |  |  |
 | +9 | +9 | 15/evil | 36 | Slow 3/day (Sp) |
 |  |  | and silver |  |  |
-| +12<br>are usable once per day unless stated otherwise. Spell-like and | +10 | 30/evil | 45 | Discern location at will<br>(Sp) |
+| +12 | +10 | 30/evil | 45 | Discern location at will<br>(Sp) |
 
 ing a 9th-level spell slot (–17 DC), channeling rather than summoning (ad hoc –20 DC), major artifact required as focus (ad hoc –20 DC).
 
@@ -8279,7 +8265,7 @@ Armor Class: 52 (–1 size, +6
 
 Evansheer,
 
-automatically successful champion (so every threat is a critical hit). Furthermore, her weapon is considered holy (if it isn’t already) and deals +2d6 points of holy damage against evil creatures. This additional damage does not stack with the benefit of the Sanctify Martial Strike feat, but it stacks with the additional holy damage Evansheer deals from the smite.
+automatically successful champion of Raziel (so every threat is a critical hit). Furthermore, her weapon is considered holy (if it isn’t already) and deals +2d6 points of holy damage against evil creatures. This additional damage does not stack with the benefit of the Sanctify Martial Strike feat, but it stacks with the additional holy damage Evansheer deals from the smite.
 
 Spell-Like Abilities: At will—aid, continual flame, detect evil, discern lies (DC 19), dispel evil (DC 20), dispel magic, holy aura (DC 23), holy smite (DC 19), holy word (DC 22), invisibility (self only), plane shift (DC 22), polymorph (self only), remove curse (DC 18), remove disease (DC 18), remove fear (DC 16); 7/day—cure light wounds (DC 16), see invisibility; 1/day—blade barrier (DC 21), heal (DC 21). Caster level 12th. The save DCs are Charismabased.
 
@@ -8289,7 +8275,7 @@ Protective Aura (Su): Against attacks made or effects created by evil creatures,
 
 Uncanny Dodge (Ex): Evansheer can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to Armor Class even when caught flat-footed.
 
-Dex, +16 natural, +10 deflecof Raziel tion, +11 insight), touch 36, flat-footed 46
+Dex, +16 natural, +10 deflection, +11 insight), touch 36, flat-footed 46
 
 Base Attack/Grapple: +38/+52
 
@@ -8441,7 +8427,7 @@ Zaphkiel (ZAF-kee-ehl) presides over the seventh layer of Celestia, the Illumina
 
 Zaphkiel watches over all of Celestia, sending advice and providing wise counsel to the other members of Hebdomad regarding their dealings with mortals and other celestial beings. Zaphkiel also protects and nurtures the innocent spirits of stillborn babies and sacrificed children.
 
-Zaphkiel, Although Zaphkiel clearly has some interest in advancing less-perfect beings, Zaphkiel’s true goals remain inscrutable. Only the gods and the other Hebdomad members have actually seen Zaphkiel. All other beings who have encountered or perceived the archon have either perished for their folly or achieved such a state of goodness that their essences have joined with Celestia itself.
+Zaphkiel, the Watcher Although Zaphkiel clearly has some interest in advancing less-perfect beings, Zaphkiel’s true goals remain inscrutable. Only the gods and the other Hebdomad members have actually seen Zaphkiel. All other beings who have encountered or perceived the archon have either perished for their folly or achieved such a state of goodness that their essences have joined with Celestia itself.
 
 Combat Zaphkiel does not wield weapons or wear armor, relying on his holy touch and emanations (see below) to quell evil foes.
 
@@ -8455,7 +8441,7 @@ Ray of Soothing: This ray charges its target with the palliative power of righte
 
 Holy Touch (Su): A touch of Zaphkiel’s hands deals 3d6 points of holy damage to evil creatures. Undead and evil outsiders take 6d6 points of damage instead. Evil creatures hitting Zaphkiel with natural weapons or unarmed attacks take holy damage as though hit by his touch attack.
 
-Spells: Zaphkiel the Watcher can cast divine spells as a 20th-level cleric with the Good, Healing, and Law domains.
+Spells: Zaphkiel can cast divine spells as a 20th-level cleric with the Good, Healing, and Law domains.
 
 Spells Prepared (6/ 9/9/8/8/8/7/6/6/6; save DC 20 + spell level): 0—detect magic, guidance, mending, read magic, resistance, virtue; 1st—bless, command, divine favor, protection from chaos1, remove fear (2), sanctuary (2), shield of faith; 2nd— hold person, remove addiction2, shatter, cure moderate wounds1, silence, sound burst, spiritual weapon, zone of truth (2); 3rd— affliction2, blindness/ deafness, cure serious wounds1, invisibility purge, magic circle against chaos, remove curse, searing light (2); 4th—blood of the martyr2, celestial brilliance2, cure critical wounds1, death ward, dimensional anchor, discern lies, divine power, neutralize poison; 5th—atonement, break enchantment, dispel chaos, dispel evil1, flame strike, greater command, mark of justice, plane shift; 6th—banishment, blade barrier1, forbiddance, heal (2), undeath to death (2); 7th—bastion of good2, destruction, dictum1, greater restoration, greater scrying, righteous smite2; 8th—dimensional lock, greater spell immunity, fire storm, last judgment2 (2), mass cure critical wounds1; 9th—end to strife2, mass heal1, miracle, sublime revelry2, true resurrection (2).
 
@@ -8557,7 +8543,7 @@ Talisid’s natural weapons and any weapons he wields are treated as good-aligne
 
 Improved Grab (Ex): If Talisid hits a Medium or smaller opponent with his bite attack, he deals normal lethal damage and attempts to start a grapple as a free action without provoking an attack of opportunity. If he gets a hold, he can attempt to rake on the same round. There-
 
-Talisid, the after, Talisid has the option to conduct the grapple normally, or simply use his mouth to hold the opponent (–20 penalty on grapple check, but Talisid is not considered grappled). In either case, each successful grapple check he makes during successive rounds automatically deals bite damage.
+Talisid, the Celestial Lion after, Talisid has the option to conduct the grapple normally, or simply use his mouth to hold the opponent (–20 penalty on grapple check, but Talisid is not considered grappled). In either case, each successful grapple check he makes during successive rounds automatically deals bite damage.
 
 Pounce (Ex): If Talisid charges, he can make a full attack (including a rake attempt, as described below), even though he has moved.
 
@@ -8573,9 +8559,7 @@ Spells Prepared (6/7/7/6/6/6/5/4/4/4; save DC 16 + spell level): 0—create wate
 
 Spell-Like Abilities: At will—detect evil, detect thoughts (DC 19), fireball (DC 20), hold monster (DC 21), wall of force; 3/day—cure critical wounds (DC 21), neutralize poison (DC 20), remove disease (DC 20); 1/day— heal (DC 23). Caster level 20th. The save DCs are Charismabased.
 
-Bastion of Good (Su): As a free action, Talisid can surround himself with a 20-foot-radius nimbus of light. This acts as the bastion of good spell Celestial Lion
-
-(see Chapter 6: Magic).
+Bastion of Good (Su): As a free action, Talisid can surround himself with a 20-foot-radius nimbus of light. This acts as the bastion of good spell (see Chapter 6: Magic).
 
 Resist Nature’s Lure (Ex): Talisid gains a +4 bonus on saving throws against the spell-like abilities of fey.
 
@@ -11800,9 +11784,104 @@ Summon monster V: Leskylor (NG)
 
 Summon monster VI: Equinal (NG) Summon monster VII: Asura (CG), three-headed leskylor (NG) Summon monster VIII: Hollyphant (NG), lupinal guardinal (NG), warden archon (CG) Summon monster IX: Firre eladrin (CG), moon dog (NG), owl archon (LG), quesar (N), sword archon (LG), ursinal guardinal (NG)
 
-The lists in this comprehensive index include all good outsiders published in official cation of this book. Indexed sources include the following volumes:
+# APPENDIX: INDEX OF CELESTIALS
 
-Book of Exalted Deeds (Exalted); Deities and Demigods (DDG); Fiend Folio (FF); Miniatures
+The lists in this comprehensive index include all good outsiders published in official DUNGEONS &DRAGONS products up to the publication of this book. Indexed sources include the following volumes:
+
+Book of Exalted Deeds (Exalted); Deities and Demigods (DDG); Fiend Folio (FF); Miniatures Handbook (MH); Monster Manual (MM); Monster Manual II (MMII); Oriental Adventures (OA)
+
+| CELESTIAL CREATURES |  | CELESTIAL-RELATED |  |
+| --- | --- | --- | --- |
+| Celestial | Source | TEMPLATES |  |
+| Astral Deva (Angel) | MM | Template | Source |
+| Asura | Exalted | Aleax | Exalted |
+| Bariaur | Exalted | Celestial Creature | MM |
+| Cervidal | MMII | Half-Celestial Creature | MM |
+| Coure (Eladrin) | Exalted | Petitioners | DDG |
+| Dwarf Einherjaar | DDG | Saint | Exalted |
+| Elf Einherjar | DDG | Sanctified Creature | Exalted |
+| Equinal (Guardinal) | Exalted |  |  |
+| Firre (Eladrin) | Exalted |  |  |
+| Hollyphant | Exalted | CELESTIALS BY |  |
+| Hound Archon | MM | CHALLENGE RATING |  |
+| Human Einherjar | DDG |  |  |
+| Lantern Archon | MM |  |  |
+| Lillend | MM | CR 2 |  |
+| Lupinal | MMII | Celestial | Source |
+| Monadic Deva | FF | Coure (Eladrin) | Exalted |
+| Moon Dog | Exalted | Musteval (Guardinal) | Exalted |
+| Movanic Deva | FF | Protectar | MH |
+| Musteval (Guardinal) | Exalted | Lantern Archon | MM |
+| Owl Archon | Exalted |  |  |
+| Planetar (Angel) | MM | CR 3 |  |
+| Protectar | MH |  |  |
+|  |  | Celestial | Source |
+| Ramadin | MH |  |  |
+|  |  | Bariaur | Exalted |
+| Shiradi (Eladrin) | Exalted |  |  |
+|  |  | Cervidal | MMII |
+| Shirokinukatsukami | OA |  |  |
+| Solar (Angel) | MM |  |  |
+| Sword Archon | Exalted | CR 4 |  |
+| Throne Archon | Exalted | Celestial | Source |
+| Trumpet Archon | MM | Cervidal | MMII |
+| Tulani (Eladrin) | Exalted | Hound Archon | MM |
+| Ursinal (Guardinal) | Exalted | Ramadin | MH |
+| Warden Archon | Exalted |  |  |
+|  |  | CR 5 |  |
+|  |  | Celestial | Source |
+|  |  | Lupinal | MMII |
+|  |  | CR 6 |  |
+|  |  | Celestial | Source |
+|  |  | Equinal (Guardinal) | Exalted |
+|  |  | CR 8 |  |
+|  |  | Celestial | Source |
+|  |  | Asura | Exalted |
+|  |  | Hollyphant | Exalted |
+|  |  | Warden Archon | Exalted |
+|  |  | CR 9 |  |
+|  |  | Celestial | Source |
+|  |  | Bariaur Defender<br>of Ysgard | Exalted |
+|  |  | Movanic Deva | FF |
+
+CR 10
+
+| Celestial | Source |
+| --- | --- |
+| Firre (Eladrin) | Exalted |
+| Ursinal (Guardinal) | Exalted |
+| CR 11 |  |
+| Celestial | Source |
+| Moon Dog | Exalted |
+| Owl Archon | Exalted |
+| Sword Archon | Exalted |
+| CR 12 |  |
+| Celestial | Source |
+| Monadic Deva | FF |
+| CR 14 |  |
+| Celestial | Source |
+| Astral Deva (Angel) | MM |
+| Shirokinukatsukami | OA |
+| Shiradi (Eladrin) | Exalted |
+| Trumpet Archon | MM |
+| CR 15 |  |
+| Celestial | Source |
+| Throne Archon | Exalted |
+| CR 16 |  |
+| Celestial | Source |
+| Hound Archon Hero | MM |
+| Planetar (Angel) | MM |
+| CR 18 |  |
+| Celestial | Source |
+| Tulani (Eladrin) | Exalted |
+| CR 20 |  |
+| Celestial | Source |
+| Dwarf Einherjar | DDG |
+| Elf Einherjar | DDG |
+| Human Einherjar | DDG |
+| CR 23 |  |
+| Celestial | Source |
+| Solar (Angel) | MM |
 
 # MORE CHAMPIONS FOR THE CELESTIAL PARAGONS
 
@@ -12020,11 +12099,11 @@ Penny Williams keeps busy with freelance projects for several different game com
 [^7]: From Monster Manual II.
 [^p34-1]: Reach weapon.
 [^p34-2]: The weapon deals nonlethal damage rather than lethal damage.
-[^p34-3]: Weight figures are for Medium weapons. A Small weapon weighs
+[^p34-3]: Weight figures are for Medium weapons. A Small weapon weighs half as much, and a Large weapon weighs twice as much.
 [^p41-1]: A fighter may select this feat as one of his fighter bonus feats.
-[^p41-2]: You can gain this feat multiple times. Its effects do not stack. Each
+[^p41-2]: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new favored enemy.
 [^p41-1-2]: Apply the celestial template to any animal from the standard familiar list. Unlike other celestial familiars, a celestial animal grants its master the standard benefit for having an animal familiar of that type.
 [^p109-1]: Except for evil elementals, undead, and outsiders, which have their own entries on the table.
 [^p109-2]: Some characters who are not clerics may radiate an aura of equivalent power. The class description will indicate whether this applies.
-[^p122-1]: Either an extraordinary, spell-like, or supernatural ability. Abilities supernatural abilities have an effective caster level of 20th.
+[^p122-1]: Either an extraordinary, spell-like, or supernatural ability. Abilities are usable once per day unless stated otherwise. Spell-like and supernatural abilities have an effective caster level of 20th.
 [^p122-2]: New spell described in Chapter 6 of this book.

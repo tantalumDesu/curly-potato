@@ -1716,7 +1716,7 @@ The DM can roll the initial Fortitude save for you, so that you don’t know whe
 
 Diseases are divided into four types, according to the method by which their effect is delivered.
 
-Contact Touching something containing this type of disease sitates a saving throw. A weapon attack or a touch also deliver it. (In this respect, a contact disease is as an injury disease.) Even if a creature has sufficient reduction to avoid taking any damage from the disease can still affect it.
+Contact Touching something containing this type of disease sitates a saving throw. A weapon attack or a touch attack can also deliver it. (In this respect, a contact disease is as an injury disease.) Even if a creature has sufficient reduction to avoid taking any damage from the disease can still affect it.
 
 Ingested environcreatures. usually an
 
@@ -1724,7 +1724,7 @@ Inhaled
 
 make an speci-
 
-necesattack can
+neces-
 
 ## the same DISEASE IMMUNITY
 
@@ -2130,9 +2130,9 @@ Youcansimply defend yourself as a standard action. You get a +4 dodge bonus to y
 
 The fighting defensively and total defense actions don’t get premium space in the core rulebooks, and most players are quick to forget them entirely. That’s too bad, because they’re great options for a character when (a) he’s losing hit points at an uncomfortable rate and (b) he can’t extricate himself from the unpleasant combat situation easily. These actions aren’t as sexy as taking a full attack action or casting an empowered spell, but I can recall at least one rogue in my campaign thanking his lucky stars for total defense when his Armor Class soared from 21 to 27!
 
-If your character can’t hit worth a damn and routinely finds herself in the thick of things, consider writing the phrases “fight defensively” and “total defense” somewhere on page 1 character sheet. These words could save your character’s Rogues and clerics are especially prone to landing in predicaments—the rogue because of her propensity for sneak attacks and the cleric because of an occasional need to fill the fighter’s really big shoes.
+If your character can’t hit worth a damn and routinely finds herself in the thick of things, consider writing the phrases “fight defensively” and “total defense” somewhere on page 1 character sheet. These words could save your character’s Rogues and clerics are especially prone to landing in such predicaments—the rogue because of her propensity for sneak attacks and the cleric because of an occasional need to fill the fighter’s really big shoes.
 
-As an aside, I was a regular player in Monte Cook’s campaign, and my urban ranger had neither the best attack bonus nor the best Armor Class in the party, by far. On more than one occasion, when Diethan was on the ropes, I would make him take the total defense action while inciting his enemies to attack him mercilessly. This act won nods of approval from my fellow players, who were either struck by my canny ploy to keep Diethan alive or appreciated my ability to couch Diethan’s mounting desperation in the tender bosom of a of her half-remembered rule. life. —Christopher Perkins, D&D Design Manager such
+As an aside, I was a regular player in Monte Cook’s campaign, and my urban ranger had neither the best attack bonus nor the best Armor Class in the party, by far. On more than one occasion, when Diethan was on the ropes, I would make him take the total defense action while inciting his enemies to attack him mercilessly. This act won nods of approval from my fellow players, who were either struck by my canny ploy to keep Diethan alive or appreciated my ability to couch Diethan’s mounting desperation in the tender bosom of a of her half-remembered rule. life. —Christopher Perkins, D&D Design Manager
 
 # Flanking
 
@@ -5158,7 +5158,7 @@ A spell’s Duration line tells you how long the spell lasts.
 
 ## CONCENTRATION
 
-The spell lasts for as long as you concentrate on it. Concentrating to maintain a spell is a standard action that provoke attacks of opportunity. Anything that could your concentration when casting a spell can also break your concentration while you’re maintaining one, causing the spell to end. You can’t cast a spell while concentrating on another one. Sometimes a spell lasts for a short time after you cease concentrating.
+The spell lasts for as long as you concentrate on it. Concentrating to maintain a spell is a standard action that provoke attacks of opportunity. Anything that could break your concentration when casting a spell can also break your concentration while you’re maintaining one, causing the spell to end. You can’t cast a spell while concentrating on another one. Sometimes a spell lasts for a short time after you cease concentrating.
 
 ## DISMISSIBLE
 
@@ -5176,7 +5176,7 @@ The energy remains as long as the effect does. This the spell is vulnerable to d
 
 ## TIMED
 
-doesn’t break
+doesn’t
 
 ## SUBJECTS, EFFECTS, AND AREAS
 
@@ -5609,19 +5609,11 @@ Campaign Setting); utterances (Tome of Magic); vestiges
 
 # Spellcraft
 
-Spellcraft,
-
-If you’re trained in magical effects.
+If you’re trained in Spellcraft, you can identify spells and magical effects.
 
 ## SPELLCRAFT (INT; TRAINED ONLY)
 
-The DCs for Spellcraft you can identify spells and
-
-checks relating to various tasks are
-
-Spellcraft
-
-summarized on the whether you can try a check
+The DCs for Spellcraft checks relating to various tasks are summarized on the Spellcraft table. Time required and whether you can try a check again are also shown.
 
 ## Spellcraft
 
@@ -5633,24 +5625,24 @@ Determine school in the aura of spell effect
 
 Determine school in the aura of nonspell effect Using read magic Identify glyph of warding
 
-Identify greater glyph of warding Identify symbol table. Time required and again are also shown.
+Identify greater glyph of warding Identify symbol
 
 <table>
 <tr>
 <td>1</td>
-<td>This check is made</td>
+<td>This check is made secretly so you don’t know the result.</td>
 </tr>
 <tr>
 <td>2</td>
-<td>You must be able to hear<br>somatic components.</td>
+<td>You must be able to hear or see the spell’s verbal or<br>somatic components.</td>
 </tr>
 <tr>
 <td>3</td>
-<td>You must be able to see</td>
+<td>You must be able to see or detect the effects of the spell.</td>
 </tr>
 <tr>
 <td>4</td>
-<td>No retry for that spell<br>Spellcraft (even if you<br>the spell from).</td>
+<td>No retry for that spell until you gain at least 1 rank in<br>Spellcraft (even if you find another source to try to learn<br>the spell from).</td>
 </tr>
 </table>
 
@@ -5682,12 +5674,6 @@ Identify greater glyph of warding Identify symbol table. Time required and again
 | --- | --- | --- |
 | — | No | 16 |
 | — | No | 10 + spell<br>level |
-
-secretly
-
-so you don’t know the result. or see the spell’s verbal or
-
-or detect the effects of the spell. until you gain at least 1 rank in find another source to try to learn
 
 # Spontaneous Casting
 
@@ -6489,8 +6475,6 @@ Roll d% to determine whether the precipitation is fog (01–30), rain/snow (31�
 
 Small: Knocked down Medium: Checked Large or larger: None Small or smaller: Blown away 18 Medium: Knocked down Large or Huge: Checked Gargantuan or Colossal: None Medium or smaller: Blown away 20 Large: Knocked down Huge: Checked Gargantuan or Colossal: None Large or smaller: Blown away 30 Huge: Knocked down Gargantuan or Colossal: Checked
 
-attacks, as well as boulders tossed by giants. smaller than their actual size, so an airborne Gargantuan wind effects.
-
 Ranged Attacks
 
 51–74 mph No/–4
@@ -6498,12 +6482,6 @@ Ranged Attacks
 75–174 mph No/–8
 
 175–300 mph No/no
-
-force
-
-Knocked Down: Creatures are knocked prone by the force of the Blown Away: Creatures on the ground are knocked prone and damage per 10 feet. Flying creatures are blown back 2d6×10 battering and buffeting.
-
-of the wind. Flying creatures are blown back 1d6×5 feet. wind. Flying creatures are instead blown back 1d6×10 feet. rolled 1d4×10 feet per round, taking 1d4 points of nonlethal feet per round, taking 2d6 points of nonlethal damage due to
 
 ## FOG
 
@@ -6710,5 +6688,5 @@ A spellcaster of any type can research a spell independently, duplicating an exi
 [^p154-4]: Raises temperature by 10˚ F.
 [^p154-5]: Lowers temperature by 10˚ F.
 [^p154-6]: Windy means speeds are moderate to strong (10 to 30 mph); see Wind, page 156.
-[^p157-1]: The siege weapon category includes ballista and catapult
-[^p157-2]: Flying or airborne creatures are treated as one size category dragon is treated as Huge for the purpose of adjudicating Checked: Creatures are unable to move forward against the
+[^p157-1]: The siege weapon category includes ballista and catapult attacks, as well as boulders tossed by giants.
+[^p157-2]: Flying or airborne creatures are treated as one size category smaller than their actual size, so an airborne Gargantuan dragon is treated as Huge for the purpose of adjudicating wind effects. Checked: Creatures are unable to move forward against the force of the wind. Flying creatures are blown back 1d6×5 feet. Knocked Down: Creatures are knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet. Blown Away: Creatures on the ground are knocked prone and rolled 1d4×10 feet per round, taking 1d4 points of nonlethal damage per 10 feet. Flying creatures are blown back 2d6×10 feet per round, taking 2d6 points of nonlethal damage due to battering and buffeting.

@@ -1390,7 +1390,7 @@ Prerequisites: Ability to acquire a new familiar, ability to cast three or more 
 
 Benefit: When choosing a familiar, you may choose a stitched flesh familiar.
 
-Stitched
+Stitched Flesh Familiar
 
 A stitched flesh familiar appears similar to any of the standard familiars available in the Player’s Handbook, except that the stitched flesh familiar is obviously sewn together from many different creatures of that kind and, to a practiced eye, is clearly an undead creature.
 
@@ -1427,8 +1427,6 @@ Prerequisite: Nongood alignment, Tomb-Tainted Soul.
 Benefit: You gain a +2 bonus on saving throws made to resist mind-affecting spells and abilities, poison, and disease.
 
 Your nails or claws grow yellow and rotten. Although this change has no effect on the damage of your unarmed or natural attacks, most individuals find such creatures horrid-looking.
-
-Flesh Familiar
 
 ## TOMB-BORN VITALITY [GENERAL]
 
@@ -1697,35 +1695,11 @@ Speed: A ghoul’s base land speed is the same as that of the base race.
 
 Darkvision: Ghouls can see in the dark out to 60
 
-Claws: Beginning at 2nd level, a ghoul has two claw attacks that are natural weapons dealing the indicated damage plus 1/2 its Strength bonus. The damage value given is for Medium ghouls.
-
-Paralysis (Ex): A creature hit by a bite or claw attack from a ghoul of 2nd level or higher must succeed on a Fortitude save (DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier) or be paralyzed for the indicated duration. Elves are immune to the paralysis of ghouls of 7th level or lower.
-
-Ghoul Fever (Su): Disease—bite, Fortitude DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier, incubation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
-
-An afflicted humanoid who dies of ghoul fever rises as a ghoul at the next midnight. A humanoid who becomes a ghoul feet. in this way retains none of the abilities it possessed in life. It
-
-humanoids
-
-Automatic Languages: Common. Once selves, ghouls remember the language of their existence.
+Automatic Languages: Common. Once humanoids selves, ghouls remember the language of their existence.
 
 Favored Class: Ghoul. The best multiclass choices are ranger, rogue, and fighter. Those who choose to casting classes often take well to sorcery or even cleric, typically of a deity of death or undeath.
 
-Class Skills The ghoul’s class skills (and the key ability for each
-
-themown former
-
-for a ghoul pursue spell- Stench (Ex): The stink of death and corruption surrounding the role of a
-
-skill) are
-
-is not under the control of any other ghouls, but it hungers for the flesh of the living and behaves like a normal ghoul in all respects. A humanoid of 4 Hit Dice or higher rises as a ghast (an 8th-level ghoul).
-
-an 8th-level ghoul (also known as a ghast) is overwhelming. Living creatures within 10 feet must succeed on a Fortitude save (DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier) or be sickened for 1d6+4 minutes. A creature that successfully saves cannot be affected by the same ghoul’s stench
-
-Move
-
-Balance (Dex), Climb (Str), Hide (Dex), Jump (Str), (Dex), and Spot (Wis).
+Class Skills The ghoul’s class skills (and the key ability for each Balance (Dex), Climb (Str), Hide (Dex), Jump (Str), Move (Dex), and Spot (Wis).
 
 Skill Points at 1st Level: (4 + Int modifier) × 4.
 
@@ -1765,9 +1739,25 @@ Skill
 | 19th | 13d12 | +6 | +4 | +4 | +8 | 4 + Int mod | +9 natural armor |
 | 20th | 14d12 | +7 | +4 | +4 | +9 | 4 + Int mod | Create spawn, +2 Str |
 
-Silently for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive modifier. their normal bonus on their saving throws.
+feet. themown former
+
+for a ghoul pursue spell- Stench (Ex): The stink of death and corruption surrounding the role of a
+
+skill) are Silently
+
+modifier.
 
 ## MOHRG
+
+Claws: Beginning at 2nd level, a ghoul has two claw attacks that are natural weapons dealing the indicated damage plus 1/2 its Strength bonus. The damage value given is for Medium ghouls.
+
+Paralysis (Ex): A creature hit by a bite or claw attack from a ghoul of 2nd level or higher must succeed on a Fortitude save (DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier) or be paralyzed for the indicated duration. Elves are immune to the paralysis of ghouls of 7th level or lower.
+
+Ghoul Fever (Su): Disease—bite, Fortitude DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier, incubation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
+
+An afflicted humanoid who dies of ghoul fever rises as a ghoul at the next midnight. A humanoid who becomes a ghoul in this way retains none of the abilities it possessed in life. It is not under the control of any other ghouls, but it hungers for the flesh of the living and behaves like a normal ghoul in all respects. A humanoid of 4 Hit Dice or higher rises as a ghast (an 8th-level ghoul).
+
+an 8th-level ghoul (also known as a ghast) is overwhelming. Living creatures within 10 feet must succeed on a Fortitude save (DC 10 + 1/2 ghoul’s HD from class levels + ghoul’s Cha modifier) or be sickened for 1d6+4 minutes. A creature that successfully saves cannot be affected by the same ghoul’s stench for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
 
 A mohrg is the undead form of a horrifyingly evil individual, typically a mass murderer or similar villain, who died without atoning for his crimes. As punishment for a life of evil, a mohrg is tortured by an endless existence dominated by an all-consuming hatred of living things.
 
@@ -2480,11 +2470,7 @@ Spells per Day — +1 divine spellcasting level +1 divine spellcasting level +1 
 
 ## REQUIREMENTS
 
-animate up to 16 HD of undead with a single use of this ability. Likewise, he can control up to 32 HD of undead created using
-
-character
-
-To qualify to become a pale master, a the following criteria.
+To qualify to become a pale master, a character the following criteria.
 
 Alignment: Any nongood.
 
@@ -2498,31 +2484,9 @@ Special: The candidate must have spent three or more days locked in a tomb with 
 
 ## CLASS SKILLS
 
-The pale master’s class skills (and the key must fulfill all
+The pale master’s class skills (and the key are Concentration (Con), Craft (Int), Diplomacy (Dex), Knowledge (any) (Int), Listen (Wis), Profession (Wis), and Spellcraft (Int).
 
-prerequisites.
-
-ability for each skill)
-
-this ability, the animate dead spell, or both.
-
-Darkvision (Ex): At 3rd level, the dark begins to lose its mysteries to a pale master, who gains darkvision out to 60 feet. If he already has darkvision, its effective distance increases by 60 feet.
-
-Undead Armor Affinity (Ex): A pale master has an instinctive feel for undead armor. At 4th level and higher, he treats the undead armor as if its arcane spell failure chance were 10% less. At 8th level, this reduction improves to 20%.
-
-Control Undead (Sp): Once per day, a pale master of 5th level or higher can gain control over an undead creature (with Hit Dice equal to or less than his highest arcane caster level) by making a successful touch attack against it. The undead creature receives no saving throw to resist this effect. The control lasts for 1 round per class level. When the duration expires, the undead
-
-Diplomacy
-
-are Concentration (Con), Craft (Int), (Dex), Knowledge (any) (Int), Listen (Wis), Profession (Wis), and Spellcraft (Int).
-
-(Cha), Hide Move Silently (Dex),
-
-creature returns to its former allegiance, if any. The newly controlled undead can still be turned or rebuked as normal. This effect is otherwise identical to the control undead spell. This ability is in addition to the number of undead a pale master can
-
-modifi
-
-Skill Points at Each Level: 2 + Int
+Skill Points at Each Level: 2 + Int modifi
 
 ## CLASS FEATURES
 
@@ -2536,7 +2500,7 @@ Animate Dead (Sp): Starting at 2nd level, a pale master begins to exercise contr
 
 Table 3–5: The Pale Master
 
-Base er. control using his animate dead ability.
+Base must fulfill all
 
 | Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,6 +2516,20 @@ Base er. control using his animate dead ability.
 | 9th | +4 | +3 | +3 | +6 |  |  |
 |  |  |  |  |  | Undead cohort, destructive touch | +1 level of existing arcane spellcasting class |
 | 10th | +5 | +3 | +3 | +7 | Deathless mastery,<br>deathless master’s touch | +1 level of existing arcane spellcasting class |
+
+prerequisites.
+
+ability for each skill) (Cha), Hide Move Silently (Dex),
+
+er.
+
+animate up to 16 HD of undead with a single use of this ability. Likewise, he can control up to 32 HD of undead created using this ability, the animate dead spell, or both.
+
+Darkvision (Ex): At 3rd level, the dark begins to lose its mysteries to a pale master, who gains darkvision out to 60 feet. If he already has darkvision, its effective distance increases by 60 feet.
+
+Undead Armor Affinity (Ex): A pale master has an instinctive feel for undead armor. At 4th level and higher, he treats the undead armor as if its arcane spell failure chance were 10% less. At 8th level, this reduction improves to 20%.
+
+Control Undead (Sp): Once per day, a pale master of 5th level or higher can gain control over an undead creature (with Hit Dice equal to or less than his highest arcane caster level) by making a successful touch attack against it. The undead creature receives no saving throw to resist this effect. The control lasts for 1 round per class level. When the duration expires, the undead creature returns to its former allegiance, if any. The newly controlled undead can still be turned or rebuked as normal. This effect is otherwise identical to the control undead spell. This ability is in addition to the number of undead a pale master can control using his animate dead ability.
 
 Deathless Vigor (Ex): Beginning at 5th level, a pale master’s body becomes more akin to the undying flesh of his undead associates. The character gains a +4 bonus on Fortitude saves except against effects that also work on objects.
 
@@ -4926,6 +4904,8 @@ Sunlight Oil: A thin, slippery liquid, sunlight oil lasts only 24 hours in condi
 
 Any world that includes a significant number of undead can be expected to develop a wide range of new magic items designed to interact with those creatures. Some are intended for combat, while others are more utilitarian in nature.
 
+Left to right: Zombie hide, Exoskeleton, Ghoul shell, Vampire hide
+
 Secondary Damage Price Craft
 
 1d4 Dex* 100 gp DC 20 1d4 Str* 750 gp DC 26 1d3 Dex* + 1d3 Str* 1,300 gp DC 32 2d4 Cha 250 gp DC 22 2d6 Wis 400 gp DC 28 Cha* 1d4 Int + 1d4 Wis + 1d4 Cha 650 gp DC 34 2d4 Str* 1,250 gp DC 40
@@ -4940,19 +4920,13 @@ Faint abjuration; CL 5th; Craft Magic Arms and Armor, ectoplasmic feedback; Pric
 
 Ghost Ward: A suit of armor or shield with this property allows its wearer to add the armor or shield’s enhancement bonus (but not its armor or shield bonus) to his Armor Class against incorporeal touch attacks (but not against other touch attacks). Faint abjuration; CL 5th; Craft Magic Arms and Armor, mage armor; Price +1 bonus.
 
-Exoskeleton,
-
-Left to right: Zombie hide, Ghoul shell, Vampire hide
-
-Left to right: Shadow veil, Wrapped Undead Armor Corporeal undead armor appears somewhat like normal armor, in that it covers the body and provides protection from melee and ranged attacks. However, undead armor is magically crafted from the essence of various kinds of undead. This grants some undead armor special qualities, such as damage reduction or more exotic abilities, depending on the sort of undead creature from which the armor was crafted. Incorporeal undead armor is even stranger, in that it grants a deflection bonus instead of an armor bonus (since it is comprised of an incorporeal undead creature).
+Left to right: Shadow veil, Wrapped tower, Wight shield, Ghost shroud Undead Armor Corporeal undead armor appears somewhat like normal armor, in that it covers the body and provides protection from melee and ranged attacks. However, undead armor is magically crafted from the essence of various kinds of undead. This grants some undead armor special qualities, such as damage reduction or more exotic abilities, depending on the sort of undead creature from which the armor was crafted. Incorporeal undead armor is even stranger, in that it grants a deflection bonus instead of an armor bonus (since it is comprised of an incorporeal undead creature).
 
 Necromantic residue of the undead from which the armor was crafted remains present in the armor. It is sometimes possible to easily determine the kind of undead from which the armor was crafted (for instance, exoskeleton armor). However, not enough residue of the original undead remains for the armor to be treated as an actual undead creature (so undead armor can’t be turned).
 
 Each of these suits of armor is a specific armor enhanced by magic and the necromantic energies of the undead used in its creation. Anyone can wear undead armor, although those with the appropriate armor proficiency gain the most benefit. To construct undead armor, a crafter needs, at minimum, to have the Craft Arms and Armor Feat and 5 ranks in the Knowledge (religion) skill.
 
 Exoskeleton: This armor is prepared from an undead skeleton. The armor essentially covers your upper body with a rib structure, providing protection equal to that of a +2 breastplate and granting damage reduction 5/bludgeoning.
-
-tower, Wight shield, Ghost shroud
 
 Faint necromancy; CL 5th; Craft Magic Arms and Armor, Knowledge (religion) 5 ranks, animate dead; Price 49,500 gp; Weight 30 lb.
 
@@ -9782,7 +9756,7 @@ Even this traditional method of dealing with undead creatures isn’t reliable a
 
 An incorporeal creature’s attacks pass through (ignore) natural armor, armor, and shields, although de-
 
-A pair of shadows burst flection bonuses and force effects (such as mage armor) work normally against it.
+A pair of shadows burst from hiding to attack Krusk flection bonuses and force effects (such as mage armor) work normally against it.
 
 Other handy force-related defenses include the shield spell, the ring of force shield, and bracers of armor. All these add to your touch Armor Class against incorporeal attacks, as do any other bonuses to Armor Class other than armor, shield, and natural armor bonuses. This makes incorporeal touch attacks less effective overall than normal touch attacks, particularly against arcane spellcasters who often rely on such defenses.
 
@@ -9799,8 +9773,6 @@ Magic items possessed by an incorporeal creature work normally with respect to t
 Incorporeal creatures don’t suffer the same limitations on their damaging spell effects that their corporeal foes do. An incorporeal wizard’s fireball works just fine on its corporeal foes.
 
 An incorporeal creature has no natural armor bonus but has a deflection bonus
-
-from hiding to attack Krusk
 
 equal to its Charisma modifier (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
 
