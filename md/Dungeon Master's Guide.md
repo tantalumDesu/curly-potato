@@ -1850,11 +1850,11 @@ Improving Creatures: Summoners can improve their creatures. Typically, they do s
 | 18th | 450 | 675 | 900 | 1,350 | 1,800 | 2,700 | 3,600 | 5,400 | 8,100 | 10,800 |
 | 19th | * | 475 | 713 | 950 | 1,425 | 1,900 | 2,850 | 3,800 | 5,700 | 8,550 |
 | 20th | * | * | 500 | 750 | 1,000 | 1,500 | 2,000 | 3,000 | 4,000 | 6,000 |
-| For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the desired | CR. Thus, a<br>provide.<br>than the character’s level, since an encounter with<br>the character’s level. If the party is taking on<br>carefully about the awards rather than just taking | CR 21 reward equals | double | the CR 19 |
+| For monsters<br>reward, CR 22 is double the CR 20 reward, CR 23 is double the CR 21 reward, and so on. | with CRs | higher than 20, | double the | reward for a CR | two levels below | the desired CR. Thus, a CR 21 reward equals double the CR 19 |  |  |  |  |
 
-Bold numbers indicate the amount of XP that a standard encounter for a party of that level should
+Bold numbers indicate the amount of XP that a standard encounter for a party of that level should provide.
 
-- The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards, page 39. ** The table doesn’t support awards for encounters eight or more Challenge Ratings higher than challenges that far above their level, something strange is going on, and the DM needs to think them off a table. See Assigning Ad Hoc XP Awards, page 39.
+- The table doesn’t support XP for monsters that individually are eight Challenge Ratings lower than the character’s level, since an encounter with multiple weak creatures is hard to measure. See Assigning Ad Hoc XP Awards, page 39. ** The table doesn’t support awards for encounters eight or more Challenge Ratings higher than the character’s level. If the party is taking on challenges that far above their level, something strange is going on, and the DM needs to think carefully about the awards rather than just taking them off a table. See Assigning Ad Hoc XP Awards, page 39.
 
 base CR to its total class levels to get its overall CR. For example, a centaur is CR 1, so a centaur who’s also a 7th-level Creature ranger is CR 8. Dwarf warrior Since NPC classes (see Chapter 5: Campaigns) are weaker than Dwarf fighter PC classes, levels in an NPC class contribute less to a creature’s CR Orc warrior than levels in a PC class. For an NPC with an NPC class, determine Orc fighter her Challenge Rating as if she had a PC class with one less level. Drow warrior For a creature with monster levels in addition to NPC class levels, Drow fighter add the NPC levels –1 to the creature’s base CR (always adding at Ogre warrior 1 least 1). Ogre fighter 1 For example, when adding class levels to some sample charac- 1 The ogre with ters, the resulting CRs would be as given in the following table. retain their original Remember that warrior is an NPC class, and fighter is a PC class. monster levels.
 
@@ -2980,7 +2980,7 @@ Table 3–5: Treasure (cont.)
 | 20th | 01–02 | — |  |  |  |  |
 |  | 03–65 | 4d8×1,000 gp |  |  |  |  |
 |  | 66–100 | 4d10×100 pp |  |  |  |  |
-| For treasures above | 20th level, use the | 20th-level row and then add |  |  |  |  |
+| For treasures above | 20th level, use the | 20th-level row and then add a number of random major items. |  |  |  |  |
 | Level | Magic Items |  |  |  |  |  |
 |  |  |  | Level | Magic Items | Level | Magic Items |
 | 21st | +1 |  | 25th | +9 | 28th | +23 |
@@ -2993,8 +2993,6 @@ Table 3–5: Treasure (cont.)
 You can use any of several methods for determining what ures to include in your encounters or adventures. All of them to Table 3–5: Treasure. Instructions for using that table appear Using the Treasure Table, below.
 
 Random Treasures An easy approach is to determine treasure randomly using the treasure information given in the Monster Manual for each kind of creature. Some creatures have more than average treasure and some less. If you use this system, the kind of creatures in an adventure determines how rich the treasures are. An adventure with lots of intelligent creatures has higher than average treasure, and one with mostly oozes, vermin, and dire animals has poor treasure. Balance the treasure by balancing the kinds of creatures or simply by adjusting the treasures toward the average.
-
-a number of random major items.
 
 treasrefer in
 
@@ -5542,13 +5540,14 @@ Snow has the same effect on flames as moderate wind (see the following page).
 
 Sleet: Essentially frozen rain, sleet has the same effect as rain while falling (except that its chance to extinguish protected flames is 75%) and the same effect as snow once on the ground. Hail: Hail does not reduce visibility, but the sound of falling hail makes Listen checks more difficult (–4 penalty). Sometimes (5% chance) hail can become large enough to deal 1 point of lethal damage (per storm) to anything in the open. Once on the ground, hail has the same effect on movement as snow.
 
-Storms The combined effects of precipitation (or dust) and wind that accompany all storms reduce visibility ranges by three quarters, imposing a –8 penalty on Spot, Search, and Listen checks. Storms make ranged weapon attacks impossible, except for those using siege weapons, which have a –4 penalty on attack rolls. They auto-
+Storms The combined effects of precipitation (or dust) and wind that accompany all storms reduce visibility ranges by three quarters, imposing a –8 penalty on Spot, Search, and Listen checks. Storms make ranged weapon attacks impossible, except for those using siege weapons, which have a –4 penalty on attack rolls. They automatically extinguish candles, torches, and similar unprotected flames. They cause protected flames, such as those of lanterns, to dance wildly and have a 50% chance to extinguish these lights. See Table 3–24: Wind Effects for possible consequences to creatures caught outside without shelter during such a storm. Storms are divided into the following three types.
 
-Temperate Climate[^p94-1] Desert
-
-Normal for season[^p94-2] Hot, calm (31–100) Heat wave (01–50) or cold snap (51–100) Hot, windy Precipitation (normal for season) Hot, windy Thunderstorm, snowstorm3 Duststorm Windstorm, blizzard4, hurricane, tornado Downpour aquatic. regions are slightly warmer in winter.
-
-matically extinguish candles, torches, and similar unprotected flames. They cause protected flames, such as those of lanterns, to dance wildly and have a 50% chance to extinguish these lights. See Table 3–24: Wind Effects for possible consequences to creatures caught outside without shelter during such a storm. Storms are divided into the following three types.
+| Temperate Climate[^p94-1] | Desert |
+| --- | --- |
+| Normal for season[^p94-2]<br>(31–100) Heat wave (01–50) or cold snap (51–100) | Hot, calm<br>Hot, windy |
+| Precipitation (normal for season) | Hot, windy |
+| Thunderstorm, snowstorm3 | Duststorm |
+| Windstorm, blizzard4, hurricane, tornado | Downpour |
 
 Duststorm (CR 3): These desert storms differ from other storms in that they have no precipitation. Instead, a duststorm blows fine grains of sand that obscure vision, smother unprotected flames, and can even choke protected flames (50% chance). Most duststorms are accompanied by severe winds (see the following page) and leave behind a deposit of 1d6 inches of sand. However, there is a 10% chance for a greater duststorm to be accompanied by windstorm-magnitude winds (see Table 3–24: Wind Effects). These greater duststorms deal 1d3 points of nonlethal damage each round to anyone caught out in the open without shelter and also pose a choking hazard (see Drowning, page 304—except that a character with a scarf or similar protection across her mouth and nose does not begin to choke until after a number of rounds equal to 10 × her Constitution score). Greater duststorms leave 2d3–1 feet of fine sand in their wake.
 
@@ -5572,7 +5571,7 @@ Table 3–24: Wind Effects
 
 | Wind | Wind | Ranged Attacks |  | Wind Effect | Fort Save |
 | --- | --- | --- | --- | --- | --- |
-| Force | Speed | Normal/Siege Weapons1 | Creature Size2 | on Creatures | DC |
+| Force | Speed | Normal/Siege Weapons[^p95-1] | Creature Size[^p95-2] | on Creatures | DC |
 | Light | 0–10 mph | —/— | Any | None | — |
 | Moderate | 11–20 mph | —/— | Any | None | — |
 | Strong | 21–30 mph | –2/— | Tiny or smaller | Knocked down | 10 |
@@ -5592,27 +5591,13 @@ Table 3–24: Wind Effects
 |  |  |  | Gargantuan or Colossal | None |  |
 |  |  |  | Large or smaller | Blown away | 30 |
 |  |  |  | Huge | Knocked down |  |
-|  |  |  | Gargantuan or Colossal<br>as boulders tossed by giants. | Checked |  |
+|  |  |  | Gargantuan or Colossal | Checked |  |
 
 Windstorm
 
 Hurricane
 
 Tornado
-
-1 The siege weapon category includes ballista and catapult attacks as well
-
-51–74 mph Impossible/–4
-
-75–174 mph Impossible/–8
-
-175–300 mph Impossible/impossible
-
-than
-
-2 Flying or airborne creatures are treated as one size category smaller for purposes of wind effects.
-
-Checked: Creatures are unable to move forward against the force of the Knocked Down: Creatures are knocked prone by the force of the wind. Blown Away: Creatures on the ground are knocked prone and rolled 1d4 creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal
 
 Winds The wind can create a stinging spray of sand or dust, fan a large fire, heel over a small boat, and blow gases or vapors away. If powerful enough, it can even knock characters down (see Table 3–24: Wind Effects), interfere with ranged attacks, or impose penalties on some skill checks.
 
@@ -5626,9 +5611,7 @@ Windstorm: Powerful enough to bring down branches if not whole trees, windstorms
 
 Hurricane-Force Wind: All flames are extinguished. Ranged attacks are impossible (except with siege weapons, which have a –8 penalty on attack rolls). Listen checks are impossible: All characters can hear is the roaring of the wind. Hurricane-force winds often fell trees.
 
-Tornado (CR 10): All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are Listen checks. Instead of being blown away (see Table 3–24: Wind Effects), characters in close proximity to a tornado who fail their Fortitude saves are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage may apply). While a tornado’s their actual size, so an airborne Gargantuan dragon is treated as Huge
-
-wind. Flying creatures are blown back 1d6×5 feet. Flying creatures are instead blown back 1d6×10 feet. ×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Flying damage due to battering and buffeting.
+Tornado (CR 10): All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are Listen checks. Instead of being blown away (see Table 3–24: Wind Effects), characters in close proximity to a tornado who fail their Fortitude saves are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage may apply). While a tornado’s wind. Flying creatures are blown back 1d6×5 feet. Flying creatures are instead blown back 1d6×10 feet. ×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Flying damage due to battering and buffeting.
 
 rotational speed can be as great as 300 mph, the funnel itself moves forward at an average of 30 mph (roughly 250 feet per round). A tornado uproots trees, destroys buildings, and causes other similar forms of major destruction.
 
@@ -5648,6 +5631,12 @@ Chance of Wilderness Encounter
 Building a Wilderness Encounter Table In this section are all the tools you need to build encounter tables suited to various regions of your campaign world. These tools include Table 3–25: Wilderness Encounter Lists, in which creatures from the Monster Manual are grouped according to the environment where they can typically be encountered. The lists include all creatures from the Monster Manual except for those that are found only underground (see the earlier section of this chapter, where dungeon encounter tables are provided), those that are native to a plane of existence other than the Material Plane (see Adventuring on Other Planes, beginning on page 147), and some creatures with low CRs that are usually not appropriate for encounters (such as the toad, the lizard, and the monkey).
 
 The sample encounter tables presented in the section on terrain features (beginning with forest terrain on page 87) were constructed using the procedure described below. Refer to those tables when you begin building your own.
+
+51–74 mph Impossible/–4
+
+75–174 mph Impossible/–8
+
+175–300 mph Impossible/impossible
 
 | Table 3–25: | 6 Gauth (beholder) | 11 Young adult blue dragon |
 | --- | --- | --- |
@@ -6773,7 +6762,7 @@ Table 4–11: Evil NPC Race or Kind
 | — | — | 96 | — | 97 | 97–98 | 96 | 95–96 | 96 | 97 | Wererat (lycanthrope)[^p112-1] | –1 |
 | 95–96 | 100 | 97 | — | 98 | — | 97–98 | 97 | 97 | 98 | Werewolf (lycanthrope)[^p112-1] | –1 |
 | 97–98 | — | 98–99 | — | 99 | 99 | 99 | 98–99 | 98 | 99 | Half-fiend[^p112-1] | –2 |
-| 99–100 | — | 100 | — | 100 | 100 | 100 | 100<br>rolls marked with a 1.) | 99–100 | 100 | Half-dragon[^p112-1] | –2 |
+| 99–100 | — | 100 | — | 100 | 100 | 100 | 100 | 99–100 | 100 | Half-dragon[^p112-1] | –2 |
 
 bow, that bow does not have a high strength rating (see Composite Longbow, page 119 of the Player’s Handbook). For brevity in this column, “mwk” is an abbreviation for “masterwork,” and the terms “melee” and “ranged” should be read as “melee weapon” and “ranged weapon.” Also, the name of a specific magic item is shortened to a single word in all references after the first one; for instance, ring of protection becomes ring.
 
@@ -6787,9 +6776,7 @@ Starting Ability Scores: Str 15, Dex 14, Con 13, Int 10, Wis 12, Cha 8.
 
 Increased Ability Scores: 4th, Str 16; 8th, Con 14; 12th, Str 17; 16th, Str 18; 17th, Str 18 (20); 19th, Str 18 (24), Dex 14 (16); 20th, Str 19 (25).
 
-Sample 5th-Level NPC Barbarian: Half-orc Bbn 5; CR 5; Medium humanoid (orc); HD 5d12+5; hp 43; Init +2; Spd 30 ft.; AC 18, touch 12, flat-footed 18; Base Atk +5; Grp +9; Atk +11 melee (1d12+6/×3, masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); Full Atk +11 melee (1d12+6/×3, If its class level is 0 or lower, reroll.
-
-masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); SA —; SQ darkvision 60 ft., improved uncanny dodge, rage 2/day, trap sense +1, uncanny dodge; AL CE; SV Fort +5, Ref +3, Will +2; Str 18, Dex 14, Con 13, Int 8, Wis 12, Cha 6.
+Sample 5th-Level NPC Barbarian: Half-orc Bbn 5; CR 5; Medium humanoid (orc); HD 5d12+5; hp 43; Init +2; Spd 30 ft.; AC 18, touch 12, flat-footed 18; Base Atk +5; Grp +9; Atk +11 melee (1d12+6/×3, masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); Full Atk +11 melee (1d12+6/×3, masterwork greataxe) or +7 ranged (1d8+4/×3, composite longbow [+4 Str bonus]); SA —; SQ darkvision 60 ft., improved uncanny dodge, rage 2/day, trap sense +1, uncanny dodge; AL CE; SV Fort +5, Ref +3, Will +2; Str 18, Dex 14, Con 13, Int 8, Wis 12, Cha 6.
 
 Skills and Feats: Climb +7, Jump +7, Listen +7, Survival +7; Dodge, Weapon Focus (greataxe).
 
@@ -7029,7 +7016,7 @@ Spells
 |  |  |  |  |  |  |  |  | +2, periapt +6, 44,000 gp |
 | 18th | 120 | 26 | +15/10/5 | +13/8/3 | +13/+6/+18 | 42/7 | 6/8/8/8/7/6/6/5/4/3 | As 17th level, except 74,000 gp |
 | 19th | 127 | 26 | +16/11/6 | +14/9/4 | +13/+6/+18 | 44/7 | 6/8/8/8/7/7/6/6/4/4 | As 17th level, except 114,000 gp |
-| 20th | 133 | 26 | +17/12/7 | +15/10/5 | +14/+6/+20 | 46/7 | 6/8/8/8/8/7/6/6/6/5<br>the appropriate domains. | As 17th level, except 164,000 gp |
+| 20th | 133 | 26 | +17/12/7 | +15/10/5 | +14/+6/+20 | 46/7 | 6/8/8/8/8/7/6/6/6/5 | As 17th level, except 164,000 gp |
 
 10th 68 22 +9/4 +6/1 +9/+2/+11 26/4
 
@@ -7602,9 +7589,9 @@ Combat Style Mastery (Ex): This ranger has selected two-weapon combat. He gains 
 | --- | --- | --- | --- | --- | --- |
 | 20th | 114 | 25 | +28/23/18/13 | +31/26/21/16 | +13/+19/+8 |
 
-1 If the ranger’s combat style is two-weapon fighting, as a full attack action, an extra attack with that weapon at the highest attack value, but all attacks extra attacks with the second weapon, once at the highest attack value and 11th level on, doing so allows three extra attacks with the second weapon: –10 penalty. (There’s still a –2 penalty on all attacks.)
+1 If the ranger’s combat style is two-weapon fighting, as a full attack action, she can use a second light melee weapon in combat. Doing so allows an extra attack with that weapon at the highest attack value, but all attacks that round take a –2 penalty. From 6th–11th level, doing so allows two extra attacks with the second weapon, once at the highest attack value and once at a –5 penalty. (There’s still a –2 penalty on all attacks.) From 11th level on, doing so allows three extra attacks with the second weapon: once at the highest attack value, once at a –5 penalty, and once at a –10 penalty. (There’s still a –2 penalty on all attacks.)
 
-2 If the ranger’s combat style is archery, as a full attack action, she can make round take a –2 penalty. From 6th–11th level, the ranger may shoot an points of base attack bonus above +6). All attacks that round take a –4
+2 If the ranger’s combat style is archery, as a full attack action, she can make an extra ranged attack at the highest attack value, but all attacks that round take a –2 penalty. From 6th–11th level, the ranger may shoot an additional arrow in the same attack (and can shoot an extra time per 5 points of base attack bonus above +6). All attacks that round take a –4 penalty, worsened by –2 for each additional arrow beyond the second.
 
 Animal Companion (Ex): This ranger has a dire wolf as an animal companion. This creature is a loyal companion that accompanies the ranger on adventures as appropriate for its kind. Its abilities and characteristics are summarized below.
 
@@ -7649,7 +7636,7 @@ Trip (Ex): A wolf that hits with a bite attack can attempt to trip the opponent 
 |  |  | +3 melee, +3 ranged, belt +4, gloves +4,<br>periapt +2, 33,000 gp |
 | 132/7 | 4/4/3/2 | As 18th level, except 73,000 gp |
 | 138/7 | 4/4/3/3 | +4 studded leather, amulet +1, ring +1, |
-| she can use a second light melee weapon in combat. Doing so allows<br>that round take a –2 penalty. From 6th–11th level, doing so allows two<br>once at a –5 penalty. (There’s still a –2 penalty on all attacks.) From<br>once at the highest attack value, once at a –5 penalty, and once at a<br>an extra ranged attack at the highest attack value, but all attacks that<br>additional arrow in the same attack (and can shoot an extra time per 5<br>penalty, worsened by –2 for each additional arrow beyond the second. |  | +4 melee, +4 ranged, belt +4, gloves +4,<br>periapt +2, 95,000 gp |
+|  |  | +4 melee, +4 ranged, belt +4, gloves +4,<br>periapt +2, 95,000 gp |
 
 Bonus Trick: This animal companion is capable of learning one trick in addition to any that the ranger might choose to teach it (see the Handle Animal skill, page 74 of the Player’s Handbook). This bonus trick doesn’t require any training time or Handle Animal checks, and it doesn’t count against the normal limit of tricks known by the creature. The ranger selects this bonus trick, and once selected, it can’t be changed.
 
@@ -8055,11 +8042,7 @@ Table 4–23: NPC Gear Value
 | 9th | 12,000 gp | 19th | 170,000 gp |
 | 10th | 16,000 gp | 20th | 220,000 gp |
 
-like depending on how you play them. (Sometimes an NPC is not
-
-# ATTITUDES
-
-# NPC
+# NPC ATTITUDES
 
 In general, you run an NPC just as a player would run a PC: You take whatever actions the character would take, assuming the action is possible. That’s why it’s important to determine an NPC’s general outlook and characteristics ahead of time if possible, so you know how to play the character properly.
 
@@ -8069,19 +8052,9 @@ NPC Charisma Checks to Alter Other NPCs’ Attitudes: Should it come up, an NPC 
 
 # FLESHING OUT
 
-An NPC with a hacking cough and strong opinions about the king is always more interesting than one you portray only as Kiale, the 2nd-level commoner. Remember that NPCs aren’t just game statistics, they are individuals with personalities, quirks, and opinions. You should strive to make many of the NPCs you use in your memorable or just leaves the characters flat. That’s okay; not everyone is memorable in real life, either.)
+An NPC with a hacking cough and strong opinions about the king is always more interesting than one you portray only as Kiale, the 2nd-level commoner. Remember that NPCs aren’t just game statistics, they are individuals with personalities, quirks, and opinions. You should strive to make many of the NPCs you use in your game memorable characters whom the PCs will either
 
-This doesn’t mean that you need to write every NPC’s life story beforehand. As a rule of thumb, give an NPC one or two distinctive traits. Think of these traits as what the characters will remember the NPC by. (“Let’s go back and see that guy with the bad breath. He seemed to know what he was talking about, even if talking to him was unpleasant.”)
-
-Table 4–24: One Hundred Traits gives suggestions you can choose from when creating NPCs (or you can roll them randomly from the list if you desire). This table is only the beginning. Many more traits could be added to the list. None of the ones listed here have any effect on ability scores, skills, or game mechanics. Some may seem to interact with game statistics (such as strong body odor and Charisma). In such a case, don’t modify the Charisma score, but play the NPC so that the trait fits. For example, a character with body odor and a medium or high Charisma score is particularly personable to overcome the trait. A lawful good character with the cruel trait has no patience with or compassion for evil. A character with a high Dexterity score who has the trait of walking NPCS with a limp has sharp reflexes despite the drawback.
-
-You can also use game statistics to decide traits. If a character has a low Constitution score, he tires easily, so he might be overweight. If a character is highly intelligent, he might be quick with a joke or a snappy comeback. If a character has a lot of physical skills and feats, she’s probably athletic and muscular. Alignments also lend themselves to distinctive traits, such as altruism, sadism, like or dis- or a love for freedom.
-
-either
-
-game memorable characters whom the PCs will
-
-Table 4–24: One Hundred Traits 35
+Table 4–24: One Hundred Traits 35 like depending on how you play them. (Sometimes an NPC is not memorable or just leaves the characters flat. That’s okay; not everyone is memorable in real life, either.)
 
 | d% | Trait 36 |
 | --- | --- |
@@ -8118,6 +8091,12 @@ Table 4–24: One Hundred Traits 35
 | 32 | Overdressed 66 |
 | 33 | Nervous eye twitch 67 |
 | 34 | Fiddles and fidgets nervously 68 |
+
+This doesn’t mean that you need to write every NPC’s life story beforehand. As a rule of thumb, give an NPC one or two distinctive traits. Think of these traits as what the characters will remember the NPC by. (“Let’s go back and see that guy with the bad breath. He seemed to know what he was talking about, even if talking to him was unpleasant.”)
+
+Table 4–24: One Hundred Traits gives suggestions you can choose from when creating NPCs (or you can roll them randomly from the list if you desire). This table is only the beginning. Many more traits could be added to the list. None of the ones listed here have any effect on ability scores, skills, or game mechanics. Some may seem to interact with game statistics (such as strong body odor and Charisma). In such a case, don’t modify the Charisma score, but play the NPC so that the trait fits. For example, a character with body odor and a medium or high Charisma score is particularly personable to overcome the trait. A lawful good character with the cruel trait has no patience with or compassion for evil. A character with a high Dexterity score who has the trait of walking NPCS with a limp has sharp reflexes despite the drawback.
+
+You can also use game statistics to decide traits. If a character has a low Constitution score, he tires easily, so he might be overweight. If a character is highly intelligent, he might be quick with a joke or a snappy comeback. If a character has a lot of physical skills and feats, she’s probably athletic and muscular. Alignments also lend themselves to distinctive traits, such as altruism, sadism, like or dis- or a love for freedom.
 
 | Whistles a lot | 69 | Jumpy |
 | --- | --- | --- |
@@ -8992,11 +8971,7 @@ Table 5–5: Modern Era Weapons
 | Shotgun | 2d6 | 2d8 | ×2 | 30 ft. | 7 lb. | Piercing |
 | Grenade launcher | 1 | 1 | — | 70 ft. | 7 lb. | — |
 
-Weapons
-
-1 Fires fragmentation grenades or smoke grenades; see the Explosive
-
-| Explosive Weapons[^p146-1] | Damage | Blast Radius | Range Increment | Weight | Damage Type |
+| Explosive Weapons[^p146-1-2] | Damage | Blast Radius | Range Increment | Weight | Damage Type |
 | --- | --- | --- | --- | --- | --- |
 | Dynamite | 3d6[^p146-2] | 5 ft.[^p146-2] | 10 ft. | 1 lb. | Bludgeoning |
 | Grenade, fragmentation | 4d6 | 20 ft. | 10 ft. | 1 lb. | Slashing |
@@ -9012,7 +8987,7 @@ Table 5–6: Futuristic Weapons
 | Two-Handed Ranged Weapons |  |  |  |  |  |  |
 |  |  |  | ×2 | 120 ft. | 10 lb. | — |
 | Antimatter rifle | 6d6 | 6d8 |  |  |  |  |
-| Flamer | 3d4[^p146-1-2] | 3d6[^p146-1-2] | — | 20 ft. | 8 lb. | Fire |
+| Flamer | 3d4[^p146-1-3] | 3d6[^p146-1-3] | — | 20 ft. | 8 lb. | Fire |
 | Laser rifle | 3d6 | 3d8 | ×2 | 100 ft. | 7 lb. | — |
 
 The d20 MODERN® Roleplaying Game, a D&D-compatible roleplaying game for present-day adventures, contains a much more extensive treatment of firearms and other high-tech gear.
@@ -9029,11 +9004,7 @@ Rifle, Hunting: A hunting rifle can fire five times before it needs reloading (w
 
 Rifle, Automatic: An automatic rifle can fire thirty times before it needs reloading. Releasing an empty magazine and inserting a new one is a move action. As an attack, an automatic rifle can instead spray a space 10 feet across with ten bullets. If the attacker succeeds on an attack roll against AC 10, everyone in that space must make a DC 15 Reflex save or take the weapon’s damage. Shotgun: A shotgun is most effective at close range; on any successful attack, a –1 penalty is applied to the damage roll for each range increment of the attack. It can fire six times before it needs reloading (which requires a full-round action). The weapon uses shotgun shells, cylindrical cartridges that have a built-in firing cap at their base. They are packed with a mixture of gunpowder and small lead pellets.
 
-Grenade Launcher: A grenade launcher can fire fragmentation or smoke grenades using its range increment, but must be reloaded each time it fires, requiring a standard action. A grenade launcher is a tube set on a metal tripod and equipped with a sighting mech-
-
-table, below.
-
-anism. A single smoke grenade or fragmentation grenade easily slips into the tube.
+Grenade Launcher: A grenade launcher can fire fragmentation or smoke grenades using its range increment, but must be reloaded each time it fires, requiring a standard action. A grenade launcher is a tube set on a metal tripod and equipped with a sighting mechanism. A single smoke grenade or fragmentation grenade easily slips into the tube.
 
 Modern Era Explosive Weapons: These explosive grenadelike weapons work just like Renaissance grenadelike weapons (see above). for determining how attacks are made and what happens if the weapon misses its target.
 
@@ -14976,59 +14947,84 @@ Price 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 25 gp 50 gp 50 gp 25 gp 25 gp 25
 | 79–81 shadow evocation, greater | 3,000 gp | 37–40 hold monster, mass | 3,825 gp |  |  |
 | 82–84 shout, greater | 3,000 gp | 41–44 imprisonment | 3,825 gp |  |  |
 | 85–87 summon monster VIII<br>determine its level and then on the appropriate | 3,000 gp | 45–49 meteor swarm<br>subtable of Table ered | 3,825 gp<br>the default | because bards typically don’t involve | them- |
-|  |  | Divine Spell Scrolls to selves<br>suggestion.<br>are represented | in scribing<br>Likewise, some | scrolls). Examples: Tasha’s hideous<br>divine spells are different in level for | laughter,<br>clerics and |
+|  |  | Divine Spell Scrolls to selves<br>suggestion.<br>are represented<br>druids than they are for paladins and rangers. Such spells appear<br>on Table 7–24 at the level appropriate to a cleric or druid (consid-<br>ered the default because paladins and rangers typically don’t<br>involve themselves in scribing scrolls). Examples: read magic, lesser<br>restoration, reduce animal. | in scribing<br>Likewise, some | scrolls). Examples: Tasha’s hideous<br>divine spells are different in level for | laughter,<br>clerics and |
+|  |  | 36–37 detect snares and pits | 25 gp | 05–06 barkskin | 150 gp |
+|  |  | 38–39 detect undead | 25 gp | 07–09 bear’s endurance | 150 gp |
+|  |  | 40–41 divine favor | 25 gp | 10–12 bull’s strength | 150 gp |
+|  |  | 42–43 doom | 25 gp | 13–14 calm emotions | 150 gp |
+|  |  | 44–48 endure elements | 25 gp | 15–17 cat’s grace | 150 gp |
+|  |  | 49–50 entangle | 25 gp | 18 chill metal | 150 gp |
+|  |  | 51–52 entropic shield | 25 gp | 19–20 consecrate | 200 gp |
+|  |  | 53–54 faerie fire | 25 gp | 21–24 cure moderate wounds | 150 gp |
+|  |  | 55–56 goodberry | 25 gp | 25–26 darkness | 150 gp |
+|  |  | 57–58 hide from animals | 25 gp | 27 death knell | 150 gp |
+|  |  | 59–60 hide from undead | 25 gp | 28–30 delay poison | 150 gp |
+|  |  | 61–62 inflict light wounds | 25 gp | 31–32 desecrate | 200 gp |
+|  |  | 63–64 jump | 25 gp | 33–35 eagle’s splendor | 150 gp |
+|  |  | 65–66 longstrider | 25 gp | 36–37 enthrall | 150 gp |
+|  |  | 67–68 magic fang | 25 gp | 38–39 find traps | 150 gp |
+|  |  | 69–72 magic stone | 25 gp | 40 fire trap | 175 gp |
+|  |  | 73–74 magic weapon | 25 gp | 41–42 flame blade | 150 gp |
+|  |  | 75–78 obscuring mist | 25 gp | 43–44 flaming sphere | 150 gp |
+|  |  | 79–80 pass without trace | 25 gp | 45–46 fog cloud | 150 gp |
+|  |  | 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
+|  |  | 83–86 protection from chaos/<br>evil/good/law | 25 gp | 48 gust of wind<br>49 heat metal | 150 gp |
+|  |  | 87–88 remove fear | 25 gp | 50–51 hold animal | 150 gp |
+|  |  | 89–90 sanctuary | 25 gp | 52–54 hold person | 150 gp |
+|  |  | 91–92 shield of faith | 25 gp | 55–56 inflict moderate wounds | 150 gp |
+|  |  | 93–94 shillelagh | 25 gp | 57–58 make whole | 150 gp |
+|  |  | 95–96 speak with animals | 25 gp | 59–61 owl’s wisdom | 150 gp |
+|  |  | 97–98 summon monster I | 25 gp | 62 reduce animal | 150 gp |
+|  |  | 99–100 summon nature’s ally I | 25 gp | 63–64 remove paralysis | 150 gp |
+|  |  |  |  | 65–67 resist energy | 150 gp |
+|  |  | 2nd-Level Divine Spells<br>d% Spell | Market Price | 68–70 restoration, lesser<br>71–72 shatter | 150 gp<br>150 gp |
+|  |  | 01 animal messenger | 150 gp | 73–74 shield other | 150 gp |
+|  |  | 02 animal trance | 150 gp | 75–76 silence | 150 gp |
+|  |  | 03–04 augury | 175 gp |  | 150 gp |
 
 7–23: Arcane Spell Scrolls or Table 7–24: determine the specific spell.
 
-All the spells described in the Player’s
-
-Handbook
-
-on Table 7–23 and Table 7–24. Each scroll appears on a list according to the level of the spell scribed into it.
+All the spells described in the Player’s Handbook on Table 7–23 and Table 7–24. Each scroll appears on a list according to the level of the spell scribed into it.
 
 Several arcane spells are different in level for sorcerers and wizards than they are for bards. Such spells appear on Table 7–23 at the level appropriate to a sorcerer or wizard (consid-
 
 ### Table 7–24: Divine Spell Scrolls
 
-|  |  |  | 36–37 detect snares and pits | 25 gp | 05–06 barkskin | 150 gp |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 38–39 detect undead | 25 gp | 07–09 bear’s endurance | 150 gp |
-| d% | Spell | Market Price | 40–41 divine favor | 25 gp | 10–12 bull’s strength | 150 gp |
-| 01–07 | create water | 12 gp 5 sp | 42–43 doom | 25 gp | 13–14 calm emotions | 150 gp |
-| 08–14 | cure minor wounds | 12 gp 5 sp | 44–48 endure elements | 25 gp | 15–17 cat’s grace | 150 gp |
-| 15–22 | detect magic | 12 gp 5 sp | 49–50 entangle | 25 gp | 18 chill metal | 150 gp |
-| 23–29 | detect poison | 12 gp 5 sp | 51–52 entropic shield | 25 gp | 19–20 consecrate | 200 gp |
-| 30–36 | flare | 12 gp 5 sp | 53–54 faerie fire | 25 gp | 21–24 cure moderate wounds | 150 gp |
-| 37–43 | guidance | 12 gp 5 sp | 55–56 goodberry | 25 gp | 25–26 darkness | 150 gp |
-| 44–50 | inflict minor wounds | 12 gp 5 sp | 57–58 hide from animals | 25 gp | 27 death knell | 150 gp |
-| 51–57 | know direction | 12 gp 5 sp | 59–60 hide from undead | 25 gp | 28–30 delay poison | 150 gp |
-| 58–65 | light | 12 gp 5 sp | 61–62 inflict light wounds | 25 gp | 31–32 desecrate | 200 gp |
-| 66–72 | mending | 12 gp 5 sp | 63–64 jump | 25 gp | 33–35 eagle’s splendor | 150 gp |
-| 73–79 | purify food and drink | 12 gp 5 sp | 65–66 longstrider | 25 gp | 36–37 enthrall | 150 gp |
-| 80–86 | read magic | 12 gp 5 sp | 67–68 magic fang | 25 gp | 38–39 find traps | 150 gp |
-| 87–93 | resistance | 12 gp 5 sp | 69–72 magic stone | 25 gp | 40 fire trap | 175 gp |
-| 94–100 | virtue | 12 gp 5 sp | 73–74 magic weapon | 25 gp | 41–42 flame blade | 150 gp |
-|  |  |  | 75–78 obscuring mist | 25 gp | 43–44 flaming sphere | 150 gp |
-| 1st-Level | Divine Spells |  |  |  |  |  |
-|  |  |  | 79–80 pass without trace | 25 gp | 45–46 fog cloud | 150 gp |
-| d% | Spell | Market Price | 81–82 produce flame | 25 gp | 47 gentle repose | 150 gp |
-| 01 | alarm | 100 gp | 83–86 protection from chaos/<br>evil/good/law | 25 gp | 48 gust of wind<br>49 heat metal | 150 gp |
-| 02–03 | bane | 25 gp |  |  |  | 150 gp |
-| 04–06 | bless | 25 gp | 87–88 remove fear | 25 gp | 50–51 hold animal | 150 gp |
-| 07–09 | bless water | 50 gp | 89–90 sanctuary | 25 gp | 52–54 hold person | 150 gp |
-| 10 | bless weapon | 100 gp | 91–92 shield of faith | 25 gp | 55–56 inflict moderate wounds | 150 gp |
-| 11–12 | calm animals | 25 gp | 93–94 shillelagh | 25 gp | 57–58 make whole | 150 gp |
-| 13–14 | cause fear | 25 gp | 95–96 speak with animals | 25 gp | 59–61 owl’s wisdom | 150 gp |
-| 15–16 | charm animal | 25 gp | 97–98 summon monster I | 25 gp | 62 reduce animal | 150 gp |
-| 17–19 | command | 25 gp | 99–100 summon nature’s ally I | 25 gp | 63–64 remove paralysis | 150 gp |
-| 20–21 | comprehend languages | 25 gp |  |  | 65–67 resist energy | 150 gp |
-| 22–26 | cure light wounds | 25 gp | 2nd-Level Divine Spells<br>d% Spell | Market Price | 68–70 restoration, lesser<br>71–72 shatter | 150 gp |
-| 27–28 | curse water | 50 gp |  |  |  | 150 gp |
-| 29–30 | deathwatch | 25 gp | 01 animal messenger | 150 gp | 73–74 shield other | 150 gp |
-| 31–32 | detect animals or plants | 25 gp | 02 animal trance | 150 gp | 75–76 silence | 150 gp |
-| 33–35 | detect chaos/evil/good/law | 25 gp | 03–04 augury | 175 gp |  |  |
+0-Level Divine Spells
 
-0-Level Divine Spells druids than they are for paladins and rangers. Such spells appear on Table 7–24 at the level appropriate to a cleric or druid (considered the default because paladins and rangers typically don’t involve themselves in scribing scrolls). Examples: read magic, lesser restoration, reduce animal.
+| d% | Spell | Market Price |
+| --- | --- | --- |
+| 01–07 | create water | 12 gp 5 sp |
+| 08–14 | cure minor wounds | 12 gp 5 sp |
+| 15–22 | detect magic | 12 gp 5 sp |
+| 23–29 | detect poison | 12 gp 5 sp |
+| 30–36 | flare | 12 gp 5 sp |
+| 37–43 | guidance | 12 gp 5 sp |
+| 44–50 | inflict minor wounds | 12 gp 5 sp |
+| 51–57 | know direction | 12 gp 5 sp |
+| 58–65 | light | 12 gp 5 sp |
+| 66–72 | mending | 12 gp 5 sp |
+| 73–79 | purify food and drink | 12 gp 5 sp |
+| 80–86 | read magic | 12 gp 5 sp |
+| 87–93 | resistance | 12 gp 5 sp |
+| 94–100 | virtue | 12 gp 5 sp |
+| 1st-Level | Divine Spells |  |
+| d% | Spell | Market Price |
+| 01 | alarm | 100 gp |
+| 02–03 | bane | 25 gp |
+| 04–06 | bless | 25 gp |
+| 07–09 | bless water | 50 gp |
+| 10 | bless weapon | 100 gp |
+| 11–12 | calm animals | 25 gp |
+| 13–14 | cause fear | 25 gp |
+| 15–16 | charm animal | 25 gp |
+| 17–19 | command | 25 gp |
+| 20–21 | comprehend languages | 25 gp |
+| 22–26 | cure light wounds | 25 gp |
+| 27–28 | curse water | 50 gp |
+| 29–30 | deathwatch | 25 gp |
+| 31–32 | detect animals or plants | 25 gp |
+| 33–35 | detect chaos/evil/good/law | 25 gp |
 
 6th-Level Divine Spells
 
@@ -19931,7 +19927,7 @@ David Noonan, a game designer at Wizards of the Coast, Inc. was one of the devel
 
 James Wyatt is also a game designer at Wizards of the Coast, Inc. Best known for designing Oriental Adventures, James recently worked on the Fiend Folio, the D&D Arms and Equipment Guide, and the forthcoming Book of Exalted Deeds. He worked on D&D v.3.5 as a designated kibitzer.
 
-# Dungeon Master's
+# Dungeon Master's Guide v.3.5 Errata
 
 ### Errata Rule: Primary Sources
 
@@ -19974,8 +19970,6 @@ Dungeon Master’s G uide, page 117
 Problem: The 17th-level fighter has his Str enhanced by +2 (see top right of page), but the enhancement isn’t accounted for in his gear.
 
 Solution: Add “gauntlets of ogre power +2” to the 17thlevel Gear entry on Table 4–16. Add “gauntlets +2” to the 18th-level Gear entry on the table.
-
-# Guide v.3.5 Errata
 
 ### NPC Monk
 
@@ -20142,16 +20136,18 @@ Version 032004
 [^p92-2]: A successful Swim check lets a creature move one-quarter its speed as a move action or one-half its speed as a full-round action.
 [^p92-3]: Creatures have firm footing when walking along the bottom, braced against a ship’s hull, or the like. A creature can only walk along the bottom if it wears or carries enough gear to weigh itself down—at least 16 pounds for Medium creatures, twice that for each size category larger than Medium, and half that for each size category smaller than Medium.
 [^p92-4]: Creatures flailing about in the water (usually because they failed their Swim checks) have a hard time fighting effectively. An off-balance creature loses its Dexterity bonus to Armor Class, and opponents gain a +2 bonus on attacks against it.
-[^p94-1]: Temperate includes forest, hills, marsh, mountains, plains, and warm
-[^p94-2]: Winter is cold, summer is warm, spring and autumn are temperate. Marsh
+[^p94-1]: Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic.
+[^p94-2]: Winter is cold, summer is warm, spring and autumn are temperate. Marsh regions are slightly warmer in winter.
+[^p95-1]: The siege weapon category includes ballista and catapult attacks as well as boulders tossed by giants.
+[^p95-2]: Flying or airborne creatures are treated as one size category smaller than their actual size, so an airborne Gargantuan dragon is treated as Huge for purposes of wind effects. Checked: Creatures are unable to move forward against the force of the Knocked Down: Creatures are knocked prone by the force of the wind. Blown Away: Creatures on the ground are knocked prone and rolled 1d4 creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal
 [^p100-star]: See description for special rules.
 [^p102-1]: Use this modifier if the characters are not as famous in this city as other characters of their level would be. Perhaps they’re new to the area, or they simply keep their activities quiet. Never apply this modifier to characters of lower than 6th level.
 [^p102-2]: Use this modifier if the characters are more widely known in this city than other characters of their level would be. Perhaps they have been publicly recognized for saving the mayor, or their faces are on wanted posters all over town.
 [^p105-star]: If paid to create a specific item, use item prices and working times instead.
 [^p106-star]: Cumulative per cohort killed.
-[^p112-1]: Reroll to determine the NPC’s base race or kind. (On the reroll, ignore
-[^p112-2]: If the creature is exceptionally powerful, reduce its class level to balance.
-[^p115-star]: Includes domain spells. You must choose one spell per spell level from
+[^p112-1]: Reroll to determine the NPC’s base race or kind. (On the reroll, ignore rolls marked with a 1.)
+[^p112-2]: If the creature is exceptionally powerful, reduce its class level to balance. If its class level is 0 or lower, reroll.
+[^p115-star]: Includes domain spells. You must choose one spell per spell level from the appropriate domains.
 [^p119-1]: Bonus Feat: either Improved Grapple or Stunning Fist.
 [^p119-2]: Bonus Feat: either Combat Reflexes or Deflect Arrows.
 [^p119-3]: Bonus Feat: either Improved Disarm or Improved Trip.
@@ -20165,9 +20161,10 @@ Version 032004
 [^p145-3]: Reach weapon.
 [^p145-4]: Except as indicated, treat a katana as a masterwork bastard sword.
 [^p145-1-2]: Bombs and smoke bombs require no proficiency to use.
-[^p146-1]: Dynamite and grenades require no proficiency to use.
+[^p146-1]: Fires fragmentation grenades or smoke grenades; see the Explosive Weapons table, below.
 [^p146-2]: See description.
-[^p146-1-2]: See description.
+[^p146-1-2]: Dynamite and grenades require no proficiency to use.
+[^p146-1-3]: See description.
 [^p152-star]: The encounter is with a creature or creatures on the Material Plane that the PCs can see; generate an appropriate dungeon or wilderness encounter.
 [^p172-1]: Choose a common race for the base creature’s race.
 [^p172-2]: Natural lycanthropes have an effective character level (ECL) of 2 + animal form HD + class levels.

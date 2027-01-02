@@ -820,6 +820,36 @@ def _aligned_table(lines, segs, block, body, frames=None, band=None) -> Optional
         1 for i in block if lines[i].x1 > band[0] + 1.0 and lines[i].x0 < band[1] - 1.0
     ) if band is not None else 0
     seam = crossings >= 2
+    if crossings == 1 and band is not None:
+        # One crossing line can be a half's own row: a page-width table cut at
+        # its seam leaves the label that ran over the column edge on the far
+        # side (`undead 3 1+1 ...` of Table 3-6), and once the page's footnote
+        # lines are rejoined and stop padding the count there is nothing else
+        # in the block to cross. A lone crossing line that is one cell deeper
+        # than every other row, and whose cells all sit on starts the block
+        # repeats, is that row rather than a spanning header label or a wrapped
+        # tail - both of which carry fewer, not more, segments than the rows.
+        cross = [
+            i for i in block
+            if lines[i].x1 > band[0] + 1.0 and lines[i].x0 < band[1] - 1.0
+        ]
+        shape0 = Counter(len(segs[i]) for i in block if len(segs[i]) >= 2)
+        fullest0 = max(shape0, key=lambda n: (shape0[n], -n)) if shape0 else 0
+        if (
+            len(cross) == 1
+            and fullest0 >= 2
+            and len(segs[cross[0]]) == fullest0 + 1
+            and all(
+                sum(
+                    1
+                    for w in lines[cross[0]].words
+                    if not w.hidden and a - 0.5 <= w.x0 and w.x1 <= b + 0.5
+                )
+                <= 3
+                for a, b in segs[cross[0]]
+            )
+        ):
+            seam = True
     # ...and the block has to be one side of that cut, not something that already
     # saw the whole page. A block reaching from before the band to past it was never
     # split by the corridor: it is two tables printed side by side, or a block on a

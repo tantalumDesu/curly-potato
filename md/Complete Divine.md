@@ -360,16 +360,6 @@ Upon reaching 4th level, and at every even-numbered shugenja level after that (6
 | — | — | — | — | — | — |
 | —<br>o+1+0<br>o+1+1<br>o+1+1<br>o+2+1<br>o+2+1<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2 | —<br>—<br>—<br>o+1+0<br>o+1+1<br>o+1+1<br>o+2+1<br>o+2+1<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2<br>o+2+2 | —<br>—<br>—<br>—<br>—<br>o+1+0<br>o+1+1<br>o+1+1<br>o+2+1<br>o+2+1<br>o+2+1<br>o+2+1<br>o+2+1<br>o+2+1 | —<br>—<br>—<br>—<br>—<br>—<br>—<br>o+1+0<br>o+1+1<br>o+1+1<br>o+2+1<br>o+2+1<br>o+2+1<br>o+2+1 | —<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>o+1+0<br>o+1+1<br>o+1+1<br>o+2+1<br>o+2+1 | —<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>—<br>o+1+0<br>o+1+1<br>o+2+1 |
 
-level,
-
-starting at 1st. The “o” on this list represents that. The
-
-shugenja’s
-
-number in the middle is the number of spells of the number of spells known of any element.
-
-favored element, and the final number is the additional
-
 same time that he gains new spells known for the level. A shugenja still must honor his elemental focus.
 
 Shugenjas do not have spellbooks, though they write their spells on ofudas. These ofudas serve as divine focus items and must be read as part of the spellcasting process. Shugenjas can use the Scribe Scroll feat to create magic scrolls that work the same as a wizard or cleric’s scrolls.
@@ -700,7 +690,7 @@ Table 2–1: Divine Prestige Classes
 
 | Group | Prestige Classes |
 | --- | --- |
-| Good guys | Church inquisitor, consecrated harrier, |
+| Good guys | Church inquisitor, consecrated harrier,<br>of Pelor, rainbow servant, sacred exorcist, seeker of the Misty Isle, shining blade of Heironeous |
 
 For example, if Joan (a 14th-level paladin) gains five levels in the church inquisitor prestige class, she would gain the granted power of the Inquisition domain, which grants her a +4 bonus on all dispel checks. She would have the spellcasting ability of a 15th-level paladin (since the church inquisitor prestige class adds one level to the character’s divine spellcasting ability). Thus, when she chooses her spells during her morning prayers, she could choose detect chaos as one of her 1st-level paladin spells and detect thoughts as one of her 3rd-level spells. Zone of truth and discern lies are already on her spell list at the same level or a lower level, so the domain does not affect her 2nd-level or 4th-level spell options.
 
@@ -714,10 +704,6 @@ Many of these prestige classes, such as the radiant servant of Pelor, are specif
 
 evangelist, holy liberator, hospitaler, radiant servant
 
-exorcist,
-
-of Pelor, rainbow servant, sacred seeker of the Misty Isle, shining blade of Heironeous
-
 entropomancer,
 
 Bad guys Black flame zealot, blighter, evangelist, ur-priest
@@ -728,7 +714,7 @@ Extra domains Church inquisitor, contemplative, seeker of the Misty Isle, warpri
 
 | Strong spellcasting | Church inquisitor, contemplative,<br>sacred exorcist |
 | --- | --- |
-| Moderate spellcasting | Entropomancer, hospitaler, rainbow<br>shining blade of Heironeous, Void |
+| Moderate spellcasting | Entropomancer, hospitaler, rainbow<br>shining blade of Heironeous, Void disciple, warpriest |
 | Separate spellcasting | Blighter, consecrated harrier, divine<br>temple raider of Olidammara, ur-priest |
 | Arcane spellcasting | Divine oracle, geomancer, rainbow |
 | Combat-focused | Consecrated harrier, divine crusader,<br>shining blade of Heironeous, warpriest |
@@ -738,7 +724,9 @@ divine
 
 oracle, geomancer, radiant servant of Pelor,
 
-servant, sacred fist, seeker of the Misty Isle, disciple, warpriest crusader, holy liberator, pious templar,
+servant, sacred fist, seeker of the Misty Isle,
+
+crusader, holy liberator, pious templar,
 
 servant, Void disciple holy liberator, hospitaler, pious templar, sacred fist,
 
@@ -1114,7 +1102,13 @@ Immune to Charms (Ex): A church inquisitor of 2nd level or higher is immune to a
 
 Pierce Illusion (Su): At 3rd level, the church inquisitor gains the supernatural ability to penetrate illusions and disguises at will. Whenever an inquisitor sees an illusion or disguise spell of any sort, he immediately makes a Will save to see through it. The inquisitor need not interact with or touch the illusion, visual contact is enough to give the Will save.
 
-Pierce Disguise (Ex): The inquisitor has a +4 competence bonus on Spot checks against domain granted power) applies to this check. This ability undoes the effect of alter self, polymorph, shapechange, and alternate form abilities, whether exceptional, spell-like, or supernatural in nature. The affected creature cannot change its shape again for 1d6 rounds. The church inquisitor can use this ability at will.
+Pierce Disguise (Ex): The inquisitor has a +4 competence bonus on Spot checks against
+
+Darek Olrock, a church inquisitor the Disguise skill.
+
+Immune to Compulsions (Ex): A church inquisitor of 5th level or higher is immune to all compulsion spells and effects.
+
+Force Shapechange (Su): A church inquisitor of 6th level or higher can force a creature into its natural form. The church inquisitor must make a successful melee touch attack against the creature. If the attack is successful, the church inquisitor makes a caster level check as if casting dispel magic against the shapechanging effect. The church inquisitor’s +4 bonus on dispel checks (the Inquisition domain granted power) applies to this check. This ability undoes the effect of alter self, polymorph, shapechange, and alternate form abilities, whether exceptional, spell-like, or supernatural in nature. The affected creature cannot change its shape again for 1d6 rounds. The church inquisitor can use this ability at will.
 
 Immunity to Possession (Ex): A church inquisitor of 8th level or higher has immunity to magic jar, soul bind, trap the soul, a ghost’s malevolence ability, and all other spells or effects that displace or replace a character’s life force. The character can still travel to the planes via astral projection, if so desired.
 
@@ -1124,17 +1118,7 @@ Learn the Truth (Su): By touching a creature that has lied to him, a church inqu
 
 ## SAMPLE CHURCH INQUISITOR
 
-Darek Olrock: Male dwarf cleric of Moradin 5/church inquisitor 4; CR 9; Medium humanoid; HD 5d8+5 plus 4d8+4; hp 53; Init –1; Spd 20 ft.; AC 22, touch 9, flat-footed 22; Base Atk +6; Grp +8; Atk +9 melee (1d8+3, +1 heavy mace); Full Atk +9/+4 melee (1d8+3, +1 heavy mace); SA spells, turn undead 2/day (+1, 2d6+4, 5th); SQ darkvision
-
-inquisitor
-
-Darek Olrock, a church the Disguise skill.
-
-Immune to Compulsions (Ex): A church inquisitor of 5th level or higher is immune to all compulsion spells and effects.
-
-Force Shapechange (Su): A church inquisitor of 6th level or higher can force a creature into its natural form. The church inquisitor must make a successful melee touch attack against the creature. If the attack is successful, the church inquisitor makes a caster level check as if casting dispel magic against the shapechanging effect. The church inquisitor’s +4 bonus on dispel checks (the Inquisition
-
-60 ft., detect evil, dwarf traits, immunity to charms, pierce disguise, pierce illusions; AL LG; SV Fort +6† (+8† against poison), Ref +1†, Will +11†; Str 14, Dex 8, Con 12, Int 14, Wis 16, Cha 8.
+Darek Olrock: Male dwarf cleric of Moradin 5/church inquisitor 4; CR 9; Medium humanoid; HD 5d8+5 plus 4d8+4; hp 53; Init –1; Spd 20 ft.; AC 22, touch 9, flat-footed 22; Base Atk +6; Grp +8; Atk +9 melee (1d8+3, +1 heavy mace); Full Atk +9/+4 melee (1d8+3, +1 heavy mace); SA spells, turn undead 2/day (+1, 2d6+4, 5th); SQ darkvision 60 ft., detect evil, dwarf traits, immunity to charms, pierce disguise, pierce illusions; AL LG; SV Fort +6† (+8† against poison), Ref +1†, Will +11†; Str 14, Dex 8, Con 12, Int 14, Wis 16, Cha 8.
 
 Skills and Feats: Concentration +13 (+17 when casting defensively), Decipher Script +5, Knowledge (arcana) +5, Knowledge (religion) +9, Search +5, Sense Motive +10, Spellcraft +5, Spot +7 (+11 against the Disguise skill); Combat Casting, Glorious Weapons*, Skill Focus (Sense Motive), Spell Penetration.
 
@@ -1227,9 +1211,7 @@ Sanctified Sight
 
 Dispel Magic (Sp): A 3rd-level consecrated harrier can use dispel magic as a spell-like ability. She may add her blessing of scripture bonus on dispel checks when using this
 
-Raina Derrylan, Table 2–5: The Consecrated Harrier spell-like ability. She may use this ability a number of times per day equal to her Wisdom modifier (minimum 1).
-
-a consecrated harrier
+Raina Derrylan, a consecrated harrier Table 2–5: The Consecrated Harrier spell-like ability. She may use this ability a number of times per day equal to her Wisdom modifier (minimum 1).
 
 ————Spells per Day————
 
@@ -1305,7 +1287,7 @@ Adaptation: Central to this prestige class is the notion of gaining power throug
 
 Hit Die: d6.
 
-Serena Sparklegern Table 2–6: The Contemplative
+Serena Sparklegern Hedow, a contemplative Table 2–6: The Contemplative
 
 | Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
@@ -1343,8 +1325,6 @@ All of the following are class features of the contemplative prestige class.
 Weapon and Armor Proficiency: Contemplatives gain no weapon or armor proficiencies. Spells per Day/Spells
 
 Known: A contemplative who was previously a spellcaster continues to gain access to more powerful divine magic while following the contemplative path. Thus, when a new contemplative level is gained, the character gains new spells per day (and spells known, if applicable) as
-
-Hedow, a contemplative
 
 Spells per Day health +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
 
@@ -1402,7 +1382,7 @@ Paladins make good divine crusaders, as do clerics (particularly those of martia
 
 NPC divine crusaders typically work side-by-side with others who
 
-Goldern Arrow, a
+Goldern Arrow, a divine crusader
 
 Table 2–7: The Divine Crusader Class Base Fort Ref Will Level Attack Bonus Save Save Save Special share their devotion, such as clerics or other divine crusaders. They get along well with other crusaders who share the same deity (even if their chosen domains differ), and some even ally themselves with divine crusaders who share a domain but not a deity, though alignments must be similar as well (divine crusaders of Corellon Larethian and Gruumsh don’t get along, even if both have chosen the War domain).
 
@@ -1437,8 +1417,6 @@ Skill Points at Each Level: 2 + Int modifier.
 ## CLASS FEATURES
 
 Weapon and Armor Proficiency: The divine crusader gains no weapon or armor proficiencies.
-
-divine crusader
 
 ————— Spells per Day ————
 
@@ -1688,7 +1666,7 @@ While clerics and even druids can make powerful evangelists, few trade in their 
 
 Good evangelists bolster and strengthen their allies and often see other people as students or even a flock to be educated or guided. Evil evangelists view others as unenlightened
 
-Orellen, an and seek to enforce their will upon others. While a good evangelist may use his abilities to sway or even convert others to his belief system, those who follow the path of evil tend to intimidate and dominate others.
+Orellen, an evangelist and seek to enforce their will upon others. While a good evangelist may use his abilities to sway or even convert others to his belief system, those who follow the path of evil tend to intimidate and dominate others.
 
 Adaptation: Bards who revere St. Cuthbert (described in Chapter 5) sometimes become inspiring or terrifying evangelists. Any deity that inspires particular zealousness in his followers or who sponsors active efforts to increase the size of the faith would make a good patron for an evangelist.
 
@@ -1711,8 +1689,6 @@ The evangelist’s class skills (and the key ability for each skill) are Bluff (
 Craft (Int), Diplomacy (Cha), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha), Knowledge (all skills, taken individually) (Int), Listen (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), and Speak Language (n/a). See Chapter 4 of the Player’s Handbook for skill descriptions.
 
 Skill Points at Each Level: 6 + Int modifier.
-
-evangelist
 
 Table 2–10: The Evangelist
 
@@ -1804,15 +1780,11 @@ Skills: Knowledge (arcana) 6 ranks, Knowledge (nature) 6 ranks.
 
 Spells: Able to cast 2nd-level arcane spells and 2nd-level divine spells.
 
-## CLASS SKILLS he can
+## CLASS SKILLS
 
-The geomancer’s class skills (and the key ability for each skill) are Climb (Str), Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Scry (Int), Spellcraft (Int), Survival (Wis), and Swim (Str). See Chapter 4 of the Player’s Handbook for skill descriptions.
+The geomancer’s class skills (and the key ability skill) are Climb (Str), Concentration (Con), Craft Diplomacy (Cha), Handle Animal (Cha), Heal edge (arcana) (Int), Knowledge (geography) (Int), (nature) (Int), Scry (Int), Spellcraft (Int), Survival Swim (Str). See Chapter 4 of the Player’s Handbook descriptions.
 
 Skill Points at Each Level: 4 + Int modifier.
-
-mix or match spellcasting parameters from any of his classes to gain the maximum possible advantage for any spell with a spell level equal to or less than his spell versatility score. Thus, as a 4th-level geomancer, he can cast any of his 3rd-level or lower sorcerer/wizard spells with no chance of arcane spell failure from armor. (The druidic prohibition against metal armor still applies to druid/geomancers, however, since this stricture stems from a spiritual oath rather than a prac-
-
-geomancer
 
 ## CLASS FEATURES
 
@@ -1824,7 +1796,7 @@ Spells per Day/Spells Known: At each geomancer level, the character gains new sp
 
 Spell Versatility: At 1st level, the geomancer learns to blend divine and arcane magic. He still acquires and prepares his spells in the normal manner for his individual spellcasting classes. When he casts them, however,
 
-Table 2–11: The Geomancer
+Table 2–11: The Geomancer mix or match spellcasting parameters from any of his classes to gain the maximum possible advantage for any spell with a spell level equal to or less than his spell versatility score. Thus, as a 4th-level geomancer, he can cast any of his 3rd-level or lower sorcerer/wizard spells with no chance of arcane spell failure from armor. (The druidic prohibition against metal armor still applies to druid/geomancers, however, since this stricture stems from a spiritual oath rather than a practical limitation.) The geomancer may use his Wisdom modifier to set the save DC for arcane spells, or his Charisma or Intelligence modifier (whichever he would normally use for arcane spells) to set the save DC for divine spells. If a spell requires either an arcane material component or a divine focus, he may use either. A cleric/geomancer who also has levels of wizard, sorcerer, or bard can spontaneously convert any prepared arcane or divine spell (except a domain spell) of an appropriate level into a cure or inflict spell of equal or lower level, though he must be capable of casting the latter as a cleric.
 
 | Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
@@ -1839,15 +1811,21 @@ Table 2–11: The Geomancer
 | 9th | +6 | +6 | +3 | +6 |
 | 10th | +7 | +7 | +3 | +7 |
 
-tical limitation.) The geomancer may use his Wisdom modifier to set the save DC for arcane spells, or his Charisma or Intelligence modifier (whichever he would normally use for arcane spells) to set the save DC for divine spells. If a spell requires either an arcane material component or a divine focus, he may use either. A cleric/geomancer who also has levels of wizard, sorcerer, or bard can spontaneously convert any prepared arcane or divine spell (except a domain spell) of an appropriate level into a cure or inflict spell of equal or lower level, though he must be capable of casting the latter as a cleric.
-
 Drift: The character slowly becomes closer to nature. At each geomancer level, choose a drift from the appropriate stage (see Drift, below).
 
 Ley Lines: At 2nd level, the geomancer learns to create magical connections with a specific type of terrain. Choose one of the following terrain types: aquatic, desert, forest, hills, marsh, mountains, or plains. In that terrain, the geomancer’s effective caster level for all spells increases by +1. At 6th level and again at 10th level, the character may either choose a new terrain in which to receive the benefit (at +1), or increase his
 
 Spells per Day/Spells Known +1 level of existing class versatility 1 +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class versatility 5 +1 level of existing class +1 level of existing class +1 level of existing class +1 level of existing class versatility 9 +1 level of existing class
 
-Rendela, a
+he can for each
+
+(any) (Int), (Wis), Knowl-
+
+Knowledge
+
+(Wis), and for skill
+
+Rendela, a geomancer
 
 Special Drift 1, spell versatility 0 Drift 1, ley lines +1, spell Drift 2, spell versatility 2 Drift 2, spell versatility 3 Drift 3, spell versatility 4 Drift 3, ley lines +2, spell Drift 4, spell versatility 6 Drift 4, spell versatility 7 Drift 5, spell versatility 8 Drift 5, ley lines +3, spell
 
@@ -1995,21 +1973,11 @@ Aura of Good (Ex): The power of a holy liberator’s aura of good (see the detec
 
 Detect Evil (Sp): The holy liberator can use detect evil as a spell-like ability at will.
 
-Smite Evil (Su): Once per day, a holy liberator may attempt to smite evil with one normal melee attack. He adds his Charisma modifier (if positive) to his attack roll and deals 1 extra point of damage per class level. For example, a 9th-level holy liberator armed with a longsword would deal 1d8+9 points of damage, plus any additional bonuses for high Strength or magical effects that normally apply. If the holy liberator accidentally smites a creature that is not evil, the smite has no effect but it is still used up for that day.
+Smite Evil (Su): Once per day, a holy liberator may attempt to smite evil
 
-At 5th level, the holy liberator may smite evil twice per day, and at 10th level three times per day.
+Shallas the Headstrong, a holy liberator
 
-Remove Fatigue (Su): A holy liberator of 2nd level or higher can eliminate fatigue in any creature he touches. Using this ability is a standard action; the holy liberator may use it a number of times per day equal to 3 + his Charisma modifier.
-
-Aura of Resolve (Ex): Beginning at 3rd level, the holy liberator gains immunity to all charm and compulsion effects. His mind is his own, and no other creature can control his thoughts or actions. Each ally within 10 feet of him gains a +4 morale bonus on saving throws against charm or compulsion effects. This ability functions while the holy liberator is conscious, but not if he is unconscious or dead.
-
-Divine Grace (Su): A holy liberator of 4th level or higher applies
-
-Headstrong,
-
-Shallas the
-
-Table 2–12: The Holy Liberator a holy liberator
+Table 2–12: The Holy Liberator with one normal melee attack. He adds his Charisma modifier (if positive) to his attack roll and deals 1 extra point of damage per class level. For example, a 9th-level holy liberator armed with a longsword would deal 1d8+9 points of damage, plus any additional bonuses for high Strength or magical effects that normally apply. If the holy liberator accidentally smites a creature that is not evil, the smite has no effect but it is still used up for that day.
 
 | Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
@@ -2023,6 +1991,14 @@ Table 2–12: The Holy Liberator a holy liberator
 | 8th | +8 | +6 | +2 | +2 | Break enchantment |
 | 9th | +9 | +6 | +3 | +2 | — |
 | 10th | +10 | +7 | +3 | +3 | Smite evil 3/day |
+
+At 5th level, the holy liberator may smite evil twice per day, and at 10th level three times per day.
+
+Remove Fatigue (Su): A holy liberator of 2nd level or higher can eliminate fatigue in any creature he touches. Using this ability is a standard action; the holy liberator may use it a number of times per day equal to 3 + his Charisma modifier.
+
+Aura of Resolve (Ex): Beginning at 3rd level, the holy liberator gains immunity to all charm and compulsion effects. His mind is his own, and no other creature can control his thoughts or actions. Each ally within 10 feet of him gains a +4 morale bonus on saving throws against charm or compulsion effects. This ability functions while the holy liberator is conscious, but not if he is unconscious or dead.
+
+Divine Grace (Su): A holy liberator of 4th level or higher applies
 
 Spells per Day 1st 2nd 3rd 4th evil, smite evil 1/day 0 — — — 1 — — — 1 0 — — 1/week, divine grace 1 1 — — 1 1 0 — 1 1 1 — 2 1 1 0 2/week 2 1 1 1 2 2 1 1 2 2 2 1
 
@@ -2050,26 +2026,24 @@ Shallas the Headstrong: Male half-elf fighter 7/holy liberator 6; CR 13; Medium 
 
 Skills and Feats: Diplomacy +13, Intimidate +8, Jump +12, Sense Motive +12; Cleave, Combat Expertise, Improved Critical (longsword)B, Improved DisarmB, Iron Will, Power Attack, Quick Draw, Weapon Focus (longsword)B, Weapon Specialization (longsword)B.
 
-CELESTIAL COMPANION The holy liberator’s celestial companion is superior to a normal Monster Manual. It further gains HD and special abilities based on
+CELESTIAL COMPANION The holy liberator’s celestial companion is superior to a normal animal of its type. It has the celestial template, as described in the Monster Manual. It further gains HD and special abilities based on the holy liberator’s character level (see the table).
 
-Natural Character Bonus Armor Dex Level HD Adj. Adj. Int Special animal of its type. It has the celestial template, as described in the the holy liberator’s character level (see the table).
+Natural Character Bonus Armor Dex Level HD Adj. Adj. Int Special
 
 Empathic
 
-12th or less +2 +1 +1 6 saving
+12th or less +2 +1 +1 6 saving throws, share spells
 
 | 13th–15th | +4 | +3 | +2 | 7 | Speak |
 | --- | --- | --- | --- | --- | --- |
 | 16th–18th | +6 | +5 | +3 | 8 | Blood |
 | 19th–20th | +8 | +7 | +4 | 9 | Spell |
 
-See the Paladin’s Mount sidebar in the Player’s Handbook for Dex Adj.: Add this figure to the companion’s Dexterity score. Improved Speed (Ex): The mount’s speed increases by 10 ft. if its acter level is 16th or higher, the mount’s speed increases by a total Blood Bond (Ex): The companion gains a +2 bonus on all attacks, ened or harmed. Spell Resistance (Ex): A companion’s spell resistance equals the
+See the Paladin’s Mount sidebar in the Player’s Handbook for definitions of the terms in this table, except as listed below. Dex Adj.: Add this figure to the companion’s Dexterity score. Improved Speed (Ex): The mount’s speed increases by 10 ft. if its liberator’s character level is 15th or lower. If the liberator’s character level is 16th or higher, the mount’s speed increases by a total of +20 feet. Blood Bond (Ex): The companion gains a +2 bonus on all attacks, checks, and saves if it witnesses the holy liberator being threatened or harmed. Spell Resistance (Ex): A companion’s spell resistance equals the liberator’s class level +10.
 
-link, improved evasion, improved speed +10 ft., share throws, share spells with holy liberator bond, improved speed +20 ft. resistance definitions of the terms in this table, except as listed below.
+link, improved evasion, improved speed +10 ft., share
 
-liberator’s character level is 15th or lower. If the liberator’s charof +20 feet. checks, and saves if it witnesses the holy liberator being threat-
-
-liberator’s class level +10.
+with holy liberator bond, improved speed +20 ft. resistance
 
 Spells Prepared (2/1; save DC 11 + spell level): 1st—bless weapon, divine favor; 2nd—heroism.
 
@@ -2235,6 +2209,14 @@ Table 2–14: The Pious Templar templars are not unknown in temples of Kord or E
 | 1st | +1 | +2 | 0 | +2 | Mettle |
 | 2nd | +2 | +3 | 0 | +3 | Smite 1/day |
 | 3rd | +3 | +3 | +1 | +3 | Damage reduction |
+|  |  |  |  |  | Weapon Specialization |
+| 4th | +4 | +4 | +1 | +4 | Bonus feat |
+| 5th | +5 | +4 | +1 | +4 | — |
+| 6th | +6 | +5 | +2 | +5 | Smite 2/day |
+| 7th | +7 | +5 | +2 | +5 | Damage reduction |
+| 8th | +8 | +6 | +2 | +6 | Bonus feat |
+| 9th | +9 | +6 | +3 | +6 | — |
+| 10th | +10 | +7 | +3 | +7 | Smite 3/day |
 
 NPC pious templars usually live cloistered in temple buildings or attached quarters.
 
@@ -2276,20 +2258,17 @@ Spells per Day
 
 1 — — — 1/—, 1 0 — —
 
-Specialization
+1 1 — —
 
-Weapon
+1 1 0 —
 
-| 4th | +4 | +4 | +1 | +4 | Bonus feat |
-| --- | --- | --- | --- | --- | --- |
-| 5th | +5 | +4 | +1 | +4 | — |
-| 6th | +6 | +5 | +2 | +5 | Smite 2/day |
-| 7th | +7 | +5 | +2 | +5 | Damage reduction |
-| 8th | +8 | +6 | +2 | +6 | Bonus feat |
-| 9th | +9 | +6 | +3 | +6 | — |
-| 10th | +10 | +7 | +3 | +7 | Smite 3/day |
+1 1 1 — 2/— 2 1 1 0
 
-1 1 — — 1 1 0 — 1 1 1 — 2/— 2 1 1 0 2 1 1 1 2 2 1 1 2 2 2 1
+2 1 1 1
+
+2 2 1 1
+
+2 2 2 1
 
 Spells per Day: A pious templar has the ability to cast a small number of divine spells. To cast a spell, the pious templar must have a Wisdom score of at least 10 + the spell’s level, so a pious templar with a Wisdom of 10 or lower cannot cast these spells. Pious templar bonus spells are based on Wisdom, and saving throws against these spells have a DC of 10 + spell level + the pious templar’s Wisdom modifier. When the pious templar gets 0 spells of a given level, such as 0 1st-level spells at 1st level, she gets only bonus spells. (A pious templar without a bonus spell for that level cannot yet cast a spell of that level.) A pious templar Graaghya, has access to any spell a pious templar on the list and can freely choose which to prepare, just like a cleric. A pious templar prepares and casts spells just as a cleric does (though the pious templar cannot spontaneously cast cure or inflict spells).
 
@@ -2915,17 +2894,7 @@ Adaptation: This prestige class could just as easily be called the shining blade
 
 Dekelor,
 
-grace, 100 gp.
-
-“shining arrows” (and it’d have a dif-
-
-shining
-
-a blade ferent 9th-level power).
-
-Heironeous
-
-of
+grace, 100 gp. a shining blade of Heironeous
 
 Table 2–20: The Shining Blade of Heironeous
 
@@ -2941,6 +2910,8 @@ Table 2–20: The Shining Blade of Heironeous
 | 8th | +8 | +6 | +2 | +6 | — |
 | 9th | +9 | +6 | +3 | +6 | Brilliant blade 6/day |
 | 10th | +10 | +7 | +3 | +7 | — |
+
+“shining arrows” (and it’d have a different 9th-level power).
 
 Hit Die: d10.
 
@@ -3086,10 +3057,16 @@ Storm Ride (Sp) : At 6th level, a stormlord gains the ability to fly during any 
 
 Table 2–21: The Stormlord
 
-| Class Base Fort Ref Will |  |
-| --- | --- |
-| Level Attack Bonus Save Save Save | Special |
-| 1st +0 +2 +0 +2 | Enhanced javelins |
+| Class<br>Level | Base<br>Attack Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
+| --- | --- | --- | --- | --- | --- |
+| 1st | +0 | +2 | +0 | +2 | Enhanced javelins<br>resistance to electricity 5 |
+| 2nd | +1 | +3 | +0 | +3 | Shock weapon |
+| 3rd | +2 | +3 | +1 | +3 | Storm walk |
+
+| 4th | +3 | +3 | +1 | +3 | Resistance to |
+| --- | --- | --- | --- | --- | --- |
+| 5th | +3 | +4 | +1 | +4 | Thundering weapon |
+| 6th | +4 | +5 | +2 | +5 | Storm ride, |
 
 Shocking Burst Weapon (Su) : For a stormlord of 8th level or higher, any spear or javelin he uses is treated as a shocking burst weapon. The weapon loses this ability 1 round after leaving the hand of the stormlord. This effect stacks with that of the stormlord’s thundering weapon ability.
 
@@ -3109,20 +3086,9 @@ Possessions: +1 breastplate, +1 spear, 10 javelins, periapt of Wisdom +2, cloak 
 
 Spells per Day +1, +1 level of existing divine spellcasting class
 
-electricity
++1 level of existing divine spellcasting class
 
-resistance to
-
-| 2nd | +1 | +3 | +0 | +3 | Shock weapon |
-| --- | --- | --- | --- | --- | --- |
-| 3rd | +2 | +3 | +1 | +3 | Storm walk |
-
-| 4th | +3 | +3 | +1 | +3 | Resistance to |
-| --- | --- | --- | --- | --- | --- |
-| 5th | +3 | +4 | +1 | +4 | Thundering weapon |
-| 6th | +4 | +5 | +2 | +5 | Storm ride, |
-
-5 +1 level of existing divine spellcasting class +1 level of existing divine spellcasting class
++1 level of existing divine spellcasting class
 
 electricity
 
@@ -3142,9 +3108,9 @@ electricity
 
 electricity,
 
-9th +6 +6 +3 +6 Immunity to Enhanced javelins
+9th +6 +6 +3 +6 Immunity to Enhanced javelins +3
 
-+1 level of existing divine spellcasting class +3
++1 level of existing divine spellcasting class
 
 conflagration
 
@@ -3285,7 +3251,7 @@ Favored Enemy (Ex): Jernit gains the indicated bonus on his Bluff, Listen, Sense
 
 Sneak Attack (Ex): An extra 1d6 points of damage against flat-footed opponents within 30 feet, or against targets Jernit is flanking. Creatures without discernible anatomies or that are immune to critical hits are immune to sneak attacks.
 
-Locked grate (DC 30) deathblade wall scythe (CR 8).
+Locked grate (DC 30) has • deathblade wall scythe (CR 8).
 
 3 invisible• stalkers (CR
 
@@ -3314,8 +3280,6 @@ Temple Raider Spells Prepared (2; save DC 11 + spell level): 1st—obscuring mis
 Possessions: +1 studded leather, ring of protection +1, 3 masterwork daggers, gloves of Dexterity +2, wand of cure light wounds (25 charges), potion of bear’s endurance, 6 pp, 5 gp.
 
 # Sewer Hideout of Olidammara
-
-has •
 
 | trap • | Half-orc cleric 9 / rogue 3 |
 | --- | --- |
@@ -3499,7 +3463,7 @@ Spells per Day
 | --- | --- | --- | --- | --- | --- |
 | 10th | +5 | +3 | +3 | +7 | Void release |
 | 11th | +5 | +3 | +3 | +7 | Sense Void (6/day) |
-| 12th | +6 | +4 | +4 | +8 | Void suppression,<br>moment of clarity |
+| 12th | +6 | +4 | +4 | +8 | Void suppression,<br>moment of clarity (4/day) |
 | 13th | +6 | +4 | +4 | +8 | Sense Void (mental |
 
 senses, 1/day) +1 level of existing class
@@ -3508,7 +3472,9 @@ senses, 1/day) +1 level of existing class
 
 (empathic
 
-senses, 5/day) +1 level of existing class +1 level of existing class +1 level of existing class (4/day) senses, 7/day), Void strike
+senses, 5/day) +1 level of existing class +1 level of existing class +1 level of existing class
+
+senses, 7/day), Void strike
 
 | Distance | DC |
 | --- | --- |
@@ -3526,7 +3492,7 @@ A void disciple can use this ability once per day at 1st level. With every two l
 
 Moment of Clarity (Su): A void disciple of 4th level or higher can grant an ally the temporary ability to perform any skill or feat (with the exception of ancestor feats). The void disciple must use a s t a n d a r d ac t ion to touch the target. The target gains either one feat or a number of ranks in one skill equal to his relevant
 
-Pariana Brezzin, ability modifier for that skill. For example, a character with Dexterity 14 could gain 2 ranks in Ride, for a total skill modifier of +4. The effect lasts for 1 round per level of the void disciple. The void disciple can use this supernatural ability twice per day at 4th level, plus an additional use for every four additional levels she attains.
+Pariana Brezzin, a void disciple ability modifier for that skill. For example, a character with Dexterity 14 could gain 2 ranks in Ride, for a total skill modifier of +4. The effect lasts for 1 round per level of the void disciple. The void disciple can use this supernatural ability twice per day at 4th level, plus an additional use for every four additional levels she attains.
 
 Altering the Course (Su): Once per day, a void disciple of 7th level or higher can add a +20 bonus on any single attack roll, skill check, or ability check she makes. She cannot transfer this bonus to another character by any means. This supernatural ability requires no action, and lasts only the duration of the single check.
 
@@ -3534,7 +3500,7 @@ Void Release (Su): Three times per day, a void disciple of 10th level or higher 
 
 Void Suppression (Su): Once per day, a void disciple of 12th level or higher can make a melee touch attack to force the target to use his lowest ability score modifier in place of any one higher modifier (void disciple’s choice) for 5 rounds. For example, a void disciple could force an ogre to use his low Intelligence modifier in place of his high Strength modifier, severely weakening the brute’s physical blows. Void Strike
 
-(Su): Once per day, a 13thlevel void disciple c a n make a melee touch attack to bestow 1d4 negative levels on the target. The void disciple gains 5 tema void disciple porary hit points for each negative level she bestows. If the target has at least as many negative levels as Hit Dice, he dies. Each negative level gives a creature a –1 competence penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities). Additionally, a spellcaster loses one spell or spell slot from his highest available level. Negative levels stack. Assuming the target survives, he regains lost levels after 13 hours pass. This ability relies on the void disciple’s mastery of void, not negative energy, so it cannot be used to benefit undead.
+(Su): Once per day, a 13thlevel void disciple c a n make a melee touch attack to bestow 1d4 negative levels on the target. The void disciple gains 5 temporary hit points for each negative level she bestows. If the target has at least as many negative levels as Hit Dice, he dies. Each negative level gives a creature a –1 competence penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities). Additionally, a spellcaster loses one spell or spell slot from his highest available level. Negative levels stack. Assuming the target survives, he regains lost levels after 13 hours pass. This ability relies on the void disciple’s mastery of void, not negative energy, so it cannot be used to benefit undead.
 
 ## SAMPLE VOID DISCIPLE
 
@@ -4128,7 +4094,7 @@ Prerequisite: Ability to wild shape.
 
 Benefit: You can spend one wild shape to grow gills,
 
-Transdimensional enabling you to breathe underwater (while retaining your ability to breathe air). Webbing also grows between your fingers and between your toes, granting you a Swim speed of 40 ft. and a +8 bonus on your Swim checks. The effect lasts for one hour.
+Transdimensional web spell enabling you to breathe underwater (while retaining your ability to breathe air). Webbing also grows between your fingers and between your toes, granting you a Swim speed of 40 ft. and a +8 bonus on your Swim checks. The effect lasts for one hour.
 
 ## TRANSDIMENSIONAL SPELL
 
@@ -4141,8 +4107,6 @@ You must be able to perceive a creature to target it with a spell, but you do no
 A transdimensional spell uses up a spell slot one level higher than the spell’s actual level.
 
 Normal: Only force spells and effects can affect ethereal creatures, and no Material Plane attack affects creatures on the Plane of Shadow or in an enclosed extradimensional space. There is a 50% chance that any spell other than a force effect fails against an incorporeal creature.
-
-web spell
 
 ## TRUE BELIEVER [GENERAL]
 
@@ -4449,7 +4413,7 @@ Greater Power: Haste on wielder 3/day.
 
 Personality: One of Moradin’s high priests volunteered to be bound into the original axe of ancestral virtue ages ago, and his personality has since been duplicated into what few copies of the weapon that exist. The priest, who refuses to reveal his old name, is a fierce warrior who urges his owner to attack the ancient enemies of the dwarves (goblinoids and giants) at every available opportunity. He takes great delight in “illuminating targets” (faerie fire), “salving honorwounds” (cure moderate wounds), and granting “godspeed” (haste). He judges wielders on how well they adhere to traditional dwarven culture. He rebels mightily against
 
-Bow nondwarves who so much as pick him up.
+Bow of the nondwarves who so much as pick him up.
 
 cure moderate wounds, faerie fire, haste, creator must worship Moradin; Price 50,230 gp; Cost 26,780 gp + 1,876 XP.
 
@@ -4461,7 +4425,7 @@ Boots of the Unending Journey: These black leather boots leave no tracks whereve
 
 Moderate conjuration; CL 11th; Sanctify Relic, Craft Wondrous Item, restoration, pass without trace, creator must worship Fharlanghn; Price 23,600 gp; Weight 1 lb.
 
-Bow of the Wintermoon: Corellon gave the original bow of the wintermoon to the elf hero Seskaya more than two thousand years ago, but his clerics have since made four identical copies. This +4 frost composite longbow adjusts its pull automatically to match its wielder (allowing her to add her full Strength bonus to damage with each arrow fired). It is considered bane to drow elves (as the weapon special ability). of the To use this relic, you must worship Corellon Lar-
+Bow of the Wintermoon: Corellon gave the original bow of the wintermoon to the elf hero Seskaya more than two thousand years ago, but his clerics have since made four identical copies. This +4 frost composite longbow adjusts its pull automatically to match its wielder (allowing her to add her full Strength bonus to damage with each arrow fired). It is considered bane to drow elves (as the weapon special ability). To use this relic, you must worship Corellon Lar-
 
 wintermoon
 
@@ -4538,7 +4502,7 @@ Cornucopia of the Needful: Yondalla wove these conical baskets herself, and then
 
 # Cave Shrine of Tiamat
 
-Entire cave overlapping lock spells.
+Entire cave complex has• overlapping dimensional• lock spells.
 
 Up
 
@@ -4572,7 +4536,7 @@ Lesser Powers: Continuous deathwatch, 10 ranks Intimidate (total modifier +13), 
 
 Personality: A cudgel that never forgets speaks little except during combat, during which it reminds its wielder in stentorian tones about the transgressions of each enemy,
 
-Mature adult blue dragon (CR 16) complex has• dimensional•
+Mature adult blue dragon (CR 16)
 
 Three 16th-level treasures on dais Down
 
@@ -4880,7 +4844,7 @@ Sword of Virtue beyond Reproach: This golden +3 holy longsword, one of four comm
 
 Skewer-of-gnomes
 
-Sword of virtue
+Sword of virtue beyond reproach
 
 To use this relic, you must worship Heironeous and either sacrifice an 8th-level divine spell slot or have the True Believer feat and at least 15 HD.
 
@@ -4892,7 +4856,7 @@ To use this relic, you must worship Nerull and either sacrifice a 7th-level divi
 
 Moderate transmutation; CL 10th; Sanctify Relic, Craft Wondrous Item, ethe-
 
-Tome real jaunt, creator must worship Nerull; Price ancient 68,600 gp; Weight 1 lb.
+Tome of real jaunt, creator must worship Nerull; Price ancient 68,600 gp; Weight 1 lb.
 
 Tabard of the Great Crusade: These silvery tabards, of which seven are known to exist, are decorated with a simple red cross on the chest. They provide the wearer with damage reduction of 5/evil and grant everyone within 20 feet of the wearer (including the wearer) a +2 morale bonus on all saving throws. Once per day, if someone other than the wearer grasps the hem of a tabard of the great crusade (a move action), he is cured of all wounds (as the heal spell from a 15th-level caster).
 
@@ -4900,13 +4864,11 @@ To use this relic, you must worship St. Cuthbert and either sacrifice an 8th-lev
 
 Strong conjuration; CL 15th; Sanctify Relic, Craft Wondrous Item, heal, creator must worship St. Cuthbert; Price 68,800 gp.
 
-Tome of Ancient Lore: Allegedly penned by Boccob himself and “borrowed” from his library, this leather-bound book is overstuffed with yellowing sheets of parchment. Its magical pages contain every conceivable spell, but the beyond reproach
-
-tome of ancient lore (and copies made since the original left Boccob’s library) is cursed with a deliberately confusing, everchanging system of cross-referencing. The pages within the tome rearrange themselves, apparently at random. Finding anything useful by browsing is impossible, but a reader who uses the index at the back has a 90% chance of finding any arcane spell within the tome’s pages (retries for the same spell within 24 hours fail). Spells read from the tome of ancient lore take half as long to prepare as normal.
+Tome of Ancient Lore: Allegedly penned by Boccob himself and “borrowed” from his library, this leather-bound book is overstuffed with yellowing sheets of parchment. Its magical pages contain every conceivable spell, but the tome of ancient lore (and copies made since the original left Boccob’s library) is cursed with a deliberately confusing, everchanging system of cross-referencing. The pages within the tome rearrange themselves, apparently at random. Finding anything useful by browsing is impossible, but a reader who uses the index at the back has a 90% chance of finding any arcane spell within the tome’s pages (retries for the same spell within 24 hours fail). Spells read from the tome of ancient lore take half as long to prepare as normal.
 
 To use this relic, you must worship Boccob and either sacrifice a 5th-level divine spell slot or have the True Believer feat and at least 9 HD. Moderate transmutation; CL 10th; Sanctify Relic, Craft Wondrous Item, secret page, creator must worship Boccob; Price 22,000 gp; Weight 2 lb.
 
-Tome of the Stilled Tongue: This thick manuscript has a leatherbound cover with a gory decoration: of lore a desiccated tongue nailed to the front of the book (belonging to a former cleric of Vecna who couldn’t keep her order’s secrets). Five copies are known to exist. A tome of the stilled tongue contains instructions for creating a lich’s phylactery and 2d4 wizard spells of each level 6th through 9th. It also contains 500 blank spell pages Tome of the that function as those in Boccob’s stilled tongue blessed book.
+Tome of the Stilled Tongue: This thick manuscript has a leatherbound cover with a gory decoration: lore a desiccated tongue nailed to the front of the book (belonging to a former cleric of Vecna who couldn’t keep her order’s secrets). Five copies are known to exist. A tome of the stilled tongue contains instructions for creating a lich’s phylactery and 2d4 wizard spells of each level 6th through 9th. It also contains 500 blank spell pages Tome of the that function as those in Boccob’s stilled tongue blessed book.
 
 The tome of the stilled tongue also contains directions for eldritch mental exercises designed to strengthen one’s spellcasting. Anyone who reads this section of the tome, which takes a total of 48 hours over a minimum of six days, increases his effective caster level by 2 for purposes of determining leveldependent spell variables (such as damage or range) and for caster level checks. However, the exercises are mystically strenuous, permanently reducing the reader’s Constitution score by 2.
 
@@ -5267,7 +5229,7 @@ The relationship is one of teacher and student, with the duo typically traveling
 
 Quests: Wherever honest folk struggle under the yoke of oppression, Bahamut’s followers are found, striving to protect the righteous from evil. Sometimes worshipers of Bahamut wear their affiliation proudly, charging into battle with the Platinum Dragon as their standard. Just as often, however, the worshipers work undercover and behind the scenes. Common missions include rescuing a village from a rapacious warlord, breaking up a cabal of foul necromancers, or riding at the vanguard of an army that assaults the gates of Hell itself.
 
-Prayers: Many of Bahamut’s proverbs take the form “To
+Prayers: Many of Bahamut’s proverbs take the form “To [action] is [assessment].” For example, “To oversleep is folly,” or “To smite evil is laudable.”
 
 Law, Protection
 
@@ -5278,10 +5240,6 @@ Rites: Bahamut’s worshipers often celebrate believers who enter some new stage
 Herald and Allies: Bahamut generally sends an old or older gold dragon as his herald. Allies are hound archons, trumpet archons, and planetars.
 
 Relics: Gauntlet of the talon, platinum helm.
-
-oversleep
-
-[action] is [assessment].” For example, “To or “To smite evil is laudable.” is folly,”
 
 Boccob thwart the drow at every opportunity. Corellon’s followers find themselves protecting villages from gnoll incursions,
 
@@ -5384,7 +5342,7 @@ sacrifi sacrificed at dawn before combat starts in a “Bloody
 
 Tiefling cleric 8• in living quarters
 
-Altar steep stairs
+Altar is desecrated steep stairs
 
 Both grandstands have • rooms below them.
 
@@ -5416,7 +5374,7 @@ Ogre mage headsman (CR 8)
 
 Treasury has three• 8th-level treasures.
 
-is desecrated steep stairs
+steep stairs
 
 2 half-orc barbarian 5
 
@@ -5893,7 +5851,11 @@ Rites: Yondalla’s rites center around family and community, with weddings havi
 
 # Crypt Shrine of Vecna
 
-The cleric can use create harvest time, it’s a sure bet that Yondalla’s worshipers plan to hold a carnivallike Pageant of the First Fruit.
+The cleric can use create undead to turn these corpses into (Entire crypt is desecrated.)
+
+4 dread wraiths (CR 11)
+
+DC 30 to find secret doors harvest time, it’s a sure bet that Yondalla’s worshipers plan to hold a carnivallike Pageant of the First Fruit.
 
 Herald and Allies: Yondalla uses an 18-HD trumpet archon that resembles a halfling as her herald. Allies are hound archons, astral devas, and planetars.
 
@@ -5909,19 +5871,11 @@ For example, on a long sea voyage, the characters might run afoul of Procan, dei
 
 Lich wizard 11
 
-- Library has 15,000 gp•
-
-undead
-
-to turn these corpses into (Entire crypt is desecrated.)
-
-4 dread wraiths (CR 11)
-
-DC 30 to find mummies. in spellbooks and scrolls.
+- Library has 15,000 gp• mummies. in spellbooks and scrolls.
 
 human • cleric 16
 
-Vampire monk 9/shadowdancer 4 secret doors
+Vampire monk 9/shadowdancer 4
 
 One square equals 5 feet
 
@@ -5986,7 +5940,7 @@ Table 5–2: Other Greyhawk Deities
 |  |  |  | Summoner* |  |  |
 | Wastri | bigotry, amphibians | LN | Animal, Law, Purification*, War | glaive | D |
 | Xan Yae | shadows, stealth | N | Celerity*, Knowledge, Trickery, War | falchion | L |
-| Zuoken | monks, mental powers | N<br>this book. | Celerity*, Knowledge, Strength, War | nunchaku | D |
+| Zuoken | monks, mental powers | N | Celerity*, Knowledge, Strength, War | nunchaku | D |
 
 Tharizdun insanity, entropy
 
@@ -6002,7 +5956,9 @@ Bralm Lesser Goddess (Neutral) Bralm’s clerics urge everyone to cheerfully tak
 
 Portfolio: Insects, industry.
 
-Domains: Animal, Community*, Law, Celestian Intermediate God (Neutral) Fharlanghn’s brother, Celestian, is depicted as an ebonyskinned man who travels in the sky rather than the land. Most of his clerics are astronomers or sailors, and they’re adept at divinations.
+Domains: Animal, Community*, Law, Pact*, Strength.
+
+Celestian Intermediate God (Neutral) Fharlanghn’s brother, Celestian, is depicted as an ebonyskinned man who travels in the sky rather than the land. Most of his clerics are astronomers or sailors, and they’re adept at divinations.
 
 Portfolio: Astronomy, wanderers.
 
@@ -6012,7 +5968,7 @@ Cyndor Lesser God (Lawful Neutral) Cyndor, depicted as a rough-hewn humanoid sta
 
 Portfolio: Time, infinity.
 
-Domains: Law, Oracle*, Protection, Travel. Pact*, Strength.
+Domains: Law, Oracle*, Protection, Travel.
 
 Delleb Lesser God (Lawful Good) Delleb, an old man clutching a white book, cares only for the accumulation of knowledge in books. His clerics quote from book after book of scriptures, but the libraries in a temple of Delleb have books on all topics, not just religious matters.
 
@@ -6285,11 +6241,9 @@ Griffon cages
 
 ## Ground Floor 2nd
 
-The citadel sells trained riding griffons for 8,000 gp.
+The citadel sells trained riding griffons for 8,000 gp. They also loan them to allies when the need is great.
 
 ## Roof
-
-They also loan them to allies when the need is great.
 
 On the floating cube of Nishrek, Gruumsh plots the next step in his wars from the fortress towns of Rotting Eye, White Hand, and Three Fang. Souls devoted to him follow the progress of his war, including the interrogation of captives and the brutality of Gruumsh’s training methods.
 
@@ -6309,7 +6263,9 @@ Bahamut’s Palace is near the base of the mountain. It is a glittering wonder b
 
 Werebear (CR 5)• 60 ft. up with 5th-level treasure
 
-The shrine's cleric sends one or two rangers• souls there hear many of the Platinum Dragon’s prophecies, wisdom, and songs.
+The shrine's cleric sends one or two rangers• as trackers or guides if visitors are undertaking• missions to fight evil or protect the forest.
+
+souls there hear many of the Platinum Dragon’s prophecies, wisdom, and songs.
 
 Yondalla’s Green Fields are predator-free, though moles, badgers, and rabbits are commonplace. Souls here see an endless succession of plentiful harvests and mild weather.
 
@@ -6330,10 +6286,6 @@ Walkways and balconies have railings.
 30 ft. up
 
 40 ft. up Gnome cleric 6
-
-undertaking•
-
-as trackers or guides if visitors are missions to fight evil or protect the forest.
 
 One square equals 5 feet
 
@@ -6433,11 +6385,11 @@ One square equals 5 feet
 
 2nd-level
 
-Halfling bard 2 under (search
+Halfling bard 2 under altar• (search DC 15 to find)
 
 Rooms rent for 1 gp/night, including• a hearty dinner brought over from a • villager's kitchen.
 
-• treasure• altar• DC 15 to find)
+• treasure•
 
 Satyr (CR 2)
 
@@ -9185,7 +9137,7 @@ Visiting rakshasa (CR 10)
 
 2 human cleric 6
 
-Locked chest (DC 25) covered in dragon bile
+Locked chest (DC 25) covered in dragon bile contains 10th-level treasure with• double goods.
 
 2nd Round: Types of favored enemies in the area and the number of each type.
 
@@ -9223,13 +9175,7 @@ Rooms are for confessions• and interrogations.
 
 with locks• All four statues have unhallow• (CR 7)• spells with zone of truth attached.
 
-treasure
-
-contains 10th-level double goods.
-
-with•
-
-The devout pray
+The devout pray for spells
 
 ## DIVINE SACRIFICE
 
@@ -9248,8 +9194,6 @@ Target: You
 Duration: 1 round/level
 
 You can sacrifice life force to increase the damage you deal. Once each round, as a free action, you can sacrifice up to 10 of your hit points (doing this does not trigger an attack of opportunity). For every 2 hit points you sacrifice, on your next successful attack you deal +1d6 damage, to a maximum of +5d6 on that attack. Your ability to deal this additional damage ends when you successfully attack or when the spell duration ends. You can make as many sacrifices as the spell duration allows. Sacrificed hit points count as normal damage. For example, an 8th-level paladin can cast this spell with a duration of 4 rounds. If she sacrifices 10 hit points a round and hits in every round, she can spend up to 40 hit points and deal up to +5d6 points of additional damage all 4 rounds.
-
-for spells
 
 ## DOOMTIDE
 
@@ -9753,7 +9697,11 @@ As true domination, except the subject can be any creature and is permanently do
 
 # Sun Temple of Pelor
 
-receives a saving throw with a –4 penalty to resist taking that particular action. If the save succeeds, the subject still remains your thrall despite its minor mutiny. Once a subject makes a successful saving throw to resist a specific order, it makes all future saving throws to resist taking that specific action without a penalty.
+Human cleric
+
+Locked room (DC 30)• has 12th-level treasure
+
+The temple clerk will freely cast raise• 2 receives a saving throw with a –4 penalty to resist taking that particular action. If the save succeeds, the subject still remains your thrall despite its minor mutiny. Once a subject makes a successful saving throw to resist a specific order, it makes all future saving throws to resist taking that specific action without a penalty.
 
 XP Cost: 500 XP per Hit Die or level of the subject.
 
@@ -9780,14 +9728,6 @@ Spell Resistance: Yes
 You create a cloud of scalding hot steam that moves in a straight line, away from you, at a speed of 10 feet per round. Anyone within the cloud takes 2d6 points of damage and is permanently blinded. If a creature within the area makes a successful Reflex saving throw, it takes only half damage and is not blinded.
 
 Entire temple is consecrated and• 14 has hallow spell with daylight attached.
-
-cleric
-
-Human
-
-Locked room (DC 30)• has 12th-level treasure
-
-The temple clerk will freely cast raise• 2
 
 half-celestial
 
@@ -12003,8 +11943,8 @@ David Noonan is a game designer at Wizards of the Coast, Inc. In addition to Com
 ---
 
 [^p11-0]: 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
-[^p12-star]: At each level, a shugenja gets an order spell for each spell
+[^p12-star]: At each level, a shugenja gets an order spell for each spell level, starting at 1st. The “o” on this list represents that. The number in the middle is the number of spells of the shugenja’s favored element, and the final number is the additional number of spells known of any element.
 [^p24-0]: 1st 2nd 3rd 4th 5th 6th 7th 8th 9th
 [^p109-star]: New domain described in Chapter 7 of this book.
-[^p121-star]: New domain described in Chapter 7 of
+[^p121-star]: New domain described in Chapter 7 of this book.
 [^p124-star]: New domain described in Chapter 7 of this book.

@@ -484,7 +484,7 @@ Surface-dwelling dwarves also prefer to build in stone, recreating the earthen w
 
 In either case, dwarves prefer to build vertically rather than horizontally, a practice dating from a time when their race was restricted to cramped underground caverns. A dwarf city takes advantage of natural elevation, so that squat-looking buildings actually rise several stories.
 
-Elves build their cities in conjunction with
+Elves build their cities in conjunction with nature, rather than in conflict with it
 
 In some cases, one level of the city shares a single ceiling, which also serves as the floor for a second layer of buildings above.
 
@@ -496,8 +496,6 @@ Elves build their cities in conjunction with nature, rather than in opposition t
 
 Many elven buildings use living trees as support columns, or leave room for trees to grow through floors and ceilings. Tree branches might be woven together to form bridges between city districts. Some structures have no constructed floor on the ground level, instead retaining the existing soil with living grass. In communities where magic is commonplace, elves might use spells to shape nonliving materials such as quartz into buildings. Magic can also form living trees into habitable structures. Many communities
 
-nature, rather than in conflict with it
-
 have running water and sewer systems; rather than using pipes and pumps, they employ magically created channels to and from nearby rivers, or even create/ destroy water spells.
 
 Elf cities are always constructed near sources of fresh water and always have some means of defense. Examples are a surrounding wall of trees to serve as archery platforms, and a city built atop a high rise. For more on elf culture and communities, see Races of the Wild.
@@ -508,7 +506,7 @@ Gnomes often build underground, but their communities are quite different from t
 
 Gnomes do not overplan their cities, expanding them as the need arises rather than conforming to a prearranged layout. Their cities are lightly defended, if at all. Gnomes prefer escape routes and ambush points over fortifications. For more on gnome communities, see Races of Stone.
 
-Sigil, the City of Doors: the
+Sigil, the City of Doors: the quintessential planar city
 
 # HALFLING CITIES
 
@@ -517,8 +515,6 @@ Halflings rarely build their own cities. Many are nomadic, and those who choose 
 # ORC AND GOBLINOID CITIES
 
 While a few exceptions exist (notably hobgoblins), orcs and the various goblinoids have primitive cultures, which are reflected in their cities. A typical city consists primarily of rough wooden buildings, with
-
-quintessential planar city
 
 few taller than two or three stories. Construction is crude: Doors might not fit well in their frames, or might be merely hide curtains, while roofs are often thatch or simple wood. Roads are rarely paved and follow no real plan. Most such communities have some sort of defensive perimeter, such as a wooden wall, a spiked moat, or a series of guard towers on stilts or built in trees.
 
@@ -578,15 +574,13 @@ Ironically, one of the biggest concerns of any island or floating city is water.
 
 Another classic element of fantasy is the city in the clouds. Many of the features and challenges of island cities are likewise present in sky cities, though such locales tend to exist only in high-magic settings. In
 
-Almorhabbi,
+Almorhabbi, a cloud city
 
 addition to other concerns, the residents of any aerial city must consider gravity. Stepping off the edge of an island will usually only result in wetness; stepping off or through a cloud can be downright fatal. Are citizens protected by a persistent magical effect, or do all of them have some way to fly?
 
 Another factor to consider is whether the sky city is mobile. Some such cities move around, either through the will of their residents or an outside force. Perhaps the city’s long-gone creators built in a propulsion mechanism, or the city simply drifts with the winds. A mobile city raises new concerns that affect environmental and social factors, especially its interactions with other communities whose space it enters. Mundane concerns such as the supply of food and water, or waste disposal, also can have unusual solutions in a city that doesn’t stay put. Like other isolated areas, sky cities often have difficulty trading with others. Even when air travel is relatively common, such as in the Eberron setting, making the trip to and from a cloud city is not trivial.
 
 Sky cities have their advantages, though, especially with regard to defense. Being a mile in the air and (if the city is mobile) being able to move away from danger makes such a city difficult to capture without an armada of airships or hordes of flying troops.
-
-a cloud city
 
 # UNDERGROUND CITIES
 
@@ -1005,7 +999,7 @@ Description: The houses here are smaller than those in the wealthy portions of t
 
 Plot Hook: A recent influx of moderate but accessible wealth—perhaps the discovery of a rich vein in a local mine—has spurred a rise in the city’s middle-class population. Many of the beneficiaries of this good fortune are attempting to move into betterquality homes. Not only is there insufficient room in the average residential district, but many members of the middle class refuse to accept these former paupers as equals. The situation is threatening to turn ugly, but the city watch is concerned only with keeping any violence from spreading to the wealthier parts of town. A local thieves guild is taking advantage of the distraction to “redistribute” some of the newly acquired wealth.
 
-Few forms of entertainment are more popular, both with the
+Few forms of entertainment are more popular, both with the nobility and the common folk, as the gladiatorial games
 
 # COLISEUM/ARENA
 
@@ -1017,9 +1011,7 @@ Buildings: Coliseum/arena/hippodrome, associated buildings (5%; gladiators’ ba
 
 Description: The arena dominates this district, towering over everything that stands nearby. This structure is typically oval, sometimes circular, designed to seat thousands of spectators and to host all manner of sports and competition. District services cater to the needs of gladiators and audience alike. The smells of sand, sweat, and blood permeate the area, and people from all walks of life throng the streets.
 
-Plot Hook: The coliseum has been the scene of a series of murders. These were not legitimate deaths in the ring, but attacks against both gladiators and arena workers. The gladiatorial stable owners have posted rewards for the capture of the perpetrators. Investigating the crimes nobility and the common folk, as the gladiatorial games
-
-might require the PCs to go undercover, posing as gladiators themselves.
+Plot Hook: The coliseum has been the scene of a series of murders. These were not legitimate deaths in the ring, but attacks against both gladiators and arena workers. The gladiatorial stable owners have posted rewards for the capture of the perpetrators. Investigating the crimes might require the PCs to go undercover, posing as gladiators themselves.
 
 # DWARF NEIGHBORHOOD
 
@@ -1597,7 +1589,7 @@ While all races have their ambitious members, the majority of urban dwarves eith
 
 Few elves choose urban living, because they are uncomfortable with being away from nature and in the midst of so many other people and races. Those few who do adapt to city life develop very different attitudes than their traditional cousins. They do not take the long view, as other
 
-A human blacksmith pits his skills
+A human blacksmith pits his skills against a dwarf master craftmaker
 
 elves do, because they are too wrapped up in the speed at which their neighbors live their lives. Their curiosity often develops into a desire to accumulate distinctive items and creature comforts. This isn’t to say that all urban elves are greedy—rather, it is simply that they tend to be more like humans in their drive to acquire both the necessities and luxuries of life. Because they do live so much longer than their neighbors, they tend to sway toward one of two extremes, becoming either exceedingly arrogant and domineering or developing a sense of protectiveness and even parental concern for those around them.
 
@@ -1605,9 +1597,7 @@ Other races often object to elves involving themselves in politics, and a few ci
 
 ### GNOMES
 
-Gnomes might not be known for building their own large cities, but they’re certainly at home in those built against a dwarf master craftmaker
-
-by others. Known as entertainers and sages, alchemists and inventors, they fit right in with a population hungry for distraction, knowledge, and the latest fad. Gnomes rarely hold positions of great importance, but those few who do are driven by the same determination and lust for discovery that inspires the rest of their race.
+Gnomes might not be known for building their own large cities, but they’re certainly at home in those built by others. Known as entertainers and sages, alchemists and inventors, they fit right in with a population hungry for distraction, knowledge, and the latest fad. Gnomes rarely hold positions of great importance, but those few who do are driven by the same determination and lust for discovery that inspires the rest of their race.
 
 While gnomes generally get along quite well with others, they often have difficulty getting other races to take them seriously in an urban setting. Their reputations as performers and eccentrics, to say nothing of their diminutive stature, often causes humans and others to think of them as amusing but not especially important. Gnomes who seek to advance their position face an uphill struggle, and some become quite ruthless and power-hungry, not out of innate malice, but simply because it is the only way to force rivals and potential allies to acknowledge their abilities.
 
@@ -1703,6 +1693,10 @@ Table 2–2: Sample City Contacts on the PC’s behalf, or make a skill check as
 | --- | --- | --- |
 | Allastir Whitemane | Cleric 8 | Provide asylum for<br>(including authorities) |
 
+| Brodin the Spider | Rogue 4 | Provide a basic<br>in the criminal underworld |
+| --- | --- | --- |
+| Captain Urik | Fighter 6 | Help a PC out of minor |
+
 Table 2–2: Sample City Contacts provides a few examples of contacts, the sorts of favors they might perform, and the intervals atwhich theymight perform them. Samplecontacts for specific types of organizations, guilds, and priesthoods, can be found in those appropriate sections.
 
 At the DM’s discretion, a contact might expect the relationship to work both ways, occasionally coming to the PC for favors of a similar magnitude. This can be an excellent plot hook, or at least provide a small break from an ongoing adventure.
@@ -1717,17 +1711,13 @@ Frequency PCs sought by powerful enemies Once
 
 rundown
 
-Brodin the Spider Rogue 4 Provide a basic on current happenings 1/month
-
-underworld
-
-in the criminal Captain Urik Fighter 6 Help a PC out of minor
+on current happenings 1/month
 
 (or major*) legal trouble 1/year (*once)
 
 diseased,
 
-Dana’ael Wyrust Druid 6 Treat an injured, by magic or mundane or poisoned character 1/three months means
+Dana’ael Wyrust Druid 6 Treat an injured, by magic or mundane means or poisoned character 1/three months
 
 | Lady Damelia | Aristocrat 3 | Offer access to |
 | --- | --- | --- |
@@ -1739,7 +1729,9 @@ functions, balls, and gatherings 1/six months of masterwork quality, at cost 1/y
 
 researching
 
-Xanthes Navamir Wizard 5 Aid the PCs in mythic subject (+2 Knowledge [history] Zirra Shalhab Expert 4 Appraise a nonmagical a particular arcane or 1/month bonus on PC’s Knowledge [arcana] or check), or cast identify on a magic item item 1/week
+Xanthes Navamir Wizard 5 Aid the PCs in mythic subject (+2 bonus on PC’s Knowledge [arcana] or Knowledge [history] check), or cast identify on a magic item Zirra Shalhab Expert 4 Appraise a nonmagical a particular arcane or 1/month
+
+item 1/week
 
 # SOCIAL CLASS
 
@@ -1823,7 +1815,7 @@ edge (nobility and royalty), Ride, Speak Language.
 
 RANDOM DETERMINATION When using this variant, some people might prefer the opportunity to determine their character’s social class randomly, just as they can height, weight, and age. If so, simply roll percentile dice after determining your base stats. On a roll of 01–60, you are lower class; 61–90, middle class; and 91–100, upper class.
 
-Thanks to the Deceptive Spell feat,
+Thanks to the Deceptive Spell feat, they’ll never know what hit them
 
 other nearby detritus into the spell effect. In other cases, the investiture is much more subtle, often merely changing the look of the spell. Only half the damage from a spell with the appropriate subtype is considered energy damage, and is thus subject to resistances or immunities. The remainder comes from the city itself, and is not subject to spell or energy resistances or immunities. This investiture only occurs for spells cast within urban environments, defined as any area above the size of a small town (DMG 137).
 
@@ -1835,9 +1827,7 @@ A spell modified using the City Magic feat uses a spell slot of the spell’s no
 
 You can cast spells that seem to come from somewhere other than where they should.
 
-Benefit: A deceptive spell appears to come from any direction you choose. For instance, a magic missile might shoot from a nearby doorway, rather than from your own finger, or a lightning bolt might emerge from the floor they’ll never know what hit them
-
-rather than from you. You cannot use this feat to gain a bonus to hit, to circumvent cover, to flank, or in any other way to gain a numeric or mechanical advantage on any attack rolls. Its purpose is to disguise the source of the spell, preventing anyone who did not actively observe you casting it from recognizing you as its caster. You cannot apply Deceptive Spell to any spell with a range of touch or a target of you. A deceptive spell uses up a slot one level higher than the spell’s actual level.
+Benefit: A deceptive spell appears to come from any direction you choose. For instance, a magic missile might shoot from a nearby doorway, rather than from your own finger, or a lightning bolt might emerge from the floor rather than from you. You cannot use this feat to gain a bonus to hit, to circumvent cover, to flank, or in any other way to gain a numeric or mechanical advantage on any attack rolls. Its purpose is to disguise the source of the spell, preventing anyone who did not actively observe you casting it from recognizing you as its caster. You cannot apply Deceptive Spell to any spell with a range of touch or a target of you. A deceptive spell uses up a slot one level higher than the spell’s actual level.
 
 ### EFFICIENT DEFENDER
 
@@ -1891,7 +1881,7 @@ Special: You can take the Extra Contacts feat multiple times. Its effects stack.
 
 You are an active and valued member of your guild, church, or other organization.
 
-Prerequisites: Membership in a guild, church, other organization. If selecting this feat for a church, must also be a true member, not merely a congregant described on page 105).
+Prerequisites: Membership in a guild, church, other organization. If selecting this feat for a church, must also be a true member, not merely a congregant (as described on page 105).
 
 Benefit: Select one of your organization’s associated skills. As long as you remain a member of that organization, you gain a +2 competence bonus on checks made with that skill. Additionally, you gain one special benefit depending on your specific guild, church, or organization. These are described as “favored benefits” in the guild, organization, and church entries, beginning on page 84.
 
@@ -1913,7 +1903,7 @@ Gain move, skill, and AC bonuses on rooftops
 
 Gain attack and move bonuses when jumping downward
 
-Benefit: You can modify any spell you cast so that it carries no visual manifestation. All other aspects of the spell, including range, area, targets, and damage remain the same. Note that this feat has no bearing on any components required to cast the enhanced spell, so the spell’s source might still be apparent, depending on the situation, despite its effects being unseen. For example, a fireball cast by someone with this feat could be made invisible in the moment of its detonation, but everyone in the area would you still feel the full effect (including the heat), and any flammable materials ignited by the explosion would still burn visibly with nonmagical fire. Those with detect magic, see invisibility, or true seeing spells or effects active at the time of the casting will see whatever visual manifestations typically accompany the spell. or A spell modified using the Invisible Spell feat uses a you spell slot of the spell’s normal level. (as
+Benefit: You can modify any spell you cast so that it carries no visual manifestation. All other aspects of the spell, including range, area, targets, and damage remain the same. Note that this feat has no bearing on any components required to cast the enhanced spell, so the spell’s source might still be apparent, depending on the situation, despite its effects being unseen. For example, a fireball cast by someone with this feat could be made invisible in the moment of its detonation, but everyone in the area would you still feel the full effect (including the heat), and any flammable materials ignited by the explosion would still burn visibly with nonmagical fire. Those with detect magic, see invisibility, or true seeing spells or effects active at the time of the casting will see whatever visual manifestations typically accompany the spell. or A spell modified using the Invisible Spell feat uses a you spell slot of the spell’s normal level.
 
 ### PRIMARY CONTACT
 
@@ -2746,11 +2736,7 @@ piercing insight +2 3 1 — —
 
 anticipation
 
-Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Craft, Decipher Script, Diplomacy, Disable Device, Disguise,
-
-Knowledge
-
-Escape Artist, Forgery, Gather Information, Hide, Jump, Search, Sense Motive, Sleight of Hand, Spot, Tumble, Use Rope.
+Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Craft, Decipher Script, Diplomacy, Disable Device, Disguise, Escape Artist, Forgery, Gather Information, Hide, Jump, Knowledge (nobility and royalty), Listen, Move Silently, Open Lock, Search, Sense Motive, Sleight of Hand, Spot, Tumble, Use Rope.
 
 Entry Requirements
 
@@ -2766,11 +2752,7 @@ An infiltrator gains abilities focused on both stealth and awareness, augmenting
 
 Weapon and Armor Proficiency: You gain no proficiency with any weapons or armor. If you are proficient with light armor, you can cast infiltrator spells while wearing light armor without incurring the normal chance for arcane spell failure. However, like any other arcane spellcaster, an infiltrator wearing medium or heavy armor or using a shield incurs the normal chance of arcane spell failure if the spell in question has a somatic component. A multiclass infiltrator still incurs the normal chance for arcane spell failure when casting arcane spells received from other classes.
 
-Spells: Starting at 2nd level, you gain the ability to cast a small number of arcane spells. To cast an infiltrator spell, you must have an Intelligence score of at least 10 + the spell’s level, so if you have an Intelligence of 10 or lower, you cannot cast these spells. Bonus spells are based on Intelligence, and saving throws against these spells have a DC of 10 + spell level + your Intelligence modifier. When you get 0 spells per day of a given level (for instance 1st-level spells for 1st level), you gain only the bonus spells to which you would be entitled based
-
-(nobility and royalty), Listen, Move Silently, Open Lock,
-
-on your Intelligence score for that spell level. Your spell list appears below. You prepare and cast spells just as a wizard does.
+Spells: Starting at 2nd level, you gain the ability to cast a small number of arcane spells. To cast an infiltrator spell, you must have an Intelligence score of at least 10 + the spell’s level, so if you have an Intelligence of 10 or lower, you cannot cast these spells. Bonus spells are based on Intelligence, and saving throws against these spells have a DC of 10 + spell level + your Intelligence modifier. When you get 0 spells per day of a given level (for instance 1st-level spells for 1st level), you gain only the bonus spells to which you would be entitled based on your Intelligence score for that spell level. Your spell list appears below. You prepare and cast spells just as a wizard does.
 
 Piercing Insight (Ex): Through strenuous training, you learn to more effectively observe the world surrounding you. At 1st level, you gain a +1 bonus on Search, Sense Motive, and Spot checks. These bonuses increase by +1 for every three levels you advance past 1st level in the prestige class (+1 at 1st level, +2 at 4th level, +3 at 7th level, and +4 at 10th level).
 
@@ -3533,17 +3515,9 @@ Spellcasting
 
 deception)
 
+Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Concentration, Decipher Script, Diplomacy, Gather Information, Hide, Knowledge (all skills, taken individually), Listen, Move Silently, Profession, Search, Sense Motive, Speak Language, Spellcraft, Spot, Tumble, Use Magic Device.
+
 +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class —
-
-Concentration,
-
-Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Decipher Script, Diplomacy, Gather Information,
-
-Silently,
-
-Hide, Knowledge (all skills, taken individually), Listen, Move Spellcraft, Spot, Tumble, Use Magic Device.
-
-Profession, Search, Sense Motive, Speak Language,
 
 Entry Requirements
 
@@ -3805,7 +3779,7 @@ The local militia or city watch occasionally runs drills and practices maneuvers
 
 To celebrate a holiday or great victory, a coronation or a wedding—or simply to be seen by the populace—many nobles and royals take part in massive processions that wind through city streets. These might consist solely of the noble, his retinue, and his guards, or they might be much larger parades, replete with musicians, jugglers and other performers, and perhaps even animals. Although
 
-Activity in the city grinds to a halt many citizens love the spectacle of a procession, it completely disrupts business and daily life in those districts through which it passes.
+Activity in the city grinds to a halt when the king makes an appearance many citizens love the spectacle of a procession, it completely disrupts business and daily life in those districts through which it passes.
 
 ### RELIGIOUS FESTIVAL, MAJOR
 
@@ -3818,8 +3792,6 @@ A minor festival might contain all the trappings of a major one, but it isn’t 
 ### REPAIR AND RECONSTRUCTION
 
 In the wake of a disaster, city personnel and private workers move in to rebuild structures that have been damaged or destroyed. Even without a catastrophe
-
-when the king makes an appearance
 
 to create the situation, roads need replacement cobblestones, and buildings require upkeep and maintenance. A large repair crew might shut down an entire street or at least occupy enough space to impede both carriages and foot traffic.
 
@@ -4089,7 +4061,7 @@ Male dwarf expert 3/rogue 1/ranger (urban) 4*
 
 1st—spider climb Abilities Str 16, Dex 16, Con 16, Int 10, Wis 14, Cha 6
 
-Clyrrik the Halt and
+Clyrrik the Halt and his companion, “Seer”
 
 SQ animal companion, link with companion, share spells, stability (+4 against bull rush and trip), stonecunning (PH 15), wild empathy +0 (–4 magical beasts) Feats Dodge, EnduranceB, Power Attack, Two-Weapon Defense, Two-Weapon FightingB, Urban TrackingB Skills Appraise +2 (+4 with stone and metal), Craft (trapmaking) +4 (+6 with stone and metal), Craft (weaponsmithing) +7 (+9 with stone and metal), Disable Device +6, Gather Information +8, Hide +11, Knowledge (local) +6, Listen +4, Move Silently +8, Open Lock +7, Search +4, Spot +6, Sense Motive +5, Tumble +8 Possessions +1 studded leather, +1 battleaxe, 2 throwing axes, light crossbow with 50 bolts and 1 sleep bolt, amulet of natural armor +1, gloves of Dexterity +2, masterwork thieves’ tools
 
@@ -4098,8 +4070,6 @@ SQ animal companion, link with companion, share spells, stability (+4 against bu
 NE Small magical beast (augmented animal) Init +2; Senses low-light vision, scent; Listen +4, Spot +4 AC 15, touch 14, flat-footed 12
 
 (+1 size, +3 Dex, +1 natural) hp 5 (1 HD) Fort +3, Ref +5, Will +3 Speed 40 ft. (8 squares), climb 20 ft. Melee bite +4 (1d4 plus disease) Base Atk +0; Grp –4 Atk Options disease Abilities Str 10, Dex 17, Con 12, Int 1, Wis 12, Cha 4 SQ 1 bonus trick, link, share spells Feats Alertness, Weapon FinesseB Skills Climb +11, Hide +8, Listen +4, Move Silently +4, Spot +4, Swim +11 Disease (Ex) Filth fever—bite, Fort DC 11 negates, incubation period 1d3 days, damage 1d3 Dex and 1d3 Con.
-
-his companion, “Seer”
 
 ### DOUCRAL OF THE WEB
 

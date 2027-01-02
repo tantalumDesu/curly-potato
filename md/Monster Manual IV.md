@@ -478,11 +478,9 @@ Usually CN Large aberration Init +7; Senses blind, dweomersight 120 ft.; Listen 
 
 Silently +13 Advancement 15–20 HD (Large); 21–30 HD (Huge)
 
-Even the deadly drow fear the
+Even the deadly drow fear the lurking might of a balhannoth
 
 Dweomersight (Su) A balhannoth can sense the presence and position of magic auras within 120 feet of itself, and knows the strength and school of each one. It can pinpoint the location of any creature with ongoing spells cast on it, carrying magic items, or otherwise using magic, and it can notice anything within the area of a magic effect (including its own dimensional lock aura). This otherwise functions like blindsense. Dimensional Lock (Su) As the dimensional lock spell, 20-foot radius centered on the balhannoth, CL 10th. This effect moves with the creature. Constrict (Ex) A balhannoth deals 1d8 points of damage with a successful grapple check, in addition to damage from its slam attack. Improved Grab (Ex) To use this ability, a balhannoth must hit an opponent of up to Large size with a slam attack. It can then attempt to start a grapple as a free action without provoking attacks of opportunity. If it wins the grapple check, it establishes a hold and can constrict. Antimagic Grapple (Su) When a balhannoth grapples an opponent, all the magical properties of that opponent’s magic items are suppressed. In addition, a creature grappled by a balhannoth cannot cast spells or use spell-like or supernatural abilities. A balhannoth automatically suppresses magic items by holding or wearing them. Camouflage (Ex) A balhannoth’s skin changes color to match its surroundings. As a result, a balhannoth can use the Hide skill in any sort of natural terrain. Skills A balhannoth has a +15 racial bonus on Hide checks due to its camouflage ability. It has a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
-
-lurking might of a balhannoth
 
 Horrid aberrations of the subterranean realm, balhannoths hunt by tracking magical energy. They can “see” magic but are otherwise blind. Nothing magical functions in their powerful grips, making these predators especially deadly to those who rely on spells or magic items.
 
@@ -2030,11 +2028,9 @@ Undercommon AC 18, touch 15, flat-footed 15
 
 (+3 Dex, +3 armor, +2 Wis) hp 25 (4 HD) Immune sleep SR 15 Fort +3, Ref +7, Will +3 (+5 with ki pool) (+5/+7 against spells and spell-like abilities) Weakness light blindness Speed 35 ft. (7 squares) Melee mwk rapier +7 (1d6+1/18–20 plus poison) Ranged dagger +6 (1d4+1/19–20 plus poison) Base Atk +3; Grp +4
 
-Drow: Lolth’s Sting, dark
+Drow: Lolth’s Sting, dark sniper, and arcane guard
 
 Atk Options poison (drow poison, DC 13, unconscious 1 minute/unconscious 2d4 hours), sudden strike +2d6 Special Actions Combat Gear 3 doses of drow poison, 2 bags of caltrops, 2 smokesticks, elixir of hiding, elixir of sneaking, potion of cure moderate wounds Spell-Like Abilities (CL 4th): 1/day—dancing lights, darkness, faerie fire Abilities Str 12, Dex 17, Con 14, Int 12, Wis 14, Cha 10 SQ able to notice secret or concealed doors, ghost step, great leap, ki power 4/day, poison use, trapfinding Feats Dash*, Weapon Finesse *Feat described in Complete Warrior Skills Bluff +7, Diplomacy +4, Disguise +0 (+2 acting), Hide +10, Intimidate +2, Jump +7, Listen +11, Move Silently +10, Search +3, Sense Motive +9, Spot +11, Tumble +10 Possessions combat gear plus +1 leather armor, masterwork rapier, dagger, amulet of health +2 Light Blindness (Ex) Abrupt exposure to bright light (such as sunlight or a daylight spell) blinds drow for 1 round. In addition, they take a –1 circumstance penalty on attack rolls, saves, and checks while operating in bright light. Sudden Strike (Ex) As sneak attack (PH 50), but no extra damage when flanking. Complete Adventurer 8. Great Leap (Su) Always makes Jump checks as if running with the Run feat. Complete Adventurer 8. Ki Power (Su) Expend one daily use to activate ki-based abilities (ghost step or ki dodge); +2 bonus on Will saves as long as at least one daily use remains. Complete Adventurer 8. Ghost Step (Su) Swift action, one daily ki power use, invisibility for 1 round. Complete Adventurer 8.
-
-sniper, and arcane guard
 
 In drow culture, assassination is a frequent means of advancement or of keeping one’s status. The clerics of Lolth, intent on retaining their top position, train an elite group of female drow assassins. The best of these are given the rank of Lolth’s Sting.
 
@@ -2311,7 +2307,7 @@ Typical Physical Characteristics: A typical craa’ghoran giant stands up to 20 
 
 Alignment: Craa’ghoran giants are usually neutral evil. Extremely selfish and inherently cruel, they are also rarely predictable, switching between spontaneous and planned action at a moment’s notice. More contemplative members of the race might be neutral, though they are rare.
 
-Craa’ghoran
+Craa’ghoran giant
 
 ## SOCIETY
 
@@ -2327,7 +2323,7 @@ Craa’ghoran giants have treasure appropriate to their Challenge Rating, about 
 
 Craa’ghorans do not usually enter a class, but a few become renowned master sculptors and take levels of expert.
 
-Level Adjustment: +4. giant
+Level Adjustment: +4.
 
 ## CRAA’GHORAN GIANTS IN EBERRON
 
@@ -2482,7 +2478,7 @@ Raiding Force
 
 (EL 11–16): A githyanki raiding force is commanded by a captain, with nearly a dozen soldiers and a pair of gish for support. A captain of status might also ride a young or juvenile red dragon.
 
-Githyanki soldier,
+Githyanki soldier, gish, and captain
 
 EL 13: The githyanki captain Zymurani and her two gish, Catruuk and Satiim, lead a force of ten soldiers in a lightning raid on a town in search of a lost silver sword. Zymurani oversees the raid from the back of her mount, the young red dragon Tournoach, initiating the raid with a flyover of the town and a well-placed cone of fiery breath. PCs might save the town by defeating the githyanki, or by convincing them to stop attacking long enough for the party to find the missing sword.
 
@@ -2493,8 +2489,6 @@ Most githyanki live in massive castles on the Astral Plane. There eating and dri
 Githyanki consider all other sentient creatures to be enemies, and they harbor a special hatred for mind flayers. In a battle, they usually try to eliminate any mind flayers first. Githyanki might intervene when adventurers are fighting mind flayers, only to turn on the party once the illithids are dead.
 
 Environment: Githyanki are most at home on the Astral Plane, where conditions such as gravity, inclement
-
-gish, and captain
 
 weather, or hunger don’t bother them. On the Material Plane, githyanki can be found wherever they can prey on other beings. They usually remain near the fringes of civilization, where they have a good chance of staging successful raids without encountering too much opposition.
 
@@ -2899,7 +2893,7 @@ Nest (EL 9–13): A nest can contain anywhere from seventeen to sixty-four howle
 
 Howler wasps build nests of paper, dried leaves, and skins of dead animals. Such nests range in complexity from single cham-
 
-Howler bers to multiple consecutive cells, each of which might hold as many as six howler wasps. The wasps incorporate items and gear taken from slain opponents into their nests: Shields, suits of armor, and similar equipment serve as useful framing material. The paper walls of a howler wasp nest have hardness 0 and 3 hit points per inch of thickness.
+Howler wasp bers to multiple consecutive cells, each of which might hold as many as six howler wasps. The wasps incorporate items and gear taken from slain opponents into their nests: Shields, suits of armor, and similar equipment serve as useful framing material. The paper walls of a howler wasp nest have hardness 0 and 3 hit points per inch of thickness.
 
 A queen sits at the center of a howler wasp nest, producing the colony’s eggs with the aid of male howler wasps who swarm around her, never leaving the nest. She and her consorts protect the eggs until they hatch. The queen lays anywhere from thirty to sixty eggs each month, each egg hatching in about a week. Because the nest might not be able to support so many new howler wasps, the queen and the healthiest larvae devour the weakest young ones. The survivors reach maturity in about three weeks. The average howler wasp lives for about six months, though the queen’s life span might be years.
 
@@ -2913,7 +2907,7 @@ Typical Physical Characteristics: The average howler wasp measures less than 4 f
 
 Physically, male and female howler wasps are nearly identical. The only difference is that a male howler wasp dies 1d4+1 rounds after delivering a sting attack. Howler wasps encountered outside the nest are always female; about 20% of those encountered inside the nest are males.
 
-Alignment: Howler wasps wasp hate all other living creatures and kill them with no provocation, whether the wasps need food or not. They care for nothing other than killing and their own survival, and only a howler wasp queen has any hope of ruling a howler wasp hive without supernatural aid. Thus, howler wasps are usually chaotic evil.
+Alignment: Howler wasps hate all other living creatures and kill them with no provocation, whether the wasps need food or not. They care for nothing other than killing and their own survival, and only a howler wasp queen has any hope of ruling a howler wasp hive without supernatural aid. Thus, howler wasps are usually chaotic evil.
 
 ## TYPICAL TREASURE
 
@@ -3602,7 +3596,9 @@ Always CE Large vermin Init +3; Senses darkvision 60 ft., tremorsense 60 ft.; Li
 
 (entangle)
 
-Lolth-touched bebilith, Space 10 ft.; Reach 5 ft. Base Atk +3; Grp +12 Atk Options poison (DC 16, 1d6 Str/1d6 Str) Abilities Str 21, Dex 17, Con 18, Int —, Wis 10, Cha 2 Feats — Skills Climb +13, Hide +7, Jump +15, Listen +0, Move
+Lolth-touched bebilith, drow, and monstrous spider
+
+Space 10 ft.; Reach 5 ft. Base Atk +3; Grp +12 Atk Options poison (DC 16, 1d6 Str/1d6 Str) Abilities Str 21, Dex 17, Con 18, Int —, Wis 10, Cha 2 Feats — Skills Climb +13, Hide +7, Jump +15, Listen +0, Move
 
 Silently +7, Spot +8 Advancement 5–7 HD (Large) Web (Ex) A Lolth-touched monstrous spider can throw a web eight times per day. This is similar to an attack with a net but has a maximum range of 100 feet, with a range increment of 20 feet, and is effective against targets up to one size category larger than the spider. The web anchors the target in place, allowing no movement.
 
@@ -3623,8 +3619,6 @@ Strategies and Tactics A Lolth-touched monstrous spider behaves much like a spid
 Challenge Rating: Same as the base creature +1.
 
 Alignment: The creature’s alignment changes to chaotic evil.
-
-drow, and monstrous spider
 
 Abilities: Increase from the base creature as follows: Str +6, Con +6.
 
@@ -4341,7 +4335,7 @@ Tempest Unit (EL 10): An ogre tempest, two orc battle priests (see page 115), an
 
 Fighting Core (EL 12): An ogre tempest and two 4thlevel barbarian ogres (MM 199) form the fighting core of an orc raiding party. Accompanying these ogres are five orc berserkers and a war howler (see page 114). The war howler leads the group, chanting to bolster the ogres and other orcs. He then tumbles into melee to attack vulnerable opponents and enters a rage. Other members of the fighting core simply charge foes, employing flanking attacks if they can.
 
-Ogre guard thrall,
+Ogre guard thrall, scout, and tempest
 
 Hunting Illithids (EL 12): Two mind flayers travel back to their lair along with four ogre guard thralls that are dragging nets filled with stunned and wounded captives. The prisoners are human miners the mind flayers intend to experiment with and use as food. Periodically, a mind flayer takes a moment to use mind blast on the guard thralls and captives (affecting the latter twice). When they encounter other creatures, the mind flayers command three guard thralls to attack. The illithids stand adjacent to and behind the fourth thrall, using their mind blasts and other psionic abilities.
 
@@ -4350,8 +4344,6 @@ Hunting Illithids (EL 12): Two mind flayers travel back to their lair along with
 Ogres sleep through the day and hunt at night, although calling such forays “hunting” is misleading. The tribe members arise at sunset and wander in small groups about their territory for hours, attacking and eating any creatures they happen upon. They supplement this diet with fruit and carrion they find along the way. This random lifestyle often leads to some ogres being left hungry and agitated, which causes infighting and makes any encounter with them likely to begin with bloodshed. Winter hits ogres hard, and a tribe resorts to raiding to make it through that season.
 
 Ogres mate and give birth much as humans do. A tribe’s members are usually related, so when tribes of ogres meet, mating is foremost on their minds. Ogres lack a sense of emotional attachment. Despite their greedy nature, they aren’t possessive about mates or particularly
-
-scout, and tempest
 
 concerned with a young ogre’s parentage. The feast-or-famine nature of the ogre lifestyle harshly affects ogre children, so that just one in three reaches maturity.
 
@@ -4539,7 +4531,7 @@ If the situation takes a bad turn, or if the orcs appear to be on the verge of d
 
 ## HALF-ORC INFILTRATOR
 
-Only close examination reveals the nonhuman ancestry of traveler. She seems harmless, but in a flash she drives a dagger toward your belly.
+Only close examination reveals the nonhuman ancestry of this traveler. She seems harmless, but in a flash she drives a dagger toward your belly.
 
 ### Half-Orc Infiltrator CR 3
 
@@ -4561,7 +4553,7 @@ In most cases, a half-orc infiltrator is encountered in a large settlement. She 
 
 The half-orc infiltrator presented here had the following ability scores before racial adjustments: Str 8, Dex 15, Con 13, Int 12, Wis 10, Cha 14.
 
-Strategy and Tactics A half-orc infiltrator’s goal is to gather intelligence for the this tribe and to organize an attack from within. She is not a combatant. An infiltrator either reports her findings to the tribal chief or conducts a guerrilla campaign in the hours before the tribe attacks. She might open a town gate and disable the mechanism used to close it, assassinate or impersonate an officer in the militia, free jailed convicts to help spread confusion, start fires, and so forth. If an infiltrator is exposed, she flees as quickly as possible. She marks those who have harmed her and returns to hound such persons as soon as she can, perhaps using a disguise to get close to her enemies.
+Strategy and Tactics A half-orc infiltrator’s goal is to gather intelligence for the tribe and to organize an attack from within. She is not a combatant. An infiltrator either reports her findings to the tribal chief or conducts a guerrilla campaign in the hours before the tribe attacks. She might open a town gate and disable the mechanism used to close it, assassinate or impersonate an officer in the militia, free jailed convicts to help spread confusion, start fires, and so forth. If an infiltrator is exposed, she flees as quickly as possible. She marks those who have harmed her and returns to hound such persons as soon as she can, perhaps using a disguise to get close to her enemies.
 
 A half-orc infiltrator’s combat proficiency is weak compared to a typical orc champion’s, but her excellent skills make her a subtle opponent. She uses Bluff to feint or to create a diversion to escape when she must fight a tough opponent alone, and she employs Tumble to get an advantageous position on the battlefield.
 
@@ -5916,9 +5908,7 @@ Typical Treasure Greenspawn sneaks have standard items for their Challenge Ratin
 
 Greenspawn Sneaks with Class Levels Although their favored class is ranger, many greenspawn sneaks become rogues, ninjas, or scouts. (The ninja and scout classes are described in Complete Adventurer.)
 
-Tiamat
-
-The armies of
+The armies of Tiamat march to war
 
 Rangers often use greenspawn leapers as mounts, and they ride them through the treetops and into battle. A greenspawn sneak ranger who takes the two-weapon combat style gains the Two-Weapon Defense feat in place of the Two-Weapon Fighting feat. Most greenspawn sneak rangers pick humanoid races as favored enemies.
 
@@ -5933,8 +5923,6 @@ For Player Characters A greenspawn sneak wields a pair of dragonsplits, onehande
 | Dmg (S) Dmg (M) Critical | Weight[^p151-1] Type |
 | --- | --- |
 | 1d4 1d6 19–20/×2 (P)<br>or ×4 (S) | 2 lb. Piercing<br>or slashing |
-
-march to war
 
 Dragonsplits are not double weapons. Instead, a wielder chooses to use either the piercing edge for a greater critical threat range or the slashing edge for a devastating (but rarer) quadruple-damage critical.
 
@@ -6490,6 +6478,8 @@ A human-shaped creature completely wrapped in webs shambles toward you, its skin
 
 Always NE Medium undead Init +1; Senses darkvision 60 ft., tremorsense 60 ft.; Listen +1, Spot +1 Languages — AC 20, touch 11, flat-footed 19 (+1 Dex, +9 natural) hp 29 (4 HD); DR 3/— Immune webs; undead immunities Fort +3, Ref +2, Will +5 Weakness vulnerability to fire Speed 20 ft. (4 squares), climb 20 ft. Melee slam +9 (1d6+10) Space 5 ft; Reach 5 ft. Base Atk +2; Grp +9 Atk Options enraged Abilities Str 25, Dex 13, Con —, Int —, Wis 12, Cha 7 SQ adhesive, broodswarm host, undead traits Feats Great FortitudeB, ToughnessB Skills Climb +15, Listen +1, Spot +1 Advancement — Immunity to Webs (Ex) A web mummy’s movement is not affected by webs, including those created by the web spell. Enraged (Ex) If a web mummy’s creator tomb spider is destroyed, the mummy becomes enraged, gaining a +2 bonus on attack rolls and damage rolls for the next 10 minutes.
 
+Tomb spider, broodswarm, and web mummy
+
 Adhesive (Ex) A web mummy is extremely sticky. A weapon that strikes it is stuck fast unless the wielder succeeds on a DC 19 Reflex save. Creatures using natural weapons are automatically grappled if they fail the save. Pulling a weapon or limb loose from a web mummy requires a DC 19 Strength check. The save and check DCs are
 
 Strength-based. Broodswarm Host (Ex) Tomb spiders use web mummies as hosts for their young. When a Small or larger web mummy is destroyed, a broodswarm is released from the corpse and can act on the next round. Skills A web mummy has a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
@@ -6505,10 +6495,6 @@ Size and Type: The creature’s type changes to undead. The creature does not ga
 Hit Dice: Increase all current and future Hit Dice to d12s. The base creature’s Hit Dice increase by 3.
 
 Challenge Rating: Depends upon original Hit Dice, as follows:
-
-broodswarm,
-
-Tomb spider, and web mummy
 
 | Hit Dice | Challenge Rating |
 | --- | --- |
@@ -6996,7 +6982,7 @@ When a vitreous drinker goes on the offensive, it prefers to use hit-and-run tac
 
 Individual (EL 11): A vitreous drinker uses its spectral ravens to track a party’s movement. Over the course of several days, it ventures out to use its eye drinking ability on beggars and other unfortunates in the area. Once the drinker can watch as much of the party’s movements as possible, it makes plans to ambush and attack the weakest member. Even then, it avoids a direct fight. It uses eyebite to hamper a victim, then drinks the creature’s eyes.
 
-Vitreous
+Vitreous drinker
 
 ## ECOLOGY
 
@@ -7015,8 +7001,6 @@ Vitreous drinkers dwell alone. They rarely work together, since their abilities 
 ## TYPICAL TREASURE
 
 Vitreous drinkers have standard treasure for their Challenge Rating, about 7,500 gp, which serves as bribes or tools. Much of a vitreous drinker’s treasure is in the form of scrolls and wands, which it uses to make unexpected magical attacks against enemies.
-
-drinker
 
 # WINDBLADE
 
@@ -9025,10 +9009,10 @@ Creature Sizes Size AC/Attack Grapple Hide Category Modifier Modifier Modifier D
 | Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
 | Large | –1 | +4 | –4 | 8 ft.–16 ft. |  | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
 | Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone will weigh considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+) | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 | Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
-- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature will weigh much less.
+- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular animal. A creature made of stone will weigh considerably more. A gaseous creature will weigh much less.
 
 age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Creatures tracking by scent ignore the effects of surface conditions and poor visibility.
 

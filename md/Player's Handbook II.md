@@ -149,13 +149,7 @@ action)
 
 overcome
 
-Class Skills (6 + Int modifier per level, ×4 at 1st level): Appraise, SR) 6 6 6 5 3 — — — — — 6 6 6 6 4 — — — — — 6 6 6 6 5 3 — — — — 6 6 6 6 6 4 — — — — 6 6 6 6 6 5 3 — — — 6 6 6 6 6 6 4 — — — 6 6 6 6 6 6 5 3 — — 6 6 6 6 6 6 6 4 — — 6 6 6 6 6 6 6 5 3 — 6 6 6 6 6 6 6 6 4 — 6 6 6 6 6 6 6 6 5 3 6 6 6 6 6 6 6 6 6 4 SR) 6 6 6 6 6 6 6 6 6 5
-
-Balance, Bluff, Climb, Concentration, Decipher Script,
-
-Gather
-
-Diplomacy, Disable Device, Disguise, Escape Artist, Forgery, Knowledge (local), Listen, Move Silently, Open Lock, Profession, Spellcraft, Spot, Swim, Tumble, Use Magic Device.
+Class Skills (6 + Int modifier per level, ×4 at 1st level): Appraise, Balance, Bluff, Climb, Concentration, Decipher Script, Diplomacy, Disable Device, Disguise, Escape Artist, Forgery, Gather Information, Hide, Jump, Knowledge (arcana), Knowledge (local), Listen, Move Silently, Open Lock, Profession, Search, Sense Motive, Sleight of Hand, Speak Language, Spellcraft, Spot, Swim, Tumble, Use Magic Device.
 
 list. You also have the option of adding to your existing spell list through your advanced learning class feature (see below) as you increase in level.
 
@@ -169,7 +163,9 @@ Trapfinding: Beguilers can use the Search skill to locate traps when the task ha
 
 Beguilers can use the Disable Device skill to disarm magic traps. A magic trap typically has a DC of 25 + the level of the spell used to create it.
 
-Information, Hide, Jump, Knowledge (arcana), Search, Sense Motive, Sleight of Hand, Speak Language,
+SR) 6 6 6 5 3 — — — — — 6 6 6 6 4 — — — — — 6 6 6 6 5 3 — — — — 6 6 6 6 6 4 — — — — 6 6 6 6 6 5 3 — — — 6 6 6 6 6 6 4 — — — 6 6 6 6 6 6 5 3 — — 6 6 6 6 6 6 6 4 — — 6 6 6 6 6 6 6 5 3 — 6 6 6 6 6 6 6 6 4 — 6 6 6 6 6 6 6 6 5 3
+
+6 6 6 6 6 6 6 6 6 4 SR) 6 6 6 6 6 6 6 6 6 5
 
 A beguiler who beats a trap’s DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with his allies) without disarming it.
 
@@ -699,7 +695,7 @@ Combat Casting: At 2nd level, you gain Combat Casting as a bonus feat.
 
 Arcane Channeling (Su): Beginning at 3rd level, you can use a standard action to cast
 
-Yele and Hallia, any touch spell you know and deliver the spell through your weapon with a melee attack. Casting a spell in this manner does not provoke attacks of opportunity. The spell must have a casting time of 1 standard action or less. If the melee attack is successful, the attack deals damage normally; then the effect of the spell is resolved.
+Yele and Hallia, duskblades any touch spell you know and deliver the spell through your weapon with a melee attack. Casting a spell in this manner does not provoke attacks of opportunity. The spell must have a casting time of 1 standard action or less. If the melee attack is successful, the attack deals damage normally; then the effect of the spell is resolved.
 
 At 13th level, you can cast any touch spell you know as part of a full attack action, and the spell affects each target you hit in melee combat that round. Doing so discharges the spell at the end of the round, in the case of a touch spell that would otherwise last longer than 1 round.
 
@@ -708,8 +704,6 @@ Quick Cast: Beginning at 5th level, you can cast one spell each day as a swift a
 You can use this ability twice per day at 10th level, three times per day at 15th level, and four times per day at 20th level.
 
 Spell Power (Ex): Starting at 6th level, you can more easily overcome the spell resistance of any opponent you successfully injure with a melee attack. If you have injured an opponent with a melee attack, you gain a +2 bonus on your caster level check to overcome spell resistance for the remainder of the encounter. This bonus increases to +3 at 11th level, to +4 at 16th level, and to +5 at 18th level.
-
-duskblades
 
 Table 1–3: The Duskblade Hit Die: d8
 
@@ -1017,6 +1011,8 @@ Bond of Loyalty (Ex): Starting at 16th level, your loyalty to your comrades endu
 
 Loyal Beyond Death (Ex): At 20th level, if you are reduced to 0 or fewer hit points by an effect that otherwise leaves your body intact, you can expend one use of your knight’s challenge ability to remain conscious and continue to act for 1 more round before dying. You can use this ability even if your hit point total is –10 or lower. If your body is somehow destroyed before your next action (such as by disintegrate), then you cannot act. You can continue to expend uses of your knight’s challenge ability to survive from round to round until you run out of uses. If you receive healing that leaves you with more than –10 hit points, you survive (or fall unconscious, as appropriate to your new hit point total) when you stop using this ability. Otherwise, death overtakes you when you run out of uses of your knight’s challenge ability.
 
+Sir Agrivail and Lady Sorra, knights
+
 The Knight’s Code: You fight not only to defeat your foes but to prove your honor, demonstrate your fighting ability, and win renown across the land. The stories that arise from your deeds are just as important to you as the deeds themselves. A good knight hopes that her example encourages others to lead righteous lives. A neutral knight wishes to uphold the cause of his liege (if he has one) and win glory. An evil knight seeks to win acclaim across the land and increase her own personal power.
 
 The knight’s code focuses on fair play: A victory achieved through pure skill is more difficult, and hence wins more glory, than one achieved through trickery or guile.
@@ -1032,10 +1028,6 @@ While you cleave to your view of honor, chivalry, and pursuit of glory, you do n
 Mounted Combat: At 2nd level, you gain Mounted Combat as a bonus feat.
 
 Shield Block (Ex): Starting at 2nd level, you excel in using your armor and shield to frustrate your enemy’s attacks. During your action, designate a single opponent as the target of this ability. Your shield bonus to AC against that foe increases by 1, as you move your shield to deflect an incoming blow, possibly providing just enough protection to turn a telling swing into a near miss.
-
-knights
-
-Sir Agrivail and Lady Sorra,
 
 This shield bonus increases to +2 at 11th level and +3 at 20th level.
 
@@ -1878,7 +1870,7 @@ Level: 12th.
 
 Replaces: If you select this class feature, you do not gain the fighter bonus feat at 12th level.
 
-Benefit: At 12th level, you learn to hold back some your offensive prowess to enable a potent counterattack. a full-round action, make one melee attack at your highest base attack bonus. At any time before the start of your next turn, you can use an immediate action to make a melee attack (using your highest base attack bonus) against an enemy attacks you in melee.
+Benefit: At 12th level, you learn to hold back some of your offensive prowess to enable a potent counterattack. a full-round action, make one melee attack at your highest base attack bonus. At any time before the start of your next turn, you can use an immediate action to make a melee attack (using your highest base attack bonus) against an enemy attacks you in melee.
 
 ## OVERPOWERING ATTACK
 
@@ -1908,7 +1900,9 @@ Armor: Chain shirt (+4 AC).
 
 Other Gear: Standard adventurer’s kit, 4 gp.
 
-Package 2: The Defender Dwarf Fighter Ability Scores: Str 15, Dex 13, Con 16, Int 10, Wis 12, Cha 6. Skills: Craft (weaponsmithing), Intimidate. to Feats: Iron Will, Weapon Focus (dwarven waraxe). Weapon: Dwarven waraxe (1d10/×3), shortbow with 20 arrows (1d6/×3, 60 ft.). Armor: Scale mail (+4 AC), heavy steel shield (+2 AC). Other Gear: Standard adventurer’s kit, 4 gp. of As Package 3: The Destroyer Human Fighter Ability Scores: Str 15, Dex 13, Con 14, Int 10, Wis 12, Cha 8. that Skills: Climb, Intimidate, Jump. Feats: Cleave, Power Attack, Weapon Focus (greatsword). Weapons: Greatsword (2d6/19–20), shortbow with 20 arrows (1d6/×3, 60 ft.). Armor: Scale mail (+4 AC). Other Gear: Standard adventurer’s kit, 4 gp.
+Package 2: The Defender Dwarf Fighter Ability Scores: Str 15, Dex 13, Con 16, Int 10, Wis 12, Cha 6. Skills: Craft (weaponsmithing), Intimidate. to Feats: Iron Will, Weapon Focus (dwarven waraxe). Weapon: Dwarven waraxe (1d10/×3), shortbow with 20 arrows (1d6/×3, 60 ft.). Armor: Scale mail (+4 AC), heavy steel shield (+2 AC). Other Gear: Standard adventurer’s kit, 4 gp.
+
+As Package 3: The Destroyer Human Fighter Ability Scores: Str 15, Dex 13, Con 14, Int 10, Wis 12, Cha 8. that Skills: Climb, Intimidate, Jump. Feats: Cleave, Power Attack, Weapon Focus (greatsword). Weapons: Greatsword (2d6/19–20), shortbow with 20 arrows (1d6/×3, 60 ft.). Armor: Scale mail (+4 AC). Other Gear: Standard adventurer’s kit, 4 gp.
 
 ## SCARS
 
@@ -3297,7 +3291,7 @@ Table 3–1: General Feats
 | Combat Tactician | Dex 13, Dodge, base attack bonus +12 |
 | Cometary Collision | Str 13, Improved Bull Rush, Power Attack |
 | Companion Spellbond | Animal companion |
-| Crossbow Sniper | Proficiency with hand, heavy, or light<br>crossbow, Weapon Focus with hand,<br>heavy, or light crossbow, base attack |
+| Crossbow Sniper | Proficiency with hand, heavy, or light<br>crossbow, Weapon Focus with hand,<br>heavy, or light crossbow, base attack bonus +1 |
 | Cunning Evasion | Hide 9 ranks, evasion |
 | Dampen Spell | Improved Counterspell |
 | Deadeye Shot | Point Blank Shot, Precise Shot,<br>base attack bonus +4,<br>skirmish or sneak attack ability |
@@ -3337,7 +3331,9 @@ Expend prepared spell or spell slot to heal when at or below 0 hit points +2 sav
 
 Make third attack as part of Spring Attack
 
-+6 Daze opponent with successful bludgeoning attack Gain new uses for Balance skill Familiar enters foe’s square without provoking attack Familiar can hide in your square +2 on damage against foe you approach and attack Ready action to slam into charging foe Share spells with companion at greater range Half Dexterity bonus on crossbow damage, 60 ft. skirmish or sneak attack bonus +1 Hide and move immediately after using evasion Reduce your save DC against foe’s spell by expending spell or slot as immediate action Ready action to fire, denying foe Dex bonus to AC on your attack after ally hits foe
++6 Daze opponent with successful bludgeoning attack Gain new uses for Balance skill Familiar enters foe’s square without provoking attack Familiar can hide in your square +2 on damage against foe you approach and attack Ready action to slam into charging foe Share spells with companion at greater range Half Dexterity bonus on crossbow damage, 60 ft. skirmish or sneak attack
+
+Hide and move immediately after using evasion Reduce your save DC against foe’s spell by expending spell or slot as immediate action Ready action to fire, denying foe Dex bonus to AC on your attack after ally hits foe
 
 Foe must move or provoke attack Bonus on dispel attempts, alter energy type of spell Foe strikes ally, not you, if your Bluff check succeeds Expend Stunning Fist use to cloak fists, feet in fiery energy for +1d6 damage Expend Stunning Fist use to cloak self in flame, damaging any who strike you
 
@@ -3526,7 +3522,7 @@ A fighter can select Brutal Strike as one of his fighter bonus feats.
 
 Your acrobatics and agility in combat allow you to maneuver across the battlefield with ease. You stay on your feet and
 
-Bounding Assault enables this fighter speed over difficult terrain due to your superior athleticism and acrobatic talents.
+Bounding Assault enables this fighter to target two foes instead of one speed over difficult terrain due to your superior athleticism and acrobatic talents.
 
 Prerequisites: Balance 9 ranks, Tumble 9 ranks.
 
@@ -3544,9 +3540,7 @@ Your familiar is skilled in delivering attack spells against your foes. It flits
 
 Prerequisites: Arcane caster level 1st, familiar.
 
-to target two foes instead of one
-
-Tordek uses Cometary Collision to close
+Tordek uses Cometary Collision to close quickly with a displacer beast skeleton
 
 Benefit: If your familiar holds the charge for a touch spell, it does not provoke an attack of opportunity for entering an opponent’s square.
 
@@ -3565,8 +3559,6 @@ You are a thunderbolt of destruction on the battlefield. By carefully timing you
 Prerequisites: Str 13, Improved Bull Rush, Power Attack.
 
 Benefit: You can ready a standard action to use this feat when an opponent charges you or any other target. At any point during your opponent’s charge, you can charge him. In place of the normal charge benefits, you gain +2 on your attack roll and +4 on your damage roll. Your foe loses the benefits of charging (but not the penalties) but can still attack you. If the target charged someone else, he can choose to instead attack you. You take the standard –2 penalty to AC for charging.
-
-quickly with a displacer beast skeleton
 
 If you cannot move at least 10 feet or cannot charge due to terrain or other factors, you do not gain this feat’s benefit. In either case, you use your readied action to move but do not gain an attack.
 
@@ -4026,7 +4018,17 @@ While wearing a trophy, you gain a +2 bonus on Intimidate checks per trophy agai
 
 For each trophy you wear, you gain a +1 bonus on saves against fear effects. Once per day, you gain a morale bonus on a single Will save equal to the number of trophies you wear. In this case, you draw upon the memories of past victories to strengthen your resolve. If you choose to take this morale bonus on a save against a fear effect, it stacks with the usual +1 bonus on saves per trophy worn.
 
-Special: You can only craft trophies from corporeal creatures that you actively helped defeat. You cannot craft trophies from oozes. Soveliss dispatches a not to feint immediately, she can wait until her next turn and still gain this feat’s benefit.
+Special: You can only craft trophies from corporeal creatures that you actively helped defeat. You cannot craft trophies from oozes. Soveliss dispatches a as fast by using Two-Weapon
+
+## TUMBLING FEINT
+
+When you move near an opponent, your acrobatic maneuvers leave him confused and unable to properly defend himself.
+
+Prerequisites: Bluff 4 ranks, Tumble 4 ranks.
+
+Benefit: As a swift action at the start of your turn, you designate a single opponent as the target of this feat. If you successfully use your Tumble skill to avoid provoking an attack of opportunity from that opponent, you gain a +5 bonus on your next Bluff check to feint against him. You must use this benefit on or before your next turn.
+
+For example, Lidda designates a nearby ogre as the target of this feat. She tumbles into the ogre’s threatened area and continues to tumble past the creature, moving to a square from which she plans to make a melee attack against the ogre. Lidda succeeds on her Tumble check to avoid provoking an attack of opportunity from the ogre, and she moves into her destination square. She can now use a standard action to feint the ogre, applying the benefit of this feat on her Bluff check, or she can take any other sort of standard action, including making a normal melee attack against the ogre. If she chooses not to feint immediately, she can wait until her next turn and still gain this feat’s benefit.
 
 Special: A fighter can select Tumbling Feint as one of his fighter bonus feats.
 
@@ -4040,23 +4042,13 @@ Benefit: When you are making a charge and wielding weapons in both hands, you ca
 
 Normal: When making a charge, you get a single attack at the end of your movement.
 
-Special: A fighter can select Two-Weapon Pounce red slaad twice as one of his fighter bonus feats.
+Special: A fighter can select Two-Weapon Pounce
 
-Two-Weapon
+| red slaad twice | as one of his fighter bonus feats. |
+| --- | --- |
+| Rend<br>weapon combat style can select Two-Weapon | A ranger who has chosen the two- |
 
-as fast by using
-
-## TUMBLING FEINT
-
-When you move near an opponent, your acrobatic maneuvers leave him confused and unable to properly defend himself.
-
-Prerequisites: Bluff 4 ranks, Tumble 4 ranks.
-
-Benefit: As a swift action at the start of your turn, you designate a single opponent as the target of this feat. If you successfully use your Tumble skill to avoid provoking an attack of opportunity from that opponent, you gain a +5 bonus on your next Bluff check to feint against him. You must use this benefit on or before your next turn.
-
-For example, Lidda designates a nearby ogre as the target of this feat. She tumbles into the ogre’s threatened area and continues to tumble past the creature, moving to a square from which she plans to make a melee attack against the ogre. Lidda succeeds on her Tumble check to avoid provoking an attack of opportunity from the ogre, and she moves into her destination square. She can now use a standard action to feint the ogre, applying the benefit of this feat on her Bluff check, or she can take any other sort of standard action, including making a normal melee attack against the ogre. If she chooses
-
-Rend A ranger who has chosen the twoweapon combat style can select Two-Weapon Pounce as long as he has a base attack bonus of +6 and is wearing light armor or no armor.
+Pounce as long as he has a base attack bonus of +6 and is wearing light armor or no armor.
 
 ## TWO-WEAPON REND
 
@@ -6645,7 +6637,7 @@ This spell functions like lesser energy surge, except that the attack deals an e
 
 Energy Surge, Greater Transmutation [see text for lesser energy surge]
 
-Hennet
+Hennet strikes down a gnoll with the electric vengeance spell
 
 Level: Sorcerer/wizard 6
 
@@ -6672,8 +6664,6 @@ Spell Resistance: Yes (harmless)
 With a single utterance, you sheath the weapon in elemental energy—dripping acid, vaporous ice, crackling electricity, smoking flame, or thunderous air.
 
 You temporarily imbue a weapon with elemental energy. When you cast this spell, specify an energy type (acid, cold, electricity, fire, or sonic). This spell is a spell of that type, and the target When you cast this spell, specify an weapon is sheathed in that energy. If
-
-strikes down a gnoll with the electric vengeance spell
 
 the attack is successful, it deals an extra 1d6 points of damage of the specified energy type.
 
@@ -7065,7 +7055,7 @@ You conjure a shard of red-hot rock and hurl it toward an opponent. As it streak
 
 This spell conjures a small orb of rock and sheathes it in arcane energy. This spell deals 1d6 points of fire damage per caster level (maximum 5d6). If you fail to overcome the target’s spell resistance, the spell still deals 1d6 points of fire damage from the heat and force of the conjured orb’s impact.
 
-A
+A group of hobgoblins succumbs to Kelgore’s grave mist
 
 Material Component: A handful of ashes.
 
@@ -7090,8 +7080,6 @@ Spell Resistance: See text
 With a gesture, you create a cloud of on a point in space clammy, thin mist. The light in the area seems to dim as the mist appears, and a slight wind washes over the area, sending a chill down your spine.
 
 This spell creates a thin mist within the spell’s area. The mist is too thin to have any effect on vision, but the necromantic energy infused within it hampers the living. All living creatures within the mist become fatigued and take 1d6
-
-group of hobgoblins succumbs to Kelgore’s grave mist
 
 points of cold damage per round. If the spell fails to overcome a creature’s spell resistance, the subject takes the cold damage but ignores the fatigue.
 
@@ -7612,6 +7600,8 @@ Spell Resistance: Yes
 
 A red light pulses at your feet, sending malign waves of energy through the area that damage your enemies.
 
+A bugbear stares warily at an area filled with prismatic mist
+
 Starting in the round you cast it, pulse of hate deals 2d6 points of unholy damage per round, on your turn, to all enemies in the area. below Arcane Material Component: A heartshaped locket and a pin.
 
 Radiance Evocation [Good, Light]
@@ -7679,10 +7669,6 @@ Saving Throw: None
 Spell Resistance: No
 
 You teleport your companions to your side.
-
-bugbear
-
-A stares warily at an area filled with prismatic mist
 
 Each subject of this spell teleports to a squareadjacenttoyou.Ifthosesquaresare occupiedorcannotsupporttheteleported creatures, the creatures appear as close to you as posible, on a surface that can support them, in an unoccupied square.
 
@@ -8326,7 +8312,7 @@ Once you entered the wide world, you had few skills aside from those you learned
 
 At the Table: You are an expert on weapons, armor, and fighting styles. When you size up others, you look at them in terms of their fighting ability. You collect trophies from fallen enemies, bothtorespectthetalenttheydisplayed in standing against you and to commemorate your
 
-Guttersnipes grow up on the street, victories. When you face a problem, violence is your preferred solution (soft words and subtle methods never served you well in the arena). Politics are beyond you. There’s no obstacle that can’t be overcome with a swift blow to the head. When it comes time to make plans, you argue for a direct and violent solution.
+Guttersnipes grow up on the street, taking whatever they can get victories. When you face a problem, violence is your preferred solution (soft words and subtle methods never served you well in the arena). Politics are beyond you. There’s no obstacle that can’t be overcome with a swift blow to the head. When it comes time to make plans, you argue for a direct and violent solution.
 
 Your weapons, armor, and other tools of combat are your wards against defeat. You spend time each morning caring for your weapons and gear. A warrior who doesn’t take care of his gear risks losing his next fight, and you always plan to win.
 
@@ -8335,8 +8321,6 @@ Your weapons, armor, and other tools of combat are your wards against defeat. Yo
 Born into poverty, you grew up on the streets. When other children went home to their parents, you slept in back alleys and dilapidated abandoned buildings, getting food where you could and making friends and family out of those in similar straits. Those with roofs over their heads and doors to close against the night looked down upon you, calling you a worthless, no-good street urchin. They didn’t understand the kind of skills you possessed, skills that allowed you to find what you needed to survive, whether that was food, drinkable water, or a safe place to sleep.
 
 Youth: Living on the streets was tough—dodging bullies and gangs, scrounging for food or standing in line for a daily bowl of soup at the temple, avoiding the heavy hand of the local constables. You were always hungry, but you had the freedom to do as you pleased, and from time to time a generous passerby might give you a few coppers to run a quick errand or deliver a message. You spent a great deal of time dodging a gang of
-
-taking whatever they can get
 
 toughs who only seemed interested in making you steal on their behalf. You made up your mind that if you were going to be the one stealing, then you would be the one to pick the time and place, determine what was and wasn’t an acceptable level of risk, and reap the benefit if you pulled it off.
 
@@ -8394,15 +8378,13 @@ At the Table: You have a story about a battle you took part in for almost every 
 
 Born among the people, you were raised by the members of your extended family, all of whom participated in your upbringing to one extent or another. Your mother taught you to gather food and cook, your father taught you to hunt and fish. Your grandfather taught you to treat hide and make weapons, and
 
-Those of tribal origin band your grandmother taught you the history of your people. Everyone had his or her place at home, and you experienced times of both joy and sorrow with all your kin.
+Those of tribal origin band together for the good of all your grandmother taught you the history of your people. Everyone had his or her place at home, and you experienced times of both joy and sorrow with all your kin.
 
 Youth: As a child, your activities changed each day based on the needs of your people. Some days you gathered food with your mother, and others you stalked through the underbrush in pursuit of prey with your father. Your tasks depended on what was needed at the time, and you were productive for at least a few hours each day. You also spent a good deal of time in play—swimming with and running races against your siblings and cousins, practicing the use of weapons for hunting and defense from your enemies, and playing elaborate games meant to sharpen your senses and strengthen your body. From time to time you were even asked to stand watch and keep an eye out for the goblins that liked to attack your encampment without warning.
 
 Transition: The road from your tribe’s home territory to the heart of civilization was a long and arduous one. Perhaps you took to it freely, when the lure of cities and towns proved too strong. Perhaps the transition was violent and sudden, when a slave trader, raiding party, or other force from the outside world swooped in and plucked you from your home.
 
 If you willingly left home, you could have felt a strong sense of wanderlust from an early age. You always wanted to know what lay over the mountains. The outside world seemed
-
-together for the good of all
 
 so much more interesting than your humdrum existence, especially when the tribal elders told you stories of the great cities that stood beyond the horizon. Perhaps an old adventurer of the tribe, a warrior who had ventured into the world and returned years later with great treasure and renown, stoked your imagination with the tales of her adventures. As soon as you were old enough, you hired on with a passing caravan and ventured into the world.
 
@@ -8964,7 +8946,7 @@ The Dungeon Spotlight: Dungeons are big places with lots of doors and hallways. 
 
 The following pieces of advice are also helpful but do not involve rolling dice or managing paperwork.
 
-Gimble demands
+Gimble demands the spotlight
 
 Avoid Distractions: D&D games often take place in areas surrounded by potential distractions: TVs, video games, books, and the like. Since you’re spending time with your friends, another temptation is to chat and joke at the expense of the game. While some of this sort of activity is fun, and you play D&D to have fun, don’t let the entire session pass in idle banter or witty repartee—especially if some players are not partaking in it.
 
@@ -8976,9 +8958,7 @@ Help Your DM: The DM does a lot of work. If you clear off the table, get the pen
 
 D&D characters are at their best when they are more than just collections of numbers and words written on character sheets. This chapter discusses ways to add depth, motivation, and realism to your character, but these techniques are of limited use if you keep them to yourself. You should talk about your character.
 
-Tell the other players about her. When the other characters first meet her, what impression do they get? How does she look? How does she move? Many players find fun and satisfaction in roleplaying their character’s initial interactions with the other characters. The way she talks and the things she says the spotlight
-
-add enjoyment and verisimilitude for all involved. Even if your character is the silent, mysterious type, describe some of her actions. Do her eyes dart constantly about, examining the area for trouble? Does she stare morosely into her drink? Does she rub an old scar on her neck every so often? All these types of behavior make your character seem more like a real person. Many D&D campaigns begin with strong player characters—they have interesting histories, developed personalities, and distinctive appearances. However, often these valuable details fade over the course of adventuring. Players are pretty good at remembering their own characters, but they sometimes forget the histories, appearances, names, or even gender of the other characters. Therefore, continued discussion about your character is important. Interact with one of the other PCs or an NPC to keep your character’s personality fresh in everyone’s mind. Mention how he walks or looks when he meets a new character or encounters a new challenge; describe how a new piece of equipment fits in with the rest of his appearance.
+Tell the other players about her. When the other characters first meet her, what impression do they get? How does she look? How does she move? Many players find fun and satisfaction in roleplaying their character’s initial interactions with the other characters. The way she talks and the things she says add enjoyment and verisimilitude for all involved. Even if your character is the silent, mysterious type, describe some of her actions. Do her eyes dart constantly about, examining the area for trouble? Does she stare morosely into her drink? Does she rub an old scar on her neck every so often? All these types of behavior make your character seem more like a real person. Many D&D campaigns begin with strong player characters—they have interesting histories, developed personalities, and distinctive appearances. However, often these valuable details fade over the course of adventuring. Players are pretty good at remembering their own characters, but they sometimes forget the histories, appearances, names, or even gender of the other characters. Therefore, continued discussion about your character is important. Interact with one of the other PCs or an NPC to keep your character’s personality fresh in everyone’s mind. Mention how he walks or looks when he meets a new character or encounters a new challenge; describe how a new piece of equipment fits in with the rest of his appearance.
 
 The best characters in movies and novels change as the story progresses, and the best characters in a D&D game are no different. How does your character evolve over the course of her adventures? What life-changing events have occurred to her? How are her beliefs, values, and views about the other characters different from what they were before?
 
@@ -9008,15 +8988,13 @@ Once your charter is complete, write it out on paper. Doing so adds a measure of
 
 Not only does having a charter enhance roleplaying and deepen players’ and characters’ commitment to the party, but it also carries other benefits. Your group gains a reputation as
 
-Four young dwarves vow vengeance against a unit within the campaign world, which can make it easier to access services and even gain credit with merchants. Later in the campaign, when characters fall in combat or retire, it’s easy to explain where replacements come from, since word of your group’s heroics will have spread throughout the lands. Eventually, your party could even gain the same kind of prominence and notoriety that the Harpers enjoy in the FORGOTTEN REALMS setting.
+Four young dwarves vow vengeance against those who destroyed their stronghold a unit within the campaign world, which can make it easier to access services and even gain credit with merchants. Later in the campaign, when characters fall in combat or retire, it’s easy to explain where replacements come from, since word of your group’s heroics will have spread throughout the lands. Eventually, your party could even gain the same kind of prominence and notoriety that the Harpers enjoy in the FORGOTTEN REALMS setting.
 
 ## CHILDHOOD FRIENDSHIP
 
 Your group has been together since childhood. Perhaps the characters’ parents, once adventurers themselves, were in the habit of entertaining their offspring with tales of fierce dragons, terrible sorcery, and vicious monsters. In such a situation, it would be only natural for the youngsters to follow in their parents’ footsteps upon coming of age, and perhaps even try to surpass the achievements of their heroic forebears.
 
 This background works especially well for a party whose members all belong to the same race, such as a group consisting solely of dwarves, elves, or halflings. Such a shared racial heritage can add yet another interesting dimension to your games. For instance, suppose you and the other players jointly decide that your dwarf characters all came from the same stronghold. Life changed for all of you when a horde of mind flayers and their minions boiled up out of the underground and overwhelmed your settlement. The dwarves who were not slain outright were enslaved and taken back to the cyclopean
-
-those who destroyed their stronghold
 
 depths of the mind flayer city, never to be seen again. Now your group, which was away on another mission at the time of the illithid attack, is all that’s left of the clan. All the characters have taken a joint vow of vengeance against the denizens of the subterranean realm, and their goal is to free their enslaved people and restore the clan.
 
@@ -9076,7 +9054,7 @@ If you’re playing a monk as your party’s lead warrior, the cleric must assum
 
 Ranger: The ranger is a great character choice for nearly any adventuring party. Armed with spells, a few bonus feats,
 
-Warrior types let it all
+Warrior types let it all hang out in combat
 
 and great class features, the ranger can also work to improve his combat prowess against specific types of foes. However, he lacks the versatility of the standard fighter because he must focus on a single combat style. If you follow the archery combat path, the party’s expert should support the cleric’s necessarily broader role as a melee combatant. Conversely, if you follow the two-weapon path, both the arcane spellcaster and the expert need to build up their ranged arsenals.
 
@@ -9084,9 +9062,7 @@ In either case, the divine spellcaster must also support the ranger with buff sp
 
 Don’t neglect your ranger’s Armor Class in your feat selection. When it’s time to choose favored enemies, select the foes that your party is most likely to encounter and avoid the esoteric and unusual monsters that other team members can handle more efficiently.
 
-Paladin: This virtuous knight not only makes a great spokesperson for the party, but she also serves as a support system for the cleric. The healing that the paladin can provide through her lay on hands ability leaves the cleric with more prepared spells that need not be converted to cure spells. Though a paladin isn’t quite the equivalent of a fighter in terms of combat prowess, she more than makes up for this lack with turning abilities, a special mount, and the ability to smite evil. Like the barbarian, though, the paladin is starved for feats, so she can focus on only one or two feat paths. Most paladins hang out in combat
-
-choose to develop the Mounted Combat path, which tends to reduce their effectiveness in certain common environments such as dungeons.
+Paladin: This virtuous knight not only makes a great spokesperson for the party, but she also serves as a support system for the cleric. The healing that the paladin can provide through her lay on hands ability leaves the cleric with more prepared spells that need not be converted to cure spells. Though a paladin isn’t quite the equivalent of a fighter in terms of combat prowess, she more than makes up for this lack with turning abilities, a special mount, and the ability to smite evil. Like the barbarian, though, the paladin is starved for feats, so she can focus on only one or two feat paths. Most paladins choose to develop the Mounted Combat path, which tends to reduce their effectiveness in certain common environments such as dungeons.
 
 When you introduce a paladin into an adventuring party, the rest of the characters have to respect her code of conduct and alignment restrictions. The cleric and the rogue must play larger roles in combat—the former supplementing the paladin in melee and the latter offering ranged support. Also, the wizard should emphasize combat spells to make up for the lack of a reliable ranged attacker.
 
@@ -9194,15 +9170,13 @@ Psionics: If your campaign includes psionics, the classes presented in Expanded 
 
 Developing a shared background and carefully planning the group’s character choices has little effect if the group doesn’t act as a team. The story of one brave, bold hero overcoming
 
-Hennet serves as
+Hennet serves as party cartographer
 
 adversity is fine for a fantasy novel, but what makes the D&D game great is the teamwork displayed by a group of such adventurers. Selfish thoughts and actions are the best way for your party to meet a terrible end. If your rogue sneaks off to claim the choicest bits of treasure before the rest of the group can arrive, the fighter might not have the right tool to defeat the next monster, and another ally might not have the right item to save your hide. And you aren’t doing your companions any favors by pushing ahead to fight the next monster in the next room, because if you die, their chances for survival diminish considerably. Furthermore, a cleric who hoards his cure spells until someone is at death’s door encourages his companions not to take risks and not to perform heroic acts, thereby reducing the fun for everyone involved.
 
 Though roleplaying games technically do not have winners or losers, adventuring parties do—at least in a sense. Your team wins by achieving its objectives. If your party saves the town or clears the dungeon, all its members win. Therefore, in the most important sense, you win by working together.
 
-Thinking as a Group All encounter levels (ELs) are approximations based on a group of four reasonably healthy characters of the appropriate level. Thus, an EL 4 encounter is appropriate for a group of four 4th-level characters. If one or two of those characters dies, party cartographer
-
-the encounter becomes more difficult. Thus, acting without regard for your companions is a surefire way to force everyone to make a new character and start over. So when working in a group, keep the following three points in mind.
+Thinking as a Group All encounter levels (ELs) are approximations based on a group of four reasonably healthy characters of the appropriate level. Thus, an EL 4 encounter is appropriate for a group of four 4th-level characters. If one or two of those characters dies, the encounter becomes more difficult. Thus, acting without regard for your companions is a surefire way to force everyone to make a new character and start over. So when working in a group, keep the following three points in mind.
 
 First, your character is an integral part of the group, whether or not that fact is apparent to you. Every class and race provides a set of options and abilities that can help a party overcome an encounter. And even if you don’t know what to do in a given round, you can always use the aid another action to help someone else.
 
@@ -10876,13 +10850,11 @@ Example: The dwarf fighter racial substitution levels in Races of Stone offer Kn
 
 Skill Points: If the new level does not grant the same number of skill points as the current level, you must adjust your character’s skill ranks appropriately. If the new level grants fewer skill
 
-Regdar undergoes retraining so he can points than the current level, remove 1 rank from any skill per point of difference between the two levels. If the new level grants more skill points than the current level, you must immediately spend those skill points using the new level’s class skill list. For example, if your character gained 2 skill points, you could buy 2 ranks in your new level’s class skills or 1 rank in a cross-class skill. You must still abide by the skill rank limit for your character level in this process.
+Regdar undergoes retraining so he can learn how to wield a spiked chain points than the current level, remove 1 rank from any skill per point of difference between the two levels. If the new level grants more skill points than the current level, you must immediately spend those skill points using the new level’s class skill list. For example, if your character gained 2 skill points, you could buy 2 ranks in your new level’s class skills or 1 rank in a cross-class skill. You must still abide by the skill rank limit for your character level in this process.
 
 Spellcasting: If the new level changes some aspect of your character’s spellcasting ability (for example, if she gains or loses spells known or spells per day), apply these changes as appropriate. If she must lose one or more spells known, you can select the spells lost from all the legal options.
 
 Class Features: If the new level offers a different class feature in place of one from the current level, treat the situation as if you had used the class feature retraining option detailed above. If the new level simply alters one of your character’s existing class features, just apply the alteration.
-
-learn how to wield a spiked chain
 
 Rebuilding a character opens up countless possibilities for change
 
@@ -11127,7 +11099,7 @@ Lost Isle Encounters
 
 The Isle The Lost Isle appears in a mist-covered lake at dawn every morning. It remains for 1 hour, or until the sun and wind disperse the fog from the lake. At that point, the island and all its occupants are transferred to another lake elsewhere in the world—often hundreds of miles distant—where a foggy dawn is occurring. If no such lake is available, the island instead appears somewhere on Belierin, the third layer of Elysium (DMG 165), until a lake on the Material Plane has the proper conditions to host it.
 
-Fauldwick the satyr, trapped on the
+Fauldwick the satyr, trapped on the Lost Isle until the end of time
 
 Read or paraphrase the following text when the Lost Isle appears.
 
@@ -11136,8 +11108,6 @@ The fog coils thickly over the dark waters of the lake as the sky gradually brig
 A satyr named Fauldwick who long ago committed a terrible transgression against Pelor’s worshipers was cursed by the god to remain on the island forever as caretaker and guardian of the Gates of Dawn. The satyr is effectively immortal—he does not age, and if slain, he reappears alive and well on the Lost Isle the next time it appears. Fauldwick can leave the island, but when it reappears in another place, he goes with it, no matter how far he was from the lake when it vanished.
 
 Fauldwick has lost track of how long he has lived on the Lost Isle. Over the centuries, loneliness has driven him quite
-
-Lost Isle until the end of time
 
 mad, despite the company of the blink dogs and the invisible stalkers that Pelor has placed there to serve him. Fauldwick’s piping is the source of the music that the PCs hear.
 
@@ -11276,13 +11246,11 @@ When the marut spots the PCs, it sets up a wall of force along the edge of the a
 
 The vampires and dread wraiths are all that remain of Tanneth Silverwright’s companions. They wish to enter the Necrotic Cradle to transform themselves into liches so that they need not fear sunlight, but they haven’t yet been able to get past the guardian. They arrive 1d4 rounds into the PCs’ combat with the marut (or maruts). Hoping that the PCs can distract the marut long enough to allow them entrance, they fly across the Dark Abyss during the battle. If the PCs appear to have the upper hand, the vampires and dread wraiths stop long enough to attack them until it looks like the marut has a fighting chance before proceeding on to the Necrotic Cradle.
 
-The The Necrotic Cradle Read or paraphrase the following when a PC enters the Necrotic Cradle.
+The dark energies of the Necrotic Cradle can reshape life itself The Necrotic Cradle Read or paraphrase the following when a PC enters the Necrotic Cradle.
 
 The interior of the bulbous protrusion is a largely spherical space with a huge rent in the floor that echoes the black abyss outside. This hole, however, is so filled with radiant light that it’s difficult to look at. Shining white cracks in the stone extend away from the hole, just as night-dark cracks extend from the entrance. Where these cracks meet, they fragment into smaller crevices of light and darkness that swirl around one another in ever-tightening spirals but never actually meet. The largest of these formations lies in the center of the bowllike floor. Fully 15 feet across, this spiral pulsates with crackling white and black energy. In its center, the two types of cracks actually meet, and the two forces win and lose a thousand battles with each second that passes.
 
-The light in the Necrotic Cradle causes all creatures inside to become dazzled (no save). Because of all the cracks in the interior, the entire floor is considered difficult terrain, and the Climb DC for the walls is 12. In addition, any living or undead creature touching the walls or floor inside the dark energies of the Necrotic Cradle can reshape life itself
-
-cradle must make a DC 20 Will save. Success indicates that the creature is struck by energy (positive energy if the creature is living, or negative energy if it is undead) that heals it of 2d8 points of damage. Failure indicates that the creature is struck by the opposite energy type and takes 2d8 points of damage. The only area that is safe from this effect is the central spiral of cracks.
+The light in the Necrotic Cradle causes all creatures inside to become dazzled (no save). Because of all the cracks in the interior, the entire floor is considered difficult terrain, and the Climb DC for the walls is 12. In addition, any living or undead creature touching the walls or floor inside the cradle must make a DC 20 Will save. Success indicates that the creature is struck by energy (positive energy if the creature is living, or negative energy if it is undead) that heals it of 2d8 points of damage. Failure indicates that the creature is struck by the opposite energy type and takes 2d8 points of damage. The only area that is safe from this effect is the central spiral of cracks.
 
 Brilliant Abyss The Brilliant Abyss is a planar rupture that leads to the Plane of Positive Energy. Any creature that falls into it drops for 200 feet before crossing over into the Plane of Positive Energy. Once there, it has no means of return.
 
@@ -11582,7 +11550,7 @@ Greater Spell Focus (enchantment) Greater Spell Focus (illusion)
 
 Most of the feats in these progressions are found in the Player’s Handbook or in this book (those marked with an asterisk). Any class appearing in a book other than the Player’s Handbook might mention some feats from another book (usually the supplement in which the class appeared).
 
-Table A–3: Feat Progressions by Party Role
+Table A–3: Feat Progressions by Party Role (cont.)
 
 Dragon Shaman Defender
 
@@ -11659,9 +11627,7 @@ Defender
 
 † Bonus feat; applies to deity’s favored weapon. 1 See Complete Divine.
 
-(cont.)
-
-Table A–3: Feat Progressions by Party Role
+Table A–3: Feat Progressions by Party Role (cont.)
 
 Fighter
 
@@ -11744,8 +11710,6 @@ Cavalier
 
 † Bonus feat. 1 See Monster Manual, page 303.
 
-(cont.)
-
 | Defender | Destroyer |
 | --- | --- |
 | Blind-Fight | Power Attack |
@@ -11760,7 +11724,7 @@ Cavalier
 | Greater Weapon Focus (longsword) | Greater Weapon Focus |
 |  | (greatsword) |
 
-Table A–3: Feat Progressions by Party Role
+Table A–3: Feat Progressions by Party Role (cont.)
 
 Marshal
 
@@ -11834,8 +11798,6 @@ Divine Fortune* Shield Ward*
 
 † Bonus feat.
 
-(cont.)
-
 | Destroyer | Vanguard |
 | --- | --- |
 | Power Attack | Improved Initiative |
@@ -11847,7 +11809,7 @@ Divine Fortune* Shield Ward*
 | Improved Sunder | Sacred Radiance* |
 | Divine Fortune* | Shield Ward* |
 
-Table A–3: Feat Progressions by Party Role
+Table A–3: Feat Progressions by Party Role (cont.)
 
 Rogue
 
@@ -11915,8 +11877,6 @@ Widen Spell Extend Spell
 | † Bonus | feat. |  |  |
 | 1 See | Complete Warrior. |  |  |
 
-(cont.)
-
 | Duelist | Explorer |
 | --- | --- |
 | Combat Expertise | Alertness |
@@ -11939,7 +11899,7 @@ Widen Spell Extend Spell
 | Empower Spell | Infernal Sorcerer Resistance* |
 | Widen Spell | Extend Spell |
 
-Table A–3: Feat Progressions by Party Role
+Table A–3: Feat Progressions by Party Role (cont.)
 
 Warlock
 
@@ -12006,15 +11966,9 @@ Blaster
 
 † Bonus feat.
 
-(cont.)
+# 6. MISCELLANEOUS
 
-If you have some ideas for your character’s personality,
-
-# MISCELLANEOUS
-
-# 6.
-
-this is the time to solidify them and perhaps jot down a few
+If you have some ideas for your character’s personality, this is the time to solidify them and perhaps jot down a few
 
 # CHARACTERISTICS
 

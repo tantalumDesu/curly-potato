@@ -772,6 +772,10 @@ Transformational: These characters are interested in becoming something else, ab
 
 Unique Capability: This is a catchall category for prestige classes that are otherwise difficult to characterize. Generally, these classes offer potent powers along a particular theme that aren’t available anywhere else. The blood magus is a good example of a unique capability class. Like a transformational class, a unique capability prestige class often trades spellcasting power for an array of powerful special abilities.
 
+## WARLOCKS AND PRESTIGE CLASSES
+
+Warlocks benefit in a specific way from prestige classes have “+1 level of existing arcane spellcasting class”
+
 Description Acquire fiendish traits Insane spellcaster Expert with force spells Blood powers, reduced spell progression Expert in simulacrums and constructs Expert with energy spells
 
 Monklike wizard or spellcasting monk Manipulate probability
@@ -786,7 +790,7 @@ Teleportation expert Master of chaotic magic
 
 level of existing spellcasting class” as a level advancement benefit. A warlock taking levels in such a prestige class does not gain any of his class abilities, but he does gain an increased caster level when using his invocations and increased damage with his eldritch blast. Levels of prestige classes that provide +1 level of spellcasting effectively stack with the warlock’s level to determine his eldritch blast damage (treat his combined caster level as his warlock class level when looking at Table 1–1: The Warlock to determine eldritch blast damage) and his eldritch blast caster level (half his total caster level from his warlock levels and his levels in the prestige class that grant him an increased spellcasting level). A warlock also gains new invocations known at these prestige class levels as though he had gained a level in the warlock class.
 
-A warlock cannot qualify for prestige classes with spellcasting level requirements, as he never actually learns to cast spells. However, prestige classes with caster level requirements, such as the acolyte of the skin, are well suited to the warlock. A warlock’s caster level for his invocations fulfills this requirement. See page 71 in Chapter 3 for more
+A warlock cannot qualify for prestige classes with spellcasting level requirements, as he never actually learns to cast spells. However, prestige classes with caster level requirements, such as the acolyte of the skin, are well suited to the warlock. A warlock’s caster level for his invocations fulfills this requirement. See page 71 in Chapter 3 for more details on caster level requirements, spellcasting level that requirements, and specific spell requirements for feats and or “+1 prestige classes.
 
 Best For . . . Sorcerer, warlock, wizard Cleric, sorcerer, wizard Sorcerer, warmage, wizard Sorcerer, warlock, wizard, wu jen Sorcerer, wizard, wu jen
 
@@ -801,12 +805,6 @@ Sorcerer, wizard, wu jen Sorcerer, warlock, wizard, wu jen Bard
 Bard, sorcerer, wizard
 
 Fighter, ranger, rogue, warlock Sorcerer, wizard, wu jen Sorcerer, warmage, warlock, wizard, wu jen
-
-## CLASSES
-
-## WARLOCKS AND PRESTIGE
-
-Warlocks benefit in a specific way from prestige classes have “+1 level of existing arcane spellcasting class” details on caster level requirements, spellcasting level that requirements, and specific spell requirements for feats and or “+1 prestige classes.
 
 # ACOLYTE OF THE SKIN
 
@@ -1127,7 +1125,7 @@ For example, a magic missile cast by a 9th-level wizard/1stlevel argent savant d
 
 Force Armor (Ex): At 2nd level and higher, an argent savant gains more benefit from defensive force spells than other characters. If she casts a force spell that provides an armor bonus or a shield bonus to Armor Class, she increases the spell’s normal armor bonus by 2. For example, mage armor normallyadds an armor bonus of +4 to the caster’s AC, but an argent savant with this ability who casts mage armor adds an armor bonus of +6 to her AC.
 
-Enduring Force (Ex): Force spells cast by an argent savant of 3rd level or higher linger longer than normal, and they are more difficult to counter or dispel. The duration of a force spell cast by the savant is doubled, as if the Extend Spell feat had been applied to it. However, the spell’s level and casting time are unchanged. The same restrictions that apply to extended spells apply to spells affected by enduring force. In addition, the DC required to counter or Silveth an dispel the argent savant’s force spells increases by 4.
+Enduring Force (Ex): Force spells cast by an argent savant of 3rd level or higher linger longer than normal, and they are more difficult to counter or dispel. The duration of a force spell cast by the savant is doubled, as if the Extend Spell feat had been applied to it. However, the spell’s level and casting time are unchanged. The same restrictions that apply to extended spells apply to spells affected by enduring force. In addition, the DC required to counter or Silveth an argent savant dispel the argent savant’s force spells increases by 4.
 
 Ablate Force (Ex): Due to her improved understanding of magical force, an argent savant of 4th level or higher can prevent force damage to herself. She subtracts her class level from damage dealt by any force spell or effect. A force spell producing multiple attacks, such as magic missile,is considered
 
@@ -1146,7 +1144,7 @@ Unbind Force (Su): At 5th level, an argent savant learns how to unweave a force 
 
 ## SAMPLE ARGENT SAVANT
 
-Silveth Agreimal: Female elf sorcerer 10/argent savant 2; CR 12; Medium humanoid; HD 12d4; hp 31; Init +3; Spd 30 Agreimal, ft.; AC 22*, touch 16, flat-footargent savant ed 19*; Base Atk +6; Grp +6; Atk +7 melee (1d8/19–20, masterwork longsword) or +9 ranged touch (by spell); Full Atk +7/+2 melee (1d8/19–20, masterwork longsword) or +9 ranged touch (by spell); SA force specialization; SQ elf traits, force armor, low-light vision; AL N; SV Fort +5, Ref +8, Will +11
+Silveth Agreimal: Female elf sorcerer 10/argent savant 2; CR 12; Medium humanoid; HD 12d4; hp 31; Init +3; Spd 30 Agreimal, ft.; AC 22*, touch 16, flat-footed 19*; Base Atk +6; Grp +6; Atk +7 melee (1d8/19–20, masterwork longsword) or +9 ranged touch (by spell); Full Atk +7/+2 melee (1d8/19–20, masterwork longsword) or +9 ranged touch (by spell); SA force specialization; SQ elf traits, force armor, low-light vision; AL N; SV Fort +5, Ref +8, Will +11
 
 Spells per Day/Spells Known
 
@@ -1230,7 +1228,7 @@ Table 2–5: The Blood Magus
 
 Base Attack Fort Ref Will Level Bonus Save Save Save Special the inscribed spell is cast, at which time the wound heals normally. Effectively, a blood magus gains the Scribe Scroll feat (see page 99 of the Player’s Handbook) using an alternative medium.
 
-| 1st | +0 | +2 | +0 | +0 | Blood<br>durable casting, |
+| 1st | +0 | +2 | +0 | +0 | Blood<br>durable casting, stanch |
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +1 | +3 | +0 | +0 | Scarification |
 | 3rd | +1 | +3 | +1 | +1 | Death knell |
@@ -1258,7 +1256,9 @@ Spells per Day/Spells Known
 
 component,
 
-+1 level of existing arcane spellcasting class stanch +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class — spell +1 level of existing arcane spellcasting class water +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class —
++1 level of existing arcane spellcasting class
+
++1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class — spell +1 level of existing arcane spellcasting class water +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class —
 
 magus need not meet any of the given prerequisites to create the homunculus; however, a blood magus must permanently sacrifice 1 hit point as part of the creation process. The process requires 1 hour.
 
@@ -1403,6 +1403,8 @@ Furthermore, an effigy master gains a +1 morale bonus on saving throws and caste
 
 An effigy master can be linked to only one effigy at any time. If the linked effigy is destroyed, or if the effigy master wants to establish a new link, he can create a link to another effigy (and eliminate the old link) by performing the ritual with the new effigy.
 
+Fenlun Herlendal, an effigy master, builds himself a bodyguard
+
 ## SAMPLE EFFIGY MASTER
 
 Fenlun Herlendal: Male gnome illusionist 7/effigy master 1; CR 8; Small humanoid; HD 8d4+16 plus 3; hp 40; Init +1; Spd 20 ft.; AC 12, touch 12, flat-footed 11; Base Atk +3; Grp –2; Atk or Full Atk +3 melee (1d3–1/19–20, dagger) or +5 ranged (1d6/19–20, light crossbow); SA spell-like abilities; SQ craft effigy, familiar (rat), familiar benefits (Alertness, empathic link, share spells), gnome traits, low-light vision; AL LN; SV Fort +4*, Ref +3*, Will +6*; Str 8, Dex 12, Con 15, Int 17, Wis 8, Cha 14.
@@ -1418,10 +1420,6 @@ Craft Effigy (Su): Fenlun has created a dire lion effigy. The creature uses the 
 Familiar: Fenlun’s familiar is a rat named Goli. The familiar uses the better of its own and Fenlun’s base save bonuses. The creature’s abilities and characteristics are summarized below.
 
 Goli: Rat familiar; CR —; Tiny magical beast; HD 8; hp 20; Init +2; Spd 15 ft., climb 15 ft., swim 15 ft.; AC 19, touch 14, flat-footed 16; Base Atk +3; Grp –9; Atk or Full
-
-master,
-
-Fenlun Herlendal, an effigy builds himself a bodyguard
 
 Atk +7 melee (1d3–4, bite); Space/Reach 2-1/2 ft./0 ft.; SA —; SQ deliver touch spells, improved evasion, lowlight vision, scent, speak with master, speak with rodents; AL N; SV Fort +2, Ref +4, Will +8; Str 2, Dex 15, Con 10, Int 9, Wis 12, Cha 2.
 
@@ -1581,7 +1579,7 @@ Spells or Spell-Like
 
 Abilities: Arcane caster level 3rd.
 
-Sheris Liaday, an Table 2–8: The Enlightened Fist defeats a
+Sheris Liaday, an enlightened fist, Table 2–8: The Enlightened Fist defeats a
 
 |  | Base Attack | Fort | Ref | Will |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1613,7 +1611,9 @@ Weapon and Armor Proficiency: Enlightened fists gain no proficiency with any wea
 
 Spells per Day/Spells
 
-Known: Except at 1st level and 6th level, an enlightened fist gains new spells per day (and spells known, if applicable) as if she had also gained a level in an arcane spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If she had more than one arcane spellcasting class before becoming an enlightened fist, she must decide to which class to add each level for the purpose of determining spells per day and spells known. enlightened fist, mind flayer
+Known: Except at 1st level and 6th level, an enlightened fist gains new spells per day (and spells known, if applicable) as if she had also gained a level in an arcane spellcasting class to which she belonged before adding the prestige class level. She does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If she had more than one arcane spellcasting class before becoming an enlightened fist, she must decide to which class to add each level for the purpose of determining spells per day and spells known.
+
+mind flayer
 
 Spells per Day/Spells Known monk abilities —
 
@@ -1830,9 +1830,9 @@ geometry
 
 spellglyph,
 
-5th +2 +1 +1 +4 Powerful greater glyph of
+5th +2 +1 +1 +4 Powerful greater glyph of warding
 
-+1 level of existing arcane spellcasting class warding
++1 level of existing arcane spellcasting class
 
 Spells per Day/Spells Known: At each level, a geometer gains new spells per day (and spells known, if applicable) as if he had also gained a level in an arcane spellcasting class to which he belonged before adding the prestige class level. He does not, however, gain any other benefit a character of that class would have gained (such as the bonus feat sometimes gained by a wizard). If he had more than one arcane spellcasting class before becoming a geometer, he must decide to which class to add each level for the purpose of determining spells per day and spells known.
 
@@ -2043,7 +2043,7 @@ Spells per Day/Spells Known: At each level, an Initiate of the Sevenfold Veil ga
 
 Warding (Sp): An Initiate of the Sevenfold Veil can create a warding. She can choose one veil she knows (see below) to be imbued in the warding. A warding lasts for a certain amount of time as indicated in its description, unless it is dismissed (the same way a spell is dismissed; see page 176 of the Player’s Handbook). When she creates a warding, she can choose one of three types.
 
-Table 2–12: The Initiate of the Sevenfold
+Table 2–12: The Initiate of the Sevenfold Veil
 
 | Base<br>Level | Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save |
 | --- | --- | --- | --- | --- |
@@ -2056,8 +2056,6 @@ Table 2–12: The Initiate of the Sevenfold
 | 7th | +3 | +2 | +2 | +5 |
 
 Personal: This warding is a sphere whose diameter is equal to an initiate’s space (5 feet for Small or Medium creatures, 10 feet for Large, and so on) and encapsulates the initiate. It moves with her, but she cannot force another creature to pass through it (for example, by attempting to grapple an enemy). If she does force a creature to pass through, the warding has no effect on that creature. Any creature striking at her with a melee weapon or natural attack is subject to the veil’s effect (although creatures using reach weapons are not). The warding provides concealment to the initiate, but she can see out with no hindrance. It lasts for 1 minute per level or until dismissed.
-
-Veil
 
 | Special | Spells per Day/Spells Known |
 | --- | --- |
@@ -2418,7 +2416,9 @@ Spellcasters who take this prestige class give up a great deal of their caster l
 
 Mindbenders do not get on well with one another, as each attempts to assert his control over the rest. It is not unknown for one mindbender to secretly control another—such is considered the perfect front. Possessing the power to control others’ minds doesn’t ensure immunity to the same treatment.
 
-Most NPC mindbenders are neutral or evil in alignment. Using magic to enslave the will of others is rarely a good act, especially if the mindbender has no intention of ever compensating his thrall for its involuntary service or releasing it in the future. NPC mindbenders therefore tend to be found in positions where their enchantment abilities allow them to amass great wealth and influence, ruling small towns or isolated keeps as the power behind the throne, secret masters who brook no rival in their domains.
+Most NPC mindbenders are neutral or evil in alignment. Using magic to enslave the will of others is rarely a good act, especially if the mindbender has no intention of ever compensating his thrall for
+
+Kal Brandric, a mindbender, and his ogre slave its involuntary service or releasing it in the future. NPC mindbenders therefore tend to be found in positions where their enchantment abilities allow them to amass great wealth and influence, ruling small towns or isolated keeps as the power behind the throne, secret masters who brook no rival in their domains.
 
 Adaptation: The most straightforward adaptation of this class is to make it psionic, barring it completely from being taken by arcanists. In this case, eliminate the spellcasting requirement, and replace it with “Psionics: Able to manifest psionic powers, including at least one telepathy power of 3rd level or higher.” Also, the Spells per Day column on the class table becomes a Powers per Day column.
 
@@ -2435,10 +2435,6 @@ Spells: Able to cast charm person, use charm person as a spell-like ability, or 
 Spells or Spell-Like Abilities: Arcane caster level 5th.
 
 Class Skills The mindbender’s class skills (and the key ability for each skill) are Bluff (Cha), Concentration (Con), Diplomacy (Cha), Intimidate (Cha), Knowledge (all skills, taken
-
-mindbender,
-
-Kal Brandric, a and his ogre slave
 
 individually) (Int), Profession (Wis), Sense Motive (Wis), and Spellcraft (Int).
 
@@ -2473,13 +2469,13 @@ Table 2–15: The Mindbender wizards, Charisma for sorcerers and warlocks, Wisdo
 | 3rd | +1 | +3 | +1 | +3 | Mindread 2/day |
 | 4th | +2 | +4 | +1 | +4 | Eternal charm |
 | 5th | +2 | +4 | +1 | +4 | Push the weak |
-| 6th | +3 | +5 | +2 | +5 | Enchantment<br>eternal charm |
+| 6th | +3 | +5 | +2 | +5 | Enchantment<br>eternal charm (2) |
 
 | 7th | +3 | +5 | +2 | +5 | Dominate, |
 | --- | --- | --- | --- | --- | --- |
 | 8th | +4 | +6 | +2 | +6 | Eternal charm<br>weak mind 3/day |
 | 9th | +4 | +6 | +3 | +6 | — |
-| 10th | +5 | +7 | +3 | +7 | Enchantment<br>eternal charm |
+| 10th | +5 | +7 | +3 | +7 | Enchantment<br>eternal charm (4), thrall |
 
 A mindbender can use this ability one additional time per day per three class levels gained (two times per day at 5th and three times per day at 8th).
 
@@ -2497,7 +2493,7 @@ Spells per Day/Spells Known
 
 +1 level of existing arcane spellcasting class mind 1/day, —
 
-+1 level of existing arcane spellcasting class (1) — mind 2/day +1 level of existing arcane spellcasting class spell power +2, — (2)
++1 level of existing arcane spellcasting class (1) — mind 2/day +1 level of existing arcane spellcasting class spell power +2, —
 
 At each odd-numbered
 
@@ -2519,7 +2515,7 @@ mindread
 
 4/day +1 level of existing arcane spellcasting class (3), push the —
 
-+1 level of existing arcane spellcasting class spell power +4, — (4), thrall
++1 level of existing arcane spellcasting class spell power +4, —
 
 Enchantment Spell Power (Ex): At 6th level and higher, a mindbender casts more powerful enchantment spells: He adds 2 to his caster level when casting any enchantment spell. This increase improves to 4 at 10th level.
 
@@ -2889,11 +2885,9 @@ Special: Must read the Grimoire Arcanamacha,or study with a willing instructor w
 
 to read Ancient Suloise. Learning from a requires four weeks of training.
 
-Class Skills The Suel arcanamach’s class skills (and the key ability for each skill) are Bluff (Cha), Climb (Str), Concentration (Con), Craft (Int), Disguise (Cha), Escape Artist (Dex), Hide (Dex), Jump (Str), Knowledge (arcana) (Int), Knowledge (history) (Int), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Search (Int), Spellcraft (Int), Spot (Wis), Swim (Str), Tumble (Dex), and Use willing instructor these spells. Bonus spells are based on Charisma, and saving throws against these spells have a DC of 10 + spell level + his Cha modifier. When he gets 0 spells per day of a given level (for instance, 1st-level spells for 1st level), he gains only the bonus spells he would be entitled to based on his Charisma score for that spell level. He has access to any spell of the abjuration, divination, illusion, and transmutation schools on the sorcerer/wizard spell list. He casts spells just as a sorcerer does, including the ability to replace a known Suel arcanamach spell with a new spell at every even-numbered Rope (Dex). class level beginning at 4th.
+Class Skills The Suel arcanamach’s class skills (and the key ability for each skill) are Bluff (Cha), Climb (Str), Concentration (Con), Craft (Int), Disguise (Cha), Escape Artist (Dex), Hide (Dex), Jump (Str), Knowledge (arcana) (Int), Knowledge (history) (Int), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Search (Int), Spellcraft (Int), Spot (Wis), Swim (Str), Tumble (Dex), and Use
 
-modifi
-
-Skill Points at Each Level: 4 + Int
+Skill Points at Each Level: 4 + Int modifi
 
 Class Features All the following are class features of the Suel arcanamach prestige class.
 
@@ -2901,49 +2895,33 @@ Weapon and Armor Proficiency: Suel arcanamachs gain no proficiency with any weap
 
 Table 2–19: Suel Arcanamach Spells Known
 
-Spells Known er.
+Spells Known
 
-| Level | 1st | 2nd | 3rd |
-| --- | --- | --- | --- |
-| 1st | 1 | — | — |
-| 2nd | 2 | 1* | — |
-| 3rd | 2 | 2 | — |
-| 4th | 2 | 2 | 1* |
-| 5th | 3 | 2 | 2 |
-| 6th | 3 | 3 | 2 |
-| 7th | 3 | 3 | 2 |
-| 8th | 4 | 3 | 3 |
-| 9th | 4 | 4 | 3 |
-| 10th | 4 | 4 | 3 |
-
-| 4th | 5th |
-| --- | --- |
-| — | — |
-| — | — |
-| — | — |
-| — | — |
-| — | — |
-| 1* | — |
-| 2 | — |
-| 2 | 1* |
-| 2 | 2 |
-| 3 | 2 |
-
-Ignore Spell Failure Chance (Ex): A Suel arcanamach’s practice at merging spellcasting and swordplay results in a reduction in the arcane spell failure chance associated with using armor or shields. This reduction starts at 5% at 1st level and increases by 5% every three levels thereafter. The arcanamach subtracts the given percentage value from his total spell failure chance, if any. For example, a 1st-level arcanamach wearing a mithral shirt has a spell failure chance of 5%, not 10%. This ability only functions when the character casts a Suel arcanamach spell.
-
-Tenacious Spells (Ex): An arcanamach’s Suel arcanamach spells are particularly difficult to dispel; add 6 to the DC required to dispel the character’s arcanamach spells.
-
-Dispelling Strike (Su): Once per day, a Suel arcanamach of 2nd level or higher can attempt a dispelling strike with one normal melee attack. If he hits, he deals normal damage, and the victim is subject to a targeted greater dispel magic. The arcanamach’s dispel check is 1d20 + class level + 6. If a Suel arcanamach makes a dispelling strike against a creature with no spells or effects to dispel, the dispelling strike has no effect, but the ability is used up for that day.
-
-At 6th level, an arcanamach can use this power two times
-
-enough
+| Level | 1st | 2nd | 3rd | 4th | 5th | Dispelling Strike (Su): Once per day, a Suel arcanamach |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1st | 1 | — | — |  |  |  |
+|  |  |  |  | — | — |  |
+|  |  |  |  | — | — | of 2nd level or higher can attempt a dispelling strike with |
+| 2nd | 2 | 1* | — |  |  |  |
+| 3rd | 2 | 2 | — | — | — | one normal melee attack. If he hits, he deals normal dam- |
+| 4th | 2 | 2 | 1* | — | — | age, and the victim is subject to a targeted greater dispel magic. |
+| 5th | 3 | 2 | 2 | — | — | The arcanamach’s dispel check is 1d20 + class level + 6. If a |
+| 6th | 3 | 3 | 2 | 1* | — | Suel arcanamach makes a dispelling strike against a creature |
+| 7th | 3 | 3 | 2 |  |  |  |
+|  |  |  |  | 2 | — |  |
+|  |  |  |  | 2 | 1* | with no spells or effects to dispel, the dispelling strike has |
+| 8th | 4 | 3 | 3 |  |  |  |
+| 9th | 4 | 4 | 3 | 2 | 2 | no effect, but the ability is used up for that day. |
+| 10th | 4 | 4 | 3 | 3 | 2 | At 6th level, an arcanamach can use this power two times |
+|  |  |  |  | Charisma |  | per day, and at 10th level he can use it three times per day. |
+|  |  |  |  |  |  | Extended Spellstrength (Ex): Beginning at 3rd level,<br>a Suel arcanamach knows how to extend the duration of<br>spells that he casts on himself. The duration of any of his |
+|  |  |  |  |  |  | Suel arcanamach spells with which he targets himself is<br>doubled, as if affected by the Extend Spell feat (but without<br>any adjustment to the spell’s effective level or casting time). |
 
 Spells per Day: A Suel arcanamach has the ability to cast a small number of arcane spells. To cast a Suel arcanamach spell, he must have a Charisma score of at least 10 + the spell’s level, so if he has a Charisma of 10 or lower, he cannot cast
 
 Table 2–20: The Suel Arcanamach
 
-Base
+Base willing instructor these spells. Bonus spells are based on Charisma, and saving throws against these spells have a DC of 10 + spell level + his Cha modifier. When he gets 0 spells per day of a given level (for instance, 1st-level spells for 1st level), he gains only the bonus spells he would be entitled to based on his Charisma score for that spell level. He has access to any spell of the abjuration, divination, illusion, and transmutation schools on the sorcerer/wizard spell list. He casts spells just as a sorcerer does, including the ability to replace a known Suel arcanamach spell with a new spell at every even-numbered Rope (Dex). class level beginning at 4th. er. Ignore Spell Failure Chance (Ex): A Suel arcanamach’s practice at merging spellcasting and swordplay results in a reduction in the arcane spell failure chance associated with using armor or shields. This reduction starts at 5% at 1st level and increases by 5% every three levels thereafter. The arcanamach subtracts the given percentage value from his total spell failure chance, if any. For example, a 1st-level arcanamach wearing a mithral shirt has a spell failure chance of 5%, not 10%. This ability only functions when the character casts a Suel arcanamach spell.
 
 Spells per Day
 
@@ -2962,9 +2940,7 @@ Spells per Day
 | 9th | +6 | +3 | +6 | +6 | — | 4 | 4 | 3 | 2 | 1 |
 | 10th | +7 | +3 | +7 | +7 | Dispelling strike 3/day, ignore<br>spell failure chance 20% | 4 | 4 | 3 | 3 | 2 |
 
-Charisma per day, and at 10th level he can use it three times per day.
-
-Extended Spellstrength (Ex): Beginning at 3rd level, a Suel arcanamach knows how to extend the duration of spells that he casts on himself. The duration of any of his Suel arcanamach spells with which he targets himself is doubled, as if affected by the Extend Spell feat (but without any adjustment to the spell’s effective level or casting time).
+Tenacious Spells (Ex): An arcanamach’s Suel arcanamach spells are particularly difficult to dispel; add 6 to the DC required to dispel the character’s arcanamach spells.
 
 For instance, a bull’s strength spell cast by a 3rd-level Suel arcanamach on himself has a duration of 6 minutes rather than 3 minutes.
 
@@ -3124,7 +3100,7 @@ Magic is one of the most capricious and unpredictable of all natural or supernat
 
 The wild mage aspires to cast spells without structure. By taking the risk of substituting an element of randomness, she gives up the safe predictability of other arcane spellcasters. This risk allows for the potential of power greater than other casters can hope for. Of course, she also risks the potential for less power, but what is magic if not risky? Chaos is strong, and her magic often carries her to heights of power that other casters cannot reach—but chaos is also fickle, and her spells sometimes fall short of her expectations. In addition, from time to time her spells unfold in spectacular wild surges that might prove catastrophic to the wild mage
 
-Revena Callordin, a and her companions. The wild mage accepts this as the price of her convictions.
+Revena Callordin, a wild mage and her companions. The wild mage accepts this as the price of her convictions.
 
 Sorcerers are naturally intrigued by the study of wild magic. The act of unchaining their spells from the safeguards and controls built into these time-honored formulas appeals to many of them. One might suppose that few wizards would be drawn to the spontaneity and unpredictability of wild magic, but in fact many wizards do become wild mages, seeking to explore and harness the power of chaos.
 
@@ -3133,8 +3109,6 @@ Wild mages tend to be solitary innovators. They have little contact with their f
 Capricious and powerful, NPC wild mages act much like chaotic sorcerers and wizards. Some are heroes who join parties crusading against tyranny and evil, while others are villains who revel in the chaos of destruction and disaster. A few wild mages (generally not good-aligned ones) believe that the power of their magic increases as the amount of chaos and uncertainty in the world around them rises, and therefore they bend their efforts toward instigating catastrophes of all kinds.
 
 Adaptation: A twist on this class might include the concept that wild mages do not so much exploit instabilities in the magic as create those instabilities themselves with their skewed technique. The proliferation of such casting could possibly lead to geographic or ecological
-
-wild mage
 
 Table 2–22: The Wild Mage
 
@@ -3449,18 +3423,9 @@ spells to a creature and set activation conditions
 | Explosive Spell | — |
 | Fortify Spell | — |
 | Lord of the Uttercold | Energy Substitution (cold), |
+|  | Knowledge (the planes) 9 ranks,<br>ability to cast a spell with the cold descriptor |
 
-Knowledge (the planes) 9 ranks, Benefit Add extra negative energy damage to necromancy spells
-
-Sonic or electricity spells deal both types of damage
-
-Redirect spells to affect secondary targets Bonus to save DC and on caster level checks of spells cast in conjunction with other casters Spell effects are delayed 1–5 rounds Double energy spell damage by adding an additional energy type Energy spells can deal different energy damage
-
-Creatures are blasted to edge of spell area Cast spells at high caster level to overcome spell resistance Cold spells deal half negative energy damage
-
-descriptor
-
-ability to cast a spell with the cold Nonlethal Substitution Any other metamagic feat,
+Nonlethal Substitution Any other metamagic feat,
 
 Knowledge (arcana) 5 ranks
 
@@ -3484,7 +3449,7 @@ Knowledge (arcana) 5 ranks
 
 1 A fighter may select this feat as one of his fighter bonus feats.
 
-2 You can gain this feat multiple times but its effects do not magic, spellcasting class, energy type, or selection of spells.
+2 You can gain this feat multiple times but its effects do not stack. Each time you take the feat, you apply it to a new school of magic, spellcasting class, energy type, or selection of spells.
 
 3 You can gain this feat multiple times. Its effects stack.
 
@@ -3498,13 +3463,19 @@ Building on your existing training allows you to avoid the chance of arcane spel
 
 Prerequisite: Ability to ignore arcane spell failure chance from armor.
 
+Benefit Add extra negative energy damage to necromancy spells
+
+Sonic or electricity spells deal both types of damage
+
+Redirect spells to affect secondary targets Bonus to save DC and on caster level checks of spells cast in conjunction with other casters Spell effects are delayed 1–5 rounds Double energy spell damage by adding an additional energy type Energy spells can deal different energy damage
+
+Creatures are blasted to edge of spell area Cast spells at high caster level to overcome spell resistance Cold spells deal half negative energy damage
+
 Energy spells deal nonlethal damage
 
 Fixed or personal range spells last 24 hours Spell is automatically cast again next round Spell’s effective level is increased while in special location, decreased outside special location Alter spell’s area Ray spells affect one additional target Increase spell’s variable numeric effects by 50% without special preparation 1/day Double spell’s duration without special preparation 1/day Maximize spell’s variable numeric effects without special preparation 1/day Cast spells as a swift action without special preparation 1/day
 
 Cast spells without verbal components without special preparation 1/day Cast spells without somatic components without special preparation 1/day Increase spell’s numeric measurements by 50% without special preparation 1/day Spells affect creatures in coexistent planes and extradimensional spaces Simultaneously cast a single spell twice
-
-stack. Each time you take the feat, you apply it to a new school of
 
 Benefit: You are able to wear armor one category heavier than you can normally wear while still avoiding the chance of arcane spell failure. For example, if you have the ability to normally wear light armor without incurring a chance of spell failure, you can wear medium armor and continue to cast spells as normal. This ability does not extend to shields, nor does it apply to spells gained from spellcasting classes other than the class that provides the ability to cast arcane spells while in armor.
 
@@ -10390,7 +10361,7 @@ In addition to room and board, a house bard can expect a stipend of about 10 gp 
 
 Like bards, sorcerers tend to attract attention, but (unlike bards) rarely of the positive kind. Where a wizard might hobble into town and seem little more than a weatherbeaten traveler, revealing his true nature only at his own discretion, a sorcerer tends not to remain anonymous for long, because
 
-The warlock’s path his personal intensity and charisma draw the eye and linger in the memory. An indefinable but tangible difference often separates the sorcerer from the rest of the world—and when difference is sown, suspicion often grows.
+The warlock’s path is a lonely one his personal intensity and charisma draw the eye and linger in the memory. An indefinable but tangible difference often separates the sorcerer from the rest of the world—and when difference is sown, suspicion often grows.
 
 Where a high noble might look to her court wizard for advice and scholarly insight into the doings of her rivals, sorcerers generally have little in the way of a wizard’s formal education and training. Though most sorcerers rarely feel the need to find themselves a patron or to place themselves at a lord’s disposal, those who do often find themselves regarded as more of an arcane weapon than a fount of knowledge, less suited to a roles as counselor and tutor than as an elite bodyguard or highly valued special agent.
 
@@ -10399,8 +10370,6 @@ In the end, whether they are evil or good, most sorcerers simply choose to exist
 # WARLOCKS
 
 Even more so than sorcerers, warlocks tend to be viewed with great suspicion and fear, and only the most infamous necromancers come close to provoking the distrust and enmity that warlocks commonly elicit. Even the least superstitious know that a warlock’s power is derived from dangerous and evil patrons, and even a warlock whose worth has been proven time and again in the service of good might still be thought to have the potential for dark treachery.
-
-is a lonely one
 
 Few towns or cities will long abide a known warlock in their midst—low-level warlocks often risk being assaulted by pitchfork-wielding mobs. Warlocks of moderate power rarely need fear outright attack, but they might find themselves subject to a variety of hints (subtle or otherwise) that their presence is unwanted. High-level warlocks are generally considered far too dangerous to offend, but they can often find themselves subject to harassment of a different sort as successive waves of crusading adventurers show up on their doorsteps, each intent on eliminating such a clearly malevolent threat.
 
@@ -10510,6 +10479,10 @@ Life and death are one, for all living things die in time. Death is not an endin
 
 Brooding, humorless, and withdrawn, necromancers exhibit a fascination with life and death that borders on the obsessive. Though casual acquaintances will often view them as cold and hostile, those who befriend
 
+An illusionist necromancers might come to know them as thoughtful, stoic, and loyal comrades. Most necromancers prefer solitude to companionship, though, and even the most trustworthy and valued among them can be prone to black spells of despondency during which they question the value of life and all things living.
+
+Continual exposure to the forces of death and undeath can have a corrupting effect on wizards who have even the slightest inclination toward evil. Consequently, evil necromancers far outnumber good-aligned ones. Neutral necromancers are rare, since most necromancers either have a will strong enough to resist the lure of darkness, or they submit eventually to its corruption. Necromancers have little tendency toward either chaos or law; although a sense of order appeals to their clinical and meticulous nature, most necromancers are all too willing to turn their backs on the accepted norms of society in the pursuit of knowledge and power.
+
 Though necromancers are generally ill suited for leadership, such an arcanist can make a valuable addition to an adventuring group, both for the formidable power he wields and a familiarity with the dark forces of the world that makes him virtually fearless. On the other hand, a necromancer is slow to follow orders simply for their own sake, and one who disagrees with his comrades’ strategy might strike out on his own at any time.
 
 Necromancers who are not adventurers spend most of their time engaged in arcane research and writing, and since they have little need for the company of the living, they usually reside far from civilized regions, establishing homes in ancient castles, deep caverns, or even abandoned crypts.
@@ -10518,15 +10491,7 @@ Necromancers who are not adventurers spend most of their time engaged in arcane 
 
 Like a reflection of the larger processes by which worlds are built and torn down once more, all life is change. Anything that has ceased to change, to grow, to evolve from what it was ceases to be a part of the world, and the ultimate power is that which manipulates these forces of transmutation.
 
-Wizards drawn to the specialty of transmutation are typically curious, sharpminded, and deeply analytical. Fascinated by the exercise of putting things together and taking them apart again, transmuters are natural tinkerers, often more interested in objects than in the creatures who create and wield them. With minds attuned more to finding out how things work than to reasoning out why things are as they are, transmuters can be obsessive collectors, excellent
-
-illusionist
-
-An necromancers might come to know them as thoughtful, stoic, and loyal comrades. Most necromancers prefer solitude to companionship, though, and even the most trustworthy and valued among them can be prone to black spells of despondency during which they question the value of life and all things living.
-
-Continual exposure to the forces of death and undeath can have a corrupting effect on wizards who have even the slightest inclination toward evil. Consequently, evil necromancers far outnumber good-aligned ones. Neutral necromancers are rare, since most necromancers either have a will strong enough to resist the lure of darkness, or they submit eventually to its corruption. Necromancers have little tendency toward either chaos or law; although a sense of order appeals to their clinical and meticulous nature, most necromancers are all too willing to turn their backs on the accepted norms of society in the pursuit of knowledge and power.
-
-scholars, and clear thinkers, but they aren’t especially prone to profound philosophical insights.
+Wizards drawn to the specialty of transmutation are typically curious, sharpminded, and deeply analytical. Fascinated by the exercise of putting things together and taking them apart again, transmuters are natural tinkerers, often more interested in objects than in the creatures who create and wield them. With minds attuned more to finding out how things work than to reasoning out why things are as they are, transmuters can be obsessive collectors, excellent scholars, and clear thinkers, but they aren’t especially prone to profound philosophical insights.
 
 As a result of their focus on change and the forces that drive it, transmuters tend to see moral matters in terms of that change. Neutral and evil transmuters believe that good and evil are relative concepts, dependent on existing conditions and seldom permanent, and so they make little distinction between them. Good transmuters look past the universal constant of change to its effects on life, aspiring to ensure that change happens for the better. Regardless of their moral standing, transmuters favor chaotic alignments, for chaos is the essence of change.
 
@@ -11214,9 +11179,7 @@ wild mage 6
 | 17 Fire monolith | 158 |
 | 17 Water monolith | 158 |
 
-# Arcane
-
-# Complete
+# Complete Arcane Errata
 
 When the text within a product contradicts itself, our general policy is that the primary source (actual rules text) is correct and any secondary reference (such as in a table or a monster’s statistics block) is incorrect. Exceptions to the rule will be called out specifically.
 
@@ -11244,7 +11207,7 @@ The second sentence of the spell’s description should be changed as follows: E
 
 Complete Arcane Errata
 
-# Errata
+©2005 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 deal 1d6 points of damage +1 point per caster level (maximum +10) to all creatures in the affected area.
 
@@ -11253,10 +11216,6 @@ deal 1d6 points of damage +1 point per caster level (maximum +10) to all creatur
 The epic warlock’s eldritch blast damage should be 10d6 at 22nd level, 11d6 at 24th level, and so on.
 
 03/16/2005
-
-subsidiary
-
-©2005 Wizards of the Coast, Inc., a of Hasbro, Inc. All rights reserved.
 
 # TARTH MOORDA
 
@@ -11760,7 +11719,7 @@ Penny Williams joined the roleplaying game industry as game questions expert for
 
 ---
 
-[^p64-star]: Provided the arcanamach has a high score to have a bonus spell of this level.
+[^p64-star]: Provided the arcanamach has a high enough score to have a bonus spell of this level.
 [^5]: + 29 + 13 + 1, or 58.
 [^p187-star]: A wizard cannot read spells in these locations without the use of a mirror, scrying magic, or a familiar’s assistance.
 [^p187-star-2]: From a Medium creature. For each size category larger than Medium, increase the bone’s spellbook equivalent pages by 50%, so that the skull of a Large creature could be used to scribe nine pages of spells. For each size category smaller than Medium, decrease the bone’s spell equivalent pages by 50%.

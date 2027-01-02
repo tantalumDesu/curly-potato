@@ -92,15 +92,13 @@ SUMMONING Immediately after drawing a seal, a binder must ritually invoke the de
 
 The origins of a vestige’s name and title seem associated with both its previous existence in reality and its current state. These appellations can change over time, although such
 
-Drawing a alterations occur only rarely. For this reason, most binders spend a great deal of time studying the origins and theories of pact magic in order to gain the insight that will allow them to foresee future developments.
+Drawing a vestige’s seal alterations occur only rarely. For this reason, most binders spend a great deal of time studying the origins and theories of pact magic in order to gain the insight that will allow them to foresee future developments.
 
 PACT MAKING Once a summoned vestige manifests, a binder must formally address it and request a pact. The general terms of the pact are always the same, no matter which vestige is summoned. To gain the powers that a vestige offers, a binder must agree to host it for a period of 24 hours.
 
 When a binder offers a pact, a contest of wills ensues between him and the vestige. This contest might be played out by means of an argument, a staring match, a riddle posed to the binder, or in any number of other ways. If the vestige ultimately wins, it maintains an amount of influence over the binder for the duration of the pact. If the binder does not act as the vestige wills, it can punish him. However, if the binder reigns supreme after the contest, the vestige quietly accompanies him.
 
 BINDING Once a binder makes a pact with a vestige, the two are inextricably bound. A shard of the vestige’s soul fuses with the binder’s spirit, creating a link so tight that the binder’s body manifests some physical sign of the vestige’s presence. The inconvenience of such a sign is a small price to pay for the supernatural powers that the vestige grants—powers that
-
-vestige’s seal
 
 require no components, no complicated gestures, and no tongue-twisting words to use. When a binder wishes to use the abilities granted by a vestige, he simply wills the desired result to happen.
 
@@ -158,9 +156,9 @@ Vestiges are bound to your soul by the pact. They cannot be targeted or expelled
 
 feat, nor can they be suppressed except or similar effect.
 
-The Difficulty Class for a saving throw natural power granted by a vestige is 10 binder level + your Cha modifier.
+The Difficulty Class for a saving throw natural power granted by a vestige is 10 + 1/2 your effective binder level + your Cha modifier.
 
-by an antimagic field and their effects stack. For instance, at 16th level you could choose bonus hit points twice and damage reduction twice, against any super- gaining +10 hit points and damage reduction 2/—. + 1/2 your effective
+by an antimagic field and their effects stack. For instance, at 16th level you could choose bonus hit points twice and damage reduction twice, against any super- gaining +10 hit points and damage reduction 2/—.
 
 |  | Pact |
 | --- | --- |
@@ -174,7 +172,7 @@ level, ing (heavy), Negotiator, sented be to you you
 
 can long as you are bound to at least one vestige, you can choose one ability from the following list. Each time you rebind a vestige, you also reselect your pact augmentation ability.
 
-As you attain higher levels, you can make additional selections from the list. You gain one additional ability at 5th, 10th, 16th, and 20th level (to a maximum of five selections at 20th level). You can choose a single
+As you attain higher levels, you can make additional selections from the list. You gain one additional ability at 5th, 10th, 16th, and 20th level (to a maximum of five selections at 20th level). You can choose a single ability multiple times,
 
 Table 1–1: The Binder
 
@@ -206,21 +204,15 @@ Maximum
 | 19th | +14/+9/+4 | +11 | +6 | +11 | Soul guardian (mind blank) | 8th |
 | 20th | +15/+10/+5 | +12 | +6 | +12 | Pact augmentation (5 abilities), soul binding (4 vestiges) | 8th |
 
-Class Skills (2 + Int modifier per level, ×
+Class Skills (2 + Int modifier per level, × Information, Intimidate, Knowledge (arcana), Knowledge (history), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive.
 
 Augmentation Abilities hit points resistance 5 (acid, cold, electricity, fire, or sonic) insight bonus on saving throws reduction 1/— insight bonus to Armor Class insight bonus on attack rolls insight bonus on damage rolls insight bonus on initiative checks
 
-Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities. ability multiple times,
+Soul Guardian (Su): Beginning at 6th level, you have to fear effects as long as you are bound to a vestige. you attain higher binder levels, the vestige guards its time you even more jealously, granting you protection from effects that would harm your soul and life energy as long as the pact lasts. At 9th level, you gain the slippery mind ability, which you to wriggle free from magical effects that would control or compel you. If you fail your saving throw an enchantment spell or effect, you can attempt it 1 round later at the same DC. You get only this one extra chance to succeed on your saving throw. At 13th level, you gain immunity to energy drain and negative levels. When you attain 19th level, your bound vestiges completely protect your mind, granting you immunity to all mind-affecting spells and abilities.
 
 Hit Die: d8
 
 4 at 1st level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Gather
-
-(arcana),
-
-Information, Intimidate, Knowledge Profession, Sense Motive.
-
-Knowledge (history), Knowledge (religion), Knowledge (the planes),
 
 ## PLAYING A BINDER
 
@@ -286,13 +278,11 @@ Binders put the allure of the forbidden into the hands of players, allowing them
 
 DAILY LIFE A binder typically begins his day by finding a quiet, out-ofthe-way place to summon the vestige whose power he desires. He then spends the rest of the day engaged in whatever task seems most pressing while trying to avoid too much contact with others. Although many binders are adept at social interaction, a vestige’s influence can affect his personality. The bound spirit’s sign also manifests on his body unless he has the means to prevent it. When not adventuring, binders often spend their time seeking out scraps of information
 
-Some binders are persecuted for practicing pact about vestiges and other soul binders. The pursuit of such forbidden knowledge is often quite dangerous and can result in the binder undertaking additional adventures.
+Some binders are persecuted for practicing pact magic, and others suffer an even worse fate about vestiges and other soul binders. The pursuit of such forbidden knowledge is often quite dangerous and can result in the binder undertaking additional adventures.
 
 Binders generally avoid accepting followers or serving in leadership positions because a high-profile station draws too many eyes. Yet the charismatic and mysterious nature of most binders draws others to them like moths to flame, so binders often develop friendships with outcasts, rebels, curious youths, and others who feel they don’t fit in or aren’t fond of the status quo. By actively strengthening these bonds of friendship, a binder can create secret networks of allies and spies who will alert him to threats and aid him in times of danger. Local authorities rarely see these groups as simple gatherings of friends. The binder’s allies are often involved in other clandestine dealings that spell trouble for the whole network.
 
 NOTABLES Because of the secrecy surrounding vestiges and the constant attempts to quash all knowledge of soul binding, few binders become notable in their communities. Even so, most who pursue this class know of Syfal, the mythic individual who is said to have first discovered the means of contacting vestiges. Syfal’s name appears in almost every text about vestiges, though whether he is invoked as a patron saint of the practice or cursed as a foul defiler of the universal order depends on the writer’s viewpoint. No one knows for certain who or what Syfal was, or even when he lived, but the age of some carvings about him found in ruins indicates that he must have lived and died millennia ago.
-
-magic, and others suffer an even worse fate
 
 Without an obvious champion for their practice, many binders look to history for signs of famous folk who might secretly have pursued this profession. Legends are replete with great heroes and villains who possess strange powers, and many a binder takes comfort in the belief that an admired individual spoke to the same vestiges that he contacts every day. can teach members to recognize the signs of pact magic and train them to defeat binders. Ironically, books stolen from ORGANIZATIONS such libraries introduce many future binders to pact magic. Binders rarely work in groups, but an individual binder who gathers a small circle of friends occasionally chooses one or two of them as apprentices. Such a group might eventually grow into a cabal of a dozen or so people whom the binder has taken into his confidence. In general, cabals of this sort exist solely to protect the binder and to seek out rumors and hints relating to other binders or vestige lore. Rarely, such a BINDER LORE cabal grows into a larger organization, such as the Theurgian Characters with ranks in Knowledge (arcana) or Knowledge Society. For more information about the Theurgian Society, (religion), or who have the bardic knowledge ability, can see the Pact Magic Organizations section beginning on research binders and pact magic to learn more about them. page 90.
 
@@ -593,7 +583,7 @@ but the enmity is as old as anyone can remember. Binder scholars theorize AAMMOO
 
 Manifestation: Amon manifests in a burst of black smoke, howling foul curses at his summoner. He possesses a black wolf’s body with a ram’s head and a serpent for a tail. His mouth is filled with sharp teeth, and fire escapes it when he speaks.
 
-VVeessttiiggee
+VVeessttiiggee LLeevveell:: 11sstt
 
 Sign: You grow a ram’s curling horns. BBiinnddiinngg
 
@@ -601,7 +591,7 @@ Influence: Amon’s influence makes SSppeecciiaall
 
 After nearly three hundred years of almost constant battle on behalf of both good and evil, Andras grew tired of both causes. In the midst of a duel in the key battle of a great war, he simply dropped his weapon and left, never to be seen alive again. Sages speculate that after his betrayal of both causes, he was no longer welcome in any god’s realm, and thus his soul was condemned to become a vestige.
 
-Manifestation: Andras rides up out of nothingness on the back of a great LLeevveell:: 11sstt black wolf. The vestige’s head is that of DDCC:: 2200 an owl covered in gray feathers, and his gray-skinned body resembles that of a
+Manifestation: Andras rides up out of nothingness on the back of a great black wolf. The vestige’s head is that of DDCC:: 2200 an owl covered in gray feathers, and his gray-skinned body resembles that of a
 
 RReeqquuiirreemmeenntt::
 
@@ -940,7 +930,7 @@ Manifestation: Eligor clatters out of nothingness on a winged, half-horse/half-d
 
 Sign: One of your hands becomes thickly scaled. The color of the scales matches the color of Eligor’s mount at the time of his summoning.
 
-Influence: You feel pity for all outcasts, elves and half-orcs, and you make every any such beings you meet. Because Eligor on the deities who abandoned him, he attack a human, elf, or dragon foe in preference whenever you enter combat.
+Influence: You feel pity for all outcasts, particularly halfelves and half-orcs, and you make every effort to befriend any such beings you meet. Because Eligor desires revenge on the deities who abandoned him, he requires that you attack a human, elf, or dragon foe in preference to all others whenever you enter combat.
 
 Granted Abilities: In his first life, Eligor was a skilled horseman, and in his second, he served the primary deity of chromatic dragons. Thus, the powers he grants tend to reflect those associations. Chromatic Strike: As a free action, you can charge a melee attack (or melee touch attack) with acid, cold, electricity, or fire. Your next melee attack deals an extra 1d6 points of damage of the chosen energy type. You can charge a single melee attack only once. Eligor’s Skill in the Saddle: You gain the benefits of the Ride-By Attack and Spirited Charge feats. Eligor’s Strength: You gain a +4 bonus to Strength.
 
@@ -961,9 +951,9 @@ Legend: Stories say that before recorded time, the gods and titans battled on th
 | SSppeecciiaall | body became the first island, her blood |
 | RReeqquuiirreemmeenntt:: YYeess | became the first river, and her soul<br>became a vestige. |
 
-Special Requirement: Eurynome hates Amon for some unknown reason and will not answer particularly halfyour call if you are already bound to him. effort to befriend
+Special Requirement: Eurynome hates Amon for some unknown reason and will not answer your call if you are already bound to him.
 
-Manifestation: If Eurynome’s myth is true, she has fallen desires revenge far since battling gods and shaping the deeps and the firmarequires that you ment. Eurynome manifests as a horrid conglomeration of to all others humanoid, avian, and piscine forms. Her arms are octopus tentacles, her legs are those of a hawk, and her mouth is an
+Manifestation: If Eurynome’s myth is true, she has fallen far since battling gods and shaping the deeps and the firmament. Eurynome manifests as a horrid conglomeration of humanoid, avian, and piscine forms. Her arms are octopus tentacles, her legs are those of a hawk, and her mouth is an
 
 owl’s beak. Wings shaped like great fish fins extend from her back, and she has no eyes—only lampreylike mouths where her visual orbs should be.
 
@@ -1339,13 +1329,15 @@ rebelled against their devilish captors—intending not to escape or take contro
 
 Special Requirement: To summon Marchosias, you must at some point in your life have committed an evil act for which you have not apologized, atoned, or made reparations. Lying or breaking a confidence doesn’t count, but other small acts of evil—such as theft, infidelity, or vandalism—do fulfill the requirement.
 
-Manifestation: Marchosias appears with a bloodcurdling scream in an explosion of fire and black smoke. Though smoke curls away, some remains and slowly form a human figure. Marchosias appears as a body and raiment composed of swirling smoke He wears a crown of fire, beneath which gleam two glowing, hot coals where his eyes should be. Marchosias wields a scepter of flames, and a sword of hot ash is belted to his hip. For a moment, he seems exhausted by the rigors of his arrival, standing with his shoulders slumped and his head bowed. After a moment, he raises his gaze to his summoner and stands straight and tall, adopting an imperious posture.
+Manifestation: Marchosias appears with a bloodcurdling scream in an explosion of fire and black smoke. Though
+
+two glowing, hot coals where his eyes should be. Marchosias wields a scepter of flames, and a sword of hot ash is belted to his hip. For a moment, he seems exhausted by the rigors of his arrival, standing with his shoulders slumped and his head bowed. After a moment, he raises his gaze to his summoner and stands straight and tall, adopting an imperious posture.
 
 Sign: While you are bound to Marchosias, the pupils of your eyes glow with a red-orange light. Anyone looking at your face can make a DC 12 Spot check each round to notice this effect. This light is not strong enough to illuminate the area, and it does not make you any easier to see in the dark, but it can be disturbing to look upon.
 
 Manifestation of Marchosias
 
-much of the coalesces to king with and cinders.
+much of the smoke curls away, some remains and slowly coalesces to form a human figure. Marchosias appears as a king with body and raiment composed of swirling smoke and cinders. He wears a crown of fire, beneath which gleam
 
 VVeessttiiggee LLeevveell:: 77tthh BBiinnddiinngg DDCC:: 3300 SSppeecciiaall RReeqquuiirreemmeenntt:: YYeess
 
@@ -1766,7 +1758,7 @@ As an anima mage, you walk a lonely path, but great rewards await you. Enemies a
 
 Because of your widespread unpopularity, you tend to stay on the move. You can choose to work alone, or you can join one of many groups known as covens that are made up of like-minded spellcasters. Covens face extermination if their presence is revealed, so they rarely settle in one city for long. Instead, they move from community to community, trying to stay one step ahead of the Seropaeneans (see page 90),
 
-Raeleus, a tiefling anima Table 1–3: The Anima Mage Hit Die: d4 witch slayers (see page 67), and hostile binders that pursue them. A high-level anima mage, known as a vessel, periodically guides the members of his coven to new lairs where its members can safely pursue their art. As a member of a coven, you spend a portion of your time helping more experienced members research vestiges. In the process, you learn the techniques of summoning vestiges and how to make the most of them once they are bound. In time, you might grow powerful enough to instruct new anima mages, or even start your own coven.
+Raeleus, a tiefling anima mage Table 1–3: The Anima Mage Hit Die: d4 witch slayers (see page 67), and hostile binders that pursue them. A high-level anima mage, known as a vessel, periodically guides the members of his coven to new lairs where its members can safely pursue their art. As a member of a coven, you spend a portion of your time helping more experienced members research vestiges. In the process, you learn the techniques of summoning vestiges and how to make the most of them once they are bound. In time, you might grow powerful enough to instruct new anima mages, or even start your own coven.
 
 | Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
@@ -1780,13 +1772,13 @@ Raeleus, a tiefling anima Table 1–3: The Anima Mage Hit Die: d4 witch slayers 
 | 8th | +4 | +2 | +2 | +6 | Soul binding +8 |
 | 9th | +4 | +3 | +3 | +6 | Soul binding +9,<br>vestige metamagic (3/day) |
 | 10th | +5 | +3 | +3 | +7 | Soul binding +10, vestige |
-| Class<br>skills, taken individually), Profession, Spellcraft. | Skills (2 | + Int | modifier per |  | level): Bluff, Concentration, Craft, |
+| Class<br>skills, taken individually), Profession, Spellcraft. | Skills (2 | + Int | modifier per |  | level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Intimidate, Knowledge (all |
 
 COMBAT
 
 Blending the best parts of arcane spellcasting with the granted powers of a bound vestige provides you with a plethora of options in combat. You can boost your defenses with spells while hammering away at your opponents with the vestige’s granted abilities, or you can exploit the vestige’s abilities to gain an advantage in a nasty fight.
 
-As you advance in this prestige class, you can augment more of your spells with metamagic feats without affecting spell level. Thus, you can boost spells as needed without having to prepare them in advance or take extra time to cast them. You can also expand your spell capability by using the exploit vestige ability to gain a new spell slot, though doing so costs you a vestige-granted ability. When you reach the pinnacle of your power as an anima mage, you can cast a stilled, silent spell as an immediate action once per day. This ability can be invaluable for getting out of a tight spot. mage
+As you advance in this prestige class, you can augment more of your spells with metamagic feats without affecting spell level. Thus, you can boost spells as needed without having to prepare them in advance or take extra time to cast them. You can also expand your spell capability by using the exploit vestige ability to gain a new spell slot, though doing so costs you a vestige-granted ability. When you reach the pinnacle of your power as an anima mage, you can cast a stilled, silent spell as an immediate action once per day. This ability can be invaluable for getting out of a tight spot.
 
 Spellcasting +1 level of existing arcane spellcasting class +2 +1 level of existing arcane spellcasting class awareness +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
@@ -1795,8 +1787,6 @@ Spellcasting +1 level of existing arcane spellcasting class +2 +1 level of exist
 +1 level of existing arcane spellcasting class +1 level of existing arcane spellcasting class
 
 casting +1 level of existing arcane spellcasting class
-
-Decipher Script, Diplomacy, Intimidate, Knowledge (all
 
 ADVANCEMENT Covens recruit new members slowly, testing candidates for loyalty, subtlety, and skill before revealing the secrets of exploiting vestiges. Attaining the first level in this prestige class represents earning the basic trust of your comrades. At this point, you are recognized as possessing valuable talent and offered full membership. Now that you know the fundamentals of binding a vestige and coercing it to augment your spellcasting abilities, you have taken the first step on the dark road to becoming an anima mage.
 
@@ -2177,11 +2167,9 @@ multiple
 
 5th +3 +4 +1 +4 Read
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, (any), Profession, Sense Motive, Speak Language.
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Diplomacy, Gather Information, Intimidate, Knowledge (any), Profession, Sense Motive, Speak Language.
 
 thoughts, soul binding +5
-
-Craft, Diplomacy, Gather Information, Intimidate, Knowledge
 
 ## SCIONS OF DANTALION IN THE WORLD
 
@@ -2195,7 +2183,7 @@ Most scions remain open to the idea that other humans and even half-humans might
 
 DAILY LIFE Scions of Dantalion generally learn of their heritage and destiny in one of two ways. A character who is already a binder might learn of Danta-
 
-Breven Hulstoff, a lion’s legend and feel a special resonance with it, or a scion of Dantalion might notice a quality of nobility in another human (or halfhuman) and draw that person into both pact magic and the “family” of Dantalion’s celestial empire. Regardless of how scions of Dantalion come to embrace their beliefs, most seek out other members of their “family” at some point and join forces with them. Members of this prestige class share the common goal of elevating and unifying humanity, although they might differ in their means of accomplishing that end. Because of this mutual goal, they tend to be more organized and more likely to work together than other binders are.
+Breven Hulstoff, a human scion of Dantalion lion’s legend and feel a special resonance with it, or a scion of Dantalion might notice a quality of nobility in another human (or halfhuman) and draw that person into both pact magic and the “family” of Dantalion’s celestial empire. Regardless of how scions of Dantalion come to embrace their beliefs, most seek out other members of their “family” at some point and join forces with them. Members of this prestige class share the common goal of elevating and unifying humanity, although they might differ in their means of accomplishing that end. Because of this mutual goal, they tend to be more organized and more likely to work together than other binders are.
 
 On a day-to-day basis, scions of Dantalion attempt to advance the interests of human communities. By increasing and sustaining security, prosperity, and quality of life for humans, they hope to return humanity to the greatness of the past. Scions of Dantalion also support activities that unify disparate human groups, be they humans of different nations or just neighborhoods. The different means by which they approach their goals can cause scions to come into conflict with one another, but should such disagreements come to blows, scions typically resolve them through duels witnessed by their fellows, in the ancient dueling tradition of the nobility.
 
@@ -2203,7 +2191,7 @@ NOTABLES
 
 Scions of Dantalion often relate tales of other scions’ exploits to one another, and no name comes up more often than Breven Hulstoff. The influence Breven has managed to gather impresses other scions of Dantalion, and he maintains a sterling reputation for courtesy and honor. However, like many other scions, he is more than he seems.
 
-Breven Hulstoff worked as a palaceguarduntilhemetawoman who claimed to be a scion of Dantalion. After she showed Breven the secrets of pact magic, he grew convinced of his own relationship to the ancient royalty of the celestial empire. Eventually, Breven left the palace guard on good terms to pursue pact magic. Years later, he returned to help his kingdom in a time of trouble. Breven swiftly worked his way up in the ranks of the guard with the aid of his powers, crushing anyone who human scion of Dantalion stood in his way and justifying his actions with the idea that he was acting on behalf of humanity. Now Breven acts as the queen’s personal guard and advisor. He is also secretly her lover, and Breven hopes to cement that relationship with marriage at some point. Unfortunately for him, the king yet lives.
+Breven Hulstoff worked as a palaceguarduntilhemetawoman who claimed to be a scion of Dantalion. After she showed Breven the secrets of pact magic, he grew convinced of his own relationship to the ancient royalty of the celestial empire. Eventually, Breven left the palace guard on good terms to pursue pact magic. Years later, he returned to help his kingdom in a time of trouble. Breven swiftly worked his way up in the ranks of the guard with the aid of his powers, crushing anyone who stood in his way and justifying his actions with the idea that he was acting on behalf of humanity. Now Breven acts as the queen’s personal guard and advisor. He is also secretly her lover, and Breven hopes to cement that relationship with marriage at some point. Unfortunately for him, the king yet lives.
 
 ORGANIZATION Scions of Dantalion are somewhat estranged from others who pursue pact magic. Their existence as outcasts among outcasts tends to draw them into closer bonds with one another. Thus, although scions rarely have any official organizational structure, they often meet in small groups to work toward some larger goal in secret. Individual scions bring their talents and those of their attendants and allies to the project, creating a loose network of varied folk. The differing attitudes of the people that can be involved in such a group often makes cohesive effort difficult, but at times, the blend provides the perfect tools for accomplishing the goal.
 
@@ -2311,7 +2299,7 @@ Tenebrous’s Rebuke
 
 (Su): When you use the turn or rebuke undead ability granted by Tenebrous, your connection to your dark master allows you to channel the energy in a unique way. You can use a turn attempt to deal 1d6 points of damage per effective turning level you possess to every undead creature within 30 feet. Each affected undead can attempt a Will save (DC 10 + your effective turning level + your Cha modifier) for half damage.
 
-If you use a rebuke attempt, each undead within 30 feet is instead cured of 1d6 points of damage per effective turning level. This effect occurs instead of the normal result of a turn or rebuke attempt. You can still use these Luxx, a doppelganger Tenebrous turn attempts in conjunc- and one of its tion with divine feats, as normal.
+If you use a rebuke attempt, each undead within 30 feet is instead cured of 1d6 points of damage per effective turning level. This effect occurs instead of the normal result of a turn or rebuke attempt. You can still use these Luxx, a doppelganger Tenebrous apostate in the guise of an elf, turn attempts in conjunc- and one of its tion with divine feats, as normal.
 
 Visage of the Dead (Su): When you attain 2nd level, your body begins to resemble that of an undead creature. Your skin darkens, appearing dusky and shadowy in dim illumination and corpse-gray in bright light, and you lose roughly half your body weight. Because of these changes, you gain a +1 dodge bonus to Armor Class and a +1 circumstance bonus on Escape Artist and Intimidate checks. Furthermore, mindless undead believe you to be one of them and do not attack you except in self-defense, or when ordered to do so by their creator.
 
@@ -2327,7 +2315,7 @@ If you ever cease to revere Tenebrous as a god, you lose your Tenebrous apostate
 
 ## PLAYING A TENEBROUS APOSTATE
 
-You are committed to returning Tenebrous to divinity. While you might not spend every waking hour furthering this agenda, it dominates your life, taking precedence over apostate in the guise of an elf, undead allies all other matters. You might serve and worship alone, or as part of a rare Tenebrous-worshiping cult, or within a cult of Orcus that seeks to return the demon prince to godhood. However you choose to serve, you must hide what you are from everyone except other worshipers of your patron. In the greater world, those who would not hate you for being a binder would certainly persecute you for your choice of
+You are committed to returning Tenebrous to divinity. While you might not spend every waking hour furthering this agenda, it dominates your life, taking precedence over undead allies all other matters. You might serve and worship alone, or as part of a rare Tenebrous-worshiping cult, or within a cult of Orcus that seeks to return the demon prince to godhood. However you choose to serve, you must hide what you are from everyone except other worshipers of your patron. In the greater world, those who would not hate you for being a binder would certainly persecute you for your choice of
 
 ## TENEBROUS AS A GOD
 
@@ -2359,13 +2347,7 @@ binding
 
 5th +3 +4 +1 +4 Blast of the void, soul
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, +4 +1 level of existing divine spellcasting class
-
-Craft, Diplomacy, Gather Information, Intimidate, Knowledge
-
-Knowledge
-
-(arcana), Knowledge (history), Knowledge (the planes),
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Diplomacy, Gather Information, Intimidate, Knowledge (arcana), Knowledge (history), Knowledge (the planes), Knowledge (religion), Profession, Sense Motive.
 
 patron. This wide-ranging persecution might cause you to resent others and even seek vengeance upon them.
 
@@ -2379,7 +2361,7 @@ As you attain higher levels, focus on improving your Charisma score, but don’t
 
 RESOURCES Perhaps the greatest resource others in your sect can offer you is support and companionship. Everyone else in the world is
 
-(religion), Profession, Sense Motive.
++4 +1 level of existing divine spellcasting class
 
 likely to hate you if they ever learn what you really are, so your compatriots within the cult might be your only allies.
 
@@ -2880,9 +2862,7 @@ Prerequisite: Special attack.
 
 Benefit: Once per day, you can increase the save DC of any special ability you have—including the special abilities granted by a vestige—by 2. You can still use the Ability Focus feat normally if you have it, and the DC increases stack. You
 
-Andras,
-
-Morden makes a good pact with
+Morden makes a good pact with Andras, aided by Skilled Pact Making
 
 must declare the use of this feat before you use the ability. A continuous-use ability (such as a gaze attack) can benefit from this feat for only 1 round.
 
@@ -2903,8 +2883,6 @@ You are adept at exploiting a creature’s momentary distraction while it activa
 Prerequisite: Supernatural Crusader.
 
 Benefit: Whenever a creature that you threaten activates a supernatural ability, you can make an attack of opportunity against that creature. This feat does not give you the ability to make more than one attack of opportunity in a single round.
-
-aided by Skilled Pact Making
 
 ## WIDEN SUPERNATURAL ABILITY
 
@@ -3816,7 +3794,9 @@ At first, the order operated secretly, with members devoted to certain gods kept
 
 through the lands, retrieving forbidden grimoires, imprisoning binders, and crushing the heretical uprising. Word spread, and soon other members of the parent churches realized what was happening. Although they agreed that the threat presented by binders was indeed great, the alliance with agents who served the gods of their enemies caused a great upheaval. How could paladins of Heironeous band together with Vecna’s necromancers? Was the threat so great that good and evil had to unite against it? Publicly, the member religions banned the Order of Seropaenes, but some secretly funded it, thus continuing the crusade.
 
-The order veiled itself in a cloak of secrecy, and over the years, most of the churches forgot about it. Records of its existence were quietly cleansed from the annals and sacred texts of all faiths. So complete was the destruction of the evidence that not even the highest-ranking members of the Church of Heironeous now know about the order and its mission. Rumor holds that the Seropaeneans now receive funds not from their constituent religions, but from some other, larger organization. In fact, some paranoid binders believe that the Regulators (see page 244 of Epic Level Handbook), a mysterious and super-powerful organization that regulates power in all forms, pulls the strings of the order. Symbol
+The order veiled itself in a cloak of secrecy, and over the years, most of the churches forgot about it. Records of its existence were quietly cleansed from the annals and sacred texts of all faiths. So complete was the destruction of the evidence that not even the highest-ranking members of the Church of Heironeous now know about the order and its mission. Rumor holds that the Seropaeneans now receive funds not from their constituent religions, but from some other, larger organization. In fact, some paranoid binders believe that the Regulators (see page 244 of Epic Level Handbook), a mysterious and super-powerful organization that regulates power in all forms, pulls the strings of the order. Symbol Order of Seropaenes NPC REACTIONS Members of the order enjoy whatever reputation their various religious leanings provoke. Thus, paladin members are usually viewed favorably, and good clerics and other NPCs are generally friendly if not helpful to them. Clerics or blackguards in service to Vecna receive the same unfriendly stares and comments from locals that they would if they were not members. In short, membership in a secret coalition neither aids nor hinders the Seropaeneans.
+
+Few clerics and members of the order’s constituent churches actually understand the significance of the order. Such a character must succeed on a DC 25 Knowledge (religion) check to identify a Seropaenean for what he is. NPCs who recognize a member of the order as such are nearly always unfriendly.
 
 ## THE ORDER OF SEROPAENES LORE
 
@@ -3834,15 +3814,7 @@ Many of the more scholarly bards also know the early exploits of the Seropaenean
 
 ## THE TOWER OF WOE
 
-The Tower of Woe, the nerve center of the Order of Seropaenes, stands on the very site where the original church representatives of the met and founded the organization. Tall,
-
-Seropaenes
-
-Order of NPC REACTIONS Members of the order enjoy whatever reputation their various religious leanings provoke. Thus, paladin members are usually viewed favorably, and good clerics and other NPCs are generally friendly if not helpful to them. Clerics or blackguards in service to Vecna receive the same unfriendly stares and comments from locals that they would if they were not members. In short, membership in a secret coalition neither aids nor hinders the Seropaeneans.
-
-Few clerics and members of the order’s constituent churches actually understand the significance of the order. Such a character must succeed on a DC 25 Knowledge (religion) check to identify a Seropaenean for what he is. NPCs who recognize a member of the order as such are nearly always unfriendly.
-
-impressive carvings and bas-reliefs depicting the holy symbols and religious icons of Heironeous, Wee Jas, St. Cuthbert, and Vecna decorate the exterior of the structure. The tower has no visible entrances except for a narrow band of open space near the top.
+The Tower of Woe, the nerve center of the Order of Seropaenes, stands on the very site where the original church representatives of the met and founded the organization. Tall, impressive carvings and bas-reliefs depicting the holy symbols and religious icons of Heironeous, Wee Jas, St. Cuthbert, and Vecna decorate the exterior of the structure. The tower has no visible entrances except for a narrow band of open space near the top.
 
 As its first act, the fledgling order constructed this tower to serve as a neutral ground where the servants of the various gods could meet to pursue their joint mission in peace and unity. The tower functioned as a jail for heretics and a holding area for their tools. In addition, it served as a home for the leaders of the order, who discovered that they could guide the operations of the organization and monitor the flow of information more efficiently in person.
 
@@ -4000,7 +3972,7 @@ On a peak in a great mountain chain stands an old ruin. Although archeologists a
 
 Behind the ruin is a narrow tunnel that extends about 1 mile into the mountain, ending at an octagonal vertical shaft housing a set of stairs that ascend nearly 500 feet. On the walls of the shaft are strange glyphs, seals, and other sigils dedicating the place to the vestiges. The stairs end at a great adamantine door fitted with a massive seal. Beyond it lies the Hidden Library.
 
-Thurgesh the ogre mage protects the
+Thurgesh the ogre mage protects the Hidden Library from intruders
 
 The library is a strange place. It consists of more than fifty rooms, each of which is filled with racks holding scrolls, piles of dusty books, grimoires, and more. Since each room has only one entrance and one exit, navigating the library should be simple. However, the Theurgians went to great lengths to protect this site, placing crypt things here and there to scatter intruders in an effort to frustrate their enemies and deter exploration.
 
@@ -4009,8 +3981,6 @@ Although the crypt things remain firmly under the control of the Theurgians, few
 ## 1. THE STAIR (EL 8)
 
 This huge spiral staircase leads up the shaft through the mountainside. The stairs hug the walls of the shaft, leaving an open space in the center. Thus, a single misstep could send an intruder falling to an abrupt death far below. The stair treads are 10 feet wide, but each is set at a different height from the last, so concentration and care is required to
-
-Hidden Library from intruders
 
 climb them. Murals and symbols keyed to different vestiges decorate the dark stone of the walls. Occasionally, veins of silver, mithral, and other metals cross through these sigils. At the top of the stairs is a great adamantine door bearing the seal of Otiax scribed in the blue-white fire of continual flame spells. The door is not locked.
 
@@ -4447,7 +4417,7 @@ Those who walk the dark road of shadow magic must fortify themselves against the
 
 Few shadowcasters are leaders of adventuring groups, being more concerned with expanding their knowledge
 
-Irrin Coradran, and understanding of the mystical in general, and of shadow in particular.
+Irrin Coradran, a human shadowcaster and understanding of the mystical in general, and of shadow in particular.
 
 Abilities: Shadowcasters must be both clever and confident, studious and determined; Intelligence and Charisma both impact their mysteries. Wisdom is useful for perception, particularly if they opt for any of the scrying-oriented paths. Because shadowcasters rarely wear armor, a high Dexterity proves helpful.
 
@@ -4464,8 +4434,6 @@ Starting Age: As wizard.
 Your class features represent a growing mastery of shadow magic and a more intimate connection to the Plane of Shadow.
 
 Weapon and ArmorProficiency: You are proficient with all simple weapons. You are not proficient with
-
-a human shadowcaster
 
 Table 2–1: The Shadowcaster Hit Die: d6 Base
 
@@ -4899,7 +4867,9 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 9th | +4 | +6 | +3 | +6 | — |
 | 10th | +5 | +7 | +3 | +7 | Immunity to cold, master’s<br>rapid shadow |
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, Knowledge (the planes), Profession, Sense Motive, Spellcraft, gain access, however. Few martial types do so, because the class demands specialties far removed from combat skills.
+Class Skills (2 + Int modifier per level): Concentration, Craft, Intimidate, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft, Spot.
+
+gain access, however. Few martial types do so, because the class demands specialties far removed from combat skills.
 
 Entry Requirements
 
@@ -4926,8 +4896,6 @@ bidding (standard action)
 action)
 
 bidding (swift action),
-
-Intimidate, Knowledge (arcana), Knowledge (religion), Spot.
 
 Mysteries/Spellcasting — +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class +1 level of existing casting class
 
@@ -5147,7 +5115,7 @@ Table 2–5: The Noctumancer Hit Die: d4
 | 9th | +4 | +6 | +3 | +6 |  |
 | 10th | +5 | +7 | +3 | +7 | Eldritch vortex, shadow’s |
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, Spellcraft.
+Class Skills (2 + Int modifier per level): Concentration, Craft, Knowledge (arcana), Knowledge (the planes), Profession, Spellcraft.
 
 mancers come by their abilities more instinctively. While you might never reach the same heights of magical ability as your single-classed contemporaries, your mastery of magic as a whole makes you at least their equal, if not their better.
 
@@ -5176,8 +5144,6 @@ Mysteries/Spellcasting
 +1 level of existing mystery-using class/+1 level of existing arcane spellcasting class
 
 +1 level of existing mystery-using class/+1 level of existing arcane spellcasting class persistence +1 level of existing mystery-using class/+1 level of existing arcane spellcasting class
-
-Knowledge (arcana), Knowledge (the planes), Profession,
 
 ADVANCEMENT Your arts are at least partially learned ones, even for the most spontaneous sorcerer. You are likely a member of a shadow-related organization, approached and trained by noctumancers who saw potential in your combination of abilities. Alternatively, you might have sought out instructors, having heard of noctumancy. Although such individuals are rare, you might have been a multiclass shadowcaster/arcane caster, discovered the secrets of the noctumancer in ancient tomes, and managed to train yourself.
 
@@ -5710,20 +5676,8 @@ Table 2–8: Shadow Magic Feats
 | Greater Path Focus1,2 | Path Focus |
 | Shadow Cast | Concentration 5 ranks,<br>shadowcaster level 1st |
 | Shadow Familiar | Shadowcaster level 3rd |
-| Shadow Reflection | Shadowcaster level 3rd, ability to |
-
-Benefit Chosen mystery becomes easier to cast You gain extra power at night
-
-+1 bonus to CL and save DCs for a specific path or school Additional +1 bonus to caster level and save DC Avoid many attacks of opportunity
-
-Gain a familiar with the dark creature template Attacks of opportunity against you have a
-
-image
-
-cast dusk and dawn or ephemeral
-
+| Shadow Reflection | Shadowcaster level 3rd, ability to<br>cast dusk and dawn or ephemeral image |
 | Shadow Vision[^p137-1] | Wis 15, ability to cast<br>bend perspective or truth revealed |
-| --- | --- |
 | Unseen Arrow | Unseen weapon class feature |
 | Metashadow Feats | Prerequisites |
 | Empower Mystery[^p137-1] | Any other metashadow feat |
@@ -5755,6 +5709,22 @@ Benefit: You function at +1 caster level when casting mysteries of this path. Ad
 
 Special: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new path.
 
+Benefit
+
+Chosen mystery becomes easier to cast
+
+You gain extra power at night
+
++1 bonus to CL and save DCs for a specific path or school
+
+Additional +1 bonus to caster level and save DC
+
+Avoid many attacks of opportunity
+
+Gain a familiar with the dark creature template
+
+Attacks of opportunity against you have a
+
 50% miss chance
 
 Sense creatures within 20 feet that are in shadowy illumination or darkness
@@ -5777,7 +5747,7 @@ Cast mystery as swift action
 
 Touch mystery becomes a ray with 30 ft. range
 
-Cast mystery without somatic components bonus feats. stack. Each time you take the feat, apply it to a new path.
+Cast mystery without somatic components
 
 ## QUICKEN MYSTERY [METASHADOW]
 
@@ -6380,9 +6350,7 @@ You create a wall of frigid shadow that blocks vision and wracks all who pass th
 
 You create a wall of shadow that completely blocks line of sight. Any creature passing through the wall takes 1d6 points of cold damage per caster level (maximum 15d6).
 
-Thanielle
-
-By casting consume essence,
+By casting consume essence, Thanielle sucks the life out of her foe
 
 ## DANCING SHADOWS
 
@@ -6413,8 +6381,6 @@ Level/School: 5th/Transmutation [Air or Water]
 Reaching out with your mind to the darkness attached to your soul, you infuse nature with shadow and compel it to do your will.
 
 This mystery functions like the spell control water or control winds. You decide which version to use at the time of casting.
-
-sucks the life out of her foe
 
 ## DARK SOUL
 
@@ -6982,7 +6948,7 @@ You send the nearby souls plummeting into darkness, leaving their bodies empty v
 
 This mystery functions like the spell dominate monster, except as noted above.
 
-Shadow storm wreaks havoc on
+Shadow storm wreaks havoc on the crew of a foundering ship
 
 ## SHADOW TIME
 
@@ -7011,8 +6977,6 @@ Saving Throw: Will negates
 Spell Resistance: Yes
 
 The subject’s vision overlaps the Plane of Shadow, causing him to see flickering images, areas of darkness, and other visual discrepancies with the material world.
-
-the crew of a foundering ship
 
 You impede the subject’s vision and its ability to determine what’s happening around it. The subject takes a –4 penalty on attack rolls, saves, ability checks, and skill checks. In addition, you have total concealment with respect to the subject (miss chance applies during each round of the duration).
 
@@ -7282,9 +7246,9 @@ Saving Throw: Fortitude partial; see text
 
 Spell Resistance: Yes
 
-Darkness surrounds your hand, turning it into a
+Darkness surrounds your hand, turning it into a deadly weapon.
 
-Umbral touch infuses one of your hands with energy, allowing you to make debilitating attacks. A successful strike deals 5d6 points of area as if you were armed and can make attacks of opportunity with your umbral touch.
+Umbral touch infuses one of your hands with energy, allowing you to make debilitating melee touch attacks. A successful strike deals 5d6 points of damage to a area as if you were armed and can make attacks of opportunity with your umbral touch.
 
 This mystery completely occupies one of your hands, as if you were holding an object in that hand. If you have another
 
@@ -7298,15 +7262,13 @@ Irrin Coradran uses umbral body to become incorporeal before attacking
 
 Reaching into the shadow of the creature, you grasp the shadows of the deleterious things that affect it and tear them away.
 
-This mystery immediately ends any of the following adverse conditions: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, immobilized, insanity, nauseated, sickened, stunned, and poisoned. In addition, it negates the effects of the mysteries mesmerizing shade, shadow hood, and shadow between, and cancels curses as the spell remove curse. deadly weapon.
+This mystery immediately ends any of the following adverse conditions: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, immobilized, insanity, nauseated, sickened, stunned, and poisoned. In addition, it negates the effects of the mysteries mesmerizing shade, shadow hood, and shadow between, and cancels curses as the spell remove curse.
 
 ## dark, shadowy VOICE OF SHADOW
 
-Apprentice, Ebon Whispers melee touch
+Apprentice, Ebon Whispers
 
-Level/School: 1st/Enchantment (Compulsion) [Languagedamage to a
-
-Dependent, Mind-Affecting] or Necromancy; see text
+Level/School: 1st/Enchantment (Compulsion) [Language- Dependent, Mind-Affecting] or Necromancy; see text
 
 other mysteries or spells normally,
 
@@ -8583,6 +8545,8 @@ In Brindinford, there is a street between streets, a place between places. Situa
 
 The lay of the buildings in this block creates a narrow and crooked alley that weaves behind the public streets. A shadowcaster named Phineas Fark, who had an eye for such things, saw potential in the alley. He thought to conceal the side street by buying out the buildings all around, and renting out the buildings to unusual businesses not normally attractive to locals. Meanwhile, he spread word of his plans, drawing mystery users, illusionists, and others to the city. All along the street, small shops and taverns opened, specifically catering to the needs of shadowcasters and their ilk. Although Fark never resided in the area and visits only infrequently, it has come to be known as Fark’s Road.
 
+Fark’s Road is a shadowcaster’s playground
+
 Fark’s Road is easy to find if you know where to look. A detect magic spell reveals arcane marks placed along the roads, identifying the way. Furthermore, the businesses on the street are always on the lookout for potential customers, so it has a welcoming atmosphere. Finally, the Tenebrous Cabal keeps an office here, attracting shadowcasters from all over the world.
 
 The locations described below are but a sample of the interesting shops and sights that characters can explore. Because Fark desires the greatest possible secrecy in this odd place, he doesn’t tolerate fighting. Should a battle erupt, the locals (which can be of any race or level you desire) use nonlethal tactics to stop it before it gets out of hand. Troublemakers are subject to modify memory spells and ejected out of the city. The maximum gold piece limit of Fark’s Road is 50,000 gp.
@@ -8592,10 +8556,6 @@ The locations described below are but a sample of the interesting shops and sigh
 Nestled between two odd shops is the Wrinkle, an alley that runs about 50 feet before ending at a wall. The street has an unusual quality from which it takes its name. The cobbles are peaked in places as if a root had snaked beneath the stones, forcing them upward. Boxes, crates, and rain barrels give the alley a cluttered look, although despite the jumble, it is surprisingly clean.
 
 Inscribed on the wall of the Bung (see area 3) is an invisible arcane mark bidding those who can understand it to enter. At the end of the alley is an illusory wall.
-
-shadowcaster’s
-
-Fark’s Road is a playground
 
 ## 2. BARTLEBY’S CURIOSITIES (EL 3)
 
@@ -8767,7 +8727,7 @@ Among the stores are three weeks of trail rations and an equal amount of water, 
 
 Male drow ranger 3 NE Medium humanoid (elf) Init +2; Senses darkvision 120 ft.; Listen +5, Spot +5 Languages Common, Elven, Undercommon AC 15, touch 12, flat-footed 13; Dodge, Mobility hp 10 (3 HD) Immune sleep SR 14 Fort +3, Ref +6, Will +2 (+4 against spells and spell-like abilities) Weakness light blindness Speed 30 ft. (6 squares) Melee mwk longsword +5 (1d8+1/19–20) or Melee mwk longsword +3 (1d8+1/19–20) and mwk short sword +3 (1d6/19–20) Ranged shortbow +5 (1d6/×3) Base Atk +3; Grp +4 Atk Options favored enemy elves +2, poison
 
-The entrance to Nightwatch is as
+The entrance to Nightwatch is as gloomy as what awaits within it
 
 Combat Gear 2 potions of cure light wounds, 2 doses of drow knockout poison (DC 13, unconsciousness/ unconsciousness for 2d4 hours), 2 doses of shadow essence (DC 17, 1 Str drain/2d6 Str damage) Spell-Like Abilities (CL 3rd):
 
@@ -8784,8 +8744,6 @@ Survival +3 Possessions combat gear plus masterwork studded leather, masterwork 
 An altar stands before the idol of a god of darkness (choose one appropriate to your campaign setting). On the altar is a large, dusty tome next to a metal cup and a sacrificial knife. Two rows of benches stand before it. Black banners hang on the walls, suggesting the perfection of shadow.
 
 The cup and knife feature onyx and jet fittings, each being worth 500 gp. A trap protects the floor in front of the altar. Depressing the pressure plate causes the idol’s mouth to open and vomit a cloud of insanity mist.
-
-gloomy as what awaits within it
 
 Insanity Mist Vapor Trap: CR 8; mechanical; location trigger; repair reset; gas; never miss; onset delay (1 round); poison (insanity mist, DC 15, 1d4 Wis/2d6 Wis); multiple targets (all targets in a 10-ft.-by-10-ft. area); Search DC 25; Disable Device DC 20.
 
@@ -10025,13 +9983,9 @@ Spellcasting
 
 entreaty
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, — +1 level of existing divine spellcasting class
+Class Skills (2 + Int modifier per level): Concentration, Craft, Heal, Intimidate, Knowledge (arcana), Knowledge (history), Knowledge (religion), Knowledge (the planes), Profession, Spellcraft, Truespeak.
 
-Heal, Intimidate, Knowledge (arcana), Knowledge (history),
-
-Spellcraft,
-
-Knowledge (religion), Knowledge (the planes), Profession, Truespeak.
+— +1 level of existing divine spellcasting class
 
 a new one, the previous one disappears. The Law of Resistance applies to this ability (see page 233), so the Truespeak DC of each successive use of heavenly entreaty increases by 2.
 
@@ -10344,15 +10298,13 @@ Concentration +14, Craft +2 (+4 stone or metal), Jump +17, Knowledge (arcana) +1
 
 —Nivir the fiendbinder
 
-A fiendbinder seeks to unlock the truenames of demons, devils, and other vile fiends, and use that knowledge to bind them to service. The actual binding rituals can be quite complex, so a fiendbinder must also be a practiced student of the summoning arts. However, even the most gifted fiendbinder plays a dangerous game, for though she can enslave the wicked and compel fiends to act in accordance with her wishes, fiends are notoriously willful, disagreeable, and at times outright disobedient. A fiendbinder relies on her truespeaking ability to control her fiendish thrall, all the while knowing that it craves only its freedom and the fiendbinder’s blood.
+A fiendbinder seeks to unlock the truenames of demons, devils, and other vile fiends, and use that knowledge to bind them to service. The actual binding rituals can be quite complex, so a fiendbinder must also be a practiced student of the summoning arts. However, even the most gifted fiendbinder plays a dangerous game, for
+
+Nivir, a human cleric of Fharlanghn and a fiendbinder though she can enslave the wicked and compel fiends to act in accordance with her wishes, fiends are notoriously willful, disagreeable, and at times outright disobedient. A fiendbinder relies on her truespeaking ability to control her fiendish thrall, all the while knowing that it craves only its freedom and the fiendbinder’s blood.
 
 ## BECOMING A FIENDBINDER
 
 Most fiendbinders are arcane spellcasters. However, a few unscrupulous clerics dedicate themselves to learning the complex rituals and truenames needed to bind terrible fiends to service. Even though binding a fiend might be viewed
-
-Fharlanghn
-
-Nivir, a human cleric of and a fiendbinder
 
 as punishment or torment (certainly that’s what the fiend thinks), good-aligned characters can’t bring themselves to become fiendbinders and endorse what amounts to slavery.
 
@@ -10391,7 +10343,9 @@ Attack Fort Ref Will
 | 9th | +4 | +3 | +3 | +6 | Gift of the archfiend, double |
 | 10th | +5 | +3 | +3 | +7 | Archfiend’s favor, summon |
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, ing ordering a bound fiend to attack a different foe) requires another standard action and another Truespeak check. You can give a bound fiend commands other than those found on Table 3–10, but these sample commands will cover most circumstances (and the DM always has the power to veto a potential command).
+Class Skills (2 + Int modifier per level): Concentration, Craft, Diplomacy, Heal, Knowledge (arcana), Knowledge (history), Knowledge (religion), Knowledge (the planes), Profession, Spellcraft, Truespeak.
+
+ing ordering a bound fiend to attack a different foe) requires another standard action and another Truespeak check. You can give a bound fiend commands other than those found on Table 3–10, but these sample commands will cover most circumstances (and the DM always has the power to veto a potential command).
 
 Unless it is commanded to do otherwise, a bound fiend must remain within 10 feet of you at all times. If a bound fiend moves more than 1 mile from you, it gets an immediate Will save (DC 10 + your fiendbinder level + your Cha modifier) to break the bond. A bound fiend can usually only attain this distance from its master due to a careless command. If it is freed in this manner, it is immediately sent back to the place whence it came. You can free a bound fiend yourself as a free action. Although a newly freed fiend might cry vengeance for the “punishment” you have inflicted upon it, few fiends act on their threats for fear of being bound again. Only by repeatedly binding the same fiend do you run the risk of incurring its wrath once freed (DM’s discretion).
 
@@ -10418,12 +10372,6 @@ Spellcasting
 +1 level of existing spellcasting class
 
 +1 level of existing spellcasting class command — fiends +1 level of existing spellcasting class
-
-Diplomacy, Heal, Knowledge (arcana), Knowledge (history),
-
-Spellcraft,
-
-Knowledge (religion), Knowledge (the planes), Profession, Truespeak.
 
 from service. Otherwise, if 24 hours pass and you remain dead, the fiend is released from service and sent back to the place whence it came—with your soul in tow—cackling maniacally. At that point, only a true resurrection spell can return you to life, but if you are brought back, your fiend comes back with you, still bound to your service and with no additional cost to you.
 
@@ -10737,9 +10685,7 @@ Benefit: The Truespeak skill is considered a class skill for you, no matter what
 
 Normal: The Truespeak skill is a class skill only for truenamers.
 
-researching
-
-A logokron devil suffers the consequences of
+A logokron devil suffers the consequences of researching a foe who has Personal Truename Backlash
 
 ## UTTERANCE OF THE EVOLVING MIND
 
@@ -10764,8 +10710,6 @@ Special: You can take this feat more than once.
 ## UTTERANCE OF THE PERFECTED MAP
 
 The power of the Truespeech can alter the state of reality itself. Reaching toward this great power, you have mastered an utterance from the Lexicon of the Perfected Map.
-
-a foe who has Personal Truename Backlash
 
 Prerequisites: Truespeak 15 ranks, Truename Training, ability to speak four utterances.
 
@@ -10809,7 +10753,7 @@ Recitations are special feats that allow you to affect yourself with the power o
 
 Most recitations remove harmful changes to you; in a sense you’re reminding the universe of how you’re “supposed” to be. A few augment you tempo-
 
-Recitation of Meditative State allows a rarily; you speak your personal truename and add a little “extra.”
+Recitation of Meditative State allows a truenamer to ignore the mummies’ fear aura rarily; you speak your personal truename and add a little “extra.”
 
 All recitations are full-round actions that provoke attacks of opportunity. They require Truespeak checks because you must correctly speak your own personal truename. The DC for the Truespeak check is 15 + (2 × your HD) + 2, once you increase the DC by 2 for speaking a personal truename. Because it’s your own personal truename, you get a +4 competence bonus on your Truespeak check.
 
@@ -10822,8 +10766,6 @@ This recitation allows you to stand unyielding against the blows of your enemies
 Prerequisites: Truespeak 9 ranks, ability to speak utterances, must know your own personal truename.
 
 Benefit: You gain a natural armor bonus equal to one-third your truenamer level. The bonus lasts at least until the beginning of your next turn, and you can extend it for 1 round by taking the total defense action. You can continue taking the total defense action, and gaining the bonus, for up to 1 minute, after which time the effects of the recitation fade unless you repeat the recitation.
-
-truenamer to ignore the mummies’ fear aura
 
 ## RECITATION OF MEDITATIVE STATE
 
@@ -11190,7 +11132,9 @@ Saving Throw: None
 
 Normal: The air crackles with your words as you protect your target from energy.
 
-By reversing an eldritch attraction utterance, A nimbus of silvery power surrounds your target, absorbing a specific energy type and hampering it from reaching the target. This utterance grants your target resistance 10 to one type of energy (acid, cold, electricity, fire, or sonic).
+By reversing an eldritch attraction utterance, Khetarin gives a hill giant a terrible surprise
+
+A nimbus of silvery power surrounds your target, absorbing a specific energy type and hampering it from reaching the target. This utterance grants your target resistance 10 to one type of energy (acid, cold, electricity, fire, or sonic).
 
 Reverse: The flesh and skin of an enemy are imbued with energy, causing it great pain and discomfort.
 
@@ -11209,8 +11153,6 @@ Normal: Your utterance renders your target impervious to harm from one type of e
 A nimbus of golden power surrounds your target, granting him immunity to one type of energy.
 
 Reverse: You wreathe your ally in energy that lashes out at those who strike him in battle.
-
-Khetarin gives a hill giant a terrible surprise
 
 This utterance wreathes your target in a type of energy chosen by you when you speak this utterance (acid, cold, electricity, or fire). This energy causes damage to each creature that makes a successful melee attack against the subject of the utterance.
 
@@ -11288,7 +11230,7 @@ Duration: 1 round
 
 Saving Throw: None
 
-Normal: Your words free your target from many allowing her to slip from any constraints.
+Normal: Your words free your target from many impediments, allowing her to slip from any constraints.
 
 You grant the target to act normally regardless of magical effects that impede movement as if he were affected by a freedom of movement spell (PH 233). This effect occurs automatically as soon as the utterance is spoken and lasts for 1 round. Impediments magically part or otherwise move to let your target pass, then return to normal in his wake.
 
@@ -11304,13 +11246,13 @@ Duration: 5 rounds
 
 Saving Throw: None
 
-Normal: Your words show your ally a way to strike rately.
+Normal: Your words show your ally a way to strike more accurately.
 
-Your target gains a +2 bonus on attack rolls as unseen guide his weapon to its target.
+Your target gains a +2 bonus on attack rolls as unseen forces guide his weapon to its target.
 
-Reverse: By speaking the reverse of this utterance, you enemy’s ability to strike.
+Reverse: By speaking the reverse of this utterance, you impede an enemy’s ability to strike.
 
-Unseen forces nudge your target’s blows off target takes a –2 penalty on attack rolls.
+Unseen forces nudge your target’s blows off course. Your target takes a –2 penalty on attack rolls.
 
 ## KNIGHT’S PUISSANCE, GREATER
 
@@ -11322,7 +11264,7 @@ Saving Throw: None
 
 Normal: The blows of your target fall more surely and strike more soundly after you speak this utterance.
 
-Your target receives forceful guidance on each attack, gaining a +5 bonus on attack rolls and damage rolls. impediments,
+Your target receives forceful guidance on each attack, gaining a +5 bonus on attack rolls and damage rolls.
 
 Reverse: By reversing the words of this utterance, you significantly reduce your target’s effectiveness in battle.
 
@@ -11348,13 +11290,13 @@ You grant your target the ability to apply the effect of the Empower Spell feat 
 
 Level: 4
 
-Duration: 5 rounds more accu-
+Duration: 5 rounds
 
 Saving Throw: None (normal) or Will negates (reverse)
 
-Normal: Your utterance calms the heart of your target, filling her forces with resolution and peace.
+Normal: Your utterance calms the heart of your target, filling her with resolution and peace.
 
-You call upon the courage of your target, striking away her impede an feelings of terror. This utterance functions as the remove fear spell (PH 271). Your target can hear the calming murmur of your Truespeech throughout the utterance’s duration. course. Your
+You call upon the courage of your target, striking away her feelings of terror. This utterance functions as the remove fear spell (PH 271). Your target can hear the calming murmur of your Truespeech throughout the utterance’s duration.
 
 Reverse: Your words evoke feelings of terror, dread, and awe in your target.
 
@@ -11388,7 +11330,7 @@ Normal: Your ally gains a sixth sense about where nearby enemies are.
 
 When you speak this utterance, the target gains a greater sense of where his enemies are, granting him the use
 
-An utterance of preternatural clarity gives of the Blind-Fight feat (PH 89). The target’s perceptions automatically focus on the general area of unseen enemies; this doesn’t guarantee that the target finds them, but makes it much more likely.
+An utterance of preternatural clarity gives an ally renewed focus and combat prowess of the Blind-Fight feat (PH 89). The target’s perceptions automatically focus on the general area of unseen enemies; this doesn’t guarantee that the target finds them, but makes it much more likely.
 
 Reverse: The reverse of this utterance confounds your foes, preventing them from precisely locating an ally’s position.
 
@@ -11405,8 +11347,6 @@ Saving Throw: None (normal) or Will negates (reverse)
 Normal: You speak and sharpen your ally’s mind with an awareness of all that is and all that might be.
 
 Once during the duration of this utterance, your target can choose to use its effect. This word grants the subject a
-
-an ally renewed focus and combat prowess
 
 +5 insight bonus on any single attack roll, opposed ability or skill check, or saving throw. When your target uses the insight bonus, those within 10 feet of her can hear an echo of your original utterance, even if you’re no longer present. Activating the effect is an immediate action. The target can choose to apply the bonus after she has rerolled the d20, but before the Dungeon Master reveals the result of the check.
 
@@ -11508,7 +11448,7 @@ Normal: You urge your ally on to greater speed with this utterance, enabling him
 
 Your target’s base speed increases by 20 feet as his feet glow with an amber light. In addition, he can adjust his body’s equilibrium so that he can walk on water, quicksand, snow, or even a spider’s web without sinking or breaking through (this effect does not confer any resistance to particularly sticky webs). In addition, the target can take part of one of its move actions to traverse a wall or other relatively smooth vertical surface if it begins and ends its move on a horizontal surface. The height it can achieve on the wall is limited only by this movement restriction. If it does not end its move on a horizontal surface, it falls prone, taking falling damage as appropriate for its distance above the ground. Treat the wall as a normal floor for the purpose of measuring movement. Passing from floor to wall
 
-With speed of or wall to floor costs no movement; the target can change surfaces freely. Opponents on the ground can make attacks of opportunity as the target moves up the wall.
+With speed of the zephyr, even normally impassable terrain poses no difficulties or wall to floor costs no movement; the target can change surfaces freely. Opponents on the ground can make attacks of opportunity as the target moves up the wall.
 
 Reverse: The target of this utterance cannot move as quickly as it had just a moment before.
 
@@ -11529,8 +11469,6 @@ This utterance duplicates the effect of a haste spell (PH 239) for one target, w
 Reverse: When you speak this utterance, your target moves as though through molasses.
 
 This utterance duplicates the effect of a slow spell (PH 280) for one target.
-
-the zephyr, even normally impassable terrain poses no difficulties
 
 ## SPELL REBIRTH
 
@@ -11624,7 +11562,7 @@ Duration: 5 rounds
 
 Saving Throw: None
 
-With a reversed ward of peace, Khetarin traps
+With a reversed ward of peace, Khetarin traps a marilith where it can do no harm . . . for now
 
 Normal: Your ally can see the unseen in the warp and weft of air nearby.
 
@@ -11645,8 +11583,6 @@ Saving Throw: None (normal) or Will negates (reverse)
 Normal: You ward your target from harm with a golden halo, preventing enemies from attacking her.
 
 Opponents cannot strike or otherwise directly attack the warded creature, even with a targeted spell. Because of the distinctive golden halo around the target, enemies are aware of the prohibition and do not lose actions for attempting
-
-a marilith where it can do no harm . . . for now
 
 to strike. This utterance does not prevent the warded creature from being attacked or affected by area or effect spells. The subject cannot attack without breaking the protection but can use other spells and abilities that are not hostile toward another creature. This allows a warded cleric to heal wounds, for example, or to cast a bless spell, summon creatures, and so on.
 
@@ -11796,9 +11732,7 @@ Suppress Item: Suppress the properties of a magic item.
 
 Transmute Weapon: Change a weapon’s special material.
 
-information
-
-Analyze item reveals valuable
+Analyze item reveals valuable information about valuable objects
 
 ## 5TH-LEVEL UTTERANCES
 
@@ -11819,8 +11753,6 @@ Duration: 7 rounds
 You increase or decrease the temperature of a metal object significantly, possibly harming creatures in physical contact with it as it glows with red heat (or blue chill).
 
 The target metal item rapidly becomes dangerously hot or cold, glowing red if hot and blue if cold. This utterance functions as a chill metal (PH 209) or heat metal (PH 239) spell with a caster level equal to your truenamer level, except as noted here. You choose which effect—cold or hot—you want to generate when you speak the utterance.
-
-about valuable objects
 
 ## ANALYZE ITEM
 
@@ -12030,7 +11962,7 @@ You force an area to deny access to a group of creatures specified by your utter
 
 If your Truespeak check is successful, you can forbid creatures from entering the area of the utterance. Unless you
 
-Khetarin calls forth allow a creature inside the area (an immediate action on your part), it is held at bay just outside the place as if affected by a protection from evil spell (although for this utterance, the alignment of the creature doesn’t matter). Reddish prison bars appear briefly to block the creature’s path, then disappear when the creature stops trying to enter the utterance’s area. The bars are intangible to everyone else, and the affected creature can’t interact with them in any way.
+Khetarin calls forth an upheaval of earth allow a creature inside the area (an immediate action on your part), it is held at bay just outside the place as if affected by a protection from evil spell (although for this utterance, the alignment of the creature doesn’t matter). Reddish prison bars appear briefly to block the creature’s path, then disappear when the creature stops trying to enter the utterance’s area. The bars are intangible to everyone else, and the affected creature can’t interact with them in any way.
 
 You likewise prevent creatures from leaving the truenamed place. Unless you allow a creature to leave (as an immediate action), it is held at bay at the boundary of the area, stymied by the reddish prison bars.
 
@@ -12043,8 +11975,6 @@ Duration: 1 minute
 Your words transform the nature of the air, turning it from harmless gas into a swirling mass of harmful energy.
 
 You fill the air around your foes with energy, dealing damage. You choose the type of damage to deal when you speak this utterance: acid, cold, electricity, or fire. Creatures in the affected area take 2d6 points of energy damage, and an additional 2d6 points of damage at the beginning of each of their turns while they remain in the area.
-
-an upheaval of earth
 
 ## FOG FROM THE VOID
 
@@ -12524,7 +12454,7 @@ Horror of the spoken name counters and dispels remove fear.
 
 Truename Component: When you cast this spell, you must correctly speak the truename of the creature you’re targeting.
 
-Mialee uses beckon person
+Mialee uses beckon person to bring her enemy closer
 
 ## RITUAL OF RENAMING
 
@@ -12553,8 +12483,6 @@ When an archrival learns your personal truename, that enemy has a great degree o
 Once complete, the ritual of renaming gives the target a new personal truename that is known to the caster, the target, and everyone in attendance. Anyone who previously used research techniques (see page 196) to learn the target’s personal truename will discover that the old truename doesn’t work anymore.
 
 Truename Component: When you cast this spell, you must make a successful Truespeak check to correctly speak both
-
-to bring her enemy closer
 
 the old personal truename of the creature you’re renaming and the new personal truename. If you fail the check, the spell fizzles and you lose the XP.
 
@@ -13704,7 +13632,7 @@ The doors are in bad shape, warped and split, but they remain standing thanks to
 
 PCs who succeed on a DC 20 Search check in this area discover a false section of wall, cunningly concealed by the palace builders decades ago. Depressing a pressure plate near the edge of the door causes the door to slide back to reveal a small room (area 4).
 
-Secrets of truenaming are rumored to be hidden
+Secrets of truenaming are rumored to be hidden within the ruined Vault of Catharandamus
 
 ## 1A. DEAD END
 
@@ -13717,8 +13645,6 @@ Old rats’ nests and strands of spiderwebs fill this room. Hanging from the web
 The lever once opened and shut the front portcullis. One round after the PCs open the door, the big ball of silk bursts, spilling out a swarm of spiders that want nothing more than to feast on the PCs. On the next round, a Medium monstrous spider—the mother—unfolds from the ceiling and joins her young. The spiders pursue fleeing PCs through the dungeon, but not outside it.
 
 If the PCs defeat the spiders and search the room, they find a larger bundle of spider silk with a successful DC 15 Search check. Inside is the corpse of an adventurer. Most of his gear rotted away long ago, but a few items of interest remain. On
-
-within the ruined Vault of Catharandamus
 
 the corpse, the PCs find a sunrod, a masterwork short sword, and one application of oil of bless weapon.
 
@@ -13884,7 +13810,7 @@ If the PCs knock on the doors, an attendant opens the doors in 1d4 rounds. If th
 
 N Medium construct Init +7; Senses Listen –5, Spot –5 Languages none AC 22, touch 13, flat-footed 19 hp 53 (6 HD); Hardness 8 Fort +2, Ref +5, Will –3 Speed 30 ft. (6 squares) Melee +2 bastard sword +12 (1d10+9/19–20) and slam +4 (1d4+2) Base Atk +4; Grp +9 Atk Options Improved Sunder, Power Attack Abilities Str 20, Dex 16, Con —, Int 6, Wis 1, Cha 1 SQ break weapon (DC 13), column form, construct traits Feats Improved Initiative, Improved Sunder, Power Attack, Weapon Focus (bastard sword)B Skills Diplomacy –3, Sense Motive +4 Possessions +2 bastard sword
 
-The oracle Gath-Mal is as
+The oracle Gath-Mal is as insane as she is grotesque
 
 Break Weapon (Su) Whenever a creature strikes a caryatid column with a melee weapon, the weapon must succeed on a DC 13 Fortitude save or break and become useless, dealing no damage to the column. A magic weapon uses either the wielder’s save bonus or its own, whichever is better.
 
@@ -13895,8 +13821,6 @@ Magic ranged weapons receive a DC 13 Fortitude save to resist this effect. Colum
 ## 2. ORACLE’S FANE
 
 Assuming the PCs knock first, an acolyte opens the doors and welcomes them in a quavering voice, inviting them to enter. The red-robed attendant leads them into a large hall, tiled in marble with four columns of fiery energy that travel from floor to ceiling. Halls lead out from this central chamber to the west, north, and east. Dominating the center of this room is a pillared dais with three short steps leading up on all sides. Overhead, the ceiling rises about 30 feet before ending in a painted dome depicting stars on a field of midnight blue. Though stunning, the scene is sinister, as if something dark and insane lay amid the sparkling tapestry above.
-
-insane as she is grotesque
 
 ## 3. ORACLE (EL 12)
 
@@ -13982,9 +13906,7 @@ ISBN 10 0786939095 ISBN 13 9780786939091
 
 For use with these DUNGEONS & DRAGOONS® core books Player’sHandbook™ DungeonMaster’sGuide™ Sug. Retail: U.S. 39.95 CAN 54.95 953657200 Printed in the U.S.A. MonsterManual™
 
-# Magic
-
-# Tome of
+# Tome of Magic Errata
 
 ### Errata Rule: Primary Sources
 
@@ -14028,9 +13950,7 @@ Insert the following bullet point after the first three on the page.
 
 Tome of Magic Errata
 
-©2006 Wizards of the Coast, Inc., a
-
-# Errata
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 - To speak an area’s truename (using the Lexicon of the Perfected Map), you must succeed on a Truespeak check with a DC equal to 25 + 5 per level of the utterance. If the area is a magical location, increase the DC by an additional 5.
 
@@ -14038,12 +13958,12 @@ Tome of Magic Errata
 
 In the third paragraph of the Monk Abilities description strike the mention of penalties for flurry of blows. The class is intended to grant flurry of blows progression.
 
-3/23/2006 subsidiary of Hasbro, Inc. All rights reserved.
+3/23/2006
 
 ---
 
-[^p137-1]: A shadowcaster can select this feat as one of his path-based
-[^2]: You can gain this feat multiple times, but its effects do not
+[^p137-1]: A shadowcaster can select this feat as one of his path-based bonus feats.
+[^2]: You can gain this feat multiple times, but its effects do not stack. Each time you take the feat, apply it to a new path.
 [^3]: You can gain this feat multiple times. Its effects stack.
 [^p151-1]: See what the subject did a number of minutes into the past equal to your caster level.
 [^star]: Must be cast during the week you make the check. Multiple castings of the same spell don’t stack, but different spells cast during the same week do stack.

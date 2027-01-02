@@ -1,5 +1,3 @@
-# OF MONSTERS
-
 MONSTERS BY TYPE (AND SUBTYPE)
 
 Aberration: aboleth, athach, beholders, carrion crawler, choker, chuul, cloaker, delver, destrachan, drider, ethereal filcher, ettercap, gauth, ghaur, gibbering mouther, grick, mimic, mind flayer, nagas, otyugh, phasm, rust monster, skum, umber hulk, will-o’-wisp.
@@ -6193,7 +6191,7 @@ Displacer beasts speak Common.
 
 Displacer beasts tear at opponents with their tentacles and bite foes that get close.
 
-Displacement (Su): A light-bending glamer continually surrounds a displacer beast, making it difficult to surmise creature’s true location. Any melee or ranged attack directed at it has a 50% miss chance unless the attacker can locate the beast by some means other than sight. A true seeing effect allows the user to see the beast’s position, but see invisibility has no effect.
+Displacement (Su): A light-bending glamer continually surrounds a displacer beast, making it difficult to surmise the creature’s true location. Any melee or ranged attack directed at it has a 50% miss chance unless the attacker can locate the beast by some means other than sight. A true seeing effect allows the user to see the beast’s position, but see invisibility has no effect.
 
 Resistance to Ranged Attacks (Su): A displacer beast has a +2 resistance bonus on saves against any ranged magical attack that specifically targets it (except for ranged touch attacks).
 
@@ -6256,8 +6254,6 @@ Level Adjustment: +4
 This gaunt, gray-skinned humanoid has long, gangly limbs and a bulbous head with large, octopoid eyes. Its face is otherwise blank and featureless.
 
 Displacer beast
-
-the
 
 Doppelgangers are strange beings that are able to take on the shapes of those they encounter. In its natural form, the creature looks more or less humanoid, but slender and frail, with gangly limbs and half-formed features. The flesh is pale and hairless. Its large, bulging eyes are yellow with slitted pupils.
 
@@ -6370,7 +6366,7 @@ Dragon Space/Reach, Attacks, and Damage
 | Huge | 15 ft./10 ft. (15 ft. with bite) | 2d8 |
 | Gargantuan | 20 ft./15 ft. (20 ft. with bite) | 4d6 |
 | Colossal | 30 ft./20 ft. (30 ft. with bite) | 4d8 |
-| *A dragon’s bite<br>dragon’s size.<br>sweep affects a half-circle with a radius of 30 feet (or | attack has reach as if the creature were one | size category |
+| *A dragon’s bite<br>dragon’s size.<br>sweep affects a half-circle with a radius of 30 feet (or | attack has reach as if the creature were one | size category larger. All other attacks are made with the standard reach for the |
 
 40 feet for a Colossal dragon), extending from an intersection on the edge of the dragon’s space in any direction. Creatures within the swept area are affected if they are four or more size categories smaller than the dragon. A tail sweep automatically deals the indicated damage plus 1-1/2 times the dragon’s Strength bonus (round down). Affected creatures can attempt Reflex saves to take half damage (DC equal to that of the dragon’s breath weapon).
 
@@ -6405,7 +6401,7 @@ Frightful Presence (Ex): A young adult or older dragon can unsettle foes with it
 | 1d8 | 1d6 | 1d8 | — | — |
 | 2d6 | 1d8 | 2d6 | 2d8 | — |
 | 2d8 | 2d6 | 2d8 | 4d6 | 2d6 |
-| 4d6<br>larger. All other attacks are made with the standard reach for the | 2d8 | 4d6 | 4d8 | 2d8 |
+| 4d6 | 2d8 | 4d6 | 4d8 | 2d8 |
 
 category are subject to the effect if they have fewer HD than the dragon.
 
@@ -7164,8 +7160,8 @@ Gold Dragon Abilities by Age
 | Ancient | 60 ft., fly 250 ft. (clumsy), | +0 | 40 (–4 size, | +34 natural) Sunburst<br>flat-footed 40 | 15th | 30 |
 |  | swim 60 ft. |  | touch 6, |  |  |  |
 | Wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft | +0 | 39 (–8 size,<br>touch 2, | +37 natural) DR 20/magic<br>flat-footed 39 | 17th | 31 |
-| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, | +40 natural) Foresight<br>flat-footed 42<br>as arcane spells.<br>gem, it and every good creature in a 10-foot radius per age category<br>of the dragon receives a +1 luck bonus on all saving throws and<br>similar rolls, as for a stone of good luck (see the item description,<br>page 267 of the Dungeon Master’s Guide). If the dragon gives an<br>enspelled gem to another creature, only that bearer gets the<br>bonus. The effect lasts 1d3 hours plus 3 hours per age category of<br>the dragon but ends if the gem is destroyed. This ability is the<br>equivalent of a 2nd-level spell. | 19th | 33 |
-| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains |  |  |  |
+| Great wyrm | 60 ft., fly 250 ft. (clumsy),<br>swim 60 ft. | +0 | 42 (–8 size,<br>touch 2, | +40 natural) Foresight<br>flat-footed 42 | 19th | 33 |
+| *Can also cast<br>adult stage, the scales are completely golden. Gold dragons’ faces<br>are bewhiskered and sagacious; as they age, their pupils fade until<br>the eyes resemble pools of molten gold. | cleric spells and those from the | Law, Luck, | and Good domains as arcane spells. |  |  |  |
 
 Gold dragons can live anywhere. Their lairs are secluded and always made of stone, whether caves or castles. These usually have loyal guards: animals appropriate to the terrain, storm giants, or good cloud giants. Giants usually form a mutual defensive agreement with a dragon.
 
@@ -7179,7 +7175,7 @@ Alternate Form (Su): A gold dragon can assume any animal or humanoid form of Med
 
 Water Breathing (Ex): A gold dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged (the cone of fire becomes a cone of superheated steam underwater).
 
-Luck Bonus (Sp): Once per day an adult or older gold dragon can touch a gem, usually one embedded in the dragon’s hide, and enspell it to bring good luck. As long as the dragon carries the
+Luck Bonus (Sp): Once per day an adult or older gold dragon can touch a gem, usually one embedded in the dragon’s hide, and enspell it to bring good luck. As long as the dragon carries the gem, it and every good creature in a 10-foot radius per age category of the dragon receives a +1 luck bonus on all saving throws and similar rolls, as for a stone of good luck (see the item description, page 267 of the Dungeon Master’s Guide). If the dragon gives an enspelled gem to another creature, only that bearer gets the bonus. The effect lasts 1d3 hours plus 3 hours per age category of the dragon but ends if the gem is destroyed. This ability is the equivalent of a 2nd-level spell.
 
 Detect Gems (Sp): An old or older gold dragon can use this ability three times per day. This is a divination effect similar to a detect magic spell, except that it finds only gems. The dragon can scan a 60-degree arc each round: By concentrating for 1 round it knows if there are any gems within the arc; 2 rounds of concentration reveal the exact number of gems; and 3 rounds reveal their exact location, type, and value. This ability is the equivalent of a 2ndlevel spell.
 
@@ -8041,9 +8037,9 @@ only as many creatures trapped inside the whirlwind at one time as will fit insi
 
 The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane.
 
-If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell.
+If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell.
 
-An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it. and has a
+An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.
 
 |  | Earth Elemental, Small<br>Small Elemental | Earth Elemental, Medium<br>Medium Elemental | Earth Elemental, Large<br>Large Elemental |
 | --- | --- | --- | --- |
@@ -27121,7 +27117,7 @@ Level Adjustment and Effective Character Level: To determine the effective chara
 | Fort, Ref, Will | 8 + Int mod per HD |
 | Fort | 2 + Int mod per HD** |
 | Will | 4 + Int mod per HD** |
-| Fort<br>of 1 skill point per Hit Die. | 2 + Int mod per HD** |
+| Fort | 2 + Int mod per HD** |
 
 If you choose to equip a monster with gear, use its ECL as its character level for purposes of determining how much equipment it can purchase. Generally, only monsters with an Advancement entry of “By character class” receive NPC gear; other creatures adding character levels should be treated as monsters of the appropriate CR and assigned treasure, not equipment.
 
@@ -28887,7 +28883,7 @@ Table 7–1: Creature Sizes
 | Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
 | Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
 | Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 – 125 tons | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
-| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more<br>creature made of stone will weigh considerably more. A gaseous creature | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
+| Colossal | –8 | +16 | –16 | 64 ft. or more | 125 tons or more | 30 ft.+ (6 × 6+) | 30 ft.+ (6+) | 20 ft.+ (4+) |
 
 The creature can detect opponents within 30 feet by sense of smell. If the opponent is upwind, the range increases to 60 feet; if downwind, it drops to 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. Overpowering scents, such as skunk musk or troglodyte stench, can be detected at triple normal range.
 
@@ -29114,59 +29110,15 @@ Aasimar (planetouched) . . . 1/2 Animated object, Tiny . . . . . 1/2 Baboon . . 
 
 Animated object, Small. . . . . . 1 Camel . . . . . . . . . . . . . . . . . . . 1 Darkmantle . . . . . . . . . . . . . . . 1 Dog, riding . . . . . . . . . . . . . . . 1 Dwarf, duergar . . . . . . . . . . . . 1 Elemental, Small (any) . . . . . . 1 Elf, drow . . . . . . . . . . . . . . . . . 1 Ghoul . . . . . . . . . . . . . . . . . . . 1 Giant ant, worker . . . . . . . . . . 1 Giant bee . . . . . . . . . . . . . . . . 1 Githyanki. . . . . . . . . . . . . . . . . 1
 
-# CHALLENGE RATINGS
+Shark, Large . . . . . . . . . . . . . . 2 Shocker lizard . . . . . . . . . . . . . 2 Skeleton, owlbear . . . . . . . . . . 2 Skum . . . . . . . . . . . . . . . . . . . 2 Snake, constrictor . . . . . . . . . . 2 Snake, Large viper. . . . . . . . . . 2 Thoqqua . . . . . . . . . . . . . . . . . 2 Triton . . . . . . . . . . . . . . . . . . . 2 Vargouille . . . . . . . . . . . . . . . . 2 Wererat (lycanthrope) . . . . . . . 2 Wolverine . . . . . . . . . . . . . . . . 2 Worg . . . . . . . . . . . . . . . . . . . . 2 Zombie, bugbear . . . . . . . . . . 2
 
-Shark, Large . . . . . . . . . . . . . . 2 Barghest . . . . . . . . . . . . . . . . . 4 Shocker lizard . . . . . . . . . . . . . 2 Bear, brown. . . . . . . . . . . . . . . 4 Skeleton, owlbear . . . . . . . . . . 2 Bear, polar. . . . . . . . . . . . . . . . 4 Skum . . . . . . . . . . . . . . . . . . . 2 Carrion crawler . . . . . . . . . . . . 4 Snake, constrictor . . . . . . . . . . 2 Celestial lion . . . . . . . . . . . . . . 4 Snake, Large viper. . . . . . . . . . 2 Crocodile, giant. . . . . . . . . . . . 4 Thoqqua . . . . . . . . . . . . . . . . . 2 Dire boar. . . . . . . . . . . . . . . . . 4 Triton . . . . . . . . . . . . . . . . . . . 2 Dire wolverine. . . . . . . . . . . . . 4 Vargouille . . . . . . . . . . . . . . . . 2 Displacer beast . . . . . . . . . . . . 4 Wererat (lycanthrope) . . . . . . . 2 Gargoyle . . . . . . . . . . . . . . . . . 4 Wolverine . . . . . . . . . . . . . . . . 2 Giant stag beetle. . . . . . . . . . . 4 Worg . . . . . . . . . . . . . . . . . . . . 2 Gray ooze . . . . . . . . . . . . . . . . 4 Zombie, bugbear . . . . . . . . . . 2 Griffon . . . . . . . . . . . . . . . . . . 4 Harpy . . . . . . . . . . . . . . . . . . . 4 Allip . . . . . . . . . . . . . . . . . . . . 3
+Allip . . . . . . . . . . . . . . . . . . . . 3 Animated object, Large. . . . . . 3 Ankheg . . . . . . . . . . . . . . . . . . 3 Arrowhawk, juvenile . . . . . . . . 3 Assassin vine . . . . . . . . . . . . . 3 Centaur . . . . . . . . . . . . . . . . . . 3 Cockatrice . . . . . . . . . . . . . . . . 3 Deinonychus (dinosaur) . . . . . 3 Derro . . . . . . . . . . . . . . . . . . . 3 Dire ape . . . . . . . . . . . . . . . . . 3 Dire wolf . . . . . . . . . . . . . . . . . 3 Doppelganger . . . . . . . . . . . . . 3 Dryad . . . . . . . . . . . . . . . . . . . 3 Eagle, giant . . . . . . . . . . . . . . . 3 Elemental, Medium (any) . . . . 3 Ethereal filcher . . . . . . . . . . . . 3 Ethereal marauder . . . . . . . . . 3 Ettercap. . . . . . . . . . . . . . . . . . 3 Formian, warrior . . . . . . . . . . . 3 Gelatinous cube (ooze) . . . . . 3 Ghast . . . . . . . . . . . . . . . . . . . 3 Giant praying mantis . . . . . . . 3 Giant wasp . . . . . . . . . . . . . . . 3 Grick . . . . . . . . . . . . . . . . . . . . 3 Hell hound . . . . . . . . . . . . . . . 3 Howler . . . . . . . . . . . . . . . . . . 3 Lion. . . . . . . . . . . . . . . . . . . . . 3 Locust swarm . . . . . . . . . . . . . 3 Magmin . . . . . . . . . . . . . . . . . 3 Mephit (any). . . . . . . . . . . . . . 3 Monstrous scorpion, Large. . . 3 Ogre . . . . . . . . . . . . . . . . . . . . 3 Ogre, merrow . . . . . . . . . . . . . 3 Owl, giant . . . . . . . . . . . . . . . . 3 Pegasus . . . . . . . . . . . . . . . . . 3 Phantom fungus . . . . . . . . . . . 3 Rust monster . . . . . . . . . . . . . 3 Salamander, flamebrother. . . . 3 Shadow . . . . . . . . . . . . . . . . . . 3 Skeleton, troll . . . . . . . . . . . . . 3 Snake, Huge viper. . . . . . . . . . 3 Tojanida, juvenile . . . . . . . . . . 3 Unicorn. . . . . . . . . . . . . . . . . . 3 Violet fungus. . . . . . . . . . . . . . 3 Werewolf (lycanthrope). . . . . . 3 Wight . . . . . . . . . . . . . . . . . . . 3 Xorn, minor . . . . . . . . . . . . . . 3 Yeth hound . . . . . . . . . . . . . . . 3 Yuan-ti, pureblood . . . . . . . . . 3 Zombie, ogre . . . . . . . . . . . . . 3
 
-Hydra, five-headed . . . . . . . . . 4 Animated object, Large. . . . . . 3
+Aranea. . . . . . . . . . . . . . . . . . . 4 Archon, hound . . . . . . . . . . . . 4
 
-Janni (genie) . . . . . . . . . . . . . . 4 Ankheg . . . . . . . . . . . . . . . . . . 3
+# BY CHALLENGE RATINGS
 
-Mimic . . . . . . . . . . . . . . . . . . . 4 Arrowhawk, juvenile . . . . . . . . 3
-
-Minotaur. . . . . . . . . . . . . . . . . 4 Assassin vine . . . . . . . . . . . . . 3
-
-Otyugh . . . . . . . . . . . . . . . . . . 4 Centaur . . . . . . . . . . . . . . . . . . 3
-
-Owlbear . . . . . . . . . . . . . . . . . 4 Cockatrice . . . . . . . . . . . . . . . . 3
-
-Pixie (sprite) . . . . . . . . . . . . . . 4 Deinonychus (dinosaur) . . . . . 3
-
-Rhinoceros . . . . . . . . . . . . . . . 4 Derro . . . . . . . . . . . . . . . . . . . 3
-
-Sea cat . . . . . . . . . . . . . . . . . . 4 Dire ape . . . . . . . . . . . . . . . . . 3
-
-Sea hag . . . . . . . . . . . . . . . . . . 4 Dire wolf . . . . . . . . . . . . . . . . . 3
-
-Shark, Huge . . . . . . . . . . . . . . 4 Doppelganger . . . . . . . . . . . . . 3
-
-Skeleton, chimera . . . . . . . . . . 4 Dryad . . . . . . . . . . . . . . . . . . . 3
-
-Swarm, Centipede. . . . . . . . . . 4 Eagle, giant . . . . . . . . . . . . . . . 3
-
-Tiger . . . . . . . . . . . . . . . . . . . . 4 Elemental, Medium (any) . . . . 3
-
-Vampire spawn . . . . . . . . . . . . 4 Ethereal filcher . . . . . . . . . . . . 3
-
-Wereboar (lycanthrope) . . . . . 4 Ethereal marauder . . . . . . . . . 3
-
-Zombie, minotaur. . . . . . . . . . 4 Ettercap. . . . . . . . . . . . . . . . . . 3
-
-Zombie, wyvern . . . . . . . . . . . 4 Formian, warrior . . . . . . . . . . . 3 Gelatinous cube (ooze) . . . . . 3 Achaierai . . . . . . . . . . . . . . . . . 5 Ghast . . . . . . . . . . . . . . . . . . . 3 Animated object, Huge. . . . . . 5 Giant praying mantis . . . . . . . 3 Arrowhawk, adult . . . . . . . . . . 5 Giant wasp . . . . . . . . . . . . . . . 3 Barghest, greater. . . . . . . . . . . 5 Grick . . . . . . . . . . . . . . . . . . . . 3 Basilisk . . . . . . . . . . . . . . . . . . 5 Hell hound . . . . . . . . . . . . . . . 3 Bearded devil (barbazu) . . . . . 5 Howler . . . . . . . . . . . . . . . . . . 3 Cloaker . . . . . . . . . . . . . . . . . . 5 Lion. . . . . . . . . . . . . . . . . . . . . 3 Dire lion . . . . . . . . . . . . . . . . . 5 Locust swarm . . . . . . . . . . . . . 3 Djinni (genie) . . . . . . . . . . . . . 5 Magmin . . . . . . . . . . . . . . . . . 3 Elemental, Large (any) . . . . . . 5 Mephit (any). . . . . . . . . . . . . . 3 Gibbering mouther . . . . . . . . . 5 Monstrous scorpion, Large. . . 3 Green hag . . . . . . . . . . . . . . . . 5 Ogre . . . . . . . . . . . . . . . . . . . . 3 Hieracosphinx. . . . . . . . . . . . . 5 Ogre, merrow . . . . . . . . . . . . . 3 Hydra, six-headed . . . . . . . . . . 5 Owl, giant . . . . . . . . . . . . . . . . 3 Manticore . . . . . . . . . . . . . . . . 5 Pegasus . . . . . . . . . . . . . . . . . 3 Monstrous spider, Huge. . . . . 5 Phantom fungus . . . . . . . . . . . 3 Mummy . . . . . . . . . . . . . . . . . 5 Rust monster . . . . . . . . . . . . . 3 Nightmare . . . . . . . . . . . . . . . 5 Salamander, flamebrother. . . . 3 Ochre jelly (ooze) . . . . . . . . . . 5 Shadow . . . . . . . . . . . . . . . . . . 3 Orca . . . . . . . . . . . . . . . . . . . . 5 Skeleton, troll . . . . . . . . . . . . . 3 Phase spider . . . . . . . . . . . . . . 5 Snake, Huge viper. . . . . . . . . . 3 Rast. . . . . . . . . . . . . . . . . . . . . 5 Tojanida, juvenile . . . . . . . . . . 3 Ravid. . . . . . . . . . . . . . . . . . . . 5 Unicorn. . . . . . . . . . . . . . . . . . 3 Shadow mastiff . . . . . . . . . . . . 5 Violet fungus. . . . . . . . . . . . . . 3 Skeleton, ettin. . . . . . . . . . . . . 5 Werewolf (lycanthrope). . . . . . 3 Snake, giant constrictor . . . . . 5 Wight . . . . . . . . . . . . . . . . . . . 3 Spider eater. . . . . . . . . . . . . . . 5 Xorn, minor . . . . . . . . . . . . . . 3 Pixie (with Otto’s Irresistible Yeth hound . . . . . . . . . . . . . . . 3 Dance) (sprite) . . . . . . . . . . . 5 Yuan-ti, pureblood . . . . . . . . . 3 Tojanida, adult . . . . . . . . . . . . 5 Zombie, ogre . . . . . . . . . . . . . 3 Troll. . . . . . . . . . . . . . . . . . . . . 5 Troll, scrag . . . . . . . . . . . . . . . 5 Aranea. . . . . . . . . . . . . . . . . . . 4
-
-Werebear (lycanthrope). . . . . . 5 Archon, hound . . . . . . . . . . . . 4
-
-# BY
-
-Githzerai . . . . . . . . . . . . . . . . . 1 Gnoll. . . . . . . . . . . . . . . . . . . . 1 Gnome, svirfneblin . . . . . . . . . 1 Grig (sprite) . . . . . . . . . . . . . . 1 Grimlock . . . . . . . . . . . . . . . . . 1 Homunculus. . . . . . . . . . . . . . 1 Horse, heavy. . . . . . . . . . . . . . 1 Horse, light. . . . . . . . . . . . . . . 1 Horse, light war . . . . . . . . . . . 1 Hyena . . . . . . . . . . . . . . . . . . . 1 Krenshar . . . . . . . . . . . . . . . . . 1 Lemure (devil) . . . . . . . . . . . . 1 Lizardfolk . . . . . . . . . . . . . . . . 1 Manta ray . . . . . . . . . . . . . . . . 1 Monstrous centipede,
-
-Large . . . . . . . . . . . . . . . . . 1 Monstrous scorpion,
-
-Medium . . . . . . . . . . . . . . . 1 Monstrous spider,
-
-Medium . . . . . . . . . . . . . . . 1 Mule . . . . . . . . . . . . . . . . . . . . 1 Nixie (sprite). . . . . . . . . . . . . . 1 Octopus . . . . . . . . . . . . . . . . . 1 Pseudodragon. . . . . . . . . . . . . 1 Shark, Medium . . . . . . . . . . . . 1 Shrieker (fungus) . . . . . . . . . . 1 Skeleton, wolf . . . . . . . . . . . . . 1 Snake, Medium viper . . . . . . . 1 Spider swarm . . . . . . . . . . . . . 1 Squid . . . . . . . . . . . . . . . . . . . 1 Troglodyte . . . . . . . . . . . . . . . . 1 Wolf . . . . . . . . . . . . . . . . . . . . 1 Zombie, troglodyte . . . . . . . . . 1
-
-Animated object, Medium . . . 2 Ape . . . . . . . . . . . . . . . . . . . . . 2 Archon, lantern . . . . . . . . . . . . 2 Azer . . . . . . . . . . . . . . . . . . . . 2 Bat swarm. . . . . . . . . . . . . . . . 2 Bear, black. . . . . . . . . . . . . . . . 2 Bison. . . . . . . . . . . . . . . . . . . . 2 Blink dog. . . . . . . . . . . . . . . . . 2 Boar . . . . . . . . . . . . . . . . . . . . 2 Bugbear . . . . . . . . . . . . . . . . . 2 Cheetah. . . . . . . . . . . . . . . . . . 2 Choker . . . . . . . . . . . . . . . . . . 2 Crocodile. . . . . . . . . . . . . . . . . 2 Devil, imp . . . . . . . . . . . . . . . . 2 Dire badger. . . . . . . . . . . . . . . 2 Dire bat. . . . . . . . . . . . . . . . . . 2 Dire weasel . . . . . . . . . . . . . . . 2 Dretch (demon) . . . . . . . . . . . 2 Giant ant, queen . . . . . . . . . . . 2 Giant ant, soldier . . . . . . . . . . 2 Giant bombardier beetle. . . . . 2 Hippogriff . . . . . . . . . . . . . . . . 2 Horse, heavy war . . . . . . . . . . 2 Kuo-toa . . . . . . . . . . . . . . . . . . 2 Leopard. . . . . . . . . . . . . . . . . . 2 Lizard, monitor . . . . . . . . . . . . 2 Monstrous centipede, Huge . . 2 Monstrous spider, Large. . . . . 2 Quasit (demon) . . . . . . . . . . . 2 Rat swarm. . . . . . . . . . . . . . . . 2 Sahuagin. . . . . . . . . . . . . . . . . 2 Satyr . . . . . . . . . . . . . . . . . . . . 2
+Barghest . . . . . . . . . . . . . . . . . 4 Githzerai . . . . . . . . . . . . . . . . . 1 Bear, brown. . . . . . . . . . . . . . . 4 Gnoll. . . . . . . . . . . . . . . . . . . . 1 Bear, polar. . . . . . . . . . . . . . . . 4 Gnome, svirfneblin . . . . . . . . . 1 Carrion crawler . . . . . . . . . . . . 4 Grig (sprite) . . . . . . . . . . . . . . 1 Celestial lion . . . . . . . . . . . . . . 4 Grimlock . . . . . . . . . . . . . . . . . 1 Crocodile, giant. . . . . . . . . . . . 4 Homunculus. . . . . . . . . . . . . . 1 Dire boar. . . . . . . . . . . . . . . . . 4 Horse, heavy. . . . . . . . . . . . . . 1 Dire wolverine. . . . . . . . . . . . . 4 Horse, light. . . . . . . . . . . . . . . 1 Displacer beast . . . . . . . . . . . . 4 Horse, light war . . . . . . . . . . . 1 Gargoyle . . . . . . . . . . . . . . . . . 4 Hyena . . . . . . . . . . . . . . . . . . . 1 Giant stag beetle. . . . . . . . . . . 4 Krenshar . . . . . . . . . . . . . . . . . 1 Gray ooze . . . . . . . . . . . . . . . . 4 Lemure (devil) . . . . . . . . . . . . 1 Griffon . . . . . . . . . . . . . . . . . . 4 Lizardfolk . . . . . . . . . . . . . . . . 1 Harpy . . . . . . . . . . . . . . . . . . . 4 Manta ray . . . . . . . . . . . . . . . . 1 Hydra, five-headed . . . . . . . . . 4 Monstrous centipede, Janni (genie) . . . . . . . . . . . . . . 4 Large . . . . . . . . . . . . . . . . . 1 Mimic . . . . . . . . . . . . . . . . . . . 4 Monstrous scorpion, Minotaur. . . . . . . . . . . . . . . . . 4 Medium . . . . . . . . . . . . . . . 1 Otyugh . . . . . . . . . . . . . . . . . . 4 Monstrous spider, Owlbear . . . . . . . . . . . . . . . . . 4 Medium . . . . . . . . . . . . . . . 1 Pixie (sprite) . . . . . . . . . . . . . . 4 Mule . . . . . . . . . . . . . . . . . . . . 1 Rhinoceros . . . . . . . . . . . . . . . 4 Nixie (sprite). . . . . . . . . . . . . . 1 Sea cat . . . . . . . . . . . . . . . . . . 4 Octopus . . . . . . . . . . . . . . . . . 1 Sea hag . . . . . . . . . . . . . . . . . . 4 Pseudodragon. . . . . . . . . . . . . 1 Shark, Huge . . . . . . . . . . . . . . 4 Shark, Medium . . . . . . . . . . . . 1 Skeleton, chimera . . . . . . . . . . 4 Shrieker (fungus) . . . . . . . . . . 1 Swarm, Centipede. . . . . . . . . . 4 Skeleton, wolf . . . . . . . . . . . . . 1 Tiger . . . . . . . . . . . . . . . . . . . . 4 Snake, Medium viper . . . . . . . 1 Vampire spawn . . . . . . . . . . . . 4 Spider swarm . . . . . . . . . . . . . 1 Wereboar (lycanthrope) . . . . . 4 Squid . . . . . . . . . . . . . . . . . . . 1 Zombie, minotaur. . . . . . . . . . 4 Troglodyte . . . . . . . . . . . . . . . . 1 Zombie, wyvern . . . . . . . . . . . 4 Wolf . . . . . . . . . . . . . . . . . . . . 1 Zombie, troglodyte . . . . . . . . . 1 Achaierai . . . . . . . . . . . . . . . . . 5 Animated object, Huge. . . . . . 5 Animated object, Medium . . . 2 Arrowhawk, adult . . . . . . . . . . 5 Ape . . . . . . . . . . . . . . . . . . . . . 2 Barghest, greater. . . . . . . . . . . 5 Archon, lantern . . . . . . . . . . . . 2 Basilisk . . . . . . . . . . . . . . . . . . 5 Azer . . . . . . . . . . . . . . . . . . . . 2 Bearded devil (barbazu) . . . . . 5 Bat swarm. . . . . . . . . . . . . . . . 2 Cloaker . . . . . . . . . . . . . . . . . . 5 Bear, black. . . . . . . . . . . . . . . . 2 Dire lion . . . . . . . . . . . . . . . . . 5 Bison. . . . . . . . . . . . . . . . . . . . 2 Djinni (genie) . . . . . . . . . . . . . 5 Blink dog. . . . . . . . . . . . . . . . . 2 Elemental, Large (any) . . . . . . 5 Boar . . . . . . . . . . . . . . . . . . . . 2 Gibbering mouther . . . . . . . . . 5 Bugbear . . . . . . . . . . . . . . . . . 2 Green hag . . . . . . . . . . . . . . . . 5 Cheetah. . . . . . . . . . . . . . . . . . 2 Hieracosphinx. . . . . . . . . . . . . 5 Choker . . . . . . . . . . . . . . . . . . 2 Hydra, six-headed . . . . . . . . . . 5 Crocodile. . . . . . . . . . . . . . . . . 2 Manticore . . . . . . . . . . . . . . . . 5 Devil, imp . . . . . . . . . . . . . . . . 2 Monstrous spider, Huge. . . . . 5 Dire badger. . . . . . . . . . . . . . . 2 Mummy . . . . . . . . . . . . . . . . . 5 Dire bat. . . . . . . . . . . . . . . . . . 2 Nightmare . . . . . . . . . . . . . . . 5 Dire weasel . . . . . . . . . . . . . . . 2 Ochre jelly (ooze) . . . . . . . . . . 5 Dretch (demon) . . . . . . . . . . . 2 Orca . . . . . . . . . . . . . . . . . . . . 5 Giant ant, queen . . . . . . . . . . . 2 Phase spider . . . . . . . . . . . . . . 5 Giant ant, soldier . . . . . . . . . . 2 Rast. . . . . . . . . . . . . . . . . . . . . 5 Giant bombardier beetle. . . . . 2 Ravid. . . . . . . . . . . . . . . . . . . . 5 Hippogriff . . . . . . . . . . . . . . . . 2 Shadow mastiff . . . . . . . . . . . . 5 Horse, heavy war . . . . . . . . . . 2 Skeleton, ettin. . . . . . . . . . . . . 5 Kuo-toa . . . . . . . . . . . . . . . . . . 2 Snake, giant constrictor . . . . . 5 Leopard. . . . . . . . . . . . . . . . . . 2 Spider eater. . . . . . . . . . . . . . . 5 Lizard, monitor . . . . . . . . . . . . 2 Pixie (with Otto’s Irresistible Monstrous centipede, Huge . . 2 Dance) (sprite) . . . . . . . . . . . 5 Monstrous spider, Large. . . . . 2 Tojanida, adult . . . . . . . . . . . . 5 Quasit (demon) . . . . . . . . . . . 2 Troll. . . . . . . . . . . . . . . . . . . . . 5 Rat swarm. . . . . . . . . . . . . . . . 2 Troll, scrag . . . . . . . . . . . . . . . 5 Sahuagin. . . . . . . . . . . . . . . . . 2 Werebear (lycanthrope). . . . . . 5 Satyr . . . . . . . . . . . . . . . . . . . . 2
 
 Weretiger (lycanthrope) . . . . . 5 Winter wolf . . . . . . . . . . . . . . . 5 Wraith . . . . . . . . . . . . . . . . . . . 5 Yuan-ti, halfblood . . . . . . . . . . 5 Zombie, umber hulk . . . . . . . . 5
 
@@ -29567,7 +29519,7 @@ Make the following changes. Delete the second sentence of the entry. Add the fol
 
 Monster Manual v.3.5 Errata
 
-©2006 Wizards of the Coast, Inc., a
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 —Any gear worn or carried by the creature that can’t be worn or carried in its new form instead falls to the ground in its space. If the creature changes size, any gear it wears or carries that can be worn or carried in its new form changes size to match the new size. (Nonhumanoid-shaped creatures can’t wear armor designed for humanoid-shaped creatures, and viceversa.) Gear returns to normal size if dropped.
 
@@ -29615,7 +29567,7 @@ Monster Manual, page 45 Remove “polymorph (self only)” from spell-like abili
 
 Monster Manual, page 46 Replace the text for Alternate Form with the following text:
 
-2/17/06 Page 2 subsidiary of Hasbro, Inc. All rights reserved.
+2/17/06 Page 2
 
 Alternate Form (Su): A quasit can assume another form at will as a standard action. Each quasit can assume one or two forms from the following list: bat, Small or Medium monstrous centipede, toad, and wolf.
 
@@ -29689,7 +29641,7 @@ Armor Class: 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15
 
 Monster Manual v.3.5 Errata
 
-©2006 Wizards of the Coast, Inc., a
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 Base Attack/Grapple: +6/+15
 
@@ -29763,7 +29715,7 @@ Change Shape (Su): An efreeti can assume the form of any Small, Medium, or Large
 
 Monster Manual, page 126
 
-2/17/06 Page 3 subsidiary of Hasbro, Inc. All rights reserved.
+2/17/06 Page 3
 
 The engulf ability needs additional clarification. Replace it with the following information.
 
@@ -29803,7 +29755,7 @@ Monster Manual, page 176 and 178 Replace the first sentence of the Alternate For
 
 Monster Manual v.3.5 Errata
 
-©2006 Wizards of the Coast, Inc., a
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 ### Mephit, Magma
 
@@ -29863,7 +29815,7 @@ Feats: —
 
 Environment: Underground
 
-2/17/06 Page 4 subsidiary of Hasbro, Inc. All rights reserved.
+2/17/06 Page 4
 
 Organization: Solitary
 
@@ -29913,13 +29865,13 @@ Some creature entries, such as aquatic elves and kobolds, make reference to deit
 
 Monster Manual v.3.5 Errata
 
-©2006 Wizards of the Coast, Inc., a
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 ### Favored Weapon
 
 Annam (giants): unarmed attack Blibdoolpoolp (kuo-toa): pincer staff Callarduran Smoothhands (svirfneblin): battleaxe Deep Sashelas (aquatic elves): trident Diirinka (derro): dagger Eadro (locathahs, merfolk): shortspear Grolantor (hill giants, ettins, ogres): club Hiatea (giants, especially females): shortspear Hruggek (bugbears): morningstar Iallanis (good giants): unarmed attack Iuz: greatsword Kaelthiere (evil fire creatures): spear Kurtulmak (kobolds): spear Laduguer (duergar): warhammer Laogzed (troglodytes): javelin Lolth (driders, drow): whip Maglubiyet (goblins, hobgoblins): battleaxe Memnor (evil cloud giants): morningstar Merrshaulk (yuan-ti): longsword Panzuriel (evil sea creatures): quarterstaff Sekolah (sahuagin): trident Semuanya (lizardfolk): greatclub Sixin (xill): short sword Skerrit (centaurs): shortspear Skoraeus Stonebones (stone giants): warhammer Stronmaus (storm and cloud giants): warhammer Surtr (fire giants): greatsword Thrym (frost giants): greataxe Vaprak (ogres): greatclub
 
-2/17/06 Page 5 subsidiary of Hasbro, Inc. All rights reserved.
+2/17/06 Page 5
 
 ## Table A–1: Monstrous Deities
 
@@ -29949,21 +29901,19 @@ Annam (giants): unarmed attack Blibdoolpoolp (kuo-toa): pincer staff Callarduran
 
 ### Monster Manual v.3.5 Errata
 
-©2006 Wizards
+©2006 Wizards of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 ### 2/17/06 Page 6
-
-of the Coast, Inc., a subsidiary of Hasbro, Inc. All rights reserved.
 
 ---
 
 [^p69-star]: A line is always 5 feet high and 5 feet wide. **A cone is as high and wide as its length.
 [^p83-star]: Can also cast cleric spells and those from the Chaos, Earth, and Trickery domains as arcane spells.
 [^p87-star]: Can also cast cleric spells and those from the Air, Good, Law, and Sun domains as arcane spells.
-[^p290-star]: As long as a creature has an Intelligence of at least 1, it gains a minimum
+[^p290-star]: As long as a creature has an Intelligence of at least 1, it gains a minimum of 1 skill point per Hit Die.
 [^p290-starstar]: Creatures with an Intelligence score of “—” gain no skill points or feats.
 [^p291-star]: Repeat the adjustment if the creature moves up more than one size category. For example, if a Medium creature with two claw attacks dealing 1d4 points of damage each advances from Medium to Huge, the damage dealt by each of its claw attacks increases to 1d8.
 [^p301-star]: Mindless creatures receive no skill points or feats.
 [^p301-starstar]: Or by character class.
 [^p303-star]: For game purposes, the full moon lasts three days every month.
-[^p314-star]: Biped’s height, quadruped’s body length (nose to base of tail). **Assumes that the creature is roughly as dense as a regular animal. A will weigh much less.
+[^p314-star]: Biped’s height, quadruped’s body length (nose to base of tail). **Assumes that the creature is roughly as dense as a regular animal. A creature made of stone will weigh considerably more. A gaseous creature will weigh much less.

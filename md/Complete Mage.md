@@ -268,7 +268,7 @@ You see conspiracies everywhere, perhaps even where none exist.
 
 Prohibited Schools: As a diviner, you only need to select one prohibited school of magic. Necromancy holds little interest for you, since the dead keep few secrets. Abjuration represents your philosophical shadow, but you crave proficiency with the same spells that obscure your efforts. You are indifferent about giving up the school of illusion, since diviners see the potential in deceiving scrying sensors rather than blocking them
 
-An enchanter favors (which proclaims that something is be ostentatious ing hidden).
+An enchanter favors subtlety over (which proclaims that something is be ostentatious ing hidden).
 
 ## ENCHANTMENT
 
@@ -290,7 +290,7 @@ You avoid flaunting your power but carry yourself with a quiet confidence.
 
 You love conflict in all its forms and sow the seeds of chaos whenever possible.
 
-Prohibited Schools: As an enchanter, giving up the school of necromancy is almost a foregone conclusion, since you lack the ability to affect undead minds. Evocation serves a purpose when you are subtlety over displays actively engaged in magical battles, but enchanters would just as soon ensnare an evoker to do such work for them. Although conjuration offers legions of summoned creatures, enchanters prefer to manipulate their own pawns.
+Prohibited Schools: As an enchanter, giving up the school of necromancy is almost a foregone conclusion, since you lack the ability to affect undead minds. Evocation serves a purpose when you are displays actively engaged in magical battles, but enchanters would just as soon ensnare an evoker to do such work for them. Although conjuration offers legions of summoned creatures, enchanters prefer to manipulate their own pawns.
 
 ## EVOCATION
 
@@ -350,23 +350,7 @@ Necromancy spells hold dominion over life and death. Their effects can drain the
 
 Specialists in this school call themselves necromancers, and they subscribe to the philosophy of waste not, want not. Detractors of the school condemn necromancers' practices as abhorrent and disrespectful to the dead, but necromancers defend their art on the premise that the dead care very little for their bodies, especially if they can be put to good use. Controlling such bodies, however, is secondary to controlling life.
 
-To a necromancer, magic is based on the idea that life is an essential element in the universe one that can be controlled and manipulated just as matter and energy can be. Necromancers believe that they hold the reins of life by surrounding themselves with undead creatures. People who challenge the necessity of this school claim that necromancy weakens the barriers between the dead and living realms, causing the two to encroach upon one Undead are at the
-
-Prohibited Schools: As a necromancer, you are inclined to make illusion one of your prohibited schools, valuing permanent spell effects over mental tricks that can be disbelieved away. Conjuration largely serves a redundant purpose to necromancers, who call upon legions of undead to serve their needs rather than summoned monsters. Enchantment is also a good choice for a prohibited school, since necromancers rarely have any need for living servants.
-
-## TRANSMUTATION
-
-A transmutation spell modifies energy and matter. The effect could alter a creature's shape, boost mental or physical qualities, or change the way something interacts with the world.
-
-Specialists in this school call themselves transmuters, and they subscribe to the philosophy that if life gives you an orange, make lemonade.
-
-Adversaries of the transmutation school claim that only gods have the right to change creation, but transmuters feel that if something can be retasked to serve a more meaningful purpose, the amount of change is irrelevant. They claim that any hurdle, no matter how daunting, can be solved by changing it into something harmless.
-
-Transmuters attribute the strength and variety of their spells to a belief that all things in the universe must inevitably change into something else. They merely accelerate that ongoing evolutionary momentum to suit their needs. Those who deride this theory as romantic nonsense claim instead beck and call of a that transmutation places an unnecessary
-
-necromancer
-
-powerful another more each day.
+To a necromancer, magic is based on the idea that life is an essential element in the universe one that can be controlled and manipulated just as matter and energy can be. Necromancers believe that they hold the reins of life by surrounding themselves with undead creatures. People who challenge the necessity of this school claim that necromancy weakens the barriers between the dead and living realms, causing the two to encroach upon one Undead are at the powerful necromancer another more each day.
 
 Philosophically, necromancy is opposed to the school of enchantment, which claims supremacy over the mind.
 
@@ -382,7 +366,17 @@ You are obsessed with your own mortality and crave immunity from death.
 
 You brood instead of discussing or sharing your thoughts.
 
-strain on the universe, because as objects are continually modified, new and unpredictable aberrations begin to take form of their own accord.
+Prohibited Schools: As a necromancer, you are inclined to make illusion one of your prohibited schools, valuing permanent spell effects over mental tricks that can be disbelieved away. Conjuration largely serves a redundant purpose to necromancers, who call upon legions of undead to serve their needs rather than summoned monsters. Enchantment is also a good choice for a prohibited school, since necromancers rarely have any need for living servants.
+
+## TRANSMUTATION
+
+A transmutation spell modifies energy and matter. The effect could alter a creature's shape, boost mental or physical qualities, or change the way something interacts with the world.
+
+Specialists in this school call themselves transmuters, and they subscribe to the philosophy that if life gives you an orange, make lemonade.
+
+Adversaries of the transmutation school claim that only gods have the right to change creation, but transmuters feel that if something can be retasked to serve a more meaningful purpose, the amount of change is irrelevant. They claim that any hurdle, no matter how daunting, can be solved by changing it into something harmless.
+
+Transmuters attribute the strength and variety of their spells to a belief that all things in the universe must inevitably change into something else. They merely accelerate that ongoing evolutionary momentum to suit their needs. Those who deride this theory as romantic nonsense claim instead beck and call of a that transmutation places an unnecessary strain on the universe, because as objects are continually modified, new and unpredictable aberrations begin to take form of their own accord.
 
 Philosophically, transmutation is opposed to the school of conjuration. Rather than working with existing materials, conjuration creates or summons new materials. Evocation is similar in this regard, in that both schools create effects instead of modifying what is on hand. Necromancy and transmutation are complementary schools, since both share the same view of using whatever is available. Whether alive, dead, or inanimate, the raw materials can be altered to become something more.
 
@@ -548,7 +542,7 @@ Weaknesses: Any intelligent opponent who sees how much controllers rely on their
 
 Best Classes: Wizards (particularly enchanters) and wu jen (Complete Arcane) enjoy a wide variety of controlling spells, limited only by the acquisition of spells for their spellbook. Sorcerers fit the egomaniacal controller archetype best of all, with the addition of a high Charisma score
 
-Controllers have little to compel obedience by their or its has bardic tendencies, the sublime chord (Complete Arcane) providesspellchoicesthatadvanceupto9thlevel,withselections from both the bard and sorcerer/wizard lists.
+Controllers have little respect for life to compel obedience by their or its has bardic tendencies, the sublime chord (Complete Arcane) providesspellchoicesthatadvanceupto9thlevel,withselections from both the bard and sorcerer/wizard lists.
 
 Best Feats: These feats help augment a controller in her chosen role and are strongly recommended.
 
@@ -560,7 +554,7 @@ Silent Spell/Still Spell: With the help of these metamagic feats, you can cast c
 
 Spell Focus (enchantment): Since you rely heavily on mind-affecting spells that either work or don't work, your paramount concern is making these spells extremely difficult to resist. Greater Spell Focus (enchantment) should definitely be in your repertoire as well.
 
-Spell Penetration: Enslaving or affecting a creature with spell resistance is not easy, but unquestionably worth the effort. Even Greater Spell Penetration is worth the investment for a controller. respect for life
+Spell Penetration: Enslaving or affecting a creature with spell resistance is not easy, but unquestionably worth the effort. Even Greater Spell Penetration is worth the investment for a controller.
 
 Feats to Avoid: Although these feats
 
@@ -872,7 +866,7 @@ Strengths: A strategist who controls the battlefield controls the battle. When h
 
 Weaknesses: Strategists can be easily victimized by their own tricks. The more they train to augment their spellcasting abilities, the increasingly more vulnerable they become to their own spells. Knowing this about themselves, wise strategists plan contingencies for such occurrences, either with additional spells that cancel out magical effects or with fallback positions from which to rally the party and mount an offensive again.
 
-Strategists literacy
+Strategists literacy change the nature of reality
 
 Best Classes: Wizards (particularly conjurers and illusionists) excel at concocting clever plans that specifically incorporate their prepared spells, allowing them to take to the role of strategist with remarkable ease. The beguiler (Player's Handbook II) has many spells useful to the strategist and shares the warmage's advantage of always having access to any known spell. With the right choice of invocations, warlocks (Complete Arcane) can become very effective strategists as well, and they never worry about running out of spells. Wu jen (Complete Arcane) are reasonably well suited for the role of strategist, but they lack some of the more useful spells that wizards have on their spell lists.
 
@@ -885,8 +879,6 @@ Fortify Spell (Complete Arcane): Although many of your spells cannot be resisted
 Sculpt Spell (Complete Arcane): This feat allows you to alter the area of any spell and even permits you to create four isolated 10-foot cubes anywhere within range of your spell, giving you the rare freedom to cast area spells into melee combat without endangering party members.
 
 Transdimensional Spell (Complete Arcane): Nothing's more frustrating than watching an incorporeal creature float right through your web spell, but this feat solves that problem.
-
-change the nature of reality
 
 Widen Spell: When you want to target a large expanse of enemies with a damaging area spell (and your allies have safely retreated off the battlefield), this feat is ideal for cutting down the maximum number of enemies.
 
@@ -952,7 +944,7 @@ Personality: Every summoner knows that the creatures he summons don't really die
 
 Strengths: Regardless of how powerful a summoned creature might be in relation to a given opponent, as long as that creature harries your enemy for 2 or 3 rounds, it has served its purpose admirably. Although summoning creatures that have the strength and power to defeat your enemies is preferable, their real purpose is to keep the enemy occupied while you and your party bring even more offensive power to bear. (In this way, a summoner functions much like a strategist, described above.) Summoned creatures can also cover a strategic retreat or create a distraction so that an injured companion can be helped. A summoned creature might even become a reserve of hit points with the help of a vamipiric touch
 
-Summoners have a spell. creatures
+Summoners have a supreme will that spell. creatures
 
 Best Prestige Classes: For a summoner willing to contact the Far Realms to augment his power, the alienist prestige class (Complete Arcane) has much to offer. Not only does the familiar of a summoner continue to progress in this prestige class, but the character doesn't miss out on a single spellcast¬ ing level. The compromise, however, is that the summoner becomes more and more detached from reality as he accrues penalties to specific Charisma skills. For a saner approach to summoning, consider the thaumaturgist prestige class, which eventually results in gaining an extraplanar companion as a cohort.
 
@@ -962,7 +954,7 @@ Augment Summoning: This is a feat tailor-made for summoners that significantly s
 
 Extend Spell: A standard feat that doubles the duration of your summoning spells, binding them to your service for twice as long. Sudden Extend (Complete Arcane) might be even more useful, though it forces the tough decision of when to use it.
 
-Improved Familiar (Dungeon Master's Guide): As a summoner, you can't surround yourself with enough powerful creatures to keep your opponents occupied while you lambast them with offensive spells. The hardier you can make your familiar, the better. For additional options, see also the supreme will that serve Combat Familiar and Lurking Familiar
+Improved Familiar (Dungeon Master's Guide): As a summoner, you can't surround yourself with enough powerful creatures to keep your opponents occupied while you lambast them with offensive spells. The hardier you can make your familiar, the better. For additional options, see also the serve Combat Familiar and Lurking Familiar
 
 intuitively
 
@@ -1034,7 +1026,7 @@ Craft Magic Arms and Armor: As a warrior focused on augmenting your own combat p
 
 Extend Spell: A warrior wants to reap the benefits of her combat spells for several battles in one day. This feat helps you make the most of your spells per day.
 
-Practiced Spellcaster (Complete Arcane): Useful for hexblades and any multiclass spellcaster, a common choice of this archetype. Warriors have weakness of
+Practiced Spellcaster (Complete Arcane): Useful for hexblades and any multiclass spellcaster, a common choice of this archetype. Warriors have weakness of their profession
 
 Feats to Avoid: Although these feats retain some functionality for a warrior, their application is limited at best.
 
@@ -1052,7 +1044,7 @@ Best Spells: As a warrior, you seek spells that strengthen your character's abil
 
 4th Trollform (Player's Handbook II): Why bother with a sword when you can rend with a pair of horrific claws? The swift action casting time means you can get right to the fight. Granted, polymorph has a longer duration and more options, but sometimes these aren't worth the adjudication headaches created by this complex effect. If you prefer your own form, go with stoneskin instead.
 
-5th Draconic Might (Spell Compendium): When a single spell grants never bought into the a +4 bonus to Strength, Contheir profession stitution, Charisma, and natural armor, along with immunity to magic sleep effects and paralysis, a warrior rarely has to think twice. Sorcerers cast this spell at +1 caster level.
+5th Draconic Might (Spell Compendium): When a single spell grants never bought into the a +4 bonus to Strength, Constitution, Charisma, and natural armor, along with immunity to magic sleep effects and paralysis, a warrior rarely has to think twice. Sorcerers cast this spell at +1 caster level.
 
 6th Tenser's Transformation: If you ever felt like you couldn't keep up with fighters before, this spell not only closes the gap, but it leaves fighters in the dust. Be sure to keep that magic greatsword handy you know, the one you specifically crafted for this spell.
 
@@ -1128,7 +1120,7 @@ This section provides alternative class feature options for the eleven classes f
 
 These abilities replace class features found in the original class description on a one-for-one basis. If you have already reached or passed the level at which you can take the ability, you can use the retraining option described in Players Handbook II to substitute the alternative class feature for the normal one gained at that level.
 
-A paladin uses divine
+A paladin uses divine counterspell
 
 ## ALTERNATIVE CLASS to thwart an enemy FEATURE NAME
 
@@ -1164,7 +1156,7 @@ Benefit: At 1st level, you gain favored enemy (arcanists). This feature works ju
 
 Every swashbuckler relies on her agility and quick wit to get her out of scrapes. Some take this a step farther, learning magical tricks that boost their mobility or defense.
 
-counterspell wizard
+wizard
 
 Class: Swashbuckler (see Complete Warrior).
 
@@ -1232,7 +1224,7 @@ Benefit: You gain the supernatural ability to counter another spellcaster's magi
 
 If you don't have a cleric level, use your effective cleric level for the purpose of turning undead. For example, a paladin would normally turn undead as a cleric of three levels lower; her effective cleric level for counterspelling is equal to her paladin level 3.
 
-A druid and her air
+A druid and her air elemental companion
 
 You can attempt to counterspell a number of times per day equal to 1 + your Cha modifier.
 
@@ -1269,8 +1261,6 @@ Replaces: You do not gain an animal companion, nor do you gain wild empathy.
 B e n e f i t : Y o u g a i n t h e companionship of a Small elemental (air, earth, fire, or water; your choice). You must speak the language of your chosen elemental companion (Auran, Terran, Ignan, or Aquan, respectively).
 
 Your elemental companion has the normal statistics of an elemental of its kind. It does not gain any
-
-elemental companion
 
 extra HD, natural armor adjustment, Strength or Dexterity adjustment, or extra tricks (it is intelligent enough to follow your spoken commands and thus needs no tricks). It gains all other special abilities normally granted to an animal companion, with the exception of Multiattack.
 
@@ -1366,7 +1356,7 @@ Benefit: Beginning at 3rd level, you gain a +1 dodge bonus to your AC against sp
 
 reflection
 
-use an immediate action to redirect the ef- Lidda’s spell scorching ray fectbackatitsoriginator.Thespellorability attacks the original caster (who makes a new attack roll using the same modifier as the original attack). If it hits, the caster is subject to the normal effect of the spell or ability.
+use an immediate action to redirect the ef- Lidda’s spell scorching ray back on its caster fectbackatitsoriginator.Thespellorability attacks the original caster (who makes a new attack roll using the same modifier as the original attack). If it hits, the caster is subject to the normal effect of the spell or ability.
 
 For example, if a 3rd-level wizard missed you with a scorching ray, you could use an immediate action to redirect the ray back to the wizard. The wizard would immediately make a new ranged attack roll (using the same modifier) against his own touch AC; if the attack succeeds, the scorching ray deals its normal damage to the wizard.
 
@@ -1374,7 +1364,7 @@ This effect applies only to spells and spell-like abilities that require an atta
 
 If a single spell or ability misses you more than once at the same time (such as scorching ray cast by a high-level caster), you can redirect each portion of the spell that missed. Using the example above, if you were missed by two of the three rays from an 11th-level wizard's scorching ray spell, you could redirect only those two rays (but not the one that hit).
 
-ability turns a Bards pride themselves on being back on its caster masters of language and sound. A rare few learn to use their voices to interfere with enemy spellcasters, twisting word and sound to defeat spells before they are cast.
+ability turns a Bards pride themselves on being masters of language and sound. A rare few learn to use their voices to interfere with enemy spellcasters, twisting word and sound to defeat spells before they are cast.
 
 Class: Bard.
 
@@ -2404,7 +2394,7 @@ As an abjurant champion, you should focus on skills that provide the greatest ad
 
 TABLE 3–1: THE ABJURANT CHAMPION HIT DIE: D10
 
-Class Skills (2 + Int modifier per level): Climb, Concentration, Craft, Ride, Spellcraft, Swim.
+Class Skills (2 + Int modifier per level): Climb, Concentration, Craft, Handle Animal, Intimidate, Jump, Knowledge (arcana), Ride, Spellcraft, Swim.
 
 positions, while Concentration and Spellcraft enable you to effectively make use of your magic and anticipate the magic of others. Select feats that improve your martial talents, since you aren't likely to cast enough spells to make Spell Focus, Spell Penetration, and the like worthwhile. Still Spell (and its sudden version in Complete Arcane) allows you to cast while wearing armor, if you so choose.
 
@@ -2415,8 +2405,6 @@ Resources
 If you still belong to an organization, you can count on its members for support, since it is in the group's best interest to ensure its members remain effective. The organization might be able to loan you magic items for shortterm use, or on occasion sell you items that might not otherwise be available. If you are a wizard, you might be able to trade spells with your fellow members. If nothing else, the group provides contacts, allies, and a pipeline to potential employers.
 
 On the other hand, the abjurant champion group leaders expect you to accept assignments they hand down and to come to the aid of your fellows. If you have left the organization, you can no longer call on its resources for support, but neither does it have any influence over your activities.
-
-Handle Animal, Intimidate, Jump, Knowledge (arcana),
 
 ## ABJURANT CHAMPIONS IN THE WORLD
 
@@ -2579,7 +2567,9 @@ Extra Turning is likely the single most valuable feat for you to select, since i
 
 TABLE 3–2: THE ELDRITCH DISCIPLE HIT DIE: D8
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Knowledge (nature), Knowledge (religion), Knowledge (the planes), survival. Keep both your Wisdom and Charisma as high as you can the former for your divine spellcasting, the latter for your invocations and divine gifts.
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Diplomacy, Heal, Intimidate, Knowledge (arcana), Knowledge (nature), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft.
+
+survival. Keep both your Wisdom and Charisma as high as you can the former for your divine spellcasting, the latter for your invocations and divine gifts.
 
 Resources Eldritch disciples are normally loners in terms of their religious practices or, at best, are members of very small and often illicit cults. As such, they have few outside resources on which they can draw, other than those that they or their adventuring companions can acquire on their own.
 
@@ -2590,8 +2580,6 @@ Resources Eldritch disciples are normally loners in terms of their religious pra
 Jozan, cleric of Pelor
 
 Eldritch disciples represent the most devoted and most misunderstood servants of divine powers. They might wander alone or serve as leaders or operatives of underground cults, but they rarely hold positions of great prominence or power or at least, they rarely do so openly. As such, this prestige class is well suited to secret cabalists or religious conspirators who function behind the scenes. Members are, to the last one, religious zealots, so even those who do not have sinister agendas or dangerous secrets are likely treated by others as if they do. The eldritch disciple class allows players and DMs both to delve more thoroughly into the questions of what sorts of beings grant the power available to warlocks, and what sorts of individuals seek that power out.
-
-Diplomacy, Heal, Intimidate, Knowledge (arcana), Profession, Sense Motive, Spellcraft.
 
 Organization Although quite a few eldritch disciples join cults or similar organizations devoted to the power or patron whom they serve and often hold positions of high esteem in those organizations no orders specifically devoted to the eldritch disciple as a class exist.
 
@@ -2748,15 +2736,15 @@ You are a master of multiple forms of magic, drawn from your inhuman heritage, y
 
 TABLE 3–3: THE ELDRITCH THEURGE HIT DIE: D4
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use superior specimen. You might feel a responsibility because of this and work to defend others, or you might be arrogant and ambitious, determined to take your “rightful place” among the weaker peoples of the world. In either case, you are unquestionably proud of what you are and what you have accomplished; humility is a rare feature indeed among eldritch theurges.
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Intimidate, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use Magic Device.
+
+superior specimen. You might feel a responsibility because of this and work to defend others, or you might be arrogant and ambitious, determined to take your “rightful place” among the weaker peoples of the world. In either case, you are unquestionably proud of what you are and what you have accomplished; humility is a rare feature indeed among eldritch theurges.
 
 Combat Your options in combat are more varied than those of other spellcasters. Use your eldritch blast as a default weapon, picking off foes throughout the field until you can maneuver yourself into a position where your other, possibly more potent spells (or blast/spell combos) are effective. Because your combination of spells and invocations likely means that you can target both individuals and crowds, you can function equally well among a party of melee combatants, archers, or other spellcasters.
 
 Perhaps the only hard and fast rule is that you rarely, if ever, want to close to melee range. Only when menaced by blade or claw do your abilities potentially fail you, placing you in serious danger. Stay back and play to your strengths.
 
 Advancement You might have been a warlock first, one who pursued the arcane arts as a means of better understanding magic in general, and your own powers in particular. Alternatively, you might have been a spellcaster who abruptly discovered your innate abilities. Whatever the case, you ultimately reached the only conclusion available to you: that there must be some means of combining these two forces that flow through your body and soul. You set out on a path of study and self-discovery and haven't looked back.
-
-Intimidate, Knowledge (arcana), Knowledge (religion), Magic Device.
 
 You constantly work to increase your understanding of both forms of magic. Adventuring is one way to do that, for few other careers offer the same opportunities to practice your arts, but you can also hire yourself out as a spellcaster or study writings and philosophy on magic, faith, and the planes. You have few places you can call home and fewer places you truly belong, but that's acceptable. You have your powers, far beyond those of other arcanists, and if lucky you have a few close friends you can trust as well.
 
@@ -2824,14 +2812,6 @@ Torgar Coalhair, enlightened spirit
 
 Although the fiendish origins of the warlock's power can't be denied, he need not fully embrace the darkness. Some warlocks start down the fiendish path, then repent and turn toward the light. Such rare individuals are called enlightened spirits.
 
-## BECOMING AN ENLIGHTENED SPIRIT
-
-Only good-aligned warlocks can take Enlightened spirits lose the flexibility to
-
-Spirit Blast (Sp): This invocation (Lesser; 4th; Eldritch Essence) allows you to change your eldritch blast into a spirit this prestige class. blast. The blast deals an extra 1 point of damage per die to choose invocations undead. Your spirit blast also affects incorporeal creatures
-
-invocations
-
 | Level | Base<br>Attack<br>Bonus | Fort<br>Save | Ref<br>Save | Will<br>Save | Special |
 | --- | --- | --- | --- | --- | --- |
 | 1st | +0 | +0 | +0 | +2 | Aura of courage, aura of menace, spirit blast |
@@ -2845,7 +2825,9 @@ invocations
 | 9th | +6 | +3 | +3 | +6 | Transform magic |
 | 10th | +7 | +3 | +3 | +7 | Eldritch blast +5d6, death ward, spirit armor (+3 AC) |
 
-but instead gain specific, powerful fight against evil.
+## BECOMING AN ENLIGHTENED SPIRIT
+
+Only good-aligned warlocks can take Enlightened spirits lose the flexibility to but instead gain specific, powerful invocations fight against evil.
 
 ENTRY REQUIREMENTS
 
@@ -2865,25 +2847,33 @@ Aura of Menace (Su): A righteous aura surrounds you whenever you fight or get an
 
 TABLE 3–4: THE ENLIGHTENED SPIRIT
 
-Class Skills (2+ Int modifier per level): Bluff, (arcana), Knowledge (religion), Knowledge to use in the without the normal miss chance.
+Class Skills (2+ Int modifier per level): Bluff, Concentration, Craft, Diplomacy, Disguise, Intimidate, Jump, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use Magic Device.
+
+this prestige class. choose invocations to use in the
+
+Torgar Coalhair, 2nd level, you gain an enlightened spirit a +1 sacred bonus to
+
+HIT DIE: D6
+
+Spirit Blast (Sp): This invocation (Lesser; 4th; Eldritch Essence) allows you to change your eldritch blast into a spirit blast. The blast deals an extra 1 point of damage per die to undead. Your spirit blast also affects incorporeal creatures without the normal miss chance.
 
 Eldritch Blast (Sp): At 2nd level and every even-numbered level thereafter, the damage of your eldritch blast improves by 1d6 points.
 
 S p i r i t A r m o r
 
-(Su): Beginning at Torgar Coalhair, 2nd level, you gain an enlightened spirit a +1 sacred bonus to Armor Class.
+(Su): Beginning at
 
-T h e b o n u s i m - proves to +2 at 6th level and +3 at 10th level. C e l e s t i a l F l i g h t
+Armor Class.
+
+T h e b o n u s i m - proves to +2 at 6th level and +3 at 10th level.
+
+C e l e s t i a l F l i g h t
 
 (Sp): At 3rd level, you gain the celestial flight i n v o c a t i o n ( L e s s e r ; 3 r d ) . T h e p o w e r s o f light bear you aloft as you sprout shimmering spirit wings. You can fly at a speed equal to your land speed with good maneuverability for 24 hours.
 
 Tongues (Su): Beginning at 4th level, you can speak any l a n g u a g e . T h i s ability works as the tongues spell does, except that it is continuously active. You can suppress or resume the effect as a free action.
 
 Shape Invocation (Sp): At 5th level, you learn any one least, lesser, or greater blast shape invocation.
-
-HIT DIE: D6
-
-Concentration, Craft, Diplomacy, Disguise, Intimidate, Jump, Knowledge (the planes), Profession, Sense Motive, Spellcraft, Use Magic Device.
 
 Energy Resistance 5 (Su): At 5th level, you gain resistance 5 to any two of the following energy types: acid, cold, electricity, and fire.
 
@@ -3011,7 +3001,7 @@ Spellcasting: Able to cast three evocation spells, able to cast
 
 TABLE 3–5: THE HOLY SCOURGE HIT DIE: D6
 
-Class Skills (2 + Int modifier per level): Concentration, Craft,
+Class Skills (2 + Int modifier per level): Concentration, Craft, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Spellcraft.
 
 ## CLASS FEATURES
 
@@ -3030,12 +3020,6 @@ At 5th level, this extra damage increases to 2 points per spell level.
 Arcane Smite (Su): At 2nd level, you can smite evil once per day. This ability functions like the paladin class feature (PH 44), except that you can apply the effect only to an arcane spell that requires a melee or ranged attack roll (such as shocking grasp or scorching ray). In addition to the bonus on the spell's attack rolls and damage rolls, this adds the good descriptor to the spell.
 
 At 4th level, you can use this class feature twice per day.
-
-Knowledge
-
-planes), Profession, Spellcraft.
-
-(arcana), Knowledge (religion), Knowledge (the
 
 Devoted Arcanist (Ex): Beginning at 3rd level, you can add your class level on caster level checks made to overcome the spell resistance of evil creatures with your arcane spells.
 
@@ -3206,7 +3190,9 @@ Your new friend suggested that you further your studies at the little-known bard
 
 TABLE 3–6: THE LYRIC THAUMATURGE HIT DIE: D6
 
-Class Skills (4 + Int modifier per level): Bluff, Concentration, Craft, individually), Perform, Profession, Sense Motive, Spellcraft, Use where he had honed his technique You applied and were accepted, and then your training began in earnest. You learned to use the resonating chords of magic to open your mind to new spells and to weave music and magic together to make your spellcasting more potent.
+Class Skills (4 + Int modifier per level): Bluff, Concentration, Craft, Decipher Script, Diplomacy, Knowledge (all skills, taken individually), Perform, Profession, Sense Motive, Spellcraft, Use Magic Device.
+
+where he had honed his technique You applied and were accepted, and then your training began in earnest. You learned to use the resonating chords of magic to open your mind to new spells and to weave music and magic together to make your spellcasting more potent.
 
 As you gain more experience as a lyric thaumaturge, be sure to maximize your Perform ranks to keep all your options open. Any feats that improve your bardic music are appropriate options, as is Combat Casting.
 
@@ -3222,8 +3208,6 @@ Lyric thaumaturges make excellent allies for PC parties thanks to their wide spe
 
 Organization The College of the Arcane Chord is quite small as bardic colleges go and has only one campus located in a remote part of the world. All the faculty members and most of the students live on campus throughout each three-month term. Alumni rotate in and out to serve as teachers and administrators, and
 
-Decipher Script, Diplomacy, Knowledge (all skills, taken Magic Device.
-
 they use their on-campus time to conduct their own research into arcane harmonies. Alumni are provided with meals at half the normal rate charged at an inn.
 
 The head of the college is the Dean of Arcane Melody. Below her are three melodious scribes, who transcribe the songs that alumni have written for the music library, and two counselors, who advise students on course selection and development of their performance skills. The college boasts a specially reinforced outbuilding in which students can practice their spellcasting.
@@ -3234,7 +3218,7 @@ NPC Reactions Most people can't tell the difference between a lyric thaumaturge 
 
 Those few who do know the
 
-Lalage Amatifa, a lyric power that a lyric thaumaturge can wield tend to be a bit more wary about welcoming one into their midst. Attitudes in this case might range from indifferent to friendly.
+Lalage Amatifa, a lyric thaumaturge power that a lyric thaumaturge can wield tend to be a bit more wary about welcoming one into their midst. Attitudes in this case might range from indifferent to friendly.
 
 ## LYRIC THAUMATURGE LORE
 
@@ -3254,7 +3238,7 @@ Characters wishing to locate a lyric thaumaturge or the College of the Arcane Ch
 
 Lyric thaumaturges are as easy to introduce into a campaign as any other bards. Since bards spend a great deal of time traveling, even an NPC bard with whom the PCs are acquainted can easily show up with new powers after a few months' absence. Alternatively, allowing the PCs to encounter an evil lyric thaumaturge can demonstrate the abilities of this prestige class quite dramatically.
 
-Anyone who enjoys the supportive abilities of the bard but chafes at the abbreviated spell list or longs for more damage potential in combat should appreciate a chance to play this prestige class. If you have a lyric thaumaturge in your group, she should find even ordinary combat encounters more interthaumaturge esting with her expanded abilities.
+Anyone who enjoys the supportive abilities of the bard but chafes at the abbreviated spell list or longs for more damage potential in combat should appreciate a chance to play this prestige class. If you have a lyric thaumaturge in your group, she should find even ordinary combat encounters more interesting with her expanded abilities.
 
 Adaptation Although the lyric thaumaturge is designed specifically to augment the bard class, you could drop the bardic music prerequisite and allow characters other than arcane spellcasters to pick up some spells and special abilities. To use this option, simply replace the bardic music cost in the special ability descriptions with a daily use of another class feature.
 
@@ -3367,7 +3351,9 @@ Divination: You gain uncanny dodge (PH 50) for the duration of the spell.
 
 TABLE 3–7: THE MASTER SPECIALIST HIT DIE: D4
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, Enchantment: You can immediately reroll any failed Will save against an enchantment or mind-affecting spell or ability; you must accept the result of the second roll. Evocation: You gain resistance 20 to any one energy type that matches a descriptor used by the spell you just cast. Illusion: You gain concealment.
+Class Skills (2 + Int modifier per level): Concentration, Craft, Decipher Script, Knowledge (all skills, taken individually), Profession, Spellcraft.
+
+Enchantment: You can immediately reroll any failed Will save against an enchantment or mind-affecting spell or ability; you must accept the result of the second roll. Evocation: You gain resistance 20 to any one energy type that matches a descriptor used by the spell you just cast. Illusion: You gain concealment.
 
 Necromancy:Youareimmunetoability damage, ability drain, energy drain, and negative levels.
 
@@ -3378,12 +3364,6 @@ Major School Esoterica (Ex): At 10th level, your knowledge of your chosen school
 Divination: When you cast a divination spell, you also gain true seeing (as the spell) for 5 rounds.
 
 Enchantment: Any creature that successfully saves against one of your enchantment spells must save again 1 master specialist round later (as if you had cast the spell again) with a +5 bonus on the save. Evocation: Any creature that fails its save against one of your evocation spells takes damage again 1 round later equal to half the damage it took when you cast the spell.
-
-Decipher
-
-Profession, Spellcraft.
-
-Script, Knowledge (all skills, taken individually),
 
 Illusion: You can cast any illusion spell as a stilled and silent spell and eschew the materials (per the Still Spell, Silent Spell, and Eschew Materials feats) without an increase in caster level or casting time.
 
@@ -3481,7 +3461,9 @@ You study the depths of the mind, placing particular emphasis on fear and percep
 
 TABLE 3–8: THE NIGHTMARE SPINNER HIT DIE: D4
 
-Class Skills (4 + Int modifier per level): Bluff, Concentration, selves, even when their senses and instincts would otherwise serve them well.
+Class Skills (4 + Int modifier per level): Bluff, Concentration, Decipher Script, Diplomacy, Intimidate, Knowledge (all skills, taken individually), Profession, Search, Sense Motive, Spellcraft.
+
+selves, even when their senses and instincts would otherwise serve them well.
 
 Spellcasting: At each level beyond 1st, you gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had also gained a level in an arcane spellcasting class to which you belonged before adding the prestige class level. You do not, however, gain any other benefit a character of that class would have gained. If you had more than one arcane spellcasting class before becoming a nightmare spinner, you must decide to which class to add each level for the purpose of determining spells per day, caster level, and spells known.
 
@@ -3498,12 +3480,6 @@ You can use this power a number of times per day equal to 3 + your Cha modifier.
 Nightmare Phantasm (Su): Beginning at 2nd level, when you cast a figment or glamer spell, you can choose to weave a thread of nightmare phantasm into it as a free action. The spell gains the phantasm descriptor. Each time any enemy attempts a Will save to disbelieve the affected illusion spell, a tiny portion of the spell transforms into a phantasm effect that targets that enemy. The enemy becomes shaken for 1 round (no save). This ability has no other effect on the original spell's duration or effectiveness.
 
 You can use this ability a number of times per day equal to 3 + your Cha modifier. No creature can be affected by your nightmare phantasm ability more than once in a 24-hour period. This is a mind-affecting fear effect.
-
-Decipher
-
-taken individually), Profession, Search, Sense Motive, Spellcraft.
-
-Script, Diplomacy, Intimidate, Knowledge (all skills,
 
 Spirit Chill (Su): Beginning at 3rd level, creatures affected by a fear effect you cause (whether by a spell, class feature, or other effect) take nonlethal damage as well, depending on the potency of the fear created. Any creature that is shaken takes 1d6 points of nonlethal damage. A creature that becomes frightened takes 2d6 points of nonlethal damage, while a creature that becomes panicked takes 3d6 points of nonlethal damage.
 
@@ -3630,11 +3606,7 @@ Spellcasting: Able to spontaneously cast 1st level arcane spells, able to prepar
 
 TABLE 3–9: THE ULTIMATE MAGUS HIT DIE: D4
 
-Class Skills (2 + Int modifier per level): Concentration, Craft,
-
-Decipher
-
-Profession, Spellcraft, Use Magic Device.
+Class Skills (2 + Int modifier per level): Concentration, Craft, Decipher Script, Knowledge (all skills, taken individually), Profession, Spellcraft, Use Magic Device.
 
 ## CLASS FEATURES
 
@@ -3647,8 +3619,6 @@ At 1st, 4th, and 7th level, you gain new spells per day and an increase in caste
 Arcane Spell Power (Ex): At 1st level, your caster level for all arcane spells increases by 1. It increases again at 4th level, 7th level, and 10th level (to a maximum of +4).
 
 Expanded Spell Knowledge (Ex): At 2nd level, you can select one 0- or 1st-level arcane spell from your spellbook and add it to the list of arcane spells known for a spontaneous casting class, even if you can't yet spontaneously cast spells of that level. (In this case, you would know the spell but wouldn't be able to cast it until you had spell slots of the appropriate level.)
-
-Script, Knowledge (all skills, taken individually),
 
 You can add another spell from your spellbook to your list of spells known every two levels thereafter. At 4th level, this can be a 0-, 1st-, or 2nd-level spell. At 6th level, this can be any spell of 3rd level or lower. At 8th level, this spell can be of 4th level or lower, and at 10th level it can be of 5th level or lower.
 
@@ -3827,7 +3797,9 @@ If you have ranks in the Hide skill, you can slink to the fringes of a battlefie
 
 TABLE 3–10: THE UNSEEN SEER HIT DIE: D4
 
-Class Skills (6 + Int modifier per level): Bluff, Concentration, When you finally do attack, be prepared to move quickly to a new hiding place.
+Class Skills (6 + Int modifier per level): Bluff, Concentration, Decipher Script, Diplomacy, Disguise, Forgery, Gather Information, Hide, Knowledge (all skills, taken individually), Listen, Move Silently, Profession, Search, Sense Motive, Spellcraft, Spot.
+
+When you finally do attack, be prepared to move quickly to a new hiding place.
 
 Advancement Your insatiable curiosity led you to divination magic in the first place, and from there to becoming an unseen seer. It gives you a heady feeling of power to magically know what's happening elsewhere or glimpse the possible outcomes of your actions before committing to them. But when you began to amass information about others simply for its own sake, a representative of the Seekers of Truth sought you out and invited you to join the organization.
 
@@ -3838,12 +3810,6 @@ Since your initial training, you have operated largely on your own, gathering se
 To function as an unseen seer, you need a good Dexterity to take full advantage of your Dexterity-based skills, and a decent Charisma for wheedling information out of unwilling parties when your divination spells fail you. Keep your Diplomacy, Bluff, and Sense Motive skills maxed out, and collect plenty of divinations for your repertoire.
 
 Resources The library of information to which all seekers contribute is your most important resource. The information contained in the organization's archives could bring down kingdoms and plunge whole societies into chaos, and for that reason, no single member can withdraw more than a small amount of it for personal use. But the right piece of information can
-
-Decipher
-
-Information, Hide, Knowledge (all skills, taken individually), Listen, Spellcraft, Spot.
-
-Script, Diplomacy, Disguise, Forgery, Gather Move Silently, Profession, Search, Sense Motive,
 
 make an excellent bargaining chip for use in gaining even more secrets.
 
@@ -3978,7 +3944,9 @@ Your class features are all influenced by your bond with the mystical creatures 
 
 TABLE 3–11: THE WILD SOUL HIT DIE: D4
 
-Class Skills (2 + Int modifier per level): Concentration, Craft, abilities, channel their magic, and can even call upon them for aid.
+Class Skills (2 + Int modifier per level): Concentration, Craft, Diplomacy, Knowledge (arcana), Knowledge (nature), Knowledge (the planes), Spellcraft.
+
+abilities, channel their magic, and can even call upon them for aid.
 
 Spellcasting: At every wild soul level beyond 1st, you gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had also gained a level in an arcane spellcasting class you belonged to before you added the prestige class. You do not, however, gain any other class benefit a character of that class would have gained. If you had more than one arcane spellcasting class before becoming a wild soul, you must decide to which class to add each level for the purpose of determining spells per day.
 
@@ -3987,12 +3955,6 @@ Seelie Courtier (Ex): At 1st level, you must choose either the seelie or the uns
 In addition, you gain a bonus equal to your wild soul level on Bluff, Diplomacy, and Intimidate checks made in to influence fey and magical beasts.
 
 Spontaneous Spells: A wild soul can tap into the magic that naturally infuses fey and magical beasts to cast spells that were not prepared ahead of time. You can sacrifice any prepared arcane spell (or, for a spontaneous caster, an arcane spell slot) to cast a particular spell of the same spell level or lower. Depending on whether you have chosen the seelie or unseelie path, you choose from different specific spells as specified on the table below. You gain access to these spontaneous spell options by level as shown on Table 3 11: The Wild Soul. Access to a spontaneous spell does not grant the ability to cast it if you do not have a prepared spell or spell slot of appropriately high level to lose in exchange.
-
-Diplomacy,
-
-Knowledge (the planes), Spellcraft.
-
-Knowledge (arcana), Knowledge (nature),
 
 For example, a 5th-level wizard/4th-level wild soul who chose the seelie path could lose a prepared ice storm to cast break enchantment or a lower-level option (invisibility sphere, Tasha's hideous laughter, or remove fear). A 6th-level sorcerer/1st-level wild soul who chose the unseelie path can spontaneously cast lesser confusion, detect thoughts, or poison.
 
@@ -6399,7 +6361,7 @@ Your magic influences the flow of fate, doing harm to all who would dare attack 
 
 This spell functions like karmic aura, except that any creature that damages you and fails its Will save becomes exhausted for 2 rounds.
 
-The proper use of lightning leap ensures that you're in optimal position to pick off survivors—if any
+The proper use of lightning leap ensures that you're in an optimal position to pick off survivors—if any
 
 KARMIC RETRIBUTION Abjuration
 
@@ -6430,8 +6392,6 @@ Spell Resistance: Yes
 The air around you begins to thrash and churn with invisible forces.
 
 This spell brings into being an invisible, whiplike tendril of force. As an immediate action, you can command the lash to strike any creature within 10 feet of you. The lash strikes automatically and
-
-an
 
 deals 5d6 points of damage. You must be able to see the target to be struck, but the lash otherwise ignores concealment. As a force effect, it can even strike incorporeal or ethereal creatures.
 
@@ -6749,6 +6709,8 @@ Your skin tingles as you radiate a field of powerful magic.
 
 When you cast this spell, designate either a school of magic or a subtype of magic
 
+De-vis introduces to Ottto's imperative
+
 (such as evil spells or fire spells). Spells of that type are suppressed within the area of your spell. Anyone attempting to cast such a spell in (or into) the area must succeed on a caster level check against a DC of 11 + your caster level. (Abilities andfeatsthatimprovetheabilitytodefeat spellresistance,suchasSpellPenetration, apply here as well.) Anyone attempting to activate an item that produces a spell or effect of that type must make a similar roll, using the item's caster level for the level check. Constant items or precast effects make this check when first exposed to your suppressing field. If they succeed, they remain unaffected for the duration. If they fail, they are suppressed PAINFUL ECHOES for the duration, resuming function (if their duration has not expired) when they leave the area.
 
 OTTO'S IMPERATIVE AMBULATION Enchantment (Compulsion) no two of which are more than [Mind-Affecting] 30 ft. apart
@@ -6768,6 +6730,8 @@ Duration: 1 round/3 levels
 Saving Throw: Will negates
 
 Spell Resistance: Yes
+
+a hobgoblin ambulation
 
 With seemingly no regard for his safety, your target begins moving around the battlefield.
 
@@ -6793,15 +6757,9 @@ Spell Resistance: Yes
 
 Your shout seems to echo into eternity, causing your foes to twitch and writhe as the reverberations pummel them internally
 
-You set up painful vibrations within your subjects. Each round, the spell
+You set up painful vibrations within your subjects. Each round, the spell deals 1d4 points of sonic damage and sickens each subject for 1 round. A successful Fortitude save negates the damage and the sickening effect for that round, but the subject must continue to save every round until the duration expires. Creatures that are immune to extra damage from critical hits are immune to the sickening effect.
 
-introduces
-
-De-vis a hobgoblin ambulation deals 1d4 points of sonic damage and
-
-imperative
-
-to Ottto's sickens each subject for 1 round. A successful Fortitude save negates the damage and the sickening effect for that round, but the subject must continue to save every round until the duration expires. Creatures that are immune to extra damage from critical hits are immune to the sickening effect. If a subject under the effect of painful echoes is affected by deafening blast (see page 101) or resonating agony (see page 115), the two spells interact to create a greater effect. See
+If a subject under the effect of painful echoes is affected by deafening blast (see page 101) or resonating agony (see page 115), the two spells interact to create a greater effect. See
 
 the deafening blast and resonating agony spells for details.
 
@@ -7461,7 +7419,7 @@ Range: Medium
 
 (100 ft. + 10 ft./level)
 
-Summon weapon is a handy spell to have when negotiations break
+Summon weapon is a handy spell to have when negotiations break down
 
 TORRENT OF TEARS Enchantment (Compulsion)
 
@@ -7515,7 +7473,7 @@ Your hand grows numb and pulses with a deep and sickly radiance, the chill of th
 
 Your melee touch attacks channel negative energy that disrupts the life force of living creatures, dealing 10d6 points of damage. You can use this melee touch attack up to one time per three levels.
 
-Any target that has one or more negative levels also takes 1d6 points of Strength drain; a successful Fortitude save negates this secondary effect. down
+Any target that has one or more negative levels also takes 1d6 points of Strength drain; a successful Fortitude save negates this secondary effect.
 
 Target or Area: One creature or
 
@@ -8062,7 +8020,7 @@ Price: 4,000 gp.
 
 Ring of Arcane Supremacy This simple but potent ring enables you to more effectively penetrate
 
-Left to right: ring of arcane your foe's spell resistance. of enduring arcana, ring
+Left to right: ring of arcane supremacy, ring your foe's spell resistance. of enduring arcana, ring
 
 Description: This ornate silver ring resembles a serpentine dragon consuming its own tail, in the classic ouroboros position.
 
@@ -8102,7 +8060,7 @@ Description: This ring is constructed of thin wires gold and black iron wound ar
 
 When activated, and for 1d4 rounds thereafter, the ring feels as though it is writhing against the skin, as if the wires were constantly sliding over and through each other.
 
-Activation: A ring of instant escape requires an immediate action to activate. The ring functions only once per day and supremacy, ring of instant escape resets at midnight.
+Activation: A ring of instant escape requires an immediate action to activate. The ring functions only once per day and of instant escape resets at midnight.
 
 Effect: When you are subject to a harmful effect that allows a Reflex save to reduce or negate it (such as a fireball or a dragon's breath), you can activate a ring of instant escape to be instantly transported elsewhere, as per dimension door (PH 221), although the range is limited to 40 feet. This occurs just before the effect resolves, so you are unaffected by it (assuming your destination is outside the area of the effect).
 
@@ -8481,7 +8439,7 @@ Staff of Ooze Casters who prefer indirect methods of combat and can produce a va
 
 Description: A staff of ooze is constructed of a heavy wood that glistens as though wet or slimy to the touch.
 
-Staff
+Staff of
 
 Physical contact reveals the wood to be perfectly dry, however.
 
@@ -8527,7 +8485,7 @@ Weight: 3 lb.
 
 Price: 13,500 gp.
 
-of malediction
+malediction
 
 ## WONDROUS ITEMS
 
@@ -8835,7 +8793,9 @@ Golden Desert Honey: Actually lumps of dried of dried sap from a rare desert tre
 
 When used in a summoning spell with a casting time of 1 round, golden desert honey reduces the casting time to 1 standard action, as if affected by the Rapid Spell feat (see Complete Divine).
 
-Possibility Dust: This iridescent gray material is gathered in the depths of the Astral Plane. Planar scholars believe that possibility dust is literally distilled reality that somehow seeps from the Material Plane to the Astral Plane, where it settles as fine dust. This assertion is unproven; however, spellcasters have found the substance useful when attempt to create something out of nothing.
+Possibility Dust: This iridescent gray material is gathered in the depths of the Astral Plane. Planar scholars believe that
+
+Even in an otherworldly environment, magic retains its power possibility dust is literally distilled reality that somehow seeps from the Material Plane to the Astral Plane, where it settles as fine dust. This assertion is unproven; however, spellcasters have found the substance useful when attempt to create something out of nothing.
 
 When possibility dust is incorporated into any creation spell, the spell's duration doubles, as if affected by the Extend Spell feat.
 
@@ -8850,10 +8810,6 @@ When used in an enchantment spell, serpent's tongue doubles the spell's duration
 Singing Shell: These little shells resemble miniature conch shells. They come from a rare mollusk found along jungle coastlines. Searching for the shells is time-consuming in the murky water and exposes the gatherer to attack from predators that lurk both in the water and on land.
 
 When a singing shell is used in a spell with the sonic descriptor, the spell's area doubles, as if affected by the Widen Spell feat. If the spell doesn't affect an area, its range doubles instead, as if affected by the Enlarge Spell feat.
-
-environment,
-
-Even in an otherworldly magic retains its power
 
 rcane magic ranks among the most influential and powerful forces in any campaign. The sheer power and versatility of arcane spells makes arcane spellcasters indispensable in war, politics, espionage, travel, and most other endeavors. Few lives remain untouched by arcane magic, though many beings feel its effects only indirectly. Since arcane magic is so pervasive, it's a sure bet that player characters will find their affairs tangled up with arcane magic in some way or another. Of course, every successful party includes an arcane spellcaster, but from time to time arcane magic intrudes in some more profound (or subtle) way.
 
@@ -9261,7 +9217,7 @@ Ability Value: 100 gp per level of the added spell.
 
 In any place where large numbers of creatures are buried in mass graves or left to rot without proper funerary rites, a boneyard might form. The presence of so much raw material for necromantic magic seems to draw negative energy of its own accord, changing the gravesite into a nexus of necromantic power.
 
-The dead do not quite
+The dead do not quite rest in a boneyard
 
 Most boneyards form underground, but they can also manifest in aboveground tombs, or even firepits where massive numbers of corpses were cremated. Such magical locations form at the sites of great battles where the corpses of fallen enemies were left unburied for scavengers. But they can also manifest in the former dwelling places of great necromancers who hoarded corpses for their work.
 
@@ -9278,8 +9234,6 @@ KNOWLEDGE (ARCANA)
 Description: A boneyard is a vast expanse of humanoid remains that covers up to 500 square feet. Bones, ashes, and partial skeletons litter the ground or floor, and the odor of the charnel house is almost overpowering, even though the flesh has long since rotted away from the bones. Bones always exist in quantity in a boneyard, even if it was formed at the site of a crematory.
 
 In an outdoor boneyard, the surrounding vegetation is withered and dead. The bones in a boneyard
-
-rest in a boneyard
 
 do not move of their own accord, but clicks and rattles are audible throughout its confines, as though the bones were restless and eager to move.
 
@@ -9475,7 +9429,7 @@ Metamagic is a method by which spellcasters alter the way magical energy is form
 
 A metamagic storm can form anywhere that magical energy is highly concentrated and only barely controlled. It comes into being where great arcane duels have occurred, or where wizards or sorcerers have waged war against their foes.
 
-A metamagic storm is the stuff
+A metamagic storm is the stuff from which powerful magic is born
 
 Lore: Characters can gain the following pieces of information about a metamagic storm by making Knowledge (arcana) checks at the appropriate DCs, as given below.
 
@@ -9494,8 +9448,6 @@ When a spellcaster who has successfully drawn power from a metamagic storm casts
 Prerequisite: Only an arcane spellcaster who already possesses at least one metamagic feat can sense and access the power contained within a metamagic storm.
 
 Location Activation: To claim the power of a metamagic storm, a qualified spellcaster must meditate uninterrupted
-
-from which powerful magic is born
 
 beneath it, absorbing its light, for 8 hours. If the required meditation period is interrupted, the character can begin again.
 
@@ -9691,7 +9643,7 @@ In any place where conjuration magic is frequently used to summon creatures, som
 
 Worldmeet glades typically form in natural environs close to the dwellings of powerful conjurers. Some speculate that these conjurers physically brought the biggest, best, and most robust conjurable creatures to this location, but in fact it is the lingering conjuration magic that both draws them to the site and augments their power.
 
-A hound archon, an astral deva, and a ghaele
+A hound archon, an astral deva, and a ghaele enjoy the comfort and calm of a worldmeet glade
 
 Lore: Characters can gain the following pieces of information about a worldmeet glade by making Knowledge (arcana) checks at the appropriate DCs, as given below.
 
@@ -9705,9 +9657,7 @@ KNOWLEDGE (ARCANA)
 
 Description: A worldmeet glade is an outdoor location with several different kinds of habitats concentrated in a smaller than normal space. Typically, such a site includes a forest, a marsh, a freshwater lake, a saltwater lake, and some hilly or mountainous terrain. Some even include deserts and frozen tundra, depending on the kinds of creatures present. The temperature in any given section is appropriate for its terrain, and all the sections coexist without “bleeding” into one another.
 
-A worldmeet glade teems with life. The air is filled with squawks, grunts, roars, and growls, and creatures cavort in every part of the space. Nuts, berries, and ordinary prey animals abound to satisfy the hunger of every creature present. If both good and evil creatures are present, they enjoy the comfort and calm of a worldmeet glade
-
-ignore one another rather than fighting. The thrum of life is everywhere, and an intangible sense of peace and harmony pervades the area.
+A worldmeet glade teems with life. The air is filled with squawks, grunts, roars, and growls, and creatures cavort in every part of the space. Nuts, berries, and ordinary prey animals abound to satisfy the hunger of every creature present. If both good and evil creatures are present, they ignore one another rather than fighting. The thrum of life is everywhere, and an intangible sense of peace and harmony pervades the area.
 
 When a spellcaster who has successfully drawn power from a worldmeet glade casts a summoning spell, the summoned creature is briefly outlined in a green glowing light.
 
@@ -9725,7 +9675,7 @@ Aura: None.
 
 Ability Value: 18,000 gp.
 
-# Complete
+# Complete Mage
 
 When the text within a product contradicts itself, our general policy is that the primary source (actual rules text) is correct and any secondary reference (such as a table or character's statistics block) is incorrect. Exceptions to the rule will be called out specifically.
 
@@ -9740,8 +9690,6 @@ Page 37 – Alacritous Cogitation [Addition] Revise end of first sentence to rea
 Page 47 – Storm Bolt [Addition] Under benefits, add “A successful Reflex save halves damage.”
 
 Page 50 – Becoming an Abjurant Champion [Substitution] The section on becoming an Abjurant Champion should read, “...any martialoriented character can qualify by taking minimal levels in an arcane spellcasting class, such as one level in wu jen or two levels in bard.”
-
-# Mage
 
 Page 51 – Abjurant Champion Class Features [Deletion] Under the abjurant armor ability, remove mention of “mage armor” at the end of the paragraph. The abjurant armor ability does not affect mage armor, but the spell is still useful to an abjurant champion.
 

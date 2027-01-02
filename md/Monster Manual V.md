@@ -1514,7 +1514,7 @@ Some of the xorvintaal abilities have specific triggers or timing associated wit
 
 The story behind the xorvintaal template is an excuse to populate a dragon’s lair with all sorts of interesting monsters and NPCs—the dragon’s exarchs. Encounter design is easier if the dragon has a loyal exarch that handles spellcasting for it. Design a dedicated spellcaster for the task, leaving the dragon free to breathe fire and bite victims in half.
 
-Xorvintaal has clear
+Xorvintaal has clear winners and losers
 
 Survivors of such arranged conflicts have a way of growing into positions of power that make them even better exarchs than agents who start with all the advantages. Would-be PC exarchs are sure to be involved in a claw test.
 
@@ -1524,9 +1524,7 @@ In the PCs’ lives, a seed hoard creates an odd situation in which a dragon’s
 
 Seed Sham: Some seed hoards are bluffs. Instead of consisting of an actual hoard, they are mixtures of bizarre traps and threats designed to cut away at the rival dragon’s resources. Such trickery might be why xorvintaal dragons seem reluctant or unable to move directly to investigate curious happenings near their territory.
 
-The best and highest-scoring seed shams are played in such a fashion that the target of the bluff should be able to figure out that the supposed seed hoard might be a bluff, using all winners and losers
-
-the rules of the game. But calling a bluff that turns out to be a true seed hoard can have disastrous consequences, so lesser players are prone to using newly acquired and expendable assets to investigate questionable seeds. That sounds like a job for the PCs.
+The best and highest-scoring seed shams are played in such a fashion that the target of the bluff should be able to figure out that the supposed seed hoard might be a bluff, using all the rules of the game. But calling a bluff that turns out to be a true seed hoard can have disastrous consequences, so lesser players are prone to using newly acquired and expendable assets to investigate questionable seeds. That sounds like a job for the PCs.
 
 ## XORVINTAAL LORE
 
@@ -2579,23 +2577,25 @@ Level Adjustment: +1.
 
 Gruumsh-Blooded “Gruumsh-blooded” is an acquired template that can be added to any orc. Gruumsh-blooded orcsaretypicallycreated at unholy sites, where clerics of Gruumsh tend iron cauldrons filled with their god’s bubbling green blood. When an orc bathes in the blood, his left eye shrivels and falls out, leaving an empty socket.Theeyedoesn’t regrow even if the orc subsequently loses this template.
 
-Special Actions: A Gruumsh- Imix-Blooded “Imix-blooded” is an acquired template that can be added to any evil creature. A creature gains this template through service to Imix, Prince of Evil Fire Elementals. The creature must perform a great deed in the name of Imix, and then, when the signs and omens are promising, stand in a brass cauldron filled with oil and set it alight. If Imix is pleased, he appears and squeezes a single drop of his fiery blood into the cauldron, granting the creature this template.
+Special Actions: A Gruumsh-
 
-Subtype: An Imixblooded creature gains the fire subtype.
-
-Special Actions: An Imix-blooded creature gains the following special action. Imix’s Wrath (Su): An Imixblooded creature is wreathed in flames that don’t harm its equipment. Once per day, as a swift action, an Imix-bloodedcreature can cause fire to flow from its body over its weapons. All the creature’s melee attacks deal an extra 4 points of fire damage until the end of its turn. If an Imix-blooded creature casts a fire spell while affected by this quality, that spell deals an extra number of points of damage equal to the Imix-blooded creature’s caster level.
-
-Special Qualities: An Imix-blooded
-
-Gruumsh-blooded
-
-Nozgûg, blooded orc gains the following special actions.
+Nozgûg, Gruumsh-blooded orc blooded orc gains the following special actions.
 
 Gruumsh’s Glare (Su): Once per day, a Gruumsh-blooded orc can cause a baleful, glowing red eye to appear in his empty eye socket. The eye creates a 60-foot cone of red energy. All creatures in this area must succeed on Fortitude saves (DC 10 + 1/2 the orc’s HD + his Con modifier) or be paralyzed for 1 round. Elves take a –4 penalty on this save.
 
 Gruumsh’s Fury (Su): Once per day, as a swift action, a Gruumsh-blooded orc can draw upon the power of the divine blood within his body to gain a +4 bonus (+8 against elves) on damage rolls for the rest of his turn.
 
-orc creature gains the following special qualities. Burn (Su): The fires that cloak an Imix-blooded creature lash out to harm those who would dare attack it. Any creature that hits an Imix-blooded foe with a melee attack takes 3 points of fire damage.
+Imix-Blooded
+
+“Imix-blooded” is an acquired template that can be added to any evil creature. A creature gains this template through service to Imix, Prince of Evil Fire Elementals. The creature must perform a great deed in the name of Imix, and then, when the signs and omens are promising, stand in a brass cauldron filled with oil and set it alight. If Imix is pleased, he appears and squeezes a single drop of his fiery blood into the cauldron, granting the creature this template.
+
+Subtype: An Imixblooded creature gains the fire subtype.
+
+Special Actions: An Imix-blooded creature gains the following special action.
+
+Imix’s Wrath (Su): An Imixblooded creature is wreathed in flames that don’t harm its equipment. Once per day, as a swift action, an Imix-bloodedcreature can cause fire to flow from its body over its weapons. All the creature’s melee attacks deal an extra 4 points of fire damage until the end of its turn. If an Imix-blooded creature casts a fire spell while affected by this quality, that spell deals an extra number of points of damage equal to the Imix-blooded creature’s caster level.
+
+Special Qualities: An Imix-blooded creature gains the following special qualities. Burn (Su): The fires that cloak an Imix-blooded creature lash out to harm those who would dare attack it. Any creature that hits an Imix-blooded foe with a melee attack takes 3 points of fire damage.
 
 Death Throes (Su): Imix is quick to reward those who follow him, but his fiery anger is legendary. When killed, an Imix-blooded creature explodes in a 30-foot-radius burst that deals fire damage to each creature or object in the area equal to 1d6 × 1/2 the Imix-blooded creature’s Challenge Rating. A successful Reflex save (DC 10 + 1/2 the Imix-blooded creature’s HD + its Cha modifier) halves this damage.
 
@@ -3421,7 +3421,7 @@ Prerequisites: Spellcraft 6 ranks, arcane caster level 3rd.
 
 Benefit: Each time you cast a spell that requires the target to make a saving throw, that target gains a Battle Magic Tactics token after the spell resolves. A creature gains a token whether the save succeeds or fails, but a creature that avoids a spell through spell resistance does not gain a token. Each Battle Magic Tactics token imposes a cumulative –1 penalty on saving throws against the spells of spellcasters that have this feat. At the end of each round, all Battle Magic Tactics tokens disappear.
 
-Hobgoblin duskblade
+Hobgoblin duskblade and spellscourge
 
 ## HOBGOBLIN SPELLSCOURGE
 
@@ -3431,7 +3431,7 @@ The scars of old burns and healed wounds cover this hobgoblin. His breastplate i
 
 Usually LE Medium monstrous humanoid (goblinoid) Init +2; Senses darkvision 60 ft.; Listen +1, Spot +1 Languages Common, Goblin AC 17, touch 12, flat-footed 15; Dodge, Mobility (+2 Dex, +5 armor) hp 41 (5 HD) Fort +5, Ref +7, Will +7; +2 against spells, spell eater Speed 30 ft. (6 squares) Melee +1 spiked chain +9 (2d4+5) Space 5 ft.; Reach 5 ft. (10 ft. with spiked chain) Base Atk +5; Grp +8 Abilities Str 16, Dex 15, Con 16, Int 10, Wis 12, Cha 8 Feats Dodge, Iron WillB, Mage Slayer*, Mobility
 
-- New feat; see sidebar. Skills Jump +9, Knowledge (arcana) +3, Listen +1, Move Silently +5, Spellcraft +3, Spot +1, Tumble +8 and spellscourge
+- New feat; see sidebar. Skills Jump +9, Knowledge (arcana) +3, Listen +1, Move Silently +5, Spellcraft +3, Spot +1, Tumble +8
 
 Advancement by character class; Favored Class fighter Possessions +1 chain shirt, +1 spiked chain, cloak of resistance +1 Spell Eater (Su) If a hobgoblin spellscourge succeeds on his save against a spell, he gains 5 temporary hit points and a +2 bonus on attack rolls. The attack bonus lasts for 1 round, and the temporary hit points last for 1 minute.
 
@@ -4630,9 +4630,7 @@ A madcrafter of Thoon’s biggest weakness is its slow speed. It is acutely awar
 
 Madcrafter of Thoon
 
-## ENCOUNTERS
-
-## DESIGNING MADCRAFTER
+## DESIGNING MADCRAFTER ENCOUNTERS
 
 Because the madcrafter of Thoon is essentially a monster that spawns other monsters, you should be aware of a few special considerations when planning a madcrafter of Thoon encounter.
 
@@ -5000,9 +4998,7 @@ Thoon could be a daelkyr overlord so powerful as to nearly be a god. This myster
 
 Shortly after the most recent appearance of an avatar of Ilsensine (Expanded Psionics Handbook 222) in the grand and highly religious illithid city of Oryndoll (Underdark 168), an adventurous band of mind flayers from the Loretaker creed left the Lowerdark on a pilgrimage to the Cavern of Thought on the fiendish plane of Deep Caverns. Whether they arrived in Ilsensine’s abode is unknown, a fact none of the pilgrims now confirm or deny. They brought back with them the belief in Thoon, a doctrine seen as heretical by the orthodox clergy of the illithid deity in Oryndoll. So the followers of Thoon, outcast from their home city, now travel the Underdark, occasionally raiding the surface, searching for quintessence and spreading the philosophy of Thoon.
 
-## GAME
-
-## INTRODUCING THOON INTO YOUR
+## INTRODUCING THOON INTO YOUR GAME
 
 The mind flayers of Thoon crave quintessence above all else, and the machinations they undertake to fill their matrices might bring them into conflict with the PCs. Most campaigns involving Thoon introduce the mind flayers and their servitors in one of two ways: Low-level campaigns start with Thoon infiltrators and their thralls, while mid-level campaigns confront the mind flayers and their more powerful creations directly.
 
@@ -6164,7 +6160,7 @@ Speed
 
 | (30 ft.) | (20 ft.) | Weight[^1] |
 | --- | --- | --- |
-| 20 ft.<br>for Small characters weighs half as much, and | 15 ft. | 20 lb. |
+| 20 ft. | 15 ft. | 20 lb. |
 
 # SKULL LORD
 
@@ -7200,7 +7196,7 @@ Alignment: Trolls are fearless and remorseless hunters that know nothing of merc
 
 Bladerager trolls’ tortured minds cannot grasp anything beyond pain, wholesale slaughter, and the need to feed. They carry and value no treasure. The trolls’ master might be richer than normal after collecting the possessions of those slain by bladerager trolls.
 
-A fire giant orders her bladerager
+A fire giant orders her bladerager trolls into battle against dwarves
 
 ## BLADERAGER TROLLS WITH CLASS LEVELS
 
@@ -7215,8 +7211,6 @@ Bladeragers were once frontline troops in Xen’drik’s armies, but the practic
 ## BLADERAGER TROLLS IN FAERÛN
 
 Bladerager trolls were first introduced to Faerûn in the armies of Zhentil Keep, but after that redoubt’s shattering, they were unleashed upon the world at large. A good number of these renegade bladeragers wander the Moonsea region, wreaking havoc wherever they appear. One ogre tribe in Thar has captured a bladerager troll and uses it as an advance strike unit during battles.
-
-trolls into battle against dwarves
 
 # TUSK TERROR
 
@@ -7572,7 +7566,7 @@ At any given time, the Black Duke can have no more than 34 enslaved spawn, thoug
 
 The Black Duke is a disgraced knight who abandoned his code of honor and betrayed his people centuries ago. Seduced by the promises of Orcus, he cast aside his life for the dark blessings of undeath. The vampire presented here was human before gaining the vampire template, and he had the following ability scores before Hit Dice and racial ability adjustments: Str 15, Dex 12, Con 14, Int 10, Wis 8, Cha 13.
 
-Strategies and Tactics When the Black Duke encounters a suit- The able foe, he halts his entourage and issues a challenge. If a foe agrees to test his skills in combat, the knight fights that adversary fairly at the start. However, if foe threatens to best him, the Black Duke betrays his honor and calls for assistance from his comrades.
+Strategies and Tactics When the Black Duke encounters a suit- The able foe, he halts his entourage and issues a challenge. If a foe agrees to test his skills in combat, the knight fights that adversary fairly at the start. However, if a foe threatens to best him, the Black Duke betrays his honor and calls for assistance from his comrades.
 
 The Black Duke exploits his cauchemar nightmare steed to great effect, delivering terrible attacks using Spirited Charge and Ride-By Attack to prevent his opponents from landing blows against him. When attacked, he uses his shield block ability to boost his AC. He uses the benefit of Mounted Combat and the effect of shield ally to protect his mount.
 
@@ -7580,7 +7574,7 @@ Even if deprived of his mount and allies, the Black Duke is a deadly foe. With h
 
 Sample Encounter
 
-Though the Black Duke is capable of great subtlety and stealth, he exults in the chance to pit his skills against expert warriors. Under such circumstances, he might reveal his true nature early, manifesting in the dead of night to issue bold challenges to those he respects. Foes who fall to the Black Duke’s blade have their skill at arms assessed. Black Duke Those found wanting meet their end by that blade. The few who impress the Black Duke have their blood drained so that they might share in his dark gifts. a
+Though the Black Duke is capable of great subtlety and stealth, he exults in the chance to pit his skills against expert warriors. Under such circumstances, he might reveal his true nature early, manifesting in the dead of night to issue bold challenges to those he respects. Foes who fall to the Black Duke’s blade have their skill at arms assessed. Black Duke Those found wanting meet their end by that blade. The few who impress the Black Duke have their blood drained so that they might share in his dark gifts.
 
 ## HOWLING HELM
 
@@ -8877,12 +8871,12 @@ Spell-Like (Sp) Abilities: Spell-like abilities are magical and work like spells
 | Medium | +0 | +0 | +0 | 4 ft.–8 ft. | 60 | – 500 lb. | 5 ft. (1) | 5 ft. (1) | 5 ft. (1) |
 | Large | –1 | +4 | –4 | 8 ft.–16 ft. | 500 | – 4,000 lb. | 10 ft. (2 × 2) | 10 ft. (2) | 5 ft. (1) |
 | Huge | –2 | +8 | –8 | 16 ft.–32 ft. | 2 | – 16 tons | 15 ft. (3 × 3) | 15 ft. (3) | 10 ft. (2) |
-| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+)<br>animal. A creature made of stone weighs considerably more. | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
+| Gargantuan | –4 | +12 | –12 | 32 ft.–64 ft. | 16 | – 125 tons<br>tons or more 30 ft.+ (6 × 6+) 30 ft.+ (6+) 20 ft.+ (4+) | 20 ft. (4 × 4) | 20 ft. (4) | 15 ft. (3) |
 | Colossal | –8 | +16 | –16 | 64 ft. or more | 125 |  |  |  |  |
 
 Size AC/Attack Grapple Hide Category Modifier Modifier Modifier Dimension*
 
-- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular A gaseous creature weighs much less. verbal, somatic, material, focus, or XP components. They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
+- Biped’s height, quadruped’s body length (nose to base of tail). ** Assumes that the creature is roughly as dense as a regular animal. A creature made of stone weighs considerably more. A gaseous creature weighs much less. verbal, somatic, material, focus, or XP components. They go away in an antimagic field and are subject to spell resistance if the spell the ability resembles or duplicates would be subject to spell resistance.
 
 A spell-like ability usually has a limit on how often it can be used, but one that can be used at will has no such limit. Using a spell-like ability is a standard action unless noted otherwise, and doing so when threatened provokes attacks of opportunity. It is possible to make a Concentration check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they be counterspelled.
 
@@ -9091,5 +9085,5 @@ Vermin: Siege beetle.
 ---
 
 [^p27-23]: Gadacros are hard to kill and extremely mobile. They can transport themselves away from danger immediately, and their scaly skin turns away normal weapons. Good-aligned or cold iron weapons can easily harm them.
-[^1]: Weight is for armor sized to fit Medium creatures. Armor fitted armor fitted for Large characters weighs twice as much.
+[^1]: Weight is for armor sized to fit Medium creatures. Armor fitted for Small characters weighs half as much, and armor fitted for Large characters weighs twice as much.
 [^p157-23]: Bonespurs are immune to cold and resistant to all but bludgeoning weapons. A bonespur that charges can explode in a shower of sharp bone shards afterward, taking on its original shape shortly after doing so.

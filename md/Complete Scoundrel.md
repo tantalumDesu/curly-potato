@@ -1230,9 +1230,7 @@ Wearying Dance: A 3rd-level cloaked dancer with 12 or more ranks in Perform (dan
 
 (beguiling
 
-Class Skills (6 + Int modifier per level): Appraise, Balance, Bluff, Artist, Gather Information, Jump, Perform, Profession, Sense Magic Device, Use Rope.
-
-Climb, Concentration, Craft, Diplomacy, Disguise, Escape Motive, Sleight of Hand, Speak Language, Swim, Tumble, Use
+Class Skills (6 + Int modifier per level): Appraise, Balance, Bluff, Climb, Concentration, Craft, Diplomacy, Disguise, Escape Artist, Gather Information, Jump, Perform, Profession, Sense Motive, Sleight of Hand, Speak Language, Swim, Tumble, Use Magic Device, Use Rope.
 
 # 1
 
@@ -1593,7 +1591,7 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 4th | +2 | +1 | +4 | +1 | Bonus luck feat |
 | 5th | +2 | +1 | +4 | +1 | Extra fortune, lucky strike |
 
-Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Escape Artist, Gather Information, Hide, Jump, Listen, Move Hand, Spot, Swim, Tumble, Use Magic Device, Use Rope.
+Class Skills (6 + Int modifier per level): Balance, Bluff, Climb, Craft, Decipher Script, Diplomacy, Disable Device, Disguise, Escape Artist, Gather Information, Hide, Jump, Listen, Move Silently, Open Lock, Perform, Profession, Search, Sleight of Hand, Spot, Swim, Tumble, Use Magic Device, Use Rope.
 
 how lucky you were . As you grew older you trusted more and more to your luck, and it never let you down . Eventually you forswore practice and discipline, relying entirely on your luck to get by . On that day you truly became a fortune’s friend .
 
@@ -1618,8 +1616,6 @@ Spellcasting more luck than skill —
 +1 level of existing spellcasting class
 
 —
-
-Craft, Decipher Script, Diplomacy, Disable Device, Disguise, Silently, Open Lock, Perform, Profession, Search, Sleight of
 
 This arrangement does not always work out well, however . Some who recognize his abilities keep a fortune’s friend around simply as a good-luck charm . More unscrupulous groups take advantage of his good fortune, making him the fall guy for their crimes or sending him on suicide missions .
 
@@ -1718,7 +1714,7 @@ Attack Fort Ref Will Level Bonus Save Save Save Special required . This reprieve
 | 9th | +9 | +6 | +3 | +6 | Justice blade (all |
 | --- | --- | --- | --- | --- | --- |
 | 10th | +10 | +7 | +3 | +7 | Sacrament of the true faith |
-| Class<br>(local), Knowledge (nobility and royalty), Knowledge (religion), | Skills (2 + | Int | modifier | per level): | Bluff, Concentration, |
+| Class<br>(local), Knowledge (nobility and royalty), Knowledge (religion), Ride, Sense Motive. | Skills (2 + | Int | modifier | per level): | Bluff, Concentration, Disguise, Forgery, Handle Animal, Heal, Intimidate, Knowledge |
 
 Lay on Hands (Su): This ability is identical to the paladin class feature of the same name (PH 44) . Levels of gray guard stack with other class levels that grant lay on hands to determine the ability’s total healing capacity .
 
@@ -1747,8 +1743,6 @@ Spellcasting hands —
 alignments)
 
 — +1 level of existing divine spellcasting class
-
-Disguise, Forgery, Handle Animal, Heal, Intimidate, Knowledge Ride, Sense Motive.
 
 Beginning at 9th level, you can use justice blade to smite creatures of any alignment . You need not declare an alignment before making the smite attack, although if the attack misses, that use of smite is still used up for the day .
 
@@ -1916,16 +1910,11 @@ Level Bonus Save Save Save Special
 | --- | --- | --- | --- | --- | --- |
 | 2nd | +1 | +0 | +0 | +3 | Bonus metamagic feat |
 | 3rd | +1 | +1 | +1 | +3 | Bonus trick, metamagic |
+| Class<br>(religion), Profession, Spellcraft, Tumble, Use Rope. | Skills (4 + | Int | modifier | per | level): Bluff, Climb, Concentration, Craft, Diplomacy, Jump, Knowledge (arcana), Knowledge |
 
 ### d6
 
 Spellcasting trickster — +1 level of existing spellcasting class trick, tricky magic +1 level of existing spellcasting class
-
-Concentration,
-
-Class Skills (4 + Int modifier per level): Bluff, Climb, (religion), Profession, Spellcraft, Tumble, Use Rope.
-
-Craft, Diplomacy, Jump, Knowledge (arcana), Knowledge
 
 Combat Your spells are even more valuable to you than a typical caster’s, and you should use them judiciously . You walk a narrow line: On the one hand, you can enhance your combat effectiveness with your spontaneous tricks, but on the other, your allies depend on your spellcasting support . Such decisions depend on the structure of the party and the opponent you face . In a party with multiple casters, you have more freedom to use your tricks, while a party with several tricky characters needs your spells more .
 
@@ -2098,11 +2087,9 @@ conjuration — +1 level of existing spellcasting class +1 level of existing spe
 
 (resistance)
 
-Class Skills (2 + Int modifier per level): Bluff, Concentration, Knowledge (the planes), Profession, Spellcraft.
+Class Skills (2 + Int modifier per level): Bluff, Concentration, Craft, Disguise, Knowledge (arcana), Knowledge (religion), Knowledge (the planes), Profession, Spellcraft.
 
 +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class
-
-Craft, Disguise, Knowledge (arcana), Knowledge (religion),
 
 Combat As a malconvoker, you rarely fight alone . The versatility of the summon monster spells allows you to conjure many allies, whether you are a solitary traveler or part of a group . With enough such spells and your fiendish legion class feature, you can become the general of a small infernal army . Your other powers, although sometimes risky, also ensure that the creatures you summon stay longer and are more powerful than those summoned by your enemies .
 
@@ -2279,7 +2266,7 @@ Masks
 
 Level Bonus Save Save Save Special
 
-Class Skills (4 + Int modifier per level): Appraise, Bluff, Craft,
+Class Skills (4 + Int modifier per level): Appraise, Bluff, Craft, Disguise, Forgery, Perform, Sleight of Hand, Speak Language.
 
 Demon: This obsidian mask bears the visage of a darkly handsome fiend . Small, black horns adorn the demon’s forehead, and its black ears rise to points . Its smiling mouth shows rows of sharp teeth .
 
@@ -2300,8 +2287,6 @@ Gladiator: This wyvern-hide mask is shaped like the face of a grim warrior . Sca
 You gain proficiency with all martial and exotic weapons . You also gain a +1 competence bonus on attack rolls and weapon damage rolls . As you advance in the master of
 
 ### Die: d6
-
-Disguise, Forgery, Perform, Sleight of Hand, Speak Language.
 
 masks class, you become more expert in weapon use: This bonus improves to +2 at 4th level, +3 at 7th level, and +4 at 10th level .
 
@@ -2828,7 +2813,7 @@ Attack Fort Ref Will Level Bonus Save Save Save Special
 | 4th | +3 | +1 | +1 | +4 | Sudden raystrike +2d6 |
 | 5th | +3 | +1 | +1 | +4 | Ray mastery |
 
-Class Skills (4 + Int modifier per level): Concentration, Craft, Spellcraft, Spot.
+Class Skills (4 + Int modifier per level): Concentration, Craft, Hide, Intimidate, Knowledge (arcana), Move Silently, Profession, Spellcraft, Spot.
 
 Ray Mastery (Ex): At 5th level, you attain unequaled control over your ray spells . This control manifests in three ways .
 
@@ -2845,8 +2830,6 @@ You value precision and control . Not comfortable with the flashy and clumsy sty
 Combat You excel at fighting isolated creatures, focusing your attention and your precise spellcasting on one target at a time . When faced with a group of foes, though, you are less effective . Although you can cast area spells, they lack your specialized destructive power when not in ray form . For this reason you should focus on a single foe in an opposing group, preferably one that seems not particularly agile .
 
 Spellcasting +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class +1 level of existing spellcasting class
-
-Hide, Intimidate, Knowledge (arcana), Move Silently, Profession,
 
 advancement You likely learned your trade from a mentor, also a spellwarp sniper, whose attention was drawn by your discipline and focus . You were encouraged by your mentor to join an organization that befits your morals and beliefs . Some guilds and other magical organizations recruit precise, dedicated individuals who show promise, whether they run in street gangs or walk the grandest halls of wizardry . The best candidate is someone already devoted to the study of magic who can then learn the ways of trickery and stealth; such individuals are easier to find than pocket-picking street urchins with the potential to wield magic .
 
@@ -4801,9 +4784,7 @@ A ghostly great helm that only you can see appears around your companion’s hea
 
 You shield your subject against mind-controlling spells and abilities . Disobedience blocks any attempt to exercise mental control over the subject creature, including charm and compulsion effects that grant ongoing control over the subject, such as dominate person or a vampire’s dominate ability . The protection does not prevent such effects from targeting a subject affected by disobedience, but it suppresses the effect for the duration of this spell . If disobedience ends before the effect granting mental control does, the would-be
 
-minotaur
-
-This enlarged spear makes a nasty surprise for a
+This enlarged spear makes a nasty surprise for a minotaur
 
 penalty, only the one on which this spell is cast .
 
@@ -5926,7 +5907,7 @@ Sprouts of jabberweed are sold wrapped in moist cloth . While wrapped, the plant
 
 If retrieved and repacked in moist cloth, jabberweed can be used multiple times while it lives . Jabberweed can survive for 1 week after being removed from its home plane . You can attempt a DC 18 Knowledge (nature) check once per week to keep a sprout of jabberweed alive for that week . The plant dies 1 week after a failed check .
 
-Planar
+Planar motes
 
 ## Planar MoTes
 
@@ -5936,7 +5917,7 @@ Despite their strange nature and lack of Hit Dice, planar motes emit auras of mo
 
 A planar mote is not a magic item; it does not take up space on the body or radiate magic . A planar mote functions only for the creature it is in closest contact with . Relying on its home plane for survival, a planar mote fades away and vanishes 1 week + 1d6 days after being taken from its native plane . A planar mote is destroyed if subjected to the spells banishment, dismissal, dispel chaos/evil/good/law (corresponding to the mote’s alignment), or protection from chaos/evil/good/law (corresponding to the mote’s alignment) . A planar mote can also be physically attacked . It has hardness 1 and 5 hit points .
 
-Planar motes fly at a speed of 10 feet with perfect maneuverability . To gain one’s effect, a user must contain it in some manner or risk having it escape . A simple jar or box carried in the user’s pack often suffices . motes
+Planar motes fly at a speed of 10 feet with perfect maneuverability . To gain one’s effect, a user must contain it in some manner or risk having it escape . A simple jar or box carried in the user’s pack often suffices .
 
 Much more rare are greater planar motes, which shed strong alignment auras . These more potent motes last for 1 month + 2d6 days after removal from their home plane, but otherwise function in the same way as normal planar motes .
 
@@ -6663,9 +6644,7 @@ Prerequisite: Only a creature that has fairly achieved some great victory in the
 
 Rarely is someone allowed to scale the champion’s crown after only one appearance . This place of honor is reserved for one who has participated in a championship and bested all comers or performed a feat of prowess never before witnessed on the coliseum floor . 1
 
-champion’s
-
-The
+The champion’s crown
 
 Location Activation: A character who arrives at the pinnacle of the champion’s crown and spends 1 minute soaking in the adoration of the crowd gains the benefit of this location . It is possible, though rare, for several characters to be so honored at the same time .
 
@@ -6680,8 +6659,6 @@ Special Ability (Ex): A character who has rightfully ascended the champion’s c
 In addition, all residents of the community have a default initial attitude of friendly toward the character if they recognize him .
 
 Duration: The favor of the public is fickle, and thus the benefits of this location fade after 1 year . 1 Ability Value: 1,000 gp .
-
-crown
 
 ## CourT of ThIeves
 
@@ -6803,7 +6780,7 @@ Climbers are not permitted to use any spell, wondrous item, or other magical eff
 
 Festival mages check all participants and closely monitor their ascents . These mages commonly prepare protective spells such as feather fall to aid imperiled climbers, but
 
-The highest athletes are encouraged to make their own precautionary arrangements . The ban against magic is the only rule once climbing begins . Interfering with other climbers is frowned upon, but not prohibited .
+The highest spire athletes are encouraged to make their own precautionary arrangements . The ban against magic is the only rule once climbing begins . Interfering with other climbers is frowned upon, but not prohibited .
 
 Recharge: After a character has become the year’s Spire Hawk, no one can benefit from the highest spire’s special ability for 1 year . The next year, a new climber earns the title (this could be the previous year’s champion) .
 
@@ -6823,7 +6800,7 @@ Benefit: When making a Climb or Jump check, you use your Dexterity modifier for 
 
 Normal: Without this feat, you use your Strength modifier for Climb and Jump checks.
 
-This feat first appeared in Races of the Wild. pqs spire of Skill Focus (Climb) or Agile Athlete (see the sidebar) as a bonus feat .
+This feat first appeared in Races of the Wild. pqs of Skill Focus (Climb) or Agile Athlete (see the sidebar) as a bonus feat .
 
 Additionally, that character earns the title “Spire Hawk” and receives a finely crafted wooden medallion carved with the image of the archon at the tower’s peak . For the next year, that character holds the champion’s title and wears this medallion, gaining a +2 circumstance bonus on Diplomacy checks when dealing with natives of the city that is home to the highest spire. In addition, the character receives a 10% discount on all goods and services purchased in that city (up to a maximum discount of 1,000 gp on items or services costing 10,000 gp or more) .
 

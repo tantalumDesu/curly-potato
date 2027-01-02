@@ -352,3 +352,27 @@ def test_real_page_317_district_types_are_four_stacked_eighteen_column_tables():
         assert title in seg, f"section caption {title!r} lost"
     # The printed district names are kept (the default build loses them).
     assert "Civic district" in seg and "Civic district, ruined" in seg
+
+
+@needs_dmg
+def test_real_page_94_full_width_footnotes_are_not_cut_at_the_gutter():
+    """A note printed across the page's gutter keeps its tail.
+
+    DMG p94 sets two notes as single lines running from the left margin past
+    the page gutter (313-336pt). The band falls inside an ordinary word space,
+    so the left words were read as the note and the right words drifted into
+    the body prose - the note ended mid-sentence at "and warm", and "aquatic."
+    turned up welded into the weather table's last row.
+    """
+    md = convert_pdf(str(DMG), Options(page_markers=True, workers=1))
+    assert (
+        "[^p94-1]: Temperate includes forest, hills, marsh, mountains, plains, and warm aquatic."
+        in md
+    )
+    assert (
+        "[^p94-2]: Winter is cold, summer is warm, spring and autumn are temperate. "
+        "Marsh regions are slightly warmer in winter."
+    ) in md
+    # The tails no longer leak into the printed table row above them.
+    assert "tornado Downpour aquatic." not in md
+    assert "tornado Downpour regions are slightly warmer" not in md

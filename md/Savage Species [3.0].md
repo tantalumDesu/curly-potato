@@ -295,19 +295,18 @@ Table 2–2: Introductory Monster Races
 | Sahuagin | Humanoid | 2 | +2 | 4 | (2 + Int mod) × 5 |
 | Sahuagin (4 arms) | Humanoid | 2 | +3 | 5 | (2 + Int mod) × 5 |
 | Skum | Aberration | 2 | +3 | 5 | (2 + Int mod) × 5 |
-| Troglodyte | Humanoid | 2 | +2<br>class levels normally. | 4 | (2 + Int mod) × 5 |
+| Troglodyte | Humanoid | 2 | +2 | 4 | (2 + Int mod) × 5 |
+|  |  |  | Likewise, two<br>creature a +1 level adjustment. | or more bonus | feats because of race gain the |
 
 Hit
 
-1 As your character advances in level, it gains skill points from
+1 As your character advances in level, it gains skill points from class levels normally.
 
 damage than a simple or martial weapon it could wield in one hand, the monster gains a +1 level adjustment.
 
 Reach: Beyond 5 feet, every additional 5 feet of reach is worth an additional +1 level adjustment. A monster with a 10-foot reach gets a +1 level adjustment, and a monster with a 15-foot reach gets a +2 level adjustment.
 
 Skills and Feats: A base creature with three or more racial bonuses on skill checks gets a +1 level adjustment.
-
-Likewise, two or more bonus feats because of race gain the creature a +1 level adjustment.
 
 Special Attacks and Special Qualities: The trickiest areas of level adjustment, these features require careful thought. A long list of features does not automatically grant a large level adjustment, since monsters can generally use only one special attack per round. A single feature is not always worth a level adjustment, since characters of the
 
@@ -794,17 +793,11 @@ The abilities detailed on the table above
 | Lycanthrope | Humanoid (shapechanger) | As base | +3 | Varies | As base |
 | Vampire | Undead 1 | As base | +5 | Varies | As base |
 
-1 These templates change all Hit Dice previously acquired to d12s, regardless of
+1 These templates change all Hit Dice previously acquired to d12s, regardless of monster type or class. Class levels add d12s, not class Hit Dice.
 
 Level Adjustment bonus +1 +1 +1 +1 +1 score adjustments (+16 Str, +2 +4 Cha)
 
 elder’s thrown rock has a better range incre- Player’s Handbook weapon, so it is worth a +1
-
-monster
-
-class Hit Dice.
-
-type or class. Class levels add d12s, not
 
 Table 2–10: Dragons
 
@@ -1265,7 +1258,7 @@ DESERT DWELLER [GENERAL] You are adapted to a desert environment.
 
 Prerequisite: Desert terrain type.
 
-Benefit: As a desert dweller, you are more hardy than those who live in more gentle climates. Your Fortitude save DC to avoid subdual damage from heat is reduced to 10 (see here only as a prerequisite for other feats.
+Benefit: As a desert dweller, you are more hardy than those who live in more gentle climates. Your Fortitude save DC to avoid subdual damage from heat is reduced to 10 (see
 
 Heat Dangers in Chapter 3 of the DUNGEON MASTER’s Guide). In addition, you can go without water for a number of hours equal to 24 + twice your Constitution score (see Star-
 
@@ -1929,13 +1922,11 @@ Table 5–2: Damage for Smaller Weapons
 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 | 1 |
 | 1d12 | 1d10 | 1d8 | 1d6 | 1d4 | 1d3 | 1d2 |
 
-Table 5–3: Damage for Larger and Smaller Crossbows
+Table 5–3: Damage for Larger and Smaller Crossbows Weapon Size
 
 1d3 1d2 1
 
 1d4 1d3 1d2
-
-Weapon Size
 
 | Crossbow Type | Fine | Diminutive | Tiny | Small |  | Large | Huge | Gargantuan | Colossal |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1992,63 +1983,51 @@ Scissors sword
 
 Table 5–4: Weapons Exotic Weapons—Melee
 
-| Weapon | Cost | Damage |
-| --- | --- | --- |
-| Medium-size |  |  |
-| Chain, barbed | 18 gp | 2d6 |
-| Tail blade | 17 gp | 1d8 |
-| Tail club | 10 gp | 1d8 |
-| Large |  |  |
-| Chain lash 1 | 5 gp | 1d6/1d6 |
-| Gythka | 60 gp | 1d8/1d8 |
-| Longspear, salamander 2 | 10 gp | 2d6 |
-| Pincer staff 1 | 8 gp | 1d4 |
-| Scissors sword 1 | 100 gp | 2d8 |
-| Sharktooth staff 1 | 20 gp | 2d6 |
-| Snake chain 1 | 5 gp | 1d6/1d6 |
-| Huge |  |  |
-| Notbora 1 | 20 | 2d6/2d6 × |
-| Exotic Weapons—Ranged |  |  |
-| Weapon | Cost | Damage |
-| Small |  |  |
-| Chuul lasher | 1 gp | 1d2 3 |
-| Medium-size |  |  |
-| Chatkcha | 1 gp | 1d6 |
-| Howler javelin 1 | 2 gp | 1d6 1 |
-| Halfspear, salamander 2 | 2 gp | 1d8 |
-| Large |  |  |
-| Shortspear, salamander 2 | 4 gp | 2d6 |
-| 1 See weapon description for | additional | rules. |
-| 2 See the halfspear or shortspear | description | in the Player’s |
-| 3 This weapon does subdual | damage only. |  |
-| 4 See the whip description in the | Player’s | Handbook for |
+spears
+
+| Weapon | Cost | Damage | Critical Range | Increment | Weight | Type |
+| --- | --- | --- | --- | --- | --- | --- |
+| Medium-size |  |  |  |  |  |  |
+|  |  |  | ×2 | — | 6 lb. | Bludgeoning and piercing |
+| Chain, barbed | 18 gp | 2d6 |  |  |  |  |
+| Tail blade | 17 gp | 1d8 | 19–20/×2 | — | 6 lb. | Slashing |
+| Tail club | 10 gp | 1d8 | ×2 | — | 10 lb. | Bludgeoning and piercing |
+| Large |  |  |  |  |  |  |
+|  |  |  | ×2 | — | 5 lb. | Bludgeoning |
+| Chain lash 1 | 5 gp | 1d6/1d6 |  |  |  |  |
+| Gythka | 60 gp | 1d8/1d8 | ×2 | — | 25 lb | Slashing |
+| Longspear, salamander 2 | 10 gp | 2d6 | ×2 | — | 18 lb. | Piercing |
+| Pincer staff 1 | 8 gp | 1d4 | ×2 | — | 8 lb. | Bludgeoning |
+| Scissors sword 1 | 100 gp | 2d8 | 19–20/×2 | — | 25 lb. | Slashing |
+| Sharktooth staff 1 | 20 gp | 2d6 | ×3 | — | 10 lb. | Slashing |
+| Snake chain 1 | 5 gp | 1d6/1d6 | ×2 | — | 5 lb. | Bludgeoning |
+| Huge |  |  |  |  |  |  |
+|  |  |  | 2 or 19–20/×2 | — | 2 lb. | Bludgeoning and slashing |
+| Notbora 1 | 20 | 2d6/2d6 × |  |  |  |  |
+| Exotic Weapons—Ranged |  |  |  |  |  |  |
+|  |  |  | Critical Range | Increment | Weight | Type |
+| Weapon | Cost | Damage |  |  |  |  |
+| Small |  |  |  |  |  |  |
+|  |  |  | ×2 | 15 ft. 4 | 2 lb. | Slashing |
+| Chuul lasher | 1 gp | 1d2 3 |  |  |  |  |
+| Medium-size |  |  |  |  |  |  |
+|  |  |  | ×2 | 20 ft. | 3 lb. | Piercing |
+| Chatkcha | 1 gp | 1d6 |  |  |  |  |
+| Howler javelin 1 | 2 gp | 1d6 1 | ×2 | 30 ft. | 2 lb. | Piercing |
+| Halfspear, salamander 2 | 2 gp | 1d8 | ×3 | 10 ft. | 6 lb. | Piercing |
+| Large |  |  |  |  |  |  |
+|  |  |  | ×2 | 10 ft. | 10 lb. | Piercing |
+| Shortspear, salamander 2 | 4 gp | 2d6 |  |  |  |  |
+| 1 See weapon description for | additional | rules. |  |  |  |  |
+| 2 See the halfspear or shortspear | description | in the Player’s Handbook for additional rules. |  |  |  |  |
+| 3 This weapon does subdual | damage only. |  |  |  |  |  |
+| 4 See the whip description in the | Player’s | Handbook for additional rules. |  |  |  |  |
 
 Sharktooth staff
 
 SR
 
-Salamander spears
-
-| Critical Range | Increment | Weight | Type |
-| --- | --- | --- | --- |
-| ×2 | — | 6 lb. | Bludgeoning and piercing |
-| 19–20/×2 | — | 6 lb. | Slashing |
-| ×2 | — | 10 lb. | Bludgeoning and piercing |
-| ×2 | — | 5 lb. | Bludgeoning |
-| ×2 | — | 25 lb | Slashing |
-| ×2 | — | 18 lb. | Piercing |
-| ×2 | — | 8 lb. | Bludgeoning |
-| 19–20/×2 | — | 25 lb. | Slashing |
-| ×3 | — | 10 lb. | Slashing |
-| ×2 | — | 5 lb. | Bludgeoning |
-| 2 or 19–20/×2 | — | 2 lb. | Bludgeoning and slashing |
-| Critical Range | Increment | Weight | Type |
-| ×2 | 15 ft. 4 | 2 lb. | Slashing |
-| ×2 | 20 ft. | 3 lb. | Piercing |
-| ×2 | 30 ft. | 2 lb. | Piercing |
-| ×3 | 10 ft. | 6 lb. | Piercing |
-| ×2 | 10 ft. | 10 lb. | Piercing |
-| Handbook for<br>additional rules. | additional | rules. |  |
+Salamander
 
 and electricity, unlike the wood-hafted normal versions.
 
@@ -2205,7 +2184,7 @@ Ice scythe
 
 Storm gauntlets
 
-Beast
+Beast claws
 
 Pixie Rusting club arrows
 
@@ -2230,8 +2209,6 @@ Gauntlet of
 Gruumsh
 
 Brimstone warhammer
-
-claws
 
 Bag of boulders
 
@@ -2265,7 +2242,7 @@ Caster Level: 5th; Prerequisites: Craft Magic Arms and Armor, cat’s grace, end
 
 Pixie Arrows: Pixies sometimes employ arrows that deal no damage but can erase memory or put a creature to sleep.
 
-Sword of the
+Sword of the schemer
 
 Foe reaver
 
@@ -2290,8 +2267,6 @@ Caster Level: 6th; Prerequisites: Craft Magic Arms and Armor, blink; Market Pric
 Rusting Club: This +1 greatclub allows the wielder to make a touch attack against an opponent’s armor or weapon and deliver a rusting grasp spell as if cast by a 7th-level druid instead of normal damage. This effect can be used up to three times per day.
 
 Any iron or iron alloy item a rusting club touches becomes instantaneously rusted, pitted, and worthless, effectively
-
-schemer
 
 Flint basher
 
@@ -2445,7 +2420,7 @@ Cloak of Quills: This brown cloak has a layer of quills on the outside. The quil
 
 Caster Level: 3rd; Prerequisites: Craft Wondrous Item; Market Price: 2,500 gp. Weight: 1 lb.
 
-Necklace of weapons
+Necklace of natural weapons
 
 Gazeblind goggles
 
@@ -2453,7 +2428,7 @@ Fairy gold
 
 Hag eye
 
-Mask of
+Mask of fangs
 
 Cloaker Flute: This woodwind instrument is crafted to resemble the throat of a living creature. Rumor has it that a cloaker taught an evil bard how to make the first one. When played by a creature who has the Perform (flute) skill, a cloaker flute produces one of four effects (the user chooses the effect each time). Cloakers are immune to these sonic, mind-affecting attacks. Unless noted otherwise, creatures that successfully save against these effects cannot be affected by the same cloaker flute for one day. All saving throw DCs are equal to 10 + the user’s ranks in Perform. Fear: All those within a 30-foot spread must succeed on a Will save or flee in terror for 2 rounds.
 
@@ -2461,7 +2436,7 @@ Nausea: Everyone in a 30-foot cone must succeed on a Fortitude save or be overco
 
 Stupor: A single creature within 30 feet of the cloaker flute must succeed on a Fortitude save or be affected as though by a hold person spell for 5 rounds. Even after a successful save, the creature remains vulnerable if the cloaker flute produces this effect again.
 
-Unnerve: All within an 80-foot spread automatically take a –2 morale penalty on attack and damage rolls. Those forced to hear the sound for more than 6 consecutive rounds must succeed on a Will save or enter a trance, unable to attack or defend themselves until the sound stops. Even after a sucnatural
+Unnerve: All within an 80-foot spread automatically take a –2 morale penalty on attack and damage rolls. Those forced to hear the sound for more than 6 consecutive rounds must succeed on a Will save or enter a trance, unable to attack or defend themselves until the sound stops. Even after a suc-
 
 Fingerbone necklace
 
@@ -2471,7 +2446,7 @@ Liquid vortex Geas acorn
 
 Heartstone
 
-SR fangs
+SR
 
 cessful save, they must repeat the save in each round thereafter that the sound continues.
 
@@ -12594,13 +12569,7 @@ Level Adjustment: See Table A–58. which contains the level adjustments for the
 
 ANTHROPOMORPHIC CHARACTERS Anthropomorphic characters seldom become sorcerers, since most have a penalty to Charisma. A few may become wizards. In general, an anthropomorphic race based on predatory animals uses either barbarian or ranger as a favored class. An anthropomorphic race based on herbivorous animals uses either cleric or druid as a favored class.
 
-## APPENDIX 3
-
-Anthropomorphic
-
-Table A–58: Adjustments for Template Level Starting
-
-Animals
+Table A–58: Adjustments for Anthropomorphic Animals Template Level Starting
 
 |  |  |  |  |  | Str | Dex | Con | Int | Wis | Cha Skill Points | Natural<br>Armor | Size<br>Modifier1 | Preferred<br>Class | ——<br>Land | Speed ——<br>Fly |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12652,6 +12621,8 @@ Animals
 | Snake, constrictor 5 | Med | 2d8 | +1 | 3 | +6 | +6 | +2 | +0 | +4 | –4 (2 + Int mod) × 5 | +2 | +0 | Barbarian | 20 | — |
 | Snake, giant const. 5 | Large | 3d8 | +1 | 4 | +6 | +8 | –2 | +0 | +4 | –4 (2 + Int mod) × 6 | +4 | –1 | Ranger | 20 | — |
 
+## APPENDIX 3
+
 Table A–58: Adjustments for Anthropomorphic Animals (cont.) Template Level Starting
 
 | Base Animal | Size | HD | Adj. | ECL | Str | Dex | Con |
@@ -12700,7 +12671,7 @@ Table A–59: New Creatures
 | +9 | –1 | Barbarian | 30 | — |
 | +6 | –1 | Barbarian | 30 | — |
 | +2 | +0 | Ranger | 40 | — |
-| +2<br>breath out of the water twice as long as humans can hold their<br>human.<br>unless they are submerged in that water. Sharks can hold their<br>their size or smaller. They keep all their movement abilities.<br>bite and poison attacks. They lose their swim speed. | +0 | Barbarian | 30 | — |
+| +2 | +0 | Barbarian | 30 | — |
 
 | Fort | Ref | Will | Nat.<br>Armor | Skill<br>Points | Feats | Source |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12710,24 +12681,11 @@ Table A–59: New Creatures
 
 ## 3 XIDNEPPA
 
-| Int | Wis Cha Skill Points |
-| --- | --- |
-| +0 | +4 –4 (2 + Int mod) × 4 |
-| +0 | +4 –4 (2 + Int mod) × 5 |
-| +0 | +4 –4 (2 + Int mod) × 5 |
-| +0 | +4 –4 (2 + Int mod) × 5 |
-| +0 | +4 –4 (2 + Int mod) × 6 |
-| +0 | +4 –4 (2 + Int mod) × 5 |
-| +0 | +4 –4 (2 + Int mod) × 6 |
-| +0 | +4 +0 (2 + Int mod) × 5 |
-| +0 | +6 –2 (2 + Int mod) × 4 |
-| +0 | +4 –4 (2 + Int mod) × 4 |
-| +0 | +4 +0 (2 + Int mod) × 6 |
-| +0 | +6 +0 (2 + Int mod) × 6 |
-| +0 | +6 +0 (2 + Int mod) × 6 |
-| +0 | +4 +0 (2 + Int mod) × 5 |
-| +0 | +4 +2 (2 + Int mod) × 5 |
-| the water.<br>trip attacks. | Octopi and squids can hold their<br>under water twice as long as a<br>cannot detect blood in the water<br>and constrict abilities on creatures<br>speak normally, and can use their |
+Int Wis Cha Skill Points +0 +4 –4 (2 + Int mod) × 4 +0 +4 –4 (2 + Int mod) × 5 +0 +4 –4 (2 + Int mod) × 5 +0 +4 –4 (2 + Int mod) × 5 +0 +4 –4 (2 + Int mod) × 6 +0 +4 –4 (2 + Int mod) × 5 +0 +4 –4 (2 + Int mod) × 6 +0 +4 +0 (2 + Int mod) × 5 +0 +6 –2 (2 + Int mod) × 4 +0 +4 –4 (2 + Int mod) × 4 +0 +4 +0 (2 + Int mod) × 6 +0 +6 +0 (2 + Int mod) × 6 +0 +6 +0 (2 + Int mod) × 6 +0 +4 +0 (2 + Int mod) × 5 +0 +4 +2 (2 + Int mod) × 5
+
+Octopi and squids can hold their breath out of the water twice as long as humans can hold their
+
+under water twice as long as a human. cannot detect blood in the water unless they are submerged in that water. Sharks can hold their the water. and constrict abilities on creatures their size or smaller. They keep all their movement abilities. speak normally, and can use their bite and poison attacks. They lose their swim speed. trip attacks.
 
 Good
 
@@ -13347,6 +13305,6 @@ lific game designer, having worked on the Dungeons & Dragons game, the d20 MODER
 [^p14-2]: Monster characters retain any racial bonuses to skills and treat the base creature’s skills as class skills.
 [^p17-1]: Animals with this template become magical beasts; otherwise type does not change.
 [^p17-2]: This template changes the base creature’s type to the type indicated.
-[^p32-1]: This feat description is given in the Monster Manual. It is noted
+[^p32-1]: This feat description is given in the Monster Manual. It is noted here only as a prerequisite for other feats.
 [^5]: Feeblemind
 [^p112-1]: Tall creatures are those that are taller than they are long or wide. Long creatures are as long or longer, or as wide or wider, than they are tall.
